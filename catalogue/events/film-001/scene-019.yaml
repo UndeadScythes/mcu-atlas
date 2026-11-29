@@ -1,0 +1,10 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Interrogation of Arnim Zola
+events:
+  - id: chester-phillips-arnim-zola-interrogation
+    type: interrogation
+    version: 0
+    description: Chester Phillips interrogates Arnim Zola following his capture. Zola divulges intelligence concerning HYDRA.
+    evidence: observed

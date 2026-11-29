@@ -1,22 +1,19 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: HYDRA train operation
+# HYDRA train operation
 events:
   - id: howling-commandos-hydra-train-operation
+    participants: [howling-commandos, hydra-zola-train, arnim-zola]
     type: operation
-    version: 0
     description: The Howling Commandos undertake an operation against a train carrying Arnim Zola.
     evidence: observed
     partOf: howling-commandos-hydra-campaign
     events:
       - id: bucky-barnes-train-fall
+        participants: [bucky-barnes, hydra-zola-train]
         type: fall
-        version: 0
         description: Bucky Barnes falls from the train into a ravine.
         evidence: observed
       - id: arnim-zola-allied-capture
+        participants: [allied-powers, arnim-zola]
         type: capture
-        version: 0
         description: Allied forces capture Arnim Zola.
         evidence: observed

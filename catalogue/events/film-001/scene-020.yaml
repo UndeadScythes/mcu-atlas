@@ -1,0 +1,22 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Assault on HYDRA headquarters
+events:
+  - id: allied-assault-hydra-headquarters
+    type: battle
+    version: 0
+    description: Steve Rogers and Allied forces assault HYDRA headquarters.
+    evidence: observed
+    partOf: howling-commandos-hydra-campaign
+    events:
+      - id: valkyrie-launch
+        type: launch
+        version: 0
+        description: Johann Schmidt escapes aboard the Valkyrie as it departs HYDRA headquarters.
+        evidence: observed
+      - id: steve-rogers-valkyrie-boarding
+        type: boarding
+        version: 0
+        description: Steve Rogers boards the Valkyrie during its departure.
+        evidence: observed

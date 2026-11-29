@@ -1,0 +1,43 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Laboratory attack and pursuit of Heinz Kruger
+events:
+  - id: hydra-ssr-laboratory-attack
+    type: attack
+    version: 0
+    description: HYDRA agent Heinz Kruger attacks the SSR laboratory.
+    evidence: observed
+    events:
+      - id: abraham-erskine-assassination
+        type: death
+        version: 0
+        description: Heinz Kruger kills Abraham Erskine.
+        evidence: observed
+      - id: kruger-super-soldier-serum-theft
+        type: theft
+        version: 0
+        description: Heinz Kruger steals a vial of super-soldier serum.
+        evidence: observed
+  - id: steve-rogers-kruger-pursuit
+    type: pursuit
+    version: 0
+    description: Steve Rogers pursues Heinz Kruger through Brooklyn following the laboratory attack.
+    evidence: observed
+    events:
+      - id: stolen-super-soldier-serum-destruction
+        type: destruction
+        version: 0
+        description: The stolen vial of super-soldier serum is destroyed during the pursuit.
+        evidence: observed
+      - id: heinz-kruger-capture
+        type: capture
+        version: 0
+        description: Steve Rogers apprehends Heinz Kruger.
+        evidence: observed
+        precedes: [heinz-kruger-death]
+  - id: heinz-kruger-death
+    type: death
+    version: 0
+    description: Heinz Kruger takes his own life following his capture.
+    evidence: observed

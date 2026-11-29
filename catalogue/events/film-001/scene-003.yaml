@@ -1,10 +1,7 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Steve Rogers' military medical examination
+# Steve Rogers' military medical examination
 events:
   - id: steve-rogers-unsuccessful-enlistment-attempt
+    participants: [steve-rogers, united-states-army]
     type: enlistment-attempt
-    version: 0
     description: Steve Rogers attempts to enlist in the United States Army but is rejected on medical grounds.
     evidence: observed

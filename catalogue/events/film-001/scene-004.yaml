@@ -1,10 +1,8 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Cinema and alleyway
+# Cinema and alleyway
+location: brooklyn
 events:
   - id: steve-bucky-alleyway-fight
+    participants: [steve-rogers, bucky-barnes, brooklyn-alleyway-bully]
     type: fight
-    version: 0
     description: Steve Rogers fights a thug in an alleyway, and Bucky Barnes intervenes on Steve's side.
     evidence: observed

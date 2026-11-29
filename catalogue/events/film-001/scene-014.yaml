@@ -1,0 +1,47 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Rescue at the HYDRA facility
+events:
+  - id: bucky-barnes-hydra-capture
+    type: capture
+    version: 0
+    description: HYDRA captures Bucky Barnes.
+    evidence: inferred
+    partOf: hydra-107th-infantry-battle
+    relationshipEvidence: inferred
+  - id: bucky-barnes-hydra-experiment
+    type: experiment
+    version: 0
+    description: HYDRA conducts unspecified experiments on Bucky Barnes.
+    evidence: inferred
+  - id: steve-rogers-allied-prisoner-liberation
+    type: liberation
+    version: 0
+    description: Steve Rogers frees Allied prisoners at the HYDRA facility.
+    evidence: observed
+    partOf: steve-rogers-107th-rescue-mission
+  - id: steve-rogers-bucky-rescue
+    type: rescue
+    version: 0
+    description: Steve Rogers rescues Bucky Barnes.
+    evidence: observed
+    partOf: steve-rogers-107th-rescue-mission
+  - id: steve-rogers-schmidt-facility-confrontation
+    type: confrontation
+    version: 0
+    description: Steve Rogers confronts Johann Schmidt at the facility.
+    evidence: observed
+    partOf: steve-rogers-107th-rescue-mission
+  - id: schmidt-hydra-facility-destruction
+    type: destruction
+    version: 0
+    description: Johann Schmidt initiates the destruction of the HYDRA facility.
+    evidence: observed
+    partOf: steve-rogers-107th-rescue-mission
+  - id: schmidt-zola-facility-escape
+    type: escape
+    version: 0
+    description: Johann Schmidt and Arnim Zola escape the facility.
+    evidence: observed
+    partOf: steve-rogers-107th-rescue-mission

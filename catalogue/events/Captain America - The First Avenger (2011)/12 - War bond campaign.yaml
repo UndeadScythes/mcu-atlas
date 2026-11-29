@@ -1,21 +1,18 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: War bond promotional tour
+# War bond promotional tour
 events:
   - id: steve-rogers-captain-america-persona-adoption
+    participants: [steve-rogers]
     type: identity-adoption
-    version: 0
     description: Steve Rogers adopts the Captain America persona.
     evidence: observed
   - id: captain-america-war-bond-campaign
+    participants: [steve-rogers]
     type: campaign
-    version: 0
     description: Steve Rogers undertakes a war bond promotional tour as Captain America.
     evidence: observed
     events:
       - id: captain-america-in-universe-comic-publication
+        participants: [steve-rogers]
         type: publication
-        version: 0
         description: Comic books featuring Captain America are published within the MCU.
         evidence: observed

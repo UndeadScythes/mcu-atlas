@@ -1,0 +1,16 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Italian front
+events:
+  - id: hydra-107th-infantry-battle
+    type: battle
+    version: 0
+    description: HYDRA engages the 107th Infantry Regiment, which suffers heavy losses.
+    evidence: reported
+  - id: steve-rogers-107th-rescue-mission
+    type: rescue-mission
+    version: 0
+    time: '1943-11'
+    description: Steve Rogers undertakes an unauthorised mission to rescue captured soldiers, assisted by Peggy Carter and Howard Stark.
+    evidence: observed

@@ -1,0 +1,19 @@
+# Ontology — initial specification
+
+## Cosmology
+A domain is a context of existence. The multiverse comprises all universes; each universe comprises its physical cosmos and associated dimensions, including afterlife realms. A timeline describes a universe's history; branching creates another universe. Shared dimensions remain possible pending evidence. The Watchers' domain and TVA are modelled outside the multiverse; their relative hierarchy is not established. The TVA has local event ordering even if outside universal time. These are working modelling conventions, not definitive canon.
+
+## Identity
+Every concrete entity and event has a stable unique identifier. The Sacred Timeline (Earth-616 reference lineage) is canonical for this catalogue. Parent entities retain identity when a branch forms; branch counterparts have distinct identifiers and inherit prior history through ancestry. Branches can themselves branch. Travel does not change identity. Origin and current location are distinct. Abstract identity groups counterparts without asserting a known common ancestor. Heroes and villains are not intrinsic types.
+
+## Events
+An event is an occurrence worth considering, at arbitrary granularity. Events may contain constituent events, involve any entities with optional roles, and have unknown times or locations. Distinguish partOf, precedes, causes and enables. Generic records need no machine-interpretable effects. Birth, creation, death, formation, destruction and journeys can be declared implicitly and normalised into ordinary events. A known occurrence with unknown details is different from no assertion that it occurred. Static classifications may be recorded directly.
+
+## Time
+Temporal constraints form a partial order scoped to a context: universal/domain, subjective/entity or narrative/production. Transitivity applies only within the same context. Support instants, intervals, approximate dates, bounds, relative offsets and unknown values. Default to ISO Gregorian notation; alternative calendars and clocks are first-class reference systems with optional conversion rules or anchors. Unknown conversion does not imply simultaneity or comparability. Birth and creation precede subsequent actual participation in an entity's subjective history, not necessarily universal chronology; references to an unborn entity are excluded. Journeys connect departure and arrival, ordered subjectively, even during backwards time travel.
+
+## Evidence and state
+Distinguish source observations, assertions, beliefs and inferred facts. Cite productions and scenes where possible. Contradictions and uncertainty are retained; missing facts are not false. State is a projection of relevant events and descriptive facts, not a manually maintained current-state field. Roles and versioned event contracts can define effects. Incomplete or unordered evidence may prevent unique state reconstruction.
+
+## Standards
+Investigate mappings to CIDOC CRM, OWL-Time, CRMinf and PROV-O. RDF/OWL, SPARQL and SHACL are candidates, not mandatory dependencies. No formal conformance is claimed.

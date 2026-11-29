@@ -9,3 +9,9 @@
 7. Add renderer capability checks, completeness diagnostics and reproducible atlas output.
 
 Keep the engine domain-independent where practical. Storage, implementation language, licence and publication tooling remain undecided. Test against real records before committing to formal ontology mappings.
+
+## Catalogue progression and approval
+
+Begin with Captain America: The First Avenger (2011), then progress film by film in broadly in-universe chronological viewing order. Exact subsequent production order can be agreed as we go. Catalogue events in the order encountered in each production without conflating narrative order with historical order.
+
+Propose candidate records for discussion before writing canonical data. Every event requires explicit approval from the project owner, individually or as part of an explicitly approved batch. Do not automatically commit generated or inferred catalogue events. Approval of an implicit event declaration authorises its deterministic normalisation, not invented details. Derived projections remain separate from canonical assertions. Material changes to approved event assertions require renewed review. Documentation and tooling changes are distinct from approval of catalogue facts.

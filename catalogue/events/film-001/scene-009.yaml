@@ -1,0 +1,21 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Super-soldier experiment
+events:
+  - id: steve-rogers-super-soldier-experiment
+    type: experiment
+    version: 0
+    description: Steve Rogers undergoes a successful super-soldier experiment, resulting in his physical transformation.
+    evidence: observed
+    events:
+      - id: steve-rogers-serum-administration
+        type: administration
+        version: 0
+        description: Steve Rogers receives the super-soldier serum.
+        evidence: observed
+      - id: steve-rogers-vita-ray-exposure
+        type: exposure
+        version: 0
+        description: Steve Rogers is exposed to Vita-Rays during the experiment.
+        evidence: observed

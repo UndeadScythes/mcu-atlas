@@ -1,29 +1,26 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Confrontation aboard the Valkyrie
+# Confrontation aboard the Valkyrie
 events:
   - id: steve-rogers-johann-schmidt-valkyrie-combat
+    participants: [steve-rogers, johann-schmidt, valkyrie]
     type: combat
-    version: 0
     description: Steve Rogers confronts Johann Schmidt aboard the Valkyrie.
     evidence: observed
     precedes: [johann-schmidt-tesseract-interaction]
   - id: johann-schmidt-tesseract-interaction
+    participants: [johann-schmidt, tesseract]
     type: interaction
-    version: 0
     description: Johann Schmidt physically handles the Tesseract.
     evidence: observed
     causes: [johann-schmidt-valkyrie-disappearance]
     relationshipEvidence: inferred
   - id: johann-schmidt-valkyrie-disappearance
+    participants: [johann-schmidt, tesseract]
     type: disappearance
-    version: 0
     description: Johann Schmidt disappears following contact with the Tesseract. His fate and destination are not established by this scene.
     evidence: observed
     precedes: [tesseract-valkyrie-fall]
   - id: tesseract-valkyrie-fall
+    participants: [tesseract, valkyrie]
     type: fall
-    version: 0
     description: The Tesseract burns through the Valkyrie's hull and falls towards the ocean.
     evidence: observed

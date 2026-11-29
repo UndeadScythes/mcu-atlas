@@ -1,0 +1,27 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: World Exposition of Tomorrow
+events:
+  - id: world-exposition-of-tomorrow
+    type: exhibition
+    version: 0
+    description: The World Exposition of Tomorrow takes place.
+    evidence: observed
+    events:
+      - id: howard-stark-flying-car-demonstration
+        type: demonstration
+        version: 0
+        description: Howard Stark demonstrates his experimental flying car.
+        evidence: observed
+      - id: steve-rogers-abraham-erskine-meeting
+        type: meeting
+        version: 0
+        description: Steve Rogers meets Abraham Erskine at a military recruitment centre.
+        evidence: observed
+        precedes: [erskine-steve-rogers-military-acceptance]
+      - id: erskine-steve-rogers-military-acceptance
+        type: acceptance
+        version: 0
+        description: Abraham Erskine approves Steve Rogers for military service.
+        evidence: observed

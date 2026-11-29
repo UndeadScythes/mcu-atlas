@@ -1,20 +1,17 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Return to the Allied camp and subsequent preparations
+# Return to the Allied camp and subsequent preparations
 events:
   - id: steve-rogers-rescue-medal-award
+    participants: [steve-rogers]
     type: award
-    version: 0
     description: Steve Rogers is awarded a medal for his rescue of Allied prisoners.
     evidence: reported
   - id: steve-rogers-hydra-operations-authorisation
+    participants: [steve-rogers, hydra]
     type: authorisation
-    version: 0
     description: Steve Rogers receives authorisation to conduct operations against HYDRA.
     evidence: observed
   - id: howling-commandos-formation
+    participants: [steve-rogers, howling-commandos]
     type: formation
-    version: 0
     description: Steve Rogers recruits the team known as the Howling Commandos.
     evidence: observed

@@ -1,0 +1,24 @@
+# Film 001: Captain America: The First Avenger (2011)
+# Scene 001: Arctic investigation
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Opening Arctic investigation
+events:
+  - id: arctic-jet-discovery
+    type: discovery
+    version: 0
+    description: A jet buried in Arctic ice is discovered.
+    evidence: reported
+    precedes: [arctic-jet-investigation]
+  - id: arctic-jet-investigation
+    type: investigation
+    version: 0
+    description: Investigators examine the buried jet and enter its interior.
+    evidence: observed
+    events:
+      - id: arctic-shield-discovery
+        type: discovery
+        version: 0
+        description: Investigators discover a circular shield inside the jet.
+        evidence: observed

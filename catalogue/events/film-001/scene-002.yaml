@@ -1,33 +1,31 @@
-universe: sacred
+# Tønsberg, Norway
 time: '1942-03'
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Tønsberg, Norway
+location: tonsberg
 events:
   - id: tonsberg-hydra-assault
+    participants: [hydra]
     type: attack
-    version: 0
     description: HYDRA assaults Tønsberg, Norway.
     evidence: observed
     events:
       - id: tonsberg-tesseract-discovery
+        participants: [johann-schmidt, tesseract]
         type: discovery
-        version: 0
         description: Johann Schmidt discovers the Tesseract.
         evidence: observed
         precedes: [tonsberg-tesseract-acquisition]
       - id: tonsberg-tesseract-acquisition
+        participants: [johann-schmidt, tesseract]
         type: acquisition
-        version: 0
         description: Johann Schmidt takes possession of the Tesseract.
         evidence: observed
       - id: tonsberg-church-keeper-death
+        participants: [johann-schmidt, tonsberg-church-keeper]
         type: death
-        version: 0
         description: Johann Schmidt kills the church keeper.
         evidence: observed
       - id: tonsberg-destruction-order
+        participants: [johann-schmidt]
         type: order
-        version: 0
         description: Johann Schmidt orders the destruction of the village.
         evidence: observed

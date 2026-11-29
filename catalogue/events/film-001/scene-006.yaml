@@ -1,0 +1,10 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: HYDRA research facility
+events:
+  - id: arnim-zola-tesseract-energy-extraction
+    type: experiment
+    version: 0
+    description: Arnim Zola successfully extracts energy from the Tesseract.
+    evidence: observed

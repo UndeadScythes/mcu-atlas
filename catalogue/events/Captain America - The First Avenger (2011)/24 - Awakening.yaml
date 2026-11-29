@@ -1,38 +1,39 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Awakening of Steve Rogers
+# Awakening of Steve Rogers
 events:
   - id: steve-rogers-suspended-animation-onset
+    participants: [steve-rogers]
     type: state-transition
-    version: 0
     description: Steve Rogers enters a prolonged state of suspended animation following the Valkyrie crash. The exact onset, mechanism and degree of biological ageing are not established.
     evidence: inferred
     precedes: [steve-rogers-arctic-recovery]
   - id: steve-rogers-arctic-recovery
+    participants: [steve-rogers]
+    location: arctic
     type: recovery
-    version: 0
     description: Steve Rogers is recovered from the Arctic.
     evidence: inferred
     precedes: [steve-rogers-awakening]
   - id: steve-rogers-awakening
+    participants: [steve-rogers]
+    location: shield-recovery-facility
     type: state-transition
-    version: 0
     description: Steve Rogers awakens in a room designed to resemble a 1940s hospital. A radio broadcast causes him to become suspicious of his surroundings.
     evidence: observed
   - id: steve-rogers-shield-facility-escape
+    participants: [steve-rogers, shield]
+    location: new-york-city
     type: escape
-    version: 0
     description: Steve Rogers escapes the S.H.I.E.L.D. facility and emerges into Times Square.
     evidence: observed
   - id: nick-fury-steve-rogers-elapsed-time-disclosure
+    participants: [nick-fury, steve-rogers]
+    location: times-square
     type: disclosure
-    version: 0
     description: Nick Fury informs Steve Rogers that he has been asleep for almost 70 years.
     evidence: observed
   - id: steve-rogers-suspended-animation-journey
+    participants: [steve-rogers]
     type: temporal-journey
-    version: 0
     description: >
       Steve Rogers journeys approximately 70 years
       into the future through suspended animation,

@@ -1,0 +1,21 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Aftermath of the war
+events:
+  - id: howard-stark-valkyrie-search
+    type: search
+    version: 0
+    description: Howard Stark searches for Steve Rogers and the Valkyrie.
+    evidence: observed
+    events:
+      - id: howard-stark-tesseract-recovery
+        type: recovery
+        version: 0
+        description: Howard Stark recovers the Tesseract from the ocean during the search.
+        evidence: observed
+  - id: allied-victory-europe
+    type: victory
+    version: 0
+    description: The Allies achieve victory in Europe, as indicated by the celebrations depicted in the film.
+    evidence: inferred

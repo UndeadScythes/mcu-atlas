@@ -1,10 +1,8 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Howling Commandos campaign montage
+# Howling Commandos campaign montage
 events:
   - id: howling-commandos-hydra-campaign
+    participants: [steve-rogers, howling-commandos, hydra]
+    location: europe
     type: campaign
-    version: 0
     description: Captain America and the Howling Commandos conduct a campaign against HYDRA across Europe, attacking and destroying HYDRA facilities.
     evidence: observed

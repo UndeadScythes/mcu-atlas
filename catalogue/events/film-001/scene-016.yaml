@@ -1,0 +1,27 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Captain America's equipment
+events:
+  - id: captain-america-vibranium-shield-creation
+    type: creation
+    version: 0
+    description: The circular vibranium shield is manufactured.
+    evidence: inferred
+    precedes: [steve-rogers-vibranium-shield-acquisition]
+  - id: steve-rogers-vibranium-shield-acquisition
+    type: acquisition
+    version: 0
+    description: Steve Rogers selects the circular vibranium shield for his use.
+    evidence: observed
+  - id: peggy-carter-vibranium-shield-test
+    type: test
+    version: 0
+    description: Peggy Carter fires at the vibranium shield held by Steve Rogers. The shield stops the bullets.
+    evidence: observed
+    notes: Whether the impacts leave residue, superficial marks or material damage remains unverified.
+  - id: steve-rogers-combat-uniform-commission
+    type: commission
+    version: 0
+    description: Steve Rogers asks Howard Stark to produce a new combat uniform based on his design.
+    evidence: observed

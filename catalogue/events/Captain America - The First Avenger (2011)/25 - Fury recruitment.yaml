@@ -1,10 +1,7 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Post-credits scene
+# Post-credits scene
 events:
   - id: nick-fury-steve-rogers-mission-recruitment
+    participants: [nick-fury, steve-rogers]
     type: recruitment
-    version: 0
     description: Nick Fury approaches Steve Rogers in a gym concerning a mission.
     evidence: observed

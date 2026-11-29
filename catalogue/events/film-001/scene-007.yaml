@@ -1,27 +1,24 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Camp Lehigh
+# Camp Lehigh
+location: camp-lehigh
 events:
   - id: camp-lehigh-super-soldier-candidate-process
     type: candidate-selection-process
-    version: 0
     description: Super-soldier candidates undergo training and assessment at Camp Lehigh.
     evidence: observed
     events:
       - id: steve-rogers-camp-lehigh-training
+        participants: [steve-rogers]
         type: training
-        version: 0
         description: Steve Rogers undergoes military training at Camp Lehigh.
         evidence: observed
         events:
           - id: steve-rogers-grenade-incident
+            participants: [steve-rogers]
             type: intervention
-            version: 0
             description: Steve Rogers throws himself onto a grenade to protect others, believing it to be live. The grenade is a dummy.
             evidence: observed
       - id: steve-rogers-super-soldier-selection
+        participants: [steve-rogers]
         type: selection
-        version: 0
         description: Steve Rogers is selected for the super-soldier experiment.
         evidence: observed

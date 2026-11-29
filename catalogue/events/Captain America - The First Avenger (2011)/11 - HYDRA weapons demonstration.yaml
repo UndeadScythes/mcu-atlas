@@ -1,21 +1,18 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Nazi officers visit Schmidt's research facility
+# Nazi officers visit Schmidt's research facility
 events:
   - id: schmidt-tesseract-weapon-demonstration
+    participants: [johann-schmidt, tesseract]
     type: demonstration
-    version: 0
     description: Johann Schmidt demonstrates Tesseract-powered weaponry to visiting Nazi officers.
     evidence: observed
     events:
       - id: schmidt-nazi-officers-killing
+        participants: [johann-schmidt]
         type: killing
-        version: 0
         description: Johann Schmidt kills the three visiting Nazi officers during the demonstration.
         evidence: observed
   - id: schmidt-repudiation-nazi-authority
+    participants: [johann-schmidt]
     type: repudiation
-    version: 0
     description: Johann Schmidt openly rejects Nazi authority.
     evidence: observed

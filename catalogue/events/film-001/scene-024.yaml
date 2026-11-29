@@ -30,3 +30,11 @@ events:
     version: 0
     description: Nick Fury informs Steve Rogers that he has been asleep for almost 70 years.
     evidence: observed
+  - id: steve-rogers-suspended-animation-journey
+    type: temporal-journey
+    version: 0
+    description: >
+      Steve Rogers journeys approximately 70 years
+      into the future through suspended animation,
+      without experiencing the intervening period.
+    evidence: inferred

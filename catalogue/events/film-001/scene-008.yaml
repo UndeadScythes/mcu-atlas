@@ -1,0 +1,22 @@
+universe: sacred
+source:
+  production: Captain America: The First Avenger (2011)
+  scene: Erskine's conversation with Steve before the experiment
+events:
+  - id: schmidt-erskine-serum-coercion
+    type: coercion
+    version: 0
+    description: Johann Schmidt coerces Abraham Erskine into developing his super-soldier serum.
+    evidence: reported
+    precedes: [schmidt-super-soldier-experiment]
+  - id: schmidt-super-soldier-experiment
+    type: experiment
+    version: 0
+    description: Johann Schmidt administers the experimental serum to himself.
+    evidence: reported
+    events:
+      - id: schmidt-serum-transformation
+        type: transformation
+        version: 0
+        description: Johann Schmidt undergoes a physical transformation as a result of the serum.
+        evidence: reported

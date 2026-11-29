@@ -1,16 +1,14 @@
-universe: sacred
-source:
-  production: Captain America: The First Avenger (2011)
-  scene: Crash of the Valkyrie
+# Crash of the Valkyrie
 events:
   - id: steve-rogers-peggy-carter-dance-agreement
+    participants: [steve-rogers, peggy-carter]
     type: agreement
-    version: 0
     description: Steve Rogers and Peggy Carter arrange a future dance while communicating over the radio.
     evidence: observed
     precedes: [valkyrie-arctic-crash]
   - id: valkyrie-arctic-crash
+    participants: [steve-rogers, valkyrie]
+    location: arctic
     type: crash
-    version: 0
     description: Steve Rogers deliberately crashes the Valkyrie in the Arctic to prevent its weapons from reaching their intended targets.
     evidence: observed

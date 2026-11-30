@@ -1,0 +1,115 @@
+events:
+  - id: "dooley-heartbreak-transport-instruction"
+    type: "instruction"
+    description: "Dooley orders transportation of the recovered inventions and Zandow to the SSR."
+    participants: ["roger-dooley","heartbreak-inventions-cache","jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+  - id: "krzeminski-zandow-transport"
+    type: "journey"
+    description: "Krzeminski departs with Zandow intending to reach SSR headquarters; they do not arrive."
+    participants: ["ray-krzeminski","jerome-zandow","krzeminski-ssr-car"]
+    time: "1946"
+    evidence: "observed"
+  - id: "zandow-englishwoman-question"
+    type: "communication"
+    description: "Zandow asks Krzeminski about the Englishwoman who attacked him."
+    participants: ["jerome-zandow","ray-krzeminski"]
+    time: "1946"
+    evidence: "observed"
+  - id: "krzeminski-car-collision"
+    type: "collision"
+    description: "The assailant's vehicle collides with Krzeminski's vehicle."
+    participants: ["krzeminski-ssr-car","krzeminski-killer-car"]
+    time: "1946"
+    evidence: "observed"
+  - id: "krzeminski-zandow-attack"
+    type: "attack"
+    description: "An unidentified assailant attacks Krzeminski and Zandow."
+    participants: ["krzeminski-zandow-killer","ray-krzeminski","jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+  - id: "krzeminski-shooting"
+    type: "attack"
+    description: "Krzeminski is shot."
+    participants: ["krzeminski-zandow-killer","ray-krzeminski"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["krzeminski-zandow-attack"]
+  - id: "krzeminski-death"
+    type: "death"
+    description: "Krzeminski dies."
+    participants: ["ray-krzeminski"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["krzeminski-zandow-attack"]
+    causedBy: ["krzeminski-shooting"]
+  - id: "zandow-shooting"
+    type: "attack"
+    description: "Zandow is shot."
+    participants: ["krzeminski-zandow-killer","jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["krzeminski-zandow-attack"]
+  - id: "zandow-death"
+    type: "death"
+    description: "Zandow dies."
+    participants: ["jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["krzeminski-zandow-attack"]
+    causedBy: ["zandow-shooting"]
+  - id: "krzeminski-killer-departure"
+    type: "departure"
+    description: "The assailant leaves the scene."
+    participants: ["krzeminski-zandow-killer"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-krzeminski-death-discovery"
+    type: "discovery"
+    description: "Peggy learns of Krzeminski's death."
+    participants: ["peggy-carter","ray-krzeminski"]
+    time: "1946"
+    evidence: "observed"
+  - id: "thompson-assassination-deduction"
+    type: "deduction"
+    description: "Thompson concludes the murders were a professional assassination."
+    participants: ["jack-thompson","ray-krzeminski","jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+  - id: "sousa-tip-setup-suspicion"
+    type: "communication"
+    description: "Sousa expresses suspicion that the anonymous tip was part of a setup."
+    participants: ["daniel-sousa"]
+    time: "1946"
+    evidence: "observed"
+  - id: "dooley-stark-blame"
+    type: "communication"
+    description: "Dooley attributes responsibility for Krzeminski's death to Stark."
+    participants: ["roger-dooley","howard-stark","ray-krzeminski"]
+    time: "1946"
+    evidence: "observed"
+  - id: "dooley-ssr-vigilance-instruction"
+    type: "instruction"
+    description: "Dooley instructs SSR agents to remain vigilant."
+    participants: ["roger-dooley","ssr"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-automat-visit"
+    type: "arrival"
+    description: "Peggy visits Angie at the Automat."
+    participants: ["peggy-carter","angie-martinelli","automat-diner"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-angie-colleague-death-disclosure"
+    type: "communication"
+    description: "Peggy tells Angie about her colleague's death."
+    participants: ["peggy-carter","angie-martinelli","ray-krzeminski"]
+    time: "1946"
+    evidence: "observed"
+  - id: "angie-peggy-companionship-agreement"
+    type: "agreement"
+    description: "Angie agrees to finish work early and spend time with Peggy."
+    participants: ["angie-martinelli","peggy-carter"]
+    time: "1946"
+    evidence: "observed"

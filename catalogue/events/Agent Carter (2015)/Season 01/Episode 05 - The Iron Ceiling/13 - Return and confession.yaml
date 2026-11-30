@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": "ac105-commandos-departure",
+      "type": "separation",
+      "description": "Peggy and the surviving SSR personnel part company with the Howling Commandos.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "rick-ramirez",
+        "howling-commandos"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-ssr-return-journey",
+      "type": "journey",
+      "description": "The surviving SSR agents return to the United States with Fennhoff.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "rick-ramirez",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-thompson-confession",
+      "type": "testimony",
+      "description": "Thompson privately tells Peggy that the Japanese soldiers he killed intended to surrender and that he concealed the evidence.",
+      "participants": [
+        "jack-thompson",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-thompson-wartime-killing",
+      "type": "killing",
+      "description": "Thompson reports killing Japanese soldiers during his wartime service.",
+      "participants": [
+        "jack-thompson"
+      ],
+      "time": "1945",
+      "evidence": "reported",
+      "location": "tsuken-island"
+    },
+    {
+      "id": "ac105-thompson-surrender-discovery",
+      "type": "discovery",
+      "description": "Thompson reports discovering evidence that the soldiers intended to surrender.",
+      "participants": [
+        "jack-thompson"
+      ],
+      "time": "1945",
+      "evidence": "reported",
+      "location": "tsuken-island",
+      "follows": [
+        "ac105-thompson-wartime-killing"
+      ]
+    },
+    {
+      "id": "ac105-thompson-evidence-concealment",
+      "type": "concealment",
+      "description": "Thompson reports concealing evidence of the intended surrender.",
+      "participants": [
+        "jack-thompson"
+      ],
+      "time": "1945",
+      "evidence": "reported",
+      "location": "tsuken-island",
+      "follows": [
+        "ac105-thompson-surrender-discovery"
+      ]
+    },
+    {
+      "id": "ac105-thompson-navy-cross-award",
+      "type": "award",
+      "description": "Thompson receives the Navy Cross for his wartime actions.",
+      "participants": [
+        "jack-thompson",
+        "thompson-navy-cross"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "follows": [
+        "ac105-thompson-evidence-concealment"
+      ]
+    }
+  ]
+}

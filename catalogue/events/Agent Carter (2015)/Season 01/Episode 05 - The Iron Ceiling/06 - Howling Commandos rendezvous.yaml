@@ -1,0 +1,72 @@
+{
+  "events": [
+    {
+      "id": "ac105-ssr-europe-journey",
+      "type": "journey",
+      "description": "The SSR team flies to Poland and parachutes into the country.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez"
+      ],
+      "location": "poland",
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-commandos-reunion",
+      "type": "reunion",
+      "description": "Peggy reunites with Dugan and meets the assembled Howling Commandos alongside the SSR team.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton"
+      ],
+      "location": "poland",
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-mission-briefing",
+      "type": "briefing",
+      "description": "Thompson proposes heading east; Dugan proposes an alternative route through Lithuania towards Ashmyany.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton"
+      ],
+      "location": "poland",
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-soviet-border-crossing",
+      "type": "journey",
+      "description": "The combined team travels into Soviet territory; the exact route taken is not established.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton"
+      ],
+      "location": "soviet-union",
+      "time": "1946",
+      "evidence": "inferred"
+    }
+  ]
+}

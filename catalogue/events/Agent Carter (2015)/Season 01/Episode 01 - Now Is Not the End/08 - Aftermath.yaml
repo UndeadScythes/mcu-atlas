@@ -1,0 +1,32 @@
+events:
+  - id: thompson-nightclub-photographs-acquisition
+    type: acquisition
+    description: Jack Thompson obtains photographic evidence relevant to Spider Raymond's murder.
+    time: '1946'
+    participants: [jack-thompson, raymond-nightclub-photographs]
+    evidence: observed
+  - id: sousa-refinery-destruction-news
+    type: communication
+    description: Daniel Sousa receives news of the Roxxon refinery's destruction.
+    time: '1946'
+    participants: [daniel-sousa]
+    evidence: observed
+  - id: jarvis-leviathan-research-agreement
+    type: agreement
+    description: Jarvis agrees to search Stark's files for information about Leviathan.
+    time: '1946'
+    participants: [edwin-jarvis, peggy-carter, leviathan]
+    evidence: observed
+  - id: peggy-angie-diner-intervention
+    type: intervention
+    description: Peggy intervenes when a diner customer harasses Angie.
+    time: '1946'
+    participants: [peggy-carter, angie-martinelli]
+    evidence: observed
+    location: automat-diner
+  - id: jarvis-stark-secret-report
+    type: communication
+    description: Jarvis secretly reports to Howard Stark regarding Peggy's suitability for their plans.
+    time: '1946'
+    participants: [edwin-jarvis, howard-stark, peggy-carter]
+    evidence: observed

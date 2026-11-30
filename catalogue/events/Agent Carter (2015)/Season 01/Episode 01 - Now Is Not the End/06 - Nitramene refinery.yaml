@@ -25,7 +25,7 @@ events:
     evidence: observed
   - id: peggy-carter-elimination-authorisation
     type: authorisation
-    description: Colleen's killer receives authorisation to eliminate Peggy.
+    description: Colleen's killer receives instructions to complete his mission at all costs.
     time: '1946'
     participants: [colleen-obrien-killer, peggy-carter]
     evidence: observed

@@ -25,9 +25,9 @@ events:
         participants: [peggy-carter, peggy-recovered-nitramene-device]
   - id: brannis-raymond-nitramene-formula-sale
     type: sale
-    description: Leet Brannis sells the nitramene formula to Spider Raymond.
-    participants: [leet-brannis, spider-raymond, nitramene-formula]
-    evidence: reported
+    description: Leet Brannis sells the nitramene bomb to Spider Raymond.
+    participants: [leet-brannis, spider-raymond, peggy-recovered-nitramene-device]
+    evidence: inferred
   - id: spider-raymond-death
     type: death
     description: Spider Raymond is murdered.

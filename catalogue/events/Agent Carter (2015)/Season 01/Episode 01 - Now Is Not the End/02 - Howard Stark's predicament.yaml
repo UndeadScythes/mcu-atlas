@@ -14,3 +14,14 @@ events:
     description: Howard Stark becomes a fugitive.
     participants: [howard-stark]
     evidence: reported
+  - id: howard-stark-nitramene-formula-creation
+    type: creation
+    description: Howard Stark invents the nitramene formula.
+    participants: [howard-stark, nitramene-formula]
+    evidence: reported
+  - id: ssr-stark-investigation-1946
+    type: investigation
+    description: The SSR investigates Howard Stark and the suspected illicit sale of the nitramene formula.
+    time: '1946'
+    participants: [ssr, howard-stark, nitramene-formula]
+    evidence: observed

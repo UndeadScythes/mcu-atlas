@@ -23,3 +23,7 @@ Investigate mappings to CIDOC CRM, OWL-Time, CRMinf and PROV-O. RDF/OWL, SPARQL 
 ## Universal identity
 
 The reserved entity universe context `universal` denotes identity shared across universes, independent of physical presence in any particular universe. It overrides inherited universe context and is not a universe entity or an extra-multiversal location. Identical substances and manufacturing methods may have universal identity; individual physical artefacts retain distinct identities. Universal entities are not duplicated on branching. Events must not use universal as their universe context.
+
+## Descriptive appearance
+
+Entities may carry an optional `appearance` list of descriptive strings. These are editorial identifying characteristics, not implicit lifecycle events or assertions of permanence. Collective artefacts may retain identity independently of their constituents; extraction does not imply physical creation and dispersal need not imply constituent destruction. File placement is editorial, except for inherited metadata and provenance. Pure ID migrations should preserve normalised records modulo the identifier mapping; relocations with equivalent context should preserve semantic content modulo provenance.

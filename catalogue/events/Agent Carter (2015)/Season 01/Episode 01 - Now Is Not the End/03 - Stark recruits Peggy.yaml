@@ -29,3 +29,10 @@ events:
     time: '1946'
     participants: [edwin-jarvis, howard-stark]
     evidence: reported
+  - id: howard-stark-new-york-departure-1946
+    type: departure
+    description: Howard Stark leaves New York by boat.
+    time: '1946'
+    participants: [howard-stark]
+    evidence: observed
+    location: new-york-city

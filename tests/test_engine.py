@@ -106,3 +106,27 @@ def test_lifecycle_normalised_references(tmp_path, field):
     assert any(f"wrong target type for {field}" in e for e in validate(records))
     by_id["a"][field] = {}
     assert any("entity schema" in e for e in validate(records))
+
+def test_lifecycle_merge_and_type(tmp_path):
+    write(tmp_path, "defaults.yaml", "version: 0\n")
+    write(tmp_path, "a.yaml", "id: a\ntype: artefact\ncreation:\n  participants: [b, a]\n  extra: retained\n")
+    write(tmp_path, "b.yaml", "id: b\ntype: character\n")
+    records = normalise(tmp_path)
+    event = index(records)["a.creation"]
+    assert event["participants"] == ["a", "b"]
+    assert event["extra"] == "retained"
+    assert not validate(records)
+    event["type"] = "destruction"
+    assert any("wrong target type for creation" in e for e in validate(records))
+    write(tmp_path, "a.yaml", "id: a\ntype: artefact\ncreation: {type: destruction}\n")
+    with pytest.raises(ValueError, match="conflicting lifecycle"):
+        normalise(tmp_path)
+
+def test_containment_cycles_only(tmp_path):
+    write(tmp_path, "events.yaml", "version: 0\nevents:\n- id: a\n  type: example\n  causedBy: [b]\n- id: b\n  type: example\n  causedBy: [a]\n  partOf: [a]\n")
+    records = normalise(tmp_path)
+    assert not validate(records)
+    index(records)["a"]["partOf"] = ["b"]
+    assert any("Circular partOf" in e for e in validate(records))
+    index(records)["a"]["partOf"] = ["a"]
+    assert any("Circular partOf: a -> a" in e for e in validate(records))

@@ -25,7 +25,7 @@ to:
   location: example-destination
 ```
 
-Journey shorthand expands into departure and arrival events with inherited context and subjective ordering. Shared coarse dates constrain both endpoints but do not assert instantaneous travel. Exact departure timestamps do not automatically become exact arrival timestamps. Explicit overrides support time, dimension and universe travel. Omitted coordinates inherit applicable context; explicit unknown suppresses inheritance. Compound events use the same contextual inheritance, with validation for inconsistent location/domain overrides.
+This v0 journey is illustrative data only. A future versioned journey contract could expand departure and arrival events, inherit context and establish subjective ordering. Such expansion is not implemented. Contextual override consistency validation is also a possible future capability.
 
 Generic events may use descriptions and participant IDs; typed contracts may require structured roles. Sources should identify productions and scene/episode evidence, with uncertainty where appropriate. Keep unverified examples separate from confirmed catalogue facts. No mandatory event-type-specific fields at v0.
 
@@ -33,7 +33,7 @@ Generic events may use descriptions and participant IDs; typed contracts may req
 
 Resolve applicable context from catalogue defaults, production defaults, scene context, parent event context, then individual event declarations, in increasing precedence. Catalogue defaults are event version 0, universe sacred and Gregorian calendar. Location defaults are production-specific; Earth is the default for Captain America: The First Avenger. Time and evidence have no global default. Omission inherits applicable context; explicit unknown suppresses inheritance. Defaults must not override known contradictory evidence or be applied to unrelated contexts. Retain provenance of inherited values where practical.
 
-The shared loader resolves context and expands implicit events, including lifecycle and organisational leadership declarations, then validates the normalised records. Generated events inherit applicable context. References to existing events reuse their identity rather than duplicate them. Renderers consume normalised records. Generic participant and location enrichment does not increment an event's semantic version. Leadership observations do not imply a known appointment date.
+The shared loader resolves context and expands implicit events, including lifecycle declarations (leadership expansion is a possible future semantic capability), then validates the normalised records. Generated events inherit applicable context. References to existing events reuse their identity rather than duplicate them. Renderers consume normalised records. Generic participant and location enrichment does not increment an event's semantic version. Leadership observations do not imply a known appointment date.
 
 ## Filesystem organisation
 
@@ -41,11 +41,11 @@ Paths are human-oriented authoring and provenance aids, not record identities or
 
 ## Common event contract
 
-All normalised events satisfy ontology/event.yaml. Only id, type and version are mandatory. Universe references one universe; location references any one entity. Time is a quoted value at known precision or a mapping with start and/or end; calendar identifies its reference system. Explicit unknown suppresses inherited temporal or spatial context. Event evidence classifies the basis for asserting occurrence, not every field. Relationships partOf, follows, causedBy and enabledBy are lists of event IDs; nested events add their parent to partOf. Follows means chronological ordering, not immediate succession. Inverses are derived rather than authored. Existing relationshipEvidence and notes are retained as annotations. Calendar conversion, temporal consistency and inverse projections are not yet implemented.
+All normalised events satisfy ontology/event.yaml. Only id, type and version are mandatory. Universe references one universe; location references any one entity. Time is a quoted value at known precision or a mapping with start and/or end; calendar identifies its reference system. Explicit unknown suppresses inherited temporal or spatial context. Event evidence classifies the basis for asserting occurrence, not every field. Relationships partOf, follows, causedBy and enabledBy are lists of event IDs; nested events add their parent to partOf. Follows means chronological ordering, not immediate succession. Inverses are derived rather than authored. Existing relationshipEvidence and notes are retained as annotations. Calendar conversion and temporal consistency checks are not implemented. Containment must be acyclic; causal loops are permitted. No cycle policy is established for follows or enabledBy. Inverse projections may be derived by consumers.
 
 ## Entity naming
 
-Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields. Lifecycle references are validated against existing event records, regardless of their event type.
+Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields. Lifecycle references must resolve to events of the matching type. Inline lifecycle declarations merge implicit and authored participants without duplication and preserve other authored properties. Conflicting generated IDs or types are rejected.
 
 ## Theorised occurrences
 
@@ -60,3 +60,7 @@ Record established occurrences even when participant identities are unresolved. 
 ## Contextual character embodiment
 
 Character references may contextually denote their physical embodiment, including deceased remains. Death does not terminate referential identity. Introduce separate entities for bodies, consciousness or other aspects only where independent identity or history warrants distinction. Journey destinations may reference any entity, including a character in a consciousness transfer; do not infer physical displacement or displacement of another consciousness from such a journey.
+
+## Editorial and consumer boundaries
+
+Participants are optional broad associations with any entity, without implied presence, agency or awareness. Additional properties are allowed at v0 but are not formal references or semantic roles unless a supported contract defines them. Consumers choose their own projections and temporal presentation; no canonical history or sorting is required. Preserve known temporal precision and explicit ordering only where supported. Omission without a default asserts nothing. Selection and granularity are editorial choices; missing information is not inherently incorrect. Production metadata may be retained as optional provenance but consumers must not depend on it. See [modelling patterns](patterns.md).

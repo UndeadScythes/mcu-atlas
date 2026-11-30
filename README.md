@@ -23,3 +23,5 @@ Incremental catalogue development with a Python normalisation and validation eng
 See [ontology](docs/ontology.md), [authoring](docs/authoring.md), [versioning](docs/versioning.md) and [roadmap](docs/roadmap.md).
 
 Unofficial fan project, not affiliated with Marvel or Disney. No film footage, scripts or promotional artwork is included. Licensing remains undecided.
+
+See [contributing](CONTRIBUTING.md) for editorial progress and [modelling patterns](docs/patterns.md) for non-normative worked examples.

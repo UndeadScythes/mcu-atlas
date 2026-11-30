@@ -47,8 +47,14 @@ def normalise(root):
                     record[kind] = declaration["event"]
                     continue
                 generated = dict(declaration)
-                generated.update(id=f"{record['id']}.{kind}", type=kind,
-                                 participants=[record["id"]])
+                identifier = f"{record['id']}.{kind}"
+                if generated.get("type", kind) != kind or generated.get("id", identifier) != identifier:
+                    raise ValueError(f"{path}: conflicting lifecycle type or id for {kind}")
+                participants = generated.get("participants", [])
+                if not isinstance(participants, list) or any(not isinstance(p, str) for p in participants):
+                    raise ValueError(f"{path}: participants must be a list of identifiers")
+                generated.update(id=identifier, type=kind,
+                                 participants=list(dict.fromkeys([record["id"], *participants])))
                 record[kind] = generated["id"]
                 emit(generated, ctx, production, path, True)
     for data, inherited, production, path in discover(root):

@@ -69,5 +69,32 @@ def validate(records):
         if record["_kind"] == "entity":
             for field in LIFECYCLE:
                 if field in record:
-                    ref(record, field, record[field], "event")
+                    ref(record, field, record[field], "event", field)
+    # Containment is structural; causal and temporal links are not checked for cycles.
+    done = set()
+    active = set()
+    for identifier, record in by_id.items():
+        if record["_kind"] != "event" or identifier in done:
+            continue
+        stack = [(identifier, False)]
+        path = []
+        while stack:
+            node, leaving = stack.pop()
+            if leaving:
+                active.remove(node)
+                path.pop()
+                done.add(node)
+                continue
+            if node in active:
+                errors.append("Circular partOf: " + " -> ".join(path[path.index(node):] + [node]))
+                continue
+            if node in done:
+                continue
+            active.add(node)
+            path.append(node)
+            stack.append((node, True))
+            parents = by_id[node].get("partOf", [])
+            if isinstance(parents, list):
+                stack.extend((p, False) for p in reversed(parents)
+                             if isinstance(p, str) and p in by_id and by_id[p]["_kind"] == "event")
     return errors

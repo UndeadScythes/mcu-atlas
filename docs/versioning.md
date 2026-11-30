@@ -9,3 +9,7 @@ A valid newer version need not be a semantic superset of an older version. Rende
 Unsupported-event policies: fail, warn, annotate, include generic information, or exclude with disclosure. v0 may appear as flavour text or footnotes. Unsupported events must not silently disappear from completeness-sensitive state projections.
 
 Distinguish unrecorded, unknown, indeterminate, not applicable and known information. These status names are provisional. Report migration blockers and renderer readiness; distinguish schema validity from evidence completeness. The catalogue is the empirical test suite for the ontology.
+
+## Demand-driven development
+
+Start with a desired projection, identify its semantic requirements, reuse or define independent event-type contracts, and selectively enrich relevant records where evidence supports migration. Different versions may coexist indefinitely. No obligation exists to migrate unrelated events. Structural normalisation applies independently of type-specific semantic normalisation; v0 has no type-specific interpretation. Contributors may propose contracts and selective enrichment in support of a concrete consumer. The normalised catalogue remains consumer-independent.

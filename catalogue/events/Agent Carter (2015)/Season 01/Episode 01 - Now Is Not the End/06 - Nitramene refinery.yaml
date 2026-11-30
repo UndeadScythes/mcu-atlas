@@ -1,0 +1,45 @@
+events:
+  - id: vanko-nitramene-examination
+    type: investigation
+    description: Anton Vanko examines the recovered weapon.
+    time: '1946'
+    participants: [anton-vanko, peggy-recovered-nitramene-device]
+    evidence: observed
+  - id: vanko-nitramene-origin-deduction
+    type: deduction
+    description: Anton Vanko deduces the manufacturing origin of the weapon.
+    time: '1946'
+    participants: [anton-vanko, peggy-recovered-nitramene-device]
+    evidence: observed
+  - id: peggy-carter-vita-ray-detector-acquisition
+    type: acquisition
+    description: Peggy retrieves Erskine's Vita-Ray detector from the SSR archives.
+    time: '1946'
+    participants: [peggy-carter, erskine-vita-ray-detector, ssr]
+    evidence: observed
+  - id: colleen-killer-remote-communication
+    type: communication
+    description: Colleen's killer remotely contacts his superiors.
+    time: '1946'
+    participants: [colleen-obrien-killer, remote-typewriter]
+    evidence: observed
+  - id: peggy-carter-elimination-authorisation
+    type: authorisation
+    description: Colleen's killer receives authorisation to eliminate Peggy.
+    time: '1946'
+    participants: [colleen-obrien-killer, peggy-carter]
+    evidence: observed
+  - id: roxxon-refinery-investigation
+    type: investigation
+    description: Peggy and Jarvis investigate the Roxxon refinery.
+    time: '1946'
+    participants: [peggy-carter, edwin-jarvis]
+    evidence: observed
+    location: roxxon-nitramene-refinery
+  - id: roxxon-nitramene-manufacture-discovery
+    type: discovery
+    description: Peggy discovers the ongoing manufacture of nitramene weapons.
+    time: '1946'
+    participants: [peggy-carter, nitramene]
+    evidence: observed
+    location: roxxon-nitramene-refinery

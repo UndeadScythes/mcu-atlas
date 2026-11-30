@@ -16,7 +16,6 @@ properties:
       - {$ref: '#/$defs/identifier'}
       - type: object
         minProperties: 1
-        additionalProperties: false
         properties:
           start: {$ref: '#/$defs/identifier'}
           end: {$ref: '#/$defs/identifier'}

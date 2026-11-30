@@ -1,0 +1,199 @@
+{
+  "events": [
+    {
+      "id": "lawson-carol-test-flight",
+      "type": "journey",
+      "description": "Carol pilots Lawson's experimental aircraft with Lawson aboard.",
+      "participants": [
+        "carol-danvers",
+        "mar-vell",
+        "lawson-test-aircraft"
+      ],
+      "time": "1989",
+      "evidence": "observed"
+    },
+    {
+      "id": "yon-rogg-lawson-interception",
+      "type": "attack",
+      "description": "Yon-Rogg attacks the experimental aircraft during its flight.",
+      "participants": [
+        "yon-rogg",
+        "carol-danvers",
+        "mar-vell",
+        "lawson-test-aircraft"
+      ],
+      "time": "1989",
+      "evidence": "observed"
+    },
+    {
+      "id": "lawson-aircraft-crash",
+      "type": "collision",
+      "description": "The damaged aircraft crashes. Carol and Lawson initially survive.",
+      "participants": [
+        "lawson-test-aircraft",
+        "carol-danvers",
+        "mar-vell"
+      ],
+      "time": "1989",
+      "evidence": "observed",
+      "location": "lawson-crash-site",
+      "causedBy": [
+        "yon-rogg-lawson-interception"
+      ]
+    },
+    {
+      "id": "lawson-engine-destruction-attempt",
+      "type": "attempt",
+      "description": "Lawson attempts to destroy the engine to prevent its acquisition by the Kree.",
+      "participants": [
+        "mar-vell",
+        "lawson-light-speed-engine"
+      ],
+      "time": "1989",
+      "evidence": "observed",
+      "location": "lawson-crash-site"
+    },
+    {
+      "id": "yon-rogg-mar-vell-killing",
+      "type": "killing",
+      "description": "Yon-Rogg kills Mar-Vell before she can destroy the engine.",
+      "participants": [
+        "yon-rogg",
+        "mar-vell"
+      ],
+      "time": "1989",
+      "evidence": "observed",
+      "location": "lawson-crash-site"
+    },
+    {
+      "id": "carol-engine-destruction",
+      "type": "destruction",
+      "description": "Carol destroys the light-speed engine rather than surrendering it to Yon-Rogg.",
+      "participants": [
+        "carol-danvers",
+        "lawson-light-speed-engine"
+      ],
+      "time": "1989",
+      "evidence": "observed",
+      "location": "lawson-crash-site"
+    },
+    {
+      "id": "carol-engine-energy-absorption",
+      "type": "absorption",
+      "description": "Carol absorbs energy released by the engine's destruction.",
+      "participants": [
+        "carol-danvers",
+        "lawson-light-speed-engine"
+      ],
+      "time": "1989",
+      "evidence": "observed",
+      "location": "lawson-crash-site",
+      "causedBy": [
+        "carol-engine-destruction"
+      ]
+    },
+    {
+      "id": "carol-power-acquisition",
+      "type": "acquisition",
+      "description": "Carol acquires extraordinary abilities as a consequence of absorbing the energy.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "time": "1989",
+      "evidence": "observed",
+      "location": "lawson-crash-site",
+      "causedBy": [
+        "carol-engine-energy-absorption"
+      ]
+    },
+    {
+      "id": "yon-rogg-carol-capture",
+      "type": "capture",
+      "description": "Yon-Rogg takes the incapacitated Carol into Kree custody.",
+      "participants": [
+        "yon-rogg",
+        "carol-danvers"
+      ],
+      "time": "1989",
+      "evidence": "observed",
+      "location": "lawson-crash-site"
+    },
+    {
+      "id": "carol-kree-hala-transfer",
+      "type": "journey",
+      "description": "Carol is transported from Earth to Hala.",
+      "participants": [
+        "carol-danvers",
+        "kree-empire"
+      ],
+      "time": "1989",
+      "evidence": "inferred",
+      "from": {
+        "location": "earth"
+      },
+      "to": {
+        "location": "hala"
+      },
+      "follows": [
+        "yon-rogg-carol-capture"
+      ]
+    },
+    {
+      "id": "carol-kree-blood-transfusion",
+      "type": "transfusion",
+      "description": "Carol receives Kree blood from Yon-Rogg.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg"
+      ],
+      "time": null,
+      "evidence": "reported",
+      "follows": [
+        "yon-rogg-carol-capture"
+      ]
+    },
+    {
+      "id": "carol-kree-memory-suppression",
+      "type": "suppression",
+      "description": "Carol's memories of her former life are suppressed by the Kree.",
+      "participants": [
+        "carol-danvers",
+        "kree-empire"
+      ],
+      "time": null,
+      "evidence": "inferred",
+      "follows": [
+        "yon-rogg-carol-capture"
+      ]
+    },
+    {
+      "id": "carol-power-inhibitor-installation",
+      "type": "installation",
+      "description": "The Kree fit Carol with a device that suppresses her abilities.",
+      "participants": [
+        "carol-danvers",
+        "kree-empire",
+        "carol-kree-power-inhibitor"
+      ],
+      "time": null,
+      "evidence": "inferred",
+      "follows": [
+        "yon-rogg-carol-capture"
+      ]
+    },
+    {
+      "id": "carol-crash-memory-recovery",
+      "type": "recollection",
+      "description": "Carol recovers her memories of the 1989 crash and discovers the origin of her abilities.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "time": "1995",
+      "evidence": "observed",
+      "location": "rambeau-residence",
+      "enabledBy": [
+        "carol-lawson-recording-playback"
+      ]
+    }
+  ]
+}

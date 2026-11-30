@@ -1,0 +1,25 @@
+events:
+  - id: peggy-carter-nitramene-investigation
+    type: investigation
+    description: Peggy Carter investigates the illicit sale of the nitramene formula.
+    time: '1946'
+    location: new-york-city
+    participants: [peggy-carter, nitramene-formula]
+    evidence: observed
+    events:
+      - id: peggy-carter-blonde-disguise
+        type: disguise
+        description: Peggy Carter disguises herself as a blonde woman.
+        participants: [peggy-carter]
+      - id: peggy-carter-nightclub-infiltration
+        type: infiltration
+        description: Peggy Carter infiltrates the nightclub.
+        participants: [peggy-carter]
+      - id: peggy-carter-nitramene-device-discovery
+        type: discovery
+        description: Peggy Carter discovers the nitramene device.
+        participants: [peggy-carter, peggy-recovered-nitramene-device]
+      - id: peggy-carter-nitramene-device-acquisition
+        type: acquisition
+        description: Peggy Carter acquires the nitramene device.
+        participants: [peggy-carter, peggy-recovered-nitramene-device]

@@ -1,0 +1,75 @@
+events:
+  - id: colleen-killer-truck-attack
+    type: attack
+    description: Colleen's killer attacks the occupants of the dairy truck.
+    participants: [colleen-obrien-killer, peggy-carter, edwin-jarvis, leet-brannis, brannis-nitramene-truck]
+    time: '1946'
+    evidence: observed
+  - id: peggy-truck-combat
+    type: combat
+    description: Peggy fights Colleen's killer aboard the truck.
+    participants: [peggy-carter, colleen-obrien-killer, brannis-nitramene-truck]
+    time: '1946'
+    evidence: observed
+  - id: brannis-throat-injury
+    type: injury
+    description: Brannis sustains a serious throat injury.
+    participants: [leet-brannis]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Confirm precise circumstances against production footage.
+  - id: brannis-truck-device-activation
+    type: activation
+    description: A nitramene weapon from the cargo is activated.
+    participants: [brannis-truck-implosion-device, brannis-nitramene-cargo]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Confirm precise circumstances against production footage.
+  - id: peggy-jarvis-brannis-moving-truck-escape
+    type: escape
+    description: Peggy, Jarvis and Brannis escape the moving truck.
+    participants: [peggy-carter, edwin-jarvis, leet-brannis, brannis-nitramene-truck]
+    time: '1946'
+    evidence: observed
+  - id: brannis-truck-road-accident
+    type: accident
+    description: The dairy truck leaves the road.
+    participants: [brannis-nitramene-truck]
+    time: '1946'
+    evidence: observed
+  - id: brannis-truck-device-implosion
+    type: implosion
+    description: The activated nitramene weapon implodes.
+    participants: [brannis-truck-implosion-device]
+    time: '1946'
+    evidence: observed
+  - id: brannis-truck-destruction
+    type: destruction
+    description: The dairy truck is destroyed.
+    participants: [brannis-nitramene-truck]
+    time: '1946'
+    evidence: observed
+    causedBy: [brannis-truck-device-implosion]
+  - id: brannis-cargo-destruction
+    type: destruction
+    description: The remaining nitramene cargo is destroyed.
+    participants: [brannis-nitramene-cargo]
+    time: '1946'
+    evidence: inferred
+    causedBy: [brannis-truck-device-implosion]
+  - id: brannis-heart-symbol-communication
+    type: communication
+    description: Brannis draws a heart-shaped symbol in the dirt.
+    participants: [leet-brannis, brannis-heart-symbol]
+    time: '1946'
+    evidence: observed
+  - id: leet-brannis-death
+    type: death
+    description: Brannis dies from his injuries.
+    participants: [leet-brannis]
+    time: '1946'
+    evidence: observed

@@ -1,0 +1,11 @@
+# Catalogue browser
+
+A dependency-free static consumer of the validated normalised catalogue. No event-type interpretation is performed. Search covers all normalised fields; links match existing record IDs, and reverse references are syntactic associations, not inferred relationships. Dates are displayed without imposing chronology.
+
+Run from the repository root:
+
+    python -m pip install -e .
+    python -m engine normalise > browser/catalogue.json
+    python -m http.server 8000 --directory browser
+
+Open http://localhost:8000. The generated JSON is a build artifact, not an authored source. GitHub Pages deployment requires Settings > Pages > Source > GitHub Actions. The workflow rebuilds on main pushes.

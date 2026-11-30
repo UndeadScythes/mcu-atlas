@@ -25,6 +25,7 @@ def history(records, entity_id):
                 entry[inverse] = targets
         entries.append(entry)
     return {"entity": entity_id, "name": entity.get("name", entity.get("label", entity_id)),
+            "aliases": entity.get("aliases", []),
             "order": "catalogue traversal (not fictional chronology)",
             "scope": "explicit normalised participation only",
             "count": len(entries), "events": entries}

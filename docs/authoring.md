@@ -42,3 +42,7 @@ Paths are human-oriented authoring and provenance aids, not record identities or
 ## Common event contract
 
 All normalised events satisfy ontology/event.yaml. Only id, type and version are mandatory. Universe references one universe; location references any one entity. Time is a quoted value at known precision or a mapping with start and/or end; calendar identifies its reference system. Explicit unknown suppresses inherited temporal or spatial context. Event evidence classifies the basis for asserting occurrence, not every field. Relationships partOf, follows, causedBy and enabledBy are lists of event IDs; nested events add their parent to partOf. Follows means chronological ordering, not immediate succession. Inverses are derived rather than authored. Existing relationshipEvidence and notes are retained as annotations. Calendar conversion, temporal consistency and inverse projections are not yet implemented.
+
+## Entity naming
+
+Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields.

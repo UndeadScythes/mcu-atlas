@@ -3,7 +3,7 @@ from engine.history import history
 
 def test_direct_participation_and_inverse():
     records = [
-        {"id": "p", "_kind": "entity", "_path": "p.yaml", "name": "Person"},
+        {"id": "p", "_kind": "entity", "_path": "p.yaml", "name": "Person", "aliases": ["Other"]},
         {"id": "a", "_kind": "event", "_path": "scene.yaml", "type": "event",
          "version": 0, "participants": ["p"], "evidence": "observed"},
         {"id": "b", "_kind": "event", "_path": "scene.yaml", "type": "event",
@@ -11,6 +11,7 @@ def test_direct_participation_and_inverse():
     ]
     report = history(records, "p")
     assert report["count"] == 1
+    assert report["aliases"] == ["Other"]
     event = report["events"][0]
     assert event["contains"] == ["b"]
     assert event["precedes"] == ["b"]

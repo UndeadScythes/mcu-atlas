@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Common entity contract
+type: object
+required: [id, type]
+properties:
+  id: {$ref: '#/$defs/nonempty'}
+  type: {$ref: '#/$defs/nonempty'}
+  name: {$ref: '#/$defs/nonempty'}
+  label: {$ref: '#/$defs/nonempty'}
+  aliases:
+    type: array
+    items: {$ref: '#/$defs/nonempty'}
+    uniqueItems: true
+$defs:
+  nonempty: {type: string, minLength: 1, pattern: '\S'}

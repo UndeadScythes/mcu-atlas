@@ -52,3 +52,11 @@ def test_common_contract(tmp_path):
 def test_unsupported_version(tmp_path):
     write(tmp_path, "events.yaml", "events:\n- id: e\n  type: event\n  version: 1\n")
     assert any("unsupported semantic version" in e for e in validate(normalise(tmp_path)))
+
+def test_entity_aliases(tmp_path):
+    write(tmp_path, "a.yaml", "id: a\ntype: character\nname: Preferred\naliases: [Shared, Other]\nextra: true\n")
+    write(tmp_path, "b.yaml", "id: b\ntype: artefact\naliases: [Shared]\n")
+    records = normalise(tmp_path)
+    assert not validate(records)
+    index(records)["a"]["aliases"] = "not a list"
+    assert any("entity schema" in e for e in validate(records))

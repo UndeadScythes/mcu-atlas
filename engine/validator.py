@@ -23,6 +23,9 @@ def validate(records):
     schema = read(ONTOLOGY / "event.yaml")
     Draft202012Validator.check_schema(schema)
     common = Draft202012Validator(schema)
+    entity_schema = read(ONTOLOGY / "entity.yaml")
+    Draft202012Validator.check_schema(entity_schema)
+    entity_contract = Draft202012Validator(entity_schema)
     def ref(record, field, value, kind=None, entity_type=None):
         if value == "unknown" and field in ("universe", "location", "within"):
             return
@@ -41,6 +44,9 @@ def validate(records):
             version = record.get("version")
             if type(version) is int and version > 0:
                 errors.append(f"{identifier}: unsupported semantic version {version}")
+        else:
+            for error in entity_contract.iter_errors(record):
+                errors.append(f"{identifier}: entity schema: {error.json_path}: {error.message}")
         for field, kind, entity_type in (("universe", "entity", "universe"), ("location", "entity", None), ("within", "entity", "location")):
             if field in record:
                 ref(record, field, record[field], kind, entity_type)

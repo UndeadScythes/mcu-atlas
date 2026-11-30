@@ -1,4 +1,9 @@
-id: nick-fury
-type: character
-name: Nick Fury
-universe: sacred
+{
+  "id": "nick-fury",
+  "type": "character",
+  "name": "Nick Fury",
+  "universe": "sacred",
+  "aliases": [
+    "Nicholas Joseph Fury"
+  ]
+}

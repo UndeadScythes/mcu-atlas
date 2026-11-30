@@ -1,0 +1,201 @@
+{
+  "events": [
+    {
+      "id": "carol-fury-pegasus-arrival",
+      "type": "arrival",
+      "description": "Fury obtains security clearance for entry into the facility with Carol.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed",
+      "partOf": [
+        "carol-fury-pegasus-journey"
+      ]
+    },
+    {
+      "id": "pegasus-carol-fury-detention",
+      "type": "detention",
+      "description": "Facility personnel confine Carol and Fury.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "fury-pegasus-backup-request",
+      "type": "communication",
+      "description": "Fury uses his pager to request assistance.",
+      "participants": [
+        "nick-fury",
+        "fury-pager"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-detention-escape",
+      "type": "escape",
+      "description": "The pair escape their confinement.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-goose-encounter",
+      "type": "encounter",
+      "description": "Carol and Fury encounter Goose. Fury learns Goose's name from the collar.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury",
+        "goose"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-pegasus-records-access",
+      "type": "access",
+      "description": "Carol uses her powers to gain entry to the records room.",
+      "participants": [
+        "carol-danvers",
+        "lawson-pegasus-records"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-lawson-design-discovery",
+      "type": "discovery",
+      "description": "Carol discovers Lawson's engine designs and recognises Kree writing.",
+      "participants": [
+        "carol-danvers",
+        "mar-vell",
+        "lawson-pegasus-records",
+        "light-speed-engine-design"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "fury-lawson-crash-discovery",
+      "type": "discovery",
+      "description": "Fury discovers records detailing Lawson's fatal 1989 crash and Maria Rambeau's testimony.",
+      "participants": [
+        "nick-fury",
+        "mar-vell",
+        "maria-rambeau",
+        "pegasus-crash-report",
+        "pegasus-crash-reported-circumstances"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-lawson-identity-discovery",
+      "type": "discovery",
+      "description": "Carol identifies Lawson as Kree and begins connecting the records to her own past.",
+      "participants": [
+        "carol-danvers",
+        "mar-vell",
+        "kree"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "talos-pegasus-arrival",
+      "type": "arrival",
+      "description": "Talos arrives at the facility impersonating Keller.",
+      "participants": [
+        "talos"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "talos-fury-confrontation",
+      "type": "combat",
+      "description": "Fury confronts Talos after discovering his deception.",
+      "participants": [
+        "talos",
+        "nick-fury"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-pegasus-rescue",
+      "type": "rescue",
+      "description": "Carol intervenes to help Fury escape.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "coulson-fury-carol-protection",
+      "type": "concealment",
+      "description": "Coulson deliberately refrains from revealing Carol and Fury's whereabouts.",
+      "participants": [
+        "phil-coulson",
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-pegasus-escape",
+      "type": "escape",
+      "description": "Carol and Fury escape aboard the Quadjet.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury",
+        "pegasus-quadjet"
+      ],
+      "location": "pegasus-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-louisiana-journey",
+      "type": "journey",
+      "description": "Carol pilots the Quadjet towards Louisiana with Fury and Goose aboard.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury",
+        "goose",
+        "pegasus-quadjet"
+      ],
+      "evidence": "observed",
+      "from": {
+        "location": "pegasus-facility"
+      },
+      "to": {
+        "location": "louisiana"
+      }
+    },
+    {
+      "id": "fury-goose-stowaway-discovery",
+      "type": "discovery",
+      "description": "Fury discovers Goose aboard the aircraft.",
+      "participants": [
+        "nick-fury",
+        "goose"
+      ],
+      "location": "pegasus-quadjet",
+      "evidence": "observed",
+      "partOf": [
+        "carol-fury-louisiana-journey"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "yon-rogg-ronan-communication",
+      "type": "communication",
+      "description": "Yon-Rogg discusses the Skrull situation with Ronan and indicates Starforce will handle it before the Accusers intervene.",
+      "participants": [
+        "yon-rogg",
+        "ronan",
+        "accusers"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-rambeau-arrival",
+      "type": "arrival",
+      "description": "Carol and Fury arrive at the Rambeau residence.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury",
+        "goose",
+        "pegasus-quadjet"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed",
+      "partOf": [
+        "carol-fury-louisiana-journey"
+      ]
+    },
+    {
+      "id": "monica-carol-reunion",
+      "type": "reunion",
+      "description": "Monica recognises Carol, whom she believed had died.",
+      "participants": [
+        "monica-rambeau",
+        "carol-danvers"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "maria-carol-reunion",
+      "type": "reunion",
+      "description": "Maria encounters her former friend for the first time since Carol's disappearance.",
+      "participants": [
+        "maria-rambeau",
+        "carol-danvers"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-rambeau-memory-loss-disclosure",
+      "type": "disclosure",
+      "description": "Carol explains that she cannot remember her former life.",
+      "participants": [
+        "carol-danvers",
+        "maria-rambeau",
+        "monica-rambeau"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "monica-carol-belongings-presentation",
+      "type": "presentation",
+      "description": "Monica presents belongings and photographs retained following Carol's disappearance.",
+      "participants": [
+        "monica-rambeau",
+        "carol-danvers",
+        "carol-rambeau-photographs",
+        "carol-personal-belongings"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-rambeau-history-discovery",
+      "type": "discovery",
+      "description": "Carol learns about her friendship with Maria, her career as a pilot and her relationship with Monica.",
+      "participants": [
+        "carol-danvers",
+        "maria-rambeau",
+        "monica-rambeau"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "talos-rambeau-arrival",
+      "type": "arrival",
+      "description": "Talos approaches Carol and the others seeking cooperation rather than confrontation.",
+      "participants": [
+        "talos"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "talos-carol-intentions-disclosure",
+      "type": "disclosure",
+      "description": "Talos explains that his objective is to locate Lawson's laboratory and that the Skrulls' intentions differ from those presented by the Kree.",
+      "participants": [
+        "talos",
+        "carol-danvers",
+        "nick-fury",
+        "maria-rambeau"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "talos-lawson-recording-presentation",
+      "type": "presentation",
+      "description": "Talos presents an audio recording of Lawson's final flight as evidence of Carol's forgotten history.",
+      "participants": [
+        "talos",
+        "carol-danvers",
+        "maria-rambeau",
+        "lawson-crash-audio-recording"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-lawson-recording-playback",
+      "type": "playback",
+      "description": "Carol listens to the recording, triggering recovery of her memories surrounding the crash.",
+      "participants": [
+        "talos",
+        "carol-danvers",
+        "nick-fury",
+        "maria-rambeau",
+        "lawson-crash-audio-recording",
+        "lawson-crash-recorded-conversation"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    }
+  ]
+}

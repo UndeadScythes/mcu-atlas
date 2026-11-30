@@ -13,3 +13,11 @@ Water generally is distinct from its chemical formula H₂O, a method such as hy
 - A printed document and its information may have distinct identities.
 - Two appearances of a watch need not be linked until identity is established; preserve editorial questions without asserting a link.
 - A battle and its constituent encounters may be catalogued at any useful granularity.
+
+## Information identity and competing accounts
+
+- Information identity does not imply accuracy.
+- Information duplication does not imply independent corroboration.
+- An account of an occurrence is not the occurrence itself.
+
+Distinguish an occurrence, information describing it, its carriers (physical or digital artefacts, or memories), and editorial assessments of accuracy. Multiple carriers may convey the same information; conflicting accounts may have distinct information identities. Do not infer truth from agreement or the number of carriers. Where useful, record editorial assessments in descriptions or `metadata.editorialNotes`, without assigning machine-interpreted truth semantics until a concrete use case requires them. Do not invent information identities or equivalences where the evidence is insufficient.

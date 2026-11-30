@@ -19,3 +19,7 @@ Distinguish source observations, assertions, beliefs and inferred facts. Cite pr
 
 ## Standards
 Investigate mappings to CIDOC CRM, OWL-Time, CRMinf and PROV-O. RDF/OWL, SPARQL and SHACL are candidates, not mandatory dependencies. No formal conformance is claimed.
+
+## Universal identity
+
+The reserved entity universe context `universal` denotes identity shared across universes, independent of physical presence in any particular universe. It overrides inherited universe context and is not a universe entity or an extra-multiversal location. Identical substances and manufacturing methods may have universal identity; individual physical artefacts retain distinct identities. Universal entities are not duplicated on branching. Events must not use universal as their universe context.

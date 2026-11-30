@@ -64,3 +64,15 @@ def test_entity_aliases(tmp_path):
 def test_theorised_evidence(tmp_path):
     write(tmp_path, "events.yaml", "events:\n  - id: theory\n    type: occurrence\n    version: 0\n    evidence: theorised\n")
     assert not validate(normalise(tmp_path))
+
+def test_universal_identity(tmp_path):
+    write(tmp_path, "defaults.yaml", "universe: u\nversion: 0\n")
+    write(tmp_path, "u.yaml", "id: u\ntype: universe\n")
+    write(tmp_path, "s.yaml", "id: s\ntype: substance\nuniverse: universal\n")
+    write(tmp_path, "events.yaml", "events:\n- id: e\n  type: occurrence\n  participants: [s]\n")
+    records = normalise(tmp_path)
+    assert not validate(records)
+    assert index(records)["s"]["universe"] == "universal"
+    assert index(records)["e"]["universe"] == "u"
+    index(records)["e"]["universe"] = "universal"
+    assert any("reserved for entities" in e for e in validate(records))

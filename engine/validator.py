@@ -27,6 +27,11 @@ def validate(records):
     Draft202012Validator.check_schema(entity_schema)
     entity_contract = Draft202012Validator(entity_schema)
     def ref(record, field, value, kind=None, entity_type=None):
+        if field == "universe" and value == "universal" and record["_kind"] == "entity":
+            return
+        if field == "universe" and value == "universal":
+            errors.append(f"{record['id']}: universal universe context is reserved for entities")
+            return
         if value == "unknown" and field in ("universe", "location", "within"):
             return
         target = by_id.get(value) if isinstance(value, str) else None
@@ -36,6 +41,8 @@ def validate(records):
             errors.append(f"{record['id']}: wrong target type for {field}: {value}")
     for record in records:
         identifier = record["id"]
+        if identifier == "universal":
+            errors.append("universal is a reserved context value, not a record ID")
         if not isinstance(record.get("type"), str) or not record["type"]:
             errors.append(f"{identifier}: missing type")
         if record["_kind"] == "event":

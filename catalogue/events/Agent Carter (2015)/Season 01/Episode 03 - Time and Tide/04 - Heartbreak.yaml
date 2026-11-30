@@ -1,0 +1,129 @@
+events:
+  - id: "peggy-jarvis-heartbreak-boarding"
+    type: "journey"
+    description: "Peggy and Jarvis approach and board the Heartbreak."
+    participants: ["peggy-carter","edwin-jarvis","heartbreak"]
+    time: "1946"
+    evidence: "observed"
+  - id: "heartbreak-observer-surveillance"
+    type: "observation"
+    description: "An unidentified individual observes Peggy and Jarvis."
+    participants: ["heartbreak-observer","peggy-carter","edwin-jarvis"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-jarvis-inventions-cache-discovery"
+    type: "discovery"
+    description: "Peggy and Jarvis discover the stolen inventions aboard the Heartbreak."
+    participants: ["peggy-carter","edwin-jarvis","heartbreak-inventions-cache"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-jarvis-constrictor-discovery"
+    type: "discovery"
+    description: "Peggy and Jarvis discover the Constrictor."
+    participants: ["peggy-carter","edwin-jarvis","constrictor"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["peggy-jarvis-inventions-cache-discovery"]
+  - id: "jarvis-peggy-reporting-discouragement"
+    type: "communication"
+    description: "Jarvis uses hypothetical questioning to discourage Peggy from personally reporting the discovery."
+    participants: ["edwin-jarvis","peggy-carter"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-jarvis-anonymous-report-instruction"
+    type: "instruction"
+    description: "Peggy instructs Jarvis to report the discovery anonymously to Sousa using a disguised voice."
+    participants: ["peggy-carter","edwin-jarvis","daniel-sousa"]
+    time: "1946"
+    evidence: "observed"
+  - id: "jarvis-sousa-anonymous-tip"
+    type: "communication"
+    description: "Jarvis disguises his accent and informs Sousa of the location of the stolen inventions."
+    participants: ["edwin-jarvis","daniel-sousa","heartbreak"]
+    time: "1946"
+    evidence: "observed"
+  - id: "zandow-peggy-confrontation"
+    type: "confrontation"
+    description: "Zandow confronts Peggy and reports that Brannis warned him someone would come."
+    participants: ["jerome-zandow","peggy-carter","leet-brannis"]
+    time: "1946"
+    evidence: "observed"
+  - id: "heartbreak-combat"
+    type: "combat"
+    description: "Peggy and Jarvis fight Zandow."
+    participants: ["peggy-carter","edwin-jarvis","jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+  - id: "zandow-peggy-attack"
+    type: "attack"
+    description: "Zandow attacks Peggy."
+    participants: ["jerome-zandow","peggy-carter"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["heartbreak-combat"]
+  - id: "jarvis-zandow-intervention"
+    type: "intervention"
+    description: "Jarvis intervenes against Zandow."
+    participants: ["edwin-jarvis","jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["heartbreak-combat"]
+  - id: "zandow-jarvis-overpowering"
+    type: "combat"
+    description: "Zandow overpowers Jarvis."
+    participants: ["jerome-zandow","edwin-jarvis"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["heartbreak-combat"]
+  - id: "peggy-zandow-constrictor-use"
+    type: "use"
+    description: "Peggy uses the Constrictor against Zandow."
+    participants: ["peggy-carter","jerome-zandow","constrictor"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["heartbreak-combat"]
+  - id: "peggy-zandow-pipe-strike"
+    type: "attack"
+    description: "Peggy strikes Zandow with a metal pipe."
+    participants: ["peggy-carter","jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["heartbreak-combat"]
+  - id: "zandow-incapacitation"
+    type: "incapacitation"
+    description: "Zandow is incapacitated."
+    participants: ["jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+    partOf: ["heartbreak-combat"]
+  - id: "peggy-jarvis-heartbreak-departure"
+    type: "departure"
+    description: "Peggy and Jarvis leave the Heartbreak as the SSR approaches."
+    participants: ["peggy-carter","edwin-jarvis","heartbreak"]
+    time: "1946"
+    evidence: "observed"
+  - id: "sousa-krzeminski-heartbreak-arrival"
+    type: "arrival"
+    description: "Sousa and Krzeminski arrive at the Heartbreak."
+    participants: ["daniel-sousa","ray-krzeminski","heartbreak"]
+    time: "1946"
+    evidence: "observed"
+    enabledBy: ["jarvis-sousa-anonymous-tip"]
+  - id: "ssr-heartbreak-cache-discovery"
+    type: "discovery"
+    description: "The SSR discovers the inventions cache."
+    participants: ["ssr","heartbreak-inventions-cache"]
+    time: "1946"
+    evidence: "observed"
+  - id: "ssr-zandow-apprehension"
+    type: "apprehension"
+    description: "The SSR apprehends Zandow."
+    participants: ["ssr","jerome-zandow"]
+    time: "1946"
+    evidence: "observed"
+  - id: "ssr-heartbreak-cache-recovery"
+    type: "recovery"
+    description: "The SSR recovers the inventions cache."
+    participants: ["ssr","heartbreak-inventions-cache"]
+    time: "1946"
+    evidence: "observed"

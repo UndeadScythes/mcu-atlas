@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "id": "carol-hala-nightmare",
+      "type": "dream",
+      "description": "Carol experiences a nightmare containing fragmented imagery of a woman and an exploding aircraft.",
+      "participants": [
+        "carol-danvers",
+        "mar-vell"
+      ],
+      "location": "hala",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-hala-awakening",
+      "type": "awakening",
+      "description": "Carol wakes following her nightmare and is unable to return to sleep.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "location": "hala",
+      "evidence": "observed",
+      "follows": [
+        "carol-hala-nightmare"
+      ]
+    },
+    {
+      "id": "carol-requests-training",
+      "type": "conversation",
+      "description": "Carol approaches Yon-Rogg and requests a sparring session. Their conversation establishes that her nightmares are recurrent.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg"
+      ],
+      "location": "hala",
+      "evidence": "observed",
+      "follows": [
+        "carol-hala-awakening"
+      ]
+    },
+    {
+      "id": "carol-yon-rogg-training",
+      "type": "training",
+      "description": "Yon-Rogg trains Carol in physical combat and emotional restraint.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg"
+      ],
+      "location": "hala",
+      "evidence": "observed",
+      "follows": [
+        "carol-requests-training"
+      ]
+    },
+    {
+      "id": "carol-training-memory-discussion",
+      "type": "conversation",
+      "description": "Carol acknowledges that she cannot remember her past.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg"
+      ],
+      "location": "hala",
+      "evidence": "observed",
+      "partOf": [
+        "carol-yon-rogg-training"
+      ]
+    },
+    {
+      "id": "carol-training-energy-manifestation",
+      "type": "power-use",
+      "description": "Energy manifests around Carol's fist before she suppresses it.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "location": "hala",
+      "evidence": "observed",
+      "partOf": [
+        "carol-yon-rogg-training"
+      ]
+    },
+    {
+      "id": "carol-training-energy-blast",
+      "type": "power-use",
+      "description": "Carol directs an energy blast against Yon-Rogg.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg"
+      ],
+      "location": "hala",
+      "evidence": "observed",
+      "partOf": [
+        "carol-yon-rogg-training"
+      ]
+    }
+  ]
+}

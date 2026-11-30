@@ -76,3 +76,14 @@ def test_universal_identity(tmp_path):
     assert index(records)["e"]["universe"] == "u"
     index(records)["e"]["universe"] = "universal"
     assert any("reserved for entities" in e for e in validate(records))
+
+def test_arbitrary_metadata_preservation(tmp_path):
+    metadata = {"editorialNotes": ["Unresolved identity"], "nested": {"items": [1, True, None, {"x": "y"}]}, "participants": ["not-a-reference"]}
+    import yaml
+    write(tmp_path, "a.yaml", yaml.safe_dump({"id": "a", "type": "artefact", "metadata": metadata, "creation": {"metadata": metadata}}))
+    write(tmp_path, "events.yaml", yaml.safe_dump({"events": [{"id": "e", "type": "occurrence", "version": 0, "metadata": metadata}]}))
+    records = normalise(tmp_path)
+    by_id = index(records)
+    for identifier in ("a", "a.creation", "e"):
+        assert by_id[identifier]["metadata"] == metadata
+    assert not validate(records)

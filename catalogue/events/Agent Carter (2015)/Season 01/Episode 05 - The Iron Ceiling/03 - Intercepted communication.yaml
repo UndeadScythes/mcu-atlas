@@ -1,0 +1,73 @@
+{
+  "events": [
+    {
+      "id": "ac105-typewriter-message",
+      "type": "communication",
+      "description": "The remote typewriter receives an encoded message.",
+      "participants": [
+        "remote-typewriter",
+        "ssr"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "follows": [
+        "ac104-typewriter-activation"
+      ]
+    },
+    {
+      "id": "ac105-ssr-code-investigation",
+      "type": "investigation",
+      "description": "The SSR attempts to decipher the communication.",
+      "participants": [
+        "ssr",
+        "remote-typewriter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-peggy-code-decipherment",
+      "type": "decipherment",
+      "description": "Peggy recognises the underlying Russian language and deciphers the message.",
+      "participants": [
+        "peggy-carter",
+        "ssr",
+        "remote-typewriter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-stark-sale-discovery",
+      "type": "discovery",
+      "description": "Peggy discovers that the message describes a proposed exchange of a prototype Havoc reactor, with Leviathan acquiring it and payment due to Howard Stark. The message does not establish that Stark agreed to the exchange.",
+      "participants": [
+        "peggy-carter",
+        "remote-typewriter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "follows": [
+        "ac105-peggy-code-decipherment"
+      ]
+    },
+    {
+      "id": "ac105-ssr-mission-proposal",
+      "type": "proposal",
+      "description": "Peggy argues that she should accompany the proposed SSR mission to investigate the intelligence.",
+      "participants": [
+        "peggy-carter",
+        "roger-dooley",
+        "jack-thompson",
+        "ssr"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    }
+  ]
+}

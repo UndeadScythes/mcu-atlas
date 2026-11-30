@@ -1,0 +1,115 @@
+{
+  "events": [
+    {
+      "id": "ac105-prisoner-discovery",
+      "type": "discovery",
+      "description": "The team discovers Fennhoff and Nikola in captivity.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "pinky-pinkerton",
+        "johann-fennhoff",
+        "nikola-asimov"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-leviathan-testimony",
+      "type": "testimony",
+      "description": "The prisoners describe their captivity and Leviathan's activities.",
+      "participants": [
+        "johann-fennhoff",
+        "nikola-asimov",
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "pinky-pinkerton"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-reactor-plans-discovery",
+      "type": "discovery",
+      "description": "The team discovers schematics for a photonic amplifier.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "pinky-pinkerton",
+        "photonic-amplifier-plans"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-prisoner-release",
+      "type": "release",
+      "description": "The team releases the prisoners as enemy forces approach.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "pinky-pinkerton",
+        "johann-fennhoff",
+        "nikola-asimov"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-nikola-breakdown",
+      "type": "distress",
+      "description": "Nikola becomes increasingly distressed.",
+      "participants": [
+        "nikola-asimov"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-nikola-hostage-taking",
+      "type": "hostage-taking",
+      "description": "Nikola takes Happy Sam Sawyer hostage.",
+      "participants": [
+        "nikola-asimov",
+        "sam-sawyer"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-nikola-killing",
+      "type": "killing",
+      "description": "Fennhoff kills Nikola, ending the hostage situation.",
+      "participants": [
+        "johann-fennhoff",
+        "nikola-asimov",
+        "sam-sawyer"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    }
+  ]
+}

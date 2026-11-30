@@ -20,7 +20,21 @@ def test_direct_participation_and_inverse():
     assert "contains" not in records[1]
     rendered = markdown(report, records)
     assert "# Person — history" in rendered
-    assert "Time: unknown" in rendered
+    assert "## Unknown date - a" in rendered
     assert "Participants: Person" in rendered
     with pytest.raises(ValueError, match="Unknown entity"):
         history(records, "missing")
+
+def test_markdown_nesting():
+    records = [
+        {"id": "p", "_kind": "entity", "_path": "p.yaml", "name": "Person"},
+        {"id": "a", "_kind": "event", "_path": "one.yaml", "type": "event",
+         "version": 0, "participants": ["p"], "time": "1943", "description": "Parent"},
+        {"id": "b", "_kind": "event", "_path": "two.yaml", "type": "event",
+         "version": 0, "participants": ["p"], "partOf": ["a"], "description": "Child"},
+    ]
+    rendered = markdown(history(records, "p"), records)
+    assert "## 1943 - Parent" in rendered
+    assert "### Unknown date - Child" in rendered
+    assert "Evidence:" not in rendered
+    assert "Source:" not in rendered

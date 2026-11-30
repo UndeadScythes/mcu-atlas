@@ -1,0 +1,230 @@
+{
+  "events": [
+    {
+      "id": "mar-vell-laboratory-battle",
+      "type": "battle",
+      "description": "Carol and her allies fight Starforce aboard the laboratory.",
+      "participants": [
+        "carol-danvers",
+        "talos",
+        "starforce"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "carol-tesseract-recovery",
+      "type": "acquisition",
+      "description": "Carol retrieves the Tesseract from its containment apparatus.",
+      "participants": [
+        "carol-danvers",
+        "tesseract"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "goose-tesseract-ingestion",
+      "type": "ingestion",
+      "description": "Goose swallows the Tesseract.",
+      "participants": [
+        "goose",
+        "tesseract"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "goose-kree-combat",
+      "type": "combat",
+      "description": "Goose uses its Flerken abilities against Kree personnel.",
+      "participants": [
+        "goose",
+        "starforce"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "fury-goose-capability-discovery",
+      "type": "discovery",
+      "description": "Fury witnesses Goose's extraordinary physical capabilities.",
+      "participants": [
+        "nick-fury",
+        "goose"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "talos-refugee-evacuation",
+      "type": "evacuation",
+      "description": "Talos assists the refugees in escaping the laboratory.",
+      "participants": [
+        "talos",
+        "mar-vell-skrull-refugees"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "norex-refugee-protection",
+      "type": "protection",
+      "description": "Norex assists the refugees during the conflict.",
+      "participants": [
+        "norex",
+        "mar-vell-skrull-refugees"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "yon-rogg-norex-killing",
+      "type": "killing",
+      "description": "Yon-Rogg kills Norex.",
+      "participants": [
+        "yon-rogg",
+        "norex"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "carol-starforce-defeat",
+      "type": "defeat",
+      "description": "Carol overcomes the Starforce personnel opposing her aboard the laboratory.",
+      "participants": [
+        "carol-danvers",
+        "starforce"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "skrull-refugee-laboratory-departure",
+      "type": "departure",
+      "description": "The refugees depart the laboratory aboard an escape vessel.",
+      "participants": [
+        "mar-vell-skrull-refugees",
+        "skrull-refugee-escape-vessel"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "quadjet-laboratory-departure",
+      "type": "departure",
+      "description": "Maria pilots the Quadjet away from the laboratory with Fury and Goose aboard.",
+      "participants": [
+        "maria-rambeau",
+        "pegasus-quadjet",
+        "nick-fury",
+        "goose"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "mar-vell-laboratory-battle"
+      ]
+    },
+    {
+      "id": "minn-erva-quadjet-pursuit",
+      "type": "pursuit",
+      "description": "Minn-Erva pursues the Quadjet in a Kree fighter.",
+      "participants": [
+        "minn-erva",
+        "minn-erva-kree-fighter",
+        "pegasus-quadjet",
+        "maria-rambeau"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "maria-minn-erva-combat",
+      "type": "combat",
+      "description": "Maria engages Minn-Erva in aerial combat.",
+      "participants": [
+        "maria-rambeau",
+        "minn-erva",
+        "pegasus-quadjet",
+        "minn-erva-kree-fighter"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "maria-minn-erva-fighter-destruction",
+      "type": "destruction",
+      "description": "Maria destroys Minn-Erva's fighter.",
+      "participants": [
+        "maria-rambeau",
+        "minn-erva",
+        "minn-erva-kree-fighter"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "minn-erva-death",
+      "type": "death",
+      "description": "Minn-Erva dies as a consequence of the fighter's destruction.",
+      "participants": [
+        "minn-erva"
+      ],
+      "evidence": "inferred",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ],
+      "causedBy": [
+        "maria-minn-erva-fighter-destruction"
+      ]
+    }
+  ]
+}

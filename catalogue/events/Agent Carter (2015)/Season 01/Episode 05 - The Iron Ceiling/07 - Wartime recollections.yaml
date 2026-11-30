@@ -1,0 +1,87 @@
+{
+  "events": [
+    {
+      "id": "ac105-bourbon-sharing",
+      "type": "transfer",
+      "description": "Peggy shares bourbon with Dugan.",
+      "participants": [
+        "peggy-carter",
+        "dum-dum-dugan"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-trap-suspicion",
+      "type": "conversation",
+      "description": "Peggy and Dugan discuss their suspicion that the intercepted communication is a trap.",
+      "participants": [
+        "peggy-carter",
+        "dum-dum-dugan"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-overnight-camp",
+      "type": "encampment",
+      "description": "The combined team camps overnight.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-night-watch",
+      "type": "assignment",
+      "description": "Li and Ramirez undertake guard duty.",
+      "participants": [
+        "mike-li",
+        "rick-ramirez"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-overnight-camp"
+      ]
+    },
+    {
+      "id": "ac105-wartime-reminiscence",
+      "type": "conversation",
+      "description": "Peggy and the Commandos exchange wartime recollections.",
+      "participants": [
+        "peggy-carter",
+        "dum-dum-dugan",
+        "howling-commandos"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-overnight-camp"
+      ]
+    },
+    {
+      "id": "ac105-thompson-war-account",
+      "type": "testimony",
+      "description": "Thompson recounts his wartime experiences on Tsuken Island and the circumstances surrounding his Navy Cross.",
+      "participants": [
+        "jack-thompson",
+        "peggy-carter",
+        "howling-commandos"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-overnight-camp"
+      ]
+    }
+  ]
+}

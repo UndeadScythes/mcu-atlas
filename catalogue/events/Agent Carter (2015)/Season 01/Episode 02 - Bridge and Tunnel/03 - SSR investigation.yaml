@@ -18,6 +18,16 @@ events:
     participants: [roger-dooley, ray-krzeminski, roxxon-refinery-remains]
     time: '1946'
     evidence: observed
+  - id: ssr-stark-car-connection-discovery
+    type: recovery
+    description: The SSR recovers a licence plate from the compressed remains of the Roxxon refinery.
+    participants: [ssr, stark-car-licence-plate, roxxon-refinery-remains]
+    time: '1946'
+    evidence: observed
+    follows: [ssr-refinery-remains-recovery]
+    metadata:
+      editorialNotes:
+        - Verify episode attribution and scene details against primary footage.
   - id: peggy-mcfee-address-discovery
     type: discovery
     description: Peggy obtains McFee's address in Cedar Grove, New Jersey.

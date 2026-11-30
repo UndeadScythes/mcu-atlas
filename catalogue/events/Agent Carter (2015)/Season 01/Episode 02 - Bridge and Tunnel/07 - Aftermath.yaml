@@ -17,15 +17,6 @@ events:
     metadata:
       editorialNotes:
         - Verify episode attribution and scene details against primary footage.
-  - id: ssr-stark-car-connection-discovery
-    type: discovery
-    description: The SSR recovers a licence plate associated with the damaged car.
-    participants: [ssr, stark-refinery-escape-car]
-    time: '1946'
-    evidence: observed
-    metadata:
-      editorialNotes:
-        - Verify episode attribution and scene details against primary footage.
   - id: peggy-griffith-accommodation-agreement
     type: agreement
     description: Peggy agrees to move into Angie's apartment building.

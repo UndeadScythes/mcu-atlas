@@ -1,0 +1,126 @@
+{
+  "events": [
+    {
+      "id": "goose-fury-eye-injury",
+      "type": "injury",
+      "description": "Goose scratches Fury's left eye.",
+      "participants": [
+        "goose",
+        "nick-fury"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "fury-left-eye-vision-loss",
+      "type": "impairment",
+      "description": "Fury loses functional vision in his injured eye.",
+      "participants": [
+        "nick-fury"
+      ],
+      "evidence": "inferred",
+      "time": "unknown",
+      "causedBy": [
+        "goose-fury-eye-injury"
+      ]
+    },
+    {
+      "id": "carol-skrull-home-promise",
+      "type": "promise",
+      "description": "Carol promises to help the Skrulls find a new home.",
+      "participants": [
+        "carol-danvers",
+        "talos",
+        "mar-vell-skrull-refugees"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-pager-modification",
+      "type": "modification",
+      "description": "Carol upgrades Fury's pager to enable communication across interstellar distances.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury",
+        "fury-pager"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-emergency-contact-agreement",
+      "type": "agreement",
+      "description": "Carol instructs Fury to contact her using the pager only in emergencies.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury",
+        "fury-pager"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-rambeau-farewell",
+      "type": "farewell",
+      "description": "Carol says goodbye to Maria and Monica.",
+      "participants": [
+        "carol-danvers",
+        "maria-rambeau",
+        "monica-rambeau"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-skrull-earth-departure",
+      "type": "departure",
+      "description": "Carol leaves Earth alongside the Skrulls to help them find a new home.",
+      "participants": [
+        "carol-danvers",
+        "talos",
+        "mar-vell-skrull-refugees"
+      ],
+      "evidence": "observed",
+      "location": "earth"
+    },
+    {
+      "id": "fury-eye-injury-account",
+      "type": "conversation",
+      "description": "Fury allows Coulson to believe that his eye injury resulted from a confrontation with the Kree.",
+      "participants": [
+        "nick-fury",
+        "phil-coulson"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "fury-protector-initiative-proposal",
+      "type": "creation",
+      "description": "Fury develops a proposal to identify and recruit individuals capable of defending Earth against extraordinary threats.",
+      "participants": [
+        "nick-fury",
+        "protector-initiative-proposal",
+        "avengers-initiative"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "fury-carol-callsign-discovery",
+      "type": "discovery",
+      "description": "Fury notices Carol's callsign, Avenger, in a photograph from her Air Force career.",
+      "participants": [
+        "nick-fury",
+        "carol-danvers",
+        "carol-air-force-photograph"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "fury-avengers-initiative-renaming",
+      "type": "renaming",
+      "description": "Fury changes the proposed initiative's name from Protector to Avenger, inspired by Carol's callsign.",
+      "participants": [
+        "nick-fury",
+        "avengers-initiative",
+        "protector-initiative-proposal"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

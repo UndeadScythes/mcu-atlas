@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "id": "ac104-mink-flower-deception",
+      "type": "deception",
+      "description": "Mink poses as a flower delivery visitor and discovers Peggy's room number.",
+      "participants": [
+        "otto-mink",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    },
+    {
+      "id": "ac104-peggy-jarvis-confrontation",
+      "type": "confrontation",
+      "description": "Peggy confronts Jarvis over his complicity in Stark's deception.",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-jarvis-stark-confrontation",
+      "type": "confrontation",
+      "description": "Jarvis expresses dissatisfaction with Stark's behaviour.",
+      "participants": [
+        "edwin-jarvis",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-sousa-photo-investigation",
+      "type": "investigation",
+      "description": "Sousa modifies the nightclub photograph to explore whether the blonde woman wore a wig.",
+      "participants": [
+        "daniel-sousa",
+        "raymond-nightclub-photographs"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-dooley-return-report",
+      "type": "communication",
+      "description": "Dooley returns from Germany and shares Mueller's revelations with Thompson.",
+      "participants": [
+        "roger-dooley",
+        "jack-thompson",
+        "ernst-mueller"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-thompson-finow-report",
+      "type": "communication",
+      "description": "Thompson reports evidence connecting Stark to Finow shortly after the alleged battle.",
+      "participants": [
+        "jack-thompson",
+        "roger-dooley",
+        "howard-stark",
+        "finow"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    }
+  ]
+}

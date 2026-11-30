@@ -1,0 +1,163 @@
+{
+  "events": [
+    {
+      "id": "accuser-earth-fleet-arrival",
+      "type": "arrival",
+      "description": "Ronan and the Accuser fleet arrive in the vicinity of Earth.",
+      "participants": [
+        "ronan",
+        "accuser-earth-fleet"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "accuser-earth-bombardment",
+      "type": "attack",
+      "description": "The Accusers launch missiles towards Earth.",
+      "participants": [
+        "accusers",
+        "accuser-earth-fleet",
+        "accuser-earth-missiles",
+        "earth"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-atmospheric-fall",
+      "type": "fall",
+      "description": "Carol falls towards Earth's surface.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-flight-discovery",
+      "type": "discovery",
+      "description": "Carol discovers her ability to fly independently.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-accuser-missile-interception",
+      "type": "interception",
+      "description": "Carol intercepts the incoming missiles.",
+      "participants": [
+        "carol-danvers",
+        "accuser-earth-missiles"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-accuser-missile-destruction",
+      "type": "destruction",
+      "description": "Carol destroys the incoming missiles, preventing their impact.",
+      "participants": [
+        "carol-danvers",
+        "accuser-earth-missiles"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-accuser-fleet-combat",
+      "type": "combat",
+      "description": "Carol attacks the Accuser fleet.",
+      "participants": [
+        "carol-danvers",
+        "accuser-earth-fleet"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ronan-carol-threat-assessment",
+      "type": "assessment",
+      "description": "Ronan recognises Carol as a threat to his forces.",
+      "participants": [
+        "ronan",
+        "carol-danvers",
+        "accuser-earth-fleet"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ronan-accuser-retreat-command",
+      "type": "command",
+      "description": "Ronan orders the fleet to withdraw.",
+      "participants": [
+        "ronan",
+        "accuser-earth-fleet"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "accuser-earth-fleet-retreat",
+      "type": "retreat",
+      "description": "The Accuser fleet withdraws from Earth.",
+      "participants": [
+        "accuser-earth-fleet",
+        "ronan"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "yon-rogg-fighter-crash",
+      "type": "collision",
+      "description": "Yon-Rogg's fighter crashes on Earth following his confrontation with Carol.",
+      "participants": [
+        "yon-rogg",
+        "yon-rogg-kree-fighter",
+        "carol-danvers"
+      ],
+      "evidence": "observed",
+      "location": "earth"
+    },
+    {
+      "id": "yon-rogg-carol-challenge",
+      "type": "challenge",
+      "description": "Yon-Rogg challenges Carol to fight him without using her powers.",
+      "participants": [
+        "yon-rogg",
+        "carol-danvers"
+      ],
+      "evidence": "observed",
+      "location": "earth"
+    },
+    {
+      "id": "carol-yon-rogg-defeat",
+      "type": "defeat",
+      "description": "Carol rejects the challenge on Yon-Rogg's terms and defeats him using her abilities.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg"
+      ],
+      "evidence": "observed",
+      "location": "earth"
+    },
+    {
+      "id": "carol-yon-rogg-warning",
+      "type": "communication",
+      "description": "Carol sends a warning to the Supreme Intelligence through Yon-Rogg.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg",
+        "supreme-intelligence"
+      ],
+      "evidence": "observed",
+      "location": "earth"
+    },
+    {
+      "id": "carol-yon-rogg-expulsion",
+      "type": "expulsion",
+      "description": "Carol sends Yon-Rogg away from Earth towards Hala.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg",
+        "yon-rogg-kree-fighter"
+      ],
+      "evidence": "observed",
+      "location": "earth"
+    }
+  ]
+}

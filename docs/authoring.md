@@ -10,7 +10,7 @@ creation:
   location: unknown
 ```
 
-The creation shorthand asserts a creation occurrence and expands to a stable event ID (e.g. example-artefact.creation). An empty mapping asserts an occurrence with no known details; omission asserts nothing. An event reference can reuse a separately defined occurrence. Repeatable lifecycle events must have distinct IDs.
+The creation shorthand asserts a creation occurrence and expands to a stable event ID (e.g. example-artefact.creation). An empty mapping asserts an occurrence with no known details; omission asserts nothing. A string event ID (e.g. `creation: existing-event`) reuses a separately defined occurrence. The authoring forms apply to birth, creation, death, formation and destruction. Normalisation replaces every inline declaration with the generated event ID; normalised entity lifecycle fields are always nonempty strings referencing events. Legacy single-key `{event: existing-event}` mappings remain accepted for compatibility, but new authoring uses bare IDs. Repeatable lifecycle events must have distinct IDs.
 
 ```yaml
 id: example-journey
@@ -45,7 +45,7 @@ All normalised events satisfy ontology/event.yaml. Only id, type and version are
 
 ## Entity naming
 
-Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields.
+Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields. Lifecycle references are validated against existing event records, regardless of their event type.
 
 ## Theorised occurrences
 

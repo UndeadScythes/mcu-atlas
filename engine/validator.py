@@ -66,8 +66,8 @@ def validate(records):
                 continue
             for value in values:
                 ref(record, field, value, "entity" if field == "participants" else "event")
-        for field in LIFECYCLE:
-            declaration = record.get(field)
-            if isinstance(declaration, dict) and "event" in declaration:
-                ref(record, field, declaration["event"], "event")
+        if record["_kind"] == "entity":
+            for field in LIFECYCLE:
+                if field in record:
+                    ref(record, field, record[field], "event")
     return errors

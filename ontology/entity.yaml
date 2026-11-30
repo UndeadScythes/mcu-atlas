@@ -3,6 +3,11 @@ title: Common entity contract
 type: object
 required: [id, type]
 properties:
+  birth: {$ref: '#/$defs/nonempty'}
+  creation: {$ref: '#/$defs/nonempty'}
+  death: {$ref: '#/$defs/nonempty'}
+  formation: {$ref: '#/$defs/nonempty'}
+  destruction: {$ref: '#/$defs/nonempty'}
   metadata:
     type: object
     additionalProperties: true

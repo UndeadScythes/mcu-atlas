@@ -18,6 +18,7 @@ def test_context_and_implicit_events(tmp_path):
     by_id = index(records)
     assert not validate(records)
     assert "universe" not in by_id["u"]
+    assert by_id["p"]["birth"] == "p.birth"
     assert by_id["p.birth"]["participants"] == ["p"]
     assert by_id["child"]["partOf"] == ["e"]
     assert by_id["child"]["location"] == "unknown"
@@ -33,11 +34,13 @@ def test_missing_reference(tmp_path):
     write(tmp_path, "events.yaml", "events:\n- id: e\n  type: example\n  version: 0\n  participants: [missing]\n")
     assert "unresolved participants" in validate(normalise(tmp_path))[0]
 
-def test_reuse_lifecycle_event(tmp_path):
-    write(tmp_path, "a.yaml", "id: a\ntype: artefact\ncreation: {event: e}\n")
+@pytest.mark.parametrize("declaration", ["e", "{event: e}"])
+def test_reuse_lifecycle_event(tmp_path, declaration):
+    write(tmp_path, "a.yaml", "id: a\ntype: artefact\ncreation: " + declaration + "\n")
     write(tmp_path, "e.yaml", "events:\n- id: e\n  type: creation\n  version: 0\n")
     records = normalise(tmp_path)
     assert len(records) == 2
+    assert index(records)["a"]["creation"] == "e"
     assert not validate(records)
 
 def test_common_contract(tmp_path):
@@ -88,3 +91,18 @@ def test_arbitrary_metadata_preservation(tmp_path):
     for identifier in ("a", "a.creation", "e"):
         assert by_id[identifier]["metadata"] == metadata
     assert not validate(records)
+
+@pytest.mark.parametrize("field", ["birth", "creation", "death", "formation", "destruction"])
+def test_lifecycle_normalised_references(tmp_path, field):
+    write(tmp_path, "defaults.yaml", "version: 0\n")
+    write(tmp_path, "a.yaml", f"id: a\ntype: artefact\n{field}: {{}}\n")
+    records = normalise(tmp_path)
+    by_id = index(records)
+    assert by_id["a"][field] == f"a.{field}"
+    assert not validate(records)
+    by_id["a"][field] = "missing"
+    assert any(f"unresolved {field}" in e for e in validate(records))
+    by_id["a"][field] = "a"
+    assert any(f"wrong target type for {field}" in e for e in validate(records))
+    by_id["a"][field] = {}
+    assert any("entity schema" in e for e in validate(records))

@@ -37,13 +37,19 @@ def normalise(root):
                 if kind not in raw:
                     continue
                 declaration = raw[kind]
+                if isinstance(declaration, str):
+                    continue
                 if not isinstance(declaration, dict):
-                    raise ValueError(f"{path}: {kind} must be a mapping")
+                    raise ValueError(f"{path}: {kind} must be an event ID or mapping")
                 if "event" in declaration:
+                    if set(declaration) != {"event"} or not isinstance(declaration["event"], str):
+                        raise ValueError(f"{path}: invalid legacy {kind} reference")
+                    record[kind] = declaration["event"]
                     continue
                 generated = dict(declaration)
                 generated.update(id=f"{record['id']}.{kind}", type=kind,
                                  participants=[record["id"]])
+                record[kind] = generated["id"]
                 emit(generated, ctx, production, path, True)
     for data, inherited, production, path in discover(root):
         if "id" in data:

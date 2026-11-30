@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "carol-kree-deception-realisation",
+      "type": "realisation",
+      "description": "Carol realises that the Kree concealed her identity and manipulated her into serving their interests.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg",
+        "kree-empire"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed",
+      "enabledBy": [
+        "carol-crash-memory-recovery"
+      ]
+    },
+    {
+      "id": "talos-skrull-refugee-disclosure",
+      "type": "disclosure",
+      "description": "Talos explains that the Skrulls seek refuge from the Kree and that Mar-Vell was attempting to help them.",
+      "participants": [
+        "talos",
+        "carol-danvers",
+        "skrulls",
+        "kree-empire"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "talos-mar-vell-objective-disclosure",
+      "type": "disclosure",
+      "description": "Talos explains that Mar-Vell's research was intended to enable the Skrulls to escape Kree persecution.",
+      "participants": [
+        "talos",
+        "carol-danvers",
+        "mar-vell",
+        "lawson-light-speed-engine"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-talos-cooperation-agreement",
+      "type": "agreement",
+      "description": "Carol agrees to help locate Mar-Vell's laboratory and assist the Skrulls.",
+      "participants": [
+        "carol-danvers",
+        "talos"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "mar-vell-laboratory-coordinates-discovery",
+      "type": "discovery",
+      "description": "Information from Mar-Vell's final flight enables the group to determine the laboratory's location.",
+      "participants": [
+        "carol-danvers",
+        "talos",
+        "mar-vell-laboratory-coordinates",
+        "lawson-crash-audio-recording",
+        "mar-vell-orbital-laboratory"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "maria-carol-identity-reaffirmation",
+      "type": "conversation",
+      "description": "Maria reassures Carol that her identity is not defined by her powers or Kree manipulation.",
+      "participants": [
+        "maria-rambeau",
+        "carol-danvers"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "norex-quadjet-modification",
+      "type": "modification",
+      "description": "Norex modifies the Quadjet to enable spaceflight.",
+      "participants": [
+        "norex",
+        "pegasus-quadjet"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "monica-maria-mission-encouragement",
+      "type": "persuasion",
+      "description": "Monica encourages Maria to participate in the expedition.",
+      "participants": [
+        "monica-rambeau",
+        "maria-rambeau"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "maria-laboratory-mission-agreement",
+      "type": "agreement",
+      "description": "Maria agrees to pilot the modified aircraft.",
+      "participants": [
+        "maria-rambeau",
+        "carol-danvers",
+        "talos"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-uniform-recolouring",
+      "type": "modification",
+      "description": "With Monica's assistance, Carol changes her uniform from the Starforce colour scheme to red, blue and gold.",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "carol-starforce-uniform"
+      ],
+      "location": "rambeau-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "mar-vell-laboratory-recovery-mission",
+      "type": "mission",
+      "description": "The group undertakes an expedition to locate Mar-Vell's laboratory and assist the Skrull refugees.",
+      "participants": [
+        "carol-danvers",
+        "maria-rambeau",
+        "nick-fury",
+        "talos",
+        "norex",
+        "goose",
+        "pegasus-quadjet",
+        "mar-vell-orbital-laboratory"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

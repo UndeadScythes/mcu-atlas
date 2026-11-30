@@ -1,0 +1,31 @@
+events:
+  - id: howard-stark-secret-meeting-peggy-1946
+    type: meeting
+    description: Howard Stark secretly meets Peggy Carter.
+    time: '1946'
+    location: new-york-city
+    participants: [howard-stark, peggy-carter]
+    evidence: observed
+    events:
+      - id: howard-stark-recruits-peggy-1946
+        type: recruitment
+        description: Howard Stark recruits Peggy Carter to recover his stolen inventions and clear his name.
+        participants: [howard-stark, peggy-carter]
+  - id: howard-stark-assigns-jarvis-to-peggy
+    type: assignment
+    description: Howard Stark enlists Edwin Jarvis to assist Peggy Carter.
+    participants: [howard-stark, edwin-jarvis, peggy-carter]
+    evidence: reported
+  - id: peggy-carter-meets-edwin-jarvis
+    type: meeting
+    description: Peggy Carter meets Edwin Jarvis.
+    time: '1946'
+    location: new-york-city
+    participants: [peggy-carter, edwin-jarvis]
+    evidence: observed
+  - id: edwin-jarvis-stark-employment-1946
+    type: employment
+    description: Edwin Jarvis works as Howard Stark's butler in 1946; the employment boundaries are not established here.
+    time: '1946'
+    participants: [edwin-jarvis, howard-stark]
+    evidence: reported

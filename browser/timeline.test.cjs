@@ -1,3 +1,5 @@
 const {test}=require("node:test");const assert=require("node:assert/strict");const {dateKey,timelineEvents,timelineGroups}=require("./timeline.js");
 test("explicit associations only",()=>{const e={id:"x",type:"location",creation:"a"};const rows=[{id:"a",_kind:"event"},{id:"b",_kind:"event",location:"x"},{id:"c",_kind:"event",participants:["x"]},{id:"d",_kind:"event",description:"x"}];assert.deepEqual(timelineEvents(e,rows).map(x=>x.id),["a","b","c"])});
 test("date groups and unknowns",()=>{const rows=[{time:"1946"},{time:"1943-01-02"},{time:"1943"},{time:"1943",calendar:"other"},{time:{start:"1942"}},{time:"1946"}];assert.deepEqual(timelineGroups(rows).map(g=>[g.label,g.events.length]),[["1943",1],["1943-01-02",1],["1946",2],["Unplaced dates",2]]);assert.equal(dateKey({time:"unknown"}),null)});
+
+test("unknown entity types use generic associations",()=>{const e={id:"x",type:"previously-unseen"};const rows=[{id:"a",_kind:"event",participants:["x"]},{id:"b",_kind:"event",location:"x"}];assert.deepEqual(timelineEvents(e,rows).map(x=>x.id),["a","b"]);assert.deepEqual(timelineEvents(e,[]),[])});

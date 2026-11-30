@@ -8,7 +8,7 @@ function dateKey(e){
 }
 function timelineEvents(entity,all){
   const lifecycle=new Set(["birth","creation","death","formation","destruction"].map(k=>entity[k]).filter(Boolean));
-  return all.filter(e=>e._kind==="event"&&(lifecycle.has(e.id)||(Array.isArray(e.participants)&&e.participants.includes(entity.id))||(entity.type==="location"&&e.location===entity.id)));
+  return all.filter(e=>e._kind==="event"&&(lifecycle.has(e.id)||(Array.isArray(e.participants)&&e.participants.includes(entity.id))||(e.location===entity.id)));
 }
 function timelineGroups(events){
   const groups=new Map();

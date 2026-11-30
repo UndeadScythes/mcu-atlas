@@ -32,3 +32,22 @@ function timeline(entity){
 function detail(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}if(!id)return;const r=byId.get(id),d=$("detail");d.replaceChildren();if(!r){d.append(el("h2","Record not found"));return}d.append(el("small",summary(r)),el("h2",title(r)),el("p",r.id));const dl=el("dl");Object.entries(r).filter(([k])=>!["search","id"].includes(k)).forEach(([k,v])=>{const dd=el("dd");dd.append(value(v));dl.append(el("dt",k),dd)});d.append(dl);if(r._kind==='entity')d.append(timeline(r));const incoming=reverse.get(id)||[];d.append(el("h3","Referenced by ("+incoming.length+")"));incoming.forEach(x=>{const a=link(x);a.className="ref";a.append(el("small",summary(x)));d.append(a)});const raw=el("details");raw.append(el("summary","Normalised JSON"),el("pre",JSON.stringify(Object.fromEntries(Object.entries(r).filter(([k])=>k!=="search")),null,2)));d.append(raw);if(innerWidth<=700)d.scrollIntoView({block:"start"})}
 async function init(){try{const response=await fetch("catalogue.json");if(!response.ok)throw Error("HTTP "+response.status);records=await response.json();byId=new Map(records.map(r=>[r.id,r]));for(const r of records){const ids=new Set();for(const [k,v] of Object.entries(r))if(!["id","metadata","description","label","name","aliases"].includes(k)&&!k.startsWith("_"))refs(v,ids);for(const id of ids)if(id!==r.id){if(!reverse.has(id))reverse.set(id,[]);reverse.get(id).push(r)}r.search=JSON.stringify(r).toLowerCase()}$("stats").textContent=records.length+" records · "+records.filter(r=>r._kind==="event").length+" events";options("type",records.map(r=>r.type));options("evidence",records.map(r=>r.evidence));for(const id of ["search","kind","type","evidence"])$(id).addEventListener("input",()=>{limit=100;results()});window.addEventListener("hashchange",detail);results();detail()}catch(e){$("stats").textContent="Unable to load catalogue: "+e.message}}
 init();
+
+async function catalogueUpdated(){
+ const node=$("catalogue-updated");
+ try{
+  const response=await fetch("catalogue-updated.txt",{cache:"no-cache"});
+  if(!response.ok)return;
+  const date=new Date((await response.text()).trim());
+  if(!Number.isFinite(date.getTime()))return;
+  node.dateTime=date.toISOString();node.title=date.toLocaleString();
+  const refresh=()=>{
+   const seconds=Math.max(0,Math.floor((Date.now()-date.getTime())/1000));
+   const [unit,size]=seconds>=86400?["day",86400]:seconds>=3600?["hour",3600]:["minute",60];
+   node.textContent="Catalogue updated "+(seconds<60?"just now":new Intl.RelativeTimeFormat("en",{numeric:"always"}).format(-Math.floor(seconds/size),unit));
+   node.hidden=false;
+  };
+  refresh();setInterval(refresh,30000);
+ }catch{/* Metadata is optional for local builds. */}
+}
+catalogueUpdated();

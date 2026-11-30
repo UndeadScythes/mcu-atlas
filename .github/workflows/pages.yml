@@ -15,12 +15,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install -e '.[test]'
       - run: python -m pytest
       - run: python -m engine normalise > browser/catalogue.json
+      - name: Record catalogue revision time
+        run: git log -1 --format=%cI -- catalogue/ > browser/catalogue-updated.txt
       - run: node --check browser/app.js
       - run: node --test browser/timeline.test.cjs
       - uses: actions/upload-pages-artifact@v3

@@ -1,0 +1,136 @@
+{
+  "events": [
+    {
+      "id": "ac104-arrangement",
+      "type": "arrangement",
+      "description": "Stark reports arranging covert transportation into the country through Mink.",
+      "participants": [
+        "howard-stark",
+        "otto-mink"
+      ],
+      "time": "1946",
+      "evidence": "reported"
+    },
+    {
+      "id": "ac104-return",
+      "type": "journey",
+      "description": "Stark returns to New York concealed in freight; departure location unknown.",
+      "participants": [
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "reported",
+      "location": "new-york-city"
+    },
+    {
+      "id": "ac104-payment-demand",
+      "type": "extortion",
+      "description": "Mink's associates demand more than the agreed payment from Jarvis.",
+      "participants": [
+        "edwin-jarvis",
+        "mink-smugglers"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "stark-smuggling-collection-site"
+    },
+    {
+      "id": "ac104-confrontation",
+      "type": "confrontation",
+      "description": "Peggy and Jarvis incapacitate the smugglers.",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "mink-smugglers",
+        "jarvis-gas-briefcase"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "stark-smuggling-collection-site"
+    },
+    {
+      "id": "ac104-lookouts",
+      "type": "incapacitation",
+      "description": "Peggy incapacitates the lookouts.",
+      "participants": [
+        "peggy-carter",
+        "mink-smugglers"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "stark-smuggling-collection-site",
+      "partOf": [
+        "ac104-confrontation"
+      ]
+    },
+    {
+      "id": "ac104-negotiators",
+      "type": "incapacitation",
+      "description": "Jarvis releases gas from his briefcase and Peggy incapacitates the negotiators.",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "mink-associate-1",
+        "mink-associate-2",
+        "jarvis-gas-briefcase"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "stark-smuggling-collection-site",
+      "partOf": [
+        "ac104-confrontation"
+      ]
+    },
+    {
+      "id": "ac104-reunion",
+      "type": "reunion",
+      "description": "Peggy and Jarvis reunite with Stark at the freight compartment.",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "stark-smuggling-collection-site",
+      "enabledBy": [
+        "ac104-confrontation"
+      ]
+    },
+    {
+      "id": "ac104-surveillance",
+      "type": "surveillance",
+      "description": "Peggy recognises SSR agents watching Stark's residence.",
+      "participants": [
+        "peggy-carter",
+        "ssr",
+        "agent-yauch",
+        "agent-henry"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "stark-new-york-penthouse",
+      "metadata": {
+        "editorialNotes": [
+          "Confirm second agent identity and exact surveillance position."
+        ]
+      }
+    },
+    {
+      "id": "ac104-diversion",
+      "type": "journey",
+      "description": "Jarvis drives Stark and Peggy to the Griffith instead of the intended penthouse.",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel",
+      "causedBy": [
+        "ac104-surveillance"
+      ]
+    }
+  ]
+}

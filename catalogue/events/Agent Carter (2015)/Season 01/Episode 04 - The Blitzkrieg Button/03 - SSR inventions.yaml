@@ -1,0 +1,168 @@
+{
+  "events": [
+    {
+      "id": "ac104-briefing",
+      "type": "instruction",
+      "description": "Thompson briefs the SSR on the Stark investigation.",
+      "participants": [
+        "jack-thompson",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-lunch-orders",
+      "type": "instruction",
+      "description": "Thompson assigns Peggy to collect lunch orders.",
+      "participants": [
+        "jack-thompson",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-telephone-investigation",
+      "type": "investigation",
+      "description": "Sousa investigates the telephone call reporting the Heartbreak.",
+      "participants": [
+        "daniel-sousa"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "new-york-city",
+      "follows": [
+        "jarvis-sousa-anonymous-tip"
+      ]
+    },
+    {
+      "id": "ac104-experiments",
+      "type": "experimentation",
+      "description": "SSR personnel experiment with recovered inventions.",
+      "participants": [
+        "ssr",
+        "mr-doobin",
+        "heartbreak-inventions-cache"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "ssr-new-york-laboratory"
+    },
+    {
+      "id": "ac104-photography",
+      "type": "photography",
+      "description": "Peggy covertly photographs recovered inventions using the camera pen.",
+      "participants": [
+        "peggy-carter",
+        "stark-camera-pen",
+        "heartbreak-inventions-cache",
+        "stark-inventions-photographs"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "ssr-new-york-laboratory",
+      "enabledBy": [
+        "ac104-pen-transfer",
+        "ac104-lunch-orders"
+      ]
+    },
+    {
+      "id": "ac104-frank-apprehension",
+      "type": "apprehension",
+      "description": "Sousa apprehends a potential witness near the waterfront.",
+      "participants": [
+        "daniel-sousa",
+        "frank-wharf-witness"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-frank-transport",
+      "type": "journey",
+      "description": "Sousa brings Frank to the SSR office.",
+      "participants": [
+        "daniel-sousa",
+        "frank-wharf-witness"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-mink-interrogation",
+      "type": "interrogation",
+      "description": "Mink questions his associates about the failed collection; they identify Peggy and misrepresent the confrontation.",
+      "participants": [
+        "otto-mink",
+        "mink-smugglers"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-associates-killing",
+      "type": "killing",
+      "description": "Mink kills two associates.",
+      "participants": [
+        "otto-mink",
+        "mink-associate-1",
+        "mink-associate-2",
+        "mink-firearm"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-photo-development",
+      "type": "development",
+      "description": "Peggy and Stark develop the photographs.",
+      "participants": [
+        "peggy-carter",
+        "howard-stark",
+        "stark-inventions-photographs"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    },
+    {
+      "id": "ac104-frank-interview",
+      "type": "interview",
+      "description": "Sousa attempts to persuade Frank to provide information.",
+      "participants": [
+        "daniel-sousa",
+        "frank-wharf-witness"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-inventory-inspection",
+      "type": "inspection",
+      "description": "Stark examines the photographs and identifies the Blitzkrieg Button.",
+      "participants": [
+        "howard-stark",
+        "stark-inventions-photographs",
+        "blitzkrieg-button"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    },
+    {
+      "id": "ac104-button-request",
+      "type": "request",
+      "description": "Stark asks Peggy to exchange the device for a replica, claiming the original can disable electrical infrastructure.",
+      "participants": [
+        "howard-stark",
+        "peggy-carter",
+        "blitzkrieg-button",
+        "blitzkrieg-button-replica"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    }
+  ]
+}

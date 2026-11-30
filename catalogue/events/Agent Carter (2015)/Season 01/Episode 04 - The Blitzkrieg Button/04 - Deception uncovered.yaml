@@ -1,0 +1,163 @@
+{
+  "events": [
+    {
+      "id": "ac104-mink-following",
+      "type": "surveillance",
+      "description": "Mink follows Peggy and Jarvis.",
+      "participants": [
+        "otto-mink",
+        "peggy-carter",
+        "edwin-jarvis"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-frank-negotiation",
+      "type": "negotiation",
+      "description": "Thompson offers Frank food and whisky for information.",
+      "participants": [
+        "jack-thompson",
+        "frank-wharf-witness",
+        "daniel-sousa"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-frank-testimony",
+      "type": "testimony",
+      "description": "Frank reports seeing a well-dressed man and dark-haired woman board and leave the Heartbreak before police arrived.",
+      "participants": [
+        "frank-wharf-witness",
+        "jack-thompson",
+        "daniel-sousa",
+        "heartbreak"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-dooley-germany",
+      "type": "journey",
+      "description": "Dooley travels to Germany to interview Mueller.",
+      "participants": [
+        "roger-dooley"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "nuremberg-prison"
+    },
+    {
+      "id": "ac104-mueller-interview",
+      "type": "interrogation",
+      "description": "Dooley questions Mueller about Finow and offers tablets he represents as cyanide.",
+      "participants": [
+        "roger-dooley",
+        "ernst-mueller",
+        "dooley-tablet-watch"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "nuremberg-prison"
+    },
+    {
+      "id": "ac104-jarvis-suspicion",
+      "type": "communication",
+      "description": "Peggy questions Jarvis about the device and becomes suspicious of his answers.",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "blitzkrieg-button"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-mueller-testimony",
+      "type": "testimony",
+      "description": "Mueller reports that German forces found the aftermath of a massacre at Finow rather than fighting the Soviet forces.",
+      "participants": [
+        "ernst-mueller",
+        "roger-dooley"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "nuremberg-prison"
+    },
+    {
+      "id": "ac104-finow-massacre",
+      "type": "massacre",
+      "description": "Soviet military personnel are massacred at Finow; perpetrators unknown.",
+      "participants": [
+        "soviet-military"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "location": "finow"
+    },
+    {
+      "id": "ac104-finow-discovery",
+      "type": "discovery",
+      "description": "German forces discover the aftermath of the massacre.",
+      "participants": [
+        "german-military"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "location": "finow",
+      "follows": [
+        "ac104-finow-massacre"
+      ]
+    },
+    {
+      "id": "ac104-tablet-transfer",
+      "type": "transfer",
+      "description": "Dooley gives Mueller a tablet and subsequently reveals the tablets are breath mints.",
+      "participants": [
+        "roger-dooley",
+        "ernst-mueller",
+        "dooley-tablet-watch"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "nuremberg-prison"
+    },
+    {
+      "id": "ac104-button-substitution",
+      "type": "substitution",
+      "description": "Peggy exchanges the original device for the replica.",
+      "participants": [
+        "peggy-carter",
+        "blitzkrieg-button",
+        "blitzkrieg-button-replica"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "ssr-new-york-laboratory"
+    },
+    {
+      "id": "ac104-button-opening",
+      "type": "discovery",
+      "description": "Peggy opens the device and discovers a vial of red liquid.",
+      "participants": [
+        "peggy-carter",
+        "blitzkrieg-button",
+        "steve-blood-vial"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-thompson-conversation",
+      "type": "conversation",
+      "description": "Thompson questions Peggy's reasons for working at the SSR and expresses his belief that men will not regard her as equal.",
+      "participants": [
+        "jack-thompson",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    }
+  ]
+}

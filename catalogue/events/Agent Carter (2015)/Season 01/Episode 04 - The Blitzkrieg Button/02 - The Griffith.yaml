@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "id": "ac104-griffith-entry",
+      "type": "journey",
+      "description": "Peggy covertly brings Stark into the Griffith using the dumbwaiter; he subsequently reaches her apartment.",
+      "participants": [
+        "peggy-carter",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    },
+    {
+      "id": "ac104-fry-encounter",
+      "type": "encounter",
+      "description": "Miriam Fry encounters Peggy during the covert entry; Stark remains undiscovered.",
+      "participants": [
+        "peggy-carter",
+        "miriam-fry"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    },
+    {
+      "id": "ac104-finow-investigation",
+      "type": "investigation",
+      "description": "Dooley reviews the reported deaths of Brannis and another man at Finow and identifies Mueller as a potential source.",
+      "participants": [
+        "roger-dooley",
+        "jack-thompson",
+        "leet-brannis",
+        "ernst-mueller"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-temporary-command",
+      "type": "leadership",
+      "description": "Thompson takes temporary charge of the SSR office during Dooley's absence.",
+      "participants": [
+        "jack-thompson",
+        "roger-dooley",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac104-helen-encounter",
+      "type": "encounter",
+      "description": "Stark introduces Peggy to Helen as his cousin.",
+      "participants": [
+        "howard-stark",
+        "peggy-carter",
+        "helen-griffith"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    },
+    {
+      "id": "ac104-inventory-request",
+      "type": "request",
+      "description": "Stark asks Peggy to identify the recovered inventions and states his intention to leave for Rio.",
+      "participants": [
+        "howard-stark",
+        "peggy-carter",
+        "heartbreak-inventions-cache"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    },
+    {
+      "id": "ac104-pen-transfer",
+      "type": "transfer",
+      "description": "Stark supplies Peggy with a camera pen.",
+      "participants": [
+        "howard-stark",
+        "peggy-carter",
+        "stark-camera-pen"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    },
+    {
+      "id": "ac104-pen-creation",
+      "type": "creation",
+      "description": "Stark reports developing miniature optical technology used in the camera pen.",
+      "participants": [
+        "howard-stark",
+        "stark-camera-pen"
+      ],
+      "time": "unknown",
+      "evidence": "reported"
+    }
+  ]
+}

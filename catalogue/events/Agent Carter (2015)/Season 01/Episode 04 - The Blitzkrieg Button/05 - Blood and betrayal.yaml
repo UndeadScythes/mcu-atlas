@@ -1,0 +1,171 @@
+{
+  "events": [
+    {
+      "id": "ac104-blood-confrontation",
+      "type": "confrontation",
+      "description": "Peggy confronts Stark; he identifies the vial contents as Steve Rogers's blood.",
+      "participants": [
+        "peggy-carter",
+        "howard-stark",
+        "blitzkrieg-button",
+        "steve-blood-vial",
+        "steve-blood-sample"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    },
+    {
+      "id": "ac104-blood-extraction",
+      "type": "extraction",
+      "description": "Blood is collected from Steve Rogers after his transformation.",
+      "participants": [
+        "steve-rogers",
+        "steve-blood-sample"
+      ],
+      "time": "1943",
+      "evidence": "reported"
+    },
+    {
+      "id": "ac104-blood-acquisition",
+      "type": "acquisition",
+      "description": "Stark reports retaining a blood sample from the super-soldier programme.",
+      "participants": [
+        "howard-stark",
+        "steve-blood-sample"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "follows": [
+        "ac104-blood-extraction"
+      ]
+    },
+    {
+      "id": "ac104-blood-device-concealment",
+      "type": "concealment",
+      "description": "Stark is inferred to have concealed the blood sample in the device.",
+      "participants": [
+        "howard-stark",
+        "blitzkrieg-button",
+        "steve-blood-vial",
+        "steve-blood-sample"
+      ],
+      "time": "unknown",
+      "evidence": "inferred"
+    },
+    {
+      "id": "ac104-peggy-strikes-stark",
+      "type": "attack",
+      "description": "Peggy strikes Stark during their confrontation.",
+      "participants": [
+        "peggy-carter",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment",
+      "partOf": [
+        "ac104-blood-confrontation"
+      ]
+    },
+    {
+      "id": "ac104-stark-leave-instruction",
+      "type": "instruction",
+      "description": "Peggy tells Stark to leave her apartment.",
+      "participants": [
+        "peggy-carter",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    },
+    {
+      "id": "ac104-mink-infiltration",
+      "type": "infiltration",
+      "description": "Mink covertly enters the Griffith seeking Peggy.",
+      "participants": [
+        "otto-mink"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    },
+    {
+      "id": "ac104-dottie-mink-encounter",
+      "type": "encounter",
+      "description": "Dottie encounters Mink and expresses interest in his firearm.",
+      "participants": [
+        "dottie-underhill",
+        "otto-mink",
+        "mink-firearm"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    },
+    {
+      "id": "ac104-mink-killing",
+      "type": "killing",
+      "description": "Dottie kills Mink.",
+      "participants": [
+        "dottie-underhill",
+        "otto-mink"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    },
+    {
+      "id": "ac104-firearm-acquisition",
+      "type": "acquisition",
+      "description": "Dottie takes possession of Mink's firearm.",
+      "participants": [
+        "dottie-underhill",
+        "mink-firearm"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel",
+      "follows": [
+        "ac104-mink-killing"
+      ]
+    },
+    {
+      "id": "ac104-body-concealment",
+      "type": "concealment",
+      "description": "Dottie conceals Mink's remains beneath her bed.",
+      "participants": [
+        "dottie-underhill",
+        "otto-mink"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    },
+    {
+      "id": "ac104-vial-concealment",
+      "type": "concealment",
+      "description": "Peggy hides the vial in the wall of her apartment.",
+      "participants": [
+        "peggy-carter",
+        "steve-blood-vial",
+        "steve-blood-sample"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    },
+    {
+      "id": "ac104-typewriter-activation",
+      "type": "activation",
+      "description": "The SSR-held remote typewriter starts typing without a local operator.",
+      "participants": [
+        "remote-typewriter",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    }
+  ]
+}

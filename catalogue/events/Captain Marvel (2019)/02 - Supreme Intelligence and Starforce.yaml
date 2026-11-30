@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "carol-supreme-intelligence-consultation",
+      "type": "consultation",
+      "description": "Carol communicates with the Supreme Intelligence, which assumes the appearance of Mar-Vell. Carol recognises the appearance but cannot remember its significance.",
+      "participants": [
+        "carol-danvers",
+        "supreme-intelligence"
+      ],
+      "evidence": "observed",
+      "location": "hala"
+    },
+    {
+      "id": "supreme-intelligence-skrull-assertion",
+      "type": "assertion",
+      "description": "The Supreme Intelligence portrays the Skrulls as expansionist infiltrators and attributes Carol's suffering to them.",
+      "participants": [
+        "supreme-intelligence",
+        "carol-danvers",
+        "skrulls",
+        "kree-empire"
+      ],
+      "evidence": "observed",
+      "location": "hala",
+      "partOf": [
+        "carol-supreme-intelligence-consultation"
+      ]
+    },
+    {
+      "id": "supreme-intelligence-power-assertion",
+      "type": "assertion",
+      "description": "The Supreme Intelligence presents Carol's abilities as bestowed upon her by the Kree and threatens their withdrawal.",
+      "participants": [
+        "supreme-intelligence",
+        "carol-danvers"
+      ],
+      "evidence": "observed",
+      "location": "hala",
+      "partOf": [
+        "carol-supreme-intelligence-consultation"
+      ]
+    },
+    {
+      "id": "carol-torfa-mission-authorisation",
+      "type": "authorisation",
+      "description": "The Supreme Intelligence authorises Carol to undertake a mission.",
+      "participants": [
+        "supreme-intelligence",
+        "carol-danvers"
+      ],
+      "evidence": "observed",
+      "location": "hala",
+      "partOf": [
+        "carol-supreme-intelligence-consultation"
+      ]
+    },
+    {
+      "id": "starforce-torfa-mission",
+      "type": "mission",
+      "description": "Starforce undertakes an operation intended to recover Soh-Larr.",
+      "participants": [
+        "starforce",
+        "carol-danvers",
+        "yon-rogg",
+        "korath",
+        "minn-erva",
+        "att-lass",
+        "bron-char",
+        "soh-larr"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "starforce-torfa-briefing",
+      "type": "briefing",
+      "description": "Yon-Rogg briefs his team on the recovery operation, emphasising mission security, caution and avoiding interference with the local population.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg",
+        "korath",
+        "minn-erva",
+        "att-lass",
+        "bron-char"
+      ],
+      "evidence": "observed",
+      "location": "helion",
+      "partOf": [
+        "starforce-torfa-mission",
+        "starforce-torfa-journey"
+      ]
+    },
+    {
+      "id": "starforce-torfa-journey",
+      "type": "journey",
+      "description": "Starforce travels aboard the Helion from Hala to Torfa to undertake its recovery operation.",
+      "participants": [
+        "helion",
+        "carol-danvers",
+        "yon-rogg",
+        "korath",
+        "minn-erva",
+        "att-lass",
+        "bron-char"
+      ],
+      "evidence": "observed",
+      "from": {
+        "location": "hala"
+      },
+      "to": {
+        "location": "torfa"
+      },
+      "partOf": [
+        "starforce-torfa-mission"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+events:
+  - id: ssr-brannis-body-discovery
+    type: discovery
+    description: The SSR discovers Brannis's body.
+    participants: [ssr, leet-brannis]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Verify episode attribution and scene details against primary footage.
+  - id: ssr-truck-destruction-site-investigation
+    type: investigation
+    description: The SSR investigates the site of the truck's destruction.
+    participants: [ssr, brannis-nitramene-truck]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Verify episode attribution and scene details against primary footage.
+  - id: ssr-brannis-symbol-discovery
+    type: discovery
+    description: The SSR discovers the symbol drawn by Brannis.
+    participants: [ssr, brannis-heart-symbol]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Verify episode attribution and scene details against primary footage.
+  - id: ssr-stark-car-connection-discovery
+    type: discovery
+    description: The SSR discovers evidence connecting the damaged car to Howard Stark.
+    participants: [ssr, howard-stark, stark-refinery-escape-car]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Verify episode attribution and scene details against primary footage.
+  - id: peggy-griffith-accommodation-agreement
+    type: agreement
+    description: Peggy agrees to move into Angie's apartment building.
+    participants: [peggy-carter, angie-martinelli, griffith-hotel]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Verify episode attribution and scene details against primary footage.
+  - id: peggy-griffith-residence-relocation
+    type: relocation
+    description: Peggy takes up residence at the Griffith Hotel.
+    participants: [peggy-carter, griffith-hotel, peggy-griffith-apartment]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Verify episode attribution and scene details against primary footage.
+  - id: jarvis-stark-bridge-tunnel-report
+    type: communication
+    description: Jarvis informs Stark that Peggy is unaware of the full circumstances surrounding their activities.
+    participants: [edwin-jarvis, howard-stark, peggy-carter]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Verify episode attribution and scene details against primary footage.

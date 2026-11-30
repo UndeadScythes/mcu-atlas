@@ -56,3 +56,7 @@ Event evidence may be theorised when an occurrence rests on a speculative interp
 All entity and event records may include an optional metadata mapping with arbitrary keys and nested values. Metadata has no inherent fictional semantics; references within it do not establish relationships. Engines tolerate unknown metadata; renderers may ignore or extract it. Metadata edits do not increment event-type versions. Do not use metadata as a substitute for fictional facts needed by semantic processing.
 
 Record established occurrences even when participant identities are unresolved. Omit unsupported references and preserve descriptive information. The optional metadata.editorialNotes list is an authoring convention for research questions, not a reserved semantic field. Resolve references later when evidence warrants it. Disposal does not imply destruction, ownership transfer or recovery.
+
+## Contextual character embodiment
+
+Character references may contextually denote their physical embodiment, including deceased remains. Death does not terminate referential identity. Introduce separate entities for bodies, consciousness or other aspects only where independent identity or history warrants distinction. Journey destinations may reference any entity, including a character in a consciousness transfer; do not infer physical displacement or displacement of another consciousness from such a journey.

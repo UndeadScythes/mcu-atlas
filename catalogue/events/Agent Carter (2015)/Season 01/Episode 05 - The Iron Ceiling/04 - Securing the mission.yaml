@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "id": "ac105-peggy-mission-opposition",
+      "type": "conversation",
+      "description": "Thompson opposes Peggy's participation; Dooley expresses reservations and conditionally agrees if she secures the 107th Regiment's assistance.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "roger-dooley"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-commandos-contact",
+      "type": "communication",
+      "description": "Peggy makes a telephone call to secure the 107th Regiment's assistance.",
+      "participants": [
+        "peggy-carter",
+        "howling-commandos"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-commandos-support",
+      "type": "agreement",
+      "description": "Peggy reports that the 107th will meet the SSR team at the Polish side of the Soviet border.",
+      "participants": [
+        "peggy-carter",
+        "howling-commandos"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "reported"
+    },
+    {
+      "id": "ac105-peggy-mission-authorisation",
+      "type": "authorisation",
+      "description": "Dooley permits Peggy to accompany the SSR mission after she secures support.",
+      "participants": [
+        "peggy-carter",
+        "roger-dooley",
+        "ssr"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "enabledBy": [
+        "ac105-commandos-support"
+      ]
+    }
+  ]
+}

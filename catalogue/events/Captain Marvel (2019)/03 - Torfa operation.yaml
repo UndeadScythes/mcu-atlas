@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "starforce-torfa-landing",
+      "type": "arrival",
+      "description": "Starforce arrives aboard the Helion, landing underwater before proceeding on foot.",
+      "participants": [
+        "helion",
+        "carol-danvers",
+        "yon-rogg",
+        "korath",
+        "minn-erva",
+        "att-lass",
+        "bron-char"
+      ],
+      "location": "torfa",
+      "evidence": "observed",
+      "partOf": [
+        "starforce-torfa-mission",
+        "starforce-torfa-journey"
+      ]
+    },
+    {
+      "id": "starforce-soh-larr-beacon-search",
+      "type": "search",
+      "description": "Carol traces the beacon to a temple. Yon-Rogg recognises the possibility of an ambush but proceeds.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg",
+        "korath",
+        "minn-erva",
+        "att-lass",
+        "bron-char"
+      ],
+      "location": "torfa",
+      "evidence": "observed",
+      "partOf": [
+        "starforce-torfa-mission"
+      ]
+    },
+    {
+      "id": "carol-talos-torfa-encounter",
+      "type": "encounter",
+      "description": "Carol encounters Talos disguised as Soh-Larr. Talos supplies the expected authentication code.",
+      "participants": [
+        "carol-danvers",
+        "talos"
+      ],
+      "location": "torfa-temple",
+      "evidence": "observed",
+      "partOf": [
+        "starforce-torfa-mission"
+      ]
+    },
+    {
+      "id": "skrull-starforce-ambush",
+      "type": "ambush",
+      "description": "Apparent local inhabitants reveal themselves as Skrulls and engage Starforce.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg",
+        "korath",
+        "minn-erva",
+        "att-lass",
+        "bron-char",
+        "talos",
+        "skrulls"
+      ],
+      "location": "torfa",
+      "evidence": "observed",
+      "partOf": [
+        "starforce-torfa-mission"
+      ]
+    },
+    {
+      "id": "talos-soh-larr-transformation",
+      "type": "transformation",
+      "description": "Talos abandons Soh-Larr's appearance and returns to his Skrull form.",
+      "participants": [
+        "talos",
+        "carol-danvers"
+      ],
+      "location": "torfa-temple",
+      "evidence": "observed",
+      "partOf": [
+        "starforce-torfa-mission",
+        "skrull-starforce-ambush"
+      ]
+    },
+    {
+      "id": "talos-carol-capture",
+      "type": "capture",
+      "description": "Talos incapacitates Carol and renders her unconscious.",
+      "participants": [
+        "talos",
+        "carol-danvers",
+        "talos-electroshock-baton"
+      ],
+      "location": "torfa-temple",
+      "evidence": "observed",
+      "partOf": [
+        "starforce-torfa-mission",
+        "skrull-starforce-ambush"
+      ]
+    },
+    {
+      "id": "starforce-torfa-retreat-order",
+      "type": "command",
+      "description": "Yon-Rogg orders the team to withdraw to the Helion.",
+      "participants": [
+        "yon-rogg",
+        "starforce"
+      ],
+      "location": "torfa",
+      "evidence": "observed",
+      "partOf": [
+        "starforce-torfa-mission"
+      ]
+    },
+    {
+      "id": "carol-skrull-flagship-transfer",
+      "type": "journey",
+      "description": "Carol is taken aboard the flagship following her capture.",
+      "participants": [
+        "carol-danvers",
+        "talos",
+        "skrull-flagship"
+      ],
+      "evidence": "inferred",
+      "partOf": [
+        "starforce-torfa-mission"
+      ],
+      "from": {
+        "location": "torfa"
+      },
+      "to": {
+        "location": "skrull-flagship"
+      }
+    }
+  ]
+}

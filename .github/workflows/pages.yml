@@ -22,6 +22,7 @@ jobs:
       - run: python -m pytest
       - run: python -m engine normalise > browser/catalogue.json
       - run: node --check browser/app.js
+      - run: node --test browser/timeline.test.cjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: browser

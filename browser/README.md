@@ -9,3 +9,5 @@ Run from the repository root:
     python -m http.server 8000 --directory browser
 
 Open http://localhost:8000. The generated JSON is a build artifact, not an authored source. GitHub Pages deployment requires Settings > Pages > Source > GitHub Actions. The workflow rebuilds on main pushes.
+
+Timelines for characters, artefacts and locations use explicit participation, direct location and lifecycle links. Comparable Gregorian scalar dates are grouped and sorted; within a group no chronology is asserted. Ranges and other calendars are unplaced. Entity-specific presentation does not infer event semantics.

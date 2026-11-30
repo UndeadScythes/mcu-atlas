@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "id": "ac105-dottie-morning-exercises",
+      "type": "training",
+      "description": "Dottie performs morning exercises.",
+      "participants": [
+        "dottie-underhill"
+      ],
+      "location": "griffith-hotel",
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-breakfast-sightseeing",
+      "type": "conversation",
+      "description": "Dottie and Peggy discuss sightseeing over breakfast.",
+      "participants": [
+        "dottie-underhill",
+        "peggy-carter"
+      ],
+      "location": "automat-diner",
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-jarvis-card-destruction",
+      "type": "destruction",
+      "description": "Peggy tears up Jarvis's business card.",
+      "participants": [
+        "peggy-carter",
+        "jarvis-business-card"
+      ],
+      "location": "automat-diner",
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-handbag-distraction",
+      "type": "deception",
+      "description": "Dottie deliberately spills the contents of Peggy's handbag.",
+      "participants": [
+        "dottie-underhill",
+        "peggy-carter"
+      ],
+      "location": "automat-diner",
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-apartment-key-acquisition",
+      "type": "acquisition",
+      "description": "Dottie covertly acquires Peggy's apartment key.",
+      "participants": [
+        "dottie-underhill",
+        "peggy-griffith-apartment-key"
+      ],
+      "location": "automat-diner",
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-jarvis-reconciliation",
+      "type": "conversation",
+      "description": "Jarvis attempts to reconcile with Peggy, who rejects his explanation.",
+      "participants": [
+        "edwin-jarvis",
+        "peggy-carter"
+      ],
+      "location": "new-york-city",
+      "time": "1946",
+      "evidence": "observed"
+    }
+  ]
+}

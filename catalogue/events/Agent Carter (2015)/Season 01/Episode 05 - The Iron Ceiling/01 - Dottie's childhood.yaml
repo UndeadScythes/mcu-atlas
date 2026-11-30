@@ -1,0 +1,90 @@
+{
+  "events": [
+    {
+      "id": "ac105-red-room-confinement",
+      "type": "confinement",
+      "description": "Dottie and other girls are confined in a dormitory, restrained to their beds. An instructor releases them.",
+      "participants": [
+        "dottie-underhill",
+        "red-room",
+        "red-room-instructor-1937"
+      ],
+      "time": "1937",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-dottie-anya-food-sharing",
+      "type": "transfer",
+      "description": "Dottie shares concealed bread with Anya.",
+      "participants": [
+        "dottie-underhill",
+        "anya"
+      ],
+      "time": "1937",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-red-room-language-training",
+      "type": "training",
+      "description": "The girls practise English dialogue and American pronunciation by repeating dialogue from Snow White and the Seven Dwarfs.",
+      "participants": [
+        "dottie-underhill",
+        "anya",
+        "red-room"
+      ],
+      "time": "1937",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-red-room-combat-training",
+      "type": "training",
+      "description": "Dottie and Anya participate in supervised combat training.",
+      "participants": [
+        "dottie-underhill",
+        "anya",
+        "red-room",
+        "red-room-instructor-1937"
+      ],
+      "time": "1937",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-instructor-killing-order",
+      "type": "command",
+      "description": "The instructor signals to Dottie to kill Anya.",
+      "participants": [
+        "red-room-instructor-1937",
+        "dottie-underhill",
+        "anya"
+      ],
+      "partOf": [
+        "ac105-red-room-combat-training"
+      ],
+      "time": "1937",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-anya-death",
+      "type": "death",
+      "description": "Dottie kills Anya during the training exercise.",
+      "participants": [
+        "dottie-underhill",
+        "anya"
+      ],
+      "partOf": [
+        "ac105-red-room-combat-training"
+      ],
+      "causedBy": [
+        "ac105-instructor-killing-order"
+      ],
+      "time": "1937",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    }
+  ]
+}

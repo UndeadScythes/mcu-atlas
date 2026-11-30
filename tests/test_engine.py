@@ -78,6 +78,7 @@ def test_universal_identity(tmp_path):
     assert any("reserved for entities" in e for e in validate(records))
 
 def test_arbitrary_metadata_preservation(tmp_path):
+    write(tmp_path, "defaults.yaml", "version: 0\n")
     metadata = {"editorialNotes": ["Unresolved identity"], "nested": {"items": [1, True, None, {"x": "y"}]}, "participants": ["not-a-reference"]}
     import yaml
     write(tmp_path, "a.yaml", yaml.safe_dump({"id": "a", "type": "artefact", "metadata": metadata, "creation": {"metadata": metadata}}))

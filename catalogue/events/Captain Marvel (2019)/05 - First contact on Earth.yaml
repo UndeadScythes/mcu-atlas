@@ -1,0 +1,152 @@
+{
+  "events": [
+    {
+      "id": "carol-blockbuster-security-encounter",
+      "type": "encounter",
+      "description": "Carol encounters a human security guard and attempts to establish her whereabouts.",
+      "participants": [
+        "carol-danvers",
+        "blockbuster-security-guard"
+      ],
+      "location": "blockbuster-store-1995",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-communicator-construction",
+      "type": "creation",
+      "description": "Carol adapts terrestrial communications equipment to establish contact with the Kree.",
+      "participants": [
+        "carol-danvers",
+        "carol-modified-communicator"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-yon-rogg-earth-contact",
+      "type": "communication",
+      "description": "Carol reports her situation to Yon-Rogg, including the Skrulls' interest in Lawson.",
+      "participants": [
+        "carol-danvers",
+        "yon-rogg"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed"
+    },
+    {
+      "id": "shield-blockbuster-investigation",
+      "type": "investigation",
+      "description": "S.H.I.E.L.D. investigates the reported disturbance, bringing Fury and Coulson into contact with Carol.",
+      "participants": [
+        "nick-fury",
+        "phil-coulson",
+        "shield",
+        "carol-danvers"
+      ],
+      "location": "blockbuster-store-1995",
+      "evidence": "observed"
+    },
+    {
+      "id": "fury-carol-first-conversation",
+      "type": "conversation",
+      "description": "Fury questions Carol about her identity, origins and activities.",
+      "participants": [
+        "nick-fury",
+        "carol-danvers"
+      ],
+      "location": "blockbuster-store-1995",
+      "evidence": "observed",
+      "partOf": [
+        "shield-blockbuster-investigation"
+      ]
+    },
+    {
+      "id": "skrull-carol-earth-attack",
+      "type": "attack",
+      "description": "A disguised Skrull attacks Carol, prompting her to pursue him.",
+      "participants": [
+        "carol-danvers",
+        "skrull-train-infiltrator"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-skrull-los-angeles-pursuit",
+      "type": "pursuit",
+      "description": "Carol pursues the Skrull onto a passenger train.",
+      "participants": [
+        "carol-danvers",
+        "skrull-train-infiltrator"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-skrull-train-fight",
+      "type": "combat",
+      "description": "Carol identifies the Skrull disguised as an elderly woman and engages the infiltrator in combat.",
+      "participants": [
+        "carol-danvers",
+        "skrull-train-infiltrator"
+      ],
+      "location": "los-angeles-metro",
+      "evidence": "observed",
+      "partOf": [
+        "carol-skrull-los-angeles-pursuit"
+      ]
+    },
+    {
+      "id": "fury-carol-los-angeles-pursuit",
+      "type": "pursuit",
+      "description": "Fury follows Carol by car, accompanied by a Skrull impersonating Coulson.",
+      "participants": [
+        "nick-fury",
+        "carol-danvers",
+        "fury-1995-car",
+        "skrull-coulson-impersonator"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed"
+    },
+    {
+      "id": "coulson-fury-radio-contact",
+      "type": "communication",
+      "description": "Coulson contacts Fury remotely, revealing that Fury's passenger cannot be the real Coulson.",
+      "participants": [
+        "phil-coulson",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "fury-carol-los-angeles-pursuit"
+      ]
+    },
+    {
+      "id": "skrull-coulson-fury-attack",
+      "type": "attack",
+      "description": "The impersonator attacks Fury inside the vehicle.",
+      "participants": [
+        "nick-fury",
+        "skrull-coulson-impersonator",
+        "fury-1995-car"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "fury-skrull-car-crash",
+      "type": "collision",
+      "description": "The vehicle crashes. Fury survives, but the Skrull dies.",
+      "participants": [
+        "nick-fury",
+        "skrull-coulson-impersonator",
+        "fury-1995-car"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed",
+      "causedBy": [
+        "skrull-coulson-fury-attack"
+      ]
+    }
+  ]
+}

@@ -18,7 +18,7 @@ An unofficial, event-centric catalogue of Marvel Cinematic Universe continuity. 
 
 ## Status
 
-Design and catalogue bootstrap. No engine or verified comprehensive dataset yet.
+Incremental catalogue development with a Python normalisation and validation engine, automated CI and a deployed static catalogue browser. Coverage is partial and grows through editorial review; the browser is a derived projection of the catalogue.
 
 See [ontology](docs/ontology.md), [authoring](docs/authoring.md), [versioning](docs/versioning.md) and [roadmap](docs/roadmap.md).
 

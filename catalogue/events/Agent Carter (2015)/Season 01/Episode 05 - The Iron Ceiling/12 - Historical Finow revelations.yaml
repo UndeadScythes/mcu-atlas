@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "id": "ac105-stark-finow-visit",
+      "type": "journey",
+      "description": "Stark reportedly visits Finow following the massacre.",
+      "participants": [
+        "howard-stark"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "follows": [
+        "ac104-finow-massacre"
+      ],
+      "location": "finow"
+    },
+    {
+      "id": "ac105-stark-mcguinness-altercation",
+      "type": "confrontation",
+      "description": "Stark reportedly has a physical altercation with General McGuinness.",
+      "participants": [
+        "howard-stark",
+        "john-mcguinness"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "follows": [
+        "ac105-stark-finow-visit"
+      ]
+    },
+    {
+      "id": "ac105-stark-military-separation",
+      "type": "disassociation",
+      "description": "Stark reportedly terminates his professional relationship with the military.",
+      "participants": [
+        "howard-stark"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "follows": [
+        "ac105-stark-mcguinness-altercation"
+      ]
+    },
+    {
+      "id": "ac105-mcguinness-death",
+      "type": "death",
+      "description": "General McGuinness reportedly dies.",
+      "participants": [
+        "john-mcguinness"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "follows": [
+        "ac105-stark-mcguinness-altercation"
+      ]
+    }
+  ]
+}

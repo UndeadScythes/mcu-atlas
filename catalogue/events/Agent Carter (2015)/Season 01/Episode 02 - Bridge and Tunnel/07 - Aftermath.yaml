@@ -17,19 +17,10 @@ events:
     metadata:
       editorialNotes:
         - Verify episode attribution and scene details against primary footage.
-  - id: ssr-brannis-symbol-discovery
-    type: discovery
-    description: The SSR discovers the symbol drawn by Brannis.
-    participants: [ssr, brannis-heart-symbol]
-    time: '1946'
-    evidence: observed
-    metadata:
-      editorialNotes:
-        - Verify episode attribution and scene details against primary footage.
   - id: ssr-stark-car-connection-discovery
     type: discovery
-    description: The SSR discovers evidence connecting the damaged car to Howard Stark.
-    participants: [ssr, howard-stark, stark-refinery-escape-car]
+    description: The SSR recovers a licence plate associated with the damaged car.
+    participants: [ssr, stark-refinery-escape-car]
     time: '1946'
     evidence: observed
     metadata:
@@ -53,12 +44,27 @@ events:
     metadata:
       editorialNotes:
         - Verify episode attribution and scene details against primary footage.
-  - id: jarvis-stark-bridge-tunnel-report
-    type: communication
-    description: Jarvis informs Stark that Peggy is unaware of the full circumstances surrounding their activities.
-    participants: [edwin-jarvis, howard-stark, peggy-carter]
-    time: '1946'
-    evidence: observed
-    metadata:
-      editorialNotes:
-        - Verify episode attribution and scene details against primary footage.
+  - id: "peggy-brannis-symbol-erasure"
+    type: "erasure"
+    description: "Peggy erases the symbol drawn by Brannis."
+    participants: ["peggy-carter","brannis-heart-symbol"]
+    time: "1946"
+    evidence: "observed"
+  - id: "ssr-womens-footprints-discovery"
+    type: "discovery"
+    description: "The SSR discovers women's footprints at the scene."
+    participants: ["ssr"]
+    time: "1946"
+    evidence: "observed"
+  - id: "ssr-cosmopolitan-key-recovery"
+    type: "recovery"
+    description: "The SSR recovers the hotel room key."
+    participants: ["ssr","hotel-cosmopolitan-room-key"]
+    time: "1946"
+    evidence: "observed"
+  - id: "jarvis-peggy-injury-treatment"
+    type: "treatment"
+    description: "Jarvis treats Peggy's injuries."
+    participants: ["edwin-jarvis","peggy-carter"]
+    time: "1946"
+    evidence: "observed"

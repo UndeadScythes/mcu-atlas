@@ -13,8 +13,8 @@ events:
         type: discovery
         description: Johann Schmidt discovers the Tesseract.
         evidence: observed
-        precedes: [tonsberg-tesseract-acquisition]
       - id: tonsberg-tesseract-acquisition
+        follows: [tonsberg-tesseract-discovery]
         participants: [johann-schmidt, tesseract]
         type: acquisition
         description: Johann Schmidt takes possession of the Tesseract.

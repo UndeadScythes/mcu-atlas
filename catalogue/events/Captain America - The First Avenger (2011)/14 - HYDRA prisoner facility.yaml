@@ -5,7 +5,7 @@ events:
     type: capture
     description: HYDRA captures Bucky Barnes.
     evidence: inferred
-    partOf: hydra-107th-infantry-battle
+    partOf: [hydra-107th-infantry-battle]
     relationshipEvidence: inferred
   - id: bucky-barnes-hydra-experiment
     participants: [hydra, bucky-barnes]
@@ -19,32 +19,32 @@ events:
     type: liberation
     description: Steve Rogers frees Allied prisoners at the HYDRA facility.
     evidence: observed
-    partOf: steve-rogers-107th-rescue-mission
+    partOf: [steve-rogers-107th-rescue-mission]
   - id: steve-rogers-bucky-rescue
     participants: [steve-rogers, bucky-barnes]
     location: hydra-prisoner-facility
     type: rescue
     description: Steve Rogers rescues Bucky Barnes.
     evidence: observed
-    partOf: steve-rogers-107th-rescue-mission
+    partOf: [steve-rogers-107th-rescue-mission]
   - id: steve-rogers-schmidt-facility-confrontation
     participants: [steve-rogers, johann-schmidt]
     location: hydra-prisoner-facility
     type: confrontation
     description: Steve Rogers confronts Johann Schmidt at the facility.
     evidence: observed
-    partOf: steve-rogers-107th-rescue-mission
+    partOf: [steve-rogers-107th-rescue-mission]
   - id: schmidt-hydra-facility-destruction
     participants: [johann-schmidt]
     location: hydra-prisoner-facility
     type: destruction
     description: Johann Schmidt initiates the destruction of the HYDRA facility.
     evidence: observed
-    partOf: steve-rogers-107th-rescue-mission
+    partOf: [steve-rogers-107th-rescue-mission]
   - id: schmidt-zola-facility-escape
     participants: [johann-schmidt, arnim-zola]
     location: hydra-prisoner-facility
     type: escape
     description: Johann Schmidt and Arnim Zola escape the facility.
     evidence: observed
-    partOf: steve-rogers-107th-rescue-mission
+    partOf: [steve-rogers-107th-rescue-mission]

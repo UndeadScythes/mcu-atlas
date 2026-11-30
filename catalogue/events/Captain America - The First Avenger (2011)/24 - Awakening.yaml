@@ -5,15 +5,15 @@ events:
     type: state-transition
     description: Steve Rogers enters a prolonged state of suspended animation following the Valkyrie crash. The exact onset, mechanism and degree of biological ageing are not established.
     evidence: inferred
-    precedes: [steve-rogers-arctic-recovery]
   - id: steve-rogers-arctic-recovery
+    follows: [steve-rogers-suspended-animation-onset]
     participants: [steve-rogers]
     location: arctic
     type: recovery
     description: Steve Rogers is recovered from the Arctic.
     evidence: inferred
-    precedes: [steve-rogers-awakening]
   - id: steve-rogers-awakening
+    follows: [steve-rogers-arctic-recovery]
     participants: [steve-rogers]
     location: shield-recovery-facility
     type: state-transition

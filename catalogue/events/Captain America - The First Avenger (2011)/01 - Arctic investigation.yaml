@@ -6,8 +6,8 @@ events:
     type: discovery
     description: A jet buried in Arctic ice is discovered.
     evidence: reported
-    precedes: [arctic-jet-investigation]
   - id: arctic-jet-investigation
+    follows: [arctic-jet-discovery]
     participants: [valkyrie]
     type: investigation
     description: Investigators examine the buried jet and enter its interior.

@@ -6,7 +6,7 @@ events:
     type: battle
     description: Steve Rogers and Allied forces assault HYDRA headquarters.
     evidence: observed
-    partOf: howling-commandos-hydra-campaign
+    partOf: [howling-commandos-hydra-campaign]
     events:
       - id: valkyrie-launch
         participants: [johann-schmidt, valkyrie]

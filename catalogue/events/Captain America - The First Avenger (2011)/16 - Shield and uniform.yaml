@@ -5,8 +5,8 @@ events:
     type: creation
     description: The circular vibranium shield is manufactured.
     evidence: inferred
-    precedes: [steve-rogers-vibranium-shield-acquisition]
   - id: steve-rogers-vibranium-shield-acquisition
+    follows: [captain-america-vibranium-shield-creation]
     participants: [steve-rogers, captain-america-vibranium-shield]
     type: acquisition
     description: Steve Rogers selects the circular vibranium shield for his use.

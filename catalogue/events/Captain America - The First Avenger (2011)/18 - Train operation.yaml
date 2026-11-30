@@ -5,7 +5,7 @@ events:
     type: operation
     description: The Howling Commandos undertake an operation against a train carrying Arnim Zola.
     evidence: observed
-    partOf: howling-commandos-hydra-campaign
+    partOf: [howling-commandos-hydra-campaign]
     events:
       - id: bucky-barnes-train-fall
         participants: [bucky-barnes, hydra-zola-train]

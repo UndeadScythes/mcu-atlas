@@ -5,8 +5,8 @@ events:
     type: agreement
     description: Steve Rogers and Peggy Carter arrange a future dance while communicating over the radio.
     evidence: observed
-    precedes: [valkyrie-arctic-crash]
   - id: valkyrie-arctic-crash
+    follows: [steve-rogers-peggy-carter-dance-agreement]
     participants: [steve-rogers, valkyrie]
     location: arctic
     type: crash

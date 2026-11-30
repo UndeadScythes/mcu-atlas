@@ -15,8 +15,8 @@ events:
         type: meeting
         description: Steve Rogers meets Abraham Erskine at a military recruitment centre.
         evidence: observed
-        precedes: [erskine-steve-rogers-military-acceptance]
       - id: erskine-steve-rogers-military-acceptance
+        follows: [steve-rogers-abraham-erskine-meeting]
         participants: [abraham-erskine, steve-rogers]
         type: acceptance
         description: Abraham Erskine approves Steve Rogers for military service.

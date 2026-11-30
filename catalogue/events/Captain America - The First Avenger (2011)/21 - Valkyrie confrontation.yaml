@@ -5,21 +5,21 @@ events:
     type: combat
     description: Steve Rogers confronts Johann Schmidt aboard the Valkyrie.
     evidence: observed
-    precedes: [johann-schmidt-tesseract-interaction]
   - id: johann-schmidt-tesseract-interaction
+    follows: [steve-rogers-johann-schmidt-valkyrie-combat]
     participants: [johann-schmidt, tesseract]
     type: interaction
     description: Johann Schmidt physically handles the Tesseract.
     evidence: observed
-    causes: [johann-schmidt-valkyrie-disappearance]
-    relationshipEvidence: inferred
   - id: johann-schmidt-valkyrie-disappearance
+    causedBy: [johann-schmidt-tesseract-interaction]
+    relationshipEvidence: inferred
     participants: [johann-schmidt, tesseract]
     type: disappearance
     description: Johann Schmidt disappears following contact with the Tesseract. His fate and destination are not established by this scene.
     evidence: observed
-    precedes: [tesseract-valkyrie-fall]
   - id: tesseract-valkyrie-fall
+    follows: [johann-schmidt-valkyrie-disappearance]
     participants: [tesseract, valkyrie]
     type: fall
     description: The Tesseract burns through the Valkyrie's hull and falls towards the ocean.

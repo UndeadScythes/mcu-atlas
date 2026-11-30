@@ -5,8 +5,8 @@ events:
     type: coercion
     description: Johann Schmidt coerces Abraham Erskine into developing his super-soldier serum.
     evidence: reported
-    precedes: [schmidt-super-soldier-experiment]
   - id: schmidt-super-soldier-experiment
+    follows: [schmidt-erskine-serum-coercion]
     participants: [johann-schmidt]
     type: experiment
     description: Johann Schmidt administers the experimental serum to himself.

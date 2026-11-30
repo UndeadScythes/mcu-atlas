@@ -34,8 +34,8 @@ events:
         type: capture
         description: Steve Rogers apprehends Heinz Kruger.
         evidence: observed
-        precedes: [heinz-kruger-death]
   - id: heinz-kruger-death
+    follows: [heinz-kruger-capture]
     participants: [heinz-kruger]
     location: brooklyn
     type: death

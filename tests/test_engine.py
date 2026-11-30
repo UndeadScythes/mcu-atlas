@@ -1,0 +1,41 @@
+import pytest
+from engine.normaliser import normalise
+from engine.validator import index, validate
+
+def write(root, path, text):
+    file = root / path
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(text, encoding="utf-8")
+
+def test_context_and_implicit_events(tmp_path):
+    write(tmp_path, "defaults.yaml", "version: 0\nuniverse: u\ncalendar: gregorian\n")
+    write(tmp_path, "universe.yaml", "id: u\ntype: universe\n")
+    write(tmp_path, "person.yaml", "id: p\ntype: character\nbirth: {}\n")
+    write(tmp_path, "nested/defaults.yaml", "location: unknown\n")
+    write(tmp_path, "nested/production.yaml", "id: film\n")
+    write(tmp_path, "nested/scene.yaml", "events:\n- id: e\n  type: example\n  participants: [p]\n  events:\n  - id: child\n    type: example\n")
+    records = normalise(tmp_path)
+    by_id = index(records)
+    assert not validate(records)
+    assert "universe" not in by_id["u"]
+    assert by_id["p.birth"]["participants"] == ["p"]
+    assert by_id["child"]["partOf"] == "e"
+    assert by_id["child"]["location"] == "unknown"
+    assert by_id["child"]["_production"]["id"] == "film"
+
+def test_duplicate_ids(tmp_path):
+    for name in ("a", "b"):
+        write(tmp_path, name+".yaml", "id: x\ntype: character\n")
+    with pytest.raises(ValueError, match="Duplicate id"):
+        index(normalise(tmp_path))
+
+def test_missing_reference(tmp_path):
+    write(tmp_path, "events.yaml", "events:\n- id: e\n  type: example\n  version: 0\n  participants: [missing]\n")
+    assert "unresolved participants" in validate(normalise(tmp_path))[0]
+
+def test_reuse_lifecycle_event(tmp_path):
+    write(tmp_path, "a.yaml", "id: a\ntype: artefact\ncreation: {event: e}\n")
+    write(tmp_path, "e.yaml", "events:\n- id: e\n  type: creation\n  version: 0\n")
+    records = normalise(tmp_path)
+    assert len(records) == 2
+    assert not validate(records)

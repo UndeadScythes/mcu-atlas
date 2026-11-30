@@ -1,0 +1,99 @@
+{
+  "events": [
+    {
+      "id": "ac105-sousa-record-inspection",
+      "type": "inspection",
+      "description": "Sousa examines Peggy's personnel records and identifies her previous shoulder wounds.",
+      "participants": [
+        "daniel-sousa",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-sousa-photo-comparison",
+      "type": "investigation",
+      "description": "Sousa compares Peggy's scars with those visible in photographs of the unidentified blonde woman.",
+      "participants": [
+        "daniel-sousa",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-sousa-peggy-identification",
+      "type": "inference",
+      "description": "Sousa concludes that Peggy is likely the woman he has been investigating.",
+      "participants": [
+        "daniel-sousa",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "enabledBy": [
+        "ac105-sousa-scar-observation",
+        "ac105-sousa-photo-comparison"
+      ]
+    },
+    {
+      "id": "ac105-dooley-journalist-interview",
+      "type": "interview",
+      "description": "Dooley questions a journalist who investigated the Finow massacre.",
+      "participants": [
+        "roger-dooley",
+        "finow-journalist"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-finow-coverup-testimony",
+      "type": "testimony",
+      "description": "The journalist describes evidence of a cover-up involving Stark and the military.",
+      "participants": [
+        "roger-dooley",
+        "finow-journalist",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-dooley-journalist-interview"
+      ]
+    },
+    {
+      "id": "ac105-dooley-jarvis-interview",
+      "type": "interview",
+      "description": "Dooley questions Jarvis about Stark's involvement and his altercation with General McGuinness.",
+      "participants": [
+        "roger-dooley",
+        "edwin-jarvis",
+        "howard-stark",
+        "john-mcguinness"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-dooley-contact-offer",
+      "type": "communication",
+      "description": "Dooley provides Jarvis with contact details and invites Stark to explain his side of events.",
+      "participants": [
+        "roger-dooley",
+        "edwin-jarvis",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    }
+  ]
+}

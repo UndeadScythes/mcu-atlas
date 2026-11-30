@@ -1,0 +1,65 @@
+events:
+  - id: jones-nitramene-radiation-disclosure
+    type: disclosure
+    description: Hugh Jones informs the SSR of the relationship between nitramene and vita-radiation.
+    participants: [hugh-jones, ssr, nitramene]
+    time: '1946'
+    evidence: observed
+  - id: ssr-roxxon-radiation-screening
+    type: investigation
+    description: The SSR conducts radiation screening of Roxxon employees.
+    participants: [ssr, roxxon]
+    time: '1946'
+    evidence: observed
+  - id: peggy-radiation-contaminated-watch-disposal
+    type: disposal
+    description: Peggy discovers residual radiation on her wristwatch and discards it.
+    participants: [peggy-carter]
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Was this the same watch as peggy-safe-cracking-watch?
+  - id: peggy-van-ert-recognition
+    type: recognition
+    description: Peggy recognises Miles Van Ert from her undercover refinery investigation.
+    participants: [peggy-carter, miles-van-ert]
+    time: '1946'
+    evidence: observed
+  - id: ssr-van-ert-arrest
+    type: arrest
+    description: The SSR arrests Van Ert.
+    participants: [ssr, miles-van-ert]
+    time: '1946'
+    evidence: observed
+  - id: thompson-van-ert-interrogation
+    type: interrogation
+    description: Thompson violently interrogates Van Ert and obtains Brannis's identity.
+    participants: [jack-thompson, miles-van-ert, leet-brannis]
+    time: '1946'
+    evidence: observed
+  - id: jarvis-stark-car-disposal
+    type: disposal
+    description: Jarvis reports abandoning Stark's damaged car in Hoboken with the keys in the ignition.
+    participants: [edwin-jarvis, stark-refinery-escape-car]
+    location: hoboken-new-jersey
+    time: '1946'
+    evidence: reported
+  - id: ssr-brannis-immigration-search
+    type: investigation
+    description: The SSR searches immigration records for Leet Brannis without finding a match.
+    participants: [ssr, leet-brannis]
+    time: '1946'
+    evidence: reported
+  - id: sousa-mcfee-address-discovery
+    type: discovery
+    description: Sousa independently obtains McFee's name and residential address from Daisy Clover Dairy.
+    participants: [daniel-sousa, sheldon-mcfee, daisy-clover-dairy, sheldon-mcfee-residence]
+    time: '1946'
+    evidence: observed
+  - id: colleen-killer-buyer-location-report
+    type: communication
+    description: Colleen's killer reports locating the nitramene buyer and proceeds to intercept him.
+    participants: [colleen-obrien-killer, remote-typewriter]
+    time: '1946'
+    evidence: observed

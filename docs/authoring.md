@@ -50,3 +50,9 @@ Entities may declare an editorially preferred name, a list of aliases and/or an 
 ## Theorised occurrences
 
 Event evidence may be theorised when an occurrence rests on a speculative interpretation not sufficiently established by source material, including community theories. Community acceptance is distinct from evidential basis and does not establish canonical truth. Catalogue inclusion still requires editorial approval. Reports may filter evidence classifications independently; pipeline benchmark reports include all classifications, including theorised, by default.
+
+## Record metadata and unresolved references
+
+All entity and event records may include an optional metadata mapping with arbitrary keys and nested values. Metadata has no inherent fictional semantics; references within it do not establish relationships. Engines tolerate unknown metadata; renderers may ignore or extract it. Metadata edits do not increment event-type versions. Do not use metadata as a substitute for fictional facts needed by semantic processing.
+
+Record established occurrences even when participant identities are unresolved. Omit unsupported references and preserve descriptive information. The optional metadata.editorialNotes list is an authoring convention for research questions, not a reserved semantic field. Resolve references later when evidence warrants it. Disposal does not imply destruction, ownership transfer or recovery.

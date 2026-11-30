@@ -3,6 +3,9 @@ title: Common event contract
 type: object
 required: [id, type, version]
 properties:
+  metadata:
+    type: object
+    additionalProperties: true
   id: {$ref: '#/$defs/identifier'}
   type: {$ref: '#/$defs/identifier'}
   version: {type: integer, minimum: 0}

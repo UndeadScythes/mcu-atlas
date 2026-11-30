@@ -3,6 +3,9 @@ title: Common entity contract
 type: object
 required: [id, type]
 properties:
+  metadata:
+    type: object
+    additionalProperties: true
   id: {$ref: '#/$defs/nonempty'}
   type: {$ref: '#/$defs/nonempty'}
   name: {$ref: '#/$defs/nonempty'}

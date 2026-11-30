@@ -1,0 +1,51 @@
+events:
+  - id: peggy-jarvis-mcfee-residence-arrival
+    type: arrival
+    description: Peggy and Jarvis arrive at McFee's residence.
+    participants: [peggy-carter, edwin-jarvis]
+    location: sheldon-mcfee-residence
+    time: '1946'
+    evidence: observed
+  - id: peggy-missing-nitramene-cargo-discovery
+    type: discovery
+    description: Peggy discovers the missing dairy truck and its nitramene cargo.
+    participants: [peggy-carter, brannis-nitramene-truck, brannis-nitramene-cargo]
+    location: sheldon-mcfee-residence
+    time: '1946'
+    evidence: observed
+  - id: peggy-brannis-mcfee-confrontation
+    type: confrontation
+    description: Peggy confronts Brannis.
+    participants: [peggy-carter, leet-brannis]
+    location: sheldon-mcfee-residence
+    time: '1946'
+    evidence: observed
+  - id: brannis-leviathan-protection-agreement
+    type: agreement
+    description: Brannis agrees to provide information about Leviathan in exchange for protection.
+    participants: [leet-brannis, peggy-carter, leviathan]
+    location: sheldon-mcfee-residence
+    time: '1946'
+    evidence: observed
+    metadata:
+      editorialNotes:
+        - Confirm the precise terms of the agreement against the production.
+  - id: colleen-killer-mcfee-residence-arrival
+    type: arrival
+    description: Colleen's killer arrives at McFee's residence.
+    participants: [colleen-obrien-killer]
+    location: sheldon-mcfee-residence
+    time: '1946'
+    evidence: observed
+  - id: peggy-jarvis-brannis-truck-escape
+    type: escape
+    description: Peggy, Jarvis and Brannis flee in the dairy truck.
+    participants: [peggy-carter, edwin-jarvis, leet-brannis, brannis-nitramene-truck]
+    time: '1946'
+    evidence: observed
+  - id: colleen-killer-dairy-truck-pursuit
+    type: pursuit
+    description: Colleen's killer pursues the fleeing group.
+    participants: [colleen-obrien-killer, peggy-carter, edwin-jarvis, leet-brannis, brannis-nitramene-truck]
+    time: '1946'
+    evidence: observed

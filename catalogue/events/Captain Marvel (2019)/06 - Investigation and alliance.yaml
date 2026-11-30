@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "shield-skrull-autopsy",
+      "type": "autopsy",
+      "description": "S.H.I.E.L.D. examines the dead Skrull's body, providing Fury further evidence of extraterrestrial infiltration.",
+      "participants": [
+        "nick-fury",
+        "skrull-coulson-impersonator",
+        "shield"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "talos-keller-impersonation",
+      "type": "impersonation",
+      "description": "Talos assumes Keller's appearance and infiltrates S.H.I.E.L.D.",
+      "participants": [
+        "talos"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "talos-fury-investigation-command",
+      "type": "command",
+      "description": "While impersonating Keller, Talos instructs Fury to investigate Carol and the extraterrestrial threat.",
+      "participants": [
+        "talos",
+        "nick-fury",
+        "shield"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-civilian-clothing-acquisition",
+      "type": "acquisition",
+      "description": "Carol obtains terrestrial clothing to make herself less conspicuous.",
+      "participants": [
+        "carol-danvers",
+        "carol-earth-clothing"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-motorcycle-theft",
+      "type": "theft",
+      "description": "Carol takes a motorcycle without its owner's permission.",
+      "participants": [
+        "carol-danvers",
+        "carol-stolen-motorcycle"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-lawson-earth-investigation",
+      "type": "investigation",
+      "description": "Carol searches for locations and information corresponding to memories accessed during the Skrull interrogation.",
+      "participants": [
+        "carol-danvers",
+        "mar-vell"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-pancho-bar-visit",
+      "type": "visit",
+      "description": "Carol visits the bar she recognises from her memories.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "location": "pancho-bar",
+      "evidence": "observed",
+      "partOf": [
+        "carol-lawson-earth-investigation"
+      ]
+    },
+    {
+      "id": "fury-carol-pancho-encounter",
+      "type": "encounter",
+      "description": "Fury locates Carol and approaches her.",
+      "participants": [
+        "nick-fury",
+        "carol-danvers"
+      ],
+      "location": "pancho-bar",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-identity-verification",
+      "type": "verification",
+      "description": "Carol questions Fury about his personal history and demonstrates her powers as they attempt to establish that neither is a Skrull impersonator.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "location": "pancho-bar",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-cooperation-agreement",
+      "type": "agreement",
+      "description": "Fury agrees to assist Carol in investigating Lawson and Project P.E.G.A.S.U.S.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "location": "pancho-bar",
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-fury-pegasus-journey",
+      "type": "journey",
+      "description": "The pair travel to the classified research facility to investigate Lawson's activities.",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "from": {
+        "location": "pancho-bar"
+      },
+      "to": {
+        "location": "pegasus-facility"
+      }
+    }
+  ]
+}

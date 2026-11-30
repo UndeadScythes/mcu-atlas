@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "id": "ac105-fennhoff-ssr-custody",
+      "type": "custody",
+      "description": "Fennhoff enters SSR custody following his arrival in the United States.",
+      "participants": [
+        "johann-fennhoff",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-peggy-recognition",
+      "type": "recognition",
+      "description": "Peggy receives acknowledgement from SSR colleagues for her contribution to the mission.",
+      "participants": [
+        "peggy-carter",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-thompson-drinks-invitation",
+      "type": "invitation",
+      "description": "Thompson invites Peggy to join the other agents for drinks.",
+      "participants": [
+        "jack-thompson",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-dottie-apartment-entry",
+      "type": "infiltration",
+      "description": "Dottie covertly enters Peggy's apartment using the acquired key.",
+      "participants": [
+        "dottie-underhill",
+        "peggy-griffith-apartment-key"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment",
+      "enabledBy": [
+        "ac105-apartment-key-acquisition"
+      ]
+    },
+    {
+      "id": "ac105-dottie-apartment-search",
+      "type": "search",
+      "description": "Dottie searches Peggy's belongings.",
+      "participants": [
+        "dottie-underhill"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "peggy-griffith-apartment"
+    },
+    {
+      "id": "ac105-dottie-self-restraint",
+      "type": "restraint",
+      "description": "Dottie restrains herself to her bed before sleeping.",
+      "participants": [
+        "dottie-underhill"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "griffith-hotel"
+    }
+  ]
+}

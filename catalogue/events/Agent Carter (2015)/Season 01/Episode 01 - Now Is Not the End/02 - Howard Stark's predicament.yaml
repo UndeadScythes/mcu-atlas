@@ -1,0 +1,16 @@
+events:
+  - id: howard-stark-inventions-theft
+    type: theft
+    description: Howard Stark's inventions are stolen; the number of separate thefts is not established here.
+    participants: [howard-stark]
+    evidence: reported
+  - id: howard-stark-weapons-sale-accusation
+    type: accusation
+    description: Howard Stark is accused of selling weapons to enemies of the United States.
+    participants: [howard-stark]
+    evidence: reported
+  - id: howard-stark-becomes-fugitive
+    type: occurrence
+    description: Howard Stark becomes a fugitive.
+    participants: [howard-stark]
+    evidence: reported

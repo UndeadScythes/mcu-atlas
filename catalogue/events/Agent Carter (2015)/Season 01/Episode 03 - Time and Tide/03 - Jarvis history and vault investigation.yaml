@@ -1,0 +1,136 @@
+events:
+  - id: "peggy-angie-invitation-decline"
+    type: "communication"
+    description: "Peggy declines Angie's invitation to socialise, concealing her plans."
+    participants: ["peggy-carter","angie-martinelli"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-angie-dottie-introduction"
+    type: "introduction"
+    description: "Peggy and Angie are introduced to Dottie Underhill."
+    participants: ["peggy-carter","angie-martinelli","dottie-underhill"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-jarvis-vault-breach-examination"
+    type: "investigation"
+    description: "Peggy and Jarvis examine the breach in Stark's vault."
+    participants: ["peggy-carter","edwin-jarvis"]
+    location: "stark-vault"
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-jarvis-storm-drain-journey"
+    type: "journey"
+    description: "Peggy and Jarvis descend into the storm drains."
+    participants: ["peggy-carter","edwin-jarvis"]
+    location: "new-york-storm-drain-system"
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-floodwater-transport-deduction"
+    type: "deduction"
+    description: "Peggy deduces that floodwater could have transported the stolen inventions."
+    participants: ["peggy-carter","edwin-jarvis"]
+    time: "1946"
+    evidence: "observed"
+  - id: "thompson-demidov-identification"
+    type: "discovery"
+    description: "Thompson identifies the deceased assassin as Sasha Demidov."
+    participants: ["jack-thompson","colleen-obrien-killer"]
+    time: "1946"
+    evidence: "observed"
+  - id: "krzeminski-sousa-peggy-discouragement"
+    type: "communication"
+    description: "Krzeminski discourages Sousa from pursuing a relationship with Peggy."
+    participants: ["ray-krzeminski","daniel-sousa","peggy-carter"]
+    time: "1946"
+    evidence: "observed"
+  - id: "jarvis-peggy-personal-history-disclosure"
+    type: "communication"
+    description: "Jarvis recounts his military service and the circumstances surrounding his assistance to Ana and Stark's intervention."
+    participants: ["edwin-jarvis","peggy-carter"]
+    time: "1946"
+    evidence: "observed"
+  - id: "peggy-heartbreak-identification"
+    type: "discovery"
+    description: "Peggy identifies a vessel bearing a marking matching Brannis's drawing."
+    participants: ["peggy-carter","heartbreak","brannis-heart-symbol"]
+    time: "1946"
+    evidence: "observed"
+  - id: "jarvis-british-army-service"
+    type: "service"
+    description: "Jarvis serves in the British Army under a general and travels to Budapest before the war."
+    participants: ["edwin-jarvis","british-army","jarvis-commanding-general"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-ana-meeting"
+    type: "meeting"
+    description: "Jarvis meets Ana before the outbreak of the Second World War."
+    participants: ["edwin-jarvis","ana-jarvis"]
+    location: "budapest"
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-general-ana-assistance-refusal"
+    type: "refusal"
+    description: "The general refuses to authorise documents providing Ana safe passage."
+    participants: ["jarvis-commanding-general","edwin-jarvis","ana-jarvis"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-transit-document-forgery"
+    type: "forgery"
+    description: "Jarvis forges the general's signature on transit documents intended to assist Ana."
+    participants: ["edwin-jarvis","jarvis-commanding-general","ana-jarvis","jarvis-ana-transit-letters"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-forgery-arrest"
+    type: "arrest"
+    description: "Jarvis is arrested after his forgery is discovered."
+    participants: ["edwin-jarvis"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-treason-charge"
+    type: "charge"
+    description: "Jarvis is charged with treason."
+    participants: ["edwin-jarvis"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-army-discharge"
+    type: "discharge"
+    description: "Jarvis is dishonourably discharged from the British Army."
+    participants: ["edwin-jarvis","british-army"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "stark-jarvis-intervention"
+    type: "intervention"
+    description: "Stark uses his influence to assist Jarvis and Ana."
+    participants: ["howard-stark","edwin-jarvis","ana-jarvis"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-treason-charge-dismissal"
+    type: "dismissal"
+    description: "Jarvis's treason charge is dropped."
+    participants: ["edwin-jarvis"]
+    time: "unknown"
+    evidence: "reported"
+    enabledBy: ["stark-jarvis-intervention"]
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-ana-america-relocation"
+    type: "relocation"
+    description: "Jarvis and Ana relocate to America."
+    participants: ["edwin-jarvis","ana-jarvis"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
+  - id: "jarvis-ana-marriage"
+    type: "marriage"
+    description: "Jarvis and Ana marry."
+    participants: ["edwin-jarvis","ana-jarvis"]
+    time: "unknown"
+    evidence: "reported"
+    metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}

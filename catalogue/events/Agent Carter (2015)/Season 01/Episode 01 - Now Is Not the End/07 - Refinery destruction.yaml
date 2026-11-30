@@ -32,7 +32,7 @@ events:
     description: Brannis escapes with a truckload of nitramene weapons.
     time: '1946'
     location: roxxon-nitramene-refinery
-    participants: [leet-brannis, brannis-nitramene-truck]
+    participants: [leet-brannis, brannis-nitramene-truck, brannis-nitramene-cargo]
     evidence: observed
   - id: peggy-jarvis-refinery-escape
     type: escape

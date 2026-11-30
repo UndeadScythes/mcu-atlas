@@ -1,0 +1,221 @@
+{
+  "events": [
+    {
+      "id": "ac106-female-operative-theory",
+      "type": "inference",
+      "description": "Peggy suspects a female operative infiltrated Stark's circle.",
+      "participants": [
+        "peggy-carter",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-acquaintances-search",
+      "type": "investigation",
+      "description": "Peggy and Jarvis investigate Stark's former romantic acquaintances.",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-dentist-killing",
+      "type": "killing",
+      "description": "Dottie kills a dentist and occupies his office.",
+      "participants": [
+        "dottie-underhill",
+        "honicky"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-dooley-interview",
+      "type": "interview",
+      "description": "Dooley questions Fennhoff.",
+      "participants": [
+        "roger-dooley",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-morse-contact",
+      "type": "communication",
+      "description": "Dottie signals Fennhoff from across the street.",
+      "participants": [
+        "dottie-underhill",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-peggy-killing-order",
+      "type": "order",
+      "description": "Fennhoff directs Dottie to kill Peggy.",
+      "participants": [
+        "johann-fennhoff",
+        "dottie-underhill",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-sousa-disclosure",
+      "type": "communication",
+      "description": "Sousa informs Dooley of his identification of Peggy.",
+      "participants": [
+        "daniel-sousa",
+        "roger-dooley",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-peggy-pursuit",
+      "type": "investigation",
+      "description": "The SSR mobilises to apprehend Peggy.",
+      "participants": [
+        "ssr",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-yauch-hypnosis",
+      "type": "hypnosis",
+      "description": "Fennhoff hypnotises Yauch.",
+      "participants": [
+        "johann-fennhoff",
+        "agent-yauch"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-weapons-access-disclosure",
+      "type": "communication",
+      "description": "Yauch reveals restrictions on accessing Stark's inventions.",
+      "participants": [
+        "agent-yauch",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-exit-disclosure",
+      "type": "communication",
+      "description": "Yauch reveals SSR exit routes.",
+      "participants": [
+        "agent-yauch",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-yauch-death",
+      "type": "death",
+      "description": "Yauch dies following Fennhoff's hypnotic instructions.",
+      "participants": [
+        "agent-yauch",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-agents-confrontation",
+      "type": "combat",
+      "description": "Peggy fights pursuing SSR agents while accompanied by Jarvis.",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-blood-retrieval",
+      "type": "retrieval",
+      "description": "Peggy retrieves Steve's blood.",
+      "participants": [
+        "peggy-carter",
+        "steve-blood-vial"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-angie-concealment",
+      "type": "concealment",
+      "description": "Angie helps conceal Peggy from searching agents.",
+      "participants": [
+        "angie-martinelli",
+        "peggy-carter",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-dottie-sedation",
+      "type": "attack",
+      "description": "Dottie incapacitates Peggy using sedative lipstick.",
+      "participants": [
+        "dottie-underhill",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-dottie-identification",
+      "type": "inference",
+      "description": "Peggy notices Dottie's wrist scars.",
+      "participants": [
+        "peggy-carter",
+        "dottie-underhill"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-dottie-interruption",
+      "type": "interruption",
+      "description": "Arriving agents interrupt Dottie's attack.",
+      "participants": [
+        "dottie-underhill",
+        "peggy-carter",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac106-peggy-arrest",
+      "type": "arrest",
+      "description": "SSR agents arrest Peggy.",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "jack-thompson",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    }
+  ]
+}

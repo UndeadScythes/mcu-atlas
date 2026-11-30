@@ -1,0 +1,156 @@
+{
+  "events": [
+    {
+      "id": "ac107-peggy-interrogation",
+      "type": "interrogation",
+      "description": "SSR agents interrogate Peggy.",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "jack-thompson",
+        "roger-dooley"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-jarvis-false-confession",
+      "type": "deception",
+      "description": "Jarvis presents a purported confession from Stark.",
+      "participants": [
+        "edwin-jarvis",
+        "howard-stark",
+        "peggy-carter",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-morse-observation",
+      "type": "observation",
+      "description": "Peggy observes Fennhoff communicating with Dottie.",
+      "participants": [
+        "peggy-carter",
+        "johann-fennhoff",
+        "dottie-underhill"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-peggy-disclosure",
+      "type": "testimony",
+      "description": "Peggy explains her covert investigation to the SSR.",
+      "participants": [
+        "peggy-carter",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-dooley-hypnosis",
+      "type": "hypnosis",
+      "description": "Fennhoff hypnotises Dooley.",
+      "participants": [
+        "johann-fennhoff",
+        "roger-dooley"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-invention-theft",
+      "type": "theft",
+      "description": "Fennhoff obtains Stark's gas through Dooley.",
+      "participants": [
+        "johann-fennhoff",
+        "roger-dooley",
+        "midnight-oil"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-vest-placement",
+      "type": "attachment",
+      "description": "Fennhoff leaves Dooley wearing an experimental vest.",
+      "participants": [
+        "johann-fennhoff",
+        "roger-dooley",
+        "stark-experimental-vest"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-vest-assessment",
+      "type": "inspection",
+      "description": "Jarvis determines the vest cannot safely be deactivated.",
+      "participants": [
+        "edwin-jarvis",
+        "roger-dooley",
+        "stark-experimental-vest"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-dooley-sacrifice",
+      "type": "sacrifice",
+      "description": "Dooley removes himself from the other agents to protect them.",
+      "participants": [
+        "roger-dooley",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-vest-detonation",
+      "type": "explosion",
+      "description": "The vest explodes and kills Dooley.",
+      "participants": [
+        "roger-dooley",
+        "stark-experimental-vest"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-cinema-test",
+      "type": "experiment",
+      "description": "Dottie and Fennhoff release the gas inside a cinema.",
+      "participants": [
+        "dottie-underhill",
+        "johann-fennhoff",
+        "midnight-oil",
+        "midnight-oil-cinema"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-cinema-violence",
+      "type": "combat",
+      "description": "Exposed patrons turn violently against one another.",
+      "participants": [
+        "midnight-oil",
+        "midnight-oil-cinema"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac107-cinema-aftermath-discovery",
+      "type": "discovery",
+      "description": "An usher discovers the dead patrons.",
+      "participants": [
+        "midnight-oil-cinema"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    }
+  ]
+}

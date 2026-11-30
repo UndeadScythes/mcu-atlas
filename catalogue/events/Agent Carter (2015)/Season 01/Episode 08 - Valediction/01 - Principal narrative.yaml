@@ -1,0 +1,334 @@
+{
+  "events": [
+    {
+      "id": "ac108-cinema-investigation",
+      "type": "investigation",
+      "description": "The SSR investigates the cinema deaths.",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "jack-thompson",
+        "ssr",
+        "midnight-oil-cinema"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-fennhoff-identification",
+      "type": "identification",
+      "description": "The SSR establishes Ivchenko's identity as Johann Fennhoff.",
+      "participants": [
+        "ssr",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-stark-return",
+      "type": "arrival",
+      "description": "Stark returns to assist the investigation.",
+      "participants": [
+        "howard-stark",
+        "edwin-jarvis",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-midnight-oil-development",
+      "type": "production",
+      "description": "Stark develops Midnight Oil as an aid for exhausted soldiers.",
+      "participants": [
+        "howard-stark",
+        "midnight-oil"
+      ],
+      "time": "unknown",
+      "evidence": "reported"
+    },
+    {
+      "id": "ac108-midnight-oil-effects",
+      "type": "discovery",
+      "description": "Stark discovers dangerous effects of the compound.",
+      "participants": [
+        "howard-stark",
+        "midnight-oil"
+      ],
+      "time": "unknown",
+      "evidence": "reported"
+    },
+    {
+      "id": "ac108-midnight-oil-theft",
+      "type": "theft",
+      "description": "The American military obtains Midnight Oil without Stark's permission.",
+      "participants": [
+        "united-states-army",
+        "midnight-oil",
+        "howard-stark"
+      ],
+      "time": "unknown",
+      "evidence": "reported"
+    },
+    {
+      "id": "ac108-finow-gas-use",
+      "type": "deployment",
+      "description": "Midnight Oil is reportedly used at Finow.",
+      "participants": [
+        "midnight-oil",
+        "united-states-army",
+        "soviet-military"
+      ],
+      "time": "unknown",
+      "evidence": "reported",
+      "location": "finow"
+    },
+    {
+      "id": "ac108-stark-bait-proposal",
+      "type": "proposal",
+      "description": "Stark offers himself as bait.",
+      "participants": [
+        "howard-stark",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-press-conference",
+      "type": "communication",
+      "description": "The SSR publicly announces the withdrawal of charges against Stark.",
+      "participants": [
+        "howard-stark",
+        "jack-thompson",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-diversion",
+      "type": "deception",
+      "description": "Dottie creates an apparent assassination attempt as a diversion.",
+      "participants": [
+        "dottie-underhill",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-stark-abduction",
+      "type": "abduction",
+      "description": "Stark is abducted by a police officer under Fennhoff's influence.",
+      "participants": [
+        "howard-stark",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-stark-hypnosis",
+      "type": "hypnosis",
+      "description": "Fennhoff hypnotises Stark into believing he can rescue Steve Rogers.",
+      "participants": [
+        "johann-fennhoff",
+        "howard-stark",
+        "steve-rogers"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-stark-flight",
+      "type": "journey",
+      "description": "Stark takes off carrying Midnight Oil toward New York.",
+      "participants": [
+        "howard-stark",
+        "midnight-oil"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-jarvis-flight",
+      "type": "journey",
+      "description": "Jarvis takes off to intercept Stark.",
+      "participants": [
+        "edwin-jarvis",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-dottie-combat",
+      "type": "combat",
+      "description": "Peggy fights Dottie at Stark's hangar.",
+      "participants": [
+        "peggy-carter",
+        "dottie-underhill"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-dottie-defeat",
+      "type": "defeat",
+      "description": "Peggy overcomes Dottie.",
+      "participants": [
+        "peggy-carter",
+        "dottie-underhill"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-fennhoff-capture",
+      "type": "arrest",
+      "description": "Sousa resists Fennhoff's hypnosis and apprehends him.",
+      "participants": [
+        "daniel-sousa",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-stark-hypnosis-release",
+      "type": "communication",
+      "description": "Peggy persuades Stark to abandon his imagined rescue of Steve.",
+      "participants": [
+        "peggy-carter",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-stark-return-flight",
+      "type": "journey",
+      "description": "Stark and Jarvis return safely.",
+      "participants": [
+        "howard-stark",
+        "edwin-jarvis"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-dottie-escape",
+      "type": "escape",
+      "description": "Dottie escapes capture.",
+      "participants": [
+        "dottie-underhill"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-peggy-applause",
+      "type": "recognition",
+      "description": "SSR colleagues applaud Peggy.",
+      "participants": [
+        "peggy-carter",
+        "ssr"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-thompson-commendation",
+      "type": "recognition",
+      "description": "Senator Cooper commends Thompson.",
+      "participants": [
+        "jack-thompson",
+        "walt-cooper"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-sousa-invitation",
+      "type": "invitation",
+      "description": "Sousa invites Peggy for a drink.",
+      "participants": [
+        "daniel-sousa",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-stark-housing-offer",
+      "type": "offer",
+      "description": "Jarvis shows Peggy and Angie accommodation provided by Stark.",
+      "participants": [
+        "edwin-jarvis",
+        "peggy-carter",
+        "angie-martinelli",
+        "howard-stark"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-jarvis-assistance-offer",
+      "type": "offer",
+      "description": "Jarvis offers Peggy continued assistance.",
+      "participants": [
+        "edwin-jarvis",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-blood-return",
+      "type": "transfer",
+      "description": "Jarvis returns Steve's blood to Peggy.",
+      "participants": [
+        "edwin-jarvis",
+        "peggy-carter",
+        "steve-blood-vial"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-blood-disposal",
+      "type": "disposal",
+      "description": "Peggy pours Steve's blood into the river.",
+      "participants": [
+        "peggy-carter",
+        "steve-blood-sample"
+      ],
+      "time": "1946",
+      "evidence": "observed",
+      "location": "brooklyn-bridge"
+    },
+    {
+      "id": "ac108-fennhoff-imprisonment",
+      "type": "imprisonment",
+      "description": "Fennhoff is imprisoned with a device preventing speech.",
+      "participants": [
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac108-zola-meeting",
+      "type": "meeting",
+      "description": "Fennhoff encounters Arnim Zola in prison.",
+      "participants": [
+        "johann-fennhoff",
+        "arnim-zola"
+      ],
+      "time": "1946",
+      "evidence": "observed"
+    }
+  ]
+}

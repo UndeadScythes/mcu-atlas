@@ -1,0 +1,139 @@
+{
+  "events": [
+    {
+      "id": "skrull-carol-memory-interrogation",
+      "type": "interrogation",
+      "description": "The Skrulls use a machine to access Carol's memories, searching for information concerning Lawson and her research.",
+      "participants": [
+        "talos",
+        "carol-danvers",
+        "skrull-memory-probe"
+      ],
+      "evidence": "observed",
+      "location": "skrull-flagship",
+      "partOf": [
+        "skrull-flagship-earth-journey"
+      ]
+    },
+    {
+      "id": "carol-probed-memory-experience",
+      "type": "recollection",
+      "description": "Carol experiences fragments of her childhood, military training and previous associations with Maria and Lawson.",
+      "participants": [
+        "carol-danvers",
+        "maria-rambeau",
+        "mar-vell"
+      ],
+      "evidence": "observed",
+      "location": "skrull-flagship",
+      "partOf": [
+        "skrull-carol-memory-interrogation"
+      ]
+    },
+    {
+      "id": "skrull-lawson-earth-discovery",
+      "type": "discovery",
+      "description": "The Skrulls obtain information establishing Lawson's connection to Earth and continue searching Carol's memories for information concerning the engine.",
+      "participants": [
+        "talos",
+        "carol-danvers",
+        "mar-vell",
+        "earth"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "skrull-carol-memory-interrogation"
+      ]
+    },
+    {
+      "id": "skrull-flagship-earth-journey",
+      "type": "journey",
+      "description": "The Skrulls head towards Earth in pursuit of Lawson.",
+      "participants": [
+        "skrull-flagship",
+        "talos",
+        "carol-danvers"
+      ],
+      "evidence": "observed",
+      "to": {
+        "location": "earth"
+      }
+    },
+    {
+      "id": "carol-talos-memory-confrontation",
+      "type": "conversation",
+      "description": "Carol questions the authenticity of her memories. Talos explains that the Skrulls seek Lawson and her light-speed engine, claiming the memories were already present in Carol's mind.",
+      "participants": [
+        "carol-danvers",
+        "talos"
+      ],
+      "evidence": "observed",
+      "location": "skrull-flagship"
+    },
+    {
+      "id": "carol-skrull-flagship-fight",
+      "type": "combat",
+      "description": "Carol fights the Skrulls while her hands remain restrained.",
+      "participants": [
+        "carol-danvers",
+        "skrulls",
+        "carol-skrull-restraints"
+      ],
+      "evidence": "observed",
+      "location": "skrull-flagship"
+    },
+    {
+      "id": "carol-skrull-restraints-removal",
+      "type": "escape",
+      "description": "Carol removes the restraints, enabling use of her powers without their obstruction.",
+      "participants": [
+        "carol-danvers",
+        "carol-skrull-restraints"
+      ],
+      "evidence": "observed",
+      "location": "skrull-flagship",
+      "partOf": [
+        "carol-skrull-flagship-fight"
+      ]
+    },
+    {
+      "id": "carol-skrull-flagship-escape",
+      "type": "escape",
+      "description": "Carol escapes the vessel following her fight with the Skrulls.",
+      "participants": [
+        "carol-danvers",
+        "skrull-flagship",
+        "skrull-escape-pod"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carol-earth-arrival-journey",
+      "type": "journey",
+      "description": "Carol descends towards Earth's surface following her escape.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "evidence": "observed",
+      "from": {
+        "location": "skrull-flagship"
+      },
+      "to": {
+        "location": "earth"
+      }
+    },
+    {
+      "id": "carol-blockbuster-crash",
+      "type": "arrival",
+      "description": "Carol crashes through the roof of the video rental store, surviving the impact.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "evidence": "observed",
+      "location": "blockbuster-store-1995",
+      "partOf": [
+        "carol-earth-arrival-journey"
+      ]
+    }
+  ]
+}

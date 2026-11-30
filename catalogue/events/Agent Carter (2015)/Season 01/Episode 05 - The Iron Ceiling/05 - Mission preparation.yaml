@@ -1,0 +1,59 @@
+{
+  "events": [
+    {
+      "id": "ac105-mission-preparation",
+      "type": "preparation",
+      "description": "Peggy and SSR agents prepare clothing and equipment for the mission.",
+      "participants": [
+        "peggy-carter",
+        "ssr"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-thompson-locker-prank",
+      "type": "deception",
+      "description": "Thompson deliberately directs Sousa towards Peggy while she is changing.",
+      "participants": [
+        "jack-thompson",
+        "daniel-sousa",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-sousa-locker-encounter",
+      "type": "encounter",
+      "description": "Sousa inadvertently encounters Peggy while she is changing.",
+      "participants": [
+        "daniel-sousa",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "causedBy": [
+        "ac105-thompson-locker-prank"
+      ]
+    },
+    {
+      "id": "ac105-sousa-scar-observation",
+      "type": "observation",
+      "description": "Sousa notices two scars on Peggy's shoulder.",
+      "participants": [
+        "daniel-sousa",
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-sousa-locker-encounter"
+      ]
+    }
+  ]
+}

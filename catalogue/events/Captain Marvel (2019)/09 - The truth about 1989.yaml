@@ -146,7 +146,7 @@
         "carol-danvers",
         "yon-rogg"
       ],
-      "time": null,
+      "time": "unknown",
       "evidence": "reported",
       "follows": [
         "yon-rogg-carol-capture"
@@ -160,7 +160,7 @@
         "carol-danvers",
         "kree-empire"
       ],
-      "time": null,
+      "time": "unknown",
       "evidence": "inferred",
       "follows": [
         "yon-rogg-carol-capture"
@@ -175,7 +175,7 @@
         "kree-empire",
         "carol-kree-power-inhibitor"
       ],
-      "time": null,
+      "time": "unknown",
       "evidence": "inferred",
       "follows": [
         "yon-rogg-carol-capture"

@@ -1,0 +1,216 @@
+{
+  "events": [
+    {
+      "id": "quadjet-laboratory-journey",
+      "type": "journey",
+      "description": "The group travels from Earth to Mar-Vell's orbital laboratory aboard the modified Quadjet.",
+      "participants": [
+        "carol-danvers",
+        "maria-rambeau",
+        "nick-fury",
+        "talos",
+        "norex",
+        "goose",
+        "pegasus-quadjet"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ],
+      "from": {
+        "location": "earth"
+      },
+      "to": {
+        "location": "mar-vell-orbital-laboratory"
+      }
+    },
+    {
+      "id": "mar-vell-laboratory-arrival",
+      "type": "arrival",
+      "description": "The group reaches the concealed laboratory.",
+      "participants": [
+        "carol-danvers",
+        "maria-rambeau",
+        "nick-fury",
+        "talos",
+        "norex",
+        "goose",
+        "pegasus-quadjet"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "quadjet-laboratory-journey"
+      ]
+    },
+    {
+      "id": "mar-vell-laboratory-exploration",
+      "type": "exploration",
+      "description": "The group explores the laboratory's interior.",
+      "participants": [
+        "carol-danvers",
+        "maria-rambeau",
+        "nick-fury",
+        "talos",
+        "norex",
+        "goose",
+        "pegasus-quadjet"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "carol-tesseract-discovery",
+      "type": "discovery",
+      "description": "Carol discovers the Tesseract aboard the laboratory.",
+      "participants": [
+        "carol-danvers",
+        "tesseract"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "talos-refugee-discovery",
+      "type": "discovery",
+      "description": "Talos discovers the Skrull refugees living aboard the laboratory.",
+      "participants": [
+        "talos",
+        "mar-vell-skrull-refugees"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "talos-soren-reunion",
+      "type": "reunion",
+      "description": "Talos reunites with his wife, Soren.",
+      "participants": [
+        "talos",
+        "soren"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "talos-refugee-reunion"
+      ]
+    },
+    {
+      "id": "talos-giah-reunion",
+      "type": "reunion",
+      "description": "Talos reunites with his daughter, G'iah.",
+      "participants": [
+        "talos",
+        "giah"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "talos-refugee-reunion"
+      ]
+    },
+    {
+      "id": "talos-refugee-reunion",
+      "type": "reunion",
+      "description": "Talos reunites with the wider Skrull refugee group.",
+      "participants": [
+        "talos",
+        "mar-vell-skrull-refugees"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "carol-talos-reconciliation",
+      "type": "reconciliation",
+      "description": "Carol expresses regret for her previous actions against the Skrulls, and Talos acknowledges his own actions during the conflict.",
+      "participants": [
+        "carol-danvers",
+        "talos"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "starforce-laboratory-arrival",
+      "type": "arrival",
+      "description": "Yon-Rogg and Starforce arrive at the laboratory.",
+      "participants": [
+        "yon-rogg",
+        "starforce"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "starforce-laboratory-capture",
+      "type": "capture",
+      "description": "Starforce takes Carol and her companions into custody.",
+      "participants": [
+        "starforce",
+        "carol-danvers",
+        "maria-rambeau",
+        "nick-fury",
+        "talos",
+        "norex",
+        "goose",
+        "pegasus-quadjet"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "starforce-goose-species-identification",
+      "type": "identification",
+      "description": "Kree scanning equipment identifies Goose as a Flerken.",
+      "participants": [
+        "starforce",
+        "goose",
+        "flerken"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "starforce-goose-restraint",
+      "type": "restraint",
+      "description": "Starforce restrains Goose in response to the perceived threat.",
+      "participants": [
+        "starforce",
+        "goose"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    }
+  ]
+}

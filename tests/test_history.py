@@ -1,5 +1,5 @@
 import pytest
-from engine.history import history
+from reporting.history import history, markdown
 
 def test_direct_participation_and_inverse():
     records = [
@@ -18,5 +18,9 @@ def test_direct_participation_and_inverse():
     assert "time" not in event
     assert event["evidence"] == "observed"
     assert "contains" not in records[1]
+    rendered = markdown(report, records)
+    assert "# Person — history" in rendered
+    assert "Time: unknown" in rendered
+    assert "Participants: Person" in rendered
     with pytest.raises(ValueError, match="Unknown entity"):
         history(records, "missing")

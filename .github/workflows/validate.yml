@@ -13,8 +13,12 @@ jobs:
       - run: python -m pip install -e '.[test]'
       - run: python -m pytest
       - run: python -m engine validate
-      - run: python -m engine history steve-rogers > steve-rogers-history.json
+      - run: python -m reporting history steve-rogers > steve-rogers-history.json
+      - run: python -m reporting history steve-rogers --format markdown > steve-rogers-history.md
+      - run: cat steve-rogers-history.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: steve-rogers-history
-          path: steve-rogers-history.json
+          path: |
+            steve-rogers-history.json
+            steve-rogers-history.md

@@ -12,4 +12,4 @@ dependencies = ["PyYAML>=6,<7", "jsonschema>=4,<5"]
 test = ["pytest>=8,<10"]
 
 [tool.setuptools]
-packages = ["engine"]
+packages = ["engine", "reporting"]

@@ -2,6 +2,8 @@
 
 An unofficial, event-centric catalogue of Marvel Cinematic Universe continuity. The catalogue is the source of truth; timelines, graphs and documents are generated projections.
 
+**[Browse the MCU Atlas catalogue](https://undeadscythes.github.io/mcu-atlas/)** — explore entities, events, references and timelines.
+
 ## Principles
 
 - Catalogue first; semantics incrementally; visualisations on demand.

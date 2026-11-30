@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": "avengers-fury-pager-monitoring",
+      "type": "monitoring",
+      "description": "The surviving Avengers monitor Fury's activated pager.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "bruce-banner",
+        "james-rhodes",
+        "avengers",
+        "fury-pager"
+      ],
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound"
+    },
+    {
+      "id": "fury-pager-signal-cessation",
+      "type": "cessation",
+      "description": "The pager stops transmitting its signal.",
+      "participants": [
+        "fury-pager"
+      ],
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound"
+    },
+    {
+      "id": "avengers-pager-investigation",
+      "type": "investigation",
+      "description": "The Avengers investigate why the pager has stopped transmitting.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "bruce-banner",
+        "james-rhodes",
+        "avengers",
+        "fury-pager"
+      ],
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound"
+    },
+    {
+      "id": "carol-avengers-compound-arrival",
+      "type": "arrival",
+      "description": "Carol arrives at the Avengers Compound.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound"
+    },
+    {
+      "id": "carol-fury-whereabouts-inquiry",
+      "type": "inquiry",
+      "description": "Carol asks the assembled Avengers where Fury is.",
+      "participants": [
+        "carol-danvers",
+        "steve-rogers",
+        "natasha-romanoff",
+        "bruce-banner",
+        "james-rhodes",
+        "avengers",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound"
+    },
+    {
+      "id": "goose-tesseract-regurgitation",
+      "type": "regurgitation",
+      "description": "Goose regurgitates the Tesseract onto Fury's desk.",
+      "participants": [
+        "goose",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "time": "unknown",
+      "follows": [
+        "goose-tesseract-ingestion"
+      ]
+    }
+  ]
+}

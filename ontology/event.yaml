@@ -23,7 +23,7 @@ properties:
   follows: {$ref: '#/$defs/references'}
   causedBy: {$ref: '#/$defs/references'}
   enabledBy: {$ref: '#/$defs/references'}
-  evidence: {enum: [observed, reported, inferred]}
+  evidence: {enum: [observed, reported, inferred, theorised]}
   notes: {type: string}
   relationshipEvidence: {enum: [observed, reported, inferred]}
   precedes: false

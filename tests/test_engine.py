@@ -60,3 +60,7 @@ def test_entity_aliases(tmp_path):
     assert not validate(records)
     index(records)["a"]["aliases"] = "not a list"
     assert any("entity schema" in e for e in validate(records))
+
+def test_theorised_evidence(tmp_path):
+    write(tmp_path, "events.yaml", "events:\n  - id: theory\n    type: occurrence\n    version: 0\n    evidence: theorised\n")
+    assert not validate(normalise(tmp_path))

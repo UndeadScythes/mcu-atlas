@@ -46,3 +46,7 @@ All normalised events satisfy ontology/event.yaml. Only id, type and version are
 ## Entity naming
 
 Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields.
+
+## Theorised occurrences
+
+Event evidence may be theorised when an occurrence rests on a speculative interpretation not sufficiently established by source material, including community theories. Community acceptance is distinct from evidential basis and does not establish canonical truth. Catalogue inclusion still requires editorial approval. Reports may filter evidence classifications independently; pipeline benchmark reports include all classifications, including theorised, by default.

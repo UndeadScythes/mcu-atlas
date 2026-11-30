@@ -1,0 +1,150 @@
+{
+  "events": [
+    {
+      "id": "carol-supreme-intelligence-final-consultation",
+      "type": "consultation",
+      "description": "Carol is forcibly connected to the Supreme Intelligence.",
+      "participants": [
+        "carol-danvers",
+        "supreme-intelligence"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "supreme-intelligence-carol-subjugation-attempt",
+      "type": "attempt",
+      "description": "The Supreme Intelligence attempts to reassert control over Carol.",
+      "participants": [
+        "carol-danvers",
+        "supreme-intelligence"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "carol-supreme-intelligence-final-consultation"
+      ]
+    },
+    {
+      "id": "carol-human-resilience-recollection",
+      "type": "recollection",
+      "description": "Carol recalls occasions throughout her life when she fell and stood back up.",
+      "participants": [
+        "carol-danvers"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "carol-supreme-intelligence-final-consultation"
+      ]
+    },
+    {
+      "id": "carol-kree-authority-rejection",
+      "type": "rejection",
+      "description": "Carol rejects the Supreme Intelligence's authority and its assertions concerning her identity and abilities.",
+      "participants": [
+        "carol-danvers",
+        "supreme-intelligence"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "carol-supreme-intelligence-final-consultation"
+      ]
+    },
+    {
+      "id": "carol-supreme-intelligence-resistance",
+      "type": "resistance",
+      "description": "Carol resists the Supreme Intelligence's attempts to control her.",
+      "participants": [
+        "carol-danvers",
+        "supreme-intelligence"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission",
+        "carol-supreme-intelligence-final-consultation"
+      ]
+    },
+    {
+      "id": "carol-power-inhibitor-removal",
+      "type": "removal",
+      "description": "Carol removes the Kree device suppressing her abilities.",
+      "participants": [
+        "carol-danvers",
+        "carol-kree-power-inhibitor"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "carol-power-inhibitor-destruction",
+      "type": "destruction",
+      "description": "Carol destroys the removed inhibitor.",
+      "participants": [
+        "carol-danvers",
+        "carol-kree-power-inhibitor"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "carol-power-liberation",
+      "type": "liberation",
+      "description": "Carol becomes capable of exercising her powers without the inhibitor's restrictions.",
+      "participants": [
+        "carol-danvers",
+        "carol-kree-power-inhibitor"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ],
+      "causedBy": [
+        "carol-power-inhibitor-removal"
+      ]
+    },
+    {
+      "id": "carol-supreme-intelligence-disconnection",
+      "type": "disconnection",
+      "description": "Carol breaks free of her connection to the Supreme Intelligence.",
+      "participants": [
+        "carol-danvers",
+        "supreme-intelligence"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    },
+    {
+      "id": "carol-starforce-combat",
+      "type": "combat",
+      "description": "Carol engages Starforce using her unrestricted abilities.",
+      "participants": [
+        "carol-danvers",
+        "starforce"
+      ],
+      "location": "mar-vell-orbital-laboratory",
+      "evidence": "observed",
+      "partOf": [
+        "mar-vell-laboratory-recovery-mission"
+      ]
+    }
+  ]
+}

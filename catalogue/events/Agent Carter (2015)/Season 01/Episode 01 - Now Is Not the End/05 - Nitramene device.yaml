@@ -1,0 +1,27 @@
+events:
+  - id: peggy-carter-nitramene-device-examination
+    type: investigation
+    description: Peggy Carter examines the recovered nitramene device.
+    time: '1946'
+    participants: [peggy-carter, peggy-recovered-nitramene-device]
+    evidence: observed
+  - id: peggy-carter-nitramene-device-neutralisation
+    type: neutralisation
+    description: Peggy Carter neutralises the recovered nitramene device.
+    time: '1946'
+    participants: [peggy-carter, peggy-recovered-nitramene-device]
+    evidence: observed
+  - id: colleen-obrien-death
+    type: death
+    description: Colleen O'Brien is murdered.
+    time: '1946'
+    location: peggy-carter-1946-apartment
+    participants: [colleen-obrien, colleen-obrien-killer]
+    evidence: observed
+  - id: peggy-carter-colleen-killer-combat
+    type: combat
+    description: Peggy Carter confronts and fights Colleen O'Brien's killer.
+    time: '1946'
+    location: peggy-carter-1946-apartment
+    participants: [peggy-carter, colleen-obrien-killer]
+    evidence: observed

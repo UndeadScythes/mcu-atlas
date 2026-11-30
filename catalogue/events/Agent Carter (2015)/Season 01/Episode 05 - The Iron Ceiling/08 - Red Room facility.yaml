@@ -1,0 +1,173 @@
+{
+  "events": [
+    {
+      "id": "ac105-facility-arrival",
+      "type": "journey",
+      "description": "The combined team reaches the Soviet facility.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-facility-entry",
+      "type": "infiltration",
+      "description": "The team enters and searches the facility.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-dormitory-discovery",
+      "type": "discovery",
+      "description": "The team discovers children's beds fitted with restraints.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-training-evidence-discovery",
+      "type": "discovery",
+      "description": "The team discovers evidence of children's training at the facility.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-subliminal-message-discovery",
+      "type": "discovery",
+      "description": "Peggy discovers subliminal messages concealed in children's training films.",
+      "participants": [
+        "peggy-carter"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-girl-encounter",
+      "type": "encounter",
+      "description": "The team encounters Eva.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "junior-juniper",
+        "pinky-pinkerton",
+        "eva-red-room"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-eva-firearm-acquisition",
+      "type": "acquisition",
+      "description": "Eva takes possession of Dugan's firearm.",
+      "participants": [
+        "eva-red-room",
+        "dum-dum-dugan"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-dugan-injury",
+      "type": "attack",
+      "description": "Eva attacks Dugan; his protective vest absorbs the impact.",
+      "participants": [
+        "eva-red-room",
+        "dum-dum-dugan"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-juniper-killing",
+      "type": "killing",
+      "description": "Eva shoots and kills Junior Juniper.",
+      "participants": [
+        "eva-red-room",
+        "junior-juniper"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-dugan-retaliation-prevention",
+      "type": "intervention",
+      "description": "Peggy prevents Dugan from retaliating against Eva.",
+      "participants": [
+        "peggy-carter",
+        "dum-dum-dugan",
+        "eva-red-room"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-girl-escape",
+      "type": "escape",
+      "description": "Eva escapes from the team.",
+      "participants": [
+        "eva-red-room",
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "pinky-pinkerton"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    }
+  ]
+}

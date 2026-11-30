@@ -3,5 +3,10 @@
   "type": "location",
   "label": "Red Room training facility (1937)",
   "universe": "sacred",
-  "location": "soviet-union"
+  "location": "soviet-union",
+  "metadata": {
+    "editorialNotes": [
+      "The 1946 facility is identified with the 1937 training facility based on narrative continuity and corroborating episode accounts."
+    ]
+  }
 }

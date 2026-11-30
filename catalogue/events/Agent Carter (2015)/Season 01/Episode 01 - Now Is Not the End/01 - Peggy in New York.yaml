@@ -1,0 +1,14 @@
+events:
+  - id: peggy-carter-new-york-residence-1946
+    type: residence
+    description: Peggy Carter resides in New York in 1946; the beginning and end of her residence are unknown.
+    time: '1946'
+    location: new-york-city
+    participants: [peggy-carter]
+    evidence: observed
+  - id: peggy-carter-ssr-employment-1946
+    type: employment
+    description: Peggy Carter continues working for the SSR in 1946; the beginning and end of this employment are not established here.
+    time: '1946'
+    participants: [peggy-carter, ssr]
+    evidence: observed

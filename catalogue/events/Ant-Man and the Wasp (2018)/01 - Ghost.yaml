@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "id": "amw-ghost-confrontation",
+      "type": "combat",
+      "description": "Ava confronts Hope during the encounter involving Sonny Burch and his associates.",
+      "participants": [
+        "ava-starr",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "amw-laboratory-theft",
+      "type": "theft",
+      "description": "Ava takes the miniaturised laboratory.",
+      "participants": [
+        "ava-starr",
+        "pym-portable-laboratory"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

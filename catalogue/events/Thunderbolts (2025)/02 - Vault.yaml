@@ -1,0 +1,50 @@
+{
+  "events": [
+    {
+      "id": "tb-vault-confrontation",
+      "type": "combat",
+      "description": "Yelena, Ava, John and Antonia confront one another inside the O.X.E. facility.",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "antonia-dreykov"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "tb-taskmaster-death",
+      "type": "killing",
+      "description": "Ava kills Antonia during the confrontation.",
+      "participants": [
+        "ava-starr",
+        "antonia-dreykov"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "tb-bob-discovery",
+      "type": "encounter",
+      "description": "The surviving operatives encounter Bob inside the facility.",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "robert-reynolds"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "tb-vault-escape-cooperation",
+      "type": "cooperation",
+      "description": "Yelena, Ava, John and Bob cooperate to escape the facility.",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "robert-reynolds"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

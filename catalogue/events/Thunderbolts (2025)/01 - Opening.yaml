@@ -1,0 +1,34 @@
+{
+  "events": [
+    {
+      "id": "tb-laboratory-encounter",
+      "type": "encounter",
+      "description": "During her mission to destroy evidence of Project Sentry, Yelena encounters a laboratory worker who attempts to disclose information about the project.",
+      "participants": [
+        "yelena-belova",
+        "oxe-laboratory-worker"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "tb-congressional-hearing",
+      "type": "hearing",
+      "description": "Valentina faces congressional scrutiny concerning her activities.",
+      "participants": [
+        "valentina-allegra-de-fontaine",
+        "congressman-gary"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "tb-mel-assistance",
+      "type": "assistance",
+      "description": "Mel assists Valentina during the opening political proceedings.",
+      "participants": [
+        "mel",
+        "valentina-allegra-de-fontaine"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

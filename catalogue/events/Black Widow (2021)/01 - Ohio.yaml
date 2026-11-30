@@ -1,0 +1,38 @@
+{
+  "events": [
+    {
+      "id": "bw-childhood-play",
+      "type": "activity",
+      "description": "Yelena and Natasha play outside.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "1995"
+    },
+    {
+      "id": "bw-alexei-return",
+      "type": "journey",
+      "description": "Alexei returns to the family home.",
+      "participants": [
+        "alexei-shostakov"
+      ],
+      "evidence": "observed",
+      "time": "1995"
+    },
+    {
+      "id": "bw-family-dinner",
+      "type": "gathering",
+      "description": "The family eats dinner.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "alexei-shostakov",
+        "melina-vostokoff"
+      ],
+      "evidence": "observed",
+      "time": "1995"
+    }
+  ]
+}

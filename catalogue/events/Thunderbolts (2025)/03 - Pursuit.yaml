@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "id": "tb-holt-pursuit",
+      "type": "pursuit",
+      "description": "Holt participates in the pursuit of the escaped operatives.",
+      "participants": [
+        "holt",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

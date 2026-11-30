@@ -43,3 +43,10 @@ events:
     participants: [peggy-carter, nitramene]
     evidence: observed
     location: roxxon-nitramene-refinery
+  - id: roxxon-nitramene-weapons-manufacture
+    type: manufacture
+    description: Nitramene weapons are manufactured at the Roxxon refinery.
+    time: '1946'
+    location: roxxon-nitramene-refinery
+    participants: [nitramene]
+    evidence: observed

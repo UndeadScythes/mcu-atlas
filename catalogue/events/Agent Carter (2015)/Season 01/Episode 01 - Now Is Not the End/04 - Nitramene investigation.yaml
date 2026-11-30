@@ -23,3 +23,14 @@ events:
         type: acquisition
         description: Peggy Carter acquires the nitramene device.
         participants: [peggy-carter, peggy-recovered-nitramene-device]
+  - id: brannis-raymond-nitramene-formula-sale
+    type: sale
+    description: Leet Brannis sells the nitramene formula to Spider Raymond.
+    participants: [leet-brannis, spider-raymond, nitramene-formula]
+    evidence: reported
+  - id: spider-raymond-death
+    type: death
+    description: Spider Raymond is murdered.
+    time: '1946'
+    participants: [spider-raymond, colleen-obrien-killer]
+    evidence: observed

@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "id": "ac105-soviet-forces-arrival",
+      "type": "arrival",
+      "description": "Armed personnel associated with Leviathan approach the team.",
+      "participants": [
+        "leviathan"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-facility-battle",
+      "type": "combat",
+      "description": "The team engages armed Leviathan personnel.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "mike-li",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "pinky-pinkerton",
+        "johann-fennhoff",
+        "leviathan"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed"
+    },
+    {
+      "id": "ac105-li-killing",
+      "type": "killing",
+      "description": "Li is killed during the confrontation; the identity of his killer is unresolved.",
+      "participants": [
+        "mike-li"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-facility-battle"
+      ]
+    },
+    {
+      "id": "ac105-thompson-paralysis",
+      "type": "reaction",
+      "description": "Thompson freezes during combat.",
+      "participants": [
+        "jack-thompson"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-facility-battle"
+      ]
+    },
+    {
+      "id": "ac105-peggy-thompson-rescue",
+      "type": "rescue",
+      "description": "Peggy rouses Thompson and helps him escape.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-facility-battle"
+      ]
+    },
+    {
+      "id": "ac105-facility-escape",
+      "type": "escape",
+      "description": "The survivors escape with Fennhoff after Dugan creates an exit and Peggy covers their retreat.",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "rick-ramirez",
+        "dum-dum-dugan",
+        "sam-sawyer",
+        "pinky-pinkerton",
+        "johann-fennhoff"
+      ],
+      "time": "1946",
+      "location": "red-room-training-facility",
+      "evidence": "observed",
+      "partOf": [
+        "ac105-facility-battle"
+      ]
+    }
+  ]
+}

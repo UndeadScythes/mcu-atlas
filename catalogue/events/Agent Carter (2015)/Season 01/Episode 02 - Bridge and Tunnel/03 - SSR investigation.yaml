@@ -1,0 +1,69 @@
+events:
+  - id: ssr-refinery-remains-recovery
+    type: recovery
+    description: The SSR recovers the compressed remains of the Roxxon refinery.
+    participants: [ssr, roxxon-refinery-remains]
+    time: '1946'
+    evidence: inferred
+    follows: [roxxon-refinery-destruction]
+  - id: ssr-refinery-remains-examination
+    type: investigation
+    description: Dooley, Thompson and Krzeminski examine the refinery remains.
+    participants: [roger-dooley, jack-thompson, ray-krzeminski, roxxon-refinery-remains]
+    time: '1946'
+    evidence: observed
+  - id: dooley-krzeminski-refinery-assignment
+    type: assignment
+    description: Dooley assigns Krzeminski to search the remains for evidence.
+    participants: [roger-dooley, ray-krzeminski, roxxon-refinery-remains]
+    time: '1946'
+    evidence: observed
+  - id: peggy-mcfee-address-discovery
+    type: discovery
+    description: Peggy obtains McFee's address in Cedar Grove, New Jersey.
+    participants: [peggy-carter, sheldon-mcfee, cedar-grove-new-jersey]
+    time: '1946'
+    evidence: observed
+  - id: sousa-nightclub-photographs-acquisition
+    type: acquisition
+    description: Sousa receives developed nightclub photographs and secures them in his desk.
+    participants: [daniel-sousa, raymond-nightclub-photographs]
+    time: '1946'
+    evidence: observed
+  - id: peggy-jarvis-car-disposal-instruction
+    type: instruction
+    description: Peggy instructs Jarvis to dispose of Stark's car to prevent the SSR tracing it to the refinery.
+    participants: [peggy-carter, edwin-jarvis, stark-refinery-escape-car]
+    time: '1946'
+    evidence: observed
+  - id: ssr-hugh-jones-interview
+    type: interrogation
+    description: Dooley and Thompson interview Hugh Jones at Roxxon.
+    participants: [roger-dooley, jack-thompson, hugh-jones, roxxon]
+    time: '1946'
+    evidence: observed
+  - id: stark-roxxon-refinery-purchase-offer
+    type: offer
+    description: Howard Stark attempts to purchase the refinery but Jones refuses.
+    participants: [howard-stark, hugh-jones, roxxon-nitramene-refinery]
+    evidence: reported
+    time: unknown
+  - id: peggy-nightclub-photographs-attempt
+    type: attempted-acquisition
+    description: Peggy unsuccessfully attempts to retrieve the photographs from Sousa's locked desk.
+    participants: [peggy-carter, raymond-nightclub-photographs]
+    time: '1946'
+    evidence: observed
+  - id: stark-jones-friendship
+    type: friendship
+    description: Howard Stark and Hugh Jones were friends, according to Jones.
+    participants: [howard-stark, hugh-jones]
+    time: unknown
+    evidence: reported
+  - id: stark-jones-friendship-deterioration
+    type: relationship-deterioration
+    description: Jones reports that his friendship with Stark deteriorated over Jones's wife.
+    participants: [howard-stark, hugh-jones]
+    time: unknown
+    evidence: reported
+    follows: [stark-jones-friendship]

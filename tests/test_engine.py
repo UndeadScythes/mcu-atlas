@@ -19,7 +19,7 @@ def test_context_and_implicit_events(tmp_path):
     assert not validate(records)
     assert "universe" not in by_id["u"]
     assert by_id["p.birth"]["participants"] == ["p"]
-    assert by_id["child"]["partOf"] == "e"
+    assert by_id["child"]["partOf"] == ["e"]
     assert by_id["child"]["location"] == "unknown"
     assert by_id["child"]["_production"]["id"] == "film"
 
@@ -39,3 +39,16 @@ def test_reuse_lifecycle_event(tmp_path):
     records = normalise(tmp_path)
     assert len(records) == 2
     assert not validate(records)
+
+def test_common_contract(tmp_path):
+    write(tmp_path, "a.yaml", "id: a\ntype: artefact\n")
+    write(tmp_path, "events.yaml", "events:\n- id: p\n  type: event\n  version: 0\n- id: q\n  type: event\n  version: 0\n  location: a\n  events:\n  - id: e\n    type: event\n    partOf: [p]\n    follows: [p]\n    time: {start: '1942', end: '1945'}\n")
+    records = normalise(tmp_path)
+    assert not validate(records)
+    assert index(records)["e"]["partOf"] == ["q", "p"]
+    index(records)["e"]["time"] = 1942
+    assert any("common schema" in e for e in validate(records))
+
+def test_unsupported_version(tmp_path):
+    write(tmp_path, "events.yaml", "events:\n- id: e\n  type: event\n  version: 1\n")
+    assert any("unsupported semantic version" in e for e in validate(normalise(tmp_path)))

@@ -1,0 +1,38 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Common event contract
+type: object
+required: [id, type, version]
+properties:
+  id: {$ref: '#/$defs/identifier'}
+  type: {$ref: '#/$defs/identifier'}
+  version: {type: integer, minimum: 0}
+  description: {type: string}
+  participants: {$ref: '#/$defs/references'}
+  universe: {$ref: '#/$defs/identifier'}
+  location: {$ref: '#/$defs/identifier'}
+  calendar: {$ref: '#/$defs/identifier'}
+  time:
+    oneOf:
+      - {$ref: '#/$defs/identifier'}
+      - type: object
+        minProperties: 1
+        additionalProperties: false
+        properties:
+          start: {$ref: '#/$defs/identifier'}
+          end: {$ref: '#/$defs/identifier'}
+  partOf: {$ref: '#/$defs/references'}
+  follows: {$ref: '#/$defs/references'}
+  causedBy: {$ref: '#/$defs/references'}
+  enabledBy: {$ref: '#/$defs/references'}
+  evidence: {enum: [observed, reported, inferred]}
+  notes: {type: string}
+  relationshipEvidence: {enum: [observed, reported, inferred]}
+  precedes: false
+  causes: false
+  enables: false
+$defs:
+  identifier: {type: string, minLength: 1, pattern: '\S'}
+  references:
+    type: array
+    items: {$ref: '#/$defs/identifier'}
+    uniqueItems: true

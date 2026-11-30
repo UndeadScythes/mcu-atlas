@@ -23,9 +23,10 @@ def normalise(root):
         if production is not None:
             record["_production"] = production
         if parent is not None:
-            if "partOf" in record and record["partOf"] != parent:
-                raise ValueError(f"{path}: conflicting parent for {record.get('id')}")
-            record["partOf"] = parent
+            parents = record.get("partOf", [])
+            if not isinstance(parents, list):
+                raise ValueError(f"{path}: partOf must be a list")
+            record["partOf"] = list(dict.fromkeys([parent, *parents]))
         records.append(record)
         if not isinstance(children, list):
             raise ValueError(f"{path}: events must be a list")

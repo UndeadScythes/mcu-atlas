@@ -1,5 +1,10 @@
 """Validate generic structure and references without inventing facts."""
 from .normaliser import LIFECYCLE
+from .loader import read
+from pathlib import Path
+from jsonschema import Draft202012Validator
+
+ONTOLOGY = Path(__file__).resolve().parent.parent / "ontology"
 
 def index(records):
     result = {}
@@ -15,8 +20,11 @@ def index(records):
 def validate(records):
     by_id = index(records)
     errors = []
+    schema = read(ONTOLOGY / "event.yaml")
+    Draft202012Validator.check_schema(schema)
+    common = Draft202012Validator(schema)
     def ref(record, field, value, kind=None, entity_type=None):
-        if value == "unknown":
+        if value == "unknown" and field in ("universe", "location", "within"):
             return
         target = by_id.get(value) if isinstance(value, str) else None
         if target is None:
@@ -28,13 +36,15 @@ def validate(records):
         if not isinstance(record.get("type"), str) or not record["type"]:
             errors.append(f"{identifier}: missing type")
         if record["_kind"] == "event":
+            for error in common.iter_errors(record):
+                errors.append(f"{identifier}: common schema: {error.json_path}: {error.message}")
             version = record.get("version")
-            if type(version) is not int or version < 0:
-                errors.append(f"{identifier}: invalid event version")
-        for field, kind, entity_type in (("universe", "entity", "universe"), ("location", "entity", "location"), ("within", "entity", "location"), ("partOf", "event", None)):
+            if type(version) is int and version > 0:
+                errors.append(f"{identifier}: unsupported semantic version {version}")
+        for field, kind, entity_type in (("universe", "entity", "universe"), ("location", "entity", None), ("within", "entity", "location")):
             if field in record:
                 ref(record, field, record[field], kind, entity_type)
-        for field in ("participants", "precedes", "causes", "enables"):
+        for field in ("participants", "partOf", "follows", "causedBy", "enabledBy"):
             if field not in record:
                 continue
             values = record[field]

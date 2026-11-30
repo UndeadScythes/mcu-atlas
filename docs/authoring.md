@@ -45,7 +45,7 @@ All normalised events satisfy ontology/event.yaml. Only id, type and version are
 
 ## Entity naming
 
-Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields. Lifecycle references must resolve to events of the matching type. Inline lifecycle declarations merge implicit and authored participants without duplication and preserve other authored properties. Conflicting generated IDs or types are rejected.
+Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields. Explicit lifecycle references may resolve to events of any type. Inline declarations generate events of the corresponding lifecycle type. Inline lifecycle declarations merge implicit and authored participants without duplication and preserve other authored properties. Conflicting generated IDs or types are rejected.
 
 ## Theorised occurrences
 

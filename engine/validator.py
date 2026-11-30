@@ -69,7 +69,7 @@ def validate(records):
         if record["_kind"] == "entity":
             for field in LIFECYCLE:
                 if field in record:
-                    ref(record, field, record[field], "event", field)
+                    ref(record, field, record[field], "event")
     # Containment is structural; causal and temporal links are not checked for cycles.
     done = set()
     active = set()

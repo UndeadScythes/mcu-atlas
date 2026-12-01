@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "editorialNotes": [
+      "Facility identity with Thor's post-credits scene remains provisional; Joint Dark Energy Mission Facility identification requires verification."
+    ]
+  },
+  "events": [
+    {
+      "id": "avengers-selvig-tesseract-research",
+      "type": "research",
+      "description": "Selvig conducts research into harnessing the Tesseract's energy.",
+      "participants": [
+        "erik-selvig",
+        "tesseract",
+        "tesseract-research-apparatus"
+      ],
+      "evidence": "reported",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "thor-selvig-research-agreement"
+      ]
+    },
+    {
+      "id": "avengers-barton-research-surveillance",
+      "type": "surveillance",
+      "description": "Barton monitors the Tesseract research programme on Fury's instructions.",
+      "participants": [
+        "clint-barton",
+        "nick-fury",
+        "tesseract"
+      ],
+      "evidence": "reported",
+      "location": "shield-tesseract-research-facility"
+    },
+    {
+      "id": "avengers-tesseract-spontaneous-activation",
+      "type": "activation",
+      "description": "The Tesseract becomes active without deliberate activation by the researchers.",
+      "participants": [
+        "tesseract",
+        "tesseract-research-apparatus"
+      ],
+      "evidence": "reported",
+      "location": "shield-tesseract-research-facility"
+    },
+    {
+      "id": "avengers-selvig-energy-surge-detection",
+      "type": "detection",
+      "description": "Selvig detects an unexpected energy surge from the Tesseract.",
+      "participants": [
+        "erik-selvig",
+        "tesseract",
+        "tesseract-research-apparatus"
+      ],
+      "evidence": "reported",
+      "location": "shield-tesseract-research-facility",
+      "metadata": {
+        "editorialNotes": [
+          "Coulson reports detection four hours before his emergency briefing; no absolute time established."
+        ]
+      }
+    },
+    {
+      "id": "avengers-selvig-shutdown-attempt",
+      "type": "attempt",
+      "description": "Selvig unsuccessfully attempts to halt the Tesseract's activity.",
+      "participants": [
+        "erik-selvig",
+        "tesseract",
+        "tesseract-research-apparatus"
+      ],
+      "evidence": "reported",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-selvig-energy-surge-detection"
+      ]
+    },
+    {
+      "id": "avengers-facility-evacuation",
+      "type": "evacuation",
+      "description": "Personnel begin evacuating the research facility.",
+      "participants": [
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-selvig-energy-surge-detection"
+      ]
+    },
+    {
+      "id": "avengers-fury-hill-facility-arrival",
+      "type": "arrival",
+      "description": "Fury and Hill arrive at the facility by helicopter.",
+      "participants": [
+        "nick-fury",
+        "maria-hill"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-facility-evacuation"
+      ]
+    },
+    {
+      "id": "avengers-coulson-emergency-briefing",
+      "type": "briefing",
+      "description": "Coulson briefs Fury and Hill on the Tesseract's activity and evacuation.",
+      "participants": [
+        "phil-coulson",
+        "nick-fury",
+        "maria-hill",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-fury-hill-facility-arrival",
+        "avengers-selvig-shutdown-attempt"
+      ]
+    },
+    {
+      "id": "avengers-phase-two-evacuation-order",
+      "type": "order",
+      "description": "Fury instructs Hill to ensure the Phase Two prototypes are removed from the facility.",
+      "participants": [
+        "nick-fury",
+        "maria-hill",
+        "phase-two",
+        "phase-two-prototypes"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-coulson-emergency-briefing"
+      ]
+    },
+    {
+      "id": "avengers-fury-selvig-consultation",
+      "type": "discussion",
+      "description": "Selvig explains the Tesseract's increasingly unstable behaviour to Fury.",
+      "participants": [
+        "nick-fury",
+        "erik-selvig",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-coulson-emergency-briefing"
+      ]
+    },
+    {
+      "id": "avengers-barton-external-activation-hypothesis",
+      "type": "hypothesis",
+      "description": "Barton suggests that the Tesseract may have been activated remotely from its other end.",
+      "participants": [
+        "clint-barton",
+        "nick-fury",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-fury-selvig-consultation"
+      ],
+      "notes": "Hypothesis, not established causal fact."
+    }
+  ]
+}

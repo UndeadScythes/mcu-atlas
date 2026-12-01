@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "id": "im2-iron-man-media-reporting",
+      "type": "reporting",
+      "description": "Media outlets report Iron Man's activities and international impact.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-iron-man-public-revelation"
+      ]
+    },
+    {
+      "id": "im2-mark-iv-construction",
+      "type": "construction",
+      "description": "Tony constructs the Mark IV armour during the intervening period.",
+      "participants": [
+        "tony-stark",
+        "mark-iv-armour"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "im2-expo-armoured-arrival",
+      "type": "journey",
+      "description": "Tony travels from an aircraft to the Stark Expo using the Mark IV armour.",
+      "participants": [
+        "tony-stark",
+        "mark-iv-armour",
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-mark-iv-construction"
+      ],
+      "notes": "The narrative transitions six months from the prologue; exact calendar date not asserted."
+    },
+    {
+      "id": "im2-expo-armour-removal",
+      "type": "removal",
+      "description": "Mechanical equipment removes Tony's armour onstage.",
+      "participants": [
+        "tony-stark",
+        "mark-iv-armour",
+        "stark-expo-armour-removal-apparatus"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-expo-armoured-arrival"
+      ]
+    },
+    {
+      "id": "im2-expo-opening",
+      "type": "opening",
+      "description": "Tony officially opens the Stark Expo.",
+      "participants": [
+        "tony-stark",
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-expo-armour-removal"
+      ]
+    },
+    {
+      "id": "im2-expo-peace-claim",
+      "type": "statement",
+      "description": "Tony claims that his activities have contributed to international peace.",
+      "participants": [
+        "tony-stark",
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds"
+    },
+    {
+      "id": "im2-howard-film-screening",
+      "type": "screening",
+      "description": "Howard Stark's historical promotional film is screened at the Expo.",
+      "participants": [
+        "howard-stark-expo-promotional-film",
+        "stark-expo",
+        "howard-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-expo-peace-claim"
+      ]
+    },
+    {
+      "id": "im2-tony-toxicity-measurement",
+      "type": "measurement",
+      "description": "Tony measures his blood toxicity, receiving a reading of 19%.",
+      "participants": [
+        "tony-stark",
+        "tony-blood-toxicity-monitor"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-howard-film-screening"
+      ]
+    }
+  ]
+}

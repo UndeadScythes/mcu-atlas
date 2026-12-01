@@ -1,0 +1,157 @@
+{
+  "events": [
+    {
+      "id": "im-mark-ii-equipping",
+      "type": "equipping",
+      "description": "Tony equips the completed Mark II armour.",
+      "participants": [
+        "tony-stark",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-ii-flight",
+      "type": "experiment",
+      "description": "Tony undertakes the Mark II's first full outdoor flight test.",
+      "participants": [
+        "tony-stark",
+        "mark-ii-armour",
+        "jarvis-ai"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-altitude-record-request",
+      "type": "request",
+      "description": "Tony instructs JARVIS to identify the altitude record for fixed-wing flight.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-altitude-attempt",
+      "type": "experiment",
+      "description": "Tony attempts to exceed the altitude record.",
+      "participants": [
+        "tony-stark",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-mark-ii-icing",
+      "type": "icing",
+      "description": "Ice accumulates on the Mark II armour at high altitude.",
+      "participants": [
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-altitude-attempt"
+      ]
+    },
+    {
+      "id": "im-mark-ii-malfunction",
+      "type": "malfunction",
+      "description": "The armour suffers a system failure, causing Tony to fall.",
+      "participants": [
+        "tony-stark",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "causedBy": [
+        "im-mark-ii-icing"
+      ]
+    },
+    {
+      "id": "im-mark-ii-recovery",
+      "type": "recovery",
+      "description": "Tony restores flight capability during his descent.",
+      "participants": [
+        "tony-stark",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-mark-ii-malfunction"
+      ]
+    },
+    {
+      "id": "im-mark-ii-workshop-crash",
+      "type": "crash",
+      "description": "Tony returns to his Malibu residence and crashes through the building into his workshop.",
+      "participants": [
+        "tony-stark",
+        "mark-ii-armour",
+        "stark-malibu-residence"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-dum-e-extinguisher",
+      "type": "interaction",
+      "description": "Dum-E sprays Tony with a fire extinguisher.",
+      "participants": [
+        "dum-e",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-iii-alloy-instruction",
+      "type": "instruction",
+      "description": "Tony instructs JARVIS to use a gold-titanium alloy in the next armour implementation.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "gold-titanium-alloy"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-iii-design",
+      "type": "design",
+      "description": "Tony and JARVIS develop the Mark III armour design.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "mark-iii-armour-design",
+        "mark-ii-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-iii-colour",
+      "type": "design",
+      "description": "Tony selects a red-and-gold colour scheme inspired by his hot rod.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "mark-iii-armour-design",
+        "tony-ford-hot-rod"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-iii-manufacture-start",
+      "type": "manufacturing",
+      "description": "JARVIS initiates manufacture of the Mark III armour.",
+      "participants": [
+        "jarvis-ai",
+        "mark-iii-armour",
+        "mark-iii-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "events": [
+    {
+      "id": "thor-companions-banishment-discussion",
+      "type": "discussion",
+      "description": "Loki, Sif and the Warriors Three discuss Thor's banishment.",
+      "participants": [
+        "loki",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-banishment"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Dialogue places the Jotunheim expedition earlier the same day in Asgard's local chronology; see https://davidmdaut.com/tag/marvel-timeline/. No Earth date implied."
+        ]
+      }
+    },
+    {
+      "id": "thor-loki-banishment-defence",
+      "type": "defence",
+      "description": "Loki defends Odin's decision to banish Thor.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "partOf": [
+        "thor-companions-banishment-discussion"
+      ]
+    },
+    {
+      "id": "thor-loki-casket-contact",
+      "type": "contact",
+      "description": "Loki handles the Casket of Ancient Winters in Odin's vault.",
+      "participants": [
+        "loki",
+        "casket-of-ancient-winters"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-loki-frost-contact"
+      ]
+    },
+    {
+      "id": "thor-loki-frost-giant-appearance",
+      "type": "appearance-change",
+      "description": "Loki's appearance changes to resemble that of a Frost Giant.",
+      "participants": [
+        "loki",
+        "casket-of-ancient-winters"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-loki-casket-contact"
+      ]
+    },
+    {
+      "id": "thor-loki-heritage-confrontation",
+      "type": "encounter",
+      "description": "Loki confronts Odin about his origins.",
+      "participants": [
+        "loki",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-loki-frost-giant-appearance"
+      ]
+    },
+    {
+      "id": "thor-odin-loki-discovery",
+      "type": "discovery",
+      "description": "Odin discovers the abandoned infant Loki in a temple on Jotunheim following the historical battle.",
+      "participants": [
+        "odin",
+        "loki"
+      ],
+      "evidence": "reported",
+      "location": "jotunheim-temple",
+      "follows": [
+        "thor-asgardian-jotunheim-victory"
+      ]
+    },
+    {
+      "id": "thor-odin-loki-adoption",
+      "type": "adoption",
+      "description": "Odin takes Loki into his family and raises him as his son.",
+      "participants": [
+        "odin",
+        "loki",
+        "frigga"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "thor-odin-loki-discovery"
+      ]
+    },
+    {
+      "id": "thor-loki-parentage-revelation",
+      "type": "revelation",
+      "description": "Odin reveals that Loki is Laufey's biological son.",
+      "participants": [
+        "odin",
+        "loki",
+        "laufey"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-loki-heritage-confrontation",
+        "thor-odin-loki-adoption"
+      ]
+    },
+    {
+      "id": "thor-odin-loki-political-intentions-disclosure",
+      "type": "disclosure",
+      "description": "Odin reveals his former hopes that Loki might help establish lasting peace between Asgard and Jotunheim.",
+      "participants": [
+        "odin",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "partOf": [
+        "thor-loki-heritage-confrontation"
+      ]
+    },
+    {
+      "id": "thor-odin-collapse",
+      "type": "collapse",
+      "description": "Odin collapses during his confrontation with Loki.",
+      "participants": [
+        "odin",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "partOf": [
+        "thor-loki-heritage-confrontation"
+      ]
+    },
+    {
+      "id": "thor-loki-assistance-request",
+      "type": "request",
+      "description": "Loki calls for assistance for the incapacitated Odin.",
+      "participants": [
+        "loki",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-odin-collapse"
+      ]
+    },
+    {
+      "id": "thor-shield-foster-research-confiscation",
+      "type": "confiscation",
+      "description": "S.H.I.E.L.D. confiscates Jane's research equipment and recorded findings.",
+      "participants": [
+        "shield",
+        "jane-foster",
+        "foster-research-equipment",
+        "foster-anomaly-research-data",
+        "foster-research-notebook",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "foster-research-laboratory"
+    },
+    {
+      "id": "thor-foster-coulson-confrontation",
+      "type": "encounter",
+      "description": "Jane confronts Coulson over the confiscation.",
+      "participants": [
+        "jane-foster",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "foster-research-laboratory"
+    },
+    {
+      "id": "thor-coulson-compensation-offer",
+      "type": "offer",
+      "description": "Coulson offers financial compensation for the confiscated equipment.",
+      "participants": [
+        "phil-coulson",
+        "jane-foster",
+        "foster-research-equipment"
+      ],
+      "evidence": "observed",
+      "location": "foster-research-laboratory",
+      "partOf": [
+        "thor-foster-coulson-confrontation"
+      ]
+    }
+  ]
+}

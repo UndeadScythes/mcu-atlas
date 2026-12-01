@@ -1,0 +1,322 @@
+{
+  "events": [
+    {
+      "id": "avengers-selvig-portal-device-installation",
+      "type": "installation",
+      "description": "Selvig installs the portal device atop Stark Tower.",
+      "participants": [
+        "erik-selvig",
+        "selvig-tesseract-portal-device",
+        "stark-tower"
+      ],
+      "evidence": "inferred",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-selvig-portal-device-construction"
+      ]
+    },
+    {
+      "id": "avengers-portal-device-tesseract-installation",
+      "type": "installation",
+      "description": "The Tesseract is incorporated into the portal device.",
+      "participants": [
+        "tesseract",
+        "selvig-tesseract-portal-device",
+        "erik-selvig"
+      ],
+      "evidence": "inferred",
+      "location": "stark-tower"
+    },
+    {
+      "id": "avengers-selvig-portal-device-activation",
+      "type": "activation",
+      "description": "Selvig activates the portal device using Stark Tower's energy supply.",
+      "participants": [
+        "erik-selvig",
+        "selvig-tesseract-portal-device",
+        "tesseract",
+        "stark-tower-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-selvig-portal-device-installation",
+        "avengers-portal-device-tesseract-installation"
+      ]
+    },
+    {
+      "id": "avengers-stark-tower-reactor-shutdown",
+      "type": "shutdown",
+      "description": "JARVIS shuts down Stark Tower's arc reactor.",
+      "participants": [
+        "jarvis-ai",
+        "stark-tower-arc-reactor"
+      ],
+      "evidence": "reported",
+      "location": "stark-tower"
+    },
+    {
+      "id": "avengers-portal-device-self-sustaining-operation",
+      "type": "operation",
+      "description": "The portal device continues operating independently of the tower's power supply.",
+      "participants": [
+        "selvig-tesseract-portal-device",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-tower-reactor-shutdown",
+        "avengers-selvig-portal-device-activation"
+      ]
+    },
+    {
+      "id": "avengers-stark-portal-device-attack",
+      "type": "attack",
+      "description": "Tony unsuccessfully attempts to disable the portal device.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower"
+    },
+    {
+      "id": "avengers-portal-barrier-energy-deflection",
+      "type": "deflection",
+      "description": "The device's protective barrier deflects Tony's attack.",
+      "participants": [
+        "selvig-tesseract-portal-device",
+        "tony-stark",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "causedBy": [
+        "avengers-stark-portal-device-attack"
+      ]
+    },
+    {
+      "id": "avengers-selvig-energy-impact-incapacitation",
+      "type": "incapacitation",
+      "description": "The deflected energy renders Selvig unconscious.",
+      "participants": [
+        "erik-selvig",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "causedBy": [
+        "avengers-portal-barrier-energy-deflection"
+      ]
+    },
+    {
+      "id": "avengers-stark-mark-vi-removal",
+      "type": "removal",
+      "description": "Tony removes his damaged Mark VI armour.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "stark-tower-armour-removal-system"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-portal-device-attack"
+      ]
+    },
+    {
+      "id": "avengers-stark-mark-vii-deployment-request",
+      "type": "request",
+      "description": "Tony instructs JARVIS to prepare the Mark VII armour.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower"
+    },
+    {
+      "id": "avengers-stark-loki-tower-confrontation",
+      "type": "encounter",
+      "description": "Tony confronts Loki inside Stark Tower.",
+      "participants": [
+        "tony-stark",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-mark-vi-removal"
+      ]
+    },
+    {
+      "id": "avengers-stark-avengers-name-declaration",
+      "type": "declaration",
+      "description": "Tony identifies the assembled heroes as the Avengers.",
+      "participants": [
+        "tony-stark",
+        "loki",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-stark-loki-tower-confrontation"
+      ]
+    },
+    {
+      "id": "avengers-loki-stark-mind-control-attempt",
+      "type": "attempt",
+      "description": "Loki unsuccessfully attempts to control Tony using the sceptre.",
+      "participants": [
+        "loki",
+        "tony-stark",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-stark-loki-tower-confrontation"
+      ],
+      "notes": "Contact with chest-mounted reactor depicted; general immunity not established."
+    },
+    {
+      "id": "avengers-loki-stark-window-ejection",
+      "type": "ejection",
+      "description": "Loki throws Tony through a window of Stark Tower.",
+      "participants": [
+        "loki",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-loki-stark-mind-control-attempt"
+      ]
+    },
+    {
+      "id": "avengers-mark-vii-emergency-deployment",
+      "type": "deployment",
+      "description": "JARVIS deploys the Mark VII armour.",
+      "participants": [
+        "jarvis-ai",
+        "mark-vii-armour",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-mark-vii-deployment-request",
+        "avengers-loki-stark-window-ejection"
+      ]
+    },
+    {
+      "id": "avengers-stark-mark-vii-midair-equipment",
+      "type": "equipment",
+      "description": "The Mark VII armour assembles around Tony during his fall.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-mark-vii-emergency-deployment"
+      ]
+    },
+    {
+      "id": "avengers-stark-fall-recovery",
+      "type": "recovery",
+      "description": "Tony arrests his fall using the Mark VII armour.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-stark-mark-vii-midair-equipment"
+      ]
+    },
+    {
+      "id": "avengers-stark-loki-counterattack",
+      "type": "attack",
+      "description": "Tony retaliates against Loki using his armour.",
+      "participants": [
+        "tony-stark",
+        "loki",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-fall-recovery"
+      ]
+    },
+    {
+      "id": "avengers-new-york-portal-opening",
+      "type": "opening",
+      "description": "The portal device opens a portal above Stark Tower.",
+      "participants": [
+        "selvig-tesseract-portal-device",
+        "tesseract",
+        "stark-tower"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "follows": [
+        "avengers-selvig-portal-device-activation"
+      ]
+    },
+    {
+      "id": "avengers-battle-of-new-york",
+      "type": "battle",
+      "description": "The Chitauri invade New York City and are opposed by the Avengers and local defenders.",
+      "participants": [
+        "chitauri-army",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "follows": [
+        "avengers-new-york-portal-opening"
+      ]
+    },
+    {
+      "id": "avengers-chitauri-earth-arrival",
+      "type": "arrival",
+      "description": "Chitauri forces enter Earth's atmosphere through the portal.",
+      "participants": [
+        "chitauri-army",
+        "chitauri"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "enabledBy": [
+        "avengers-new-york-portal-opening"
+      ]
+    },
+    {
+      "id": "avengers-stark-chitauri-initial-engagement",
+      "type": "combat",
+      "description": "Tony engages the arriving Chitauri forces.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-chitauri-earth-arrival"
+      ]
+    }
+  ]
+}

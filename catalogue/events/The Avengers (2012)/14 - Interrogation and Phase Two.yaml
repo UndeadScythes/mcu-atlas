@@ -1,0 +1,217 @@
+{
+  "events": [
+    {
+      "id": "avengers-romanoff-loki-interrogation",
+      "type": "interrogation",
+      "description": "Natasha questions Loki concerning his control over Barton.",
+      "participants": [
+        "natasha-romanoff",
+        "loki",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-containment-chamber"
+    },
+    {
+      "id": "avengers-barton-romanoff-assassination-assignment",
+      "type": "assignment",
+      "description": "Barton is historically assigned to assassinate Natasha.",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "avengers-barton-romanoff-spared",
+      "type": "decision",
+      "description": "Barton chooses not to kill Natasha.",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "avengers-barton-romanoff-assassination-assignment"
+      ]
+    },
+    {
+      "id": "avengers-barton-romanoff-history-disclosure",
+      "type": "disclosure",
+      "description": "Natasha explains her history with Barton to Loki.",
+      "participants": [
+        "natasha-romanoff",
+        "loki",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-containment-chamber",
+      "partOf": [
+        "avengers-romanoff-loki-interrogation"
+      ],
+      "follows": [
+        "avengers-barton-romanoff-spared"
+      ]
+    },
+    {
+      "id": "avengers-loki-romanoff-past-disclosure",
+      "type": "disclosure",
+      "description": "Loki reveals his knowledge of Natasha's previous activities, obtained from Barton.",
+      "participants": [
+        "loki",
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-containment-chamber",
+      "partOf": [
+        "avengers-romanoff-loki-interrogation"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Loki mentions the hospital fire, the São Paulo incident and Dreykov's daughter; precise circumstances not established here."
+        ]
+      }
+    },
+    {
+      "id": "avengers-loki-romanoff-threat",
+      "type": "threat",
+      "description": "Loki threatens to use Barton against Natasha.",
+      "participants": [
+        "loki",
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-containment-chamber",
+      "partOf": [
+        "avengers-romanoff-loki-interrogation"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-loki-emotional-deception",
+      "type": "deception",
+      "description": "Natasha presents herself as emotionally vulnerable to manipulate Loki into revealing information.",
+      "participants": [
+        "natasha-romanoff",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-containment-chamber",
+      "partOf": [
+        "avengers-romanoff-loki-interrogation"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-hulk-plan-discovery",
+      "type": "deduction",
+      "description": "Natasha deduces that Loki intends to provoke Banner's transformation.",
+      "participants": [
+        "natasha-romanoff",
+        "loki",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-containment-chamber",
+      "follows": [
+        "avengers-romanoff-loki-emotional-deception"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-hulk-plan-warning",
+      "type": "warning",
+      "description": "Natasha communicates her discovery to S.H.I.E.L.D. personnel.",
+      "participants": [
+        "natasha-romanoff",
+        "shield",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-romanoff-hulk-plan-discovery"
+      ]
+    },
+    {
+      "id": "avengers-stark-classified-data-access",
+      "type": "access",
+      "description": "Tony gains access to classified S.H.I.E.L.D. records.",
+      "participants": [
+        "tony-stark",
+        "shield-phase-two-classified-records",
+        "shield-computer-network"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "enabledBy": [
+        "avengers-stark-shield-network-infiltration"
+      ]
+    },
+    {
+      "id": "avengers-rogers-phase-two-weapon-discovery",
+      "type": "discovery",
+      "description": "Steve discovers a weapon associated with Phase Two aboard the Helicarrier.",
+      "participants": [
+        "steve-rogers",
+        "phase-two-weapon",
+        "phase-two"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-rogers-classified-investigation"
+      ]
+    },
+    {
+      "id": "avengers-phase-two-purpose-revelation",
+      "type": "revelation",
+      "description": "The team discovers that Phase Two concerns the development of Tesseract-powered weapons.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "nick-fury",
+        "phase-two",
+        "phase-two-weapon",
+        "shield-phase-two-classified-records",
+        "tesseract",
+        "bruce-banner",
+        "thor-odinson",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "follows": [
+        "avengers-stark-classified-data-access",
+        "avengers-rogers-phase-two-weapon-discovery",
+        "avengers-phase-two-weapons-development"
+      ]
+    },
+    {
+      "id": "avengers-fury-extraterrestrial-defence-justification",
+      "type": "explanation",
+      "description": "Fury explains that extraterrestrial threats motivated S.H.I.E.L.D.'s weapons development.",
+      "participants": [
+        "nick-fury",
+        "phase-two",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "follows": [
+        "avengers-phase-two-purpose-revelation"
+      ]
+    },
+    {
+      "id": "avengers-phase-two-weapons-development",
+      "type": "development",
+      "description": "S.H.I.E.L.D. develops weapons using research into the Tesseract.",
+      "participants": [
+        "shield",
+        "phase-two",
+        "tesseract",
+        "phase-two-prototypes"
+      ],
+      "evidence": "reported"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "events": [
+    {
+      "id": "im-first-circuit-board",
+      "type": "creation",
+      "description": "Tony Stark builds his first circuit board at age four.",
+      "participants": [
+        "tony-stark",
+        "tony-first-circuit-board"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-first-engine",
+      "type": "creation",
+      "description": "Tony Stark builds his first engine at age six.",
+      "participants": [
+        "tony-stark",
+        "tony-first-engine"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-mit-graduation",
+      "type": "graduation",
+      "description": "Tony Stark graduates summa cum laude from MIT at age seventeen.",
+      "participants": [
+        "tony-stark",
+        "mit"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-stark-parents-deaths",
+      "type": "death",
+      "description": "Howard and Maria Stark die; the award presentation attributes their deaths to a car accident.",
+      "participants": [
+        "howard-stark",
+        "maria-stark"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-stane-leadership",
+      "type": "leadership",
+      "description": "Obadiah Stane assumes leadership of Stark Industries following Howard Stark's death.",
+      "participants": [
+        "obadiah-stane",
+        "stark-industries"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-tony-leadership",
+      "type": "leadership",
+      "description": "Tony Stark assumes leadership of Stark Industries at age twenty-one.",
+      "participants": [
+        "tony-stark",
+        "stark-industries"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-apogee-presentation",
+      "type": "presentation",
+      "description": "Tony Stark's history and achievements are presented at the Apogee Award ceremony.",
+      "participants": [
+        "tony-stark",
+        "howard-stark",
+        "maria-stark",
+        "obadiah-stane",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "location": "las-vegas",
+      "notes": "The film places the Las Vegas sequence 36 hours before the opening convoy sequence."
+    },
+    {
+      "id": "im-apogee-award",
+      "type": "award",
+      "description": "Tony Stark is awarded the Apogee Award in his absence.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "las-vegas"
+    },
+    {
+      "id": "im-apogee-acceptance",
+      "type": "acceptance",
+      "description": "Obadiah Stane accepts the physical trophy on Tony Stark's behalf.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "tony-apogee-award-trophy"
+      ],
+      "evidence": "observed",
+      "location": "las-vegas"
+    },
+    {
+      "id": "im-casino-gambling",
+      "type": "gambling",
+      "description": "Tony Stark gambles at a Las Vegas casino.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "las-vegas"
+    },
+    {
+      "id": "im-apogee-transfer",
+      "type": "transfer",
+      "description": "James Rhodes finds Tony Stark and hands him the trophy.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark",
+        "tony-apogee-award-trophy"
+      ],
+      "evidence": "observed",
+      "location": "las-vegas"
+    }
+  ]
+}

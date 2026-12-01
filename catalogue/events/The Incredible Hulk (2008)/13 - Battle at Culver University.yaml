@@ -1,0 +1,198 @@
+{
+  "events": [
+    {
+      "id": "hulk-culver-battle",
+      "type": "battle",
+      "description": "Hulk battles Ross's military forces at Culver University.",
+      "participants": [
+        "bruce-banner",
+        "thaddeus-ross",
+        "emil-blonsky",
+        "united-states-army"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-culver-walkway-escape"
+      ],
+      "events": [
+        {
+          "id": "hulk-culver-military-vehicle-damage",
+          "type": "damage",
+          "description": "Hulk damages and disables military vehicles.",
+          "participants": [
+            "bruce-banner",
+            "united-states-army"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus"
+        },
+        {
+          "id": "hulk-blonsky-enhanced-combat",
+          "type": "combat",
+          "description": "Blonsky demonstrates enhanced speed, agility and reflexes during combat with Hulk.",
+          "participants": [
+            "emil-blonsky",
+            "bruce-banner"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus",
+          "enabledBy": [
+            "hulk-blonsky-first-enhancement"
+          ]
+        },
+        {
+          "id": "hulk-culver-sonic-weapon-deployment",
+          "type": "deployment",
+          "description": "Military personnel deploy experimental sonic cannons against Hulk.",
+          "participants": [
+            "united-states-army",
+            "bruce-banner",
+            "culver-sonic-cannon-one",
+            "culver-sonic-cannon-two"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus"
+        },
+        {
+          "id": "hulk-culver-sonic-incapacitation",
+          "type": "incapacitation",
+          "description": "The sonic weapons temporarily overwhelm Hulk.",
+          "participants": [
+            "bruce-banner",
+            "culver-sonic-cannon-one",
+            "culver-sonic-cannon-two"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus",
+          "follows": [
+            "hulk-culver-sonic-weapon-deployment"
+          ]
+        },
+        {
+          "id": "hulk-culver-sonic-weapon-destruction",
+          "type": "destruction",
+          "description": "Hulk overcomes and destroys the deployed sonic weapons.",
+          "participants": [
+            "bruce-banner",
+            "culver-sonic-cannon-one",
+            "culver-sonic-cannon-two"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus",
+          "follows": [
+            "hulk-culver-sonic-incapacitation"
+          ],
+          "notes": "Manufacturing origin remains to be verified."
+        },
+        {
+          "id": "hulk-blonsky-provocation",
+          "type": "provocation",
+          "description": "Blonsky approaches and verbally provokes Hulk.",
+          "participants": [
+            "emil-blonsky",
+            "bruce-banner"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus",
+          "follows": [
+            "hulk-culver-sonic-weapon-destruction"
+          ]
+        },
+        {
+          "id": "hulk-blonsky-critical-injury",
+          "type": "injury",
+          "description": "Hulk kicks Blonsky, critically injuring him.",
+          "participants": [
+            "bruce-banner",
+            "emil-blonsky"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus",
+          "follows": [
+            "hulk-blonsky-provocation"
+          ]
+        },
+        {
+          "id": "hulk-betty-battlefield-intervention",
+          "type": "intervention",
+          "description": "Betty approaches Hulk during the battle.",
+          "participants": [
+            "betty-ross",
+            "bruce-banner"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus"
+        },
+        {
+          "id": "hulk-culver-helicopter-attack",
+          "type": "attack",
+          "description": "A military helicopter attacks Hulk.",
+          "participants": [
+            "culver-attack-helicopter",
+            "bruce-banner",
+            "united-states-army"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus"
+        },
+        {
+          "id": "hulk-culver-helicopter-destruction",
+          "type": "destruction",
+          "description": "Hulk brings down the attacking helicopter.",
+          "participants": [
+            "bruce-banner",
+            "culver-attack-helicopter"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus",
+          "follows": [
+            "hulk-culver-helicopter-attack"
+          ]
+        },
+        {
+          "id": "hulk-betty-explosion-protection",
+          "type": "protection",
+          "description": "Hulk shields Betty from the resulting explosion.",
+          "participants": [
+            "bruce-banner",
+            "betty-ross"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus",
+          "follows": [
+            "hulk-culver-helicopter-destruction"
+          ]
+        },
+        {
+          "id": "hulk-betty-culver-injury",
+          "type": "injury",
+          "description": "Betty is injured and loses consciousness during the confrontation.",
+          "participants": [
+            "betty-ross"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus"
+        },
+        {
+          "id": "hulk-culver-escape-with-betty",
+          "type": "escape",
+          "description": "Hulk leaves Culver University carrying Betty.",
+          "participants": [
+            "bruce-banner",
+            "betty-ross"
+          ],
+          "evidence": "observed",
+          "location": "culver-university-campus",
+          "follows": [
+            "hulk-betty-explosion-protection",
+            "hulk-betty-culver-injury"
+          ]
+        }
+      ]
+    }
+  ]
+}

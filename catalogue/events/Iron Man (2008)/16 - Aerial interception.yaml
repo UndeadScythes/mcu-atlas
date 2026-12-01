@@ -1,0 +1,165 @@
+{
+  "events": [
+    {
+      "id": "im-intercept-detection",
+      "type": "detection",
+      "description": "US military radar detects Tony in the Mark III armour.",
+      "participants": [
+        "united-states-air-force",
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-intercept-consultation",
+      "type": "consultation",
+      "description": "Military personnel consult Rhodes concerning the unidentified aircraft.",
+      "participants": [
+        "united-states-air-force",
+        "james-rhodes"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-intercept-call",
+      "type": "communication",
+      "description": "Rhodes contacts Tony to determine whether the aircraft belongs to Stark Industries.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-intercept-deception",
+      "type": "deception",
+      "description": "Tony initially conceals his involvement from Rhodes.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-fighter-interception",
+      "type": "interception",
+      "description": "Two US Air Force F-22 fighters are dispatched to intercept Tony.",
+      "participants": [
+        "united-states-air-force",
+        "tony-stark",
+        "gulmira-intercept-f22-destroyed",
+        "gulmira-intercept-f22-surviving"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-rhodes-armour-revelation",
+      "type": "revelation",
+      "description": "Tony reveals to Rhodes that he is personally operating the unidentified flying object.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-fighter-evasion",
+      "type": "evasion",
+      "description": "Tony attempts to evade the pursuing fighters.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour",
+        "gulmira-intercept-f22-destroyed",
+        "gulmira-intercept-f22-surviving"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-fighter-collision",
+      "type": "collision",
+      "description": "Tony collides with one of the fighters, causing catastrophic damage.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour",
+        "gulmira-intercept-f22-destroyed"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-pilot-ejection",
+      "type": "escape",
+      "description": "The damaged fighter's pilot ejects.",
+      "participants": [
+        "gulmira-intercept-pilot",
+        "gulmira-intercept-f22-destroyed"
+      ],
+      "evidence": "observed",
+      "causedBy": [
+        "im-fighter-collision"
+      ]
+    },
+    {
+      "id": "im-pilot-parachute-malfunction",
+      "type": "malfunction",
+      "description": "The pilot's parachute fails to deploy normally.",
+      "participants": [
+        "gulmira-intercept-pilot"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-pilot-ejection"
+      ]
+    },
+    {
+      "id": "im-pilot-rescue",
+      "type": "rescue",
+      "description": "Tony intervenes and successfully deploys the pilot's parachute.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour",
+        "gulmira-intercept-pilot"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-pilot-parachute-malfunction"
+      ]
+    },
+    {
+      "id": "im-rhodes-cover-story",
+      "type": "statement",
+      "description": "Rhodes publicly attributes the aircraft loss to a training exercise.",
+      "participants": [
+        "james-rhodes",
+        "united-states-air-force"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-gulmira-return",
+      "type": "journey",
+      "description": "Tony returns to his Malibu workshop.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im-gulmira-departure"
+      ]
+    },
+    {
+      "id": "im-pepper-armour-discovery",
+      "type": "discovery",
+      "description": "Pepper discovers Tony wearing the damaged Mark III armour.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "id": "im-cave-work",
+      "type": "activity",
+      "description": "Tony and Yinsen begin working with materials supplied by the Ten Rings.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen",
+        "ten-rings-stark-weapons-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-weapons-disassembly",
+      "type": "disassembly",
+      "description": "Tony dismantles weapons to recover useful components and materials.",
+      "participants": [
+        "tony-stark",
+        "ten-rings-stark-weapons-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-palladium-extraction",
+      "type": "extraction",
+      "description": "Tony extracts palladium from supplied weapon components.",
+      "participants": [
+        "tony-stark",
+        "palladium",
+        "ten-rings-stark-weapons-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-miniature-reactor-design",
+      "type": "design",
+      "description": "Tony develops a miniature arc reactor design.",
+      "participants": [
+        "tony-stark",
+        "arc-reactor-design",
+        "miniature-arc-reactor-design"
+      ],
+      "evidence": "inferred",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-miniature-reactor-creation",
+      "type": "creation",
+      "description": "Tony constructs the first miniature arc reactor with Yinsen's assistance.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen",
+        "miniature-arc-reactor-design",
+        "tony-first-miniature-arc-reactor",
+        "palladium"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-reactor-explanation",
+      "type": "explanation",
+      "description": "Tony explains that the reactor is a miniature version of the large arc reactor at Stark Industries.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen",
+        "stark-industries-arc-reactor",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-reactor-connection",
+      "type": "connection",
+      "description": "Tony connects the miniature arc reactor to his chest electromagnet, replacing the external battery as its power supply.",
+      "participants": [
+        "tony-stark",
+        "tony-first-miniature-arc-reactor",
+        "tony-chest-electromagnet",
+        "tony-external-car-battery"
+      ],
+      "evidence": "inferred",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-reactor-capabilities",
+      "type": "conversation",
+      "description": "Tony and Yinsen discuss the reactor's capabilities and potential to power something more demanding than the electromagnet. Tony estimates its output at three gigajoules per second.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    }
+  ]
+}

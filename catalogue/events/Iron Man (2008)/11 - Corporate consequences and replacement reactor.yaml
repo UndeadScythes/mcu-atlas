@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "id": "im-coulson-pepper-encounter",
+      "type": "encounter",
+      "description": "Phil Coulson introduces himself to Pepper Potts at the press conference.",
+      "participants": [
+        "phil-coulson",
+        "pepper-potts",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-coulson-meeting-request",
+      "type": "request",
+      "description": "Coulson requests a meeting with Tony to discuss the circumstances of his escape.",
+      "participants": [
+        "phil-coulson",
+        "pepper-potts",
+        "tony-stark",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-stane-closure-confrontation",
+      "type": "confrontation",
+      "description": "Obadiah confronts Tony about the consequences of his announcement.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-arc-reactor-proposal",
+      "type": "proposal",
+      "description": "Tony proposes that Stark Industries pursue arc reactor technology.",
+      "participants": [
+        "tony-stark",
+        "obadiah-stane",
+        "stark-industries",
+        "arc-reactor-design"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-stane-reactor-doubts",
+      "type": "assertion",
+      "description": "Obadiah expresses doubts about the commercial viability of arc reactor technology.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "arc-reactor-design"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-stane-reactor-revelation",
+      "type": "revelation",
+      "description": "Tony reveals his miniature arc reactor to Obadiah.",
+      "participants": [
+        "tony-stark",
+        "obadiah-stane",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-second-reactor-creation",
+      "type": "creation",
+      "description": "Tony constructs an improved miniature arc reactor.",
+      "participants": [
+        "tony-stark",
+        "tony-second-miniature-arc-reactor"
+      ],
+      "evidence": "inferred",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-pepper-reactor-request",
+      "type": "request",
+      "description": "Tony asks Pepper to assist him in replacing his existing miniature arc reactor.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-reactor-replacement",
+      "type": "replacement",
+      "description": "Pepper removes the original reactor and assists Tony in installing its replacement.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "tony-first-miniature-arc-reactor",
+        "tony-second-miniature-arc-reactor",
+        "tony-chest-electromagnet"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-original-reactor-disposal-instruction",
+      "type": "instruction",
+      "description": "Tony instructs Pepper to dispose of the original reactor.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-original-reactor-retention",
+      "type": "retention",
+      "description": "Pepper retains the original reactor instead of disposing of it.",
+      "participants": [
+        "pepper-potts",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "inferred",
+      "location": "stark-malibu-workshop"
+    }
+  ]
+}

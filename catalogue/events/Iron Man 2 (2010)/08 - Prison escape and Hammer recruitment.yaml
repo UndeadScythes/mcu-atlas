@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "im2-hammer-escape-planning",
+      "type": "planning",
+      "description": "Hammer arranges Ivan's escape from prison.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "im2-prisoner-substitution",
+      "type": "substitution",
+      "description": "Another prisoner is placed in Ivan's cell as a substitute.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-prison-substitute"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison",
+      "follows": [
+        "im2-hammer-escape-planning",
+        "im2-ivan-detention"
+      ]
+    },
+    {
+      "id": "im2-prison-explosion",
+      "type": "explosion",
+      "description": "An explosion occurs within the prison.",
+      "participants": [
+        "ivan-prison-substitute",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison"
+    },
+    {
+      "id": "im2-substitute-death",
+      "type": "death",
+      "description": "The substitute prisoner dies.",
+      "participants": [
+        "ivan-prison-substitute"
+      ],
+      "evidence": "inferred",
+      "location": "monaco-prison",
+      "causedBy": [
+        "im2-prison-explosion"
+      ]
+    },
+    {
+      "id": "im2-ivan-prison-escape",
+      "type": "escape",
+      "description": "Ivan escapes imprisonment in a deception intended to create the impression that he has died.",
+      "participants": [
+        "ivan-vanko",
+        "justin-hammer"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison",
+      "follows": [
+        "im2-prisoner-substitution"
+      ]
+    },
+    {
+      "id": "im2-ivan-hangar-journey",
+      "type": "journey",
+      "description": "Hammer's associates transport Ivan to an aircraft hangar.",
+      "participants": [
+        "ivan-vanko",
+        "justin-hammer"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-ivan-prison-escape"
+      ]
+    },
+    {
+      "id": "im2-ivan-hammer-encounter",
+      "type": "encounter",
+      "description": "Ivan meets Justin Hammer.",
+      "participants": [
+        "ivan-vanko",
+        "justin-hammer"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-ivan-hangar-journey"
+      ]
+    },
+    {
+      "id": "im2-hammer-development-offer",
+      "type": "offer",
+      "description": "Hammer offers Ivan resources to develop technology capable of competing with Iron Man.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko",
+        "hammer-industries"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-ivan-hammer-encounter"
+      ]
+    },
+    {
+      "id": "im2-ivan-bird-request",
+      "type": "request",
+      "description": "Ivan requests the return of his pet bird.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-vanko-pet-bird",
+        "justin-hammer"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im2-ivan-hammer-agreement",
+      "type": "agreement",
+      "description": "Ivan enters into a working arrangement with Hammer.",
+      "participants": [
+        "ivan-vanko",
+        "justin-hammer"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im2-hammer-development-offer"
+      ]
+    }
+  ]
+}

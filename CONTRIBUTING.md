@@ -6,7 +6,7 @@ Correctness and consistency matter; selection and granularity are editorial choi
 
 Reviewed means an editorial pass has occurred, not exhaustive coverage.
 
-- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008); Thor (2011).
+- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008); Thor (2011); The Avengers (2012).
 - Partially reviewed: targeted Thunderbolts character collection and associated productions.
 - Other productions: no general review recorded here.
 - Known issues: contributors may document specific factual uncertainties or modelling questions here or in GitHub issues. Missing detail alone is not a defect.
@@ -58,6 +58,20 @@ The initial editorial pass is complete (19 approved batches, 230 authored events
 - Verify the accession sequence, notebook recovery, Loki's travel mechanisms and the precise wording of his deceptions and agreements.
 - Verify whether Thor dies before his recovery, the Destroyer's physical condition, and the extent of the Rainbow Bridge and observatory destruction.
 - Verify Heimdall's reinstatement, Loki's influence over Selvig and the epilogue's chronology. Consult [research references](docs/references.md) during retrospective review.
+
+## The Avengers retrospective — evidence review backlog
+
+The initial editorial pass is complete (24 approved batches, 381 authored events). Open verification points, not established corrections:
+
+- Verify shared aircraft identities, the fighter call sign, containment chamber condition and the Destroyer prototype's material provenance.
+- Review sceptre-mediated control, inferred passive influence and the timing of Barton and Selvig's recovery without assuming a universal mechanism.
+- Verify Coulson's medical outcome and trading-card provenance; preserve the distinction between an apparent death and a definitive lifecycle endpoint.
+- Verify portal activation, engine repair, battle ordering, Chitauri collective incapacitation and the epilogue chronology.
+- Review the formation lifecycle reference, transport cylinder identity, and cross-production temporal constraints against primary evidence.
+
+## Cross-production retrospective
+
+Production cataloguing is temporarily paused after The Avengers. Review the Multiverse Explorer against existing histories, audit entity identities and event relationships, and examine chronology leads in [research references](docs/references.md). Propose factual corrections and temporal enrichments in reviewed batches. Introduce engine or renderer changes only when supported by concrete catalogue use cases.
 
 ## Editorial review principles
 

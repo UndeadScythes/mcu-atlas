@@ -1,0 +1,318 @@
+{
+  "events": [
+    {
+      "id": "avengers-loki-post-defeat-recovery",
+      "type": "recovery",
+      "description": "Loki recovers sufficiently to move following his confrontation with the Hulk.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-hulk-loki-defeat"
+      ]
+    },
+    {
+      "id": "avengers-loki-final-apprehension",
+      "type": "apprehension",
+      "description": "The assembled Avengers apprehend Loki inside Stark Tower.",
+      "participants": [
+        "loki",
+        "avengers",
+        "steve-rogers",
+        "bruce-banner",
+        "natasha-romanoff",
+        "clint-barton",
+        "tony-stark",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-loki-post-defeat-recovery",
+        "avengers-new-york-portal-closure"
+      ]
+    },
+    {
+      "id": "avengers-loki-restraint-application",
+      "type": "restraint",
+      "description": "Loki is physically restrained in preparation for his removal from Earth.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-loki-final-apprehension"
+      ]
+    },
+    {
+      "id": "avengers-tesseract-recovery",
+      "type": "recovery",
+      "description": "The Tesseract is recovered from Selvig's portal device.",
+      "participants": [
+        "tesseract",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "inferred",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-romanoff-portal-device-deactivation"
+      ]
+    },
+    {
+      "id": "avengers-new-york-battle-media-coverage",
+      "type": "reporting",
+      "description": "News organisations report on the Battle of New York and the Avengers.",
+      "participants": [
+        "avengers"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "follows": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-public-reaction",
+      "type": "reaction",
+      "description": "Members of the public express differing opinions concerning the Avengers.",
+      "participants": [
+        "avengers"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-new-york-victim-mourning",
+      "type": "mourning",
+      "description": "Members of the public mourn the victims of the invasion.",
+      "participants": [],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "follows": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-central-park-farewell",
+      "type": "gathering",
+      "description": "Members of the Avengers and Selvig gather to bid farewell to Thor.",
+      "participants": [
+        "steve-rogers",
+        "bruce-banner",
+        "natasha-romanoff",
+        "clint-barton",
+        "tony-stark",
+        "thor-odinson",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "central-park",
+      "follows": [
+        "avengers-loki-final-apprehension"
+      ]
+    },
+    {
+      "id": "avengers-tesseract-transport-device-preparation",
+      "type": "preparation",
+      "description": "The Tesseract is placed inside a transportation apparatus.",
+      "participants": [
+        "tesseract",
+        "tesseract-transport-cylinder",
+        "thor-odinson",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "central-park",
+      "follows": [
+        "avengers-tesseract-recovery"
+      ]
+    },
+    {
+      "id": "avengers-thor-loki-asgard-return",
+      "type": "journey",
+      "description": "Thor transports Loki and the Tesseract to Asgard.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "tesseract",
+        "tesseract-transport-cylinder",
+        "asgard"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-central-park-farewell",
+        "avengers-tesseract-transport-device-preparation",
+        "avengers-loki-restraint-application"
+      ],
+      "notes": "Departure observed; destination reported, arrival not depicted here."
+    },
+    {
+      "id": "avengers-stark-banner-departure",
+      "type": "departure",
+      "description": "Tony and Banner depart together by car.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "central-park",
+      "follows": [
+        "avengers-central-park-farewell"
+      ]
+    },
+    {
+      "id": "avengers-rogers-motorcycle-departure",
+      "type": "departure",
+      "description": "Steve departs aboard a motorcycle.",
+      "participants": [
+        "steve-rogers",
+        "rogers-post-battle-motorcycle"
+      ],
+      "evidence": "observed",
+      "location": "central-park",
+      "follows": [
+        "avengers-central-park-farewell"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-barton-departure",
+      "type": "departure",
+      "description": "Natasha and Barton depart together.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "central-park",
+      "follows": [
+        "avengers-central-park-farewell"
+      ]
+    },
+    {
+      "id": "avengers-stark-tower-redevelopment-planning",
+      "type": "planning",
+      "description": "Tony and Pepper review plans for redeveloping Stark Tower.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "stark-tower"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-fury-council-aftermath-discussion",
+      "type": "discussion",
+      "description": "Fury discusses the aftermath of the invasion with the World Security Council.",
+      "participants": [
+        "nick-fury",
+        "world-security-council",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-council-tesseract-removal-objection",
+      "type": "objection",
+      "description": "The Council objects to Thor's removal of Loki and the Tesseract from Earth.",
+      "participants": [
+        "world-security-council",
+        "nick-fury",
+        "loki",
+        "thor-odinson",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-fury-council-aftermath-discussion"
+      ]
+    },
+    {
+      "id": "avengers-fury-team-independence-defence",
+      "type": "defence",
+      "description": "Fury defends his decision to allow the Avengers to operate independently.",
+      "participants": [
+        "nick-fury",
+        "world-security-council",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-fury-council-aftermath-discussion"
+      ]
+    },
+    {
+      "id": "avengers-fury-future-assembly-belief",
+      "type": "belief",
+      "description": "Fury expresses confidence that the Avengers will reunite when needed.",
+      "participants": [
+        "nick-fury",
+        "world-security-council",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-fury-council-aftermath-discussion"
+      ]
+    },
+    {
+      "id": "avengers-other-invasion-failure-report",
+      "type": "report",
+      "description": "The Other reports the failure of the invasion to Thanos.",
+      "participants": [
+        "the-other",
+        "thanos",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-thanos-invasion-report-reaction",
+      "type": "reaction",
+      "description": "Thanos smiles in response to the Other's account.",
+      "participants": [
+        "thanos",
+        "the-other"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "avengers-other-invasion-failure-report"
+      ]
+    },
+    {
+      "id": "avengers-shawarma-meal",
+      "type": "meal",
+      "description": "All six founding Avengers eat together at a shawarma restaurant following the battle.",
+      "participants": [
+        "avengers",
+        "steve-rogers",
+        "bruce-banner",
+        "natasha-romanoff",
+        "clint-barton",
+        "tony-stark",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "shawarma-restaurant",
+      "follows": [
+        "avengers-battle-of-new-york"
+      ]
+    }
+  ]
+}

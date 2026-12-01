@@ -6,7 +6,7 @@ Correctness and consistency matter; selection and granularity are editorial choi
 
 Reviewed means an editorial pass has occurred, not exhaustive coverage.
 
-- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019).
+- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008).
 - Partially reviewed: targeted Thunderbolts character collection and associated productions.
 - Other productions: no general review recorded here.
 - Known issues: contributors may document specific factual uncertainties or modelling questions here or in GitHub issues. Missing detail alone is not a defect.

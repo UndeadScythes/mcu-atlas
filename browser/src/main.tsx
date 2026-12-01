@@ -1,35 +1,12 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {asArray,indexCatalogue,findRecords,referenceFields,selectedId,summary,timelineEvents,timelineGroups,title} from './catalogue';
-import type {Catalogue,Filters,RecordData} from './catalogue';
+import {indexCatalogue,findRecords,selectedId,summary,title} from './catalogue';
+import {Detail} from './Detail';
+import type {Catalogue,Filters} from './catalogue';
 import '../style.css';
 import './modern.css';
 const base=import.meta.env.BASE_URL;
 const href=(id:string)=>'#'+encodeURIComponent(id);
-function RecordLink({record,children,onSelect}:{record:RecordData;children?:React.ReactNode;onSelect?:()=>void}){
- return <a href={href(record.id)} onClick={()=>onSelect?.()}>{children??title(record)}</a>;
-}
-function Value({value,c,reference=false}:{value:unknown;c:Catalogue;reference?:boolean}):React.ReactElement{
- if(reference&&typeof value==='string'&&c.byId.has(value))return <RecordLink record={c.byId.get(value)!}/>;
- if(Array.isArray(value))return <ul>{value.map((v,i)=><li key={i}><Value value={v} c={c} reference={reference}/></li>)}</ul>;
- if(value!==null&&typeof value==='object')return <dl>{Object.entries(value).map(([k,v])=><React.Fragment key={k}><dt>{k}</dt><dd><Value value={v} c={c}/></dd></React.Fragment>)}</dl>;
- return <span>{String(value)}</span>;
-}
-function Timeline({entity,c}:{entity:RecordData;c:Catalogue}){
- const events=timelineEvents(entity,c.records);
- return <section className="timeline"><h3>Timeline ({events.length})</h3><p>Comparable recorded dates in order; events within a date are not necessarily sequential. Unknown, range and other-calendar dates remain unplaced.</p>
- {timelineGroups(events).map(g=><section key={g.label}><h4>{g.label}</h4>{g.events.map(e=>{
- const others=(Array.isArray(e.participants)?e.participants:[]).filter(id=>id!==entity.id);
- const fields:[string,unknown][]=entity.type==='location'?[['Participants',others]]:entity.type==='artefact'?[['Associated participants',others],['Location',e.location]]:[[entity.type==='character'?'With':'Other participants',others],['Location',e.location]];
- return <div className="timeline-event" key={e.id}><RecordLink record={e}/><small>{[e.type,e.evidence,e.calendar].filter(Boolean).join(' · ')}</small>{g.key===null&&e.time!==undefined&&<p>Recorded time: <Value value={e.time} c={c}/></p>}{fields.filter(([,v])=>v!==undefined&&(!Array.isArray(v)||v.length)).map(([label,v])=><div key={label}><small>{label}</small>{asArray(v).map((x,i)=><React.Fragment key={i}>{i>0?' · ':null}<Value value={x} c={c} reference/></React.Fragment>)}</div>)}</div>
- })}</section>)}{!events.length&&<p>No explicitly associated events.</p>}</section>;
-}
-function Detail({record,c,id}:{record?:RecordData;c:Catalogue;id:string}){
- if(!id)return <><h2>Welcome to MCU Atlas</h2><p>Explore events and entities, follow their references and inspect the normalised catalogue. Select a record to begin.</p><p>Dates and evidence are shown as recorded, not inferred.</p></>;
- if(!record)return <><h2>Record not found</h2><p>{id}</p><a href="#">Return to the explorer</a></>;
- const incoming=c.reverse.get(id)||[];
- return <><small>{summary(record)}</small><h2>{title(record)}</h2><p className="record-id">{id}</p><dl>{Object.entries(record).filter(([k])=>k!=='id'&&!k.startsWith('_')).map(([k,v])=><React.Fragment key={k}><dt>{k}</dt><dd><Value value={v} c={c} reference={referenceFields(record).includes(k)}/></dd></React.Fragment>)}</dl>{record._kind==='entity'&&<Timeline entity={record} c={c}/>}<h3>Referenced by ({incoming.length})</h3>{incoming.map(r=><div className="ref" key={r.id}><RecordLink record={r}/><small>{summary(r)}</small></div>)}<details><summary>Normalised JSON</summary><pre>{JSON.stringify(record,null,2)}</pre></details></>;
-}
 function Freshness(){
  const [date,setDate]=useState<Date>(),[now,setNow]=useState(Date.now());
  useEffect(()=>{let active=true;fetch(base+'catalogue-updated.txt',{cache:'no-cache'}).then(r=>r.ok?r.text():'').then(t=>{const d=new Date(t.trim());if(active&&Number.isFinite(d.getTime()))setDate(d)}).catch(()=>{});const timer=setInterval(()=>setNow(Date.now()),30000);return()=>{active=false;clearInterval(timer)}},[]);

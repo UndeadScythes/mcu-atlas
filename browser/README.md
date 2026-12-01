@@ -14,3 +14,5 @@ From the repository root:
     npm run dev
 
 Open the Vite URL with /mcu-atlas/. Build with npm run build; deploy dist/ only. Generated JSON and timestamps are not authored source. Timelines use explicit participation, direct location and lifecycle references, grouping comparable Gregorian scalar dates and leaving ranges/unknown calendars unplaced. Within a date no chronology is asserted. No backend. Browser interaction verification is separate from build success.
+
+Record detail views: entities open on History, events on Overview. Overview displays generic recorded properties and outgoing references; References groups incoming records by explicit reference field (a record can appear in multiple groups). Data exposes complete JSON. Evidence labels show recorded values without assigning certainty scores. The view buttons use native keyboard-accessible controls; changing views does not alter the record hash. Component tests exercise view changes, links, and opaque provenance. No production grouping or semantic inference is performed.

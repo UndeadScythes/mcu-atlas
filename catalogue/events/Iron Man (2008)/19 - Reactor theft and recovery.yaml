@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "id": "im-iron-monger-reactor-development",
+      "type": "development",
+      "description": "Stark Industries engineers attempt to develop a miniature arc reactor for the Iron Monger armour.",
+      "participants": [
+        "stark-industries",
+        "iron-monger-armour",
+        "william-ginter-riva"
+      ],
+      "evidence": "reported",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-iron-monger-reactor-failure",
+      "type": "failure",
+      "description": "The engineers fail to produce a sufficiently miniaturised power source.",
+      "participants": [
+        "stark-industries",
+        "william-ginter-riva"
+      ],
+      "evidence": "reported",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-riva-limitation",
+      "type": "communication",
+      "description": "William Ginter Riva informs Obadiah of the technological limitation.",
+      "participants": [
+        "william-ginter-riva",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-stane-riva-confrontation",
+      "type": "confrontation",
+      "description": "Obadiah confronts Riva about the engineers' failure.",
+      "participants": [
+        "obadiah-stane",
+        "william-ginter-riva"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-stane-malibu-visit",
+      "type": "visit",
+      "description": "Obadiah visits Tony at his Malibu residence.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im-tony-sonic-incapacitation",
+      "type": "incapacitation",
+      "description": "Obadiah incapacitates Tony using his sonic device.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "stane-sonic-device"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im-stane-tony-revelation",
+      "type": "revelation",
+      "description": "Obadiah reveals his involvement in the attempt to kill Tony.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im-stane-assassination-commission"
+      ]
+    },
+    {
+      "id": "im-second-reactor-removal",
+      "type": "removal",
+      "description": "Obadiah forcibly removes Tony's second miniature arc reactor.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "tony-second-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im-second-reactor-theft",
+      "type": "theft",
+      "description": "Obadiah leaves Tony incapacitated and takes possession of the reactor.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "tony-second-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im-tony-reactor-emergency",
+      "type": "medical-emergency",
+      "description": "Tony's life becomes endangered following the loss of power to his electromagnet.",
+      "participants": [
+        "tony-stark",
+        "tony-chest-electromagnet"
+      ],
+      "evidence": "inferred",
+      "location": "stark-malibu-residence",
+      "causedBy": [
+        "im-second-reactor-removal"
+      ]
+    },
+    {
+      "id": "im-tony-workshop-struggle",
+      "type": "journey",
+      "description": "Tony struggles to reach his original miniature arc reactor in the workshop.",
+      "participants": [
+        "tony-stark",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-dum-e-reactor-assistance",
+      "type": "assistance",
+      "description": "Dum-E retrieves the original reactor and presents it to Tony.",
+      "participants": [
+        "dum-e",
+        "tony-stark",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-original-reactor-reinstallation",
+      "type": "installation",
+      "description": "Tony reinstalls his original miniature arc reactor.",
+      "participants": [
+        "tony-stark",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "inferred",
+      "location": "stark-malibu-workshop",
+      "enabledBy": [
+        "im-dum-e-reactor-assistance"
+      ]
+    },
+    {
+      "id": "im-rhodes-tony-discovery",
+      "type": "discovery",
+      "description": "Rhodes arrives at Tony's residence and discovers him following the incident.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    }
+  ]
+}

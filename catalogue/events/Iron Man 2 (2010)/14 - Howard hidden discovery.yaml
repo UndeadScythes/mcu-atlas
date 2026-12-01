@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "id": "im2-howard-element-discovery",
+      "type": "discovery",
+      "description": "Howard develops a theoretical model of a previously unknown chemical element.",
+      "participants": [
+        "howard-stark",
+        "stark-new-element-structure",
+        "stark-new-element"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-howard-expo-encoding",
+      "type": "encoding",
+      "description": "Howard encodes the element's structure into the design of the 1974 Stark Expo.",
+      "participants": [
+        "howard-stark",
+        "stark-expo",
+        "stark-expo-1974-scale-model",
+        "stark-new-element-structure"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im2-howard-element-discovery"
+      ],
+      "notes": "The Expo edition is identified as 1974; the exact encoding date is not established."
+    },
+    {
+      "id": "im2-howard-personal-message-recording",
+      "type": "recording",
+      "description": "Howard records a personal message intended for his son.",
+      "participants": [
+        "howard-stark",
+        "tony-stark",
+        "howard-personal-message-to-tony"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im2-tony-howard-message-observation",
+      "type": "observation",
+      "description": "Tony discovers and watches Howard's recorded message.",
+      "participants": [
+        "tony-stark",
+        "howard-personal-message-to-tony",
+        "howard-stark",
+        "howard-stark-research-archive"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-howard-personal-message-recording",
+        "im2-tony-howard-archive-research"
+      ]
+    },
+    {
+      "id": "im2-tony-residence-departure",
+      "type": "departure",
+      "description": "Tony leaves his residence despite Coulson's instructions.",
+      "participants": [
+        "tony-stark",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-coulson-residence-instruction"
+      ]
+    },
+    {
+      "id": "im2-tony-strawberry-purchase",
+      "type": "purchase",
+      "description": "Tony purchases strawberries for Pepper.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im2-tony-pepper-office-encounter",
+      "type": "encounter",
+      "description": "Tony visits Pepper at Stark Industries.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "follows": [
+        "im2-tony-strawberry-purchase"
+      ]
+    },
+    {
+      "id": "im2-pepper-allergy-revelation",
+      "type": "revelation",
+      "description": "Pepper reveals that she is allergic to strawberries.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im2-tony-expo-model-discovery",
+      "type": "discovery",
+      "description": "Tony recognises the significance of the 1974 Stark Expo model in Pepper's office.",
+      "participants": [
+        "tony-stark",
+        "stark-expo-1974-scale-model"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "follows": [
+        "im2-tony-howard-message-observation"
+      ]
+    },
+    {
+      "id": "im2-expo-model-transport",
+      "type": "journey",
+      "description": "Tony transports the model to his Malibu workshop.",
+      "participants": [
+        "tony-stark",
+        "stark-expo-1974-scale-model"
+      ],
+      "evidence": "inferred",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-tony-expo-model-discovery"
+      ]
+    },
+    {
+      "id": "im2-expo-model-digitisation",
+      "type": "digitisation",
+      "description": "J.A.R.V.I.S. generates a digital representation of the model.",
+      "participants": [
+        "jarvis-ai",
+        "tony-stark",
+        "stark-expo-1974-scale-model",
+        "stark-expo-1974-digital-model"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-expo-model-transport"
+      ]
+    },
+    {
+      "id": "im2-tony-expo-decoding",
+      "type": "decoding",
+      "description": "Tony extracts the encoded structural information by manipulating the digital representation.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "stark-expo-1974-digital-model",
+        "stark-new-element-structure"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-expo-model-digitisation"
+      ]
+    },
+    {
+      "id": "im2-tony-element-rediscovery",
+      "type": "discovery",
+      "description": "Tony rediscovers Howard's proposed element.",
+      "participants": [
+        "tony-stark",
+        "howard-stark",
+        "stark-new-element-structure",
+        "stark-new-element"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-tony-expo-decoding"
+      ]
+    },
+    {
+      "id": "im2-jarvis-element-assessment",
+      "type": "assessment",
+      "description": "J.A.R.V.I.S. assesses the element as a viable replacement for palladium.",
+      "participants": [
+        "jarvis-ai",
+        "tony-stark",
+        "stark-new-element",
+        "palladium"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-tony-element-rediscovery"
+      ]
+    }
+  ]
+}

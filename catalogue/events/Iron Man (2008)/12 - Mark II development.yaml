@@ -1,0 +1,120 @@
+{
+  "events": [
+    {
+      "id": "im-mark-ii-project",
+      "type": "instruction",
+      "description": "Tony instructs JARVIS to establish a new project based on the Mark I armour.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "mark-i-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-ii-design",
+      "type": "design",
+      "description": "Tony and JARVIS develop the Mark II armour design.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "mark-ii-armour-design",
+        "mark-i-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-ii-privacy",
+      "type": "instruction",
+      "description": "Tony instructs JARVIS to store the project privately rather than on Stark Industries' central database.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "mark-ii-armour-design",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-experimental-propulsion",
+      "type": "creation",
+      "description": "Tony constructs experimental propulsion components.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-initial-propulsion-test",
+      "type": "experiment",
+      "description": "Tony conducts an initial propulsion test, losing control and colliding with his workshop surroundings.",
+      "participants": [
+        "tony-stark",
+        "dum-e"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-hand-stabilisation",
+      "type": "development",
+      "description": "Tony develops hand-mounted stabilisation devices.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-further-propulsion-tests",
+      "type": "experiment",
+      "description": "Tony conducts further propulsion and stabilisation tests.",
+      "participants": [
+        "tony-stark",
+        "dum-e"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-controlled-hover",
+      "type": "experiment",
+      "description": "Tony achieves controlled hovering using the experimental equipment.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-original-reactor-gift",
+      "type": "gift",
+      "description": "Pepper presents Tony with his original miniature arc reactor mounted in a display case.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "tony-first-miniature-arc-reactor",
+        "tony-original-reactor-display-case"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-ii-creation",
+      "type": "creation",
+      "description": "Tony completes construction of the Mark II armour.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "mark-ii-armour",
+        "mark-ii-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    }
+  ]
+}

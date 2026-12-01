@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "im2-tony-drone-detonation-discovery",
+      "type": "discovery",
+      "description": "Tony recognises the imminent detonation of the remaining drones.",
+      "participants": [
+        "tony-stark",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "follows": [
+        "im2-ivan-self-destruct-activation"
+      ]
+    },
+    {
+      "id": "im2-whiplash-self-destruction",
+      "type": "destruction",
+      "description": "Ivan's upgraded Whiplash armour self-destructs.",
+      "participants": [
+        "ivan-whiplash-mark-ii-armour",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "causedBy": [
+        "im2-ivan-self-destruct-activation"
+      ]
+    },
+    {
+      "id": "im2-ivan-death",
+      "type": "death",
+      "description": "Ivan Vanko dies in the explosion.",
+      "participants": [
+        "ivan-vanko"
+      ],
+      "evidence": "inferred",
+      "location": "stark-expo-japanese-garden",
+      "causedBy": [
+        "im2-whiplash-self-destruction"
+      ]
+    },
+    {
+      "id": "im2-deployed-drone-self-destruction",
+      "type": "destruction",
+      "description": "The remaining deployed Hammer drones self-destruct.",
+      "participants": [
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "causedBy": [
+        "im2-ivan-self-destruct-activation"
+      ],
+      "notes": "Does not establish destruction of every manufactured drone or prototype."
+    },
+    {
+      "id": "im2-tony-pepper-explosion-rescue",
+      "type": "rescue",
+      "description": "Tony rescues Pepper from an imminent drone explosion.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "mark-vi-armour",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-tony-drone-detonation-discovery"
+      ]
+    },
+    {
+      "id": "im2-tony-pepper-rooftop-journey",
+      "type": "journey",
+      "description": "Tony transports Pepper to a nearby rooftop.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-tony-pepper-explosion-rescue"
+      ]
+    },
+    {
+      "id": "im2-pepper-resignation-statement",
+      "type": "statement",
+      "description": "Pepper expresses her intention to resign as CEO of Stark Industries.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-tony-pepper-rooftop-journey"
+      ],
+      "notes": "Effective resignation not established."
+    },
+    {
+      "id": "im2-tony-pepper-reconciliation",
+      "type": "reconciliation",
+      "description": "Tony and Pepper reconcile and kiss.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-pepper-resignation-statement"
+      ]
+    },
+    {
+      "id": "im2-rhodes-armour-retention-request",
+      "type": "request",
+      "description": "Rhodes requests permission to retain the War Machine armour temporarily.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-tony-pepper-rooftop-journey"
+      ]
+    },
+    {
+      "id": "im2-rhodes-aftermath-departure",
+      "type": "departure",
+      "description": "Rhodes departs wearing the War Machine armour.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-rhodes-armour-retention-request"
+      ]
+    }
+  ]
+}

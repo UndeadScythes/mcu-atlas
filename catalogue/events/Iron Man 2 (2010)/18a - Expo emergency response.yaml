@@ -1,0 +1,45 @@
+{
+  "events": [
+    {
+      "id": "im2-pepper-authorities-communication",
+      "type": "communication",
+      "description": "Pepper arranges for the authorities to intervene at Stark Expo.",
+      "participants": [
+        "pepper-potts",
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-expo-drone-attack"
+      ]
+    },
+    {
+      "id": "im2-hammer-arrest",
+      "type": "arrest",
+      "description": "The authorities arrest Justin Hammer.",
+      "participants": [
+        "justin-hammer"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-pepper-authorities-communication"
+      ]
+    },
+    {
+      "id": "im2-pepper-evacuation-coordination",
+      "type": "coordination",
+      "description": "Pepper remains at the Expo to oversee the evacuation.",
+      "participants": [
+        "pepper-potts",
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-expo-audience-evacuation"
+      ]
+    }
+  ]
+}

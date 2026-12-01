@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "thor-mjolnir-arrival-search",
+      "type": "search",
+      "description": "Thor attempts to locate Mjölnir following his arrival on Earth.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-new-mexico-bifrost-arrival"
+      ]
+    },
+    {
+      "id": "thor-darcy-confrontation",
+      "type": "encounter",
+      "description": "Thor confronts Darcy after she threatens him with her Taser.",
+      "participants": [
+        "thor-odinson",
+        "darcy-lewis",
+        "darcy-taser"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-foster-first-encounter"
+      ]
+    },
+    {
+      "id": "thor-darcy-incapacitation",
+      "type": "incapacitation",
+      "description": "Darcy uses her Taser on Thor, incapacitating him.",
+      "participants": [
+        "darcy-lewis",
+        "thor-odinson",
+        "darcy-taser"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-darcy-confrontation"
+      ]
+    },
+    {
+      "id": "thor-hospital-transport",
+      "type": "journey",
+      "description": "The researchers transport the unconscious Thor to hospital.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "darcy-lewis",
+        "erik-selvig",
+        "foster-research-vehicle"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-darcy-incapacitation"
+      ]
+    },
+    {
+      "id": "thor-hospital-admission",
+      "type": "hospitalisation",
+      "description": "Thor is admitted to hospital for medical assessment and treatment.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-hospital",
+      "follows": [
+        "thor-hospital-transport"
+      ]
+    },
+    {
+      "id": "thor-hospital-consciousness-recovery",
+      "type": "recovery",
+      "description": "Thor regains consciousness in hospital.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-hospital",
+      "follows": [
+        "thor-hospital-admission"
+      ]
+    },
+    {
+      "id": "thor-hospital-staff-confrontation",
+      "type": "encounter",
+      "description": "Thor resists the hospital staff attempting to treat him.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-hospital",
+      "follows": [
+        "thor-hospital-consciousness-recovery"
+      ]
+    },
+    {
+      "id": "thor-hospital-sedation",
+      "type": "sedation",
+      "description": "Hospital staff sedate Thor.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-hospital",
+      "follows": [
+        "thor-hospital-staff-confrontation"
+      ]
+    },
+    {
+      "id": "thor-hospital-escape",
+      "type": "escape",
+      "description": "Thor escapes from hospital.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "inferred",
+      "location": "puente-antiguo-hospital",
+      "follows": [
+        "thor-hospital-sedation"
+      ],
+      "notes": "Precise circumstances of departure unknown."
+    },
+    {
+      "id": "thor-research-vehicle-second-collision",
+      "type": "collision",
+      "description": "Jane accidentally strikes Thor with her vehicle again.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "foster-research-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-hospital-escape",
+        "thor-research-vehicle-collision"
+      ]
+    },
+    {
+      "id": "thor-foster-reunion",
+      "type": "encounter",
+      "description": "Jane, Darcy and Selvig reunite with Thor following his escape.",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis",
+        "erik-selvig",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-research-vehicle-second-collision"
+      ]
+    }
+  ]
+}

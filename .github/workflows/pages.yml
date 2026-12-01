@@ -22,14 +22,20 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -e '.[test]'
       - run: python -m pytest
-      - run: python -m engine normalise > browser/catalogue.json
-      - name: Record catalogue revision time
-        run: git log -1 --format=%cI -- catalogue/ > browser/catalogue-updated.txt
-      - run: node --check browser/app.js
-      - run: node --test browser/timeline.test.cjs
+      - run: mkdir -p browser/public && python -m engine normalise > browser/public/catalogue.json
+      - run: git log -1 --format=%cI -- catalogue/ > browser/public/catalogue-updated.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+        working-directory: browser
+      - run: npm test
+        working-directory: browser
+      - run: npm run build
+        working-directory: browser
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: browser
+          path: browser/dist
   deploy:
     needs: build
     runs-on: ubuntu-latest

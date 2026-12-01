@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "id": "avengers-helicarrier-construction",
+      "type": "construction",
+      "description": "S.H.I.E.L.D.'s Helicarrier is constructed.",
+      "participants": [
+        "shield-helicarrier-64",
+        "shield"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "avengers-rogers-helicarrier-journey",
+      "type": "journey",
+      "description": "Steve and Coulson travel to the Helicarrier aboard a Quinjet.",
+      "participants": [
+        "steve-rogers",
+        "phil-coulson",
+        "rogers-helicarrier-quinjet",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-rogers-mission-acceptance"
+      ]
+    },
+    {
+      "id": "avengers-rogers-romanoff-introduction",
+      "type": "introduction",
+      "description": "Coulson introduces Steve to Natasha.",
+      "participants": [
+        "phil-coulson",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-rogers-helicarrier-journey"
+      ]
+    },
+    {
+      "id": "avengers-banner-helicarrier-arrival",
+      "type": "arrival",
+      "description": "Banner arrives aboard the Helicarrier.",
+      "participants": [
+        "bruce-banner",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-banner-recruitment-acceptance"
+      ]
+    },
+    {
+      "id": "avengers-rogers-banner-introduction",
+      "type": "introduction",
+      "description": "Steve and Banner meet.",
+      "participants": [
+        "steve-rogers",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-banner-helicarrier-arrival",
+        "avengers-rogers-romanoff-introduction"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-flight-preparation",
+      "type": "preparation",
+      "description": "The Helicarrier's personnel prepare the vessel for flight.",
+      "participants": [
+        "shield-helicarrier-64",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-helicarrier-flight-transition",
+      "type": "flight",
+      "description": "The Helicarrier rises from the ocean into the air.",
+      "participants": [
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-helicarrier-flight-preparation"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-cloaking-activation",
+      "type": "activation",
+      "description": "The Helicarrier activates its optical camouflage system.",
+      "participants": [
+        "shield-helicarrier-64",
+        "helicarrier-64-cloaking-system"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-helicarrier-flight-transition"
+      ]
+    },
+    {
+      "id": "avengers-rogers-fury-wager-fulfilment",
+      "type": "payment",
+      "description": "Steve pays Fury ten dollars, honouring their earlier wager.",
+      "participants": [
+        "steve-rogers",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge",
+      "follows": [
+        "avengers-fury-rogers-wager",
+        "avengers-helicarrier-flight-transition"
+      ]
+    },
+    {
+      "id": "avengers-fury-banner-introduction",
+      "type": "introduction",
+      "description": "Fury formally welcomes Banner aboard.",
+      "participants": [
+        "nick-fury",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge"
+    },
+    {
+      "id": "avengers-shield-facial-recognition-search",
+      "type": "search",
+      "description": "S.H.I.E.L.D. uses facial recognition to search for Barton and Loki.",
+      "participants": [
+        "shield",
+        "clint-barton",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge"
+    },
+    {
+      "id": "avengers-banner-spectrometer-request",
+      "type": "request",
+      "description": "Banner requests access to spectrometers to locate the Tesseract.",
+      "participants": [
+        "bruce-banner",
+        "nick-fury",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge"
+    },
+    {
+      "id": "avengers-banner-tracking-algorithm-proposal",
+      "type": "proposal",
+      "description": "Banner proposes developing a tracking algorithm using detected radiation signatures.",
+      "participants": [
+        "bruce-banner",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge"
+    },
+    {
+      "id": "avengers-banner-laboratory-assignment",
+      "type": "assignment",
+      "description": "Fury instructs Natasha to escort Banner to his laboratory.",
+      "participants": [
+        "nick-fury",
+        "natasha-romanoff",
+        "bruce-banner",
+        "helicarrier-64-laboratory"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge",
+      "follows": [
+        "avengers-banner-tracking-algorithm-proposal"
+      ]
+    }
+  ]
+}

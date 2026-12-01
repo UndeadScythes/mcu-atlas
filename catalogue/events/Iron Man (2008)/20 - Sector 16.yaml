@@ -1,0 +1,173 @@
+{
+  "events": [
+    {
+      "id": "im-pepper-shield-disclosure",
+      "type": "disclosure",
+      "description": "Pepper informs S.H.I.E.L.D. of Obadiah's activities.",
+      "participants": [
+        "pepper-potts",
+        "shield",
+        "obadiah-stane"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "im-sector-16-journey",
+      "type": "journey",
+      "description": "Pepper accompanies Coulson and other S.H.I.E.L.D. agents to Sector 16.",
+      "participants": [
+        "pepper-potts",
+        "phil-coulson",
+        "shield"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-sector-16-access",
+      "type": "access",
+      "description": "Coulson breaches the secured entrance to Sector 16.",
+      "participants": [
+        "phil-coulson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-sector-16"
+    },
+    {
+      "id": "im-sector-16-mark-i-discovery",
+      "type": "discovery",
+      "description": "Pepper and the agents discover the recovered Mark I armour.",
+      "participants": [
+        "pepper-potts",
+        "shield",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-sector-16"
+    },
+    {
+      "id": "im-iron-monger-completion",
+      "type": "creation",
+      "description": "Construction of the Iron Monger armour is completed.",
+      "participants": [
+        "iron-monger-armour",
+        "stark-industries"
+      ],
+      "evidence": "inferred",
+      "location": "stark-sector-16"
+    },
+    {
+      "id": "im-iron-monger-reactor-installation",
+      "type": "installation",
+      "description": "Obadiah installs Tony's stolen miniature arc reactor into the Iron Monger armour.",
+      "participants": [
+        "obadiah-stane",
+        "iron-monger-armour",
+        "tony-second-miniature-arc-reactor"
+      ],
+      "evidence": "inferred",
+      "location": "stark-sector-16",
+      "enabledBy": [
+        "im-second-reactor-theft"
+      ]
+    },
+    {
+      "id": "im-iron-monger-activation",
+      "type": "activation",
+      "description": "Obadiah equips and activates the Iron Monger armour.",
+      "participants": [
+        "obadiah-stane",
+        "iron-monger-armour"
+      ],
+      "evidence": "inferred",
+      "location": "stark-sector-16",
+      "enabledBy": [
+        "im-iron-monger-reactor-installation"
+      ]
+    },
+    {
+      "id": "im-sector-16-attack",
+      "type": "attack",
+      "description": "Obadiah attacks the S.H.I.E.L.D. agents using the Iron Monger armour.",
+      "participants": [
+        "obadiah-stane",
+        "iron-monger-armour",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-sector-16",
+      "enabledBy": [
+        "im-iron-monger-activation"
+      ]
+    },
+    {
+      "id": "im-pepper-sector-16-escape",
+      "type": "escape",
+      "description": "Pepper escapes from Sector 16.",
+      "participants": [
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-sector-16"
+    },
+    {
+      "id": "im-mark-iii-final-equipping",
+      "type": "equipping",
+      "description": "Tony equips the Mark III armour using his original reactor as its power source.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "enabledBy": [
+        "im-original-reactor-reinstallation"
+      ]
+    },
+    {
+      "id": "im-rhodes-final-assistance",
+      "type": "assistance",
+      "description": "Rhodes assists Tony in preparing to confront Obadiah.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-rhodes-mark-ii-consideration",
+      "type": "interaction",
+      "description": "Rhodes examines the Mark II armour but decides against using it.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-tony-stark-industries-flight",
+      "type": "journey",
+      "description": "Tony travels from his residence to Stark Industries.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-iron-monger-pepper-confrontation",
+      "type": "confrontation",
+      "description": "Obadiah emerges from Sector 16 and confronts Pepper.",
+      "participants": [
+        "obadiah-stane",
+        "iron-monger-armour",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {indexCatalogue,findRecords,selectedId,summary,title,availableTypes,updateFilter,searchMatch} from './catalogue';
 import {Detail} from './Detail';
+import {PreferencesContext,Settings,useStoredPreferences,usePreferences} from './preferences';
 import type {Catalogue,Filters} from './catalogue';
 import '../style.css';
 import './modern.css';
@@ -16,6 +17,7 @@ function Freshness(){
 }
 const empty:Filters={query:'',kind:'',type:'',evidence:''};
 function Explorer({c}:{c:Catalogue}){
+ const prefs=usePreferences();
  const [id,setId]=useState(selectedId),[draft,setDraft]=useState(''),[filters,setFilters]=useState(empty),[limit,setLimit]=useState(100);
  const detail=useRef<HTMLElement>(null);
  const showDetail=()=>{requestAnimationFrame(()=>{detail.current?.scrollIntoView({block:'start'});detail.current?.focus({preventScroll:true})})};
@@ -28,12 +30,13 @@ function Explorer({c}:{c:Catalogue}){
  <form onSubmit={e=>{e.preventDefault();change('query',draft)}}><label htmlFor="search">Search records</label><div className="search-row"><input id="search" type="search" value={draft} onChange={e=>setDraft(e.target.value)} placeholder="Tony, Tesseract, 1946…"/><button type="submit">Search</button></div></form>
  {(['kind','type','evidence'] as const).map(k=><React.Fragment key={k}><label htmlFor={k}>{k==='kind'?'Record kind':k==='type'?'Type':'Evidence'}</label><select id={k} value={filters[k]} onChange={e=>change(k,e.target.value)}><option value="">All {k==='kind'?'records':k==='type'?'types':'evidence'}</option>{(k==='kind'?['entity','event']:k==='type'?availableTypes(c,filters.kind):options(k)).map(v=><option key={v} value={v}>{v}</option>)}</select></React.Fragment>)}
  <div className="result-heading"><p aria-live="polite">{filtered.length} results{filters.query.trim()&&<small>Best matches first</small>}</p><button type="button" onClick={()=>{setDraft('');setFilters(empty);setLimit(100)}}>Clear</button></div>
- <nav aria-label="Search results" className="results">{filtered.slice(0,limit).map(r=><a key={r.id} href={href(r.id)} aria-current={id===r.id?'page':undefined} onClick={()=>{if(id===r.id)showDetail()}}>{title(r)}<small>{summary(r)}</small>{filters.query.trim()&&<small className="match-reason">{searchMatch(c,r,filters.query)?.kind}</small>}</a>)}{filtered.length===0&&<p>No matching records. Try another search or clear filters.</p>}{filtered.length>limit&&<button onClick={()=>setLimit(n=>n+100)}>Show more</button>}</nav></aside>
+ <nav aria-label="Search results" className="results">{filtered.slice(0,limit).map(r=><a key={r.id} href={href(r.id)} aria-current={id===r.id?'page':undefined} onClick={()=>{if(id===r.id)showDetail()}}>{title(r)}<small>{summary(r,prefs.evidence)}</small>{filters.query.trim()&&<small className="match-reason">{searchMatch(c,r,filters.query)?.kind}</small>}</a>)}{filtered.length===0&&<p>No matching records. Try another search or clear filters.</p>}{filtered.length>limit&&<button onClick={()=>setLimit(n=>n+100)}>Show more</button>}</nav></aside>
  <article ref={detail} tabIndex={-1} aria-label="Record details"><Detail key={id} record={c.byId.get(id)} c={c} id={id}/></article></main>;
 }
 function App(){
+ const {prefs,setPrefs,persistent}=useStoredPreferences();
  const [c,setC]=useState<Catalogue>(),[error,setError]=useState(''),[attempt,setAttempt]=useState(0);
  useEffect(()=>{const controller=new AbortController();fetch(base+'catalogue.json',{signal:controller.signal}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(r=>{if(!Array.isArray(r))throw Error('Invalid catalogue');setC(indexCatalogue(r))}).catch(e=>{if(!controller.signal.aborted)setError(String(e.message??e))});return()=>controller.abort()},[attempt]);
- return <><header><a href={base} className="brand">MCU <span>ATLAS</span></a><span>Catalogue explorer</span><a href="https://github.com/UndeadScythes/mcu-atlas">GitHub ↗</a></header>{c?<Explorer c={c}/>:<main className="loading"><section role="status">{error?<><h1>Unable to load catalogue</h1><p>{error}</p><button onClick={()=>{setError('');setAttempt(x=>x+1)}}>Retry</button></>:<p>Loading catalogue…</p>}</section></main>}<footer>Unofficial fan project · <a href={base+'catalogue.json'}>Normalised JSON</a></footer></>;
+ return <PreferencesContext.Provider value={prefs}><div className={'atlas-shell density-'+prefs.density}><header><a href={base} className="brand">MCU <span>ATLAS</span></a><span>Catalogue explorer</span><Settings prefs={prefs} onChange={setPrefs} persistent={persistent}/><a href="https://github.com/UndeadScythes/mcu-atlas">GitHub ↗</a></header>{c?<Explorer c={c}/>:<main className="loading"><section role="status">{error?<><h1>Unable to load catalogue</h1><p>{error}</p><button onClick={()=>{setError('');setAttempt(x=>x+1)}}>Retry</button></>:<p>Loading catalogue…</p>}</section></main>}<footer>Unofficial fan project · <a href={base+'catalogue.json'}>Normalised JSON</a></footer></div></PreferencesContext.Provider>;
 }
 createRoot(document.getElementById('root')!).render(<App/>);

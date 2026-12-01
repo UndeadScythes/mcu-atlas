@@ -3,6 +3,7 @@ import {asArray,referenceFields,summary,timelineEvents,title,constituentEvents} 
 import type {Catalogue,RecordData} from './catalogue';
 import {projectChronology} from './chronology';
 import type {Range} from './chronology';
+import {DateGroup,usePreferences} from './preferences';
 const href=(id:string)=>'#'+encodeURIComponent(id);
 function RecordLink({record,children,onSelect}:{record:RecordData;children?:React.ReactNode;onSelect?:()=>void}){
  return <a href={href(record.id)} onClick={()=>onSelect?.()}>{children??title(record)}</a>;
@@ -37,13 +38,13 @@ function Timeline({entity,c}:{entity:RecordData;c:Catalogue}){
  return <section className="timeline"><h3>Timeline ({events.length})</h3>
  <p>Calendar groups show recorded precision, not exact instants. Events at year or month precision may overlap finer dates. Display order within a group is not chronology. No cross-calendar or cross-universe sequence is inferred.</p>
  <div className="chronology-counts"><span>{projection.datedCount} dated</span><span>{projection.ranges.length} ranges or bounds</span><span>{projection.unplaced.length} unplaced</span></div>
- {projection.years.map(y=><details className="date-group year-group" key={y.label} open><summary><strong>{y.label}</strong><span>{y.count} events</span></summary>
+ {projection.years.map(y=><DateGroup level={0} className="date-group year-group" key={y.label} label={y.label} count={y.count}>
  {y.events.length>0&&<div className="precision-group"><h4>Year precision · no month recorded</h4>{cards(y.events,'Year precision')}</div>}
- {y.months.map(m=><details className="date-group month-group" key={m.label} open><summary><strong>{m.label}</strong><span>{m.count} events</span></summary>
+ {y.months.map(m=><DateGroup level={1} className="date-group month-group" key={m.label} label={m.label} count={m.count}>
  {m.events.length>0&&<div className="precision-group"><h4>Month precision · no day recorded</h4>{cards(m.events,'Month precision')}</div>}
- {m.days.map(d=><details className="date-group day-group" key={d.label} open><summary><strong>{d.label}</strong><span>{d.events.length} events</span></summary>{cards(d.events,'Day precision')}</details>)}</details>)}</details>)}
- {projection.ranges.length>0&&<details className="date-group range-group" open><summary><strong>Ranges and bounds</strong><span>{projection.ranges.length} events</span></summary><p className="empty-note">Endpoints show recorded precision; connectors are schematic, not scaled durations. Unplaced endpoints remain unresolved.</p>{projection.ranges.map(r=><div key={r.event.id} className="range-item"><RangeDisplay range={r}/><TimelineCard event={r.event} entity={entity} c={c} precision="Range or bound"/></div>)}</details>}
- {projection.unplaced.length>0&&<details className="date-group unplaced-group" open><summary><strong>Unplaced dates</strong><span>{projection.unplaced.length} events</span></summary>{projection.unplaced.map(r=><TimelineCard key={r.event.id} event={r.event} entity={entity} c={c} precision="Unplaced" reason={r.reason}/>)}</details>}
+ {m.days.map(d=><DateGroup level={2} className="date-group day-group" key={d.label} label={d.label} count={d.events.length}>{cards(d.events,'Day precision')}</DateGroup>)}</DateGroup>)}</DateGroup>)}
+ {projection.ranges.length>0&&<DateGroup level={0} className="date-group range-group" label="Ranges and bounds" count={projection.ranges.length}><p className="empty-note">Endpoints show recorded precision; connectors are schematic, not scaled durations. Unplaced endpoints remain unresolved.</p>{projection.ranges.map(r=><div key={r.event.id} className="range-item"><RangeDisplay range={r}/><TimelineCard event={r.event} entity={entity} c={c} precision="Range or bound"/></div>)}</DateGroup>}
+ {projection.unplaced.length>0&&<DateGroup level={0} className="date-group unplaced-group" label="Unplaced dates" count={projection.unplaced.length}>{projection.unplaced.map(r=><TimelineCard key={r.event.id} event={r.event} entity={entity} c={c} precision="Unplaced" reason={r.reason}/>)}</DateGroup>}
  {!events.length&&<p>No explicitly associated events.</p>}</section>;
 }
 function ConstituentBranch({record,c,ancestors}:{record:RecordData;c:Catalogue;ancestors:readonly string[]}){
@@ -61,6 +62,8 @@ function Constituents({record,c}:{record:RecordData;c:Catalogue}){
  return <section><h3>Constituent events ({children.length})</h3><p className="empty-note">Explicit containment only. Display order is not a chronology; an event may belong to more than one parent.</p>{children.length?<ul className="constituent-tree">{children.map(child=><ConstituentBranch key={child.id} record={child} c={c} ancestors={[record.id]}/>)}</ul>:<p>No constituent events recorded.</p>}</section>;
 }
 function Evidence({value}:{value:unknown}){
+ const prefs=usePreferences();
+ if(!prefs.evidence)return null;
  if(typeof value!=='string'||!value.trim())return <span className="evidence missing">Evidence not recorded</span>;
  return <span className="evidence" title="Recorded evidence classification">{value}</span>;
 }
@@ -72,7 +75,8 @@ function Properties({record,c,entries}:{record:RecordData;c:Catalogue;entries:[s
 }
 function RecordView({record,c}:{record:RecordData;c:Catalogue}){
  const id=record.id,incoming=c.reverse.get(id)||[],isEntity=record._kind==='entity';
- const [tab,setTab]=useState<Tab>(isEntity?'history':'overview');
+ const prefs=usePreferences();
+ const [tab,setTab]=useState<Tab>(()=>isEntity?prefs.entityView:prefs.eventView==='constituents'&&constituentEvents(c,id).length?'constituents':'overview');
  const [copy,setCopy]=useState('');
  const tabs:{id:Tab;label:string}[]=[{id:'overview',label:'Overview'},...(isEntity?[{id:'history' as const,label:'History ('+timelineEvents(record,c.records).length+')'}]:[]),...(!isEntity&&constituentEvents(c,id).length?[{id:'constituents' as const,label:'Constituents ('+constituentEvents(c,id).length+')'}]:[]),{id:'references',label:'References ('+incoming.length+')'},{id:'data',label:'Data'}];
  const entries=Object.entries(record).filter(([k])=>k!=='id'&&!k.startsWith('_'));
@@ -91,7 +95,7 @@ function RecordView({record,c}:{record:RecordData;c:Catalogue}){
  {tab==='overview'&&<>{!isEntity&&constituentEvents(c,id).length>0&&<div className="constituent-callout"><button type="button" onClick={()=>setTab('constituents')}>Explore constituent events ({constituentEvents(c,id).length}) →</button></div>}<h3>Recorded properties</h3><Properties record={record} c={c} entries={entries.filter(([k])=>!refs.includes(k))}/><h3>Outgoing references</h3><Properties record={record} c={c} entries={entries.filter(([k])=>refs.includes(k))}/></>}
  {tab==='history'&&<Timeline entity={record} c={c}/>}
  {tab==='constituents'&&<Constituents record={record} c={c}/>}
- {tab==='references'&&<><h3>Outgoing references</h3><Properties record={record} c={c} entries={entries.filter(([k])=>refs.includes(k))}/><h3>Referenced by ({incoming.length} unique records)</h3><p className="empty-note">Grouped by explicitly recorded reference field. Records can appear in multiple groups.</p>{!incoming.length&&<p>No incoming references recorded.</p>}{incomingGroups.map(group=><section key={group.field} className="reference-group"><h4>{human(group.field)} ({group.records.length})</h4>{group.records.map(r=><div key={r.id} className="ref"><RecordLink record={r}/><small>{summary(r)}</small></div>)}</section>)}</>}
+ {tab==='references'&&<><h3>Outgoing references</h3><Properties record={record} c={c} entries={entries.filter(([k])=>refs.includes(k))}/><h3>Referenced by ({incoming.length} unique records)</h3><p className="empty-note">Grouped by explicitly recorded reference field. Records can appear in multiple groups.</p>{!incoming.length&&<p>No incoming references recorded.</p>}{incomingGroups.map(group=><section key={group.field} className="reference-group"><h4>{human(group.field)} ({group.records.length})</h4>{group.records.map(r=><div key={r.id} className="ref"><RecordLink record={r}/><small>{summary(r,prefs.evidence)}</small></div>)}</section>)}</>}
  {tab==='data'&&<><div className="data-heading"><h3>Normalised JSON</h3><button onClick={()=>void copyText(JSON.stringify(record,null,2))}>Copy JSON</button></div><p className="empty-note">Complete record, including opaque editorial provenance.</p><pre>{JSON.stringify(record,null,2)}</pre></>}
  </section></>;
 }

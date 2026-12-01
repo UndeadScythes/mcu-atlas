@@ -1,0 +1,203 @@
+{
+  "events": [
+    {
+      "id": "im2-stark-party-monaco-journey",
+      "type": "journey",
+      "description": "Tony, Pepper, Happy and Natasha travel to Monaco.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "happy-hogan",
+        "natasha-romanoff"
+      ],
+      "evidence": "inferred",
+      "location": "monaco"
+    },
+    {
+      "id": "im2-ivan-monaco-journey",
+      "type": "journey",
+      "description": "Ivan travels to Monaco.",
+      "participants": [
+        "ivan-vanko"
+      ],
+      "evidence": "inferred",
+      "location": "monaco",
+      "follows": [
+        "im2-ivan-travel-document-examination"
+      ]
+    },
+    {
+      "id": "im2-monaco-reception-encounter",
+      "type": "encounter",
+      "description": "Tony encounters Justin Hammer and Christine Everhart at a reception.",
+      "participants": [
+        "tony-stark",
+        "justin-hammer",
+        "christine-everhart"
+      ],
+      "evidence": "observed",
+      "location": "monaco",
+      "follows": [
+        "im2-stark-party-monaco-journey"
+      ]
+    },
+    {
+      "id": "im2-everhart-hammer-interview",
+      "type": "interview",
+      "description": "Christine interviews Justin Hammer.",
+      "participants": [
+        "christine-everhart",
+        "justin-hammer"
+      ],
+      "evidence": "observed",
+      "location": "monaco"
+    },
+    {
+      "id": "im2-tony-race-decision",
+      "type": "decision",
+      "description": "Tony decides to personally drive his racing car.",
+      "participants": [
+        "tony-stark",
+        "tony-monaco-racing-car"
+      ],
+      "evidence": "observed",
+      "location": "monaco"
+    },
+    {
+      "id": "im2-tony-race-participation",
+      "type": "participation",
+      "description": "Tony participates in the Monaco Historic Grand Prix.",
+      "participants": [
+        "tony-stark",
+        "tony-monaco-racing-car"
+      ],
+      "evidence": "observed",
+      "location": "circuit-de-monaco",
+      "follows": [
+        "im2-tony-race-decision"
+      ]
+    },
+    {
+      "id": "im2-whiplash-construction",
+      "type": "construction",
+      "description": "Ivan constructs his electrically powered whip apparatus using his miniature arc reactor.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-whiplash-armour",
+        "ivan-vanko-miniature-arc-reactor"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im2-ivan-reactor-construction"
+      ]
+    },
+    {
+      "id": "im2-ivan-race-attack",
+      "type": "attack",
+      "description": "Ivan attacks Tony during the race, severely damaging Tony's racing car.",
+      "participants": [
+        "ivan-vanko",
+        "tony-stark",
+        "ivan-whiplash-armour",
+        "tony-monaco-racing-car"
+      ],
+      "evidence": "observed",
+      "location": "circuit-de-monaco",
+      "follows": [
+        "im2-whiplash-construction",
+        "im2-tony-race-participation",
+        "im2-ivan-monaco-journey"
+      ]
+    },
+    {
+      "id": "im2-happy-pepper-intervention",
+      "type": "intervention",
+      "description": "Happy and Pepper intervene using their car.",
+      "participants": [
+        "happy-hogan",
+        "pepper-potts",
+        "happy-monaco-car",
+        "tony-stark",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "circuit-de-monaco",
+      "follows": [
+        "im2-ivan-race-attack"
+      ]
+    },
+    {
+      "id": "im2-mark-v-transfer",
+      "type": "transfer",
+      "description": "Pepper delivers the Mark V suitcase armour to Tony.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "mark-v-armour"
+      ],
+      "evidence": "observed",
+      "location": "circuit-de-monaco",
+      "follows": [
+        "im2-happy-pepper-intervention"
+      ]
+    },
+    {
+      "id": "im2-mark-v-equipping",
+      "type": "equipping",
+      "description": "Tony deploys and equips the Mark V armour from its suitcase configuration.",
+      "participants": [
+        "tony-stark",
+        "mark-v-armour"
+      ],
+      "evidence": "observed",
+      "location": "circuit-de-monaco",
+      "follows": [
+        "im2-mark-v-transfer"
+      ]
+    },
+    {
+      "id": "im2-monaco-combat",
+      "type": "combat",
+      "description": "Tony and Ivan fight, damaging their respective equipment.",
+      "participants": [
+        "tony-stark",
+        "ivan-vanko",
+        "mark-v-armour",
+        "ivan-whiplash-armour"
+      ],
+      "evidence": "observed",
+      "location": "circuit-de-monaco",
+      "follows": [
+        "im2-mark-v-equipping"
+      ]
+    },
+    {
+      "id": "im2-ivan-reactor-destruction",
+      "type": "destruction",
+      "description": "Tony removes and crushes Ivan's miniature arc reactor.",
+      "participants": [
+        "tony-stark",
+        "ivan-vanko",
+        "ivan-vanko-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "circuit-de-monaco",
+      "follows": [
+        "im2-monaco-combat"
+      ]
+    },
+    {
+      "id": "im2-ivan-arrest",
+      "type": "arrest",
+      "description": "Monaco authorities arrest Ivan.",
+      "participants": [
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "circuit-de-monaco",
+      "follows": [
+        "im2-ivan-reactor-destruction"
+      ]
+    }
+  ]
+}

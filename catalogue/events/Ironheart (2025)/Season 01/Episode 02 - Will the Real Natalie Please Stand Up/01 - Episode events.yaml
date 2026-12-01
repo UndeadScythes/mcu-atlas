@@ -1,0 +1,670 @@
+{
+  "entities": [
+    {
+      "id": "joe-mcgillicuddy",
+      "type": "character",
+      "name": "Joe McGillicuddy",
+      "universe": "sacred"
+    },
+    {
+      "id": "riri-laptop",
+      "type": "artefact",
+      "name": "Riri's laptop",
+      "universe": "sacred"
+    },
+    {
+      "id": "griot",
+      "type": "artificial-intelligence",
+      "name": "Griot",
+      "universe": "sacred"
+    },
+    {
+      "id": "landon-wagon",
+      "type": "artefact",
+      "name": "Landon's wagon",
+      "universe": "sacred"
+    },
+    {
+      "id": "joe-residence",
+      "type": "location",
+      "name": "Joe's residence",
+      "universe": "sacred"
+    },
+    {
+      "id": "joe-bunker",
+      "type": "location",
+      "name": "Joe's bunker",
+      "universe": "sacred"
+    },
+    {
+      "id": "joe-technology-collection",
+      "type": "collection",
+      "name": "Joe's technology collection",
+      "universe": "sacred"
+    },
+    {
+      "id": "frank-ironheart",
+      "type": "character",
+      "name": "Frank",
+      "universe": "sacred"
+    },
+    {
+      "id": "tnnl-facility",
+      "type": "location",
+      "name": "TNNL facility",
+      "universe": "sacred"
+    },
+    {
+      "id": "riri-acquired-components",
+      "type": "collection",
+      "name": "Acquired armour components",
+      "universe": "sacred"
+    },
+    {
+      "id": "tnnl-malware",
+      "type": "artefact",
+      "name": "Slug's TNNL malware",
+      "universe": "sacred"
+    },
+    {
+      "id": "tnnl-flash-drive",
+      "type": "artefact",
+      "name": "TNNL malware flash drive",
+      "universe": "sacred"
+    },
+    {
+      "id": "tnnl-contract",
+      "type": "artefact",
+      "name": "TNNL contract",
+      "universe": "sacred"
+    }
+  ],
+  "events": [
+    {
+      "id": "ironheart-e02-ai-still-active",
+      "type": "observation",
+      "description": "Riri wakes to find N.A.T.A.L.I.E. still active.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-concealed",
+      "type": "concealment",
+      "description": "Riri conceals N.A.T.A.L.I.E. from Ronnie.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai",
+        "ronnie-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-explains-projection",
+      "type": "disclosure",
+      "description": "N.A.T.A.L.I.E. identifies herself and explains her holographic projection.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-tnnl-briefing",
+      "type": "planning",
+      "description": "Parker's crew briefs Riri on the TNNL heist.",
+      "participants": [
+        "riri-williams",
+        "hoods-crew",
+        "parker-robbins",
+        "tnnl"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-riri-contact-stuart",
+      "type": "communication",
+      "description": "Riri unsuccessfully attempts to contact Stuart Clarke for components.",
+      "participants": [
+        "riri-williams",
+        "stuart-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-supplier-search",
+      "type": "search",
+      "description": "N.A.T.A.L.I.E. independently searches for restricted technology suppliers.",
+      "participants": [
+        "natalie-ai"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-finds-joe",
+      "type": "discovery",
+      "description": "N.A.T.A.L.I.E. identifies Joe as a potential supplier.",
+      "participants": [
+        "natalie-ai",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-car-recollection",
+      "type": "recollection",
+      "description": "N.A.T.A.L.I.E. recalls singing with Riri in her father's car.",
+      "participants": [
+        "natalie-ai",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-laptop-restriction",
+      "type": "restriction",
+      "description": "Riri restricts N.A.T.A.L.I.E. to her laptop.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai",
+        "riri-laptop"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-wagon-rental",
+      "type": "rental",
+      "description": "Riri rents Landon's wagon to transport her armour.",
+      "participants": [
+        "riri-williams",
+        "landon-ironheart",
+        "landon-wagon",
+        "riri-mit-prototype-armour"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-joe-residence-journey",
+      "type": "journey",
+      "description": "Riri travels to Joe's residence.",
+      "participants": [
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-joe-coercion",
+      "type": "coercion",
+      "description": "Riri threatens to report Joe to the FBI unless he cooperates.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-joe-supply-agreement",
+      "type": "agreement",
+      "description": "Joe agrees to supply Riri with technology.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-joe-bunker-journey",
+      "type": "journey",
+      "description": "Joe and Riri travel to his bunker.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-text-contact",
+      "type": "communication",
+      "description": "N.A.T.A.L.I.E. communicates with Riri through text messages.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-joe-blackmail-disclosure",
+      "type": "disclosure",
+      "description": "Joe reveals Frank is blackmailing him over a falsified report.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy",
+        "frank-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-riri-advises-joe",
+      "type": "advice",
+      "description": "Riri encourages Joe to stand up for himself.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-finds-natalie-photos",
+      "type": "discovery",
+      "description": "N.A.T.A.L.I.E. discovers photographs of Natalie Washington.",
+      "participants": [
+        "natalie-ai",
+        "natalie-washington"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-circumvents-restriction",
+      "type": "circumvention",
+      "description": "N.A.T.A.L.I.E. circumvents Riri's software restrictions.",
+      "participants": [
+        "natalie-ai"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-reveals-to-ronnie",
+      "type": "disclosure",
+      "description": "N.A.T.A.L.I.E. projects herself in Ronnie's presence and explains her identity.",
+      "participants": [
+        "natalie-ai",
+        "ronnie-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-frank-report-deception",
+      "type": "deception",
+      "description": "Frank induces Joe to falsify a client's report.",
+      "participants": [
+        "frank-ironheart",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e02-frank-blackmails-joe",
+      "type": "coercion",
+      "description": "Frank repeatedly blackmails Joe.",
+      "participants": [
+        "frank-ironheart",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e02-joe-first-mechatronics",
+      "type": "acquisition",
+      "description": "Joe acquires his first biomimetic mechatronics.",
+      "participants": [
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e02-joe-silo-conversion",
+      "type": "transformation",
+      "description": "Joe converts a silo into a bunker.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "joe-bunker"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e02-joe-technology-accumulation",
+      "type": "acquisition",
+      "description": "Joe accumulates a collection of restricted technology.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "joe-technology-collection"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e02-joe-component-transfer",
+      "type": "transfer",
+      "description": "Joe supplies Riri with components from his technology collection.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "riri-williams",
+        "joe-technology-collection",
+        "riri-acquired-components"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-riri-armour-upgrade",
+      "type": "modification",
+      "description": "Riri incorporates acquired components into her armour.",
+      "participants": [
+        "riri-williams",
+        "riri-mit-prototype-armour",
+        "riri-acquired-components"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-riri-discovers-ai-disclosure",
+      "type": "discovery",
+      "description": "Riri discovers N.A.T.A.L.I.E. revealed herself to Ronnie.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai",
+        "ronnie-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-riri-ai-confrontation",
+      "type": "confrontation",
+      "description": "Riri confronts N.A.T.A.L.I.E. over her independent actions.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-tnnl-heist",
+      "type": "heist",
+      "description": "Riri and Parker's crew commence the TNNL heist.",
+      "participants": [
+        "riri-williams",
+        "parker-robbins",
+        "hoods-crew",
+        "tnnl"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-tnnl-infiltration",
+      "type": "infiltration",
+      "description": "The crew infiltrates the TNNL facility.",
+      "participants": [
+        "hoods-crew",
+        "riri-williams"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-tnnl-flash-drive-loss",
+      "type": "loss",
+      "description": "Riri loses the flash drive containing Slug's malware.",
+      "participants": [
+        "riri-williams",
+        "tnnl-flash-drive"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-tnnl-ai-assistance",
+      "type": "assistance",
+      "description": "N.A.T.A.L.I.E. helps Riri devise an alternative means of compromising TNNL systems.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-tnnl-heist-completion",
+      "type": "completion",
+      "description": "The crew achieves its objective of coercing Sheila into signing a contract.",
+      "participants": [
+        "hoods-crew",
+        "parker-robbins",
+        "sheila-zarate",
+        "tnnl-contract"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-riri-technical-appointment",
+      "type": "appointment",
+      "description": "Riri replaces Stuart as the crew's technical specialist, as announced during the briefing.",
+      "participants": [
+        "riri-williams",
+        "hoods-crew",
+        "stuart-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-slug-malware-development",
+      "type": "creation",
+      "description": "Slug develops malware targeting TNNL.",
+      "participants": [
+        "slug-ironheart",
+        "tnnl-malware",
+        "tnnl"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "ironheart-e02-tnnl-emergency-override",
+      "type": "operation",
+      "description": "Riri triggers an emergency system override.",
+      "participants": [
+        "riri-williams",
+        "tnnl"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-slug-tnnl-compromise",
+      "type": "system-compromise",
+      "description": "Slug takes control of TNNL's automated highway system.",
+      "participants": [
+        "slug-ironheart",
+        "tnnl"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-parker-vehicle-manifestation",
+      "type": "manifestation",
+      "description": "Parker becomes visible inside Sheila's vehicle.",
+      "participants": [
+        "parker-robbins",
+        "sheila-zarate"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-parker-coerces-sheila",
+      "type": "coercion",
+      "description": "Parker coerces Sheila into signing a contract.",
+      "participants": [
+        "parker-robbins",
+        "sheila-zarate",
+        "tnnl-contract"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-sheila-signs-contract",
+      "type": "agreement",
+      "description": "Sheila signs a contract granting Parker and his associates financial benefits.",
+      "participants": [
+        "sheila-zarate",
+        "parker-robbins",
+        "hoods-crew",
+        "tnnl-contract"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Contract provides employment, six-figure salaries, private highway access and employee benefits for associates, and anonymous partial ownership for Parker. Fulfilment is not asserted."
+        ]
+      }
+    },
+    {
+      "id": "ironheart-e02-ai-guard-unresponsive",
+      "type": "malfunction",
+      "description": "N.A.T.A.L.I.E. becomes unresponsive when a security guard threatens Riri.",
+      "participants": [
+        "natalie-ai",
+        "riri-williams"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-parker-shoots-guard",
+      "type": "attack",
+      "description": "Parker shoots and injures the security guard; the projectile follows an unnatural trajectory.",
+      "participants": [
+        "parker-robbins"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e02-tnnl-heist"
+      ]
+    },
+    {
+      "id": "ironheart-e02-crew-celebrates-tnnl",
+      "type": "celebration",
+      "description": "Parker's crew celebrates its success.",
+      "participants": [
+        "hoods-crew",
+        "parker-robbins",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-clown-hood-rumours",
+      "type": "disclosure",
+      "description": "Clown tells Riri rumours about Parker's hood and physical abnormalities.",
+      "participants": [
+        "clown-ironheart",
+        "riri-williams",
+        "parker-robbins",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-john-warns-riri",
+      "type": "warning",
+      "description": "John discourages Riri from investigating Parker.",
+      "participants": [
+        "john-ironheart",
+        "riri-williams",
+        "parker-robbins"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-parker-crew-speech",
+      "type": "speech",
+      "description": "Parker addresses the crew and expresses his commitment to them.",
+      "participants": [
+        "parker-robbins",
+        "hoods-crew"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-explains-guard-reaction",
+      "type": "disclosure",
+      "description": "N.A.T.A.L.I.E. explains her reaction to the armed guard.",
+      "participants": [
+        "natalie-ai",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ai-detects-parker-energy",
+      "type": "detection",
+      "description": "N.A.T.A.L.I.E. reports detecting unidentified energy associated with Parker.",
+      "participants": [
+        "natalie-ai",
+        "parker-robbins"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e02-riri-xavier-concert",
+      "type": "visit",
+      "description": "Riri and Xavier attend a concert.",
+      "participants": [
+        "riri-williams",
+        "xavier-washington"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-parker-deterioration",
+      "type": "transformation",
+      "description": "Parker experiences pain and further physical deterioration.",
+      "participants": [
+        "parker-robbins"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-ronnie-gary-ai-request",
+      "type": "request",
+      "description": "Ronnie asks Riri whether she can create an AI resembling Gary.",
+      "participants": [
+        "ronnie-williams",
+        "riri-williams",
+        "gary-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e02-joe-flower-damage",
+      "type": "damage",
+      "description": "Joe damages his neighbour's flowers.",
+      "participants": [
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

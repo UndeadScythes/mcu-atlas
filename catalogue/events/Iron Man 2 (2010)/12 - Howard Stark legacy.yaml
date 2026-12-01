@@ -1,0 +1,134 @@
+{
+  "events": [
+    {
+      "id": "im2-howard-advanced-research",
+      "type": "research",
+      "description": "Howard investigates technology beyond the capabilities of the original arc reactor.",
+      "participants": [
+        "howard-stark"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-anton-commercial-exploitation",
+      "type": "attempt",
+      "description": "According to Fury, Anton attempts to commercially exploit the shared reactor research.",
+      "participants": [
+        "anton-vanko",
+        "howard-stark"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-howard-deportation-intervention",
+      "type": "intervention",
+      "description": "According to Fury, Howard arranges Anton's deportation.",
+      "participants": [
+        "howard-stark",
+        "anton-vanko"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-ivan-plutonium-conviction",
+      "type": "conviction",
+      "description": "Ivan is convicted of illegally selling weapons-grade plutonium.",
+      "participants": [
+        "ivan-vanko"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-ivan-historical-imprisonment",
+      "type": "imprisonment",
+      "description": "Ivan serves a 15-year prison sentence.",
+      "participants": [
+        "ivan-vanko"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "im2-ivan-plutonium-conviction"
+      ]
+    },
+    {
+      "id": "im2-shield-formation",
+      "type": "formation",
+      "description": "S.H.I.E.L.D. is founded, with Howard Stark among its founders according to Fury.",
+      "participants": [
+        "shield",
+        "howard-stark"
+      ],
+      "evidence": "reported",
+      "notes": "Complete founding membership, date and circumstances are not established here."
+    },
+    {
+      "id": "im2-fury-howard-shield-revelation",
+      "type": "revelation",
+      "description": "Fury reveals Howard's involvement in S.H.I.E.L.D. to Tony.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "howard-stark",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-shield-formation"
+      ]
+    },
+    {
+      "id": "im2-fury-archive-transfer",
+      "type": "transfer",
+      "description": "Fury provides Tony with a collection of Howard's historical research materials.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "howard-stark-research-archive"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-fury-coulson-supervision-assignment",
+      "type": "assignment",
+      "description": "Fury assigns Coulson to supervise Tony at his residence.",
+      "participants": [
+        "nick-fury",
+        "phil-coulson",
+        "tony-stark",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-coulson-residence-instruction",
+      "type": "instruction",
+      "description": "Coulson informs Tony that he is required to remain at the residence.",
+      "participants": [
+        "phil-coulson",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-fury-coulson-supervision-assignment"
+      ]
+    },
+    {
+      "id": "im2-tony-howard-archive-research",
+      "type": "research",
+      "description": "Tony begins examining Howard's research materials.",
+      "participants": [
+        "tony-stark",
+        "howard-stark-research-archive"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-fury-archive-transfer"
+      ]
+    }
+  ]
+}

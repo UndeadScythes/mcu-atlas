@@ -134,7 +134,11 @@
       "time": "1967",
       "follows": [
         "im2-anton-espionage-accusation"
-      ]
+      ],
+      "causedBy": [
+        "im2-howard-deportation-intervention"
+      ],
+      "relationshipEvidence": "reported"
     },
     {
       "id": "im2-anton-siberian-exile",

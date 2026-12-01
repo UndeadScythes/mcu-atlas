@@ -1,0 +1,271 @@
+{
+  "events": [
+    {
+      "id": "avengers-odin-thor-transportation-assistance",
+      "type": "assistance",
+      "description": "Odin uses dark energy to enable Thor's return to Earth.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "reported",
+      "notes": "Loki's dialogue attributes the journey to Odin's dark energy; exact mechanism unknown."
+    },
+    {
+      "id": "avengers-thor-earth-return-journey",
+      "type": "journey",
+      "description": "Thor travels from Asgard to Earth.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "inferred",
+      "enabledBy": [
+        "avengers-odin-thor-transportation-assistance"
+      ]
+    },
+    {
+      "id": "avengers-loki-helicarrier-transportation",
+      "type": "journey",
+      "description": "Natasha transports Loki towards the Helicarrier, accompanied by Steve and Tony.",
+      "participants": [
+        "natasha-romanoff",
+        "loki",
+        "steve-rogers",
+        "tony-stark",
+        "romanoff-stuttgart-quinjet"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-loki-shield-custody"
+      ]
+    },
+    {
+      "id": "avengers-thor-quinjet-interception",
+      "type": "interception",
+      "description": "Thor intercepts and boards the Quinjet.",
+      "participants": [
+        "thor-odinson",
+        "romanoff-stuttgart-quinjet",
+        "loki",
+        "natasha-romanoff",
+        "steve-rogers",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "romanoff-stuttgart-quinjet",
+      "follows": [
+        "avengers-thor-earth-return-journey"
+      ],
+      "partOf": [
+        "avengers-loki-helicarrier-transportation"
+      ]
+    },
+    {
+      "id": "avengers-thor-loki-custody-removal",
+      "type": "removal",
+      "description": "Thor removes Loki from S.H.I.E.L.D. custody.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "romanoff-stuttgart-quinjet",
+      "follows": [
+        "avengers-thor-quinjet-interception"
+      ]
+    },
+    {
+      "id": "avengers-thor-loki-mountain-journey",
+      "type": "journey",
+      "description": "Thor carries Loki to a mountainous location.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-thor-loki-custody-removal"
+      ]
+    },
+    {
+      "id": "avengers-thor-loki-reunion",
+      "type": "encounter",
+      "description": "Thor confronts Loki following his discovery that Loki survived his fall.",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "thor-loki-mountain-encounter-site",
+      "follows": [
+        "avengers-thor-loki-mountain-journey",
+        "avengers-loki-post-fall-survival"
+      ]
+    },
+    {
+      "id": "avengers-thor-tesseract-return-demand",
+      "type": "demand",
+      "description": "Thor demands that Loki surrender the Tesseract.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "thor-loki-mountain-encounter-site",
+      "partOf": [
+        "avengers-thor-loki-reunion"
+      ]
+    },
+    {
+      "id": "avengers-thor-loki-reconciliation-attempt",
+      "type": "attempt",
+      "description": "Thor attempts to persuade Loki to abandon his ambitions and return to Asgard.",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "thor-loki-mountain-encounter-site",
+      "partOf": [
+        "avengers-thor-loki-reunion"
+      ]
+    },
+    {
+      "id": "avengers-loki-reconciliation-refusal",
+      "type": "refusal",
+      "description": "Loki rejects Thor's appeal.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "thor-loki-mountain-encounter-site",
+      "follows": [
+        "avengers-thor-loki-reconciliation-attempt"
+      ]
+    },
+    {
+      "id": "avengers-stark-thor-interception",
+      "type": "intervention",
+      "description": "Tony intervenes and separates Thor from Loki.",
+      "participants": [
+        "tony-stark",
+        "thor-odinson",
+        "loki",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "location": "thor-loki-mountain-encounter-site",
+      "follows": [
+        "avengers-loki-reconciliation-refusal"
+      ]
+    },
+    {
+      "id": "avengers-rogers-quinjet-departure",
+      "type": "departure",
+      "description": "Steve leaves the Quinjet by parachute to intervene.",
+      "participants": [
+        "steve-rogers",
+        "romanoff-stuttgart-quinjet"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-thor-loki-custody-removal"
+      ]
+    },
+    {
+      "id": "avengers-thor-stark-forest-battle",
+      "type": "battle",
+      "description": "Thor and Tony engage in combat in the forest.",
+      "participants": [
+        "thor-odinson",
+        "tony-stark",
+        "mjolnir",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "location": "thor-stark-forest-battle-site",
+      "follows": [
+        "avengers-stark-thor-interception"
+      ]
+    },
+    {
+      "id": "avengers-thor-lightning-armour-charge",
+      "type": "charging",
+      "description": "Thor's lightning increases the energy available to Tony's Mark VI armour.",
+      "participants": [
+        "thor-odinson",
+        "tony-stark",
+        "mjolnir",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "location": "thor-stark-forest-battle-site",
+      "partOf": [
+        "avengers-thor-stark-forest-battle"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Armour reports power at 400%; no general rule inferred."
+        ]
+      }
+    },
+    {
+      "id": "avengers-rogers-forest-battle-intervention",
+      "type": "intervention",
+      "description": "Steve intervenes in the confrontation between Thor and Tony.",
+      "participants": [
+        "steve-rogers",
+        "thor-odinson",
+        "tony-stark",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "thor-stark-forest-battle-site",
+      "partOf": [
+        "avengers-thor-stark-forest-battle"
+      ],
+      "follows": [
+        "avengers-rogers-quinjet-departure"
+      ]
+    },
+    {
+      "id": "avengers-mjolnir-shield-impact",
+      "type": "impact",
+      "description": "Mjölnir strikes Steve's vibranium shield, producing a destructive shockwave.",
+      "participants": [
+        "thor-odinson",
+        "steve-rogers",
+        "mjolnir",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "thor-stark-forest-battle-site",
+      "partOf": [
+        "avengers-thor-stark-forest-battle"
+      ],
+      "follows": [
+        "avengers-rogers-forest-battle-intervention"
+      ]
+    },
+    {
+      "id": "avengers-thor-stark-rogers-hostilities-cessation",
+      "type": "cessation",
+      "description": "Thor, Tony and Steve cease fighting.",
+      "participants": [
+        "thor-odinson",
+        "tony-stark",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "thor-stark-forest-battle-site",
+      "follows": [
+        "avengers-mjolnir-shield-impact"
+      ]
+    }
+  ]
+}

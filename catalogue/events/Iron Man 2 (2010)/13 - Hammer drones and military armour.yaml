@@ -1,0 +1,175 @@
+{
+  "events": [
+    {
+      "id": "im2-hammer-bird-acquisition",
+      "type": "acquisition",
+      "description": "Hammer obtains a bird intended to replace Ivan's pet.",
+      "participants": [
+        "justin-hammer",
+        "hammer-supplied-bird"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im2-ivan-bird-request"
+      ]
+    },
+    {
+      "id": "im2-hammer-bird-delivery",
+      "type": "transfer",
+      "description": "Hammer delivers the bird to Ivan.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko",
+        "hammer-supplied-bird"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-hammer-bird-acquisition"
+      ]
+    },
+    {
+      "id": "im2-ivan-bird-identity-dispute",
+      "type": "statement",
+      "description": "Ivan rejects Hammer's assertion that the supplied bird is his original bird.",
+      "participants": [
+        "ivan-vanko",
+        "justin-hammer",
+        "hammer-supplied-bird",
+        "ivan-vanko-pet-bird"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "notes": "Identity equivalence remains unresolved."
+    },
+    {
+      "id": "im2-ivan-drone-development",
+      "type": "development",
+      "description": "Ivan modifies Hammer's armour development project to produce unmanned drones.",
+      "participants": [
+        "ivan-vanko",
+        "hammer-drone-development-project",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-ivan-prototype-examination"
+      ]
+    },
+    {
+      "id": "im2-hammer-drone-discovery",
+      "type": "discovery",
+      "description": "Hammer discovers Ivan's departure from the original design requirements.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko",
+        "hammer-drone-development-project"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-ivan-drone-development"
+      ]
+    },
+    {
+      "id": "im2-ivan-drone-proposal",
+      "type": "proposal",
+      "description": "Ivan advocates unmanned drones over human-operated armour.",
+      "participants": [
+        "ivan-vanko",
+        "justin-hammer",
+        "hammer-drone-development-project"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility"
+    },
+    {
+      "id": "im2-hammer-drone-demonstration-decision",
+      "type": "decision",
+      "description": "Hammer agrees to proceed with the drone demonstration.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko",
+        "hammer-drone-development-project"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-ivan-drone-proposal"
+      ]
+    },
+    {
+      "id": "im2-rhodes-mark-ii-presentation",
+      "type": "demonstration",
+      "description": "Rhodes presents the Mark II armour to his military superiors.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour",
+        "united-states-air-force",
+        "general-meade"
+      ],
+      "evidence": "observed",
+      "location": "edwards-air-force-base",
+      "follows": [
+        "im2-rhodes-edwards-arrival"
+      ]
+    },
+    {
+      "id": "im2-rhodes-armour-assessment",
+      "type": "assessment",
+      "description": "Rhodes declares the armour operationally capable.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "edwards-air-force-base"
+    },
+    {
+      "id": "im2-meade-armour-instruction",
+      "type": "instruction",
+      "description": "The commanding general instructs Rhodes to have Hammer weaponise the armour.",
+      "participants": [
+        "general-meade",
+        "james-rhodes",
+        "justin-hammer",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "edwards-air-force-base"
+    },
+    {
+      "id": "im2-hammer-weapons-presentation",
+      "type": "presentation",
+      "description": "Hammer presents his proposed weapons package to Rhodes and military personnel.",
+      "participants": [
+        "justin-hammer",
+        "james-rhodes",
+        "hammer-mark-ii-weapons-package",
+        "united-states-air-force"
+      ],
+      "evidence": "observed",
+      "location": "edwards-air-force-base",
+      "follows": [
+        "im2-meade-armour-instruction"
+      ]
+    },
+    {
+      "id": "im2-military-weapons-selection",
+      "type": "selection",
+      "description": "The military selects Hammer's weapons package for installation on the Mark II.",
+      "participants": [
+        "united-states-air-force",
+        "james-rhodes",
+        "hammer-mark-ii-weapons-package",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "edwards-air-force-base",
+      "follows": [
+        "im2-hammer-weapons-presentation"
+      ]
+    }
+  ]
+}

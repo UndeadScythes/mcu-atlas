@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "id": "im2-natasha-happy-hammer-journey",
+      "type": "journey",
+      "description": "Natasha and Happy travel to Hammer Industries.",
+      "participants": [
+        "natasha-romanoff",
+        "happy-hogan"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-hammer-ivan-location-revelation"
+      ]
+    },
+    {
+      "id": "im2-hammer-security-encounter",
+      "type": "encounter",
+      "description": "Natasha and Happy encounter Hammer Industries security personnel.",
+      "participants": [
+        "natasha-romanoff",
+        "happy-hogan",
+        "hammer-industries"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-natasha-happy-hammer-journey"
+      ]
+    },
+    {
+      "id": "im2-happy-security-combat",
+      "type": "combat",
+      "description": "Happy engages a security guard in combat.",
+      "participants": [
+        "happy-hogan",
+        "hammer-industries"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-hammer-security-encounter"
+      ]
+    },
+    {
+      "id": "im2-natasha-security-combat",
+      "type": "combat",
+      "description": "Natasha defeats multiple security personnel.",
+      "participants": [
+        "natasha-romanoff",
+        "hammer-industries"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-hammer-security-encounter"
+      ]
+    },
+    {
+      "id": "im2-natasha-workstation-access",
+      "type": "access",
+      "description": "Natasha gains access to Ivan's control workstation.",
+      "participants": [
+        "natasha-romanoff",
+        "hammer-drone-control-workstation"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-natasha-security-combat"
+      ]
+    },
+    {
+      "id": "im2-natasha-ivan-absence-discovery",
+      "type": "discovery",
+      "description": "Natasha discovers that Ivan has departed the facility.",
+      "participants": [
+        "natasha-romanoff",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility"
+    },
+    {
+      "id": "im2-natasha-tony-communication",
+      "type": "communication",
+      "description": "Natasha establishes communication with Tony.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility"
+    },
+    {
+      "id": "im2-natasha-war-machine-reboot",
+      "type": "reboot",
+      "description": "Natasha reboots the War Machine armour's systems.",
+      "participants": [
+        "natasha-romanoff",
+        "hammer-drone-control-workstation",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-natasha-workstation-access",
+        "im2-ivan-war-machine-takeover"
+      ]
+    },
+    {
+      "id": "im2-rhodes-control-restoration",
+      "type": "restoration",
+      "description": "Rhodes regains operational control of his armour.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "causedBy": [
+        "im2-natasha-war-machine-reboot"
+      ],
+      "follows": [
+        "im2-rhodes-control-loss"
+      ]
+    },
+    {
+      "id": "im2-natasha-tony-vitals-assessment",
+      "type": "assessment",
+      "description": "Natasha informs Tony that his vital signs have improved significantly.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-tony-new-reactor-equipping"
+      ]
+    },
+    {
+      "id": "im2-tony-rhodes-drone-cooperation",
+      "type": "cooperation",
+      "description": "Tony and Rhodes resume cooperation against the Hammer drones.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "mark-vi-armour",
+        "mark-ii-armour",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-rhodes-control-restoration"
+      ]
+    }
+  ]
+}

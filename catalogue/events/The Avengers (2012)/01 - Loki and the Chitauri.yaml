@@ -1,0 +1,82 @@
+{
+  "events": [
+    {
+      "id": "avengers-loki-post-fall-survival",
+      "type": "survival",
+      "description": "Loki survives his fall from Asgard.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "thor-loki-void-fall"
+      ],
+      "notes": "Circumstances of survival and destination unknown."
+    },
+    {
+      "id": "avengers-loki-other-contact",
+      "type": "contact",
+      "description": "Loki establishes contact with the Other and his associates.",
+      "participants": [
+        "loki",
+        "the-other"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "avengers-loki-post-fall-survival"
+      ]
+    },
+    {
+      "id": "avengers-loki-chitauri-agreement",
+      "type": "agreement",
+      "description": "An agreement is established whereby Loki will obtain the Tesseract in exchange for military assistance in conquering Earth.",
+      "participants": [
+        "loki",
+        "the-other",
+        "chitauri-army",
+        "tesseract"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "avengers-loki-other-contact"
+      ]
+    },
+    {
+      "id": "avengers-other-tesseract-awakening-report",
+      "type": "account",
+      "description": "The Other reports that the Tesseract has become active.",
+      "participants": [
+        "the-other",
+        "tesseract"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "avengers-loki-sceptre-acquisition",
+      "type": "acquisition",
+      "description": "Loki receives the sceptre containing a glowing blue gem.",
+      "participants": [
+        "loki",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-loki-other-contact"
+      ]
+    },
+    {
+      "id": "avengers-chitauri-invasion-preparations",
+      "type": "preparation",
+      "description": "The Chitauri prepare for the invasion of Earth.",
+      "participants": [
+        "chitauri-army",
+        "chitauri",
+        "loki"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-loki-chitauri-agreement"
+      ]
+    }
+  ]
+}

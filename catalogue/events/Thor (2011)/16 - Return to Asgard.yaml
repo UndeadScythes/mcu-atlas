@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "id": "thor-coulson-post-battle-encounter",
+      "type": "encounter",
+      "description": "Coulson approaches Thor following the Destroyer's defeat.",
+      "participants": [
+        "phil-coulson",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-destroyer-defeat"
+      ]
+    },
+    {
+      "id": "thor-shield-conditional-alliance-offer",
+      "type": "offer",
+      "description": "Thor offers to become Coulson's ally on condition that Jane's confiscated property is returned.",
+      "participants": [
+        "thor-odinson",
+        "phil-coulson",
+        "shield",
+        "jane-foster",
+        "foster-research-equipment"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-coulson-post-battle-encounter"
+      ]
+    },
+    {
+      "id": "thor-coulson-research-return-agreement",
+      "type": "agreement",
+      "description": "Coulson agrees to return Jane's research equipment.",
+      "participants": [
+        "phil-coulson",
+        "jane-foster",
+        "thor-odinson",
+        "foster-research-equipment"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-shield-conditional-alliance-offer"
+      ]
+    },
+    {
+      "id": "thor-bifrost-landing-site-journey",
+      "type": "journey",
+      "description": "Thor and his companions travel to the Bifrost arrival site, accompanied by Jane.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-coulson-post-battle-encounter"
+      ]
+    },
+    {
+      "id": "thor-heimdall-return-request",
+      "type": "request",
+      "description": "Thor calls upon Heimdall to open the Bifrost.",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-bifrost-landing-site-journey"
+      ]
+    },
+    {
+      "id": "thor-jane-farewell",
+      "type": "farewell",
+      "description": "Thor and Jane kiss before his departure.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico"
+    },
+    {
+      "id": "thor-jane-return-promise",
+      "type": "commitment",
+      "description": "Thor promises Jane that he will return.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico"
+    },
+    {
+      "id": "thor-heimdall-frozen-confinement-escape",
+      "type": "escape",
+      "description": "Heimdall breaks free of the ice imprisoning him.",
+      "participants": [
+        "heimdall"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-loki-heimdall-freezing"
+      ]
+    },
+    {
+      "id": "thor-heimdall-frost-giant-confrontation",
+      "type": "combat",
+      "description": "Heimdall defeats the Frost Giants guarding the Bifrost.",
+      "participants": [
+        "heimdall",
+        "frost-giants"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-heimdall-frozen-confinement-escape"
+      ]
+    },
+    {
+      "id": "thor-heimdall-bifrost-activation",
+      "type": "activation",
+      "description": "Heimdall activates the Bifrost to retrieve Thor and his companions.",
+      "participants": [
+        "heimdall",
+        "bifrost",
+        "thor-odinson",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-heimdall-frost-giant-confrontation",
+        "thor-heimdall-return-request"
+      ]
+    },
+    {
+      "id": "thor-companions-asgard-return-journey",
+      "type": "journey",
+      "description": "Thor, Sif and the Warriors Three travel from Earth to Asgard.",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "enabledBy": [
+        "thor-heimdall-bifrost-activation"
+      ],
+      "follows": [
+        "thor-jane-farewell",
+        "thor-jane-return-promise"
+      ]
+    },
+    {
+      "id": "thor-companions-asgard-arrival",
+      "type": "arrival",
+      "description": "Thor and his companions arrive at the Bifrost observatory.",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "partOf": [
+        "thor-companions-asgard-return-journey"
+      ]
+    },
+    {
+      "id": "thor-heimdall-exhaustion-collapse",
+      "type": "collapse",
+      "description": "Heimdall collapses following his exertions.",
+      "participants": [
+        "heimdall"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-heimdall-bifrost-activation"
+      ]
+    },
+    {
+      "id": "thor-heimdall-assistance-instruction",
+      "type": "instruction",
+      "description": "Thor instructs his companions to obtain medical assistance for Heimdall.",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-companions-asgard-arrival",
+        "thor-heimdall-exhaustion-collapse"
+      ]
+    }
+  ]
+}

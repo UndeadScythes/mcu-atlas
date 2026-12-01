@@ -1,0 +1,366 @@
+{
+  "events": [
+    {
+      "id": "avengers-barton-elevated-position-deployment",
+      "type": "deployment",
+      "description": "Tony transports Barton to an elevated position overlooking the battlefield.",
+      "participants": [
+        "tony-stark",
+        "clint-barton",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-rogers-defence-coordination"
+      ]
+    },
+    {
+      "id": "avengers-barton-battlefield-reconnaissance",
+      "type": "reconnaissance",
+      "description": "Barton observes Chitauri movements and communicates information to the team.",
+      "participants": [
+        "clint-barton",
+        "avengers",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-barton-elevated-position-deployment"
+      ]
+    },
+    {
+      "id": "avengers-stark-chitauri-interception",
+      "type": "interception",
+      "description": "Tony intercepts Chitauri forces attempting to move beyond the containment area.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-rogers-defence-coordination"
+      ]
+    },
+    {
+      "id": "avengers-thor-portal-lightning-assault",
+      "type": "attack",
+      "description": "Thor directs lightning against Chitauri reinforcements emerging through the portal.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-rogers-defence-coordination"
+      ]
+    },
+    {
+      "id": "avengers-rogers-romanoff-ground-defence",
+      "type": "combat",
+      "description": "Steve and Natasha engage Chitauri forces at street level.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-rogers-defence-coordination"
+      ]
+    },
+    {
+      "id": "avengers-rogers-bank-civilian-rescue",
+      "type": "rescue",
+      "description": "Steve intervenes to protect civilians sheltering inside a bank.",
+      "participants": [
+        "steve-rogers",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-thor-hulk-leviathan-engagement",
+      "type": "combat",
+      "description": "Thor and the Hulk cooperate to defeat another Leviathan.",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner",
+        "chitauri-leviathan-second"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-hulk-thor-punch",
+      "type": "attack",
+      "description": "The Hulk strikes Thor following their successful collaboration.",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-thor-hulk-leviathan-engagement"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-portal-closure-proposal",
+      "type": "proposal",
+      "description": "Natasha proposes reaching the portal device to find a means of closing it.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-rogers-romanoff-aerial-assistance",
+      "type": "assistance",
+      "description": "Steve assists Natasha in reaching a passing Chitauri craft.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "romanoff-chitauri-flying-craft",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-romanoff-portal-closure-proposal"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-chitauri-craft-seizure",
+      "type": "seizure",
+      "description": "Natasha takes control of a Chitauri flying craft.",
+      "participants": [
+        "natasha-romanoff",
+        "romanoff-chitauri-flying-craft"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-rogers-romanoff-aerial-assistance"
+      ]
+    },
+    {
+      "id": "avengers-loki-romanoff-aerial-pursuit",
+      "type": "pursuit",
+      "description": "Loki pursues Natasha aboard another Chitauri craft.",
+      "participants": [
+        "loki",
+        "natasha-romanoff",
+        "romanoff-chitauri-flying-craft"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-romanoff-chitauri-craft-seizure"
+      ]
+    },
+    {
+      "id": "avengers-barton-loki-aerial-interception",
+      "type": "interception",
+      "description": "Barton intercepts Loki's pursuit, causing him to crash onto Stark Tower.",
+      "participants": [
+        "clint-barton",
+        "loki",
+        "barton-bow"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-loki-romanoff-aerial-pursuit"
+      ]
+    },
+    {
+      "id": "avengers-hulk-loki-tower-confrontation",
+      "type": "encounter",
+      "description": "The Hulk confronts Loki inside Stark Tower.",
+      "participants": [
+        "bruce-banner",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-barton-loki-aerial-interception"
+      ]
+    },
+    {
+      "id": "avengers-hulk-loki-defeat",
+      "type": "defeat",
+      "description": "The Hulk physically overpowers Loki, leaving him incapacitated.",
+      "participants": [
+        "bruce-banner",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-hulk-loki-tower-confrontation"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-portal-device-arrival",
+      "type": "arrival",
+      "description": "Natasha reaches the portal device atop Stark Tower.",
+      "participants": [
+        "natasha-romanoff",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-romanoff-chitauri-craft-seizure"
+      ]
+    },
+    {
+      "id": "avengers-selvig-mind-control-termination",
+      "type": "termination",
+      "description": "Loki's control over Selvig ends.",
+      "participants": [
+        "erik-selvig",
+        "loki"
+      ],
+      "evidence": "inferred",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-selvig-mind-control"
+      ],
+      "notes": "Exact timing and mechanism unresolved."
+    },
+    {
+      "id": "avengers-selvig-new-york-consciousness-recovery",
+      "type": "recovery",
+      "description": "Selvig regains consciousness following his earlier incapacitation.",
+      "participants": [
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-selvig-energy-impact-incapacitation"
+      ]
+    },
+    {
+      "id": "avengers-selvig-portal-safety-installation",
+      "type": "installation",
+      "description": "Selvig previously incorporates a safety mechanism into the portal device.",
+      "participants": [
+        "erik-selvig",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "partOf": [
+        "avengers-selvig-portal-device-construction"
+      ],
+      "notes": "Precise circumstances and degree of autonomy unresolved."
+    },
+    {
+      "id": "avengers-selvig-portal-closure-disclosure",
+      "type": "disclosure",
+      "description": "Selvig explains to Natasha that Loki's sceptre can be used to disable the portal device.",
+      "participants": [
+        "erik-selvig",
+        "natasha-romanoff",
+        "loki-sceptre",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-selvig-portal-safety-installation",
+        "avengers-selvig-new-york-consciousness-recovery",
+        "avengers-selvig-mind-control-termination",
+        "avengers-romanoff-portal-device-arrival"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-sceptre-retrieval",
+      "type": "retrieval",
+      "description": "Natasha retrieves Loki's sceptre.",
+      "participants": [
+        "natasha-romanoff",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-selvig-portal-closure-disclosure"
+      ]
+    }
+  ]
+}

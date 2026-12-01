@@ -1,0 +1,34 @@
+import React,{useMemo,useState} from 'react';
+import {findRecords,title} from './catalogue';
+import type {Catalogue} from './catalogue';
+import {projectWorldlines} from './worldlines';
+import type {Association} from './worldlines';
+const palette=['#69b4ff','#bda1ff','#ffc36c','#6ee2b1','#ff8c9d','#76dce5','#e5d875','#b6c4d4'];
+const href=(id:string)=>'#'+encodeURIComponent(id);
+export function Worldlines({c,onOpen}:{c:Catalogue;onOpen:(id:string)=>void}){
+ const [ids,setIds]=useState<string[]>([]),[query,setQuery]=useState(''),[newest,setNewest]=useState(true),[sharedOnly,setSharedOnly]=useState(false);
+ const results=useMemo(()=>findRecords(c,{query,kind:'entity',type:'',evidence:''}).filter(r=>!ids.includes(r.id)).slice(0,40),[c,query,ids]);
+ const p=useMemo(()=>projectWorldlines(c,ids,newest),[c,ids,newest]);
+ const visible=(rows:Association[])=>rows.filter(r=>!sharedOnly||r.ids.length>1);
+ const width=Math.max(160,ids.length*72);
+ const x=(i:number)=>36+i*72;
+ const link=(id:string,label:string)=><a href={href(id)} onClick={e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();onOpen(id)}}}>{label}</a>;
+ const renderRow=(r:Association,graph:boolean)=>{
+  const indices=r.ids.map(id=>ids.indexOf(id)).filter(i=>i>=0);
+  const center=indices.reduce((a,i)=>a+x(i),0)/indices.length;
+  return <div className="worldline-row" key={r.event.id}>
+   {graph?<svg width={width} height="56" viewBox={'0 0 '+width+' 56'} aria-label={r.ids.map(id=>title(c.byId.get(id)!)).join(', ')+' associated with this event'} role="img">
+    {ids.map((id,i)=><line key={id} x1={x(i)} x2={x(i)} y1="0" y2="56" stroke={palette[i%palette.length]} strokeOpacity=".25" strokeDasharray="3 5"/>)}
+    {indices.map(i=><path key={i} d={'M '+x(i)+' 0 C '+x(i)+' 14 '+center+' 12 '+center+' 28 C '+center+' 44 '+x(i)+' 42 '+x(i)+' 56'} stroke={palette[i%palette.length]} strokeWidth="2.5" fill="none"/>)}
+    <circle cx={center} cy="28" r="5" fill="#192738" stroke="#e5eaf1" strokeWidth="1.5"/>
+   </svg>:<div className="worldline-chips">{r.ids.map(id=><span key={id} style={{borderColor:palette[ids.indexOf(id)%palette.length]}}>{title(c.byId.get(id)!)}</span>)}</div>}
+   <div className="worldline-event">{link(r.event.id,title(r.event))}<small>{[r.event.type,r.event.evidence,r.event.location&&c.byId.get(String(r.event.location))?title(c.byId.get(String(r.event.location))!):r.event.location].filter(Boolean).join(' · ')}{r.ids.length>1?' · Shared association':''}</small>{!graph&&r.event.time!==undefined&&<small>Recorded time: {typeof r.event.time==='object'?JSON.stringify(r.event.time):String(r.event.time)}</small>}</div>
+  </div>
+ };
+ return <main className="worldline-main"><aside><h1>Multiverse Explorer</h1><p className="empty-note">Compare up to eight catalogue entities.</p><label htmlFor="worldline-search">Find entities</label><input id="worldline-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Name or alias…"/><div className="worldline-picker">{results.map(r=><button key={r.id} disabled={ids.length>=8} onClick={()=>setIds(old=>[...old,r.id])}>{title(r)}<small>{r.type}</small></button>)}{!results.length&&<p>No matching entities.</p>}</div><h3>Selected ({ids.length})</h3>{ids.map((id,i)=><div className="worldline-selection" key={id}><span style={{color:palette[i%palette.length]}}>●</span>{link(id,title(c.byId.get(id)!))}<button aria-label={'Remove '+title(c.byId.get(id)!)} onClick={()=>setIds(old=>old.filter(v=>v!==id))}>×</button></div>)}{ids.length>0&&<button onClick={()=>setIds([])}>Clear selection</button>}</aside>
+ <article><div className="record-heading"><h2>Entity worldlines</h2><p>Compare recorded event associations across time. Convergence denotes a shared event reference, not confirmed physical proximity. Lines are schematic guides, not continuous journeys.</p><div className="worldline-controls"><label htmlFor="worldline-direction">Time direction</label><select id="worldline-direction" value={newest?'newest':'oldest'} onChange={e=>setNewest(e.target.value==='newest')}><option value="newest">Newest at top ↓</option><option value="oldest">Oldest at top ↓</option></select><label><input type="checkbox" checked={sharedOnly} onChange={e=>setSharedOnly(e.target.checked)}/> Shared events only</label></div></div>
+ {!ids.length?<p>Select entities to begin comparing their histories.</p>:<><div className="chronology-counts"><span>{p.total} associated events</span><span>{p.shared} shared events</span><span>{p.unplaced.length} unplaced</span></div><p className="empty-note">Calendar groups are schematic, not proportional to elapsed time. Rows within a group are unordered; coarse dates may overlap finer dates. Universes are grouped separately. Dashed guides do not assert presence between events.</p>
+ <div className="worldline-scroll"><div className="worldline-legend">{ids.map((id,i)=><span key={id} style={{color:palette[i%palette.length]}}>{title(c.byId.get(id)!)}</span>)}</div>{p.dated.filter(g=>visible(g.rows).length).map(g=><section key={JSON.stringify([g.universe,g.label])} className="worldline-period"><h3>{g.label} <small>{c.byId.has(g.universe)?title(c.byId.get(g.universe)!):g.universe} · {visible(g.rows).length} events</small></h3>{visible(g.rows).map(r=>renderRow(r,true))}</section>)}</div>
+ {p.unplaced.length>0&&<section><h3>Unplaced events ({visible(p.unplaced).length})</h3><p className="empty-note">Missing dates, ranges, or unsupported calendars remain outside the dated graph. No ordering is inferred.</p>{visible(p.unplaced).map(r=>renderRow(r,false))}</section>}
+ {!(p.dated.some(g=>visible(g.rows).length)||visible(p.unplaced).length)&&<p>No matching associated events.</p>}</>}</article></main>
+}

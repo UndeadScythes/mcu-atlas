@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "id": "monica-parallel-universe-awakening",
+      "type": "awakening",
+      "description": "Monica regains consciousness in a medical facility with Binary beside her.",
+      "participants": [
+        "monica-rambeau",
+        "binary-marvels"
+      ],
+      "universe": "marvels-parallel-universe",
+      "location": "marvels-parallel-medical-facility",
+      "time": "unknown",
+      "evidence": "observed",
+      "metadata": {
+        "editorialNotes": [
+          "Scene corroborated by secondary accounts; primary footage not independently reviewed."
+        ]
+      }
+    },
+    {
+      "id": "beast-monica-condition-discussion",
+      "type": "discussion",
+      "description": "Beast discusses Monica's condition and proposes that she has crossed into a parallel reality.",
+      "participants": [
+        "beast-marvels",
+        "monica-rambeau",
+        "binary-marvels"
+      ],
+      "follows": [
+        "monica-parallel-universe-awakening"
+      ],
+      "universe": "marvels-parallel-universe",
+      "location": "marvels-parallel-medical-facility",
+      "time": "unknown",
+      "evidence": "observed",
+      "metadata": {
+        "editorialNotes": [
+          "Scene corroborated by secondary accounts; primary footage not independently reviewed."
+        ]
+      }
+    },
+    {
+      "id": "beast-departure-to-update-charles",
+      "type": "departure",
+      "description": "Beast leaves the room after mentioning that Charles has requested an update.",
+      "participants": [
+        "beast-marvels"
+      ],
+      "follows": [
+        "beast-monica-condition-discussion"
+      ],
+      "universe": "marvels-parallel-universe",
+      "location": "marvels-parallel-medical-facility",
+      "time": "unknown",
+      "evidence": "observed",
+      "metadata": {
+        "editorialNotes": [
+          "Scene corroborated by secondary accounts; primary footage not independently reviewed."
+        ]
+      }
+    }
+  ]
+}

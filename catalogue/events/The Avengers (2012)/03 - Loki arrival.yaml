@@ -1,0 +1,177 @@
+{
+  "events": [
+    {
+      "id": "avengers-tesseract-portal-opening",
+      "type": "activation",
+      "description": "The Tesseract generates a portal inside the research facility.",
+      "participants": [
+        "tesseract",
+        "tesseract-research-apparatus"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-tesseract-spontaneous-activation"
+      ]
+    },
+    {
+      "id": "avengers-loki-earth-journey",
+      "type": "journey",
+      "description": "Loki travels to Earth through the Tesseract portal.",
+      "participants": [
+        "loki",
+        "tesseract",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "enabledBy": [
+        "avengers-tesseract-portal-opening"
+      ]
+    },
+    {
+      "id": "avengers-loki-facility-arrival",
+      "type": "arrival",
+      "description": "Loki emerges inside the Tesseract research chamber.",
+      "participants": [
+        "loki",
+        "tesseract",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "partOf": [
+        "avengers-loki-earth-journey"
+      ]
+    },
+    {
+      "id": "avengers-loki-shield-assault",
+      "type": "attack",
+      "description": "Loki attacks the S.H.I.E.L.D. personnel confronting him.",
+      "participants": [
+        "loki",
+        "shield",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-loki-facility-arrival"
+      ]
+    },
+    {
+      "id": "avengers-barton-mind-control",
+      "type": "mind-control",
+      "description": "Loki establishes control over Barton's actions using the sceptre.",
+      "participants": [
+        "loki",
+        "clint-barton",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-loki-shield-assault"
+      ]
+    },
+    {
+      "id": "avengers-fury-tesseract-retrieval",
+      "type": "retrieval",
+      "description": "Fury removes the Tesseract from its research apparatus.",
+      "participants": [
+        "nick-fury",
+        "tesseract",
+        "tesseract-research-apparatus"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility"
+    },
+    {
+      "id": "avengers-loki-fury-confrontation",
+      "type": "encounter",
+      "description": "Loki confronts Fury and declares his intentions concerning Earth.",
+      "participants": [
+        "loki",
+        "nick-fury",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-fury-tesseract-retrieval"
+      ]
+    },
+    {
+      "id": "avengers-selvig-mind-control",
+      "type": "mind-control",
+      "description": "Loki establishes control over Selvig using the sceptre.",
+      "participants": [
+        "loki",
+        "erik-selvig",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "notes": "Continuity or mechanism shared with earlier influence in Thor is not established."
+    },
+    {
+      "id": "avengers-shield-personnel-mind-control",
+      "type": "mind-control",
+      "description": "Loki establishes control over additional S.H.I.E.L.D. personnel.",
+      "participants": [
+        "loki",
+        "shield",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility"
+    },
+    {
+      "id": "avengers-selvig-portal-collapse-warning",
+      "type": "warning",
+      "description": "Selvig warns that the residual portal energy threatens the facility.",
+      "participants": [
+        "erik-selvig",
+        "loki",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-selvig-mind-control"
+      ]
+    },
+    {
+      "id": "avengers-barton-fury-injury",
+      "type": "injury",
+      "description": "Barton shoots Fury while under Loki's influence.",
+      "participants": [
+        "clint-barton",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-barton-mind-control",
+        "avengers-selvig-portal-collapse-warning"
+      ]
+    },
+    {
+      "id": "avengers-loki-tesseract-seizure",
+      "type": "seizure",
+      "description": "Loki's group takes possession of the Tesseract.",
+      "participants": [
+        "loki",
+        "clint-barton",
+        "erik-selvig",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-barton-fury-injury",
+        "avengers-fury-tesseract-retrieval"
+      ]
+    }
+  ]
+}

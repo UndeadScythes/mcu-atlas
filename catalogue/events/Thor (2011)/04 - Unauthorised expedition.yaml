@@ -1,0 +1,204 @@
+{
+  "events": [
+    {
+      "id": "thor-vault-intrusion-inspection",
+      "type": "inspection",
+      "description": "Odin, Thor and their companions inspect the aftermath of the intrusion.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki",
+        "destroyer",
+        "casket-of-ancient-winters"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-destroyer-vault-defence"
+      ]
+    },
+    {
+      "id": "thor-odin-truce-disclosure",
+      "type": "disclosure",
+      "description": "Odin explains that Asgard maintains a truce with Laufey.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "laufey"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-asgard-jotunheim-truce"
+      ]
+    },
+    {
+      "id": "thor-asgard-jotunheim-truce",
+      "type": "agreement",
+      "description": "Asgard and Jotunheim establish a truce.",
+      "participants": [
+        "asgard",
+        "jotunheim",
+        "odin",
+        "laufey"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "thor-asgardian-jotunheim-victory"
+      ],
+      "notes": "Exact date and terms unknown."
+    },
+    {
+      "id": "thor-retaliation-proposal",
+      "type": "proposal",
+      "description": "Thor proposes retaliating against the Frost Giants.",
+      "participants": [
+        "thor-odinson",
+        "odin",
+        "frost-giants"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault"
+    },
+    {
+      "id": "thor-odin-retaliation-refusal",
+      "type": "refusal",
+      "description": "Odin refuses to authorise military retaliation.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-retaliation-proposal"
+      ]
+    },
+    {
+      "id": "thor-loki-retaliation-encouragement",
+      "type": "encouragement",
+      "description": "Loki indirectly encourages Thor's desire to confront the Frost Giants.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-odin-retaliation-refusal"
+      ]
+    },
+    {
+      "id": "thor-jotunheim-expedition-decision",
+      "type": "decision",
+      "description": "Thor decides to travel to Jotunheim against Odin's wishes.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-odin-retaliation-refusal",
+        "thor-loki-retaliation-encouragement"
+      ]
+    },
+    {
+      "id": "thor-jotunheim-companion-recruitment",
+      "type": "agreement",
+      "description": "Loki, Sif and the Warriors Three agree to accompany Thor.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-jotunheim-expedition-decision"
+      ]
+    },
+    {
+      "id": "thor-heimdall-expedition-encounter",
+      "type": "encounter",
+      "description": "The expedition encounters Heimdall at the Bifrost.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three",
+        "heimdall"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-jotunheim-companion-recruitment"
+      ]
+    },
+    {
+      "id": "thor-heimdall-surveillance-failure-disclosure",
+      "type": "disclosure",
+      "description": "Heimdall reveals that he failed to detect the Frost Giants entering Asgard.",
+      "participants": [
+        "heimdall",
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-heimdall-expedition-encounter"
+      ]
+    },
+    {
+      "id": "thor-heimdall-passage-permission",
+      "type": "permission",
+      "description": "Heimdall permits the expedition to travel to Jotunheim.",
+      "participants": [
+        "heimdall",
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-heimdall-surveillance-failure-disclosure"
+      ]
+    },
+    {
+      "id": "thor-jotunheim-expedition-journey",
+      "type": "journey",
+      "description": "Thor and his five companions travel to Jotunheim through the Bifrost.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-heimdall-passage-permission"
+      ]
+    }
+  ]
+}

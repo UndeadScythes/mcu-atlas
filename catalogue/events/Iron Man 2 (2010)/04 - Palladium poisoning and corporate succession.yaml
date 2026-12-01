@@ -1,0 +1,146 @@
+{
+  "events": [
+    {
+      "id": "im2-ivan-hearing-observation",
+      "type": "observation",
+      "description": "Ivan watches television coverage of the Senate hearing.",
+      "participants": [
+        "ivan-vanko",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-senate-attendance"
+      ]
+    },
+    {
+      "id": "im2-tony-malibu-return",
+      "type": "journey",
+      "description": "Tony returns to his Malibu residence.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-senate-departure"
+      ]
+    },
+    {
+      "id": "im2-tony-green-liquid-consumption",
+      "type": "consumption",
+      "description": "Tony consumes a green liquid intended to counteract his poisoning symptoms.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im2-tony-toxicity-24",
+      "type": "measurement",
+      "description": "Tony measures his blood toxicity at 24%.",
+      "participants": [
+        "tony-stark",
+        "tony-blood-toxicity-monitor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-tony-toxicity-measurement"
+      ]
+    },
+    {
+      "id": "im2-jarvis-poisoning-assessment",
+      "type": "assessment",
+      "description": "J.A.R.V.I.S. identifies continued armour usage as accelerating Tony's condition.",
+      "participants": [
+        "jarvis-ai",
+        "tony-stark",
+        "palladium"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im2-palladium-core-depletion",
+      "type": "depletion",
+      "description": "A palladium core becomes depleted through reactor usage.",
+      "participants": [
+        "tony-stark",
+        "tony-palladium-core-depleted",
+        "palladium",
+        "tony-second-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im2-palladium-core-replacement",
+      "type": "replacement",
+      "description": "Tony removes the depleted core and replaces it with a fresh one.",
+      "participants": [
+        "tony-stark",
+        "tony-palladium-core-depleted",
+        "tony-palladium-core-replacement",
+        "palladium",
+        "tony-second-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-palladium-core-depletion"
+      ]
+    },
+    {
+      "id": "im2-jarvis-alternative-research",
+      "type": "research",
+      "description": "J.A.R.V.I.S. conducts simulations to identify a viable alternative to palladium, without success.",
+      "participants": [
+        "jarvis-ai",
+        "palladium",
+        "tony-stark"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-tony-condition-concealment",
+      "type": "concealment",
+      "description": "Tony prevents J.A.R.V.I.S. from disclosing his condition to Pepper.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im2-pepper-management-discussion",
+      "type": "discussion",
+      "description": "Pepper confronts Tony about his management of Stark Industries.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im2-pepper-ceo-appointment",
+      "type": "appointment",
+      "description": "Tony appoints Pepper as CEO of Stark Industries.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-pepper-management-discussion"
+      ]
+    }
+  ]
+}

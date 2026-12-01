@@ -1,0 +1,198 @@
+{
+  "events": [
+    {
+      "id": "im-mark-i-equipping",
+      "type": "equipping",
+      "description": "Yinsen assists Tony in equipping the Mark I armour.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-mark-i-startup",
+      "type": "activation",
+      "description": "Yinsen initiates the armour's startup process.",
+      "participants": [
+        "ho-yinsen",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-cave-trap",
+      "type": "attack",
+      "description": "An explosive trap kills approaching Ten Rings guards.",
+      "participants": [
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-yinsen-diversion",
+      "type": "diversion",
+      "description": "Yinsen leaves the workshop to distract the Ten Rings and buy Tony additional time.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-mark-i-operational",
+      "type": "activation",
+      "description": "The Mark I armour becomes operational.",
+      "participants": [
+        "tony-stark",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-mark-i-startup"
+      ]
+    },
+    {
+      "id": "im-cave-combat",
+      "type": "combat",
+      "description": "Tony fights his way through the cave using the Mark I armour.",
+      "participants": [
+        "tony-stark",
+        "mark-i-armour",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-yinsen-injury",
+      "type": "injury",
+      "description": "Yinsen sustains fatal gunshot wounds.",
+      "participants": [
+        "ho-yinsen",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-yinsen-discovery",
+      "type": "discovery",
+      "description": "Tony discovers the mortally wounded Yinsen.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-yinsen-family-revelation",
+      "type": "revelation",
+      "description": "Yinsen reveals that his family is dead.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark",
+        "yinsen-family"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-yinsen-family-deaths",
+      "type": "death",
+      "description": "Yinsen's family dies under unspecified circumstances before his own death.",
+      "participants": [
+        "yinsen-family"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-yinsen-death",
+      "type": "death",
+      "description": "Yinsen dies after urging Tony not to waste his life.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-yinsen-family-deaths"
+      ],
+      "causedBy": [
+        "im-yinsen-injury"
+      ]
+    },
+    {
+      "id": "im-compound-combat",
+      "type": "combat",
+      "description": "Tony emerges from the cave and fights the remaining Ten Rings forces.",
+      "participants": [
+        "tony-stark",
+        "mark-i-armour",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-stockpile-destruction",
+      "type": "destruction",
+      "description": "Tony sets fire to the weapons stockpile, resulting in extensive destruction.",
+      "participants": [
+        "tony-stark",
+        "mark-i-armour",
+        "ten-rings-stark-weapons-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-mark-i-escape",
+      "type": "journey",
+      "description": "Tony escapes the compound using the Mark I's propulsion system.",
+      "participants": [
+        "tony-stark",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-mark-i-crash",
+      "type": "crash",
+      "description": "Tony crash-lands in the desert, breaking apart the Mark I armour.",
+      "participants": [
+        "tony-stark",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan",
+      "follows": [
+        "im-mark-i-escape"
+      ]
+    },
+    {
+      "id": "im-mark-i-separation",
+      "type": "separation",
+      "description": "Tony survives the crash and becomes separated from the armour's remains.",
+      "participants": [
+        "tony-stark",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan",
+      "follows": [
+        "im-mark-i-crash"
+      ]
+    }
+  ]
+}

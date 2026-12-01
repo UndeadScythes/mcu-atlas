@@ -54,3 +54,19 @@ describe('constituent event exploration',()=>{
   expect(screen.getByRole('link',{name:'Child occurrence'})).toBeTruthy();
  });
 });
+
+describe('precision-aware history',()=>{
+ it('shows explicit ordering and expandable containment without adding children to the history count',()=>{
+  const parent={id:'p',_kind:'event',description:'Parent occurrence',participants:['e'],time:'2008',follows:['prior']};
+  const prior={id:'prior',_kind:'event',description:'Earlier linked occurrence',time:'unknown'};
+  const child={id:'child',_kind:'event',description:'Nested occurrence',partOf:['p'],time:'2008-03'};
+  const graph=indexCatalogue([entity,parent,prior,child]);
+  render(<Detail record={entity} c={graph} id="e"/>);
+  expect(screen.getByRole('button',{name:'History (1)'})).toBeTruthy();
+  expect(screen.getByText('Year precision · no month recorded')).toBeTruthy();
+  expect(screen.getByRole('link',{name:'Earlier linked occurrence'}).getAttribute('href')).toBe('#prior');
+  expect(screen.queryByRole('link',{name:'Nested occurrence'})).toBeNull();
+  fireEvent.click(screen.getByRole('button',{name:'Show constituent events (1)'}));
+  expect(screen.getByRole('link',{name:'Nested occurrence'}).getAttribute('href')).toBe('#child');
+ });
+});

@@ -1,6 +1,8 @@
 import React,{useState} from 'react';
-import {asArray,referenceFields,summary,timelineEvents,timelineGroups,title,constituentEvents} from './catalogue';
+import {asArray,referenceFields,summary,timelineEvents,title,constituentEvents} from './catalogue';
 import type {Catalogue,RecordData} from './catalogue';
+import {projectChronology} from './chronology';
+import type {Range} from './chronology';
 const href=(id:string)=>'#'+encodeURIComponent(id);
 function RecordLink({record,children,onSelect}:{record:RecordData;children?:React.ReactNode;onSelect?:()=>void}){
  return <a href={href(record.id)} onClick={()=>onSelect?.()}>{children??title(record)}</a>;
@@ -11,14 +13,38 @@ function Value({value,c,reference=false}:{value:unknown;c:Catalogue;reference?:b
  if(value!==null&&typeof value==='object')return <dl>{Object.entries(value).map(([k,v])=><React.Fragment key={k}><dt>{k}</dt><dd><Value value={v} c={c}/></dd></React.Fragment>)}</dl>;
  return <span>{String(value)}</span>;
 }
-function Timeline({entity,c}:{entity:RecordData;c:Catalogue}){
- const events=timelineEvents(entity,c.records);
- return <section className="timeline"><h3>Timeline ({events.length})</h3><p>Comparable recorded dates in order; events within a date are not necessarily sequential. Unknown, range and other-calendar dates remain unplaced.</p>
- {timelineGroups(events).map(g=><section key={g.label}><h4>{g.label}</h4>{g.events.map(e=>{
+function TimelineCard({event:e,entity,c,precision,reason}:{event:RecordData;entity:RecordData;c:Catalogue;precision:string;reason?:string}){
+ const [expanded,setExpanded]=useState(false);
  const others=(Array.isArray(e.participants)?e.participants:[]).filter(id=>id!==entity.id);
  const fields:[string,unknown][]=entity.type==='location'?[['Participants',others]]:entity.type==='artefact'?[['Associated participants',others],['Location',e.location]]:[[entity.type==='character'?'With':'Other participants',others],['Location',e.location]];
- return <div className="timeline-event" key={e.id}><RecordLink record={e}/><div className="record-meta"><small>{[e.type,e.calendar].filter(Boolean).join(' · ')}</small><Evidence value={e.evidence}/></div>{g.key===null&&e.time!==undefined&&<p>Recorded time: <Value value={e.time} c={c}/></p>}{fields.filter(([,v])=>v!==undefined&&(!Array.isArray(v)||v.length)).map(([label,v])=><div key={label}><small>{label}</small>{asArray(v).map((x,i)=><React.Fragment key={i}>{i>0?' · ':null}<Value value={x} c={c} reference/></React.Fragment>)}</div>)}</div>
- })}</section>)}{!events.length&&<p>No explicitly associated events.</p>}</section>;
+ const children=constituentEvents(c,e.id);
+ const following=(c.reverse.get(e.id)||[]).filter(r=>r._kind==='event'&&asArray(r.follows).includes(e.id));
+ return <div className="timeline-event"><RecordLink record={e}/><div className="record-meta"><small>{[e.type,e.calendar].filter(Boolean).join(' · ')}</small><span className="precision-label">{precision}</span><Evidence value={e.evidence}/></div>
+ {reason&&<p className="empty-note">{reason}</p>}{e.time!==undefined&&<div><small>Recorded time</small><Value value={e.time} c={c}/></div>}
+ {fields.filter(([,v])=>v!==undefined&&(!Array.isArray(v)||v.length)).map(([label,v])=><div key={label}><small>{label}</small>{asArray(v).map((x,i)=><React.Fragment key={i}>{i>0?' · ':null}<Value value={x} c={c} reference/></React.Fragment>)}</div>)}
+ {Array.isArray(e.follows)&&e.follows.length>0&&<div><small>Recorded as following{e.relationshipEvidence!==undefined?' · relationship evidence: '+String(e.relationshipEvidence):''}</small>{e.follows.map((id,i)=><React.Fragment key={i}>{i>0?' · ':null}<Value value={id} c={c} reference/></React.Fragment>)}</div>}
+ {following.length>0&&<div><small>Events explicitly recorded as following this event</small>{following.map((r,i)=><React.Fragment key={r.id}>{i>0?' · ':null}<RecordLink record={r}/></React.Fragment>)}</div>}
+ {children.length>0&&<><button className="timeline-expand" type="button" aria-expanded={expanded} onClick={()=>setExpanded(v=>!v)}>{expanded?'Hide':'Show'} constituent events ({children.length})</button>{expanded&&<><p className="empty-note">Containment only; these events may not directly involve the selected entity.</p><ul className="constituent-tree">{children.map(child=><ConstituentBranch key={child.id} record={child} c={c} ancestors={[e.id]}/>)}</ul></>}</>}
+ </div>;
+}
+function RangeDisplay({range}:{range:Range}){
+ const {start,end,invalid}=range;
+ return <div className="range-display"><div className="range-end"><small>Recorded start</small><strong>{start?.label??'Unplaced endpoint'}</strong></div><span className="range-connector" aria-hidden="true">······</span><div className="range-end"><small>Recorded end</small><strong>{end?.label??'Unplaced endpoint'}</strong></div>{invalid&&<p className="empty-note">Recorded bounds appear reversed; not corrected or positioned.</p>}</div>;
+}
+function Timeline({entity,c}:{entity:RecordData;c:Catalogue}){
+ const events=timelineEvents(entity,c.records),projection=projectChronology(events);
+ const cards=(records:RecordData[],precision:string)=>records.map(e=><TimelineCard key={e.id} event={e} entity={entity} c={c} precision={precision}/>);
+ return <section className="timeline"><h3>Timeline ({events.length})</h3>
+ <p>Calendar groups show recorded precision, not exact instants. Events at year or month precision may overlap finer dates. Display order within a group is not chronology. No cross-calendar or cross-universe sequence is inferred.</p>
+ <div className="chronology-counts"><span>{projection.datedCount} dated</span><span>{projection.ranges.length} ranges or bounds</span><span>{projection.unplaced.length} unplaced</span></div>
+ {projection.years.map(y=><details className="date-group year-group" key={y.label} open><summary><strong>{y.label}</strong><span>{y.count} events</span></summary>
+ {y.events.length>0&&<div className="precision-group"><h4>Year precision · no month recorded</h4>{cards(y.events,'Year precision')}</div>}
+ {y.months.map(m=><details className="date-group month-group" key={m.label} open><summary><strong>{m.label}</strong><span>{m.count} events</span></summary>
+ {m.events.length>0&&<div className="precision-group"><h4>Month precision · no day recorded</h4>{cards(m.events,'Month precision')}</div>}
+ {m.days.map(d=><details className="date-group day-group" key={d.label} open><summary><strong>{d.label}</strong><span>{d.events.length} events</span></summary>{cards(d.events,'Day precision')}</details>)}</details>)}</details>)}
+ {projection.ranges.length>0&&<details className="date-group range-group" open><summary><strong>Ranges and bounds</strong><span>{projection.ranges.length} events</span></summary><p className="empty-note">Endpoints show recorded precision; connectors are schematic, not scaled durations. Unplaced endpoints remain unresolved.</p>{projection.ranges.map(r=><div key={r.event.id} className="range-item"><RangeDisplay range={r}/><TimelineCard event={r.event} entity={entity} c={c} precision="Range or bound"/></div>)}</details>}
+ {projection.unplaced.length>0&&<details className="date-group unplaced-group" open><summary><strong>Unplaced dates</strong><span>{projection.unplaced.length} events</span></summary>{projection.unplaced.map(r=><TimelineCard key={r.event.id} event={r.event} entity={entity} c={c} precision="Unplaced" reason={r.reason}/>)}</details>}
+ {!events.length&&<p>No explicitly associated events.</p>}</section>;
 }
 function ConstituentBranch({record,c,ancestors}:{record:RecordData;c:Catalogue;ancestors:readonly string[]}){
  const [expanded,setExpanded]=useState(false);

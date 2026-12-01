@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": "thor-foster-anomaly-research",
+      "type": "research",
+      "description": "Jane conducts research into recurring atmospheric anomalies, assisted by Selvig and Darcy.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico"
+    },
+    {
+      "id": "thor-new-mexico-anomaly-observation",
+      "type": "observation",
+      "description": "The researchers observe an unusual atmospheric phenomenon.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "metadata": {
+        "editorialNotes": [
+          "The computer display reportedly reads 5.06; its interpretation as a date remains unresolved. See David Daut's timeline research: https://davidmdaut.com/tag/marvel-timeline/"
+        ]
+      }
+    },
+    {
+      "id": "thor-new-mexico-anomaly-pursuit",
+      "type": "journey",
+      "description": "The researchers drive towards the phenomenon to investigate it.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "foster-research-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-new-mexico-anomaly-observation"
+      ]
+    },
+    {
+      "id": "thor-new-mexico-bifrost-arrival",
+      "type": "arrival",
+      "description": "Thor arrives on Earth through the Bifrost.",
+      "participants": [
+        "thor-odinson",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico"
+    },
+    {
+      "id": "thor-research-vehicle-collision",
+      "type": "collision",
+      "description": "The research vehicle accidentally strikes Thor.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "foster-research-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-new-mexico-bifrost-arrival",
+        "thor-new-mexico-anomaly-pursuit"
+      ]
+    },
+    {
+      "id": "thor-foster-first-encounter",
+      "type": "encounter",
+      "description": "Jane, Darcy and Selvig discover Thor following the collision.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-research-vehicle-collision"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "events": [
+    {
+      "id": "avengers-rogers-romanoff-barton-new-york-journey",
+      "type": "journey",
+      "description": "Steve, Natasha and Barton travel to New York aboard a Quinjet.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "avengers-new-york-quinjet"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-rogers-romanoff-barton-deployment"
+      ]
+    },
+    {
+      "id": "avengers-loki-new-york-quinjet-attack",
+      "type": "attack",
+      "description": "Loki attacks the arriving Quinjet using his sceptre.",
+      "participants": [
+        "loki",
+        "avengers-new-york-quinjet",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-thor-loki-tower-intervention",
+      "type": "intervention",
+      "description": "Thor intervenes against Loki atop Stark Tower.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-loki-new-york-quinjet-attack"
+      ]
+    },
+    {
+      "id": "avengers-new-york-quinjet-crash",
+      "type": "crash",
+      "description": "The damaged Quinjet crashes in Manhattan.",
+      "participants": [
+        "avengers-new-york-quinjet",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "causedBy": [
+        "avengers-loki-new-york-quinjet-attack"
+      ]
+    },
+    {
+      "id": "avengers-quinjet-occupants-survival",
+      "type": "survival",
+      "description": "Steve, Natasha and Barton survive the crash.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-new-york-quinjet-crash"
+      ]
+    },
+    {
+      "id": "avengers-chitauri-leviathan-arrival",
+      "type": "arrival",
+      "description": "A Chitauri Leviathan enters Earth's atmosphere through the portal.",
+      "participants": [
+        "chitauri-leviathan-first",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "enabledBy": [
+        "avengers-new-york-portal-opening"
+      ]
+    },
+    {
+      "id": "avengers-rogers-police-coordination",
+      "type": "coordination",
+      "description": "Steve coordinates the civilian protection response with local police officers.",
+      "participants": [
+        "steve-rogers",
+        "new-york-police-department"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-rogers-police-rescue",
+      "type": "rescue",
+      "description": "Steve protects the police officers from attacking Chitauri.",
+      "participants": [
+        "steve-rogers",
+        "new-york-police-department",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-thor-new-york-team-reunion",
+      "type": "encounter",
+      "description": "Thor rejoins Steve, Natasha and Barton.",
+      "participants": [
+        "thor-odinson",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-thor-loki-tower-intervention"
+      ]
+    },
+    {
+      "id": "avengers-banner-new-york-journey",
+      "type": "journey",
+      "description": "Banner travels to Manhattan aboard a motorcycle.",
+      "participants": [
+        "bruce-banner",
+        "banner-new-york-motorcycle"
+      ],
+      "evidence": "inferred",
+      "location": "unknown",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-banner-warehouse-awakening"
+      ]
+    },
+    {
+      "id": "avengers-banner-team-reunion",
+      "type": "encounter",
+      "description": "Banner reunites with the other heroes in Manhattan.",
+      "participants": [
+        "bruce-banner",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-banner-new-york-journey",
+        "avengers-thor-new-york-team-reunion"
+      ]
+    },
+    {
+      "id": "avengers-stark-leviathan-diversion",
+      "type": "diversion",
+      "description": "Tony draws the pursuing Leviathan towards the assembled heroes.",
+      "participants": [
+        "tony-stark",
+        "chitauri-leviathan-first",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-chitauri-leviathan-arrival"
+      ]
+    },
+    {
+      "id": "avengers-banner-anger-disclosure",
+      "type": "disclosure",
+      "description": "Banner reveals that he is continually angry.",
+      "participants": [
+        "bruce-banner",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-banner-team-reunion"
+      ]
+    },
+    {
+      "id": "avengers-banner-deliberate-new-york-transformation",
+      "type": "transformation",
+      "description": "Banner deliberately transforms into the Hulk.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-banner-anger-disclosure"
+      ]
+    },
+    {
+      "id": "avengers-hulk-leviathan-interception",
+      "type": "interception",
+      "description": "The Hulk stops the approaching Leviathan with a physical strike.",
+      "participants": [
+        "bruce-banner",
+        "chitauri-leviathan-first"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-banner-deliberate-new-york-transformation",
+        "avengers-stark-leviathan-diversion"
+      ]
+    },
+    {
+      "id": "avengers-stark-leviathan-destruction",
+      "type": "destruction",
+      "description": "Tony attacks the incapacitated Leviathan, causing it to explode.",
+      "participants": [
+        "tony-stark",
+        "chitauri-leviathan-first",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-hulk-leviathan-interception"
+      ]
+    },
+    {
+      "id": "avengers-chitauri-reinforcement-deployment",
+      "type": "deployment",
+      "description": "Additional Chitauri forces enter through the portal.",
+      "participants": [
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "enabledBy": [
+        "avengers-new-york-portal-opening"
+      ]
+    },
+    {
+      "id": "avengers-organisation-formation",
+      "type": "formation",
+      "description": "The six founding Avengers assemble and begin operating collectively.",
+      "participants": [
+        "avengers",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "tony-stark",
+        "thor-odinson",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-stark-leviathan-destruction"
+      ]
+    },
+    {
+      "id": "avengers-rogers-battle-leadership",
+      "type": "leadership",
+      "description": "The Avengers accept Steve's tactical leadership during the battle.",
+      "participants": [
+        "avengers",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "tony-stark",
+        "thor-odinson",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-organisation-formation"
+      ]
+    },
+    {
+      "id": "avengers-rogers-defence-coordination",
+      "type": "coordination",
+      "description": "Steve assigns defensive responsibilities to the assembled Avengers.",
+      "participants": [
+        "avengers",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "tony-stark",
+        "thor-odinson",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-rogers-battle-leadership"
+      ]
+    }
+  ]
+}

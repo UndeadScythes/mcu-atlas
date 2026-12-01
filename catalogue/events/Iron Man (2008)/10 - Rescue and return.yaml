@@ -1,0 +1,152 @@
+{
+  "events": [
+    {
+      "id": "im-desert-journey",
+      "type": "journey",
+      "description": "Tony traverses the Afghan desert following his crash.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan",
+      "follows": [
+        "im-mark-i-separation"
+      ]
+    },
+    {
+      "id": "im-desert-discovery",
+      "type": "discovery",
+      "description": "US military helicopters locate Tony.",
+      "participants": [
+        "tony-stark",
+        "united-states-armed-forces"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-rhodes-rescue",
+      "type": "rescue",
+      "description": "James Rhodes reunites with Tony and rescues him.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-return-america",
+      "type": "journey",
+      "description": "Tony returns to the United States aboard a military transport aircraft.",
+      "participants": [
+        "tony-stark",
+        "united-states-armed-forces"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-rhodes-rescue"
+      ]
+    },
+    {
+      "id": "im-pepper-reunion",
+      "type": "reunion",
+      "description": "Pepper Potts reunites with Tony upon his arrival.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "united-states"
+    },
+    {
+      "id": "im-hospital-refusal",
+      "type": "refusal",
+      "description": "Tony declines to go directly to hospital.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "united-states"
+    },
+    {
+      "id": "im-cheeseburger-request",
+      "type": "request",
+      "description": "Tony requests an American cheeseburger and a press conference.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "united-states"
+    },
+    {
+      "id": "im-happy-transport",
+      "type": "journey",
+      "description": "Happy Hogan transports Tony and Pepper from the airfield.",
+      "participants": [
+        "happy-hogan",
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "united-states"
+    },
+    {
+      "id": "im-cheeseburger-acquisition",
+      "type": "acquisition",
+      "description": "Tony obtains a cheeseburger.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "inferred",
+      "location": "united-states"
+    },
+    {
+      "id": "im-stane-reunion",
+      "type": "reunion",
+      "description": "Tony reunites with Obadiah Stane at Stark Industries.",
+      "participants": [
+        "tony-stark",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-press-statement",
+      "type": "statement",
+      "description": "Tony publicly discusses his experiences in captivity and questions his company's role in weapons manufacturing.",
+      "participants": [
+        "tony-stark",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-weapons-closure-announcement",
+      "type": "announcement",
+      "description": "Tony announces the immediate closure of Stark Industries' weapons manufacturing division.",
+      "participants": [
+        "tony-stark",
+        "stark-industries",
+        "stark-weapons-division"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-stane-press-intervention",
+      "type": "intervention",
+      "description": "Obadiah attempts to manage the press conference following Tony's announcement.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    }
+  ]
+}

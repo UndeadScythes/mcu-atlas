@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "hulk-martina-harassment",
+      "type": "harassment",
+      "description": "A factory worker harasses Martina.",
+      "participants": [
+        "martina",
+        "porto-verde-hostile-worker"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory"
+    },
+    {
+      "id": "hulk-banner-martina-intervention",
+      "type": "intervention",
+      "description": "Banner intervenes on Martina's behalf.",
+      "participants": [
+        "bruce-banner",
+        "martina",
+        "porto-verde-hostile-worker"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-martina-harassment"
+      ]
+    },
+    {
+      "id": "hulk-factory-worker-confrontation",
+      "type": "encounter",
+      "description": "The hostile workers confront Banner, who attempts to avoid escalation.",
+      "participants": [
+        "bruce-banner",
+        "porto-verde-hostile-worker",
+        "porto-verde-hostile-workers"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-banner-martina-intervention"
+      ]
+    },
+    {
+      "id": "hulk-banner-residence-raid",
+      "type": "raid",
+      "description": "The military capture team raids Banner's residence.",
+      "participants": [
+        "bruce-banner",
+        "ross-banner-capture-team",
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-capture-team-brazil-journey"
+      ]
+    },
+    {
+      "id": "hulk-banner-dog-incapacitation",
+      "type": "incapacitation",
+      "description": "The capture team incapacitates Banner's dog.",
+      "participants": [
+        "ross-banner-capture-team",
+        "banner-brazil-dog"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence",
+      "partOf": [
+        "hulk-banner-residence-raid"
+      ]
+    },
+    {
+      "id": "hulk-banner-residence-escape",
+      "type": "escape",
+      "description": "Banner escapes the attempted capture at his residence.",
+      "participants": [
+        "bruce-banner",
+        "ross-banner-capture-team"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-banner-residence-raid"
+      ]
+    },
+    {
+      "id": "hulk-porto-verde-pursuit",
+      "type": "pursuit",
+      "description": "Blonsky and the capture team pursue Banner through Porto Verde.",
+      "participants": [
+        "bruce-banner",
+        "emil-blonsky",
+        "ross-banner-capture-team"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-banner-residence-escape"
+      ]
+    },
+    {
+      "id": "hulk-banner-worker-reencounter",
+      "type": "encounter",
+      "description": "Banner encounters the hostile factory workers during his escape.",
+      "participants": [
+        "bruce-banner",
+        "porto-verde-hostile-worker",
+        "porto-verde-hostile-workers"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde",
+      "follows": [
+        "hulk-factory-worker-confrontation",
+        "hulk-banner-residence-escape"
+      ]
+    },
+    {
+      "id": "hulk-banner-factory-flight",
+      "type": "escape",
+      "description": "Banner flees into the bottling factory.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-banner-worker-reencounter"
+      ]
+    }
+  ]
+}

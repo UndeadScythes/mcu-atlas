@@ -1,0 +1,140 @@
+{
+  "events": [
+    {
+      "id": "hulk-samson-ross-disclosure",
+      "type": "disclosure",
+      "description": "Leonard Samson informs Ross of Banner's whereabouts.",
+      "participants": [
+        "leonard-samson",
+        "thaddeus-ross",
+        "bruce-banner"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "hulk-ross-culver-mobilisation",
+      "type": "mobilisation",
+      "description": "Ross mobilises military personnel to apprehend Banner at Culver University.",
+      "participants": [
+        "thaddeus-ross",
+        "united-states-army",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-samson-ross-disclosure"
+      ]
+    },
+    {
+      "id": "hulk-banner-betty-campus-encounter",
+      "type": "encounter",
+      "description": "Banner and Betty encounter the approaching military forces at the university.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross",
+        "united-states-army"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-ross-culver-mobilisation"
+      ]
+    },
+    {
+      "id": "hulk-banner-campus-flight",
+      "type": "escape",
+      "description": "Banner attempts to evade the military personnel.",
+      "participants": [
+        "bruce-banner",
+        "united-states-army"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-banner-betty-campus-encounter"
+      ]
+    },
+    {
+      "id": "hulk-banner-data-drive-ingestion",
+      "type": "ingestion",
+      "description": "Banner swallows the research data drive to protect it from confiscation.",
+      "participants": [
+        "bruce-banner",
+        "betty-research-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus"
+    },
+    {
+      "id": "hulk-banner-walkway-entrapment",
+      "type": "entrapment",
+      "description": "Military personnel trap Banner inside an enclosed pedestrian walkway.",
+      "participants": [
+        "bruce-banner",
+        "united-states-army"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-banner-campus-flight"
+      ]
+    },
+    {
+      "id": "hulk-banner-tear-gas-exposure",
+      "type": "exposure",
+      "description": "Banner is exposed to tear gas during the capture attempt.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-banner-walkway-entrapment"
+      ]
+    },
+    {
+      "id": "hulk-culver-transformation",
+      "type": "transformation",
+      "description": "Banner transforms into Hulk.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "follows": [
+        "hulk-banner-tear-gas-exposure"
+      ]
+    },
+    {
+      "id": "hulk-culver-walkway-escape",
+      "type": "escape",
+      "description": "Hulk breaks out of the enclosed walkway.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-culver-transformation"
+      ]
+    }
+  ]
+}

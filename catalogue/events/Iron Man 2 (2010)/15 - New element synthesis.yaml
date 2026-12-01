@@ -1,0 +1,176 @@
+{
+  "events": [
+    {
+      "id": "im2-accelerator-construction",
+      "type": "construction",
+      "description": "Tony constructs a particle accelerator in his Malibu workshop.",
+      "participants": [
+        "tony-stark",
+        "tony-particle-accelerator"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-jarvis-element-assessment"
+      ]
+    },
+    {
+      "id": "im2-coulson-absence-discovery",
+      "type": "discovery",
+      "description": "Coulson discovers that Tony has left the residence contrary to his instructions.",
+      "participants": [
+        "phil-coulson",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-tony-residence-departure"
+      ]
+    },
+    {
+      "id": "im2-coulson-shield-discovery",
+      "type": "discovery",
+      "description": "Coulson discovers an unfinished shield resembling Captain America's shield.",
+      "participants": [
+        "phil-coulson",
+        "stark-unfinished-shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im2-tony-shield-utilisation",
+      "type": "utilisation",
+      "description": "Tony uses the unfinished shield to align part of his accelerator.",
+      "participants": [
+        "tony-stark",
+        "stark-unfinished-shield",
+        "tony-particle-accelerator"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-coulson-shield-discovery"
+      ]
+    },
+    {
+      "id": "im2-coulson-new-mexico-assignment",
+      "type": "assignment",
+      "description": "Fury reassigns Coulson to New Mexico.",
+      "participants": [
+        "nick-fury",
+        "phil-coulson",
+        "shield",
+        "new-mexico"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "im2-coulson-malibu-departure",
+      "type": "departure",
+      "description": "Coulson departs Tony's residence.",
+      "participants": [
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-coulson-new-mexico-assignment"
+      ]
+    },
+    {
+      "id": "im2-accelerator-activation",
+      "type": "activation",
+      "description": "Tony activates the particle accelerator.",
+      "participants": [
+        "tony-stark",
+        "tony-particle-accelerator"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-accelerator-construction",
+        "im2-tony-shield-utilisation"
+      ]
+    },
+    {
+      "id": "im2-accelerator-workshop-damage",
+      "type": "damage",
+      "description": "The accelerator damages parts of Tony's workshop during operation.",
+      "participants": [
+        "tony-particle-accelerator",
+        "stark-malibu-workshop"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "causedBy": [
+        "im2-accelerator-activation"
+      ]
+    },
+    {
+      "id": "im2-new-element-synthesis",
+      "type": "synthesis",
+      "description": "Tony successfully synthesises a physical quantity of the new element.",
+      "participants": [
+        "tony-stark",
+        "tony-particle-accelerator",
+        "stark-new-element",
+        "tony-new-element-sample"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "enabledBy": [
+        "im2-accelerator-activation",
+        "im2-tony-element-rediscovery"
+      ]
+    },
+    {
+      "id": "im2-jarvis-synthesis-confirmation",
+      "type": "assessment",
+      "description": "J.A.R.V.I.S. confirms successful synthesis.",
+      "participants": [
+        "jarvis-ai",
+        "tony-stark",
+        "tony-new-element-sample"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-new-element-synthesis"
+      ]
+    },
+    {
+      "id": "im2-new-element-core-modification",
+      "type": "modification",
+      "description": "Tony incorporates the synthesised element into a modified reactor core.",
+      "participants": [
+        "tony-stark",
+        "tony-new-element-sample",
+        "tony-new-element-reactor-core",
+        "tony-second-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-new-element-synthesis"
+      ]
+    },
+    {
+      "id": "im2-jarvis-core-compatibility",
+      "type": "assessment",
+      "description": "J.A.R.V.I.S. confirms that the reactor accepts the modified core.",
+      "participants": [
+        "jarvis-ai",
+        "tony-new-element-reactor-core",
+        "tony-second-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-new-element-core-modification"
+      ]
+    }
+  ]
+}

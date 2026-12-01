@@ -1,0 +1,439 @@
+{
+  "events": [
+    {
+      "id": "avengers-council-nuclear-strike-authorisation",
+      "type": "authorisation",
+      "description": "The World Security Council authorises a nuclear strike against Manhattan.",
+      "participants": [
+        "world-security-council",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-fury-nuclear-strike-refusal",
+      "type": "refusal",
+      "description": "Fury refuses to authorise the strike.",
+      "participants": [
+        "nick-fury",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-council-nuclear-strike-authorisation"
+      ]
+    },
+    {
+      "id": "avengers-council-fury-authority-override",
+      "type": "override",
+      "description": "The Council overrides Fury's authority and issues its own orders.",
+      "participants": [
+        "world-security-council",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-fury-nuclear-strike-refusal"
+      ]
+    },
+    {
+      "id": "avengers-fury-strike-prevention-attempt",
+      "type": "attempt",
+      "description": "Fury attempts to prevent the strike aircraft from departing.",
+      "participants": [
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-council-fury-authority-override"
+      ]
+    },
+    {
+      "id": "avengers-nuclear-strike-aircraft-departure",
+      "type": "departure",
+      "description": "A second aircraft departs the Helicarrier to carry out the strike.",
+      "participants": [
+        "shield-nuclear-strike-aircraft",
+        "shield-helicarrier-64",
+        "manhattan-nuclear-missile"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-fury-strike-prevention-attempt"
+      ]
+    },
+    {
+      "id": "avengers-manhattan-nuclear-missile-launch",
+      "type": "launch",
+      "description": "A nuclear missile is launched towards Manhattan.",
+      "participants": [
+        "shield-nuclear-strike-aircraft",
+        "manhattan-nuclear-missile"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-nuclear-strike-aircraft-departure"
+      ]
+    },
+    {
+      "id": "avengers-fury-stark-missile-warning",
+      "type": "warning",
+      "description": "Fury warns Tony of the approaching missile.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "manhattan-nuclear-missile"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-manhattan-nuclear-missile-launch"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Fury estimates two minutes and thirty seconds of remaining flight time; not an exact measured interval."
+        ]
+      }
+    },
+    {
+      "id": "avengers-stark-nuclear-missile-interception",
+      "type": "interception",
+      "description": "Tony intercepts the nuclear missile.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour",
+        "manhattan-nuclear-missile"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city",
+      "follows": [
+        "avengers-fury-stark-missile-warning"
+      ]
+    },
+    {
+      "id": "avengers-stark-missile-redirection-decision",
+      "type": "decision",
+      "description": "Tony decides to redirect the missile through the Chitauri portal.",
+      "participants": [
+        "tony-stark",
+        "manhattan-nuclear-missile"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city"
+    },
+    {
+      "id": "avengers-jarvis-potts-contact-attempt",
+      "type": "communication",
+      "description": "JARVIS attempts to establish communication between Tony and Pepper.",
+      "participants": [
+        "jarvis-ai",
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ]
+    },
+    {
+      "id": "avengers-potts-missed-communication",
+      "type": "reaction",
+      "description": "Pepper fails to notice Tony's incoming call while watching coverage of the battle.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "follows": [
+        "avengers-jarvis-potts-contact-attempt"
+      ]
+    },
+    {
+      "id": "avengers-stark-extraterrestrial-journey",
+      "type": "journey",
+      "description": "Tony carries the missile through the portal into extraterrestrial space.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour",
+        "manhattan-nuclear-missile"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "unknown",
+      "follows": [
+        "avengers-stark-nuclear-missile-interception",
+        "avengers-stark-missile-redirection-decision"
+      ],
+      "enabledBy": [
+        "avengers-new-york-portal-opening"
+      ]
+    },
+    {
+      "id": "avengers-stark-missile-release",
+      "type": "release",
+      "description": "Tony releases the missile towards the Chitauri mothership.",
+      "participants": [
+        "tony-stark",
+        "manhattan-nuclear-missile",
+        "chitauri-mothership"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "unknown",
+      "follows": [
+        "avengers-stark-extraterrestrial-journey"
+      ]
+    },
+    {
+      "id": "avengers-nuclear-missile-detonation",
+      "type": "detonation",
+      "description": "The missile detonates against the Chitauri mothership.",
+      "participants": [
+        "manhattan-nuclear-missile",
+        "chitauri-mothership"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "unknown",
+      "follows": [
+        "avengers-stark-missile-release"
+      ]
+    },
+    {
+      "id": "avengers-chitauri-mothership-destruction",
+      "type": "destruction",
+      "description": "The Chitauri mothership is destroyed.",
+      "participants": [
+        "chitauri-mothership",
+        "manhattan-nuclear-missile"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "unknown",
+      "causedBy": [
+        "avengers-nuclear-missile-detonation"
+      ]
+    },
+    {
+      "id": "avengers-chitauri-earth-forces-incapacitation",
+      "type": "incapacitation",
+      "description": "The Chitauri forces on Earth collectively become inoperative.",
+      "participants": [
+        "chitauri-army",
+        "chitauri"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city",
+      "follows": [
+        "avengers-chitauri-mothership-destruction"
+      ],
+      "notes": "Underlying dependency inferred; individual deaths and species extinction not established."
+    },
+    {
+      "id": "avengers-stark-space-consciousness-loss",
+      "type": "incapacitation",
+      "description": "Tony loses consciousness while drifting in space.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "unknown",
+      "follows": [
+        "avengers-stark-extraterrestrial-journey"
+      ]
+    },
+    {
+      "id": "avengers-rogers-portal-closure-order",
+      "type": "order",
+      "description": "Steve instructs Natasha to close the portal.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city",
+      "follows": [
+        "avengers-chitauri-earth-forces-incapacitation"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-portal-device-deactivation",
+      "type": "deactivation",
+      "description": "Natasha uses Loki's sceptre to disable the portal device.",
+      "participants": [
+        "natasha-romanoff",
+        "loki-sceptre",
+        "selvig-tesseract-portal-device",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "stark-tower",
+      "follows": [
+        "avengers-rogers-portal-closure-order",
+        "avengers-romanoff-sceptre-retrieval"
+      ]
+    },
+    {
+      "id": "avengers-stark-earth-return-journey",
+      "type": "journey",
+      "description": "Tony falls back through the portal towards Earth.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "unknown",
+      "follows": [
+        "avengers-stark-extraterrestrial-journey"
+      ]
+    },
+    {
+      "id": "avengers-new-york-portal-closure",
+      "type": "closure",
+      "description": "The portal above Stark Tower closes.",
+      "participants": [
+        "selvig-tesseract-portal-device",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city",
+      "causedBy": [
+        "avengers-romanoff-portal-device-deactivation"
+      ],
+      "follows": [
+        "avengers-stark-earth-return-journey"
+      ]
+    },
+    {
+      "id": "avengers-hulk-stark-fall-rescue",
+      "type": "rescue",
+      "description": "The Hulk catches Tony and prevents him from striking the ground.",
+      "participants": [
+        "bruce-banner",
+        "tony-stark",
+        "mark-vii-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city",
+      "follows": [
+        "avengers-stark-earth-return-journey"
+      ]
+    },
+    {
+      "id": "avengers-stark-helmet-removal",
+      "type": "removal",
+      "description": "Tony's helmet is removed to assess his condition.",
+      "participants": [
+        "tony-stark",
+        "mark-vii-armour",
+        "steve-rogers",
+        "bruce-banner",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city",
+      "follows": [
+        "avengers-hulk-stark-fall-rescue"
+      ]
+    },
+    {
+      "id": "avengers-hulk-stark-roar",
+      "type": "reaction",
+      "description": "The Hulk roars at the unresponsive Tony.",
+      "participants": [
+        "bruce-banner",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city",
+      "follows": [
+        "avengers-stark-helmet-removal"
+      ]
+    },
+    {
+      "id": "avengers-stark-consciousness-recovery",
+      "type": "recovery",
+      "description": "Tony regains consciousness.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-battle-of-new-york"
+      ],
+      "location": "new-york-city",
+      "follows": [
+        "avengers-hulk-stark-roar",
+        "avengers-stark-space-consciousness-loss"
+      ]
+    }
+  ]
+}

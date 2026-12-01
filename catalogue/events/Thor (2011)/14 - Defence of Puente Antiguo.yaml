@@ -1,0 +1,176 @@
+{
+  "events": [
+    {
+      "id": "thor-destroyer-earth-arrival",
+      "type": "arrival",
+      "description": "The Destroyer arrives in New Mexico through the Bifrost.",
+      "participants": [
+        "destroyer",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "partOf": [
+        "thor-destroyer-earth-journey"
+      ]
+    },
+    {
+      "id": "thor-coulson-destroyer-encounter",
+      "type": "encounter",
+      "description": "Coulson and S.H.I.E.L.D. personnel approach the Destroyer.",
+      "participants": [
+        "phil-coulson",
+        "shield",
+        "destroyer"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-destroyer-earth-arrival"
+      ]
+    },
+    {
+      "id": "thor-destroyer-shield-attack",
+      "type": "attack",
+      "description": "The Destroyer attacks S.H.I.E.L.D. personnel and their vehicles.",
+      "participants": [
+        "destroyer",
+        "shield",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "thor-coulson-destroyer-encounter"
+      ],
+      "causedBy": [
+        "thor-loki-destroyer-command"
+      ]
+    },
+    {
+      "id": "thor-destroyer-town-advance",
+      "type": "journey",
+      "description": "The Destroyer advances towards Puente Antiguo.",
+      "participants": [
+        "destroyer"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-destroyer-shield-attack"
+      ]
+    },
+    {
+      "id": "thor-puente-antiguo-battle",
+      "type": "battle",
+      "description": "Sif and the Warriors Three confront the Destroyer in Puente Antiguo.",
+      "participants": [
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "destroyer"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-destroyer-town-advance"
+      ],
+      "events": [
+        {
+          "id": "thor-town-evacuation",
+          "type": "evacuation",
+          "description": "Thor, Jane, Darcy and Selvig help evacuate civilians.",
+          "participants": [
+            "thor-odinson",
+            "jane-foster",
+            "darcy-lewis",
+            "erik-selvig"
+          ],
+          "evidence": "observed"
+        },
+        {
+          "id": "thor-warriors-three-destroyer-assault",
+          "type": "attack",
+          "description": "The Warriors Three attempt unsuccessfully to incapacitate the Destroyer.",
+          "participants": [
+            "warriors-three",
+            "volstagg",
+            "fandral",
+            "hogun",
+            "destroyer"
+          ],
+          "evidence": "observed"
+        },
+        {
+          "id": "thor-sif-destroyer-impalement",
+          "type": "attack",
+          "description": "Sif impales the Destroyer with her weapon, temporarily halting its activity.",
+          "participants": [
+            "sif",
+            "destroyer"
+          ],
+          "evidence": "observed"
+        },
+        {
+          "id": "thor-destroyer-body-reconfiguration",
+          "type": "transformation",
+          "description": "The Destroyer reconfigures its body to face Sif.",
+          "participants": [
+            "destroyer",
+            "sif"
+          ],
+          "evidence": "observed",
+          "follows": [
+            "thor-sif-destroyer-impalement"
+          ]
+        },
+        {
+          "id": "thor-destroyer-companions-defeat",
+          "type": "defeat",
+          "description": "The Destroyer overpowers Sif and the Warriors Three.",
+          "participants": [
+            "destroyer",
+            "sif",
+            "warriors-three",
+            "volstagg",
+            "fandral",
+            "hogun"
+          ],
+          "evidence": "observed",
+          "follows": [
+            "thor-destroyer-body-reconfiguration",
+            "thor-warriors-three-destroyer-assault"
+          ]
+        },
+        {
+          "id": "thor-destroyer-town-damage",
+          "type": "damage",
+          "description": "The Destroyer causes extensive damage to Puente Antiguo.",
+          "participants": [
+            "destroyer",
+            "puente-antiguo"
+          ],
+          "evidence": "observed"
+        },
+        {
+          "id": "thor-companions-withdrawal-request",
+          "type": "request",
+          "description": "Thor urges his companions to withdraw and preserve their lives.",
+          "participants": [
+            "thor-odinson",
+            "sif",
+            "warriors-three",
+            "volstagg",
+            "fandral",
+            "hogun"
+          ],
+          "evidence": "observed",
+          "follows": [
+            "thor-destroyer-companions-defeat"
+          ]
+        }
+      ]
+    }
+  ]
+}

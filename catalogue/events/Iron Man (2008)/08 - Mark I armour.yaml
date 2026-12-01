@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "id": "im-mark-i-design",
+      "type": "design",
+      "description": "Tony develops a design for a powered suit of armour.",
+      "participants": [
+        "tony-stark",
+        "mark-i-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-mark-i-revelation",
+      "type": "revelation",
+      "description": "Tony reveals the armour design to Yinsen by overlaying several drawings.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen",
+        "mark-i-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-mark-i-design"
+      ]
+    },
+    {
+      "id": "im-mark-i-manufacturing",
+      "type": "manufacturing",
+      "description": "Tony and Yinsen secretly manufacture components for the armour using supplied materials.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen",
+        "mark-i-armour",
+        "ten-rings-stark-weapons-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "partOf": [
+        "im-mark-i-creation"
+      ]
+    },
+    {
+      "id": "im-yinsen-family-conversation",
+      "type": "conversation",
+      "description": "Yinsen tells Tony about his home in Gulmira and his intention to see his family again.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark",
+        "gulmira"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-raza-suspicion",
+      "type": "suspicion",
+      "description": "Raza becomes suspicious of the work being undertaken by Tony and Yinsen.",
+      "participants": [
+        "raza",
+        "tony-stark",
+        "ho-yinsen"
+      ],
+      "evidence": "inferred",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-raza-confrontation",
+      "type": "confrontation",
+      "description": "Raza confronts Tony and Yinsen about their progress on the Jericho missile.",
+      "participants": [
+        "raza",
+        "tony-stark",
+        "ho-yinsen",
+        "jericho-missile-design"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-raza-threat",
+      "type": "threat",
+      "description": "Raza threatens Yinsen with a hot coal.",
+      "participants": [
+        "raza",
+        "ho-yinsen"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-raza-confrontation"
+      ]
+    },
+    {
+      "id": "im-tony-intervention",
+      "type": "intervention",
+      "description": "Tony intervenes, claiming responsibility for the delays.",
+      "participants": [
+        "tony-stark",
+        "raza",
+        "ho-yinsen"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-raza-threat"
+      ]
+    },
+    {
+      "id": "im-raza-deadline",
+      "type": "demand",
+      "description": "Raza imposes a deadline for completing the missile.",
+      "participants": [
+        "raza",
+        "tony-stark",
+        "ho-yinsen"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-mark-i-creation",
+      "type": "creation",
+      "description": "Tony and Yinsen complete the Mark I armour.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen",
+        "mark-i-armour",
+        "mark-i-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    }
+  ]
+}

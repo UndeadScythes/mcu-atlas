@@ -1,0 +1,193 @@
+{
+  "events": [
+    {
+      "id": "im2-tony-child-rescue",
+      "type": "rescue",
+      "description": "Tony rescues an unidentified child wearing an Iron Man mask from a Hammer drone.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "notes": "Child's identity unresolved."
+    },
+    {
+      "id": "im2-tony-rhodes-garden-regroup",
+      "type": "encounter",
+      "description": "Tony and Rhodes regroup within the Expo's Japanese garden.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "mark-vi-armour",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "follows": [
+        "im2-rhodes-control-restoration"
+      ]
+    },
+    {
+      "id": "im2-garden-drone-convergence",
+      "type": "encounter",
+      "description": "The remaining Hammer drones converge on Tony and Rhodes.",
+      "participants": [
+        "hammer-drones",
+        "tony-stark",
+        "james-rhodes"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "follows": [
+        "im2-tony-rhodes-garden-regroup"
+      ]
+    },
+    {
+      "id": "im2-garden-drone-combat",
+      "type": "combat",
+      "description": "Tony and Rhodes engage the drones in combat.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "mark-vi-armour",
+        "mark-ii-armour",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "follows": [
+        "im2-garden-drone-convergence"
+      ]
+    },
+    {
+      "id": "im2-tony-drone-destruction",
+      "type": "destruction",
+      "description": "Tony destroys multiple drones using the Mark VI's laser system.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "partOf": [
+        "im2-garden-drone-combat"
+      ],
+      "notes": "Destruction of individual members, not necessarily the entire collection."
+    },
+    {
+      "id": "im2-whiplash-mark-ii-construction",
+      "type": "construction",
+      "description": "Ivan constructs an upgraded suit of Whiplash armour.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-whiplash-mark-ii-armour"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "im2-ivan-garden-arrival",
+      "type": "arrival",
+      "description": "Ivan arrives at the garden wearing his upgraded armour.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-whiplash-mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "follows": [
+        "im2-whiplash-mark-ii-construction",
+        "im2-garden-drone-combat"
+      ]
+    },
+    {
+      "id": "im2-final-whiplash-combat",
+      "type": "combat",
+      "description": "Tony and Rhodes engage Ivan in combat.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "ivan-vanko",
+        "mark-vi-armour",
+        "mark-ii-armour",
+        "ivan-whiplash-mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "follows": [
+        "im2-ivan-garden-arrival"
+      ]
+    },
+    {
+      "id": "im2-ex-wife-malfunction",
+      "type": "malfunction",
+      "description": "Rhodes attempts to use Hammer's Ex-Wife missile against Ivan, but it fails to detonate.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour",
+        "ivan-vanko",
+        "ex-wife-missile"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "partOf": [
+        "im2-final-whiplash-combat"
+      ]
+    },
+    {
+      "id": "im2-combined-repulsor-attack",
+      "type": "attack",
+      "description": "Tony and Rhodes deliberately combine their repulsor discharges against Ivan.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "ivan-vanko",
+        "mark-vi-armour",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "partOf": [
+        "im2-final-whiplash-combat"
+      ],
+      "enabledBy": [
+        "im2-repulsor-explosion"
+      ],
+      "relationshipEvidence": "inferred"
+    },
+    {
+      "id": "im2-ivan-incapacitation",
+      "type": "incapacitation",
+      "description": "The resulting explosion incapacitates Ivan and severely damages his armour.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-whiplash-mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "partOf": [
+        "im2-final-whiplash-combat"
+      ],
+      "causedBy": [
+        "im2-combined-repulsor-attack"
+      ]
+    },
+    {
+      "id": "im2-ivan-self-destruct-activation",
+      "type": "activation",
+      "description": "Ivan initiates the self-destruction sequence of his armour and the Hammer drones.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-whiplash-mark-ii-armour",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-japanese-garden",
+      "follows": [
+        "im2-ivan-incapacitation"
+      ]
+    }
+  ]
+}

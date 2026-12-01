@@ -1,0 +1,292 @@
+{
+  "events": [
+    {
+      "id": "im-final-pepper-rescue",
+      "type": "rescue",
+      "description": "Tony intervenes to protect Pepper from Obadiah.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-iron-monger-combat",
+      "type": "combat",
+      "description": "Tony and Obadiah engage in combat using their respective armours.",
+      "participants": [
+        "tony-stark",
+        "obadiah-stane",
+        "mark-iii-armour",
+        "iron-monger-armour"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-final-road-journey",
+      "type": "journey",
+      "description": "Their confrontation extends onto a public road.",
+      "participants": [
+        "tony-stark",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-iron-monger-civilian-attack",
+      "type": "attack",
+      "description": "Obadiah lifts a vehicle containing civilians and threatens its occupants.",
+      "participants": [
+        "obadiah-stane",
+        "iron-monger-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-final-civilian-rescue",
+      "type": "rescue",
+      "description": "Tony saves the vehicle and its occupants.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-final-power-discovery",
+      "type": "discovery",
+      "description": "Tony discovers that his original reactor has insufficient power for sustained combat.",
+      "participants": [
+        "tony-stark",
+        "tony-first-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-final-altitude-evasion",
+      "type": "evasion",
+      "description": "Tony attempts to escape Obadiah by flying to high altitude.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ],
+      "enabledBy": [
+        "im-mark-ii-icing"
+      ]
+    },
+    {
+      "id": "im-iron-monger-pursuit",
+      "type": "journey",
+      "description": "Obadiah pursues Tony using the Iron Monger's flight capabilities.",
+      "participants": [
+        "obadiah-stane",
+        "iron-monger-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-iron-monger-icing",
+      "type": "icing",
+      "description": "Ice accumulates on the Iron Monger armour at high altitude.",
+      "participants": [
+        "iron-monger-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-iron-monger-malfunction",
+      "type": "malfunction",
+      "description": "The icing causes the Iron Monger armour to lose functionality.",
+      "participants": [
+        "iron-monger-armour",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ],
+      "causedBy": [
+        "im-iron-monger-icing"
+      ]
+    },
+    {
+      "id": "im-iron-monger-altitude-fall",
+      "type": "fall",
+      "description": "Obadiah falls towards the ground.",
+      "participants": [
+        "obadiah-stane",
+        "iron-monger-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "im-iron-monger-combat"
+      ],
+      "causedBy": [
+        "im-iron-monger-malfunction"
+      ]
+    },
+    {
+      "id": "im-final-roof-return",
+      "type": "journey",
+      "description": "Tony returns to the roof of the Stark Industries arc reactor facility.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-iron-monger-renewed-attack",
+      "type": "attack",
+      "description": "Obadiah recovers and resumes his attack on Tony.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "iron-monger-armour",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-reactor-overload-instruction",
+      "type": "instruction",
+      "description": "Tony instructs Pepper to overload the industrial arc reactor.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "stark-industries-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "partOf": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-reactor-overload",
+      "type": "activation",
+      "description": "Pepper initiates the reactor overload.",
+      "participants": [
+        "pepper-potts",
+        "stark-industries-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "partOf": [
+        "im-iron-monger-combat"
+      ],
+      "enabledBy": [
+        "im-reactor-overload-instruction"
+      ]
+    },
+    {
+      "id": "im-reactor-discharge",
+      "type": "discharge",
+      "description": "The reactor releases a massive discharge of energy.",
+      "participants": [
+        "stark-industries-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "partOf": [
+        "im-iron-monger-combat"
+      ],
+      "causedBy": [
+        "im-reactor-overload"
+      ]
+    },
+    {
+      "id": "im-stane-reactor-fall",
+      "type": "fall",
+      "description": "Obadiah is incapacitated by the discharge and falls into the reactor.",
+      "participants": [
+        "obadiah-stane",
+        "iron-monger-armour",
+        "stark-industries-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "partOf": [
+        "im-iron-monger-combat"
+      ],
+      "causedBy": [
+        "im-reactor-discharge"
+      ]
+    },
+    {
+      "id": "im-industrial-reactor-destruction",
+      "type": "destruction",
+      "description": "The industrial arc reactor is destroyed in the resulting explosion.",
+      "participants": [
+        "stark-industries-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters",
+      "partOf": [
+        "im-iron-monger-combat"
+      ],
+      "causedBy": [
+        "im-reactor-overload"
+      ]
+    },
+    {
+      "id": "im-stane-death",
+      "type": "death",
+      "description": "Obadiah Stane dies.",
+      "participants": [
+        "obadiah-stane"
+      ],
+      "evidence": "inferred",
+      "location": "stark-industries-headquarters",
+      "follows": [
+        "im-stane-reactor-fall",
+        "im-industrial-reactor-destruction"
+      ]
+    },
+    {
+      "id": "im-tony-final-survival",
+      "type": "survival",
+      "description": "Tony survives the confrontation.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    }
+  ]
+}

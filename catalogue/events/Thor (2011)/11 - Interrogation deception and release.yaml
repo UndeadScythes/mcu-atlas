@@ -1,0 +1,170 @@
+{
+  "events": [
+    {
+      "id": "thor-coulson-interrogation",
+      "type": "interrogation",
+      "description": "Coulson interrogates Thor about his identity, background and combat training.",
+      "participants": [
+        "phil-coulson",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-shield-capture"
+      ]
+    },
+    {
+      "id": "thor-loki-earth-journey",
+      "type": "journey",
+      "description": "Loki travels from Asgard to Earth.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "inferred",
+      "notes": "Means of transportation unknown."
+    },
+    {
+      "id": "thor-loki-detention-visit",
+      "type": "visit",
+      "description": "Loki visits Thor while he is detained by S.H.I.E.L.D.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-loki-earth-journey",
+        "thor-coulson-interrogation"
+      ]
+    },
+    {
+      "id": "thor-loki-odin-death-deception",
+      "type": "deception",
+      "description": "Loki falsely informs Thor that Odin has died.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "partOf": [
+        "thor-loki-detention-visit"
+      ]
+    },
+    {
+      "id": "thor-loki-exile-deception",
+      "type": "deception",
+      "description": "Loki falsely represents Thor's continued exile as a condition of peace with Jotunheim.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "partOf": [
+        "thor-loki-detention-visit"
+      ]
+    },
+    {
+      "id": "thor-thor-odin-death-belief",
+      "type": "belief",
+      "description": "Thor accepts Loki's account of Odin's death.",
+      "participants": [
+        "thor-odinson",
+        "odin"
+      ],
+      "evidence": "inferred",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-loki-odin-death-deception"
+      ]
+    },
+    {
+      "id": "thor-loki-mjolnir-lifting-attempt",
+      "type": "attempt",
+      "description": "Loki unsuccessfully attempts to lift Mjölnir.",
+      "participants": [
+        "loki",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-loki-detention-visit"
+      ]
+    },
+    {
+      "id": "thor-loki-earth-departure",
+      "type": "departure",
+      "description": "Loki departs Earth following his visit.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "thor-loki-mjolnir-lifting-attempt"
+      ]
+    },
+    {
+      "id": "thor-selvig-release-request",
+      "type": "request",
+      "description": "Selvig approaches Coulson to secure Thor's release.",
+      "participants": [
+        "erik-selvig",
+        "phil-coulson",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility"
+    },
+    {
+      "id": "thor-selvig-blake-identity-deception",
+      "type": "deception",
+      "description": "Selvig presents Thor as Dr Donald Blake, offering a false explanation for his behaviour.",
+      "participants": [
+        "erik-selvig",
+        "phil-coulson",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "partOf": [
+        "thor-selvig-release-request"
+      ]
+    },
+    {
+      "id": "thor-shield-release",
+      "type": "release",
+      "description": "Coulson permits Thor to leave S.H.I.E.L.D. custody with Selvig.",
+      "participants": [
+        "phil-coulson",
+        "thor-odinson",
+        "erik-selvig",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-selvig-release-request"
+      ]
+    },
+    {
+      "id": "thor-shield-surveillance-order",
+      "type": "order",
+      "description": "Coulson instructs his personnel to monitor Thor following his release.",
+      "participants": [
+        "phil-coulson",
+        "thor-odinson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-shield-release"
+      ]
+    }
+  ]
+}

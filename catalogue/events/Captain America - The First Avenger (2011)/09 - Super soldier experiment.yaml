@@ -1,7 +1,7 @@
 # Super-soldier experiment
 events:
   - id: steve-rogers-super-soldier-experiment
-    participants: [steve-rogers, vita-ray-apparatus]
+    participants: [steve-rogers, vita-ray-apparatus, super-soldier-programme]
     location: ssr-super-soldier-laboratory
     type: experiment
     description: Steve Rogers undergoes a successful super-soldier experiment, resulting in his physical transformation.

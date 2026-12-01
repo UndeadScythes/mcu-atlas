@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "hulk-blonsky-capture-debrief",
+      "type": "debriefing",
+      "description": "Blonsky expresses dissatisfaction with the lack of intelligence provided before the Brazil operation.",
+      "participants": [
+        "emil-blonsky",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-factory-escape"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-renewed-volunteering",
+      "type": "volunteering",
+      "description": "Blonsky volunteers to participate in another attempt to capture Banner.",
+      "participants": [
+        "emil-blonsky",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-blonsky-capture-debrief"
+      ]
+    },
+    {
+      "id": "super-soldier-programme-establishment",
+      "type": "formation",
+      "description": "The military establishes a biological force-enhancement research programme during the Second World War.",
+      "participants": [
+        "super-soldier-programme",
+        "united-states-armed-forces"
+      ],
+      "evidence": "reported",
+      "notes": "Reported by Ross; precedes Steve Rogers's experiment, exact date not established."
+    },
+    {
+      "id": "hulk-ross-programme-revival",
+      "type": "revival",
+      "description": "Ross revives the historical military enhancement research programme.",
+      "participants": [
+        "thaddeus-ross",
+        "super-soldier-programme",
+        "infantry-weapons-development-programme"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "steve-rogers-super-soldier-experiment"
+      ]
+    },
+    {
+      "id": "hulk-banner-radiation-research",
+      "type": "research",
+      "description": "Banner undertakes research into biological resistance to radiation.",
+      "participants": [
+        "bruce-banner",
+        "super-soldier-programme"
+      ],
+      "evidence": "reported",
+      "notes": "Ross describes radiation resistance as Banner's understanding of the research purpose.",
+      "follows": [
+        "hulk-ross-programme-revival"
+      ]
+    },
+    {
+      "id": "hulk-banner-self-experiment-decision",
+      "type": "decision",
+      "description": "Banner decides to test his experimental treatment on himself.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "hulk-banner-radiation-research"
+      ]
+    },
+    {
+      "id": "hulk-ross-programme-disclosure",
+      "type": "disclosure",
+      "description": "Ross explains the programme's history, Banner's involvement and the outcome of his experiment to Blonsky.",
+      "participants": [
+        "thaddeus-ross",
+        "emil-blonsky",
+        "bruce-banner",
+        "super-soldier-programme",
+        "infantry-weapons-development-programme"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-blonsky-capture-debrief"
+      ],
+      "notes": "Banner is the subject of the account, not established as present."
+    },
+    {
+      "id": "hulk-ross-banner-ownership-assertion",
+      "type": "assertion",
+      "description": "Ross asserts that Banner's body belongs to the United States Army.",
+      "participants": [
+        "thaddeus-ross",
+        "bruce-banner",
+        "emil-blonsky",
+        "united-states-army"
+      ],
+      "evidence": "observed",
+      "notes": "Records Ross's assertion, not established legal ownership."
+    },
+    {
+      "id": "hulk-banner-us-return-journey",
+      "type": "journey",
+      "description": "Banner travels from Guatemala towards the United States.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "from": {
+        "location": "guatemala"
+      },
+      "to": {
+        "location": "united-states"
+      },
+      "follows": [
+        "hulk-banner-guatemala-awakening"
+      ]
+    }
+  ]
+}

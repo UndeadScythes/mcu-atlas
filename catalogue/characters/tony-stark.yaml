@@ -2,5 +2,8 @@
   "id": "tony-stark",
   "type": "character",
   "name": "Tony Stark",
-  "universe": "sacred"
+  "universe": "sacred",
+  "aliases": [
+    "Iron Man"
+  ]
 }

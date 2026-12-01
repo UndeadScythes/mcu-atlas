@@ -1,0 +1,168 @@
+{
+  "events": [
+    {
+      "id": "im-final-media-report",
+      "type": "reporting",
+      "description": "Media outlets report the confrontation between the two armoured individuals.",
+      "participants": [
+        "tony-stark",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-iron-monger-combat"
+      ]
+    },
+    {
+      "id": "im-iron-man-naming",
+      "type": "naming",
+      "description": "Tony acquires the public designation Iron Man.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-shield-cover-story-planning",
+      "type": "planning",
+      "description": "S.H.I.E.L.D. prepares a cover story concerning the confrontation and Obadiah's disappearance.",
+      "participants": [
+        "shield",
+        "stark-incident-cover-story"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "im-coulson-cover-story-transfer",
+      "type": "transfer",
+      "description": "Coulson provides Tony with a prepared account of the incident.",
+      "participants": [
+        "phil-coulson",
+        "tony-stark",
+        "stark-incident-cover-story"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-shield-cover-story-planning"
+      ]
+    },
+    {
+      "id": "im-pepper-shield-name",
+      "type": "revelation",
+      "description": "Pepper learns the full name of S.H.I.E.L.D. as an acronym.",
+      "participants": [
+        "pepper-potts",
+        "phil-coulson",
+        "shield"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-rhodes-final-press-statement",
+      "type": "statement",
+      "description": "Rhodes addresses the assembled press concerning the incident.",
+      "participants": [
+        "james-rhodes"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-tony-final-press-attendance",
+      "type": "attendance",
+      "description": "Tony attends the press conference.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-everhart-final-question",
+      "type": "questioning",
+      "description": "Christine Everhart challenges the official explanation of the confrontation.",
+      "participants": [
+        "christine-everhart",
+        "tony-stark",
+        "stark-incident-cover-story"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-tony-cover-story-abandonment",
+      "type": "decision",
+      "description": "Tony abandons the prepared cover story.",
+      "participants": [
+        "tony-stark",
+        "stark-incident-cover-story"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-iron-man-public-revelation",
+      "type": "revelation",
+      "description": "Tony publicly reveals that he is Iron Man.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-tony-cover-story-abandonment"
+      ]
+    },
+    {
+      "id": "im-fury-malibu-access",
+      "type": "access",
+      "description": "Nick Fury enters Tony's Malibu residence.",
+      "participants": [
+        "nick-fury"
+      ],
+      "evidence": "inferred",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im-fury-tony-encounter",
+      "type": "encounter",
+      "description": "Tony returns home and encounters Fury.",
+      "participants": [
+        "tony-stark",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im-fury-superhero-revelation",
+      "type": "revelation",
+      "description": "Fury informs Tony that he is not the only superhero in the world.",
+      "participants": [
+        "nick-fury",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im-fury-director-introduction",
+      "type": "introduction",
+      "description": "Fury identifies himself as the director of S.H.I.E.L.D.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im-fury-avengers-discussion",
+      "type": "discussion",
+      "description": "Fury raises the Avengers Initiative with Tony.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "avengers-initiative"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    }
+  ]
+}

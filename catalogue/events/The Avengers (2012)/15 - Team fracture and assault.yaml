@@ -1,0 +1,271 @@
+{
+  "events": [
+    {
+      "id": "avengers-banner-shield-containment-suspicion",
+      "type": "suspicion",
+      "description": "Banner expresses suspicion that S.H.I.E.L.D. intends to contain him.",
+      "participants": [
+        "bruce-banner",
+        "shield",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory"
+    },
+    {
+      "id": "avengers-thor-human-weapons-criticism",
+      "type": "criticism",
+      "description": "Thor criticises humanity's pursuit of Tesseract-powered weapons.",
+      "participants": [
+        "thor-odinson",
+        "nick-fury",
+        "phase-two"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory"
+    },
+    {
+      "id": "avengers-helicarrier-team-argument",
+      "type": "argument",
+      "description": "The assembled team enters an increasingly hostile argument concerning trust, responsibility and weapons development.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff",
+        "tony-stark",
+        "steve-rogers",
+        "nick-fury",
+        "thor-odinson",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "follows": [
+        "avengers-phase-two-purpose-revelation"
+      ]
+    },
+    {
+      "id": "avengers-rogers-stark-personal-confrontation",
+      "type": "confrontation",
+      "description": "Steve and Tony challenge each other's character and motivations.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "partOf": [
+        "avengers-helicarrier-team-argument"
+      ]
+    },
+    {
+      "id": "avengers-banner-historical-suicide-attempt",
+      "type": "attempt",
+      "description": "Banner previously attempts to end his own life, but survives through the intervention of his transformed condition.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "avengers-banner-suicide-attempt-disclosure",
+      "type": "disclosure",
+      "description": "Banner reveals his previous suicide attempt to the assembled team.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff",
+        "tony-stark",
+        "steve-rogers",
+        "nick-fury",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "partOf": [
+        "avengers-helicarrier-team-argument"
+      ],
+      "follows": [
+        "avengers-banner-historical-suicide-attempt"
+      ]
+    },
+    {
+      "id": "avengers-banner-sceptre-handling",
+      "type": "handling",
+      "description": "Banner picks up Loki's sceptre during the argument.",
+      "participants": [
+        "bruce-banner",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "partOf": [
+        "avengers-helicarrier-team-argument"
+      ]
+    },
+    {
+      "id": "avengers-sceptre-team-influence",
+      "type": "influence",
+      "description": "Loki's sceptre apparently contributes to the team's escalating hostility.",
+      "participants": [
+        "loki-sceptre",
+        "bruce-banner",
+        "natasha-romanoff",
+        "tony-stark",
+        "steve-rogers",
+        "nick-fury",
+        "thor-odinson"
+      ],
+      "evidence": "inferred",
+      "location": "helicarrier-64-laboratory",
+      "partOf": [
+        "avengers-helicarrier-team-argument"
+      ],
+      "notes": "Mechanism and degree of influence unresolved; not evidence of direct mind control."
+    },
+    {
+      "id": "avengers-banner-sceptre-release",
+      "type": "release",
+      "description": "Banner relinquishes the sceptre after the others draw attention to it.",
+      "participants": [
+        "bruce-banner",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "follows": [
+        "avengers-banner-sceptre-handling"
+      ]
+    },
+    {
+      "id": "avengers-tesseract-tracking-result",
+      "type": "detection",
+      "description": "The tracking system produces a result concerning the Tesseract's location.",
+      "participants": [
+        "bruce-banner",
+        "tony-stark",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "follows": [
+        "avengers-banner-tracking-algorithm-proposal"
+      ]
+    },
+    {
+      "id": "avengers-barton-helicarrier-approach",
+      "type": "journey",
+      "description": "Barton and his associates approach the Helicarrier aboard an aircraft.",
+      "participants": [
+        "clint-barton",
+        "barton-helicarrier-assault-aircraft",
+        "shield-helicarrier-64",
+        "loki-invasion-support-group"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-barton-mind-control"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-assault",
+      "type": "attack",
+      "description": "Barton's group launches an assault on the Helicarrier.",
+      "participants": [
+        "clint-barton",
+        "loki-invasion-support-group",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-barton-helicarrier-approach"
+      ]
+    },
+    {
+      "id": "avengers-barton-engine-three-attack",
+      "type": "attack",
+      "description": "Barton attacks the Helicarrier's third engine.",
+      "participants": [
+        "clint-barton",
+        "helicarrier-64-engine-three",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-engine-three-failure",
+      "type": "failure",
+      "description": "The Helicarrier's third engine becomes inoperative.",
+      "participants": [
+        "helicarrier-64-engine-three",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "causedBy": [
+        "avengers-barton-engine-three-attack"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-laboratory-blast",
+      "type": "explosion",
+      "description": "The explosion disrupts the laboratory confrontation.",
+      "participants": [
+        "shield-helicarrier-64",
+        "bruce-banner",
+        "natasha-romanoff",
+        "tony-stark",
+        "steve-rogers",
+        "nick-fury",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "causedBy": [
+        "avengers-barton-engine-three-attack"
+      ]
+    },
+    {
+      "id": "avengers-banner-romanoff-laboratory-fall",
+      "type": "fall",
+      "description": "Banner and Natasha fall into a lower section of the Helicarrier following the explosion.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-helicarrier-laboratory-blast"
+      ]
+    },
+    {
+      "id": "avengers-barton-assault-team-boarding",
+      "type": "boarding",
+      "description": "Barton's assault team boards the damaged Helicarrier.",
+      "participants": [
+        "clint-barton",
+        "loki-invasion-support-group",
+        "shield-helicarrier-64",
+        "barton-helicarrier-assault-aircraft"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ]
+    }
+  ]
+}

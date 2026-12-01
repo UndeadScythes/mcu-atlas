@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "id": "hulk-banner-blue-collaboration",
+      "type": "collaboration",
+      "description": "Banner and Mr Blue collaborate remotely to develop a treatment for Banner's condition.",
+      "participants": [
+        "bruce-banner",
+        "samuel-sterns"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "hulk-banner-flower-acquisition",
+      "type": "acquisition",
+      "description": "Banner obtains a flower required for his experimental treatment.",
+      "participants": [
+        "bruce-banner",
+        "banner-treatment-flower"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "hulk-banner-inhibitor-preparation",
+      "type": "preparation",
+      "description": "Banner prepares an experimental substance using the flower.",
+      "participants": [
+        "bruce-banner",
+        "banner-treatment-flower",
+        "banner-experimental-inhibitor"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence",
+      "follows": [
+        "hulk-banner-flower-acquisition"
+      ]
+    },
+    {
+      "id": "hulk-banner-test-blood-extraction",
+      "type": "extraction",
+      "description": "Banner extracts blood for his own laboratory experiment.",
+      "participants": [
+        "bruce-banner",
+        "banner-local-test-blood"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence"
+    },
+    {
+      "id": "hulk-banner-inhibitor-test",
+      "type": "experiment",
+      "description": "Banner tests the experimental substance against his blood.",
+      "participants": [
+        "bruce-banner",
+        "banner-experimental-inhibitor",
+        "banner-local-test-blood"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence",
+      "follows": [
+        "hulk-banner-inhibitor-preparation",
+        "hulk-banner-test-blood-extraction"
+      ]
+    },
+    {
+      "id": "hulk-banner-inhibitor-failure",
+      "type": "failure",
+      "description": "The experiment fails to produce the desired result.",
+      "participants": [
+        "bruce-banner",
+        "banner-experimental-inhibitor",
+        "banner-local-test-blood"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence",
+      "follows": [
+        "hulk-banner-inhibitor-test"
+      ]
+    },
+    {
+      "id": "hulk-blue-blood-sample-request",
+      "type": "request",
+      "description": "Mr Blue requests a sample of Banner's blood.",
+      "participants": [
+        "samuel-sterns",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-banner-inhibitor-failure"
+      ]
+    },
+    {
+      "id": "hulk-banner-blue-blood-extraction",
+      "type": "extraction",
+      "description": "Banner extracts a separate blood sample for Mr Blue.",
+      "participants": [
+        "bruce-banner",
+        "banner-blue-blood-sample"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-blue-blood-sample-request"
+      ]
+    },
+    {
+      "id": "hulk-banner-blue-blood-dispatch",
+      "type": "dispatch",
+      "description": "Banner dispatches the blood sample to Mr Blue.",
+      "participants": [
+        "bruce-banner",
+        "banner-blue-blood-sample",
+        "samuel-sterns"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-banner-blue-blood-extraction"
+      ]
+    }
+  ]
+}

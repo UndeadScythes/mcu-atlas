@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "id": "thor-asgard-jotunheim-war",
+      "type": "war",
+      "description": "Asgard wages war against the Frost Giants of Jotunheim.",
+      "participants": [
+        "asgard",
+        "jotunheim",
+        "asgardian-army",
+        "frost-giant-army"
+      ],
+      "evidence": "observed",
+      "events": [
+        {
+          "id": "thor-frost-giant-earth-invasion",
+          "type": "invasion",
+          "description": "Laufey's Frost Giants invade Earth as part of their attempted conquest of the Nine Realms.",
+          "participants": [
+            "laufey",
+            "frost-giant-army"
+          ],
+          "evidence": "observed",
+          "location": "earth"
+        },
+        {
+          "id": "thor-casket-earth-freezing",
+          "type": "freezing",
+          "description": "The Frost Giants use the Casket of Ancient Winters to freeze their surroundings on Earth.",
+          "participants": [
+            "frost-giant-army",
+            "casket-of-ancient-winters"
+          ],
+          "evidence": "observed",
+          "location": "earth",
+          "partOf": [
+            "thor-frost-giant-earth-invasion"
+          ]
+        },
+        {
+          "id": "thor-asgardian-earth-intervention",
+          "type": "intervention",
+          "description": "Odin leads Asgardian forces against the Frost Giants on Earth.",
+          "participants": [
+            "odin",
+            "asgardian-army",
+            "frost-giant-army"
+          ],
+          "evidence": "observed",
+          "location": "earth"
+        },
+        {
+          "id": "thor-tonsberg-battle",
+          "type": "battle",
+          "description": "Asgardian and Frost Giant forces clash at Tønsberg, Norway, in 965 AD.",
+          "participants": [
+            "odin",
+            "laufey",
+            "asgardian-army",
+            "frost-giant-army"
+          ],
+          "evidence": "observed",
+          "location": "tonsberg",
+          "time": "0965",
+          "partOf": [
+            "thor-asgardian-earth-intervention"
+          ],
+          "metadata": {
+            "editorialNotes": [
+              "On-screen date anchors the battle. David Daut's timeline research discusses the chronology of the war: https://davidmdaut.com/tag/marvel-timeline/"
+            ]
+          }
+        },
+        {
+          "id": "thor-frost-giant-retreat",
+          "type": "retreat",
+          "description": "The Asgardians drive the Frost Giants back to Jotunheim.",
+          "participants": [
+            "asgardian-army",
+            "frost-giant-army"
+          ],
+          "evidence": "reported",
+          "follows": [
+            "thor-tonsberg-battle"
+          ]
+        },
+        {
+          "id": "thor-asgardian-jotunheim-victory",
+          "type": "victory",
+          "description": "Odin's forces defeat the Frost Giant armies on Jotunheim.",
+          "participants": [
+            "odin",
+            "asgardian-army",
+            "frost-giant-army"
+          ],
+          "evidence": "reported",
+          "location": "jotunheim",
+          "follows": [
+            "thor-frost-giant-retreat"
+          ]
+        },
+        {
+          "id": "thor-odin-casket-seizure",
+          "type": "acquisition",
+          "description": "Odin takes possession of the Casket of Ancient Winters.",
+          "participants": [
+            "odin",
+            "casket-of-ancient-winters"
+          ],
+          "evidence": "reported",
+          "location": "jotunheim",
+          "follows": [
+            "thor-asgardian-jotunheim-victory"
+          ]
+        }
+      ]
+    }
+  ]
+}

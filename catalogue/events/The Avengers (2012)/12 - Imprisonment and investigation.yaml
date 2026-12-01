@@ -1,0 +1,212 @@
+{
+  "events": [
+    {
+      "id": "avengers-loki-custody-restoration",
+      "type": "capture",
+      "description": "Loki is returned to S.H.I.E.L.D. custody following the forest confrontation.",
+      "participants": [
+        "loki",
+        "shield",
+        "thor-odinson",
+        "tony-stark",
+        "steve-rogers"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "avengers-thor-stark-rogers-hostilities-cessation"
+      ]
+    },
+    {
+      "id": "avengers-loki-helicarrier-arrival",
+      "type": "arrival",
+      "description": "Loki arrives aboard the Helicarrier.",
+      "participants": [
+        "loki",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-loki-custody-restoration"
+      ]
+    },
+    {
+      "id": "avengers-loki-sceptre-confiscation",
+      "type": "seizure",
+      "description": "S.H.I.E.L.D. takes possession of Loki's sceptre.",
+      "participants": [
+        "loki",
+        "shield",
+        "loki-sceptre"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "avengers-loki-stuttgart-surrender"
+      ]
+    },
+    {
+      "id": "avengers-loki-containment-imprisonment",
+      "type": "imprisonment",
+      "description": "Loki is imprisoned inside the Helicarrier's containment chamber.",
+      "participants": [
+        "loki",
+        "helicarrier-64-containment-chamber",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-containment-chamber",
+      "follows": [
+        "avengers-loki-helicarrier-arrival"
+      ]
+    },
+    {
+      "id": "avengers-fury-containment-demonstration",
+      "type": "demonstration",
+      "description": "Fury demonstrates the chamber's emergency ejection mechanism.",
+      "participants": [
+        "nick-fury",
+        "loki",
+        "helicarrier-64-containment-chamber"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-loki-containment-imprisonment"
+      ]
+    },
+    {
+      "id": "avengers-loki-fury-confrontation",
+      "type": "discussion",
+      "description": "Fury and Loki discuss the threat posed to Earth.",
+      "participants": [
+        "nick-fury",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-containment-conversation-monitoring",
+      "type": "observation",
+      "description": "The assembled team remotely observes Fury's conversation with Loki.",
+      "participants": [
+        "nick-fury",
+        "loki",
+        "thor-odinson",
+        "natasha-romanoff",
+        "bruce-banner",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-loki-fury-confrontation"
+      ]
+    },
+    {
+      "id": "avengers-thor-chitauri-threat-disclosure",
+      "type": "disclosure",
+      "description": "Thor informs the team about Loki's Chitauri army.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-containment-conversation-monitoring"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-selvig-control-disclosure",
+      "type": "disclosure",
+      "description": "Natasha informs Thor that Selvig is under Loki's control.",
+      "participants": [
+        "natasha-romanoff",
+        "thor-odinson",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-selvig-mind-control"
+      ]
+    },
+    {
+      "id": "avengers-banner-loki-distraction-hypothesis",
+      "type": "hypothesis",
+      "description": "Banner suggests that Loki's surrender may be a distraction from his wider operation.",
+      "participants": [
+        "bruce-banner",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-stark-iridium-purpose-identification",
+      "type": "hypothesis",
+      "description": "Tony identifies the iridium's likely role in stabilising the portal.",
+      "participants": [
+        "tony-stark",
+        "stuttgart-iridium-sample",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge"
+    },
+    {
+      "id": "avengers-stark-power-source-requirement",
+      "type": "discussion",
+      "description": "Tony and Banner discuss the energy requirements of Loki's portal device.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge"
+    },
+    {
+      "id": "avengers-stark-banner-introduction",
+      "type": "introduction",
+      "description": "Tony and Banner formally meet and acknowledge each other's scientific expertise.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-stark-banner-sceptre-investigation",
+      "type": "research",
+      "description": "Tony and Banner begin investigating Loki's sceptre.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "follows": [
+        "avengers-loki-sceptre-confiscation",
+        "avengers-stark-banner-introduction"
+      ]
+    },
+    {
+      "id": "avengers-stark-shield-network-infiltration",
+      "type": "access",
+      "description": "Tony covertly introduces a device into S.H.I.E.L.D.'s computer systems.",
+      "participants": [
+        "tony-stark",
+        "shield-computer-network",
+        "stark-shield-network-access-device"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge",
+      "notes": "Network classified as a technological artefact; actual information acquisition is separate."
+    }
+  ]
+}

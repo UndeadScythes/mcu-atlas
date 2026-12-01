@@ -3,6 +3,7 @@ import {createRoot} from 'react-dom/client';
 import {indexCatalogue,findRecords,selectedId,summary,title,availableTypes,updateFilter,searchMatch} from './catalogue';
 import {Detail} from './Detail';
 import {Worldlines} from './Worldlines';
+import {parseWorldlineHash,worldlineHash,defaultWorldlineOptions} from './worldlineRoute';
 import {PreferencesContext,Settings,useStoredPreferences,usePreferences} from './preferences';
 import type {Catalogue,Filters} from './catalogue';
 import '../style.css';
@@ -36,10 +37,17 @@ function Explorer({c}:{c:Catalogue}){
 }
 function App(){
  const {prefs,setPrefs,persistent}=useStoredPreferences();
- const [view,setView]=useState<'catalogue'|'worldlines'>('catalogue');
- const openRecord=(id:string)=>{window.location.hash=encodeURIComponent(id);setView('catalogue')};
+ const [hash,setHash]=useState(()=>window.location.hash);
+ const route=parseWorldlineHash(hash);
+ const view=route?'worldlines':'catalogue';
+ const lastWorldlines=useRef(worldlineHash(route??defaultWorldlineOptions()));
+ const lastRecord=useRef(route?'':hash);
+ useEffect(()=>{const change=()=>setHash(window.location.hash);window.addEventListener('hashchange',change);return()=>window.removeEventListener('hashchange',change)},[]);
+ useEffect(()=>{if(route)lastWorldlines.current=hash;else lastRecord.current=hash},[hash]);
+ const navigate=(next:string)=>{if(window.location.hash!==next)window.location.hash=next;setHash(window.location.hash)};
+ const openRecord=(id:string)=>navigate(href(id));
  const [c,setC]=useState<Catalogue>(),[error,setError]=useState(''),[attempt,setAttempt]=useState(0);
  useEffect(()=>{const controller=new AbortController();fetch(base+'catalogue.json',{signal:controller.signal}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(r=>{if(!Array.isArray(r))throw Error('Invalid catalogue');setC(indexCatalogue(r))}).catch(e=>{if(!controller.signal.aborted)setError(String(e.message??e))});return()=>controller.abort()},[attempt]);
- return <PreferencesContext.Provider value={prefs}><div className={'atlas-shell density-'+prefs.density}><header><a href={base} className="brand">MCU <span>ATLAS</span></a><div className="atlas-view-switch" role="group" aria-label="Atlas view"><button aria-pressed={view==='catalogue'} onClick={()=>setView('catalogue')}>Catalogue</button><button aria-pressed={view==='worldlines'} onClick={()=>setView('worldlines')}>Multiverse</button></div><Settings prefs={prefs} onChange={setPrefs} persistent={persistent}/><a href="https://github.com/UndeadScythes/mcu-atlas">GitHub ↗</a></header>{c?(view==='worldlines'?<Worldlines c={c} onOpen={openRecord}/>:<Explorer c={c}/>):<main className="loading"><section role="status">{error?<><h1>Unable to load catalogue</h1><p>{error}</p><button onClick={()=>{setError('');setAttempt(x=>x+1)}}>Retry</button></>:<p>Loading catalogue…</p>}</section></main>}<footer>Unofficial fan project · <a href={base+'catalogue.json'}>Normalised JSON</a></footer></div></PreferencesContext.Provider>;
+ return <PreferencesContext.Provider value={prefs}><div className={'atlas-shell density-'+prefs.density}><header><a href={base} className="brand">MCU <span>ATLAS</span></a><div className="atlas-view-switch" role="group" aria-label="Atlas view"><button aria-pressed={view==='catalogue'} onClick={()=>navigate(lastRecord.current)}>Catalogue</button><button aria-pressed={view==='worldlines'} onClick={()=>navigate(lastWorldlines.current)}>Multiverse</button></div><Settings prefs={prefs} onChange={setPrefs} persistent={persistent}/><a href="https://github.com/UndeadScythes/mcu-atlas">GitHub ↗</a></header>{c?(view==='worldlines'?<Worldlines c={c} onOpen={openRecord} options={route!} onOptions={options=>navigate(worldlineHash(options))}/>:<Explorer c={c}/>):<main className="loading"><section role="status">{error?<><h1>Unable to load catalogue</h1><p>{error}</p><button onClick={()=>{setError('');setAttempt(x=>x+1)}}>Retry</button></>:<p>Loading catalogue…</p>}</section></main>}<footer>Unofficial fan project · <a href={base+'catalogue.json'}>Normalised JSON</a></footer></div></PreferencesContext.Provider>;
 }
 createRoot(document.getElementById('root')!).render(<App/>);

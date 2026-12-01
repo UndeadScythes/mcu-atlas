@@ -1,0 +1,493 @@
+{
+  "entities": [
+    {
+      "id": "trvor",
+      "type": "artificial-intelligence",
+      "name": "TRVOR",
+      "universe": "sacred"
+    },
+    {
+      "id": "parker-robbins",
+      "type": "character",
+      "name": "Parker Robbins",
+      "universe": "sacred",
+      "aliases": [
+        "The Hood"
+      ]
+    },
+    {
+      "id": "john-ironheart",
+      "type": "character",
+      "name": "John",
+      "universe": "sacred"
+    },
+    {
+      "id": "stuart-ironheart",
+      "type": "character",
+      "name": "Stuart",
+      "universe": "sacred",
+      "aliases": [
+        "Rampage"
+      ]
+    },
+    {
+      "id": "roz-ironheart",
+      "type": "character",
+      "name": "Roz",
+      "universe": "sacred"
+    },
+    {
+      "id": "jeri-ironheart",
+      "type": "character",
+      "name": "Jeri",
+      "universe": "sacred"
+    },
+    {
+      "id": "clown-ironheart",
+      "type": "character",
+      "name": "Clown",
+      "universe": "sacred"
+    },
+    {
+      "id": "slug-ironheart",
+      "type": "character",
+      "name": "Slug",
+      "universe": "sacred"
+    },
+    {
+      "id": "hoods-crew",
+      "type": "organisation",
+      "name": "The Hood's crew",
+      "universe": "sacred"
+    },
+    {
+      "id": "landon-ironheart",
+      "type": "character",
+      "name": "Landon",
+      "universe": "sacred"
+    },
+    {
+      "id": "chicago",
+      "type": "location",
+      "name": "Chicago",
+      "universe": "sacred"
+    },
+    {
+      "id": "bronzeville",
+      "type": "location",
+      "name": "Bronzeville",
+      "universe": "sacred"
+    },
+    {
+      "id": "ronnie-williams",
+      "type": "character",
+      "name": "Ronnie Williams",
+      "universe": "sacred"
+    },
+    {
+      "id": "xavier-washington",
+      "type": "character",
+      "name": "Xavier Washington",
+      "universe": "sacred"
+    },
+    {
+      "id": "gary-ironheart",
+      "type": "character",
+      "name": "Gary",
+      "universe": "sacred",
+      "death": "gary-death"
+    },
+    {
+      "id": "gary-workshop",
+      "type": "location",
+      "name": "Gary's workshop",
+      "universe": "sacred"
+    },
+    {
+      "id": "gary-memorial-mural",
+      "type": "artefact",
+      "name": "Memorial mural",
+      "universe": "sacred"
+    },
+    {
+      "id": "xavier-mixtape",
+      "type": "artefact",
+      "name": "Xavier's mixtape",
+      "universe": "sacred"
+    },
+    {
+      "id": "desperitos-pizzeria",
+      "type": "location",
+      "name": "Desperito's pizzeria",
+      "universe": "sacred"
+    },
+    {
+      "id": "parker-hood",
+      "type": "artefact",
+      "name": "Parker's hood",
+      "universe": "sacred"
+    },
+    {
+      "id": "natalie-ai",
+      "type": "artificial-intelligence",
+      "name": "N.A.T.A.L.I.E.",
+      "universe": "sacred",
+      "creation": "natalie-ai-creation"
+    }
+  ],
+  "events": [
+    {
+      "id": "riri-flight-to-chicago",
+      "type": "journey",
+      "description": "Riri dons her prototype armour and flies from MIT towards Chicago.",
+      "participants": [
+        "riri-williams",
+        "riri-mit-prototype-armour"
+      ],
+      "evidence": "observed",
+      "from": {
+        "location": "mit"
+      },
+      "to": {
+        "location": "bronzeville"
+      },
+      "follows": [
+        "riri-expelled-from-mit"
+      ]
+    },
+    {
+      "id": "riri-trvor-navigation",
+      "type": "operation",
+      "description": "Riri authenticates with TRVOR and instructs it to navigate to Chicago.",
+      "participants": [
+        "riri-williams",
+        "trvor",
+        "riri-mit-prototype-armour"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "riri-flight-to-chicago"
+      ]
+    },
+    {
+      "id": "hood-crew-compromised-heist",
+      "type": "heist",
+      "description": "The Hood's crew conducts a heist compromised by a security alarm.",
+      "participants": [
+        "hoods-crew",
+        "parker-robbins",
+        "john-ironheart",
+        "stuart-ironheart",
+        "roz-ironheart",
+        "jeri-ironheart",
+        "clown-ironheart",
+        "slug-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-replace-stuart",
+      "type": "decision",
+      "description": "Parker instructs John to find a replacement for Stuart.",
+      "participants": [
+        "parker-robbins",
+        "john-ironheart",
+        "stuart-ironheart"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hood-crew-compromised-heist"
+      ]
+    },
+    {
+      "id": "riri-trvor-access-revoked",
+      "type": "access-revocation",
+      "description": "MIT apparently revokes Riri's access to TRVOR.",
+      "participants": [
+        "riri-williams",
+        "trvor",
+        "mit"
+      ],
+      "evidence": "inferred",
+      "partOf": [
+        "riri-flight-to-chicago"
+      ],
+      "follows": [
+        "riri-trvor-navigation"
+      ]
+    },
+    {
+      "id": "riri-bronzeville-crash",
+      "type": "accident",
+      "description": "Riri loses control of her armour and crashes in Bronzeville.",
+      "participants": [
+        "riri-williams",
+        "riri-mit-prototype-armour",
+        "trvor"
+      ],
+      "evidence": "observed",
+      "location": "bronzeville",
+      "partOf": [
+        "riri-flight-to-chicago"
+      ],
+      "follows": [
+        "riri-trvor-navigation"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "TRVOR failure is depicted; access revocation as its cause is inferred."
+        ]
+      }
+    },
+    {
+      "id": "landon-helps-riri-home",
+      "type": "journey",
+      "description": "Landon helps Riri transport her damaged armour to her mother's home.",
+      "participants": [
+        "riri-williams",
+        "riri-mit-prototype-armour",
+        "landon-ironheart"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "riri-bronzeville-crash"
+      ]
+    },
+    {
+      "id": "riri-ronnie-reunion",
+      "type": "reunion",
+      "description": "Riri reunites with her mother Ronnie.",
+      "participants": [
+        "riri-williams",
+        "ronnie-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "riri-xavier-reunion",
+      "type": "reunion",
+      "description": "Riri reconnects with Xavier Washington.",
+      "participants": [
+        "riri-williams",
+        "xavier-washington"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "riri-gary-workshop-visit",
+      "type": "visit",
+      "description": "Riri and Xavier visit Gary's former workshop and see the memorial mural.",
+      "participants": [
+        "riri-williams",
+        "xavier-washington",
+        "gary-memorial-mural"
+      ],
+      "evidence": "observed",
+      "location": "gary-workshop"
+    },
+    {
+      "id": "xavier-gives-riri-mixtape",
+      "type": "transfer",
+      "description": "Xavier gives Riri his mixtape.",
+      "participants": [
+        "riri-williams",
+        "xavier-washington",
+        "xavier-mixtape"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "riri-scrapyard-search",
+      "type": "search",
+      "description": "Riri searches a scrapyard for armour repair components.",
+      "participants": [
+        "riri-williams",
+        "riri-mit-prototype-armour"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "john-recruits-riri",
+      "type": "recruitment",
+      "description": "John approaches Riri and offers employment with Parker's crew.",
+      "participants": [
+        "john-ironheart",
+        "riri-williams",
+        "hoods-crew"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "riri-visits-desperitos",
+      "type": "journey",
+      "description": "Riri visits Desperito's pizzeria.",
+      "participants": [
+        "riri-williams"
+      ],
+      "evidence": "observed",
+      "to": {
+        "location": "desperitos-pizzeria"
+      },
+      "follows": [
+        "john-recruits-riri"
+      ]
+    },
+    {
+      "id": "riri-elevator-test",
+      "type": "test",
+      "description": "Riri survives Parker's initiation test in the elevator.",
+      "participants": [
+        "riri-williams",
+        "parker-robbins"
+      ],
+      "evidence": "observed",
+      "location": "desperitos-pizzeria"
+    },
+    {
+      "id": "riri-meets-hood-crew",
+      "type": "meeting",
+      "description": "Riri meets Parker and his crew.",
+      "participants": [
+        "riri-williams",
+        "parker-robbins",
+        "hoods-crew",
+        "parker-hood"
+      ],
+      "evidence": "observed",
+      "location": "desperitos-pizzeria",
+      "follows": [
+        "riri-elevator-test"
+      ]
+    },
+    {
+      "id": "riri-three-heist-agreement",
+      "type": "agreement",
+      "description": "Riri agrees to participate in three heists in exchange for payment.",
+      "participants": [
+        "riri-williams",
+        "parker-robbins",
+        "hoods-crew"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "riri-meets-hood-crew"
+      ]
+    },
+    {
+      "id": "gary-natalie-shooting",
+      "type": "attack",
+      "description": "Gary and Natalie are caught in a drive-by shooting.",
+      "participants": [
+        "gary-ironheart",
+        "natalie-washington"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "gary-death",
+      "type": "death",
+      "description": "Gary dies as a result of the shooting.",
+      "participants": [
+        "gary-ironheart"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "gary-natalie-shooting"
+      ],
+      "causedBy": [
+        "gary-natalie-shooting"
+      ]
+    },
+    {
+      "id": "natalie-washington-death",
+      "type": "death",
+      "description": "Natalie dies as a result of the shooting.",
+      "participants": [
+        "natalie-washington"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "gary-natalie-shooting"
+      ],
+      "causedBy": [
+        "gary-natalie-shooting"
+      ]
+    },
+    {
+      "id": "riri-distress-over-deaths",
+      "type": "psychological-episode",
+      "description": "Riri experiences distress associated with Gary and Natalie's deaths.",
+      "participants": [
+        "riri-williams",
+        "gary-ironheart",
+        "natalie-washington"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "gary-death",
+        "natalie-washington-death"
+      ]
+    },
+    {
+      "id": "riri-armour-repair",
+      "type": "repair",
+      "description": "Riri works on repairing her damaged armour.",
+      "participants": [
+        "riri-williams",
+        "riri-mit-prototype-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "riri-bronzeville-crash"
+      ]
+    },
+    {
+      "id": "riri-replacement-ai-development",
+      "type": "development",
+      "description": "Riri attempts to develop a replacement artificial intelligence.",
+      "participants": [
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "riri-memory-ai-input",
+      "type": "data-transfer",
+      "description": "Riri's memories are incorporated into the artificial intelligence during development.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai"
+      ],
+      "evidence": "inferred",
+      "partOf": [
+        "riri-replacement-ai-development"
+      ]
+    },
+    {
+      "id": "natalie-ai-creation",
+      "type": "creation",
+      "description": "N.A.T.A.L.I.E. comes into existence.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "riri-replacement-ai-development"
+      ]
+    },
+    {
+      "id": "natalie-ai-first-manifestation",
+      "type": "manifestation",
+      "description": "N.A.T.A.L.I.E. presents herself to Riri with Natalie's appearance and voice.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "natalie-ai-creation"
+      ]
+    }
+  ]
+}

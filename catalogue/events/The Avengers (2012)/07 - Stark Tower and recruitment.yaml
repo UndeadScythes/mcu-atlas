@@ -1,0 +1,209 @@
+{
+  "events": [
+    {
+      "id": "avengers-stark-tower-construction",
+      "type": "construction",
+      "description": "Stark Tower is constructed in New York City.",
+      "participants": [
+        "stark-tower"
+      ],
+      "evidence": "inferred",
+      "location": "new-york-city"
+    },
+    {
+      "id": "avengers-stark-tower-reactor-installation",
+      "type": "installation",
+      "description": "An arc reactor is installed to provide Stark Tower with independent power.",
+      "participants": [
+        "stark-tower",
+        "stark-tower-arc-reactor"
+      ],
+      "evidence": "inferred",
+      "location": "stark-tower"
+    },
+    {
+      "id": "avengers-stark-tower-grid-disconnection",
+      "type": "disconnection",
+      "description": "Tony disconnects Stark Tower from the external electrical supply.",
+      "participants": [
+        "tony-stark",
+        "stark-tower",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city"
+    },
+    {
+      "id": "avengers-stark-tower-reactor-activation",
+      "type": "activation",
+      "description": "Stark Tower's arc reactor successfully takes over the building's energy supply.",
+      "participants": [
+        "stark-tower-arc-reactor",
+        "stark-tower",
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-tower-reactor-installation",
+        "avengers-stark-tower-grid-disconnection"
+      ]
+    },
+    {
+      "id": "avengers-stark-tower-illumination",
+      "type": "activation",
+      "description": "Stark Tower's exterior lighting illuminates using its independent power supply.",
+      "participants": [
+        "stark-tower",
+        "stark-tower-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "enabledBy": [
+        "avengers-stark-tower-reactor-activation"
+      ]
+    },
+    {
+      "id": "avengers-stark-tower-return-flight",
+      "type": "journey",
+      "description": "Tony flies to Stark Tower wearing his Iron Man armour.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-stark-tower-grid-disconnection"
+      ]
+    },
+    {
+      "id": "avengers-stark-automated-armour-removal",
+      "type": "removal",
+      "description": "Stark Tower's automated equipment removes Tony's armour.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "stark-tower-armour-removal-system"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-tower-return-flight"
+      ]
+    },
+    {
+      "id": "avengers-stark-potts-celebration",
+      "type": "celebration",
+      "description": "Tony and Pepper celebrate their successful energy project.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "stark-tower-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-tower-reactor-activation",
+        "avengers-stark-automated-armour-removal"
+      ]
+    },
+    {
+      "id": "avengers-coulson-stark-contact-attempt",
+      "type": "communication",
+      "description": "Coulson attempts to contact Tony through JARVIS.",
+      "participants": [
+        "phil-coulson",
+        "tony-stark",
+        "jarvis-ai"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower"
+    },
+    {
+      "id": "avengers-stark-coulson-contact-refusal",
+      "type": "refusal",
+      "description": "Tony attempts to avoid speaking with Coulson.",
+      "participants": [
+        "tony-stark",
+        "phil-coulson",
+        "jarvis-ai"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-coulson-stark-contact-attempt"
+      ]
+    },
+    {
+      "id": "avengers-coulson-stark-tower-arrival",
+      "type": "arrival",
+      "description": "Coulson arrives at Tony's residence despite Tony's refusal.",
+      "participants": [
+        "phil-coulson",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-stark-coulson-contact-refusal"
+      ]
+    },
+    {
+      "id": "avengers-coulson-stark-information-transfer",
+      "type": "transfer",
+      "description": "Coulson provides Tony with information concerning the Tesseract and the emerging crisis.",
+      "participants": [
+        "phil-coulson",
+        "tony-stark",
+        "coulson-stark-emergency-briefing-data",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-coulson-stark-tower-arrival"
+      ]
+    },
+    {
+      "id": "avengers-potts-stark-recruitment-encouragement",
+      "type": "encouragement",
+      "description": "Pepper encourages Tony to assist Coulson and review the information.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower"
+    },
+    {
+      "id": "avengers-stark-threat-research",
+      "type": "research",
+      "description": "Tony examines the supplied information, including records concerning other extraordinary individuals.",
+      "participants": [
+        "tony-stark",
+        "coulson-stark-emergency-briefing-data"
+      ],
+      "evidence": "observed",
+      "location": "stark-tower",
+      "follows": [
+        "avengers-coulson-stark-information-transfer"
+      ]
+    },
+    {
+      "id": "avengers-stark-recruitment-acceptance",
+      "type": "agreement",
+      "description": "Tony agrees to assist S.H.I.E.L.D.",
+      "participants": [
+        "tony-stark",
+        "phil-coulson",
+        "shield"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "avengers-stark-threat-research"
+      ]
+    }
+  ]
+}

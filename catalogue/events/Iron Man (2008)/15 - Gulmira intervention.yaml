@@ -1,0 +1,169 @@
+{
+  "events": [
+    {
+      "id": "im-gulmira-attack",
+      "type": "attack",
+      "description": "Ten Rings forces attack the inhabitants of Gulmira.",
+      "participants": [
+        "ten-rings",
+        "gulmira-inhabitants"
+      ],
+      "evidence": "observed",
+      "location": "gulmira"
+    },
+    {
+      "id": "im-gulmira-report",
+      "type": "discovery",
+      "description": "Tony watches a television report concerning violence and displacement in Gulmira.",
+      "participants": [
+        "tony-stark",
+        "gulmira"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-repulsor-test",
+      "type": "experiment",
+      "description": "Tony tests the offensive capabilities of his repulsors in his workshop.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-mark-iii-creation",
+      "type": "creation",
+      "description": "Manufacture of the Mark III armour is completed.",
+      "participants": [
+        "mark-iii-armour",
+        "jarvis-ai"
+      ],
+      "evidence": "inferred",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im-mark-iii-manufacture-start"
+      ]
+    },
+    {
+      "id": "im-mark-iii-equipping",
+      "type": "equipping",
+      "description": "Tony equips the Mark III armour.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-gulmira-journey",
+      "type": "journey",
+      "description": "Tony travels from Malibu to Gulmira.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "im-gulmira-combat",
+      "type": "combat",
+      "description": "Tony intervenes against Ten Rings forces in Gulmira.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "gulmira"
+    },
+    {
+      "id": "im-gulmira-rescue",
+      "type": "rescue",
+      "description": "Tony rescues civilians being held hostage.",
+      "participants": [
+        "tony-stark",
+        "gulmira-inhabitants",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "gulmira",
+      "partOf": [
+        "im-gulmira-combat"
+      ]
+    },
+    {
+      "id": "im-abu-bakar-capture",
+      "type": "capture",
+      "description": "Tony captures Abu Bakar and leaves him to the inhabitants of Gulmira.",
+      "participants": [
+        "tony-stark",
+        "abu-bakar",
+        "gulmira-inhabitants"
+      ],
+      "evidence": "observed",
+      "location": "gulmira",
+      "partOf": [
+        "im-gulmira-combat"
+      ]
+    },
+    {
+      "id": "im-gulmira-tank-attack",
+      "type": "attack",
+      "description": "Tony is struck by a tank projectile.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour",
+        "gulmira-ten-rings-tank"
+      ],
+      "evidence": "observed",
+      "location": "gulmira",
+      "partOf": [
+        "im-gulmira-combat"
+      ]
+    },
+    {
+      "id": "im-gulmira-tank-destruction",
+      "type": "destruction",
+      "description": "Tony destroys the tank.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour",
+        "gulmira-ten-rings-tank"
+      ],
+      "evidence": "observed",
+      "location": "gulmira",
+      "partOf": [
+        "im-gulmira-combat"
+      ]
+    },
+    {
+      "id": "im-gulmira-stockpile-destruction",
+      "type": "destruction",
+      "description": "Tony destroys Stark Industries weapons held by the Ten Rings in Gulmira.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour",
+        "gulmira-stark-weapons-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "gulmira",
+      "partOf": [
+        "im-gulmira-combat"
+      ]
+    },
+    {
+      "id": "im-gulmira-departure",
+      "type": "journey",
+      "description": "Tony departs Gulmira in the Mark III armour.",
+      "participants": [
+        "tony-stark",
+        "mark-iii-armour"
+      ],
+      "evidence": "observed",
+      "location": "gulmira"
+    }
+  ]
+}

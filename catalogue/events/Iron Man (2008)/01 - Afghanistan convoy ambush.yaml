@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "id": "im-convoy-journey",
+      "type": "journey",
+      "description": "Tony Stark travels through Afghanistan under US military escort, interacting with the soldiers accompanying him.",
+      "participants": [
+        "tony-stark",
+        "united-states-armed-forces"
+      ],
+      "location": "afghanistan",
+      "evidence": "observed"
+    },
+    {
+      "id": "im-convoy-ambush",
+      "type": "attack",
+      "description": "The Ten Rings ambush the convoy, interrupting Tony Stark's journey. Members of his military escort are killed.",
+      "participants": [
+        "tony-stark",
+        "ten-rings",
+        "united-states-armed-forces"
+      ],
+      "location": "afghanistan",
+      "evidence": "observed",
+      "follows": [
+        "im-convoy-journey"
+      ]
+    },
+    {
+      "id": "im-tony-injury",
+      "type": "injury",
+      "description": "A munition bearing Stark Industries branding detonates near Tony Stark, seriously injuring his chest.",
+      "participants": [
+        "tony-stark",
+        "tony-stark-injury-munition",
+        "stark-industries"
+      ],
+      "location": "afghanistan",
+      "evidence": "observed",
+      "causedBy": [
+        "im-convoy-ambush"
+      ]
+    },
+    {
+      "id": "im-tony-capture",
+      "type": "capture",
+      "description": "Tony Stark falls into the custody of the Ten Rings following the ambush.",
+      "participants": [
+        "tony-stark",
+        "ten-rings"
+      ],
+      "location": "afghanistan",
+      "evidence": "inferred",
+      "follows": [
+        "im-tony-injury"
+      ],
+      "enabledBy": [
+        "im-convoy-ambush"
+      ]
+    },
+    {
+      "id": "im-hostage-recording",
+      "type": "recording",
+      "description": "The Ten Rings record Tony Stark restrained in captivity.",
+      "participants": [
+        "tony-stark",
+        "ten-rings",
+        "tony-stark-hostage-recording"
+      ],
+      "evidence": "observed",
+      "enabledBy": [
+        "im-tony-capture"
+      ]
+    }
+  ]
+}

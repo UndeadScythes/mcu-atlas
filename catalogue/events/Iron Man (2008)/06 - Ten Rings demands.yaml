@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "im-captors-arrival",
+      "type": "arrival",
+      "description": "Members of the Ten Rings enter Tony and Yinsen's captivity chamber.",
+      "participants": [
+        "ten-rings",
+        "abu-bakar",
+        "tony-stark",
+        "ho-yinsen"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-jericho-demand",
+      "type": "demand",
+      "description": "The captors demand that Tony manufacture a Jericho missile for them, with Yinsen translating.",
+      "participants": [
+        "ten-rings",
+        "tony-stark",
+        "ho-yinsen",
+        "jericho-missile-design"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-jericho-refusal",
+      "type": "refusal",
+      "description": "Tony refuses to manufacture the missile.",
+      "participants": [
+        "tony-stark",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-jericho-demand"
+      ]
+    },
+    {
+      "id": "im-tony-torture",
+      "type": "torture",
+      "description": "The Ten Rings torture Tony by forcibly submerging his head in water.",
+      "participants": [
+        "ten-rings",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-jericho-refusal"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Released-film transcripts support this occurrence; pre-release screenplay omits it. Footage verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im-stockpile-demonstration",
+      "type": "demonstration",
+      "description": "The captors take Tony outside the cave and show him their stockpile of Stark Industries weapons.",
+      "participants": [
+        "ten-rings",
+        "tony-stark",
+        "ten-rings-stark-weapons-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-stockpile-discovery",
+      "type": "discovery",
+      "description": "Tony discovers that the Ten Rings possess substantial quantities of Stark Industries weapons.",
+      "participants": [
+        "tony-stark",
+        "ten-rings",
+        "stark-industries",
+        "ten-rings-stark-weapons-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan",
+      "enabledBy": [
+        "im-stockpile-demonstration"
+      ]
+    },
+    {
+      "id": "im-freedom-offer",
+      "type": "offer",
+      "description": "The captors offer Tony his freedom in exchange for manufacturing the Jericho missile.",
+      "participants": [
+        "ten-rings",
+        "tony-stark",
+        "jericho-missile-design"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-jericho-agreement",
+      "type": "agreement",
+      "description": "Tony agrees to manufacture the missile.",
+      "participants": [
+        "tony-stark",
+        "ten-rings",
+        "jericho-missile-design"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan",
+      "follows": [
+        "im-freedom-offer"
+      ]
+    },
+    {
+      "id": "im-yinsen-prediction",
+      "type": "assertion",
+      "description": "Yinsen expresses his belief that the captors will kill Tony regardless of whether he completes the missile.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-yinsen-legacy",
+      "type": "conversation",
+      "description": "Yinsen challenges Tony to consider his legacy and what he intends to do with his remaining life.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    }
+  ]
+}

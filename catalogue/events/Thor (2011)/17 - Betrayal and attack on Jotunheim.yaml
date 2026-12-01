@@ -1,0 +1,193 @@
+{
+  "events": [
+    {
+      "id": "thor-laufey-asgard-journey",
+      "type": "journey",
+      "description": "Laufey and accompanying Frost Giants travel from Jotunheim to Asgard.",
+      "participants": [
+        "laufey",
+        "frost-giants"
+      ],
+      "evidence": "inferred",
+      "enabledBy": [
+        "thor-loki-laufey-assassination-agreement"
+      ],
+      "notes": "Transportation mechanism unknown."
+    },
+    {
+      "id": "thor-laufey-bedchamber-intrusion",
+      "type": "intrusion",
+      "description": "Laufey enters Odin's bedchamber intending to assassinate him.",
+      "participants": [
+        "laufey",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-laufey-asgard-journey"
+      ]
+    },
+    {
+      "id": "thor-frigga-odin-defence",
+      "type": "defence",
+      "description": "Frigga attempts to defend the incapacitated Odin.",
+      "participants": [
+        "frigga",
+        "odin",
+        "laufey"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-laufey-bedchamber-intrusion"
+      ]
+    },
+    {
+      "id": "thor-laufey-frigga-incapacitation",
+      "type": "incapacitation",
+      "description": "Laufey overpowers Frigga.",
+      "participants": [
+        "laufey",
+        "frigga"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-frigga-odin-defence"
+      ]
+    },
+    {
+      "id": "thor-laufey-odin-assassination-attempt",
+      "type": "attempt",
+      "description": "Laufey attempts to kill Odin during the Odinsleep.",
+      "participants": [
+        "laufey",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-laufey-frigga-incapacitation"
+      ]
+    },
+    {
+      "id": "thor-loki-laufey-betrayal",
+      "type": "betrayal",
+      "description": "Loki betrays Laufey by intervening against him.",
+      "participants": [
+        "loki",
+        "laufey",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-loki-laufey-assassination-agreement",
+        "thor-laufey-odin-assassination-attempt"
+      ]
+    },
+    {
+      "id": "thor-laufey-death",
+      "type": "death",
+      "description": "Loki kills Laufey using Gungnir.",
+      "participants": [
+        "loki",
+        "laufey",
+        "gungnir"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-loki-laufey-betrayal"
+      ]
+    },
+    {
+      "id": "thor-loki-odin-protection-claim",
+      "type": "claim",
+      "description": "Loki presents his actions as protection of Odin.",
+      "participants": [
+        "loki",
+        "odin",
+        "frigga"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-laufey-death"
+      ]
+    },
+    {
+      "id": "thor-royal-bedchamber-confrontation",
+      "type": "encounter",
+      "description": "Thor confronts Loki over his deception and deployment of the Destroyer.",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-companions-asgard-arrival",
+        "thor-loki-odin-protection-claim"
+      ]
+    },
+    {
+      "id": "thor-loki-thor-bedchamber-attack",
+      "type": "attack",
+      "description": "Loki attacks Thor using Gungnir.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "gungnir"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-royal-bedchamber-confrontation"
+      ]
+    },
+    {
+      "id": "thor-loki-bifrost-observatory-journey",
+      "type": "journey",
+      "description": "Loki travels to the Bifrost observatory.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-loki-thor-bedchamber-attack"
+      ]
+    },
+    {
+      "id": "thor-loki-bifrost-weaponisation",
+      "type": "activation",
+      "description": "Loki activates the Bifrost against Jotunheim and prevents its normal closure.",
+      "participants": [
+        "loki",
+        "bifrost",
+        "jotunheim"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-loki-bifrost-observatory-journey"
+      ]
+    },
+    {
+      "id": "thor-jotunheim-destruction-attempt",
+      "type": "attempt",
+      "description": "Sustained Bifrost energy begins damaging Jotunheim, with the intended outcome of destroying it.",
+      "participants": [
+        "loki",
+        "bifrost",
+        "jotunheim"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim",
+      "causedBy": [
+        "thor-loki-bifrost-weaponisation"
+      ]
+    }
+  ]
+}

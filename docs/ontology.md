@@ -3,6 +3,21 @@
 ## Cosmology
 A domain is a context of existence. The multiverse comprises all universes; each universe comprises its physical cosmos and associated dimensions, including afterlife realms. A timeline describes a universe's history; branching creates another universe. Shared dimensions remain possible pending evidence. The Watchers' domain and TVA are modelled outside the multiverse; their relative hierarchy is not established. The TVA has local event ordering even if outside universal time. These are working modelling conventions, not definitive canon.
 
+## TVA terminology
+
+Use TVA-inspired vocabulary in MCU-facing catalogue descriptions and editorial discussions, while retaining domain-independent engine concepts.
+
+- **Sacred Timeline:** the canonical reference lineage of the catalogue.
+- **Nexus Event:** an occurrence identified as a point of divergence from an established timeline.
+- **Branched Timeline:** the alternative history resulting from a divergence; the corresponding universe has its own identity.
+- **Variant:** an alternative counterpart of an entity, with a distinct identity where applicable. Universal entities remain shared under the existing universal identity convention.
+- **Pruning:** a TVA action against a timeline or entity; the term alone does not establish destruction or a lifecycle endpoint.
+- **Red Line:** a threshold described by the TVA beyond which its conventional timeline-reset methods are considered ineffective. Treat this as an in-universe account, not an engine invariant.
+
+Distinguish a Nexus Event from the resulting cosmological branching occurrence where useful. Record their relationship only to the extent supported by evidence. A branch may diverge from another branch, not only the Sacred Timeline. TVA terminology does not make TVA assertions objectively true, nor does it require TVA observation or intervention in every branch.
+
+These are editorial conventions, not new schema requirements or event-type semantic contracts. Preserve uncertainty about divergence points, ancestry and mechanisms.
+
 ## Identity
 Every concrete entity and event has a stable unique identifier. The Sacred Timeline (Earth-616 reference lineage) is canonical for this catalogue. Parent entities retain identity when a branch forms; branch counterparts have distinct identifiers and inherit prior history through ancestry. Branches can themselves branch. Travel does not change identity. Origin and current location are distinct. Abstract identity groups counterparts without asserting a known common ancestor. Heroes and villains are not intrinsic types.
 

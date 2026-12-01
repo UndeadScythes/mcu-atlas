@@ -104,10 +104,12 @@
       "description": "Frost Giants enter Odin's weapons vault and attempt to retrieve the Casket of Ancient Winters.",
       "participants": [
         "frost-giants",
-        "casket-of-ancient-winters"
+        "casket-of-ancient-winters",
+        "loki"
       ],
       "evidence": "observed",
-      "location": "odin-weapons-vault"
+      "location": "odin-weapons-vault",
+      "notes": "Loki's later admission establishes facilitation, not physical presence in the vault. See thor-loki-vault-intrusion-revelation."
     },
     {
       "id": "thor-destroyer-activation",

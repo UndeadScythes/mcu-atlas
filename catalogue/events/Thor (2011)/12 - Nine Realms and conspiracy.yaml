@@ -1,0 +1,199 @@
+{
+  "events": [
+    {
+      "id": "thor-foster-notebook-recovery",
+      "type": "recovery",
+      "description": "Thor retrieves Jane's confiscated notebook from the S.H.I.E.L.D. facility during his departure.",
+      "participants": [
+        "thor-odinson",
+        "foster-research-notebook"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-shield-foster-research-confiscation"
+      ]
+    },
+    {
+      "id": "thor-selvig-bar-visit",
+      "type": "visit",
+      "description": "Thor and Selvig visit a local bar.",
+      "participants": [
+        "thor-odinson",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-bar",
+      "follows": [
+        "thor-shield-release"
+      ]
+    },
+    {
+      "id": "thor-selvig-jane-protection-request",
+      "type": "request",
+      "description": "Selvig asks Thor to leave Jane alone.",
+      "participants": [
+        "erik-selvig",
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-bar",
+      "partOf": [
+        "thor-selvig-bar-visit"
+      ]
+    },
+    {
+      "id": "thor-selvig-intoxication",
+      "type": "intoxication",
+      "description": "Selvig becomes heavily intoxicated.",
+      "participants": [
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-bar",
+      "partOf": [
+        "thor-selvig-bar-visit"
+      ]
+    },
+    {
+      "id": "thor-selvig-return-transport",
+      "type": "journey",
+      "description": "Thor carries the intoxicated Selvig back to Jane's accommodation.",
+      "participants": [
+        "thor-odinson",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-selvig-intoxication"
+      ]
+    },
+    {
+      "id": "thor-foster-notebook-return",
+      "type": "return",
+      "description": "Thor returns Jane's notebook to her.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "foster-research-notebook"
+      ],
+      "evidence": "observed",
+      "location": "foster-accommodation",
+      "follows": [
+        "thor-foster-notebook-recovery"
+      ]
+    },
+    {
+      "id": "thor-foster-cosmology-explanation",
+      "type": "explanation",
+      "description": "Thor explains the Asgardian understanding of the Nine Realms and their connections.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "foster-accommodation"
+    },
+    {
+      "id": "thor-yggdrasil-diagram-drawing",
+      "type": "creation",
+      "description": "Thor illustrates Yggdrasil and the relationships between the realms in Jane's notebook.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "foster-research-notebook",
+        "foster-yggdrasil-diagram"
+      ],
+      "evidence": "observed",
+      "location": "foster-accommodation",
+      "partOf": [
+        "thor-foster-cosmology-explanation"
+      ]
+    },
+    {
+      "id": "thor-loki-jotunheim-journey",
+      "type": "journey",
+      "description": "Loki travels to Jotunheim without Heimdall's knowledge.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "inferred",
+      "notes": "Transportation mechanism unknown."
+    },
+    {
+      "id": "thor-loki-laufey-negotiation",
+      "type": "negotiation",
+      "description": "Loki meets Laufey to negotiate a conspiracy against Odin.",
+      "participants": [
+        "loki",
+        "laufey",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim",
+      "follows": [
+        "thor-loki-jotunheim-journey"
+      ]
+    },
+    {
+      "id": "thor-loki-vault-intrusion-revelation",
+      "type": "revelation",
+      "description": "Loki reveals that he facilitated the earlier Frost Giant intrusion into Asgard.",
+      "participants": [
+        "loki",
+        "laufey"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim",
+      "partOf": [
+        "thor-loki-laufey-negotiation"
+      ],
+      "follows": [
+        "thor-frost-giant-vault-intrusion"
+      ]
+    },
+    {
+      "id": "thor-loki-laufey-assassination-agreement",
+      "type": "agreement",
+      "description": "Loki and Laufey agree to a plan allowing Laufey to enter Asgard and kill Odin in exchange for the Casket.",
+      "participants": [
+        "loki",
+        "laufey",
+        "odin",
+        "casket-of-ancient-winters"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim",
+      "partOf": [
+        "thor-loki-laufey-negotiation"
+      ]
+    },
+    {
+      "id": "thor-loki-jotunheim-return",
+      "type": "journey",
+      "description": "Loki returns to Asgard following his negotiations.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "thor-loki-laufey-negotiation"
+      ]
+    },
+    {
+      "id": "thor-heimdall-loki-surveillance-confrontation",
+      "type": "encounter",
+      "description": "Heimdall confronts Loki concerning his ability to evade detection.",
+      "participants": [
+        "heimdall",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-loki-jotunheim-return"
+      ]
+    }
+  ]
+}

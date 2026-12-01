@@ -1,0 +1,181 @@
+{
+  "events": [
+    {
+      "id": "hulk-banner-laboratory-tranquilisation",
+      "type": "incapacitation",
+      "description": "Military personnel tranquilise Banner at Sterns's laboratory.",
+      "participants": [
+        "bruce-banner",
+        "united-states-army"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-banner-blood-destruction-demand"
+      ]
+    },
+    {
+      "id": "hulk-banner-military-capture",
+      "type": "capture",
+      "description": "Ross's forces apprehend the incapacitated Banner.",
+      "participants": [
+        "bruce-banner",
+        "thaddeus-ross",
+        "united-states-army"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-banner-laboratory-tranquilisation"
+      ]
+    },
+    {
+      "id": "hulk-banner-betty-helicopter-evacuation",
+      "type": "journey",
+      "description": "Banner and Betty are taken away aboard a military helicopter.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross",
+        "ross-extraction-helicopter",
+        "united-states-army"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-banner-military-capture"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-sterns-coercion",
+      "type": "coercion",
+      "description": "Blonsky coerces Sterns into administering Banner-derived blood.",
+      "participants": [
+        "emil-blonsky",
+        "samuel-sterns"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory"
+    },
+    {
+      "id": "hulk-blonsky-blood-dose-extraction",
+      "type": "extraction",
+      "description": "A portion of Sterns's replicated blood stockpile is obtained for Blonsky's procedure.",
+      "participants": [
+        "sterns-banner-blood-stockpile",
+        "sterns-replicated-banner-blood",
+        "blonsky-banner-blood-dose"
+      ],
+      "evidence": "inferred",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-sterns-blood-replication",
+        "hulk-blonsky-sterns-coercion"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-banner-blood-administration",
+      "type": "administration",
+      "description": "Sterns administers the Banner-derived blood to Blonsky.",
+      "participants": [
+        "samuel-sterns",
+        "emil-blonsky",
+        "sterns-replicated-banner-blood",
+        "blonsky-banner-blood-dose"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-blonsky-blood-dose-extraction"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-abomination-transformation",
+      "type": "transformation",
+      "description": "Blonsky transforms into Abomination.",
+      "participants": [
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "causedBy": [
+        "hulk-blonsky-banner-blood-administration"
+      ],
+      "follows": [
+        "hulk-blonsky-further-transformation",
+        "hulk-blonsky-banner-blood-administration"
+      ]
+    },
+    {
+      "id": "hulk-sterns-head-injury",
+      "type": "injury",
+      "description": "Blonsky injures Sterns during his transformation and its aftermath.",
+      "participants": [
+        "emil-blonsky",
+        "samuel-sterns"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory"
+    },
+    {
+      "id": "hulk-sterns-laboratory-damage",
+      "type": "damage",
+      "description": "Blonsky damages Sterns's laboratory and blood storage containers.",
+      "participants": [
+        "emil-blonsky",
+        "sterns-laboratory",
+        "sterns-banner-blood-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "notes": "Destruction of the entire stockpile is not established."
+    },
+    {
+      "id": "hulk-sterns-blood-exposure",
+      "type": "exposure",
+      "description": "Banner-derived blood enters Sterns's open head wound.",
+      "participants": [
+        "samuel-sterns",
+        "sterns-replicated-banner-blood",
+        "sterns-banner-blood-stockpile",
+        "sterns-accidental-blood-exposure-sample"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-sterns-head-injury",
+        "hulk-sterns-laboratory-damage"
+      ]
+    },
+    {
+      "id": "hulk-sterns-cranial-transformation",
+      "type": "transformation",
+      "description": "Sterns undergoes a visible physical alteration affecting his cranium.",
+      "participants": [
+        "samuel-sterns"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "causedBy": [
+        "hulk-sterns-blood-exposure"
+      ]
+    },
+    {
+      "id": "hulk-abomination-laboratory-departure",
+      "type": "departure",
+      "description": "Blonsky leaves Sterns's laboratory in his transformed state.",
+      "participants": [
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-blonsky-abomination-transformation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "events": [
+    {
+      "id": "im2-ivan-detention",
+      "type": "detention",
+      "description": "Ivan is detained in a Monaco prison following his arrest.",
+      "participants": [
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison",
+      "follows": [
+        "im2-ivan-arrest"
+      ]
+    },
+    {
+      "id": "im2-tony-ivan-prison-encounter",
+      "type": "encounter",
+      "description": "Tony visits Ivan in prison.",
+      "participants": [
+        "tony-stark",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison",
+      "follows": [
+        "im2-ivan-detention"
+      ]
+    },
+    {
+      "id": "im2-tony-ivan-reactor-assessment",
+      "type": "assessment",
+      "description": "Tony acknowledges Ivan's successful development of miniature arc reactor technology.",
+      "participants": [
+        "tony-stark",
+        "ivan-vanko",
+        "ivan-vanko-miniature-arc-reactor"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison"
+    },
+    {
+      "id": "im2-ivan-stark-accusation",
+      "type": "accusation",
+      "description": "Ivan accuses the Stark family of stealing his family's achievements.",
+      "participants": [
+        "ivan-vanko",
+        "tony-stark",
+        "anton-vanko",
+        "howard-stark"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison"
+    },
+    {
+      "id": "im2-ivan-invulnerability-intention",
+      "type": "statement",
+      "description": "Ivan explains his intention to undermine the public perception of Iron Man's invulnerability.",
+      "participants": [
+        "ivan-vanko",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison"
+    },
+    {
+      "id": "im2-ivan-poisoning-assessment",
+      "type": "assessment",
+      "description": "Ivan identifies Tony's palladium poisoning.",
+      "participants": [
+        "ivan-vanko",
+        "tony-stark",
+        "palladium"
+      ],
+      "evidence": "observed",
+      "location": "monaco-prison"
+    },
+    {
+      "id": "im2-tony-anton-history-research",
+      "type": "research",
+      "description": "Tony investigates Anton Vanko's historical background through J.A.R.V.I.S.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "anton-vanko"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-tony-ivan-prison-encounter"
+      ]
+    },
+    {
+      "id": "im2-anton-defection",
+      "type": "defection",
+      "description": "Anton defects from the Soviet Union to the United States, according to the historical account supplied by J.A.R.V.I.S.",
+      "participants": [
+        "anton-vanko",
+        "soviet-union",
+        "united-states"
+      ],
+      "evidence": "reported",
+      "time": "1963",
+      "notes": "Earlier Agent Carter appearances place Anton in America in 1946; intervening movements are unresolved."
+    },
+    {
+      "id": "im2-anton-howard-reactor-research",
+      "type": "research",
+      "description": "Anton collaborates with Howard Stark on arc reactor technology.",
+      "participants": [
+        "anton-vanko",
+        "howard-stark"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-anton-espionage-accusation",
+      "type": "accusation",
+      "description": "Anton is accused of espionage.",
+      "participants": [
+        "anton-vanko"
+      ],
+      "evidence": "reported",
+      "notes": "The accusation does not establish that espionage occurred."
+    },
+    {
+      "id": "im2-anton-deportation",
+      "type": "deportation",
+      "description": "Anton is deported from the United States.",
+      "participants": [
+        "anton-vanko",
+        "united-states"
+      ],
+      "evidence": "reported",
+      "time": "1967",
+      "follows": [
+        "im2-anton-espionage-accusation"
+      ]
+    },
+    {
+      "id": "im2-anton-siberian-exile",
+      "type": "exile",
+      "description": "Anton is subsequently exiled to Siberia.",
+      "participants": [
+        "anton-vanko"
+      ],
+      "evidence": "reported",
+      "location": "siberia",
+      "follows": [
+        "im2-anton-deportation"
+      ]
+    }
+  ]
+}

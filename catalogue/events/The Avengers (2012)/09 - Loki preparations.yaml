@@ -1,0 +1,140 @@
+{
+  "events": [
+    {
+      "id": "avengers-loki-hidden-base-establishment",
+      "type": "establishment",
+      "description": "Loki's group establishes an underground operational base.",
+      "participants": [
+        "loki",
+        "loki-invasion-support-group",
+        "loki-underground-base"
+      ],
+      "evidence": "inferred",
+      "location": "loki-underground-base",
+      "follows": [
+        "avengers-loki-facility-escape"
+      ]
+    },
+    {
+      "id": "avengers-barton-personnel-recruitment",
+      "type": "recruitment",
+      "description": "Barton recruits individuals willing to assist Loki's operation.",
+      "participants": [
+        "clint-barton",
+        "loki-invasion-support-group"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "avengers-barton-mind-control"
+      ]
+    },
+    {
+      "id": "avengers-selvig-portal-device-construction",
+      "type": "construction",
+      "description": "Selvig and accompanying scientists work on constructing a Tesseract-powered portal device.",
+      "participants": [
+        "erik-selvig",
+        "loki-invasion-support-group",
+        "selvig-tesseract-portal-device",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "loki-underground-base",
+      "follows": [
+        "avengers-loki-hidden-base-establishment",
+        "avengers-selvig-mind-control"
+      ]
+    },
+    {
+      "id": "avengers-selvig-iridium-requirement",
+      "type": "disclosure",
+      "description": "Selvig identifies iridium as a material required for the device.",
+      "participants": [
+        "erik-selvig",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "loki-underground-base"
+    },
+    {
+      "id": "avengers-barton-iridium-source-identification",
+      "type": "identification",
+      "description": "Barton identifies a potential source of the required iridium.",
+      "participants": [
+        "clint-barton",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "loki-underground-base"
+    },
+    {
+      "id": "avengers-selvig-tesseract-knowledge-claim",
+      "type": "claim",
+      "description": "Selvig claims that the Tesseract is revealing knowledge to him.",
+      "participants": [
+        "erik-selvig",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "loki-underground-base",
+      "notes": "The origin and mechanism of the claimed knowledge remain unresolved."
+    },
+    {
+      "id": "avengers-barton-target-disclosure",
+      "type": "disclosure",
+      "description": "Barton indicates that he has identified his next target.",
+      "participants": [
+        "clint-barton",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "loki-underground-base"
+    },
+    {
+      "id": "avengers-stuttgart-operation-planning",
+      "type": "planning",
+      "description": "Loki and Barton coordinate their forthcoming operation to acquire the iridium.",
+      "participants": [
+        "loki",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "loki-underground-base",
+      "follows": [
+        "avengers-barton-iridium-source-identification"
+      ]
+    },
+    {
+      "id": "avengers-sitwell-loki-detection",
+      "type": "detection",
+      "description": "S.H.I.E.L.D. personnel identify Loki in Stuttgart using their surveillance systems.",
+      "participants": [
+        "jasper-sitwell",
+        "shield",
+        "loki",
+        "stuttgart"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge",
+      "follows": [
+        "avengers-shield-facial-recognition-search"
+      ]
+    },
+    {
+      "id": "avengers-fury-rogers-deployment-order",
+      "type": "order",
+      "description": "Fury instructs Steve to respond to Loki's presence in Stuttgart.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "loki",
+        "stuttgart"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-bridge",
+      "follows": [
+        "avengers-sitwell-loki-detection"
+      ]
+    }
+  ]
+}

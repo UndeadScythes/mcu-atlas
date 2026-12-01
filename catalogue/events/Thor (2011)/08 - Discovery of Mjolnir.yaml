@@ -1,0 +1,177 @@
+{
+  "events": [
+    {
+      "id": "thor-mjolnir-local-discovery",
+      "type": "discovery",
+      "description": "A local resident discovers Mjölnir within its impact crater.",
+      "participants": [
+        "mjolnir-local-discoverer",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "follows": [
+        "thor-mjolnir-earth-impact"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-local-gathering",
+      "type": "gathering",
+      "description": "Local residents gather around the crater.",
+      "participants": [
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "follows": [
+        "thor-mjolnir-local-discovery"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-lifting-attempts",
+      "type": "attempt",
+      "description": "Multiple individuals unsuccessfully attempt to lift Mjölnir.",
+      "participants": [
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "follows": [
+        "thor-mjolnir-local-gathering"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-truck-extraction-attempt",
+      "type": "attempt",
+      "description": "A local resident attempts to move Mjölnir using a pickup truck.",
+      "participants": [
+        "mjolnir-truck-driver",
+        "mjolnir-extraction-truck",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "partOf": [
+        "thor-mjolnir-lifting-attempts"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-extraction-truck-damage",
+      "type": "damage",
+      "description": "The pickup truck sustains substantial damage during the unsuccessful extraction attempt.",
+      "participants": [
+        "mjolnir-extraction-truck",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "causedBy": [
+        "thor-mjolnir-truck-extraction-attempt"
+      ]
+    },
+    {
+      "id": "thor-shield-crater-seizure",
+      "type": "seizure",
+      "description": "S.H.I.E.L.D. assumes control of the crater and restricts public access.",
+      "participants": [
+        "shield",
+        "mjolnir",
+        "mjolnir-new-mexico-crater"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "follows": [
+        "im2-coulson-discovery-report"
+      ]
+    },
+    {
+      "id": "thor-shield-crater-facility-construction",
+      "type": "construction",
+      "description": "S.H.I.E.L.D. establishes a temporary research and containment facility around Mjölnir.",
+      "participants": [
+        "shield",
+        "shield-mjolnir-containment-facility",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "follows": [
+        "thor-shield-crater-seizure"
+      ]
+    },
+    {
+      "id": "thor-diner-breakfast",
+      "type": "meal",
+      "description": "Thor eats breakfast with Jane, Darcy and Selvig at a local diner.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "darcy-lewis",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-diner",
+      "follows": [
+        "thor-foster-reunion"
+      ]
+    },
+    {
+      "id": "thor-diner-cup-breaking",
+      "type": "breakage",
+      "description": "Thor breaks his cup while requesting another drink.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-diner",
+      "partOf": [
+        "thor-diner-breakfast"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-discovery-account",
+      "type": "account",
+      "description": "Local residents discuss the mysterious object's discovery at the diner.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-diner",
+      "follows": [
+        "thor-mjolnir-local-discovery"
+      ],
+      "partOf": [
+        "thor-diner-breakfast"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-identification",
+      "type": "identification",
+      "description": "Thor recognises the reported object as Mjölnir.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "inferred",
+      "location": "puente-antiguo-diner",
+      "follows": [
+        "thor-mjolnir-discovery-account"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-retrieval-decision",
+      "type": "decision",
+      "description": "Thor decides to travel to the crater to retrieve Mjölnir.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo-diner",
+      "follows": [
+        "thor-mjolnir-identification"
+      ]
+    }
+  ]
+}

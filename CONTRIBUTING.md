@@ -6,7 +6,7 @@ Correctness and consistency matter; selection and granularity are editorial choi
 
 Reviewed means an editorial pass has occurred, not exhaustive coverage.
 
-- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010).
+- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008).
 - Partially reviewed: targeted Thunderbolts character collection and associated productions.
 - Other productions: no general review recorded here.
 - Known issues: contributors may document specific factual uncertainties or modelling questions here or in GitHub issues. Missing detail alone is not a defect.
@@ -35,6 +35,18 @@ The initial editorial pass is complete (21 approved batches, 236 authored events
 - Preserve uncertainty about the identity of the child rescued at Stark Expo and the fate of undeployed drones and prototypes.
 - Reconcile overlapping occurrences when reviewing Thor and The Incredible Hulk, without duplicating events or inferring dates from narrative placement.
 - Verify specific dialogue, scene ordering, reported dates and the distinction between observed and inferred occurrences against the production.
+
+## The Incredible Hulk retrospective — evidence review backlog
+
+The initial editorial pass is complete (21 approved batches, 200 authored events). The following are open verification points, not established corrections:
+
+- Verify opening montage details, historical chronology, programme names and the precise relationship between Erskine's and Ross's research.
+- Verify the Brazilian location name, factory contamination sequence, consumer's fate and the dispatch of Banner's blood.
+- Verify the sequence of the Culver battle, sonic cannon manufacturing origin and the identity and timing of the news coverage displayed in Iron Man 2.
+- Verify the attribution of alias registration to S.H.I.E.L.D., the sequence of communications and serum administrations, and the research data carrier's recovery.
+- Verify the original blood sample's fate, replication and laboratory treatment details, and the remaining stockpile's fate.
+- Verify the Harlem crash, fire suppression and custody sequence, and the epilogue's relative chronology.
+- Review calendar dates and cross-production chronology using the primary production evidence and secondary leads in [research references](docs/references.md).
 
 ## Editorial review principles
 

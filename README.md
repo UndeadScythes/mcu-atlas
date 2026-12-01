@@ -25,3 +25,5 @@ See [ontology](docs/ontology.md), [authoring](docs/authoring.md), [versioning](d
 Unofficial fan project, not affiliated with Marvel or Disney. No film footage, scripts or promotional artwork is included. Licensing remains undecided.
 
 See [contributing](CONTRIBUTING.md) for editorial progress and [modelling patterns](docs/patterns.md) for non-normative worked examples.
+
+See [research references and acknowledgements](docs/references.md) for external research resources and evidence review guidance.

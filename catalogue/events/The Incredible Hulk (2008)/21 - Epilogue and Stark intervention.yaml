@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "hulk-banner-canada-journey",
+      "type": "journey",
+      "description": "Banner travels to Canada following the Battle of Harlem.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "inferred",
+      "location": "canada",
+      "follows": [
+        "hulk-harlem-departure"
+      ]
+    },
+    {
+      "id": "hulk-banner-bella-coola-residence",
+      "type": "residence",
+      "description": "Banner takes up residence in isolation in Bella Coola, British Columbia.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-canadian-cabin",
+      "follows": [
+        "hulk-banner-canada-journey"
+      ]
+    },
+    {
+      "id": "hulk-banner-transformation-control-practice",
+      "type": "training",
+      "description": "Banner practises meditation and physiological control.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-canadian-cabin",
+      "notes": "The closing counter indicates 31 days without incident; exact date not established."
+    },
+    {
+      "id": "hulk-banner-voluntary-transformation-onset",
+      "type": "transformation",
+      "description": "Banner's eyes turn green during meditation, suggesting deliberately initiated transformation.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-canadian-cabin",
+      "follows": [
+        "hulk-banner-transformation-control-practice"
+      ],
+      "notes": "A complete transformation and reliable voluntary control are not established."
+    },
+    {
+      "id": "hulk-ross-bar-visit",
+      "type": "visit",
+      "description": "Ross drinks at a bar following the Harlem incident.",
+      "participants": [
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "location": "ross-epilogue-bar",
+      "follows": [
+        "hulk-harlem-battle"
+      ]
+    },
+    {
+      "id": "hulk-stark-ross-encounter",
+      "type": "encounter",
+      "description": "Tony Stark approaches Ross at the bar.",
+      "participants": [
+        "tony-stark",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "location": "ross-epilogue-bar",
+      "follows": [
+        "hulk-ross-bar-visit"
+      ]
+    },
+    {
+      "id": "hulk-stark-super-soldier-criticism",
+      "type": "criticism",
+      "description": "Tony criticises Ross's revival of the Super Soldier programme.",
+      "participants": [
+        "tony-stark",
+        "thaddeus-ross",
+        "super-soldier-programme"
+      ],
+      "evidence": "observed",
+      "location": "ross-epilogue-bar",
+      "partOf": [
+        "hulk-stark-ross-encounter"
+      ]
+    },
+    {
+      "id": "hulk-stark-team-disclosure",
+      "type": "disclosure",
+      "description": "Tony informs Ross that a team is being assembled.",
+      "participants": [
+        "tony-stark",
+        "thaddeus-ross",
+        "avengers-initiative"
+      ],
+      "evidence": "observed",
+      "location": "ross-epilogue-bar",
+      "partOf": [
+        "hulk-stark-ross-encounter"
+      ],
+      "notes": "No recruitment of Ross or Blonsky is established."
+    }
+  ]
+}

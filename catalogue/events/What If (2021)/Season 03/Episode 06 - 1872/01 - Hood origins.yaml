@@ -1,35 +1,4 @@
 {
-  "entities": [
-    {
-      "id": "xu-xialing-1872",
-      "type": "character",
-      "name": "Xu Xialing",
-      "universe": "what-if-1872-universe",
-      "aliases": [
-        "The Hood"
-      ]
-    },
-    {
-      "id": "original-hood-1872",
-      "type": "character",
-      "name": "Original Hood",
-      "universe": "what-if-1872-universe",
-      "aliases": [
-        "The Hood"
-      ],
-      "metadata": {
-        "editorialNotes": [
-          "Personal identity and possible Parker Robbins variant relationship unconfirmed."
-        ]
-      }
-    },
-    {
-      "id": "hood-cloak-1872",
-      "type": "artefact",
-      "name": "The Hood's cloak",
-      "universe": "what-if-1872-universe"
-    }
-  ],
   "events": [
     {
       "id": "xialing-1872-emigration",
@@ -38,7 +7,12 @@
       "participants": [
         "xu-xialing-1872"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "metadata": {
+        "editorialNotes": [
+          "The Watcher places the emigration in the late 1860s."
+        ]
+      }
     },
     {
       "id": "original-hood-1872-enslavement",

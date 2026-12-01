@@ -1,0 +1,82 @@
+{
+  "events": [
+    {
+      "id": "xialing-disappearance-1872",
+      "type": "disappearance",
+      "description": "Xialing disappears from her brother's life following her confrontation with the original Hood.",
+      "participants": [
+        "xu-xialing-1872",
+        "shang-chi-1872"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "burch-hypnosis-acquisition",
+      "type": "acquisition",
+      "description": "Sonny Burch acquires hypnosis technology in Russia.",
+      "participants": [
+        "sonny-burch-1872",
+        "hypnosis-device-1872"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "burch-hypnosis-modification",
+      "type": "modification",
+      "description": "Burch modifies the hypnosis device.",
+      "participants": [
+        "sonny-burch-1872",
+        "hypnosis-device-1872"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "burch-bishop-parents-killing",
+      "type": "killing",
+      "description": "Burch kills Kate Bishop's parents.",
+      "participants": [
+        "sonny-burch-1872",
+        "kate-bishop-1872"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "shang-chi-kate-alliance-1872",
+      "type": "alliance",
+      "description": "Shang-Chi and Kate form a partnership to pursue the Hood.",
+      "participants": [
+        "shang-chi-1872",
+        "kate-bishop-1872"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "hood-township-abductions-1872",
+      "type": "abduction",
+      "description": "Xialing's criminal operation abducts inhabitants of Jun-Fan's township.",
+      "participants": [
+        "xu-xialing-1872"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "burch-immigrant-hypnosis",
+      "type": "mind-control",
+      "description": "Burch uses his hypnosis device to control abducted immigrants.",
+      "participants": [
+        "sonny-burch-1872",
+        "hypnosis-device-1872"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ghost-train-transport",
+      "type": "journey",
+      "description": "Abducted inhabitants are transported aboard the Ghost Train.",
+      "participants": [
+        "ghost-train-1872"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

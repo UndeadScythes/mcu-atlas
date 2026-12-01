@@ -1,30 +1,4 @@
 {
-  "entities": [
-    {
-      "id": "riri-williams",
-      "type": "character",
-      "name": "Riri Williams",
-      "universe": "sacred"
-    },
-    {
-      "id": "natalie-washington",
-      "type": "character",
-      "name": "Natalie Washington",
-      "universe": "sacred"
-    },
-    {
-      "id": "dean-choi",
-      "type": "character",
-      "name": "Dean Choi",
-      "universe": "sacred"
-    },
-    {
-      "id": "riri-mit-prototype-armour",
-      "type": "artefact",
-      "name": "Riri's MIT prototype armour",
-      "universe": "sacred"
-    }
-  ],
   "events": [
     {
       "id": "riri-natalie-video-recording",

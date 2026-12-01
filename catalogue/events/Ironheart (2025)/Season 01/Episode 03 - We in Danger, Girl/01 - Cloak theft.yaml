@@ -1,0 +1,26 @@
+{
+  "events": [
+    {
+      "id": "clown-cloak-theft",
+      "type": "theft",
+      "description": "Clown steals the cloak from Parker's safe and wears it.",
+      "participants": [
+        "clown-ironheart",
+        "parker-robbins",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "john-cloak-recovery",
+      "type": "recovery",
+      "description": "John retrieves the cloak from Clown.",
+      "participants": [
+        "john-ironheart",
+        "clown-ironheart",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

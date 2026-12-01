@@ -1,12 +1,4 @@
 {
-  "entities": [
-    {
-      "id": "mephisto",
-      "type": "character",
-      "name": "Mephisto",
-      "universe": "sacred"
-    }
-  ],
   "events": [
     {
       "id": "parker-mephisto-encounter",

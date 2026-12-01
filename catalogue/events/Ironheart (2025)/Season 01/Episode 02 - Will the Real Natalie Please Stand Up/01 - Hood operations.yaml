@@ -1,0 +1,67 @@
+{
+  "events": [
+    {
+      "id": "hood-tnnl-sabotage",
+      "type": "sabotage",
+      "description": "Parker's crew sabotages TNNL's transport system.",
+      "participants": [
+        "parker-robbins",
+        "hoods-crew",
+        "tnnl"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-zarate-invisibility",
+      "type": "invisibility",
+      "description": "Parker uses the cloak to conceal himself from Sheila Zarate.",
+      "participants": [
+        "parker-robbins",
+        "parker-hood",
+        "sheila-zarate"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-zarate-agreement",
+      "type": "agreement",
+      "description": "Parker coerces Zarate into a business agreement.",
+      "participants": [
+        "parker-robbins",
+        "sheila-zarate"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-riri-rescue",
+      "type": "rescue",
+      "description": "Parker rescues Riri from a security guard.",
+      "participants": [
+        "parker-robbins",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-markings-spread",
+      "type": "transformation",
+      "description": "The supernatural markings on Parker's body spread painfully.",
+      "participants": [
+        "parker-robbins",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-refuses-john-warning",
+      "type": "decision",
+      "description": "John urges Parker to stop using the cloak, but Parker refuses.",
+      "participants": [
+        "parker-robbins",
+        "john-ironheart",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

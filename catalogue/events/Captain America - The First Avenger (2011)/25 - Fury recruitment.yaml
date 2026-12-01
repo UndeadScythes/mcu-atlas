@@ -1,7 +1,19 @@
-# Post-credits scene
-events:
-  - id: nick-fury-steve-rogers-mission-recruitment
-    participants: [nick-fury, steve-rogers]
-    type: recruitment
-    description: Nick Fury approaches Steve Rogers in a gym concerning a mission.
-    evidence: observed
+{
+  "events": [
+    {
+      "id": "nick-fury-steve-rogers-mission-recruitment",
+      "participants": [
+        "nick-fury",
+        "steve-rogers"
+      ],
+      "type": "recruitment",
+      "description": "Nick Fury approaches Steve Rogers in a gym concerning a mission.",
+      "evidence": "observed",
+      "location": "rogers-training-gym",
+      "follows": [
+        "avengers-rogers-gym-training",
+        "avengers-fury-team-assembly-proposal"
+      ]
+    }
+  ]
+}

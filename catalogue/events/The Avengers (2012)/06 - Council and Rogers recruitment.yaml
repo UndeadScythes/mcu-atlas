@@ -1,0 +1,158 @@
+{
+  "events": [
+    {
+      "id": "avengers-fury-council-emergency-briefing",
+      "type": "briefing",
+      "description": "Fury briefs the World Security Council on Loki's threat to Earth.",
+      "participants": [
+        "nick-fury",
+        "world-security-council",
+        "loki"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-fury-level-seven-declaration"
+      ]
+    },
+    {
+      "id": "avengers-council-phase-two-preference",
+      "type": "expression",
+      "description": "The Council expresses its preference for pursuing Phase Two rather than assembling the Avengers.",
+      "participants": [
+        "world-security-council",
+        "nick-fury",
+        "phase-two",
+        "avengers-initiative"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-fury-council-emergency-briefing"
+      ]
+    },
+    {
+      "id": "avengers-council-initiative-termination",
+      "type": "termination",
+      "description": "The Avengers Initiative is previously shut down.",
+      "participants": [
+        "world-security-council",
+        "avengers-initiative"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "avengers-fury-team-assembly-proposal",
+      "type": "proposal",
+      "description": "Fury advocates assembling a team of extraordinary individuals to respond to the threat.",
+      "participants": [
+        "nick-fury",
+        "world-security-council",
+        "avengers-initiative"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-fury-council-emergency-briefing"
+      ],
+      "follows": [
+        "avengers-council-initiative-termination"
+      ]
+    },
+    {
+      "id": "avengers-fury-phase-two-readiness-disclosure",
+      "type": "disclosure",
+      "description": "Fury explains that Phase Two is not yet ready.",
+      "participants": [
+        "nick-fury",
+        "world-security-council",
+        "phase-two"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-fury-council-emergency-briefing"
+      ]
+    },
+    {
+      "id": "avengers-rogers-gym-training",
+      "type": "training",
+      "description": "Steve exercises using a punching bag.",
+      "participants": [
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "rogers-training-gym"
+    },
+    {
+      "id": "avengers-rogers-wartime-recollections",
+      "type": "recollection",
+      "description": "Steve recalls experiences from the Second World War and his subsequent recovery.",
+      "participants": [
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "rogers-training-gym",
+      "partOf": [
+        "avengers-rogers-gym-training"
+      ]
+    },
+    {
+      "id": "avengers-rogers-punching-bag-damage",
+      "type": "damage",
+      "description": "Steve breaks a punching bag during his exercise.",
+      "participants": [
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "rogers-training-gym",
+      "partOf": [
+        "avengers-rogers-gym-training"
+      ]
+    },
+    {
+      "id": "avengers-fury-rogers-tesseract-briefing",
+      "type": "briefing",
+      "description": "Fury informs Steve about the Tesseract's recovery, subsequent research and disappearance.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "tesseract",
+        "rogers-tesseract-briefing-file"
+      ],
+      "evidence": "observed",
+      "location": "rogers-training-gym",
+      "partOf": [
+        "nick-fury-steve-rogers-mission-recruitment"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Steve describes his suspended animation as approximately seventy years; no precise calendar anchor inferred."
+        ]
+      }
+    },
+    {
+      "id": "avengers-fury-rogers-wager",
+      "type": "wager",
+      "description": "Fury wagers ten dollars that Steve will encounter something surprising.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "rogers-training-gym",
+      "partOf": [
+        "nick-fury-steve-rogers-mission-recruitment"
+      ]
+    },
+    {
+      "id": "avengers-rogers-mission-acceptance",
+      "type": "agreement",
+      "description": "Steve accepts the assignment to assist Fury.",
+      "participants": [
+        "steve-rogers",
+        "nick-fury"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "nick-fury-steve-rogers-mission-recruitment"
+      ]
+    }
+  ]
+}

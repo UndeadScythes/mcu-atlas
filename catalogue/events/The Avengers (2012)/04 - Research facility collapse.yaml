@@ -1,0 +1,214 @@
+{
+  "events": [
+    {
+      "id": "avengers-loki-facility-escape",
+      "type": "journey",
+      "description": "Loki, Barton, Selvig and their associates escape with the Tesseract.",
+      "participants": [
+        "loki",
+        "clint-barton",
+        "erik-selvig",
+        "tesseract",
+        "loki-tesseract-escape-vehicle"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-loki-tesseract-seizure"
+      ]
+    },
+    {
+      "id": "avengers-hill-barton-confrontation",
+      "type": "encounter",
+      "description": "Hill encounters Barton and becomes suspicious of his actions.",
+      "participants": [
+        "maria-hill",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "partOf": [
+        "avengers-loki-facility-escape"
+      ]
+    },
+    {
+      "id": "avengers-barton-hill-attack",
+      "type": "attack",
+      "description": "Barton fires upon Hill while under Loki's control.",
+      "participants": [
+        "clint-barton",
+        "maria-hill"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "avengers-hill-barton-confrontation"
+      ],
+      "enabledBy": [
+        "avengers-barton-mind-control"
+      ]
+    },
+    {
+      "id": "avengers-hill-escape-pursuit",
+      "type": "pursuit",
+      "description": "Hill pursues Loki's escaping group.",
+      "participants": [
+        "maria-hill",
+        "loki",
+        "clint-barton",
+        "erik-selvig",
+        "hill-pursuit-vehicle",
+        "loki-tesseract-escape-vehicle"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-barton-hill-attack"
+      ]
+    },
+    {
+      "id": "avengers-fury-betrayal-warning",
+      "type": "warning",
+      "description": "Fury informs Hill that Barton has turned against S.H.I.E.L.D.",
+      "participants": [
+        "nick-fury",
+        "maria-hill",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-barton-mind-control"
+      ],
+      "notes": "Fury's warning does not establish voluntary betrayal."
+    },
+    {
+      "id": "avengers-coulson-evacuation-assistance",
+      "type": "evacuation",
+      "description": "Coulson assists the evacuation of facility personnel.",
+      "participants": [
+        "phil-coulson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "partOf": [
+        "avengers-facility-evacuation"
+      ]
+    },
+    {
+      "id": "avengers-fury-helicopter-evacuation",
+      "type": "journey",
+      "description": "Fury evacuates the facility aboard a helicopter.",
+      "participants": [
+        "nick-fury",
+        "fury-tesseract-facility-helicopter"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-facility-evacuation"
+      ]
+    },
+    {
+      "id": "avengers-tesseract-facility-collapse",
+      "type": "collapse",
+      "description": "Residual portal energy causes the research facility to collapse.",
+      "participants": [
+        "shield-tesseract-research-facility",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "causedBy": [
+        "avengers-tesseract-portal-opening"
+      ],
+      "follows": [
+        "avengers-fury-tesseract-retrieval"
+      ],
+      "notes": "Facility identity with Thor's post-credits scene is provisional; destruction lifecycle reference deferred."
+    },
+    {
+      "id": "avengers-hill-collapse-survival",
+      "type": "survival",
+      "description": "Hill survives the collapse while pursuing Loki's group.",
+      "participants": [
+        "maria-hill",
+        "hill-pursuit-vehicle"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-tesseract-facility-collapse"
+      ]
+    },
+    {
+      "id": "avengers-fury-aerial-pursuit",
+      "type": "pursuit",
+      "description": "Fury attempts to intercept Loki's escaping group from the helicopter.",
+      "participants": [
+        "nick-fury",
+        "loki",
+        "clint-barton",
+        "erik-selvig",
+        "fury-tesseract-facility-helicopter",
+        "loki-tesseract-escape-vehicle"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-fury-helicopter-evacuation"
+      ]
+    },
+    {
+      "id": "avengers-loki-helicopter-attack",
+      "type": "attack",
+      "description": "Loki attacks Fury's helicopter using the sceptre.",
+      "participants": [
+        "loki",
+        "nick-fury",
+        "fury-tesseract-facility-helicopter",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-fury-aerial-pursuit"
+      ]
+    },
+    {
+      "id": "avengers-fury-helicopter-destruction",
+      "type": "destruction",
+      "description": "Fury's helicopter is destroyed following Loki's attack.",
+      "participants": [
+        "fury-tesseract-facility-helicopter",
+        "loki",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "causedBy": [
+        "avengers-loki-helicopter-attack"
+      ]
+    },
+    {
+      "id": "avengers-fury-helicopter-escape",
+      "type": "escape",
+      "description": "Fury escapes the helicopter and survives.",
+      "participants": [
+        "nick-fury",
+        "fury-tesseract-facility-helicopter"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-loki-helicopter-attack"
+      ]
+    },
+    {
+      "id": "avengers-fury-level-seven-declaration",
+      "type": "declaration",
+      "description": "Fury declares a Level Seven emergency and announces that S.H.I.E.L.D. is at war.",
+      "participants": [
+        "nick-fury",
+        "shield"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-fury-helicopter-escape",
+        "avengers-tesseract-facility-collapse"
+      ]
+    }
+  ]
+}

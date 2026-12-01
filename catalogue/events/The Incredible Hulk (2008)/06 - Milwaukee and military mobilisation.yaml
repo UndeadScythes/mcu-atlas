@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "hulk-milwaukee-soda-ingestion",
+      "type": "ingestion",
+      "description": "A consumer in Milwaukee drinks from the contaminated soda bottle, ingesting Banner's blood.",
+      "participants": [
+        "milwaukee-soda-consumer",
+        "banner-factory-blood",
+        "banner-contaminated-soda-bottle"
+      ],
+      "evidence": "observed",
+      "location": "milwaukee",
+      "follows": [
+        "hulk-contaminated-bottle-distribution"
+      ]
+    },
+    {
+      "id": "hulk-milwaukee-gamma-sickness",
+      "type": "illness",
+      "description": "The consumer develops suspected gamma sickness following ingestion.",
+      "participants": [
+        "milwaukee-soda-consumer"
+      ],
+      "evidence": "reported",
+      "location": "milwaukee",
+      "follows": [
+        "hulk-milwaukee-soda-ingestion"
+      ],
+      "notes": "The precise diagnosis and eventual fate are not established."
+    },
+    {
+      "id": "hulk-sparr-gamma-report",
+      "type": "communication",
+      "description": "Sparr informs Ross of the suspected gamma sickness incident.",
+      "participants": [
+        "kathleen-sparr",
+        "thaddeus-ross",
+        "milwaukee-soda-consumer"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-milwaukee-gamma-sickness"
+      ]
+    },
+    {
+      "id": "hulk-bottle-origin-identification",
+      "type": "investigation",
+      "description": "The contaminated drink is traced to the bottling factory in Porto Verde.",
+      "participants": [
+        "banner-contaminated-soda-bottle",
+        "porto-verde-bottling-factory",
+        "thaddeus-ross",
+        "kathleen-sparr"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "hulk-milwaukee-soda-ingestion"
+      ]
+    },
+    {
+      "id": "hulk-ross-brazil-search-order",
+      "type": "order",
+      "description": "Ross instructs personnel to investigate the bottling factory for Banner.",
+      "participants": [
+        "thaddeus-ross",
+        "bruce-banner",
+        "porto-verde-bottling-factory"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-bottle-origin-identification"
+      ]
+    },
+    {
+      "id": "hulk-capture-team-assembly",
+      "type": "formation",
+      "description": "A military team is assembled to apprehend Banner.",
+      "participants": [
+        "ross-banner-capture-team",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-ross-brazil-search-order"
+      ]
+    },
+    {
+      "id": "hulk-ross-blonsky-introduction",
+      "type": "introduction",
+      "description": "Ross is introduced to Emil Blonsky.",
+      "participants": [
+        "thaddeus-ross",
+        "emil-blonsky"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "hulk-ross-capture-briefing",
+      "type": "briefing",
+      "description": "Ross briefs the team on the objective of capturing Banner alive.",
+      "participants": [
+        "thaddeus-ross",
+        "emil-blonsky",
+        "ross-banner-capture-team",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-capture-team-assembly",
+        "hulk-ross-blonsky-introduction"
+      ]
+    },
+    {
+      "id": "hulk-capture-team-brazil-journey",
+      "type": "journey",
+      "description": "The capture team travels to Brazil.",
+      "participants": [
+        "ross-banner-capture-team",
+        "emil-blonsky"
+      ],
+      "evidence": "inferred",
+      "location": "brazil",
+      "follows": [
+        "hulk-ross-capture-briefing"
+      ]
+    }
+  ]
+}

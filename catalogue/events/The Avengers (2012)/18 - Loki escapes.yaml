@@ -1,0 +1,299 @@
+{
+  "events": [
+    {
+      "id": "avengers-loki-containment-release",
+      "type": "release",
+      "description": "Loki is released from his containment chamber.",
+      "participants": [
+        "loki",
+        "helicarrier-64-containment-chamber"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-loki-containment-imprisonment"
+      ]
+    },
+    {
+      "id": "avengers-thor-containment-intervention",
+      "type": "attempt",
+      "description": "Thor attempts to prevent Loki's escape.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "helicarrier-64-containment-chamber"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ]
+    },
+    {
+      "id": "avengers-loki-thor-illusion-deception",
+      "type": "deception",
+      "description": "Loki deceives Thor using an illusory duplicate.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-thor-containment-intervention"
+      ]
+    },
+    {
+      "id": "avengers-thor-containment-imprisonment",
+      "type": "imprisonment",
+      "description": "Thor becomes imprisoned inside the containment chamber.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "helicarrier-64-containment-chamber"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-containment-chamber",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-loki-thor-illusion-deception"
+      ]
+    },
+    {
+      "id": "avengers-coulson-destroyer-weapon-deployment",
+      "type": "deployment",
+      "description": "Coulson obtains and deploys an experimental S.H.I.E.L.D. weapon.",
+      "participants": [
+        "phil-coulson",
+        "shield-destroyer-prototype-weapon"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-destroyer-weapon-development"
+      ]
+    },
+    {
+      "id": "avengers-coulson-loki-intervention",
+      "type": "intervention",
+      "description": "Coulson confronts Loki and attempts to prevent him from ejecting Thor.",
+      "participants": [
+        "phil-coulson",
+        "loki",
+        "thor-odinson",
+        "shield-destroyer-prototype-weapon",
+        "helicarrier-64-containment-chamber"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-thor-containment-imprisonment",
+        "avengers-coulson-destroyer-weapon-deployment"
+      ]
+    },
+    {
+      "id": "avengers-loki-coulson-illusion-deception",
+      "type": "deception",
+      "description": "Loki deceives Coulson using an illusory duplicate.",
+      "participants": [
+        "loki",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-coulson-loki-intervention"
+      ]
+    },
+    {
+      "id": "avengers-loki-coulson-critical-injury",
+      "type": "injury",
+      "description": "Loki critically wounds Coulson using his sceptre.",
+      "participants": [
+        "loki",
+        "phil-coulson",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-loki-coulson-illusion-deception"
+      ]
+    },
+    {
+      "id": "avengers-loki-containment-ejection",
+      "type": "ejection",
+      "description": "Loki ejects the containment chamber with Thor inside.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "helicarrier-64-containment-chamber",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-loki-coulson-critical-injury"
+      ]
+    },
+    {
+      "id": "avengers-coulson-loki-counterattack",
+      "type": "attack",
+      "description": "Coulson fires the experimental weapon at Loki, throwing him through a wall.",
+      "participants": [
+        "phil-coulson",
+        "loki",
+        "shield-destroyer-prototype-weapon"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-loki-containment-ejection"
+      ]
+    },
+    {
+      "id": "avengers-thor-containment-escape",
+      "type": "escape",
+      "description": "Thor breaks free of the falling containment chamber.",
+      "participants": [
+        "thor-odinson",
+        "helicarrier-64-containment-chamber"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-loki-containment-ejection"
+      ]
+    },
+    {
+      "id": "avengers-thor-earthward-landing",
+      "type": "arrival",
+      "description": "Thor reaches Earth's surface.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "earth",
+      "follows": [
+        "avengers-thor-containment-escape"
+      ]
+    },
+    {
+      "id": "avengers-loki-helicarrier-escape",
+      "type": "escape",
+      "description": "Loki escapes from the Helicarrier.",
+      "participants": [
+        "loki",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-coulson-loki-counterattack"
+      ]
+    },
+    {
+      "id": "avengers-fury-coulson-final-conversation",
+      "type": "discussion",
+      "description": "Fury attends the critically injured Coulson, who expresses his belief that the team needs motivation to unite.",
+      "participants": [
+        "nick-fury",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-loki-coulson-critical-injury"
+      ]
+    },
+    {
+      "id": "avengers-coulson-apparent-death",
+      "type": "incapacitation",
+      "description": "Coulson becomes unresponsive and apparently dies from his injuries.",
+      "participants": [
+        "phil-coulson",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-fury-coulson-final-conversation"
+      ],
+      "notes": "Medical outcome unresolved; no definitive death lifecycle reference asserted."
+    },
+    {
+      "id": "avengers-coulson-medical-attendance",
+      "type": "treatment",
+      "description": "Medical personnel attend Coulson.",
+      "participants": [
+        "phil-coulson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-coulson-apparent-death"
+      ]
+    },
+    {
+      "id": "avengers-fury-coulson-death-announcement",
+      "type": "announcement",
+      "description": "Fury informs S.H.I.E.L.D. personnel that Coulson has died.",
+      "participants": [
+        "nick-fury",
+        "phil-coulson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-coulson-apparent-death"
+      ]
+    },
+    {
+      "id": "avengers-destroyer-weapon-development",
+      "type": "development",
+      "description": "S.H.I.E.L.D. develops an experimental weapon following the Destroyer's attack on Earth.",
+      "participants": [
+        "shield",
+        "destroyer",
+        "shield-destroyer-prototype-weapon"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "thor-destroyer-defeat"
+      ],
+      "notes": "Material continuity with Destroyer not established."
+    }
+  ]
+}

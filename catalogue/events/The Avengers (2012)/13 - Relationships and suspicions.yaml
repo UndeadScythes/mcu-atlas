@@ -1,0 +1,159 @@
+{
+  "events": [
+    {
+      "id": "avengers-stark-banner-transformation-test",
+      "type": "test",
+      "description": "Tony attempts to provoke a reaction from Banner using a small electrical instrument.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "stark-banner-electrical-probe"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory"
+    },
+    {
+      "id": "avengers-rogers-stark-recklessness-confrontation",
+      "type": "confrontation",
+      "description": "Steve challenges Tony over his treatment of Banner.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "follows": [
+        "avengers-stark-banner-transformation-test"
+      ]
+    },
+    {
+      "id": "avengers-stark-fury-secrecy-suspicion",
+      "type": "suspicion",
+      "description": "Tony expresses suspicion concerning Fury's undisclosed activities.",
+      "participants": [
+        "tony-stark",
+        "nick-fury",
+        "steve-rogers",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory"
+    },
+    {
+      "id": "avengers-rogers-classified-investigation",
+      "type": "investigation",
+      "description": "Steve independently investigates S.H.I.E.L.D.'s activities aboard the Helicarrier.",
+      "participants": [
+        "steve-rogers",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-stark-banner-personal-discussion",
+      "type": "discussion",
+      "description": "Tony and Banner discuss their experiences with their extraordinary physical conditions.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory"
+    },
+    {
+      "id": "avengers-stark-banner-survival-hypothesis",
+      "type": "hypothesis",
+      "description": "Tony suggests that Banner's transformation may have saved him from lethal gamma radiation exposure.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "helicarrier-64-laboratory",
+      "partOf": [
+        "avengers-stark-banner-personal-discussion"
+      ]
+    },
+    {
+      "id": "avengers-foster-protective-relocation",
+      "type": "journey",
+      "description": "S.H.I.E.L.D. relocates Jane to Tromsø following Selvig's compromise.",
+      "participants": [
+        "jane-foster",
+        "shield"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "avengers-selvig-mind-control"
+      ]
+    },
+    {
+      "id": "avengers-coulson-foster-safety-disclosure",
+      "type": "disclosure",
+      "description": "Coulson informs Thor of Jane's relocation and safety.",
+      "participants": [
+        "phil-coulson",
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-foster-protective-relocation"
+      ]
+    },
+    {
+      "id": "avengers-thor-earth-responsibility-discussion",
+      "type": "discussion",
+      "description": "Thor expresses concern about the consequences of Asgardian involvement on Earth.",
+      "participants": [
+        "thor-odinson",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-loki-other-communication",
+      "type": "communication",
+      "description": "Loki communicates with the Other through an apparently non-physical encounter.",
+      "participants": [
+        "loki",
+        "the-other"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "notes": "Communication mechanism and physical locations during encounter unresolved."
+    },
+    {
+      "id": "avengers-other-invasion-progress-discussion",
+      "type": "discussion",
+      "description": "Loki and the Other discuss preparations for the Chitauri invasion.",
+      "participants": [
+        "loki",
+        "the-other",
+        "chitauri-army"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-loki-other-communication"
+      ]
+    },
+    {
+      "id": "avengers-other-loki-threat",
+      "type": "threat",
+      "description": "The Other threatens Loki with consequences should he fail to obtain the Tesseract.",
+      "participants": [
+        "the-other",
+        "loki",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-loki-other-communication"
+      ]
+    }
+  ]
+}

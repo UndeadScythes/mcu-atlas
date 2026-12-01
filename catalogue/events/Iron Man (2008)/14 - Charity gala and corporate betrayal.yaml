@@ -1,0 +1,156 @@
+{
+  "events": [
+    {
+      "id": "im-benefit-discovery",
+      "type": "discovery",
+      "description": "Tony learns that the annual Stark Industries charity benefit is taking place.",
+      "participants": [
+        "tony-stark",
+        "stark-industries"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-benefit-attendance",
+      "type": "attendance",
+      "description": "Tony attends the charity benefit at Walt Disney Concert Hall.",
+      "participants": [
+        "tony-stark",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall"
+    },
+    {
+      "id": "im-benefit-stane-encounter",
+      "type": "encounter",
+      "description": "Tony encounters Obadiah at the benefit.",
+      "participants": [
+        "tony-stark",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall"
+    },
+    {
+      "id": "im-benefit-coulson-request",
+      "type": "request",
+      "description": "Phil Coulson approaches Tony to arrange a debriefing.",
+      "participants": [
+        "phil-coulson",
+        "tony-stark",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall"
+    },
+    {
+      "id": "im-benefit-dance",
+      "type": "interaction",
+      "description": "Tony and Pepper dance together.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall"
+    },
+    {
+      "id": "im-benefit-balcony",
+      "type": "interaction",
+      "description": "Tony and Pepper share an intimate moment on the balcony.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall"
+    },
+    {
+      "id": "im-christine-gulmira-confrontation",
+      "type": "confrontation",
+      "description": "Christine Everhart confronts Tony about Stark Industries weapons being used in Gulmira.",
+      "participants": [
+        "christine-everhart",
+        "tony-stark",
+        "stark-industries",
+        "gulmira"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall"
+    },
+    {
+      "id": "im-gulmira-photographs-revelation",
+      "type": "revelation",
+      "description": "Christine presents photographic evidence of the weapons in Gulmira.",
+      "participants": [
+        "christine-everhart",
+        "tony-stark",
+        "gulmira-weapons-photographs"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall",
+      "follows": [
+        "im-gulmira-weapons-transfer"
+      ]
+    },
+    {
+      "id": "im-gulmira-weapons-transfer",
+      "type": "transfer",
+      "description": "Stark Industries weapons are supplied to hostile forces in Gulmira.",
+      "participants": [
+        "stark-industries",
+        "gulmira"
+      ],
+      "evidence": "reported",
+      "location": "gulmira"
+    },
+    {
+      "id": "im-stane-weapons-confrontation",
+      "type": "confrontation",
+      "description": "Tony confronts Obadiah about the weapons shipments.",
+      "participants": [
+        "tony-stark",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall"
+    },
+    {
+      "id": "im-stane-injunction-revelation",
+      "type": "revelation",
+      "description": "Obadiah reveals that he filed the injunction against Tony.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "stark-industries-board"
+      ],
+      "evidence": "observed",
+      "location": "walt-disney-concert-hall",
+      "follows": [
+        "im-stane-injunction"
+      ]
+    },
+    {
+      "id": "im-stane-injunction",
+      "type": "legal-action",
+      "description": "Obadiah files an injunction against Tony through the company's board.",
+      "participants": [
+        "obadiah-stane",
+        "tony-stark",
+        "stark-industries-board"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-board-restriction",
+      "type": "organisational-action",
+      "description": "The Stark Industries board moves to restrict Tony's authority.",
+      "participants": [
+        "stark-industries-board",
+        "tony-stark"
+      ],
+      "evidence": "reported"
+    }
+  ]
+}

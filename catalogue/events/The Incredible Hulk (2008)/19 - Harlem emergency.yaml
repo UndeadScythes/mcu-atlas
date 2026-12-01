@@ -1,0 +1,139 @@
+{
+  "events": [
+    {
+      "id": "hulk-abomination-harlem-rampage",
+      "type": "rampage",
+      "description": "Blonsky rampages through Harlem in his transformed state.",
+      "participants": [
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "harlem",
+      "follows": [
+        "hulk-abomination-laboratory-departure"
+      ],
+      "events": [
+        {
+          "id": "hulk-abomination-property-damage",
+          "type": "damage",
+          "description": "Abomination damages civilian vehicles and surrounding infrastructure.",
+          "participants": [
+            "emil-blonsky"
+          ],
+          "evidence": "observed",
+          "location": "harlem"
+        },
+        {
+          "id": "hulk-abomination-military-engagement",
+          "type": "encounter",
+          "description": "Military personnel unsuccessfully attempt to stop Abomination.",
+          "participants": [
+            "emil-blonsky",
+            "united-states-army"
+          ],
+          "evidence": "observed",
+          "location": "harlem"
+        }
+      ]
+    },
+    {
+      "id": "hulk-abomination-incident-report",
+      "type": "communication",
+      "description": "Ross receives reports of a destructive humanoid creature in Harlem.",
+      "participants": [
+        "thaddeus-ross",
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "ross-extraction-helicopter"
+    },
+    {
+      "id": "hulk-ross-helicopter-redirection",
+      "type": "journey",
+      "description": "Ross redirects his helicopter towards the unfolding confrontation.",
+      "participants": [
+        "thaddeus-ross",
+        "ross-extraction-helicopter"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-abomination-incident-report"
+      ]
+    },
+    {
+      "id": "hulk-banner-intervention-proposal",
+      "type": "proposal",
+      "description": "Banner proposes confronting Abomination himself.",
+      "participants": [
+        "bruce-banner",
+        "thaddeus-ross",
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "ross-extraction-helicopter"
+    },
+    {
+      "id": "hulk-ross-banner-release-agreement",
+      "type": "agreement",
+      "description": "Ross agrees to allow Banner to intervene.",
+      "participants": [
+        "thaddeus-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "ross-extraction-helicopter",
+      "follows": [
+        "hulk-banner-intervention-proposal"
+      ]
+    },
+    {
+      "id": "hulk-banner-betty-farewell",
+      "type": "farewell",
+      "description": "Banner says goodbye to Betty before attempting the intervention.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "ross-extraction-helicopter"
+    },
+    {
+      "id": "hulk-banner-helicopter-jump",
+      "type": "departure",
+      "description": "Banner jumps from the helicopter, attempting to induce a transformation.",
+      "participants": [
+        "bruce-banner",
+        "ross-extraction-helicopter"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-ross-banner-release-agreement",
+        "hulk-banner-betty-farewell"
+      ]
+    },
+    {
+      "id": "hulk-banner-ground-impact",
+      "type": "impact",
+      "description": "Banner strikes the ground following his fall.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "harlem",
+      "follows": [
+        "hulk-banner-helicopter-jump"
+      ]
+    },
+    {
+      "id": "hulk-harlem-transformation",
+      "type": "transformation",
+      "description": "Banner transforms into Hulk and emerges from the impact site.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "harlem",
+      "notes": "Exact onset relative to the fall and impact is uncertain."
+    }
+  ]
+}

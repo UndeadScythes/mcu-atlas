@@ -1,6 +1,6 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {indexCatalogue,findRecords,selectedId,summary,title,availableTypes,updateFilter} from './catalogue';
+import {indexCatalogue,findRecords,selectedId,summary,title,availableTypes,updateFilter,searchMatch} from './catalogue';
 import {Detail} from './Detail';
 import type {Catalogue,Filters} from './catalogue';
 import '../style.css';
@@ -27,8 +27,8 @@ function Explorer({c}:{c:Catalogue}){
  return <main><aside><h1>Explore the catalogue</h1><Freshness/><p role="status">{c.records.length} records · {c.records.filter(r=>r._kind==='event').length} events</p>
  <form onSubmit={e=>{e.preventDefault();change('query',draft)}}><label htmlFor="search">Search records</label><div className="search-row"><input id="search" type="search" value={draft} onChange={e=>setDraft(e.target.value)} placeholder="Tony, Tesseract, 1946…"/><button type="submit">Search</button></div></form>
  {(['kind','type','evidence'] as const).map(k=><React.Fragment key={k}><label htmlFor={k}>{k==='kind'?'Record kind':k==='type'?'Type':'Evidence'}</label><select id={k} value={filters[k]} onChange={e=>change(k,e.target.value)}><option value="">All {k==='kind'?'records':k==='type'?'types':'evidence'}</option>{(k==='kind'?['entity','event']:k==='type'?availableTypes(c,filters.kind):options(k)).map(v=><option key={v} value={v}>{v}</option>)}</select></React.Fragment>)}
- <div className="result-heading"><p aria-live="polite">{filtered.length} results</p><button type="button" onClick={()=>{setDraft('');setFilters(empty);setLimit(100)}}>Clear</button></div>
- <nav aria-label="Search results" className="results">{filtered.slice(0,limit).map(r=><a key={r.id} href={href(r.id)} aria-current={id===r.id?'page':undefined} onClick={()=>{if(id===r.id)showDetail()}}>{title(r)}<small>{summary(r)}</small></a>)}{filtered.length===0&&<p>No matching records. Try another search or clear filters.</p>}{filtered.length>limit&&<button onClick={()=>setLimit(n=>n+100)}>Show more</button>}</nav></aside>
+ <div className="result-heading"><p aria-live="polite">{filtered.length} results{filters.query.trim()&&<small>Best matches first</small>}</p><button type="button" onClick={()=>{setDraft('');setFilters(empty);setLimit(100)}}>Clear</button></div>
+ <nav aria-label="Search results" className="results">{filtered.slice(0,limit).map(r=><a key={r.id} href={href(r.id)} aria-current={id===r.id?'page':undefined} onClick={()=>{if(id===r.id)showDetail()}}>{title(r)}<small>{summary(r)}</small>{filters.query.trim()&&<small className="match-reason">{searchMatch(c,r,filters.query)?.kind}</small>}</a>)}{filtered.length===0&&<p>No matching records. Try another search or clear filters.</p>}{filtered.length>limit&&<button onClick={()=>setLimit(n=>n+100)}>Show more</button>}</nav></aside>
  <article ref={detail} tabIndex={-1} aria-label="Record details"><Detail key={id} record={c.byId.get(id)} c={c} id={id}/></article></main>;
 }
 function App(){

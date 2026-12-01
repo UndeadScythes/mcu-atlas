@@ -1,0 +1,53 @@
+{
+  "events": [
+    {
+      "id": "hulk-banner-gamma-experiment",
+      "type": "experiment",
+      "description": "Bruce Banner undergoes an experiment involving gamma radiation, with Betty Ross assisting in its operation.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "events": [
+        {
+          "id": "hulk-banner-gamma-exposure",
+          "type": "exposure",
+          "description": "Banner is exposed to gamma radiation during the experiment.",
+          "participants": [
+            "bruce-banner"
+          ],
+          "evidence": "observed"
+        },
+        {
+          "id": "hulk-banner-first-transformation",
+          "type": "transformation",
+          "description": "Banner undergoes his first transformation into the Hulk as a consequence of the experiment.",
+          "participants": [
+            "bruce-banner"
+          ],
+          "evidence": "observed",
+          "follows": [
+            "hulk-banner-gamma-exposure"
+          ],
+          "causedBy": [
+            "hulk-banner-gamma-exposure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hulk-betty-laboratory-injury",
+      "type": "injury",
+      "description": "Betty Ross is injured during the destructive aftermath of Banner's transformation.",
+      "participants": [
+        "betty-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-banner-first-transformation"
+      ]
+    }
+  ]
+}

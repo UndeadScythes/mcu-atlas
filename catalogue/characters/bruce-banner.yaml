@@ -2,5 +2,8 @@
   "id": "bruce-banner",
   "type": "character",
   "name": "Bruce Banner",
-  "universe": "sacred"
+  "universe": "sacred",
+  "aliases": [
+    "Hulk"
+  ]
 }

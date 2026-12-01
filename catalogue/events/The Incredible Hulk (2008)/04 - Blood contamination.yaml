@@ -1,0 +1,96 @@
+{
+  "events": [
+    {
+      "id": "hulk-banner-finger-injury",
+      "type": "injury",
+      "description": "Banner accidentally cuts his finger while working at the factory.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory"
+    },
+    {
+      "id": "hulk-banner-blood-separation",
+      "type": "separation",
+      "description": "Blood escapes from Banner's wound, including the portion that enters a bottle.",
+      "participants": [
+        "bruce-banner",
+        "banner-factory-blood"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "causedBy": [
+        "hulk-banner-finger-injury"
+      ]
+    },
+    {
+      "id": "hulk-bottle-contamination",
+      "type": "contamination",
+      "description": "Some of Banner's blood enters a soft-drink bottle.",
+      "participants": [
+        "banner-factory-blood",
+        "banner-contaminated-soda-bottle"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-banner-blood-separation"
+      ]
+    },
+    {
+      "id": "hulk-factory-line-stoppage",
+      "type": "interruption",
+      "description": "Banner interrupts the production line.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-banner-finger-injury"
+      ]
+    },
+    {
+      "id": "hulk-factory-blood-cleanup",
+      "type": "cleanup",
+      "description": "Banner attempts to remove the spilled blood, overlooking a contaminated bottle.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-factory-line-stoppage"
+      ]
+    },
+    {
+      "id": "hulk-contaminated-bottle-filling",
+      "type": "filling",
+      "description": "The contaminated bottle is filled with soft drink, mixing its contents with Banner's blood.",
+      "participants": [
+        "banner-factory-blood",
+        "banner-contaminated-soda-bottle"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-bottle-contamination"
+      ]
+    },
+    {
+      "id": "hulk-contaminated-bottle-distribution",
+      "type": "journey",
+      "description": "The contaminated bottle is transported from Brazil to the United States.",
+      "participants": [
+        "banner-factory-blood",
+        "banner-contaminated-soda-bottle"
+      ],
+      "evidence": "inferred",
+      "location": "united-states",
+      "follows": [
+        "hulk-contaminated-bottle-filling"
+      ]
+    }
+  ]
+}

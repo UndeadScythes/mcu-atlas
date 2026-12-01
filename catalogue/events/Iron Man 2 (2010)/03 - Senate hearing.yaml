@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "im2-subpoena-service",
+      "type": "notification",
+      "description": "A US marshal serves Tony with a subpoena requiring his attendance before the Senate Armed Services Committee the following morning.",
+      "participants": [
+        "tony-stark",
+        "tony-stark-senate-subpoena",
+        "us-senate-armed-services-committee"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-tony-toxicity-measurement"
+      ]
+    },
+    {
+      "id": "im2-senate-attendance",
+      "type": "attendance",
+      "description": "Tony attends the Senate hearing.",
+      "participants": [
+        "tony-stark",
+        "us-senate-armed-services-committee"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "follows": [
+        "im2-subpoena-service"
+      ]
+    },
+    {
+      "id": "im2-stern-armour-demand",
+      "type": "demand",
+      "description": "Senator Stern demands that Tony surrender his Iron Man technology to the United States government.",
+      "participants": [
+        "senator-stern",
+        "tony-stark",
+        "united-states-government"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "follows": [
+        "im2-senate-attendance"
+      ]
+    },
+    {
+      "id": "im2-tony-armour-refusal",
+      "type": "refusal",
+      "description": "Tony disputes the classification of his armour as a weapon, describing it as a prosthesis, and refuses to surrender it.",
+      "participants": [
+        "tony-stark",
+        "senator-stern",
+        "united-states-government"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "follows": [
+        "im2-stern-armour-demand"
+      ]
+    },
+    {
+      "id": "im2-hammer-security-testimony",
+      "type": "statement",
+      "description": "Justin Hammer testifies that reliance on Tony alone presents a national security risk.",
+      "participants": [
+        "justin-hammer",
+        "tony-stark",
+        "hammer-industries"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc"
+    },
+    {
+      "id": "im2-rhodes-report-creation",
+      "type": "creation",
+      "description": "James Rhodes compiles a report assessing Iron Man.",
+      "participants": [
+        "james-rhodes",
+        "rhodes-iron-man-assessment-report",
+        "tony-stark"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-rhodes-report-testimony",
+      "type": "testimony",
+      "description": "Rhodes presents selected portions of his report at Stern's instruction, despite objecting to selective presentation.",
+      "participants": [
+        "james-rhodes",
+        "senator-stern",
+        "rhodes-iron-man-assessment-report"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "follows": [
+        "im2-rhodes-report-creation",
+        "im2-hammer-security-testimony"
+      ]
+    },
+    {
+      "id": "im2-rival-armour-disclosure",
+      "type": "disclosure",
+      "description": "Tony takes control of the hearing's displays and presents footage of competing armour development programmes.",
+      "participants": [
+        "tony-stark",
+        "justin-hammer",
+        "us-senate-armed-services-committee"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "follows": [
+        "im2-rhodes-report-testimony"
+      ]
+    },
+    {
+      "id": "im2-tony-rival-capability-claim",
+      "type": "statement",
+      "description": "Tony claims competing developers remain years away from matching his technology.",
+      "participants": [
+        "tony-stark",
+        "justin-hammer"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "follows": [
+        "im2-rival-armour-disclosure"
+      ]
+    },
+    {
+      "id": "im2-senate-departure",
+      "type": "departure",
+      "description": "Tony leaves the hearing without surrendering his armour.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "follows": [
+        "im2-tony-rival-capability-claim"
+      ]
+    }
+  ]
+}

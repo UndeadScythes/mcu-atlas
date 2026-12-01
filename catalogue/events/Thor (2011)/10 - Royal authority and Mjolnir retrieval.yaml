@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "id": "thor-odin-odinsleep",
+      "type": "sleep",
+      "description": "Odin enters the Odinsleep following his collapse.",
+      "participants": [
+        "odin"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-odin-collapse"
+      ]
+    },
+    {
+      "id": "thor-frigga-odin-vigil",
+      "type": "vigil",
+      "description": "Frigga watches over the incapacitated Odin.",
+      "participants": [
+        "frigga",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "follows": [
+        "thor-odin-odinsleep"
+      ]
+    },
+    {
+      "id": "thor-loki-royal-accession",
+      "type": "accession",
+      "description": "Loki assumes royal authority during Odin's incapacitation.",
+      "participants": [
+        "loki",
+        "odin"
+      ],
+      "evidence": "inferred",
+      "location": "asgard",
+      "follows": [
+        "thor-odin-collapse"
+      ],
+      "notes": "Precise accession procedure unknown."
+    },
+    {
+      "id": "thor-companions-banishment-appeal",
+      "type": "appeal",
+      "description": "Sif and the Warriors Three appeal to Loki to end Thor's banishment.",
+      "participants": [
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-throne-room",
+      "follows": [
+        "thor-loki-royal-accession"
+      ]
+    },
+    {
+      "id": "thor-loki-banishment-reversal-refusal",
+      "type": "refusal",
+      "description": "Loki refuses to reverse Odin's decision.",
+      "participants": [
+        "loki",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-throne-room",
+      "follows": [
+        "thor-companions-banishment-appeal"
+      ]
+    },
+    {
+      "id": "thor-foster-assistance-agreement",
+      "type": "agreement",
+      "description": "Jane agrees to help Thor reach Mjölnir.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-mjolnir-retrieval-decision"
+      ]
+    },
+    {
+      "id": "thor-foster-research-recovery-promise",
+      "type": "commitment",
+      "description": "Thor promises to return Jane's confiscated research equipment.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "foster-research-equipment"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-shield-foster-research-confiscation"
+      ]
+    },
+    {
+      "id": "thor-foster-crater-journey",
+      "type": "journey",
+      "description": "Jane and Thor travel to the vicinity of the containment facility.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "foster-research-vehicle"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-foster-assistance-agreement"
+      ]
+    },
+    {
+      "id": "thor-shield-facility-infiltration",
+      "type": "intrusion",
+      "description": "Thor enters the restricted S.H.I.E.L.D. facility without permission.",
+      "participants": [
+        "thor-odinson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-foster-crater-journey",
+        "thor-shield-crater-facility-construction"
+      ]
+    },
+    {
+      "id": "thor-shield-guards-confrontation",
+      "type": "combat",
+      "description": "Thor fights his way past S.H.I.E.L.D. personnel.",
+      "participants": [
+        "thor-odinson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "partOf": [
+        "thor-shield-facility-infiltration"
+      ]
+    },
+    {
+      "id": "thor-barton-deployment",
+      "type": "deployment",
+      "description": "Coulson deploys Clint Barton to observe Thor and prepare to intervene.",
+      "participants": [
+        "phil-coulson",
+        "clint-barton",
+        "thor-odinson",
+        "barton-bow"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-shield-facility-infiltration"
+      ]
+    },
+    {
+      "id": "thor-barton-engagement-withheld",
+      "type": "decision",
+      "description": "Coulson withholds authorisation for Barton to engage Thor.",
+      "participants": [
+        "phil-coulson",
+        "clint-barton",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-barton-deployment"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-retrieval-failure",
+      "type": "attempt",
+      "description": "Thor attempts unsuccessfully to lift Mjölnir.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-shield-guards-confrontation",
+        "thor-mjolnir-worthiness-enchantment"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-failure-distress",
+      "type": "reaction",
+      "description": "Thor experiences considerable emotional distress following his failure.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-mjolnir-retrieval-failure"
+      ]
+    },
+    {
+      "id": "thor-shield-capture",
+      "type": "capture",
+      "description": "S.H.I.E.L.D. personnel apprehend Thor.",
+      "participants": [
+        "thor-odinson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-mjolnir-retrieval-failure"
+      ]
+    }
+  ]
+}

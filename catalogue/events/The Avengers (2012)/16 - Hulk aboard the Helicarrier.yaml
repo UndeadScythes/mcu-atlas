@@ -1,0 +1,248 @@
+{
+  "events": [
+    {
+      "id": "avengers-romanoff-banner-calming-attempt",
+      "type": "attempt",
+      "description": "Natasha attempts to calm the injured and distressed Banner.",
+      "participants": [
+        "natasha-romanoff",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-banner-romanoff-laboratory-fall"
+      ]
+    },
+    {
+      "id": "avengers-banner-helicarrier-transformation",
+      "type": "transformation",
+      "description": "Banner involuntarily transforms into the Hulk.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-romanoff-banner-calming-attempt"
+      ]
+    },
+    {
+      "id": "avengers-hulk-romanoff-pursuit",
+      "type": "pursuit",
+      "description": "The transformed Banner pursues Natasha through the Helicarrier.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-banner-helicarrier-transformation"
+      ]
+    },
+    {
+      "id": "avengers-thor-romanoff-rescue",
+      "type": "rescue",
+      "description": "Thor intervenes to prevent the Hulk from attacking Natasha.",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-hulk-romanoff-pursuit"
+      ]
+    },
+    {
+      "id": "avengers-thor-hulk-helicarrier-battle",
+      "type": "battle",
+      "description": "Thor engages the Hulk in combat aboard the Helicarrier.",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-thor-romanoff-rescue"
+      ]
+    },
+    {
+      "id": "avengers-hulk-mjolnir-lifting-attempt",
+      "type": "attempt",
+      "description": "The Hulk unsuccessfully attempts to lift Mjölnir.",
+      "participants": [
+        "bruce-banner",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-thor-hulk-helicarrier-battle"
+      ],
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-helicarrier-internal-combat-damage",
+      "type": "damage",
+      "description": "The confrontation causes substantial damage to the Helicarrier's interior.",
+      "participants": [
+        "shield-helicarrier-64",
+        "thor-odinson",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-thor-hulk-helicarrier-battle"
+      ],
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-fury-hulk-diversion-order",
+      "type": "order",
+      "description": "Fury orders a fighter aircraft to divert the Hulk's attention.",
+      "participants": [
+        "nick-fury",
+        "bruce-banner",
+        "shield-escort-606",
+        "shield-escort-606-pilot"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-fighter-hulk-engagement",
+      "type": "attack",
+      "description": "The fighter aircraft attacks the Hulk.",
+      "participants": [
+        "shield-escort-606",
+        "shield-escort-606-pilot",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-fury-hulk-diversion-order"
+      ]
+    },
+    {
+      "id": "avengers-hulk-helicarrier-departure",
+      "type": "departure",
+      "description": "The Hulk leaps from the Helicarrier onto the fighter aircraft.",
+      "participants": [
+        "bruce-banner",
+        "shield-helicarrier-64",
+        "shield-escort-606"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-fighter-hulk-engagement"
+      ]
+    },
+    {
+      "id": "avengers-hulk-fighter-attack",
+      "type": "attack",
+      "description": "The Hulk attacks the fighter aircraft.",
+      "participants": [
+        "bruce-banner",
+        "shield-escort-606"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-hulk-helicarrier-departure"
+      ]
+    },
+    {
+      "id": "avengers-fighter-pilot-ejection",
+      "type": "escape",
+      "description": "The fighter pilot ejects from the aircraft.",
+      "participants": [
+        "shield-escort-606-pilot",
+        "shield-escort-606"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-hulk-fighter-attack"
+      ]
+    },
+    {
+      "id": "avengers-hulk-fighter-destruction",
+      "type": "destruction",
+      "description": "The fighter aircraft explodes following the Hulk's attack.",
+      "participants": [
+        "shield-escort-606",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-hulk-fighter-attack"
+      ]
+    },
+    {
+      "id": "avengers-hulk-earthward-fall",
+      "type": "fall",
+      "description": "The Hulk falls towards Earth's surface.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-hulk-fighter-destruction"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-post-hulk-distress",
+      "type": "reaction",
+      "description": "Natasha exhibits considerable distress following her encounter with the Hulk.",
+      "participants": [
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-thor-romanoff-rescue"
+      ]
+    }
+  ]
+}

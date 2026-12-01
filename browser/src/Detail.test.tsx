@@ -31,3 +31,26 @@ describe('record exploration',()=>{
   expect(screen.queryByRole('button',{name:/History/})).toBeNull();
  });
 });
+
+describe('constituent event exploration',()=>{
+ const parent={id:'p',_kind:'event',description:'Parent occurrence'};
+ const child={id:'c',_kind:'event',description:'Child occurrence',partOf:['p','q']};
+ const grandchild={id:'g',_kind:'event',description:'Grandchild occurrence',partOf:['c']};
+ const otherParent={id:'q',_kind:'event',description:'Other parent'};
+ const graph=indexCatalogue([parent,child,grandchild,otherParent]);
+ it('expands nested occurrences without losing their record links',()=>{
+  render(<Detail record={parent} c={graph} id="p"/>);
+  fireEvent.click(screen.getByRole('button',{name:/Explore constituent events/}));
+  expect(screen.getByRole('link',{name:'Child occurrence'}).getAttribute('href')).toBe('#c');
+  expect(screen.queryByRole('link',{name:'Grandchild occurrence'})).toBeNull();
+  fireEvent.click(screen.getByRole('button',{name:'Expand Child occurrence'}));
+  expect(screen.getByRole('link',{name:'Grandchild occurrence'}).getAttribute('href')).toBe('#g');
+  fireEvent.click(screen.getByRole('button',{name:'Collapse Child occurrence'}));
+  expect(screen.queryByRole('link',{name:'Grandchild occurrence'})).toBeNull();
+ });
+ it('shows shared constituents under a second parent',()=>{
+  render(<Detail record={otherParent} c={graph} id="q"/>);
+  fireEvent.click(screen.getByRole('button',{name:'Constituents (1)'}));
+  expect(screen.getByRole('link',{name:'Child occurrence'})).toBeTruthy();
+ });
+});

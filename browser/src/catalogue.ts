@@ -35,3 +35,15 @@ export function timelineGroups(events:RecordData[]){
  return [...groups.values()].sort((a,b)=>(a.key??Infinity)-(b.key??Infinity));
 }
 export function selectedId(){try{return decodeURIComponent(window.location.hash.slice(1))}catch{return window.location.hash.slice(1)}}
+
+export function availableTypes(c:Catalogue,kind:string){
+ return [...new Set(c.records.filter(r=>!kind||r._kind===kind).map(r=>r.type).filter((v):v is string=>typeof v==='string'))].sort();
+}
+export function updateFilter(c:Catalogue,f:Filters,key:keyof Filters,value:string):Filters{
+ const next={...f,[key]:value};
+ if(key==='kind'&&next.type&&!availableTypes(c,next.kind).includes(next.type))next.type='';
+ return next;
+}
+export function constituentEvents(c:Catalogue,id:string){
+ return (c.reverse.get(id)||[]).filter(r=>r._kind==='event'&&asArray(r.partOf).includes(id));
+}

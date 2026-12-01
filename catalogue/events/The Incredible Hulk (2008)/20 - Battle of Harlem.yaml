@@ -1,0 +1,177 @@
+{
+  "events": [
+    {
+      "id": "hulk-harlem-battle",
+      "type": "battle",
+      "description": "Hulk battles Abomination in Harlem.",
+      "participants": [
+        "bruce-banner",
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "harlem",
+      "events": [
+        {
+          "id": "hulk-harlem-vehicle-improvisation",
+          "type": "repurposing",
+          "description": "Hulk repurposes parts of a vehicle as improvised weapons.",
+          "participants": [
+            "bruce-banner"
+          ],
+          "evidence": "observed",
+          "location": "harlem"
+        },
+        {
+          "id": "hulk-harlem-property-damage",
+          "type": "damage",
+          "description": "The confrontation causes extensive damage to surrounding property.",
+          "participants": [
+            "bruce-banner",
+            "emil-blonsky"
+          ],
+          "evidence": "observed",
+          "location": "harlem"
+        },
+        {
+          "id": "hulk-ross-aerial-intervention",
+          "type": "intervention",
+          "description": "Ross's helicopter provides military assistance against Abomination.",
+          "participants": [
+            "thaddeus-ross",
+            "ross-extraction-helicopter",
+            "united-states-army",
+            "emil-blonsky"
+          ],
+          "evidence": "observed",
+          "location": "harlem"
+        },
+        {
+          "id": "hulk-abomination-helicopter-attack",
+          "type": "attack",
+          "description": "Abomination attacks Ross's helicopter.",
+          "participants": [
+            "emil-blonsky",
+            "ross-extraction-helicopter"
+          ],
+          "evidence": "observed",
+          "location": "harlem"
+        },
+        {
+          "id": "hulk-ross-helicopter-crash",
+          "type": "crash",
+          "description": "Ross's helicopter crashes during the confrontation.",
+          "participants": [
+            "ross-extraction-helicopter",
+            "thaddeus-ross",
+            "betty-ross"
+          ],
+          "evidence": "observed",
+          "location": "harlem",
+          "follows": [
+            "hulk-abomination-helicopter-attack"
+          ],
+          "notes": "Destruction of the helicopter is not established."
+        },
+        {
+          "id": "hulk-betty-ross-crash-survival",
+          "type": "survival",
+          "description": "Betty and Thaddeus survive the helicopter crash.",
+          "participants": [
+            "betty-ross",
+            "thaddeus-ross"
+          ],
+          "evidence": "observed",
+          "location": "harlem",
+          "follows": [
+            "hulk-ross-helicopter-crash"
+          ]
+        },
+        {
+          "id": "hulk-harlem-fire-suppression",
+          "type": "intervention",
+          "description": "Hulk extinguishes flames threatening the helicopter's occupants.",
+          "participants": [
+            "bruce-banner",
+            "ross-extraction-helicopter",
+            "betty-ross",
+            "thaddeus-ross"
+          ],
+          "evidence": "observed",
+          "location": "harlem",
+          "follows": [
+            "hulk-ross-helicopter-crash"
+          ]
+        },
+        {
+          "id": "hulk-abomination-chain-restraint",
+          "type": "restraint",
+          "description": "Hulk restrains Abomination using an industrial chain.",
+          "participants": [
+            "bruce-banner",
+            "emil-blonsky",
+            "harlem-industrial-chain"
+          ],
+          "evidence": "observed",
+          "location": "harlem"
+        },
+        {
+          "id": "hulk-betty-mercy-plea",
+          "type": "request",
+          "description": "Betty pleads with Hulk to spare Blonsky's life.",
+          "participants": [
+            "betty-ross",
+            "bruce-banner",
+            "emil-blonsky"
+          ],
+          "evidence": "observed",
+          "location": "harlem",
+          "follows": [
+            "hulk-abomination-chain-restraint"
+          ]
+        },
+        {
+          "id": "hulk-abomination-defeat",
+          "type": "defeat",
+          "description": "Hulk overpowers Blonsky and spares his life.",
+          "participants": [
+            "bruce-banner",
+            "emil-blonsky"
+          ],
+          "evidence": "observed",
+          "location": "harlem",
+          "follows": [
+            "hulk-betty-mercy-plea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hulk-abomination-military-custody",
+      "type": "capture",
+      "description": "Blonsky is left in the custody of Ross's forces.",
+      "participants": [
+        "emil-blonsky",
+        "thaddeus-ross",
+        "united-states-army"
+      ],
+      "evidence": "inferred",
+      "location": "harlem",
+      "follows": [
+        "hulk-abomination-defeat"
+      ]
+    },
+    {
+      "id": "hulk-harlem-departure",
+      "type": "departure",
+      "description": "Hulk departs following the confrontation.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "harlem",
+      "follows": [
+        "hulk-abomination-defeat"
+      ]
+    }
+  ]
+}

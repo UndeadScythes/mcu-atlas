@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "id": "im2-hammer-ivan-readiness-confrontation",
+      "type": "confrontation",
+      "description": "Hammer confronts Ivan over the readiness of his drones.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility"
+    },
+    {
+      "id": "im2-hammer-confiscation-instruction",
+      "type": "instruction",
+      "description": "Hammer orders his associates to confiscate Ivan's bird and personal comforts.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko",
+        "hammer-supplied-bird"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility"
+    },
+    {
+      "id": "im2-ivan-belongings-confiscation",
+      "type": "confiscation",
+      "description": "Hammer's associates confiscate the bird and other belongings.",
+      "participants": [
+        "ivan-vanko",
+        "hammer-supplied-bird"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-hammer-confiscation-instruction"
+      ]
+    },
+    {
+      "id": "im2-hammer-ivan-detention",
+      "type": "detention",
+      "description": "Hammer leaves Ivan under guard.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility"
+    },
+    {
+      "id": "im2-drone-development-completion",
+      "type": "development",
+      "description": "Ivan completes the Hammer drone development programme.",
+      "participants": [
+        "ivan-vanko",
+        "hammer-drone-development-project",
+        "hammer-drones"
+      ],
+      "evidence": "inferred",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-ivan-drone-development"
+      ]
+    },
+    {
+      "id": "im2-war-machine-transformation",
+      "type": "transformation",
+      "description": "The Mark II armour undergoes military modifications incorporating Hammer's weapons package.",
+      "participants": [
+        "mark-ii-armour",
+        "hammer-mark-ii-weapons-package",
+        "united-states-air-force",
+        "hammer-industries"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im2-military-weapons-selection"
+      ]
+    },
+    {
+      "id": "im2-mark-vi-construction",
+      "type": "construction",
+      "description": "Tony constructs the Mark VI armour.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "im2-ivan-tony-call",
+      "type": "communication",
+      "description": "Ivan contacts Tony by telephone.",
+      "participants": [
+        "ivan-vanko",
+        "tony-stark"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im2-tony-ivan-survival-discovery",
+      "type": "discovery",
+      "description": "Tony discovers that Ivan survived the prison explosion.",
+      "participants": [
+        "tony-stark",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-ivan-prison-escape",
+        "im2-ivan-tony-call"
+      ]
+    },
+    {
+      "id": "im2-ivan-stark-threat",
+      "type": "threat",
+      "description": "Ivan threatens Tony with imminent retaliation against the Stark legacy.",
+      "participants": [
+        "ivan-vanko",
+        "tony-stark"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im2-tony-call-trace",
+      "type": "investigation",
+      "description": "Tony attempts to trace Ivan's telephone call.",
+      "participants": [
+        "tony-stark",
+        "ivan-vanko",
+        "jarvis-ai"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im2-tony-new-reactor-equipping",
+      "type": "equipping",
+      "description": "Tony installs the new-element-powered reactor in his chest.",
+      "participants": [
+        "tony-stark",
+        "tony-second-miniature-arc-reactor",
+        "tony-new-element-reactor-core"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-new-element-core-modification"
+      ],
+      "notes": "Reactor identity retained provisionally; replacement of the entire assembly has not been ruled out."
+    },
+    {
+      "id": "im2-tony-mark-vi-expo-departure",
+      "type": "departure",
+      "description": "Tony equips the Mark VI armour and departs for Stark Expo.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-mark-vi-construction",
+        "im2-tony-new-reactor-equipping",
+        "im2-ivan-stark-threat"
+      ]
+    }
+  ]
+}

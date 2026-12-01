@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "id": "hulk-banner-first-reversion",
+      "type": "transformation",
+      "description": "Banner returns to human form following his initial transformation.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "hulk-banner-first-transformation"
+      ]
+    },
+    {
+      "id": "hulk-betty-hospitalisation",
+      "type": "hospitalisation",
+      "description": "Betty receives hospital treatment for her laboratory injuries.",
+      "participants": [
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "hulk-hospital",
+      "follows": [
+        "hulk-betty-laboratory-injury"
+      ]
+    },
+    {
+      "id": "hulk-banner-hospital-visit",
+      "type": "visit",
+      "description": "Bruce visits Betty in hospital.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "hulk-hospital",
+      "follows": [
+        "hulk-banner-first-reversion",
+        "hulk-betty-hospitalisation"
+      ]
+    },
+    {
+      "id": "hulk-ross-hospital-confrontation",
+      "type": "encounter",
+      "description": "Thaddeus confronts Bruce at the hospital.",
+      "participants": [
+        "thaddeus-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "hulk-hospital",
+      "follows": [
+        "hulk-banner-hospital-visit"
+      ]
+    },
+    {
+      "id": "hulk-banner-hospital-departure",
+      "type": "departure",
+      "description": "Bruce leaves the hospital.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "hulk-hospital",
+      "follows": [
+        "hulk-ross-hospital-confrontation"
+      ]
+    },
+    {
+      "id": "hulk-ross-banner-pursuit",
+      "type": "pursuit",
+      "description": "Ross conducts an extended investigation and pursuit of Banner.",
+      "participants": [
+        "thaddeus-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "events": [
+        {
+          "id": "hulk-military-hideout-searches",
+          "type": "search",
+          "description": "Military personnel search locations previously occupied by Banner.",
+          "participants": [
+            "bruce-banner"
+          ],
+          "evidence": "observed",
+          "notes": "Banner is associated as the target of the searches; his presence during them is not established."
+        },
+        {
+          "id": "hulk-ross-evidence-compilation",
+          "type": "investigation",
+          "description": "Ross compiles and reviews evidence of reported Hulk sightings and Banner's movements.",
+          "participants": [
+            "thaddeus-ross",
+            "bruce-banner",
+            "ross-banner-investigation-records"
+          ],
+          "evidence": "observed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "im-shrapnel-treatment",
+      "type": "medical-treatment",
+      "description": "Ho Yinsen surgically removes shrapnel from Tony Stark's body.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark"
+      ],
+      "evidence": "reported",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-tony-capture"
+      ]
+    },
+    {
+      "id": "im-electromagnet-installation",
+      "type": "installation",
+      "description": "Yinsen installs an electromagnet in Tony's chest to prevent remaining shrapnel from reaching his heart.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark",
+        "tony-chest-electromagnet"
+      ],
+      "evidence": "reported",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-shrapnel-treatment"
+      ]
+    },
+    {
+      "id": "im-battery-connection",
+      "type": "connection",
+      "description": "Yinsen connects the electromagnet to an external car battery.",
+      "participants": [
+        "ho-yinsen",
+        "tony-chest-electromagnet",
+        "tony-external-car-battery"
+      ],
+      "evidence": "inferred",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-electromagnet-installation"
+      ]
+    },
+    {
+      "id": "im-cave-awakening",
+      "type": "awakening",
+      "description": "Tony regains consciousness in the Ten Rings' cave.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-battery-connection"
+      ]
+    },
+    {
+      "id": "im-electromagnet-discovery",
+      "type": "discovery",
+      "description": "Tony discovers the electromagnet and its external power supply.",
+      "participants": [
+        "tony-stark",
+        "tony-chest-electromagnet",
+        "tony-external-car-battery"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-cave-awakening"
+      ]
+    },
+    {
+      "id": "im-yinsen-medical-explanation",
+      "type": "explanation",
+      "description": "Yinsen explains Tony's injuries, his treatment and the purpose of the electromagnet.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark",
+        "tony-chest-electromagnet"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave",
+      "follows": [
+        "im-electromagnet-discovery"
+      ]
+    },
+    {
+      "id": "im-yinsen-bern-recollection",
+      "type": "recollection",
+      "description": "Yinsen recalls having previously met Tony at a conference in Bern.",
+      "participants": [
+        "ho-yinsen",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-captivity-cave"
+    },
+    {
+      "id": "im-bern-encounter",
+      "type": "encounter",
+      "description": "Tony and Yinsen meet at a technical conference in Bern, according to Yinsen.",
+      "participants": [
+        "tony-stark",
+        "ho-yinsen"
+      ],
+      "evidence": "reported",
+      "location": "bern"
+    }
+  ]
+}

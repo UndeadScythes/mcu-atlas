@@ -1,0 +1,318 @@
+{
+  "events": [
+    {
+      "id": "avengers-stark-rogers-engine-repair-assignment",
+      "type": "assignment",
+      "description": "Tony and Steve undertake the restoration of Engine Three.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "helicarrier-64-engine-three"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-helicarrier-engine-three-failure"
+      ]
+    },
+    {
+      "id": "avengers-stark-mark-vi-deployment",
+      "type": "equipment",
+      "description": "Tony equips his Mark VI armour to perform the repairs.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-stark-rogers-engine-repair-assignment"
+      ]
+    },
+    {
+      "id": "avengers-stark-engine-three-inspection",
+      "type": "inspection",
+      "description": "Tony inspects the damaged engine and identifies the obstruction preventing its operation.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "helicarrier-64-engine-three"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-stark-mark-vi-deployment"
+      ]
+    },
+    {
+      "id": "avengers-rogers-engine-control-access",
+      "type": "access",
+      "description": "Steve reaches the engine's associated controls.",
+      "participants": [
+        "steve-rogers",
+        "helicarrier-64-engine-three"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-stark-rogers-engine-repair-assignment"
+      ]
+    },
+    {
+      "id": "avengers-barton-helicarrier-system-sabotage",
+      "type": "sabotage",
+      "description": "Barton compromises the Helicarrier's computer systems.",
+      "participants": [
+        "clint-barton",
+        "shield-computer-network"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-barton-assault-team-boarding"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-engine-one-failure",
+      "type": "failure",
+      "description": "Engine One loses power following Barton's sabotage.",
+      "participants": [
+        "helicarrier-64-engine-one",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "causedBy": [
+        "avengers-barton-helicarrier-system-sabotage"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-uncontrolled-descent",
+      "type": "descent",
+      "description": "The Helicarrier begins losing altitude uncontrollably.",
+      "participants": [
+        "shield-helicarrier-64",
+        "helicarrier-64-engine-three",
+        "helicarrier-64-engine-one"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-helicarrier-engine-one-failure",
+        "avengers-helicarrier-engine-three-failure"
+      ]
+    },
+    {
+      "id": "avengers-rogers-engine-repair-defence",
+      "type": "combat",
+      "description": "Steve confronts hostile personnel interfering with the repair effort.",
+      "participants": [
+        "steve-rogers",
+        "loki-invasion-support-group"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-rogers-engine-control-access"
+      ]
+    },
+    {
+      "id": "avengers-stark-engine-three-manual-restart",
+      "type": "repair",
+      "description": "Tony manually accelerates Engine Three's rotor.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "helicarrier-64-engine-three"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-stark-engine-three-inspection"
+      ]
+    },
+    {
+      "id": "avengers-rogers-engine-control-operation",
+      "type": "operation",
+      "description": "Steve operates the engine controls to assist Tony's escape from the rotor.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark",
+        "helicarrier-64-engine-three"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-rogers-engine-repair-defence",
+        "avengers-stark-engine-three-manual-restart"
+      ]
+    },
+    {
+      "id": "avengers-stark-engine-rotor-escape",
+      "type": "escape",
+      "description": "Tony escapes the rotating engine assembly.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "helicarrier-64-engine-three"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-rogers-engine-control-operation"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-engine-three-restoration",
+      "type": "restoration",
+      "description": "Engine Three resumes operation.",
+      "participants": [
+        "helicarrier-64-engine-three",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-stark-engine-three-manual-restart"
+      ]
+    },
+    {
+      "id": "avengers-helicarrier-flight-stabilisation",
+      "type": "stabilisation",
+      "description": "The Helicarrier regains sufficiently stable flight.",
+      "participants": [
+        "shield-helicarrier-64",
+        "helicarrier-64-engine-three"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-helicarrier-uncontrolled-descent",
+        "avengers-helicarrier-engine-three-restoration"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-barton-helicarrier-encounter",
+      "type": "encounter",
+      "description": "Natasha intercepts Barton aboard the Helicarrier.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-barton-helicarrier-system-sabotage"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-barton-helicarrier-battle",
+      "type": "battle",
+      "description": "Natasha and Barton engage in combat.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-romanoff-barton-helicarrier-encounter"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-barton-head-impact",
+      "type": "impact",
+      "description": "Natasha strikes Barton's head during their confrontation.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-romanoff-barton-helicarrier-battle"
+      ]
+    },
+    {
+      "id": "avengers-barton-mind-control-termination",
+      "type": "termination",
+      "description": "Loki's control over Barton ends.",
+      "participants": [
+        "clint-barton",
+        "loki"
+      ],
+      "evidence": "inferred",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-barton-mind-control",
+        "avengers-romanoff-barton-head-impact"
+      ],
+      "notes": "Precise moment and mechanism unresolved."
+    },
+    {
+      "id": "avengers-romanoff-barton-incapacitation",
+      "type": "incapacitation",
+      "description": "Natasha renders Barton unconscious.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-helicarrier-assault"
+      ],
+      "follows": [
+        "avengers-romanoff-barton-head-impact"
+      ]
+    }
+  ]
+}

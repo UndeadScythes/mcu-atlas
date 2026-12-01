@@ -1,0 +1,167 @@
+{
+  "events": [
+    {
+      "id": "hulk-sterns-animal-experiments",
+      "type": "experiment",
+      "description": "Sterns conducts experiments on animals using Banner-derived blood, with adverse outcomes.",
+      "participants": [
+        "samuel-sterns",
+        "sterns-replicated-banner-blood"
+      ],
+      "evidence": "reported",
+      "location": "sterns-laboratory"
+    },
+    {
+      "id": "hulk-sterns-blood-replication",
+      "type": "replication",
+      "description": "Sterns produces a substantial quantity of blood derived from Banner's original sample.",
+      "participants": [
+        "samuel-sterns",
+        "banner-blue-blood-sample",
+        "sterns-replicated-banner-blood",
+        "sterns-banner-blood-stockpile"
+      ],
+      "evidence": "reported",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-banner-blue-blood-dispatch"
+      ],
+      "notes": "The original sample's subsequent fate and precise replication method are unknown."
+    },
+    {
+      "id": "hulk-sterns-antidote-development",
+      "type": "development",
+      "description": "Sterns develops an experimental antidote for Banner's condition.",
+      "participants": [
+        "samuel-sterns",
+        "sterns-experimental-antidote"
+      ],
+      "evidence": "reported",
+      "location": "sterns-laboratory"
+    },
+    {
+      "id": "hulk-banner-treatment-procedure",
+      "type": "experiment",
+      "description": "Banner undergoes Sterns's experimental treatment.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross",
+        "samuel-sterns",
+        "sterns-dialysis-apparatus"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-banner-treatment-consent",
+        "hulk-sterns-animal-experiments",
+        "hulk-sterns-blood-replication",
+        "hulk-sterns-antidote-development"
+      ],
+      "events": [
+        {
+          "id": "hulk-banner-induced-transformation",
+          "type": "transformation",
+          "description": "Sterns deliberately induces Banner's transformation into Hulk.",
+          "participants": [
+            "bruce-banner",
+            "samuel-sterns"
+          ],
+          "evidence": "observed",
+          "location": "sterns-laboratory"
+        },
+        {
+          "id": "hulk-betty-treatment-intervention",
+          "type": "intervention",
+          "description": "Betty intervenes during the procedure, urging Sterns to administer the antidote.",
+          "participants": [
+            "betty-ross",
+            "samuel-sterns",
+            "bruce-banner"
+          ],
+          "evidence": "observed",
+          "location": "sterns-laboratory",
+          "follows": [
+            "hulk-banner-induced-transformation"
+          ]
+        },
+        {
+          "id": "hulk-sterns-antidote-administration",
+          "type": "administration",
+          "description": "Sterns administers the experimental antidote to Banner.",
+          "participants": [
+            "samuel-sterns",
+            "bruce-banner",
+            "sterns-experimental-antidote",
+            "banner-antidote-dose"
+          ],
+          "evidence": "observed",
+          "location": "sterns-laboratory",
+          "follows": [
+            "hulk-banner-induced-transformation"
+          ]
+        },
+        {
+          "id": "hulk-banner-treatment-reversion",
+          "type": "transformation",
+          "description": "Banner returns to human form following administration of the antidote.",
+          "participants": [
+            "bruce-banner"
+          ],
+          "evidence": "observed",
+          "location": "sterns-laboratory",
+          "follows": [
+            "hulk-sterns-antidote-administration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hulk-sterns-treatment-assessment",
+      "type": "assessment",
+      "description": "Sterns discusses the procedure's outcome and uncertain long-term effectiveness.",
+      "participants": [
+        "samuel-sterns",
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-banner-treatment-reversion"
+      ]
+    },
+    {
+      "id": "hulk-sterns-blood-stockpile-revelation",
+      "type": "revelation",
+      "description": "Sterns reveals his replicated blood stockpile to Banner and Betty.",
+      "participants": [
+        "samuel-sterns",
+        "bruce-banner",
+        "betty-ross",
+        "sterns-banner-blood-stockpile",
+        "sterns-replicated-banner-blood"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-sterns-blood-replication",
+        "hulk-banner-treatment-reversion"
+      ]
+    },
+    {
+      "id": "hulk-banner-blood-destruction-demand",
+      "type": "demand",
+      "description": "Banner insists that the blood stockpile must be destroyed.",
+      "participants": [
+        "bruce-banner",
+        "samuel-sterns",
+        "sterns-banner-blood-stockpile"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-sterns-blood-stockpile-revelation"
+      ]
+    }
+  ]
+}

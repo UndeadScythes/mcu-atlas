@@ -1,0 +1,82 @@
+{
+  "entities": [
+    {
+      "id": "riri-williams",
+      "type": "character",
+      "name": "Riri Williams",
+      "universe": "sacred"
+    },
+    {
+      "id": "natalie-washington",
+      "type": "character",
+      "name": "Natalie Washington",
+      "universe": "sacred"
+    },
+    {
+      "id": "dean-choi",
+      "type": "character",
+      "name": "Dean Choi",
+      "universe": "sacred"
+    },
+    {
+      "id": "riri-mit-prototype-armour",
+      "type": "artefact",
+      "name": "Riri's MIT prototype armour",
+      "universe": "sacred"
+    }
+  ],
+  "events": [
+    {
+      "id": "riri-natalie-video-recording",
+      "type": "recording",
+      "description": "Riri and Natalie record a video discussing their ambitions and hopes.",
+      "participants": [
+        "riri-williams",
+        "natalie-washington"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "riri-sells-academic-assignments",
+      "type": "sale",
+      "description": "Riri sells completed academic assignments to students to fund her research.",
+      "participants": [
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "riri-mit-laboratory-accident",
+      "type": "accident",
+      "description": "Riri's prototype armour malfunctions during development, damaging laboratory equipment and injuring a professor.",
+      "participants": [
+        "riri-williams",
+        "riri-mit-prototype-armour",
+        "mit"
+      ],
+      "location": "mit",
+      "evidence": "observed"
+    },
+    {
+      "id": "riri-expelled-from-mit",
+      "type": "expulsion",
+      "description": "Dean Choi rejects Riri's request for a grant extension and expels her from MIT.",
+      "participants": [
+        "riri-williams",
+        "dean-choi",
+        "mit"
+      ],
+      "location": "mit",
+      "evidence": "observed",
+      "follows": [
+        "riri-mit-laboratory-accident",
+        "riri-sells-academic-assignments"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "The laboratory accident occurred the previous day."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "events": [
+    {
+      "id": "im2-ivan-envelope-transfer",
+      "type": "transfer",
+      "description": "Ivan receives an envelope from an unidentified associate.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-false-passport",
+        "ivan-monaco-travel-documents"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im2-ivan-travel-document-examination",
+      "type": "examination",
+      "description": "Ivan examines the envelope contents, including a false passport and travel documentation for Monaco.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-false-passport",
+        "ivan-monaco-travel-documents"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-ivan-envelope-transfer"
+      ]
+    },
+    {
+      "id": "im2-tony-happy-boxing",
+      "type": "training",
+      "description": "Tony and Happy participate in a boxing session.",
+      "participants": [
+        "tony-stark",
+        "happy-hogan"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-pepper-succession-paperwork",
+      "type": "presentation",
+      "description": "Pepper presents Tony with corporate succession paperwork.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "stark-corporate-succession-documents"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-pepper-ceo-appointment"
+      ]
+    },
+    {
+      "id": "im2-natalie-introduction",
+      "type": "introduction",
+      "description": "Natasha introduces herself to Tony as Natalie Rushman.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-tony-succession-signing",
+      "type": "signing",
+      "description": "Tony signs the corporate paperwork.",
+      "participants": [
+        "tony-stark",
+        "stark-corporate-succession-documents"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-pepper-succession-paperwork"
+      ]
+    },
+    {
+      "id": "im2-natasha-boxing-demonstration",
+      "type": "demonstration",
+      "description": "Natasha demonstrates her combat proficiency by overpowering Happy during their boxing session.",
+      "participants": [
+        "natasha-romanoff",
+        "happy-hogan"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-tony-natalie-research",
+      "type": "research",
+      "description": "Tony researches Natalie's apparent personal and professional history.",
+      "participants": [
+        "tony-stark",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "notes": "The accuracy of the cover biography is not established."
+    },
+    {
+      "id": "im2-tony-assistant-intention",
+      "type": "statement",
+      "description": "Tony expresses his intention to recruit Natalie as his personal assistant.",
+      "participants": [
+        "tony-stark",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-natasha-assistant-appointment",
+      "type": "appointment",
+      "description": "Natasha becomes Tony's personal assistant.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im2-tony-assistant-intention"
+      ]
+    }
+  ]
+}

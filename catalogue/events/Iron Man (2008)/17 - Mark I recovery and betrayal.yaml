@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "im-mark-i-recovery",
+      "type": "recovery",
+      "description": "Ten Rings members recover the scattered remains of the Mark I armour.",
+      "participants": [
+        "ten-rings",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan",
+      "follows": [
+        "im-mark-i-crash"
+      ]
+    },
+    {
+      "id": "im-mark-i-reassembly",
+      "type": "assembly",
+      "description": "The recovered components are partially reassembled.",
+      "participants": [
+        "ten-rings",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-recovery-camp",
+      "follows": [
+        "im-mark-i-recovery"
+      ]
+    },
+    {
+      "id": "im-stane-afghanistan-journey",
+      "type": "journey",
+      "description": "Obadiah travels to meet Raza in Afghanistan.",
+      "participants": [
+        "obadiah-stane",
+        "raza"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "im-raza-mark-i-revelation",
+      "type": "revelation",
+      "description": "Raza reveals his possession of the Mark I armour to Obadiah.",
+      "participants": [
+        "raza",
+        "obadiah-stane",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-recovery-camp"
+    },
+    {
+      "id": "im-raza-armour-proposal",
+      "type": "proposal",
+      "description": "Raza proposes supplying Obadiah with armour technology in exchange for a force of armoured soldiers.",
+      "participants": [
+        "raza",
+        "obadiah-stane",
+        "mark-i-armour"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-recovery-camp"
+    },
+    {
+      "id": "im-raza-incapacitation",
+      "type": "incapacitation",
+      "description": "Obadiah incapacitates Raza using a sonic device.",
+      "participants": [
+        "obadiah-stane",
+        "raza",
+        "stane-sonic-device"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-recovery-camp"
+    },
+    {
+      "id": "im-stane-elimination-order",
+      "type": "instruction",
+      "description": "Obadiah orders his men to eliminate the Ten Rings members present.",
+      "participants": [
+        "obadiah-stane",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-recovery-camp"
+    },
+    {
+      "id": "im-stane-camp-attack",
+      "type": "attack",
+      "description": "Obadiah's men attack the Ten Rings members.",
+      "participants": [
+        "obadiah-stane",
+        "ten-rings"
+      ],
+      "evidence": "observed",
+      "location": "ten-rings-recovery-camp"
+    },
+    {
+      "id": "im-stane-mark-i-acquisition",
+      "type": "acquisition",
+      "description": "Obadiah acquires the recovered Mark I armour.",
+      "participants": [
+        "obadiah-stane",
+        "mark-i-armour"
+      ],
+      "evidence": "inferred",
+      "location": "ten-rings-recovery-camp"
+    },
+    {
+      "id": "im-mark-i-stark-transport",
+      "type": "journey",
+      "description": "The recovered armour is transported to Stark Industries.",
+      "participants": [
+        "mark-i-armour",
+        "stark-industries"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im-stane-mark-i-acquisition"
+      ]
+    },
+    {
+      "id": "im-iron-monger-project",
+      "type": "development",
+      "description": "Obadiah establishes a project to develop a larger powered armour implementation.",
+      "participants": [
+        "obadiah-stane",
+        "stark-industries",
+        "iron-monger-armour-design"
+      ],
+      "evidence": "inferred",
+      "location": "stark-industries-headquarters"
+    },
+    {
+      "id": "im-iron-monger-development",
+      "type": "development",
+      "description": "Stark Industries personnel develop the Iron Monger armour using the recovered Mark I as a technological reference.",
+      "participants": [
+        "stark-industries",
+        "mark-i-armour",
+        "iron-monger-armour",
+        "iron-monger-armour-design"
+      ],
+      "evidence": "inferred",
+      "location": "stark-industries-headquarters"
+    }
+  ]
+}

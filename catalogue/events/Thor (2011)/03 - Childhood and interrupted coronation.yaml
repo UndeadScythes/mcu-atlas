@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "thor-odin-war-account",
+      "type": "account",
+      "description": "Odin recounts the Asgardian–Frost Giant war to Thor and Loki.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki",
+        "casket-of-ancient-winters"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-odin-casket-seizure"
+      ],
+      "notes": "Account concerns the existing thor-asgard-jotunheim-war event."
+    },
+    {
+      "id": "thor-childhood-frost-giant-hostility",
+      "type": "expression",
+      "description": "Young Thor expresses his ambition to destroy the remaining Frost Giants.",
+      "participants": [
+        "thor-odinson",
+        "odin",
+        "loki",
+        "frost-giants"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault"
+    },
+    {
+      "id": "thor-odin-kingship-teaching",
+      "type": "teaching",
+      "description": "Odin teaches his sons that a wise ruler should avoid seeking war while remaining prepared for it.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault"
+    },
+    {
+      "id": "thor-odin-succession-discussion",
+      "type": "discussion",
+      "description": "Odin explains that either son could become king, but only one can occupy the throne.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault"
+    },
+    {
+      "id": "thor-coronation-ceremony",
+      "type": "ceremony",
+      "description": "Asgard holds a ceremony intended to install Thor as king.",
+      "participants": [
+        "thor-odinson",
+        "odin",
+        "loki",
+        "frigga",
+        "mjolnir",
+        "gungnir"
+      ],
+      "evidence": "observed",
+      "location": "asgard-throne-room",
+      "follows": [
+        "thor-odin-succession-discussion"
+      ],
+      "notes": "Accession was not completed.",
+      "events": [
+        {
+          "id": "thor-coronation-oath",
+          "type": "oath",
+          "description": "Thor undertakes the obligations presented to him by Odin during the ceremony.",
+          "participants": [
+            "thor-odinson",
+            "odin"
+          ],
+          "evidence": "observed"
+        },
+        {
+          "id": "thor-coronation-interruption",
+          "type": "interruption",
+          "description": "Odin interrupts Thor's coronation after detecting the Frost Giants' presence.",
+          "participants": [
+            "odin",
+            "thor-odinson"
+          ],
+          "evidence": "observed",
+          "follows": [
+            "thor-frost-giant-vault-intrusion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thor-frost-giant-vault-intrusion",
+      "type": "intrusion",
+      "description": "Frost Giants enter Odin's weapons vault and attempt to retrieve the Casket of Ancient Winters.",
+      "participants": [
+        "frost-giants",
+        "casket-of-ancient-winters"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault"
+    },
+    {
+      "id": "thor-destroyer-activation",
+      "type": "activation",
+      "description": "The Destroyer activates in response to the intrusion.",
+      "participants": [
+        "destroyer"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "causedBy": [
+        "thor-frost-giant-vault-intrusion"
+      ]
+    },
+    {
+      "id": "thor-destroyer-vault-defence",
+      "type": "defence",
+      "description": "The Destroyer kills the intruding Frost Giants, preventing the theft of the Casket.",
+      "participants": [
+        "destroyer",
+        "frost-giants",
+        "casket-of-ancient-winters"
+      ],
+      "evidence": "observed",
+      "location": "odin-weapons-vault",
+      "follows": [
+        "thor-destroyer-activation"
+      ]
+    }
+  ]
+}

@@ -54,7 +54,10 @@
         "bifrost"
       ],
       "evidence": "observed",
-      "location": "new-mexico"
+      "location": "new-mexico",
+      "partOf": [
+        "thor-banishment-journey"
+      ]
     },
     {
       "id": "thor-research-vehicle-collision",

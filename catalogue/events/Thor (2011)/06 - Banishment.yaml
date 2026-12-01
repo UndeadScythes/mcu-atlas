@@ -1,0 +1,138 @@
+{
+  "events": [
+    {
+      "id": "thor-odin-expedition-confrontation",
+      "type": "encounter",
+      "description": "Odin confronts Thor over his actions on Jotunheim.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-jotunheim-expedition-return"
+      ]
+    },
+    {
+      "id": "thor-odin-kingship-rejection",
+      "type": "declaration",
+      "description": "Odin declares Thor unworthy of his title and responsibilities.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory"
+    },
+    {
+      "id": "thor-odin-mjolnir-confiscation",
+      "type": "confiscation",
+      "description": "Odin takes Mjölnir from Thor.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory"
+    },
+    {
+      "id": "thor-power-deprivation",
+      "type": "deprivation",
+      "description": "Odin deprives Thor of his extraordinary powers.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "notes": "Mechanism and species implications unresolved."
+    },
+    {
+      "id": "thor-armour-removal",
+      "type": "removal",
+      "description": "Thor's armour disappears during Odin's punishment.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "notes": "Disappearance does not establish destruction."
+    },
+    {
+      "id": "thor-banishment",
+      "type": "banishment",
+      "description": "Odin banishes Thor from Asgard to Earth.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-odin-expedition-confrontation"
+      ]
+    },
+    {
+      "id": "thor-banishment-journey",
+      "type": "journey",
+      "description": "Thor travels from Asgard to Earth through the Bifrost.",
+      "participants": [
+        "thor-odinson",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "thor-banishment",
+        "thor-power-deprivation"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-worthiness-enchantment",
+      "type": "enchantment",
+      "description": "Odin enchants Mjölnir, making possession of Thor's power conditional upon worthiness.",
+      "participants": [
+        "odin",
+        "mjolnir",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-odin-mjolnir-confiscation"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-earth-journey",
+      "type": "journey",
+      "description": "Odin sends Mjölnir to Earth through the Bifrost.",
+      "participants": [
+        "odin",
+        "mjolnir",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "thor-mjolnir-worthiness-enchantment"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-earth-impact",
+      "type": "impact",
+      "description": "Mjölnir strikes the ground in New Mexico, forming a crater.",
+      "participants": [
+        "mjolnir",
+        "mjolnir-new-mexico-crater"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "follows": [
+        "thor-mjolnir-earth-journey"
+      ]
+    }
+  ]
+}

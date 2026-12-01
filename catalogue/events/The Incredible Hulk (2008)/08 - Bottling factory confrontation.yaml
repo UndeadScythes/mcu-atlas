@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "hulk-factory-confrontation",
+      "type": "encounter",
+      "description": "The hostile factory workers corner and attack Banner.",
+      "participants": [
+        "bruce-banner",
+        "porto-verde-hostile-workers"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-banner-factory-flight"
+      ]
+    },
+    {
+      "id": "hulk-factory-transformation",
+      "type": "transformation",
+      "description": "Banner transforms into Hulk during the confrontation.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "causedBy": [
+        "hulk-factory-confrontation"
+      ]
+    },
+    {
+      "id": "hulk-factory-workers-defeat",
+      "type": "defeat",
+      "description": "Hulk overpowers the hostile workers.",
+      "participants": [
+        "bruce-banner",
+        "porto-verde-hostile-workers"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-factory-transformation"
+      ]
+    },
+    {
+      "id": "hulk-factory-military-engagement",
+      "type": "encounter",
+      "description": "The military capture team engages Hulk inside the factory.",
+      "participants": [
+        "bruce-banner",
+        "ross-banner-capture-team",
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ],
+      "follows": [
+        "hulk-factory-transformation"
+      ]
+    },
+    {
+      "id": "hulk-factory-damage",
+      "type": "damage",
+      "description": "Hulk damages factory equipment during the confrontation.",
+      "participants": [
+        "bruce-banner",
+        "porto-verde-bottling-factory"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory"
+    },
+    {
+      "id": "hulk-blonsky-first-hulk-encounter",
+      "type": "encounter",
+      "description": "Blonsky directly encounters Banner in his transformed state.",
+      "participants": [
+        "bruce-banner",
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "partOf": [
+        "hulk-factory-military-engagement"
+      ]
+    },
+    {
+      "id": "hulk-factory-escape",
+      "type": "escape",
+      "description": "Hulk escapes the factory, defeating the attempted capture.",
+      "participants": [
+        "bruce-banner",
+        "ross-banner-capture-team"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-factory-military-engagement"
+      ]
+    },
+    {
+      "id": "hulk-banner-guatemala-journey",
+      "type": "journey",
+      "description": "Banner travels from Brazil to Guatemala following his escape.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "inferred",
+      "location": "unknown",
+      "from": {
+        "location": "brazil"
+      },
+      "to": {
+        "location": "guatemala"
+      },
+      "follows": [
+        "hulk-factory-escape"
+      ]
+    },
+    {
+      "id": "hulk-banner-guatemala-reversion",
+      "type": "transformation",
+      "description": "Banner returns to human form before awakening in Guatemala.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "inferred",
+      "location": "unknown",
+      "follows": [
+        "hulk-factory-transformation"
+      ],
+      "notes": "Location and ordering relative to the journey are unknown."
+    },
+    {
+      "id": "hulk-banner-guatemala-awakening",
+      "type": "awakening",
+      "description": "Banner awakens in Guatemala.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "guatemala",
+      "follows": [
+        "hulk-banner-guatemala-journey",
+        "hulk-banner-guatemala-reversion"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "events": [
+    {
+      "id": "hulk-betty-cave-refuge",
+      "type": "refuge",
+      "description": "Hulk carries Betty into a cave to shelter from the storm.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "banner-betty-refuge-cave",
+      "follows": [
+        "hulk-culver-escape-with-betty"
+      ]
+    },
+    {
+      "id": "hulk-betty-consciousness-recovery",
+      "type": "recovery",
+      "description": "Betty regains consciousness while sheltered with Hulk.",
+      "participants": [
+        "betty-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-betty-refuge-cave",
+      "follows": [
+        "hulk-betty-cave-refuge"
+      ]
+    },
+    {
+      "id": "hulk-cave-thunder-reaction",
+      "type": "reaction",
+      "description": "Hulk reacts aggressively to the thunder.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-betty-refuge-cave"
+    },
+    {
+      "id": "hulk-betty-calms-hulk",
+      "type": "reassurance",
+      "description": "Betty reassures and calms Hulk.",
+      "participants": [
+        "betty-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-betty-refuge-cave",
+      "follows": [
+        "hulk-cave-thunder-reaction"
+      ]
+    },
+    {
+      "id": "hulk-cave-reversion",
+      "type": "transformation",
+      "description": "Banner returns to human form before the following morning.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "hulk-betty-cave-refuge"
+      ],
+      "notes": "Exact location and onset of reversion are not established."
+    },
+    {
+      "id": "hulk-blonsky-hospitalisation",
+      "type": "hospitalisation",
+      "description": "Blonsky receives hospital treatment for his critical injuries.",
+      "participants": [
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "blonsky-treatment-hospital",
+      "follows": [
+        "hulk-blonsky-critical-injury"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-medical-assessment",
+      "type": "assessment",
+      "description": "Medical personnel assess Blonsky's extensive injuries and unusual physiological condition.",
+      "participants": [
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "blonsky-treatment-hospital",
+      "follows": [
+        "hulk-blonsky-hospitalisation"
+      ]
+    },
+    {
+      "id": "hulk-culver-student-witnessing",
+      "type": "observation",
+      "description": "Students Jack McGhee and Jim Wilson witness the Culver University battle.",
+      "participants": [
+        "jack-mcghee",
+        "jim-wilson"
+      ],
+      "evidence": "reported",
+      "location": "culver-university-campus",
+      "partOf": [
+        "hulk-culver-battle"
+      ]
+    },
+    {
+      "id": "hulk-culver-eyewitness-interview",
+      "type": "interview",
+      "description": "McGhee and Wilson provide eyewitness accounts to the news media.",
+      "participants": [
+        "jack-mcghee",
+        "jim-wilson",
+        "culver-battle-news-report"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-culver-student-witnessing"
+      ]
+    },
+    {
+      "id": "hulk-culver-news-broadcast",
+      "type": "broadcast",
+      "description": "News coverage of the Culver University battle is broadcast.",
+      "participants": [
+        "culver-battle-news-report"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-culver-eyewitness-interview",
+        "hulk-culver-battle"
+      ]
+    }
+  ]
+}

@@ -19,12 +19,15 @@
       "participants": [
         "nick-fury",
         "tony-stark",
-        "natasha-avengers-assessment"
+        "natasha-avengers-assessment",
+        "culver-battle-news-report"
       ],
       "evidence": "observed",
       "follows": [
-        "im2-natasha-avengers-assessment"
-      ]
+        "im2-natasha-avengers-assessment",
+        "hulk-culver-battle"
+      ],
+      "notes": "Television displays coverage of the Culver battle; whether live or replayed, and whether either attendee watched, is not established."
     },
     {
       "id": "im2-avengers-assessment-revelation",

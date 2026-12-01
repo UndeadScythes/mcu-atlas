@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "im2-fury-donut-encounter",
+      "type": "encounter",
+      "description": "Fury encounters Tony at Randy's Donuts.",
+      "participants": [
+        "nick-fury",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "randys-donuts",
+      "follows": [
+        "im2-tony-rhodes-combat"
+      ]
+    },
+    {
+      "id": "im2-shield-donut-security",
+      "type": "security",
+      "description": "S.H.I.E.L.D. agents secure the surrounding area.",
+      "participants": [
+        "shield",
+        "nick-fury"
+      ],
+      "evidence": "reported",
+      "location": "randys-donuts"
+    },
+    {
+      "id": "im2-natasha-monitoring-assignment",
+      "type": "assignment",
+      "description": "Fury assigns Natasha to covertly monitor Tony following the discovery of his illness.",
+      "participants": [
+        "nick-fury",
+        "natasha-romanoff",
+        "tony-stark",
+        "shield"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-natasha-stark-infiltration",
+      "type": "infiltration",
+      "description": "Natasha infiltrates Stark Industries under the identity of Natalie Rushman.",
+      "participants": [
+        "natasha-romanoff",
+        "stark-industries",
+        "shield"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "im2-natasha-monitoring-assignment"
+      ]
+    },
+    {
+      "id": "im2-natasha-shield-revelation",
+      "type": "revelation",
+      "description": "Natasha reveals her identity as a S.H.I.E.L.D. agent to Tony.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "randys-donuts",
+      "follows": [
+        "im2-natasha-stark-infiltration",
+        "im2-natasha-assistant-appointment"
+      ]
+    },
+    {
+      "id": "im2-fury-mark-ii-question",
+      "type": "questioning",
+      "description": "Fury questions how Rhodes was able to acquire the Mark II armour.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "randys-donuts"
+    },
+    {
+      "id": "im2-natasha-armour-security-statement",
+      "type": "statement",
+      "description": "Natasha explains that unauthorised access to Tony's armour should be prevented by its security mechanisms.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "randys-donuts",
+      "follows": [
+        "im2-fury-mark-ii-question"
+      ]
+    },
+    {
+      "id": "im2-natasha-lithium-treatment",
+      "type": "treatment",
+      "description": "Natasha administers lithium dioxide to Tony.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark",
+        "lithium-dioxide"
+      ],
+      "evidence": "observed",
+      "location": "randys-donuts"
+    },
+    {
+      "id": "im2-tony-temporary-relief",
+      "type": "recovery",
+      "description": "Tony experiences temporary symptomatic relief from the effects of palladium poisoning.",
+      "participants": [
+        "tony-stark",
+        "lithium-dioxide",
+        "palladium"
+      ],
+      "evidence": "observed",
+      "location": "randys-donuts",
+      "causedBy": [
+        "im2-natasha-lithium-treatment"
+      ]
+    },
+    {
+      "id": "im2-fury-treatment-limits",
+      "type": "statement",
+      "description": "Fury informs Tony that his condition cannot be permanently resolved through this treatment.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "lithium-dioxide"
+      ],
+      "evidence": "observed",
+      "location": "randys-donuts",
+      "follows": [
+        "im2-natasha-lithium-treatment"
+      ]
+    }
+  ]
+}

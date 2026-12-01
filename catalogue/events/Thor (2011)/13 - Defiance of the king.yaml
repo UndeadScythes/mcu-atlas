@@ -1,0 +1,239 @@
+{
+  "events": [
+    {
+      "id": "thor-companions-rescue-decision",
+      "type": "decision",
+      "description": "Sif and the Warriors Three decide to retrieve Thor from Earth despite Loki's orders.",
+      "participants": [
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-loki-banishment-reversal-refusal"
+      ]
+    },
+    {
+      "id": "thor-heimdall-rescue-discussion",
+      "type": "discussion",
+      "description": "Heimdall questions the companions about their willingness to defy Loki.",
+      "participants": [
+        "heimdall",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-companions-rescue-decision"
+      ]
+    },
+    {
+      "id": "thor-heimdall-rescue-facilitation",
+      "type": "facilitation",
+      "description": "Heimdall enables the companions to use the Bifrost by leaving its controls accessible.",
+      "participants": [
+        "heimdall",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-heimdall-rescue-discussion"
+      ]
+    },
+    {
+      "id": "thor-companions-earth-journey",
+      "type": "journey",
+      "description": "Sif and the Warriors Three travel to Earth through the Bifrost.",
+      "participants": [
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "enabledBy": [
+        "thor-heimdall-rescue-facilitation"
+      ]
+    },
+    {
+      "id": "thor-loki-heimdall-dismissal",
+      "type": "dismissal",
+      "description": "Loki dismisses Heimdall from his position as gatekeeper of Asgard.",
+      "participants": [
+        "loki",
+        "heimdall"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-companions-earth-journey"
+      ]
+    },
+    {
+      "id": "thor-heimdall-loyalty-release",
+      "type": "release",
+      "description": "Loki releases Heimdall from his obligation of loyalty to the throne.",
+      "participants": [
+        "loki",
+        "heimdall"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-loki-heimdall-dismissal"
+      ]
+    },
+    {
+      "id": "thor-heimdall-loki-attack",
+      "type": "attack",
+      "description": "Heimdall attempts to strike Loki following his dismissal.",
+      "participants": [
+        "heimdall",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-heimdall-loyalty-release"
+      ]
+    },
+    {
+      "id": "thor-loki-heimdall-freezing",
+      "type": "incapacitation",
+      "description": "Loki uses the Casket of Ancient Winters to freeze and incapacitate Heimdall.",
+      "participants": [
+        "loki",
+        "heimdall",
+        "casket-of-ancient-winters"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-heimdall-loki-attack"
+      ]
+    },
+    {
+      "id": "thor-loki-destroyer-command",
+      "type": "command",
+      "description": "Loki commands the Destroyer to kill Thor and his companions.",
+      "participants": [
+        "loki",
+        "destroyer",
+        "thor-odinson",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "asgard"
+    },
+    {
+      "id": "thor-destroyer-earth-journey",
+      "type": "journey",
+      "description": "The Destroyer travels to Earth through the Bifrost.",
+      "participants": [
+        "destroyer",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-loki-destroyer-command"
+      ]
+    },
+    {
+      "id": "thor-companions-earth-arrival",
+      "type": "arrival",
+      "description": "Sif and the Warriors Three arrive in New Mexico.",
+      "participants": [
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "partOf": [
+        "thor-companions-earth-journey"
+      ]
+    },
+    {
+      "id": "thor-shield-companions-observation",
+      "type": "observation",
+      "description": "S.H.I.E.L.D. personnel observe the newly arrived Asgardians.",
+      "participants": [
+        "shield",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-companions-earth-arrival"
+      ]
+    },
+    {
+      "id": "thor-companions-reunion",
+      "type": "encounter",
+      "description": "Thor reunites with Sif and the Warriors Three.",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-companions-earth-arrival"
+      ]
+    },
+    {
+      "id": "thor-companions-odin-survival-revelation",
+      "type": "revelation",
+      "description": "Thor's companions inform him that Odin remains alive.",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "warriors-three",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "partOf": [
+        "thor-companions-reunion"
+      ],
+      "follows": [
+        "thor-thor-odin-death-belief"
+      ]
+    }
+  ]
+}

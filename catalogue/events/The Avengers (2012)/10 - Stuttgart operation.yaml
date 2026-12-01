@@ -1,0 +1,249 @@
+{
+  "events": [
+    {
+      "id": "avengers-loki-stuttgart-gala-infiltration",
+      "type": "infiltration",
+      "description": "Loki enters a gala in Stuttgart disguised in civilian clothing.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart-gala-venue",
+      "follows": [
+        "avengers-stuttgart-operation-planning"
+      ]
+    },
+    {
+      "id": "avengers-loki-schafer-assault",
+      "type": "attack",
+      "description": "Loki assaults the scientist Heinrich Schäfer to obtain his biometric information.",
+      "participants": [
+        "loki",
+        "heinrich-schafer",
+        "loki-retinal-scanning-device"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart-gala-venue",
+      "follows": [
+        "avengers-loki-stuttgart-gala-infiltration"
+      ],
+      "notes": "Schäfer's fate not established."
+    },
+    {
+      "id": "avengers-schafer-retinal-data-acquisition",
+      "type": "acquisition",
+      "description": "Loki obtains and transmits Schäfer's retinal information using specialised equipment.",
+      "participants": [
+        "loki",
+        "heinrich-schafer",
+        "loki-retinal-scanning-device",
+        "schafer-retinal-data",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart-gala-venue",
+      "follows": [
+        "avengers-loki-schafer-assault"
+      ]
+    },
+    {
+      "id": "avengers-barton-iridium-vault-access",
+      "type": "access",
+      "description": "Barton gains access to the secured iridium storage facility using the transmitted information.",
+      "participants": [
+        "clint-barton",
+        "schafer-retinal-data"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart-iridium-storage-facility",
+      "enabledBy": [
+        "avengers-schafer-retinal-data-acquisition"
+      ]
+    },
+    {
+      "id": "avengers-barton-iridium-theft",
+      "type": "theft",
+      "description": "Barton steals the iridium required for Selvig's portal device.",
+      "participants": [
+        "clint-barton",
+        "stuttgart-iridium-sample"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart-iridium-storage-facility",
+      "follows": [
+        "avengers-barton-iridium-vault-access"
+      ]
+    },
+    {
+      "id": "avengers-loki-asgardian-appearance-restoration",
+      "type": "transformation",
+      "description": "Loki resumes his Asgardian armoured appearance.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "follows": [
+        "avengers-loki-schafer-assault"
+      ]
+    },
+    {
+      "id": "avengers-loki-crowd-confinement",
+      "type": "confinement",
+      "description": "Loki uses illusory duplicates to prevent the fleeing civilians from escaping.",
+      "participants": [
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart"
+    },
+    {
+      "id": "avengers-loki-subjugation-demand",
+      "type": "demand",
+      "description": "Loki demands that the assembled civilians kneel before him.",
+      "participants": [
+        "loki",
+        "stuttgart-defiant-civilian"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "follows": [
+        "avengers-loki-crowd-confinement"
+      ]
+    },
+    {
+      "id": "avengers-stuttgart-civilian-defiance",
+      "type": "refusal",
+      "description": "An elderly man refuses to submit to Loki.",
+      "participants": [
+        "stuttgart-defiant-civilian",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "follows": [
+        "avengers-loki-subjugation-demand"
+      ]
+    },
+    {
+      "id": "avengers-loki-civilian-attack-attempt",
+      "type": "attempt",
+      "description": "Loki attempts to strike the defiant civilian with his sceptre.",
+      "participants": [
+        "loki",
+        "stuttgart-defiant-civilian",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "follows": [
+        "avengers-stuttgart-civilian-defiance"
+      ]
+    },
+    {
+      "id": "avengers-rogers-civilian-rescue",
+      "type": "rescue",
+      "description": "Steve intercepts Loki's attack using his shield.",
+      "participants": [
+        "steve-rogers",
+        "stuttgart-defiant-civilian",
+        "loki",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "follows": [
+        "avengers-loki-civilian-attack-attempt",
+        "avengers-fury-rogers-deployment-order"
+      ]
+    },
+    {
+      "id": "avengers-rogers-loki-stuttgart-battle",
+      "type": "battle",
+      "description": "Steve engages Loki in combat.",
+      "participants": [
+        "steve-rogers",
+        "loki",
+        "captain-america-vibranium-shield",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "follows": [
+        "avengers-rogers-civilian-rescue"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-loki-surrender-demand",
+      "type": "demand",
+      "description": "Natasha demands Loki's surrender from aboard a Quinjet.",
+      "participants": [
+        "natasha-romanoff",
+        "loki",
+        "romanoff-stuttgart-quinjet"
+      ],
+      "evidence": "observed",
+      "location": "romanoff-stuttgart-quinjet"
+    },
+    {
+      "id": "avengers-stark-quinjet-audio-intervention",
+      "type": "intervention",
+      "description": "Tony overrides the Quinjet's audio system to play music during his arrival.",
+      "participants": [
+        "tony-stark",
+        "romanoff-stuttgart-quinjet"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart"
+    },
+    {
+      "id": "avengers-stark-loki-stuttgart-intervention",
+      "type": "intervention",
+      "description": "Tony intervenes in Steve's confrontation with Loki.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "loki",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "partOf": [
+        "avengers-rogers-loki-stuttgart-battle"
+      ]
+    },
+    {
+      "id": "avengers-loki-stuttgart-surrender",
+      "type": "surrender",
+      "description": "Loki relinquishes his weapons and surrenders.",
+      "participants": [
+        "loki",
+        "tony-stark",
+        "steve-rogers",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "follows": [
+        "avengers-stark-loki-stuttgart-intervention"
+      ]
+    },
+    {
+      "id": "avengers-loki-shield-custody",
+      "type": "capture",
+      "description": "S.H.I.E.L.D. takes Loki into custody.",
+      "participants": [
+        "loki",
+        "shield",
+        "natasha-romanoff",
+        "steve-rogers",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stuttgart",
+      "follows": [
+        "avengers-loki-stuttgart-surrender"
+      ]
+    }
+  ]
+}

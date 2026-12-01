@@ -1,0 +1,46 @@
+{
+  "entities": [
+    {
+      "id": "arthur-robbins",
+      "type": "character",
+      "name": "Arthur Robbins",
+      "universe": "sacred"
+    }
+  ],
+  "events": [
+    {
+      "id": "parker-abandoned",
+      "type": "abandonment",
+      "description": "Arthur Robbins abandons Parker earlier in his life.",
+      "participants": [
+        "arthur-robbins",
+        "parker-robbins"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "parker-arthur-mansion-heist",
+      "type": "heist",
+      "description": "Parker and John attempt to rob Arthur's mansion.",
+      "participants": [
+        "parker-robbins",
+        "john-ironheart",
+        "arthur-robbins"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-john-escape-separation",
+      "type": "separation",
+      "description": "Parker and John separate during their escape.",
+      "participants": [
+        "parker-robbins",
+        "john-ironheart"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "parker-arthur-mansion-heist"
+      ]
+    }
+  ]
+}

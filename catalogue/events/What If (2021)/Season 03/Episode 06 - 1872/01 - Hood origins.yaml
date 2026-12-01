@@ -1,0 +1,107 @@
+{
+  "entities": [
+    {
+      "id": "xu-xialing-1872",
+      "type": "character",
+      "name": "Xu Xialing",
+      "universe": "what-if-1872-universe",
+      "aliases": [
+        "The Hood"
+      ]
+    },
+    {
+      "id": "original-hood-1872",
+      "type": "character",
+      "name": "Original Hood",
+      "universe": "what-if-1872-universe",
+      "aliases": [
+        "The Hood"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Personal identity and possible Parker Robbins variant relationship unconfirmed."
+        ]
+      }
+    },
+    {
+      "id": "hood-cloak-1872",
+      "type": "artefact",
+      "name": "The Hood's cloak",
+      "universe": "what-if-1872-universe"
+    }
+  ],
+  "events": [
+    {
+      "id": "xialing-1872-emigration",
+      "type": "journey",
+      "description": "Xu Xialing emigrates to America.",
+      "participants": [
+        "xu-xialing-1872"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "original-hood-1872-enslavement",
+      "type": "enslavement",
+      "description": "The original Hood targets Chinese immigrants for enslavement.",
+      "participants": [
+        "original-hood-1872"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "xialing-defeats-original-hood",
+      "type": "conflict",
+      "description": "Xialing confronts and defeats the original Hood.",
+      "participants": [
+        "xu-xialing-1872",
+        "original-hood-1872"
+      ],
+      "evidence": "reported",
+      "metadata": {
+        "editorialNotes": [
+          "Death is not established."
+        ]
+      }
+    },
+    {
+      "id": "xialing-cloak-acquisition",
+      "type": "transfer",
+      "description": "Xialing acquires the magical cloak.",
+      "participants": [
+        "xu-xialing-1872",
+        "hood-cloak-1872",
+        "original-hood-1872"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "xialing-defeats-original-hood"
+      ]
+    },
+    {
+      "id": "xialing-hood-alias-adoption",
+      "type": "alias-adoption",
+      "description": "Xialing assumes the identity of the Hood.",
+      "participants": [
+        "xu-xialing-1872"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "xialing-cloak-acquisition"
+      ]
+    },
+    {
+      "id": "xialing-cloak-corruption",
+      "type": "corruption",
+      "description": "The cloak begins corrupting Xialing.",
+      "participants": [
+        "xu-xialing-1872",
+        "hood-cloak-1872"
+      ],
+      "evidence": "reported",
+      "follows": [
+        "xialing-cloak-acquisition"
+      ]
+    }
+  ]
+}

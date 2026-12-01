@@ -1,0 +1,93 @@
+{
+  "entities": [
+    {
+      "id": "mephisto",
+      "type": "character",
+      "name": "Mephisto",
+      "universe": "sacred"
+    }
+  ],
+  "events": [
+    {
+      "id": "parker-mephisto-encounter",
+      "type": "encounter",
+      "description": "Mephisto encounters Parker.",
+      "participants": [
+        "parker-robbins",
+        "mephisto"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "parker-john-escape-separation"
+      ]
+    },
+    {
+      "id": "mephisto-pizzeria-doorway",
+      "type": "manifestation",
+      "description": "Mephisto manifests a doorway to the pizzeria.",
+      "participants": [
+        "mephisto",
+        "parker-robbins"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-pizzeria-doorway-journey",
+      "type": "journey",
+      "description": "Parker travels through the doorway.",
+      "participants": [
+        "parker-robbins",
+        "mephisto"
+      ],
+      "evidence": "observed",
+      "to": {
+        "location": "desperitos-pizzeria"
+      },
+      "follows": [
+        "mephisto-pizzeria-doorway"
+      ]
+    },
+    {
+      "id": "mephisto-parker-bargain-offer",
+      "type": "proposal",
+      "description": "Mephisto offers Parker a supernatural bargain.",
+      "participants": [
+        "mephisto",
+        "parker-robbins"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "parker-mephisto-bargain",
+      "type": "agreement",
+      "description": "Parker accepts Mephisto's bargain.",
+      "participants": [
+        "parker-robbins",
+        "mephisto"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "mephisto-parker-bargain-offer"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "The price is unspecified."
+        ]
+      }
+    },
+    {
+      "id": "parker-hood-acquisition",
+      "type": "transfer",
+      "description": "Parker receives Mephisto's magical cloak.",
+      "participants": [
+        "parker-robbins",
+        "mephisto",
+        "parker-hood"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "parker-mephisto-bargain"
+      ]
+    }
+  ]
+}

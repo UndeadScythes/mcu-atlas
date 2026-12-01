@@ -1,0 +1,185 @@
+{
+  "events": [
+    {
+      "id": "im2-tony-natasha-birthday-question",
+      "type": "questioning",
+      "description": "Tony asks Natasha how she would celebrate her birthday if she knew it would be her last.",
+      "participants": [
+        "tony-stark",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-tony-birthday-celebration",
+      "type": "celebration",
+      "description": "Tony hosts his birthday party at his Malibu residence.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-tony-natasha-birthday-question"
+      ]
+    },
+    {
+      "id": "im2-tony-party-intoxication",
+      "type": "intoxication",
+      "description": "Tony becomes intoxicated through alcohol consumption.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "partOf": [
+        "im2-tony-birthday-celebration"
+      ]
+    },
+    {
+      "id": "im2-tony-party-armour-demonstration",
+      "type": "demonstration",
+      "description": "Tony uses the Mark IV armour recklessly to entertain his guests.",
+      "participants": [
+        "tony-stark",
+        "mark-iv-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "partOf": [
+        "im2-tony-birthday-celebration"
+      ]
+    },
+    {
+      "id": "im2-pepper-party-request",
+      "type": "request",
+      "description": "Pepper attempts to persuade Tony to end the party.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-rhodes-party-observation",
+      "type": "observation",
+      "description": "Rhodes arrives and witnesses Tony's behaviour.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark",
+        "mark-iv-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence"
+    },
+    {
+      "id": "im2-rhodes-mark-ii-equipping",
+      "type": "equipping",
+      "description": "Rhodes accesses and equips the Mark II armour.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-rhodes-party-observation"
+      ]
+    },
+    {
+      "id": "im2-rhodes-guest-dismissal",
+      "type": "instruction",
+      "description": "Rhodes orders the party guests to leave.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-rhodes-mark-ii-equipping"
+      ]
+    },
+    {
+      "id": "im2-tony-rhodes-combat",
+      "type": "combat",
+      "description": "Tony and Rhodes engage in an armoured confrontation.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "mark-ii-armour",
+        "mark-iv-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-rhodes-guest-dismissal"
+      ]
+    },
+    {
+      "id": "im2-malibu-combat-damage",
+      "type": "damage",
+      "description": "Their confrontation causes extensive damage to Tony's residence.",
+      "participants": [
+        "stark-malibu-residence",
+        "tony-stark",
+        "james-rhodes"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "partOf": [
+        "im2-tony-rhodes-combat"
+      ],
+      "causedBy": [
+        "im2-tony-rhodes-combat"
+      ]
+    },
+    {
+      "id": "im2-repulsor-explosion",
+      "type": "explosion",
+      "description": "Tony and Rhodes simultaneously discharge their repulsors, producing an explosion.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "mark-ii-armour",
+        "mark-iv-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "partOf": [
+        "im2-tony-rhodes-combat"
+      ]
+    },
+    {
+      "id": "im2-rhodes-mark-ii-departure",
+      "type": "departure",
+      "description": "Rhodes departs Tony's residence wearing the Mark II armour.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-residence",
+      "follows": [
+        "im2-tony-rhodes-combat"
+      ]
+    },
+    {
+      "id": "im2-rhodes-edwards-arrival",
+      "type": "journey",
+      "description": "Rhodes delivers the Mark II armour to Edwards Air Force Base.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour",
+        "united-states-air-force"
+      ],
+      "evidence": "observed",
+      "location": "edwards-air-force-base",
+      "follows": [
+        "im2-rhodes-mark-ii-departure"
+      ]
+    }
+  ]
+}

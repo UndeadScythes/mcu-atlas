@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "id": "hulk-blonsky-second-serum-administration",
+      "type": "administration",
+      "description": "Blonsky receives a second administration of Ross's enhancement serum.",
+      "participants": [
+        "emil-blonsky",
+        "ross-enhancement-serum",
+        "blonsky-second-serum-dose"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-blonsky-duty-return",
+        "hulk-blonsky-first-serum-administration"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-further-transformation",
+      "type": "transformation",
+      "description": "Blonsky develops further physical alterations following his second treatment.",
+      "participants": [
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-blonsky-second-serum-administration"
+      ],
+      "notes": "Precise onset and extent remain uncertain."
+    },
+    {
+      "id": "hulk-banner-betty-new-york-journey",
+      "type": "journey",
+      "description": "Banner and Betty travel to New York to meet Mr Blue.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "follows": [
+        "hulk-blue-treatment-proposal"
+      ]
+    },
+    {
+      "id": "hulk-banner-betty-taxi-journey",
+      "type": "journey",
+      "description": "Banner and Betty travel through New York in a taxi.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross",
+        "new-york-taxi-driver"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "hulk-banner-betty-new-york-journey"
+      ]
+    },
+    {
+      "id": "hulk-banner-taxi-stress",
+      "type": "reaction",
+      "description": "Banner experiences considerable stress during the taxi journey but avoids transforming.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "partOf": [
+        "hulk-banner-betty-taxi-journey"
+      ]
+    },
+    {
+      "id": "hulk-betty-taxi-driver-confrontation",
+      "type": "encounter",
+      "description": "Betty angrily confronts the taxi driver.",
+      "participants": [
+        "betty-ross",
+        "new-york-taxi-driver"
+      ],
+      "evidence": "observed",
+      "location": "new-york-city",
+      "follows": [
+        "hulk-banner-betty-taxi-journey"
+      ]
+    },
+    {
+      "id": "hulk-banner-sterns-first-meeting",
+      "type": "encounter",
+      "description": "Banner and Betty meet Samuel Sterns in person.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross",
+        "samuel-sterns"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-banner-betty-new-york-journey"
+      ]
+    },
+    {
+      "id": "hulk-sterns-treatment-risk-disclosure",
+      "type": "disclosure",
+      "description": "Sterns explains the potentially fatal risks of his experimental treatment.",
+      "participants": [
+        "samuel-sterns",
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-banner-sterns-first-meeting"
+      ]
+    },
+    {
+      "id": "hulk-banner-treatment-consent",
+      "type": "agreement",
+      "description": "Banner agrees to undergo Sterns's experimental treatment.",
+      "participants": [
+        "bruce-banner",
+        "samuel-sterns"
+      ],
+      "evidence": "observed",
+      "location": "sterns-laboratory",
+      "follows": [
+        "hulk-sterns-treatment-risk-disclosure"
+      ]
+    }
+  ]
+}

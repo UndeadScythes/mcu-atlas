@@ -1,0 +1,222 @@
+{
+  "events": [
+    {
+      "id": "im2-hammer-expo-presentation",
+      "type": "presentation",
+      "description": "Hammer presents his drone technology at Stark Expo.",
+      "participants": [
+        "justin-hammer",
+        "hammer-industries",
+        "hammer-drones",
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-drone-development-completion"
+      ]
+    },
+    {
+      "id": "im2-hammer-drone-variants-unveiling",
+      "type": "revelation",
+      "description": "Hammer unveils the Army, Navy, Air Force and Marine Corps drone variants.",
+      "participants": [
+        "justin-hammer",
+        "hammer-drones",
+        "hammer-army-drones",
+        "hammer-navy-drones",
+        "hammer-air-force-drones",
+        "hammer-marine-corps-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "partOf": [
+        "im2-hammer-expo-presentation"
+      ]
+    },
+    {
+      "id": "im2-hammer-war-machine-presentation",
+      "type": "presentation",
+      "description": "Hammer introduces Rhodes and the modified Mark II armour to the audience.",
+      "participants": [
+        "justin-hammer",
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "partOf": [
+        "im2-hammer-expo-presentation"
+      ],
+      "follows": [
+        "im2-war-machine-transformation"
+      ]
+    },
+    {
+      "id": "im2-ivan-guards-overcome",
+      "type": "combat",
+      "description": "Ivan overcomes the guards assigned to supervise him.",
+      "participants": [
+        "ivan-vanko"
+      ],
+      "evidence": "inferred",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-hammer-ivan-detention"
+      ],
+      "notes": "The individual guards' fates are not established here."
+    },
+    {
+      "id": "im2-ivan-drone-takeover",
+      "type": "takeover",
+      "description": "Ivan gains unauthorised control of the Hammer drones.",
+      "participants": [
+        "ivan-vanko",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-ivan-guards-overcome"
+      ]
+    },
+    {
+      "id": "im2-tony-expo-arrival",
+      "type": "arrival",
+      "description": "Tony arrives at Stark Expo wearing the Mark VI armour.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-tony-mark-vi-expo-departure"
+      ]
+    },
+    {
+      "id": "im2-tony-rhodes-warning",
+      "type": "warning",
+      "description": "Tony warns Rhodes of the imminent threat.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-tony-expo-arrival"
+      ]
+    },
+    {
+      "id": "im2-ivan-war-machine-takeover",
+      "type": "takeover",
+      "description": "Ivan assumes remote control of the War Machine armour.",
+      "participants": [
+        "ivan-vanko",
+        "mark-ii-armour",
+        "james-rhodes"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-hammer-war-machine-presentation"
+      ]
+    },
+    {
+      "id": "im2-rhodes-control-loss",
+      "type": "incapacitation",
+      "description": "Rhodes loses operational control of his armour while remaining conscious and capable of communication.",
+      "participants": [
+        "james-rhodes",
+        "mark-ii-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "causedBy": [
+        "im2-ivan-war-machine-takeover"
+      ]
+    },
+    {
+      "id": "im2-expo-drone-attack",
+      "type": "attack",
+      "description": "The remotely controlled armour and drones attack Tony.",
+      "participants": [
+        "ivan-vanko",
+        "hammer-drones",
+        "mark-ii-armour",
+        "james-rhodes",
+        "tony-stark",
+        "mark-vi-armour"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-ivan-drone-takeover",
+        "im2-ivan-war-machine-takeover"
+      ],
+      "notes": "Rhodes is the physical occupant, not a voluntary attacker."
+    },
+    {
+      "id": "im2-expo-audience-evacuation",
+      "type": "evacuation",
+      "description": "The audience flees the exhibition in response to the attack.",
+      "participants": [
+        "stark-expo"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "causedBy": [
+        "im2-expo-drone-attack"
+      ]
+    },
+    {
+      "id": "im2-tony-civilian-protection",
+      "type": "intervention",
+      "description": "Tony attempts to draw the pursuing drones away from civilians.",
+      "participants": [
+        "tony-stark",
+        "mark-vi-armour",
+        "hammer-drones"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-expo-drone-attack"
+      ]
+    },
+    {
+      "id": "im2-pepper-natasha-hammer-questioning",
+      "type": "questioning",
+      "description": "Pepper and Natasha confront Hammer about the attack.",
+      "participants": [
+        "pepper-potts",
+        "natasha-romanoff",
+        "justin-hammer"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-expo-drone-attack"
+      ]
+    },
+    {
+      "id": "im2-hammer-ivan-location-revelation",
+      "type": "revelation",
+      "description": "Hammer identifies Ivan as responsible and reveals his location.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko",
+        "pepper-potts",
+        "natasha-romanoff",
+        "hammer-industries-development-facility"
+      ],
+      "evidence": "observed",
+      "location": "stark-expo-grounds",
+      "follows": [
+        "im2-pepper-natasha-hammer-questioning"
+      ]
+    }
+  ]
+}

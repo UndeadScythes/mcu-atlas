@@ -1,0 +1,56 @@
+{
+  "events": [
+    {
+      "id": "im2-stern-monaco-criticism",
+      "type": "statement",
+      "description": "Stern publicly criticises Tony following the Monaco incident, challenging his previous assurances of technological superiority.",
+      "participants": [
+        "senator-stern",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-ivan-race-attack"
+      ]
+    },
+    {
+      "id": "im2-monaco-return-flight",
+      "type": "journey",
+      "description": "Tony and Pepper depart Monaco aboard Tony's private aircraft.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "stark-private-aircraft"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-monaco-combat"
+      ]
+    },
+    {
+      "id": "im2-tony-venice-proposal",
+      "type": "proposal",
+      "description": "Tony proposes cancelling his birthday party and taking a holiday in Venice.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-private-aircraft"
+    },
+    {
+      "id": "im2-pepper-venice-refusal",
+      "type": "refusal",
+      "description": "Pepper rejects the immediate holiday proposal because of her business responsibilities.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-private-aircraft",
+      "follows": [
+        "im2-tony-venice-proposal"
+      ]
+    }
+  ]
+}

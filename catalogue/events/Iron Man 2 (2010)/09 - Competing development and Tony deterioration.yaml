@@ -1,0 +1,87 @@
+{
+  "events": [
+    {
+      "id": "im2-hammer-facility-access",
+      "type": "access",
+      "description": "Hammer provides Ivan with access to his armour development facilities.",
+      "participants": [
+        "justin-hammer",
+        "ivan-vanko",
+        "hammer-industries"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-ivan-hammer-agreement"
+      ]
+    },
+    {
+      "id": "im2-ivan-prototype-examination",
+      "type": "examination",
+      "description": "Ivan examines Hammer's existing armour prototypes.",
+      "participants": [
+        "ivan-vanko",
+        "hammer-armour-prototypes"
+      ],
+      "evidence": "observed",
+      "location": "hammer-industries-development-facility",
+      "follows": [
+        "im2-hammer-facility-access"
+      ]
+    },
+    {
+      "id": "im2-tony-incapacitation",
+      "type": "incapacitation",
+      "description": "Tony experiences physical incapacitation associated with his deteriorating condition.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-monaco-return-flight"
+      ]
+    },
+    {
+      "id": "im2-rhodes-assists-tony",
+      "type": "assistance",
+      "description": "Rhodes discovers Tony in distress and assists him.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-tony-incapacitation"
+      ]
+    },
+    {
+      "id": "im2-rhodes-military-pressure",
+      "type": "statement",
+      "description": "Rhodes informs Tony of mounting military pressure to acquire his armour.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark",
+        "united-states-armed-forces"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im2-rhodes-reassurance-commitment",
+      "type": "commitment",
+      "description": "Rhodes undertakes to reassure the military that Tony will resume his activities as Iron Man.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark",
+        "united-states-armed-forces"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop",
+      "follows": [
+        "im2-rhodes-military-pressure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "events": [
+    {
+      "id": "thor-laufey-expedition-encounter",
+      "type": "encounter",
+      "description": "Thor and his companions confront Laufey on Jotunheim.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three",
+        "laufey"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim",
+      "follows": [
+        "thor-jotunheim-expedition-journey"
+      ]
+    },
+    {
+      "id": "thor-laufey-traitor-disclosure",
+      "type": "disclosure",
+      "description": "Laufey indicates that the Frost Giants' intrusion was facilitated by betrayal within Asgard.",
+      "participants": [
+        "laufey",
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three"
+      ],
+      "evidence": "reported",
+      "location": "jotunheim",
+      "follows": [
+        "thor-frost-giant-vault-intrusion"
+      ]
+    },
+    {
+      "id": "thor-loki-withdrawal-persuasion",
+      "type": "persuasion",
+      "description": "Loki persuades Thor to leave without initiating combat.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim"
+    },
+    {
+      "id": "thor-frost-giant-provocation",
+      "type": "provocation",
+      "description": "A Frost Giant insults Thor as the expedition prepares to withdraw.",
+      "participants": [
+        "frost-giants",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim",
+      "follows": [
+        "thor-loki-withdrawal-persuasion"
+      ]
+    },
+    {
+      "id": "thor-jotunheim-battle",
+      "type": "battle",
+      "description": "Thor initiates combat against the Frost Giants, drawing his companions into battle.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three",
+        "frost-giants",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim",
+      "follows": [
+        "thor-frost-giant-provocation"
+      ],
+      "events": [
+        {
+          "id": "thor-volstagg-frost-injury",
+          "type": "injury",
+          "description": "Volstagg suffers an injury through physical contact with a Frost Giant.",
+          "participants": [
+            "volstagg",
+            "frost-giants"
+          ],
+          "evidence": "observed",
+          "location": "jotunheim"
+        },
+        {
+          "id": "thor-loki-frost-contact",
+          "type": "appearance-change",
+          "description": "Physical contact with a Frost Giant causes Loki's skin to temporarily turn blue without the expected injury.",
+          "participants": [
+            "loki",
+            "frost-giants"
+          ],
+          "evidence": "observed",
+          "location": "jotunheim",
+          "notes": "Mechanism of appearance change unresolved."
+        },
+        {
+          "id": "thor-fandral-impalement",
+          "type": "injury",
+          "description": "Fandral is seriously wounded by an ice spike.",
+          "participants": [
+            "fandral"
+          ],
+          "evidence": "observed",
+          "location": "jotunheim"
+        },
+        {
+          "id": "thor-frost-beast-release",
+          "type": "release",
+          "description": "Laufey releases a Frost Beast against the expedition.",
+          "participants": [
+            "laufey",
+            "jotunheim-frost-beast",
+            "thor-odinson",
+            "loki",
+            "sif",
+            "volstagg",
+            "fandral",
+            "hogun",
+            "warriors-three"
+          ],
+          "evidence": "observed",
+          "location": "jotunheim"
+        },
+        {
+          "id": "thor-frost-beast-death",
+          "type": "death",
+          "description": "Thor kills the pursuing Frost Beast.",
+          "participants": [
+            "thor-odinson",
+            "jotunheim-frost-beast"
+          ],
+          "evidence": "observed",
+          "location": "jotunheim",
+          "follows": [
+            "thor-frost-beast-release"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thor-odin-jotunheim-intervention",
+      "type": "intervention",
+      "description": "Odin arrives on Jotunheim to rescue Thor and his companions.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim"
+    },
+    {
+      "id": "thor-laufey-war-declaration",
+      "type": "declaration",
+      "description": "Laufey indicates that the confrontation has renewed hostilities between Jotunheim and Asgard.",
+      "participants": [
+        "laufey",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "jotunheim",
+      "follows": [
+        "thor-odin-jotunheim-intervention",
+        "thor-asgard-jotunheim-truce"
+      ]
+    },
+    {
+      "id": "thor-jotunheim-expedition-return",
+      "type": "journey",
+      "description": "Odin transports Thor and his companions back to Asgard through the Bifrost.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "warriors-three",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "thor-odin-jotunheim-intervention",
+        "thor-laufey-war-declaration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "id": "hulk-betty-banner-sighting",
+      "type": "sighting",
+      "description": "Betty catches sight of Banner at Stanley's pizza parlour.",
+      "participants": [
+        "betty-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "stanleys-pizza-parlour"
+    },
+    {
+      "id": "hulk-betty-stanley-questioning",
+      "type": "questioning",
+      "description": "Betty questions Stanley about Banner's presence.",
+      "participants": [
+        "betty-ross",
+        "stanley",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "stanleys-pizza-parlour",
+      "follows": [
+        "hulk-betty-banner-sighting"
+      ]
+    },
+    {
+      "id": "hulk-banner-betty-reunion",
+      "type": "encounter",
+      "description": "Banner and Betty reunite.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-betty-banner-sighting"
+      ]
+    },
+    {
+      "id": "hulk-betty-research-data-preservation",
+      "type": "copying",
+      "description": "Betty preserves a copy of their experimental research data before the original materials are removed.",
+      "participants": [
+        "betty-ross",
+        "banner-gamma-research-data",
+        "betty-research-data-drive"
+      ],
+      "evidence": "reported",
+      "notes": "The preservation precedes Banner's return; precise date and copying circumstances are unknown."
+    },
+    {
+      "id": "hulk-betty-data-disclosure",
+      "type": "disclosure",
+      "description": "Betty reveals the preserved research data to Banner.",
+      "participants": [
+        "betty-ross",
+        "bruce-banner",
+        "banner-gamma-research-data",
+        "betty-research-data-drive"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-betty-research-data-preservation",
+        "hulk-banner-betty-reunion",
+        "hulk-banner-research-data-search"
+      ]
+    },
+    {
+      "id": "hulk-banner-ross-intentions-disclosure",
+      "type": "disclosure",
+      "description": "Banner explains his understanding of Ross's intentions to Betty.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "notes": "Ross is the subject of the account; his presence is not established."
+    },
+    {
+      "id": "hulk-blonsky-enhancement-consent",
+      "type": "agreement",
+      "description": "Blonsky agrees to undergo experimental physical enhancement.",
+      "participants": [
+        "emil-blonsky",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-ross-enhancement-offer"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-first-serum-administration",
+      "type": "administration",
+      "description": "Blonsky receives his first experimental enhancement treatment.",
+      "participants": [
+        "emil-blonsky",
+        "ross-enhancement-serum",
+        "blonsky-first-serum-dose"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-blonsky-enhancement-consent"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-first-enhancement",
+      "type": "transformation",
+      "description": "Blonsky develops enhanced physical capabilities following the treatment.",
+      "participants": [
+        "emil-blonsky"
+      ],
+      "evidence": "inferred",
+      "causedBy": [
+        "hulk-blonsky-first-serum-administration"
+      ],
+      "notes": "Exact onset is not established."
+    }
+  ]
+}

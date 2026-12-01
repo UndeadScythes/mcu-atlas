@@ -1,0 +1,205 @@
+{
+  "events": [
+    {
+      "id": "thor-asgard-celebratory-feast",
+      "type": "gathering",
+      "description": "Asgardians gather for a feast following the resolution of the crisis.",
+      "participants": [
+        "asgardians"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-jotunheim-destruction-prevention"
+      ]
+    },
+    {
+      "id": "thor-odin-loki-mourning",
+      "type": "mourning",
+      "description": "Odin and Thor mourn Loki's apparent loss.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-loki-void-fall"
+      ]
+    },
+    {
+      "id": "thor-odin-reconciliation",
+      "type": "reconciliation",
+      "description": "Thor acknowledges his previous shortcomings and expresses his desire to make Odin proud.",
+      "participants": [
+        "thor-odinson",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-loki-void-fall"
+      ]
+    },
+    {
+      "id": "thor-odin-pride-expression",
+      "type": "expression",
+      "description": "Odin expresses pride in Thor.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-odin-reconciliation"
+      ]
+    },
+    {
+      "id": "thor-heimdall-post-freezing-recovery",
+      "type": "recovery",
+      "description": "Heimdall recovers sufficiently to resume his duties.",
+      "participants": [
+        "heimdall"
+      ],
+      "evidence": "inferred",
+      "location": "asgard",
+      "follows": [
+        "thor-heimdall-exhaustion-collapse"
+      ],
+      "notes": "Formal reinstatement not established."
+    },
+    {
+      "id": "thor-bifrost-reconstruction-discussion",
+      "type": "discussion",
+      "description": "Thor and Heimdall discuss the possibility of restoring the connection between Asgard and Earth.",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-bifrost-observatory-destruction",
+        "thor-heimdall-post-freezing-recovery"
+      ]
+    },
+    {
+      "id": "thor-foster-heimdall-observation",
+      "type": "observation",
+      "description": "Heimdall observes Jane on Earth from Asgard.",
+      "participants": [
+        "heimdall",
+        "jane-foster"
+      ],
+      "evidence": "reported",
+      "location": "asgard"
+    },
+    {
+      "id": "thor-heimdall-foster-status-disclosure",
+      "type": "disclosure",
+      "description": "Heimdall informs Thor that Jane is searching for him.",
+      "participants": [
+        "heimdall",
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-foster-heimdall-observation"
+      ]
+    },
+    {
+      "id": "thor-foster-portal-research",
+      "type": "research",
+      "description": "Jane and her colleagues investigate ways of restoring access to Asgard.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis"
+      ],
+      "evidence": "observed",
+      "location": "earth",
+      "follows": [
+        "thor-companions-asgard-return-journey"
+      ]
+    },
+    {
+      "id": "thor-fury-selvig-encounter",
+      "type": "encounter",
+      "description": "Nick Fury meets Erik Selvig at a S.H.I.E.L.D. facility.",
+      "participants": [
+        "nick-fury",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility"
+    },
+    {
+      "id": "thor-fury-tesseract-revelation",
+      "type": "revelation",
+      "description": "Fury reveals the Tesseract to Selvig.",
+      "participants": [
+        "nick-fury",
+        "erik-selvig",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "partOf": [
+        "thor-fury-selvig-encounter"
+      ]
+    },
+    {
+      "id": "thor-fury-tesseract-research-proposal",
+      "type": "proposal",
+      "description": "Fury proposes investigating the Tesseract's potential as an energy source.",
+      "participants": [
+        "nick-fury",
+        "erik-selvig",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "partOf": [
+        "thor-fury-selvig-encounter"
+      ]
+    },
+    {
+      "id": "thor-loki-selvig-influence",
+      "type": "influence",
+      "description": "Loki appears to exert influence over Selvig during the encounter.",
+      "participants": [
+        "loki",
+        "erik-selvig"
+      ],
+      "evidence": "inferred",
+      "location": "unknown",
+      "partOf": [
+        "thor-fury-selvig-encounter"
+      ],
+      "follows": [
+        "thor-loki-void-fall"
+      ],
+      "notes": "Reflection and echoed words suggest influence; physical presence, possession and mechanism not established."
+    },
+    {
+      "id": "thor-selvig-research-agreement",
+      "type": "agreement",
+      "description": "Selvig agrees to investigate the Tesseract.",
+      "participants": [
+        "erik-selvig",
+        "nick-fury",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "shield-tesseract-research-facility",
+      "follows": [
+        "thor-fury-tesseract-research-proposal"
+      ]
+    }
+  ]
+}

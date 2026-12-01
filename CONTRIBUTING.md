@@ -6,7 +6,7 @@ Correctness and consistency matter; selection and granularity are editorial choi
 
 Reviewed means an editorial pass has occurred, not exhaustive coverage.
 
-- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008).
+- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008); Thor (2011).
 - Partially reviewed: targeted Thunderbolts character collection and associated productions.
 - Other productions: no general review recorded here.
 - Known issues: contributors may document specific factual uncertainties or modelling questions here or in GitHub issues. Missing detail alone is not a defect.
@@ -47,6 +47,17 @@ The initial editorial pass is complete (21 approved batches, 200 authored events
 - Verify the original blood sample's fate, replication and laboratory treatment details, and the remaining stockpile's fate.
 - Verify the Harlem crash, fire suppression and custody sequence, and the epilogue's relative chronology.
 - Review calendar dates and cross-production chronology using the primary production evidence and secondary leads in [research references](docs/references.md).
+
+## Thor retrospective — evidence review backlog
+
+The initial editorial pass is complete (19 approved batches, 230 authored events). Open verification points, not established corrections:
+
+- Verify the scope of the 965 date, the duration of the Frost Giant war and the chronology of Loki's discovery and adoption.
+- Verify the ambiguous 5.06 computer display and the elapsed-time dialogue in Asgard against the production; do not assume calendar synchronisation.
+- Verify the hospital departure, local hammer discovery and extraction attempts, and ordering of Coulson's shared Iron Man 2 scenes.
+- Verify the accession sequence, notebook recovery, Loki's travel mechanisms and the precise wording of his deceptions and agreements.
+- Verify whether Thor dies before his recovery, the Destroyer's physical condition, and the extent of the Rainbow Bridge and observatory destruction.
+- Verify Heimdall's reinstatement, Loki's influence over Selvig and the epilogue's chronology. Consult [research references](docs/references.md) during retrospective review.
 
 ## Editorial review principles
 

@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "id": "im-pepper-investigation-request",
+      "type": "request",
+      "description": "Tony asks Pepper to retrieve information concerning Stark Industries' weapons shipments.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-pepper-investigation-refusal",
+      "type": "refusal",
+      "description": "Pepper initially refuses to assist Tony because of the danger posed by his activities.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-tony-purpose-statement",
+      "type": "statement",
+      "description": "Tony explains his determination to use the armour to prevent further harm.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-pepper-investigation-agreement",
+      "type": "agreement",
+      "description": "Pepper agrees to assist Tony.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "stark-malibu-workshop"
+    },
+    {
+      "id": "im-pepper-office-access",
+      "type": "access",
+      "description": "Pepper enters Obadiah's office and accesses his computer.",
+      "participants": [
+        "pepper-potts",
+        "stane-office-computer"
+      ],
+      "evidence": "observed",
+      "location": "stane-office"
+    },
+    {
+      "id": "im-pepper-project-discovery",
+      "type": "discovery",
+      "description": "Pepper discovers confidential information concerning the Iron Monger project.",
+      "participants": [
+        "pepper-potts",
+        "iron-monger-project-files",
+        "iron-monger-armour-design"
+      ],
+      "evidence": "observed",
+      "location": "stane-office"
+    },
+    {
+      "id": "im-pepper-recording-discovery",
+      "type": "discovery",
+      "description": "Pepper discovers the Ten Rings hostage recording implicating Obadiah in Tony's capture.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark-hostage-recording",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "location": "stane-office",
+      "follows": [
+        "im-hostage-recording",
+        "im-stane-assassination-commission"
+      ]
+    },
+    {
+      "id": "im-stane-assassination-commission",
+      "type": "commission",
+      "description": "Obadiah commissions the Ten Rings to kill Tony Stark.",
+      "participants": [
+        "obadiah-stane",
+        "ten-rings",
+        "tony-stark"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im-pepper-file-copy",
+      "type": "copying",
+      "description": "Pepper copies confidential files onto a portable storage device.",
+      "participants": [
+        "pepper-potts",
+        "pepper-investigation-drive",
+        "iron-monger-project-files"
+      ],
+      "evidence": "observed",
+      "location": "stane-office"
+    },
+    {
+      "id": "im-stane-office-encounter",
+      "type": "encounter",
+      "description": "Obadiah enters his office and encounters Pepper.",
+      "participants": [
+        "obadiah-stane",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "stane-office"
+    },
+    {
+      "id": "im-pepper-investigation-deception",
+      "type": "deception",
+      "description": "Pepper conceals her investigation from Obadiah.",
+      "participants": [
+        "pepper-potts",
+        "obadiah-stane"
+      ],
+      "evidence": "observed",
+      "location": "stane-office"
+    },
+    {
+      "id": "im-pepper-office-departure",
+      "type": "journey",
+      "description": "Pepper leaves Obadiah's office with the copied information.",
+      "participants": [
+        "pepper-potts",
+        "pepper-investigation-drive"
+      ],
+      "evidence": "observed",
+      "location": "stane-office"
+    },
+    {
+      "id": "im-pepper-coulson-assistance",
+      "type": "request",
+      "description": "Pepper encounters Coulson and recruits his assistance.",
+      "participants": [
+        "pepper-potts",
+        "phil-coulson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "stark-industries-headquarters"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "events": [
+    {
+      "id": "avengers-coulson-trading-card-retrieval",
+      "type": "retrieval",
+      "description": "Fury obtains Coulson's Captain America trading cards from his locker.",
+      "participants": [
+        "nick-fury",
+        "phil-coulson",
+        "coulson-captain-america-trading-cards"
+      ],
+      "evidence": "reported",
+      "location": "shield-helicarrier-64",
+      "notes": "Precise means by which cards became bloodstained unknown."
+    },
+    {
+      "id": "avengers-fury-trading-card-presentation",
+      "type": "presentation",
+      "description": "Fury presents Coulson's bloodstained trading cards to Steve and Tony.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "tony-stark",
+        "coulson-captain-america-trading-cards"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-coulson-trading-card-retrieval",
+        "avengers-fury-coulson-death-announcement"
+      ]
+    },
+    {
+      "id": "avengers-fury-trading-card-deception",
+      "type": "deception",
+      "description": "Fury falsely claims the cards were recovered from Coulson's jacket.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "tony-stark",
+        "coulson-captain-america-trading-cards"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "partOf": [
+        "avengers-fury-trading-card-presentation"
+      ]
+    },
+    {
+      "id": "avengers-fury-initiative-purpose-disclosure",
+      "type": "disclosure",
+      "description": "Fury explains the original purpose of the Avengers Initiative.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "tony-stark",
+        "avengers-initiative"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-stark-rogers-coulson-mourning",
+      "type": "mourning",
+      "description": "Tony and Steve reflect on Coulson's apparent death.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-fury-trading-card-presentation"
+      ]
+    },
+    {
+      "id": "avengers-hill-trading-card-deception-disclosure",
+      "type": "disclosure",
+      "description": "Hill challenges Fury concerning the cards' actual location.",
+      "participants": [
+        "maria-hill",
+        "nick-fury",
+        "coulson-captain-america-trading-cards"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-fury-trading-card-deception"
+      ]
+    },
+    {
+      "id": "avengers-hulk-warehouse-impact",
+      "type": "impact",
+      "description": "The transformed Banner falls through the roof of an industrial building.",
+      "participants": [
+        "bruce-banner",
+        "banner-industrial-building"
+      ],
+      "evidence": "reported",
+      "location": "banner-industrial-building",
+      "follows": [
+        "avengers-hulk-earthward-fall"
+      ]
+    },
+    {
+      "id": "avengers-banner-post-fall-reversion",
+      "type": "transformation",
+      "description": "Banner returns to his human appearance following the fall.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "avengers-hulk-warehouse-impact"
+      ]
+    },
+    {
+      "id": "avengers-banner-warehouse-awakening",
+      "type": "awakening",
+      "description": "Banner regains consciousness inside the damaged building.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-industrial-building",
+      "follows": [
+        "avengers-banner-post-fall-reversion"
+      ]
+    },
+    {
+      "id": "avengers-banner-security-guard-encounter",
+      "type": "encounter",
+      "description": "Banner encounters a security guard who witnessed his arrival.",
+      "participants": [
+        "bruce-banner",
+        "banner-industrial-building-guard"
+      ],
+      "evidence": "observed",
+      "location": "banner-industrial-building",
+      "follows": [
+        "avengers-banner-warehouse-awakening"
+      ]
+    },
+    {
+      "id": "avengers-banner-clothing-acquisition",
+      "type": "transfer",
+      "description": "The security guard provides Banner with clothing.",
+      "participants": [
+        "bruce-banner",
+        "banner-industrial-building-guard"
+      ],
+      "evidence": "observed",
+      "location": "banner-industrial-building",
+      "partOf": [
+        "avengers-banner-security-guard-encounter"
+      ]
+    },
+    {
+      "id": "avengers-banner-empty-building-disclosure",
+      "type": "disclosure",
+      "description": "The guard informs Banner that nobody was inside the building when he fell through its roof.",
+      "participants": [
+        "banner-industrial-building-guard",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-industrial-building",
+      "partOf": [
+        "avengers-banner-security-guard-encounter"
+      ]
+    },
+    {
+      "id": "avengers-barton-consciousness-recovery",
+      "type": "recovery",
+      "description": "Barton regains consciousness following his confrontation with Natasha.",
+      "participants": [
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-romanoff-barton-incapacitation"
+      ]
+    },
+    {
+      "id": "avengers-barton-mind-control-recollection",
+      "type": "recollection",
+      "description": "Barton describes his subjective experience of being controlled by Loki.",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-barton-consciousness-recovery",
+        "avengers-barton-mind-control-termination"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-cognitive-recalibration-explanation",
+      "type": "explanation",
+      "description": "Natasha explains how she believes she disrupted Loki's control.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-barton-consciousness-recovery"
+      ]
+    },
+    {
+      "id": "avengers-barton-loki-opposition-decision",
+      "type": "decision",
+      "description": "Barton expresses his intention to oppose Loki.",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-barton-consciousness-recovery"
+      ]
+    },
+    {
+      "id": "avengers-stark-loki-motivation-deduction",
+      "type": "deduction",
+      "description": "Tony deduces that Loki intends his conquest to be a public spectacle.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64"
+    },
+    {
+      "id": "avengers-stark-tower-target-identification",
+      "type": "deduction",
+      "description": "Tony identifies Stark Tower as the likely location of Loki's portal device.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "loki",
+        "stark-tower",
+        "selvig-tesseract-portal-device"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-stark-loki-motivation-deduction"
+      ]
+    },
+    {
+      "id": "avengers-rogers-romanoff-barton-deployment",
+      "type": "preparation",
+      "description": "Steve, Natasha and Barton prepare to respond to Loki's operation.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "avengers-stark-tower-target-identification",
+        "avengers-barton-loki-opposition-decision"
+      ]
+    }
+  ]
+}

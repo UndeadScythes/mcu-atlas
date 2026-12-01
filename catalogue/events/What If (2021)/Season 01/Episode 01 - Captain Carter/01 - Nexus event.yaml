@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": "uatu-recounts-rogers-history",
+      "type": "narration",
+      "description": "The Watcher recounts Steve Rogers becoming Captain America on the Sacred Timeline.",
+      "participants": [
+        "uatu",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "universe": "unknown",
+      "location": "unknown",
+      "metadata": {
+        "describedEvent": "steve-rogers-super-soldier-experiment"
+      }
+    },
+    {
+      "id": "carter-nexus-decision",
+      "type": "decision",
+      "description": "Peggy Carter chooses to remain on the laboratory floor rather than enter the observation booth.",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "evidence": "observed",
+      "time": "1943",
+      "location": "unknown"
+    },
+    {
+      "id": "carter-timeline-branching",
+      "type": "branching",
+      "description": "A branched timeline emerges from the Sacred Timeline at Peggy Carter's decision.",
+      "participants": [
+        "captain-carter-universe",
+        "sacred"
+      ],
+      "evidence": "inferred",
+      "time": "1943",
+      "causedBy": [
+        "carter-nexus-decision"
+      ]
+    },
+    {
+      "id": "carter-experiment-preparations",
+      "type": "preparation",
+      "description": "Super-soldier experiment preparations continue with Peggy present on the laboratory floor.",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "abraham-erskine-carter-branch",
+        "howard-stark-carter-branch"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carter-branch-kruger-explosion",
+      "type": "explosion",
+      "description": "Heinz Kruger detonates an explosive in the laboratory.",
+      "participants": [
+        "heinz-kruger-carter-branch"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carter-branch-rogers-shot",
+      "type": "attack",
+      "description": "Heinz Kruger shoots Steve Rogers, preventing him from undergoing the intended experiment.",
+      "participants": [
+        "heinz-kruger-carter-branch",
+        "steve-rogers-carter-branch"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carter-branch-kruger-killed",
+      "type": "killing",
+      "description": "Peggy Carter kills Heinz Kruger.",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "heinz-kruger-carter-branch"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "carter-volunteers-experiment",
+      "type": "decision",
+      "description": "Peggy Carter volunteers to undergo the super-soldier experiment.",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

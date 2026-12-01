@@ -1,0 +1,783 @@
+{
+  "events": [
+    {
+      "id": "ironheart-e03-01",
+      "type": "celebration",
+      "description": "Crew celebrates receiving payment and discusses future ambitions.",
+      "participants": [
+        "hoods-crew"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-02",
+      "type": "intrusion",
+      "description": "Clown gains unauthorised access to Parker's safe.",
+      "participants": [
+        "clown-ironheart",
+        "parker-safe"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-03",
+      "type": "acquisition",
+      "description": "Clown removes Parker's hood from the safe.",
+      "participants": [
+        "clown-ironheart",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-04",
+      "type": "artefact-use",
+      "description": "Clown wears the hood and demonstrates invisibility.",
+      "participants": [
+        "clown-ironheart",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-05",
+      "type": "investigation",
+      "description": "Riri attempts to examine the hood.",
+      "participants": [
+        "riri-williams",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-06",
+      "type": "assault",
+      "description": "John assaults Clown and retrieves the hood.",
+      "participants": [
+        "john-ironheart",
+        "clown-ironheart",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-07",
+      "type": "warning",
+      "description": "John warns the crew against touching the hood.",
+      "participants": [
+        "john-ironheart",
+        "hoods-crew",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-08",
+      "type": "planning",
+      "description": "Parker briefs the crew on the Heirlum operation.",
+      "participants": [
+        "parker-robbins",
+        "hoods-crew",
+        "heirlum"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-09",
+      "type": "decision",
+      "description": "Parker dismisses the crew for the day.",
+      "participants": [
+        "parker-robbins",
+        "hoods-crew"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-10",
+      "type": "conversation",
+      "description": "Riri questions Parker about his activities and hood.",
+      "participants": [
+        "riri-williams",
+        "parker-robbins",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-11",
+      "type": "disclosure",
+      "description": "Parker identifies magic as the source of the hood's abilities.",
+      "participants": [
+        "parker-robbins",
+        "riri-williams",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-12",
+      "type": "conversation",
+      "description": "Xavier questions Riri about her new employment.",
+      "participants": [
+        "riri-williams",
+        "xavier-washington"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-13",
+      "type": "visit",
+      "description": "Riri enters Gary's former workshop with N.A.T.A.L.I.E.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai",
+        "gary-workshop"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-14",
+      "type": "recollection",
+      "description": "Riri experiences a traumatic recollection of the shooting.",
+      "participants": [
+        "riri-williams"
+      ],
+      "evidence": "observed",
+      "metadata": {
+        "editorialNotes": [
+          "Recollection of gary-natalie-shooting."
+        ]
+      }
+    },
+    {
+      "id": "ironheart-e03-15",
+      "type": "assistance",
+      "description": "N.A.T.A.L.I.E. helps Riri recover from a panic attack.",
+      "participants": [
+        "natalie-ai",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-16",
+      "type": "discovery",
+      "description": "Stuart Clarke's body is discovered.",
+      "participants": [
+        "stuart-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-17",
+      "type": "investigation",
+      "description": "Police investigate Stuart's death as a possible homicide.",
+      "participants": [
+        "stuart-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-23",
+      "type": "visit",
+      "description": "Joe visits Riri's home and presents his biotechnology designs.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-18",
+      "type": "interview",
+      "description": "Police question Riri about her relationship with Stuart.",
+      "participants": [
+        "riri-williams",
+        "stuart-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-19",
+      "type": "belief-formation",
+      "description": "Riri suspects Parker's crew killed Stuart.",
+      "participants": [
+        "riri-williams",
+        "hoods-crew",
+        "stuart-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-20",
+      "type": "decision",
+      "description": "Riri decides to obtain a sample of Parker's hood during the Heirlum operation.",
+      "participants": [
+        "riri-williams",
+        "parker-hood"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-21",
+      "type": "planning",
+      "description": "Riri identifies Joe's biomesh prototype as a potential means of bypassing security.",
+      "participants": [
+        "riri-williams",
+        "joe-biomesh"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-22",
+      "type": "death",
+      "description": "Stuart Clarke dies under initially unknown circumstances.",
+      "participants": [
+        "stuart-ironheart"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e03-24",
+      "type": "coercion",
+      "description": "Joe threatens to expose Riri's activities to Ronnie unless Riri assists him.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-25",
+      "type": "experiment",
+      "description": "Joe attempts to establish a neural connection between himself and a computer chip.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "joe-neural-interface"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e03-26",
+      "type": "accident",
+      "description": "Joe's attempted installation malfunctions, injuring his arm.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "joe-neural-interface"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "ironheart-e03-27",
+      "type": "treatment",
+      "description": "Riri visits Joe and treats his injury.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-28",
+      "type": "proposal",
+      "description": "Riri proposes modifying Joe's biomesh to conceal objects from security scanners.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy",
+        "joe-biomesh"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-29",
+      "type": "discovery",
+      "description": "Riri discovers Obadiah Stane's cremated remains in Joe's possession.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy",
+        "obadiah-stane"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-30",
+      "type": "disclosure",
+      "description": "Joe reveals his true identity as Ezekiel Stane.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-31",
+      "type": "disclosure",
+      "description": "Ezekiel reveals his knowledge of the actual circumstances of his father's death.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "riri-williams",
+        "obadiah-stane"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-32",
+      "type": "disclosure",
+      "description": "Riri explains Gary's influence on her engineering ambitions.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy",
+        "gary-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-33",
+      "type": "agreement",
+      "description": "Ezekiel grants Riri permission to modify and borrow his biomesh.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "riri-williams",
+        "joe-biomesh"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-34",
+      "type": "modification",
+      "description": "Riri modifies the biomesh to conceal her equipment.",
+      "participants": [
+        "riri-williams",
+        "joe-biomesh"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "ironheart-e03-35",
+      "type": "parenthood",
+      "description": "Obadiah Stane fathers Ezekiel Stane.",
+      "participants": [
+        "obadiah-stane",
+        "joe-mcgillicuddy"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "ironheart-e03-36",
+      "type": "cremation",
+      "description": "Obadiah Stane's remains are cremated.",
+      "participants": [
+        "obadiah-stane"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "ironheart-e03-37",
+      "type": "acquisition",
+      "description": "Ezekiel acquires possession of his father's ashes.",
+      "participants": [
+        "joe-mcgillicuddy",
+        "obadiah-stane"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "ironheart-e03-38",
+      "type": "heist",
+      "description": "Parker's crew conducts the Heirlum heist.",
+      "participants": [
+        "hoods-crew",
+        "parker-robbins",
+        "riri-williams",
+        "heirlum"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-39",
+      "type": "artefact-use",
+      "description": "Riri uses modified biomesh to conceal laser cutters from security scanners.",
+      "participants": [
+        "riri-williams",
+        "joe-biomesh",
+        "riri-laser-cutters"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-40",
+      "type": "infiltration",
+      "description": "The crew infiltrates the Heirlum facility.",
+      "participants": [
+        "hoods-crew",
+        "heirlum-facility"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-41",
+      "type": "coercion",
+      "description": "Parker attempts to coerce Hunter Mason into signing a contract.",
+      "participants": [
+        "parker-robbins",
+        "hunter-mason",
+        "heirlum-contract"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-42",
+      "type": "refusal",
+      "description": "Hunter refuses Parker's demands.",
+      "participants": [
+        "hunter-mason",
+        "parker-robbins"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-44",
+      "type": "activation",
+      "description": "Riri's laser cutter triggers Heirlum's automated security system.",
+      "participants": [
+        "riri-williams",
+        "riri-laser-cutters",
+        "heirlum-security-system"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-43",
+      "type": "killing",
+      "description": "Parker kills Hunter Mason.",
+      "participants": [
+        "parker-robbins",
+        "hunter-mason"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ],
+      "follows": [
+        "ironheart-e03-44"
+      ]
+    },
+    {
+      "id": "ironheart-e03-45",
+      "type": "operation",
+      "description": "The security system seals the greenhouses and introduces carbon dioxide.",
+      "participants": [
+        "heirlum-security-system"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-46",
+      "type": "entrapment",
+      "description": "Members of Parker's crew become trapped inside the greenhouses.",
+      "participants": [
+        "hoods-crew"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-68",
+      "type": "fragmentation",
+      "description": "A fragment separates from Parker's hood by an uncertain mechanism.",
+      "participants": [
+        "parker-hood",
+        "hood-fragment"
+      ],
+      "evidence": "inferred",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-47",
+      "type": "acquisition",
+      "description": "Riri retrieves an already-detached hood fragment from the ground.",
+      "participants": [
+        "riri-williams",
+        "hood-fragment"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ],
+      "follows": [
+        "ironheart-e03-68"
+      ]
+    },
+    {
+      "id": "ironheart-e03-48",
+      "type": "instruction",
+      "description": "Riri instructs N.A.T.A.L.I.E. to prioritise rescuing the crew.",
+      "participants": [
+        "riri-williams",
+        "natalie-ai",
+        "hoods-crew"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-49",
+      "type": "rescue",
+      "description": "Parker rescues some of his crew.",
+      "participants": [
+        "parker-robbins",
+        "hoods-crew"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-50",
+      "type": "rescue",
+      "description": "N.A.T.A.L.I.E. independently operates Riri's armour to rescue other crew members.",
+      "participants": [
+        "natalie-ai",
+        "riri-mit-prototype-armour",
+        "hoods-crew"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-51",
+      "type": "discovery",
+      "description": "John discovers Riri in possession of a hood fragment.",
+      "participants": [
+        "john-ironheart",
+        "riri-williams",
+        "hood-fragment"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-52",
+      "type": "disclosure",
+      "description": "John implicitly confirms the crew's involvement in Stuart's death.",
+      "participants": [
+        "john-ironheart",
+        "riri-williams",
+        "stuart-ironheart",
+        "hoods-crew"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-53",
+      "type": "attack",
+      "description": "John attacks Riri.",
+      "participants": [
+        "john-ironheart",
+        "riri-williams"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-54",
+      "type": "entrapment",
+      "description": "John and Riri become trapped in a greenhouse with a deteriorating atmosphere.",
+      "participants": [
+        "john-ironheart",
+        "riri-williams"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-55",
+      "type": "loss",
+      "description": "Riri loses Ezekiel's biomesh during the confrontation.",
+      "participants": [
+        "riri-williams",
+        "joe-biomesh"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-56",
+      "type": "rescue",
+      "description": "N.A.T.A.L.I.E. arrives with Riri's armour and rescues her.",
+      "participants": [
+        "natalie-ai",
+        "riri-mit-prototype-armour",
+        "riri-williams"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-57",
+      "type": "decision",
+      "description": "Riri chooses to leave John trapped inside the greenhouse.",
+      "participants": [
+        "riri-williams",
+        "john-ironheart"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ]
+    },
+    {
+      "id": "ironheart-e03-58",
+      "type": "death",
+      "description": "John dies from suffocation.",
+      "participants": [
+        "john-ironheart"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "ironheart-e03-38"
+      ],
+      "causedBy": [
+        "ironheart-e03-45",
+        "ironheart-e03-57"
+      ]
+    },
+    {
+      "id": "ironheart-e03-59",
+      "type": "meeting",
+      "description": "The surviving crew members regroup.",
+      "participants": [
+        "hoods-crew"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-60",
+      "type": "request",
+      "description": "Parker asks Riri to locate John.",
+      "participants": [
+        "parker-robbins",
+        "riri-williams",
+        "john-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-61",
+      "type": "concealment",
+      "description": "Riri reports John's apparent death without disclosing her involvement.",
+      "participants": [
+        "riri-williams",
+        "parker-robbins",
+        "john-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-62",
+      "type": "psychological-episode",
+      "description": "Riri returns home and experiences a panic attack.",
+      "participants": [
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-63",
+      "type": "discovery",
+      "description": "N.A.T.A.L.I.E. identifies the missing biomesh.",
+      "participants": [
+        "natalie-ai",
+        "joe-biomesh"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-64",
+      "type": "inference",
+      "description": "Riri realises the biomesh could implicate Ezekiel.",
+      "participants": [
+        "riri-williams",
+        "joe-mcgillicuddy",
+        "joe-biomesh"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-65",
+      "type": "confrontation",
+      "description": "Parker confronts an unidentified supernatural presence over John's death.",
+      "participants": [
+        "parker-robbins",
+        "john-ironheart"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "ironheart-e03-66",
+      "type": "vision",
+      "description": "Parker experiences a vision depicting John's death and Riri's armour.",
+      "participants": [
+        "parker-robbins",
+        "john-ironheart",
+        "riri-mit-prototype-armour"
+      ],
+      "evidence": "observed",
+      "metadata": {
+        "editorialNotes": [
+          "Vision content is not independently established as historical fact."
+        ]
+      }
+    },
+    {
+      "id": "ironheart-e03-67",
+      "type": "assistance",
+      "description": "N.A.T.A.L.I.E. attempts to calm Riri.",
+      "participants": [
+        "natalie-ai",
+        "riri-williams"
+      ],
+      "evidence": "observed"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "id": "hulk-ross-serum-development",
+      "type": "development",
+      "description": "Ross's research programme develops a promising enhancement serum.",
+      "participants": [
+        "thaddeus-ross",
+        "super-soldier-programme",
+        "ross-enhancement-serum"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "hulk-blonsky-enhancement-desire",
+      "type": "expression",
+      "description": "Blonsky expresses a desire to regain his youthful physical abilities while retaining his experience.",
+      "participants": [
+        "emil-blonsky",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "hulk-ross-enhancement-offer",
+      "type": "offer",
+      "description": "Ross offers to arrange physical enhancement for Blonsky.",
+      "participants": [
+        "thaddeus-ross",
+        "emil-blonsky",
+        "ross-enhancement-serum"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-blonsky-enhancement-desire",
+        "hulk-ross-serum-development"
+      ]
+    },
+    {
+      "id": "hulk-banner-culver-return",
+      "type": "journey",
+      "description": "Banner returns to Culver University.",
+      "participants": [
+        "bruce-banner",
+        "culver-university"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "follows": [
+        "hulk-banner-us-return-journey"
+      ]
+    },
+    {
+      "id": "hulk-banner-stanley-reunion",
+      "type": "encounter",
+      "description": "Banner reunites with his old friend Stanley.",
+      "participants": [
+        "bruce-banner",
+        "stanley"
+      ],
+      "evidence": "observed",
+      "location": "stanleys-pizza-parlour"
+    },
+    {
+      "id": "hulk-stanley-samson-disclosure",
+      "type": "disclosure",
+      "description": "Stanley informs Banner that Betty is in a relationship with another man.",
+      "participants": [
+        "stanley",
+        "bruce-banner",
+        "betty-ross",
+        "leonard-samson"
+      ],
+      "evidence": "observed",
+      "location": "stanleys-pizza-parlour",
+      "follows": [
+        "hulk-banner-stanley-reunion"
+      ],
+      "notes": "Betty and Samson are subjects of the account; physical presence not established."
+    },
+    {
+      "id": "hulk-stanley-accommodation-offer",
+      "type": "offer",
+      "description": "Stanley offers Banner accommodation above his pizza parlour.",
+      "participants": [
+        "stanley",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "stanleys-pizza-parlour"
+    },
+    {
+      "id": "hulk-banner-delivery-disguise",
+      "type": "disguise",
+      "description": "Banner adopts the appearance of a pizza delivery worker to gain access to the university.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "hulk-banner-university-access",
+      "type": "access",
+      "description": "Banner gains access to the university's facilities.",
+      "participants": [
+        "bruce-banner",
+        "culver-university"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "follows": [
+        "hulk-banner-delivery-disguise"
+      ]
+    },
+    {
+      "id": "hulk-banner-research-data-search",
+      "type": "search",
+      "description": "Banner searches the university's computer systems for his original experimental data, without success.",
+      "participants": [
+        "bruce-banner",
+        "banner-gamma-research-data",
+        "culver-university"
+      ],
+      "evidence": "observed",
+      "location": "culver-university-campus",
+      "follows": [
+        "hulk-banner-university-access"
+      ],
+      "notes": "Unsuccessful retrieval does not establish destruction of the information."
+    }
+  ]
+}

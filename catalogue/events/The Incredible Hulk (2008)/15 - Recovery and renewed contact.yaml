@@ -1,0 +1,135 @@
+{
+  "events": [
+    {
+      "id": "hulk-banner-betty-motel-journey",
+      "type": "journey",
+      "description": "Banner and Betty travel to a motel.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "banner-betty-motel",
+      "follows": [
+        "hulk-cave-reversion"
+      ]
+    },
+    {
+      "id": "hulk-banner-betty-motel-stay",
+      "type": "residence",
+      "description": "Banner and Betty temporarily reside at the motel.",
+      "participants": [
+        "bruce-banner",
+        "betty-ross"
+      ],
+      "evidence": "observed",
+      "location": "banner-betty-motel",
+      "follows": [
+        "hulk-banner-betty-motel-journey"
+      ]
+    },
+    {
+      "id": "hulk-banner-data-drive-regurgitation",
+      "type": "regurgitation",
+      "description": "Banner regurgitates the research data drive while showering.",
+      "participants": [
+        "bruce-banner",
+        "betty-research-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "banner-betty-motel",
+      "follows": [
+        "hulk-banner-data-drive-ingestion",
+        "hulk-banner-betty-motel-journey"
+      ]
+    },
+    {
+      "id": "hulk-betty-banner-supplies",
+      "type": "acquisition",
+      "description": "Betty obtains clothing and supplies for Banner.",
+      "participants": [
+        "betty-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "hulk-blonsky-injury-recovery",
+      "type": "recovery",
+      "description": "Blonsky rapidly recovers from his extensive injuries.",
+      "participants": [
+        "emil-blonsky"
+      ],
+      "evidence": "observed",
+      "location": "blonsky-treatment-hospital",
+      "follows": [
+        "hulk-blonsky-critical-injury"
+      ],
+      "enabledBy": [
+        "hulk-blonsky-first-enhancement"
+      ]
+    },
+    {
+      "id": "hulk-blonsky-duty-return",
+      "type": "return",
+      "description": "Blonsky returns to active participation in Ross's operation.",
+      "participants": [
+        "emil-blonsky",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-blonsky-injury-recovery"
+      ]
+    },
+    {
+      "id": "hulk-banner-blue-renewed-contact",
+      "type": "communication",
+      "description": "Banner renews communication with Mr Blue regarding treatment.",
+      "participants": [
+        "bruce-banner",
+        "samuel-sterns"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "hulk-blue-treatment-proposal",
+      "type": "proposal",
+      "description": "Mr Blue indicates that he has developed a possible treatment for Banner's condition.",
+      "participants": [
+        "samuel-sterns",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "hulk-banner-blue-renewed-contact"
+      ]
+    },
+    {
+      "id": "hulk-shield-alias-registration",
+      "type": "registration",
+      "description": "The aliases Mr Green and Mr Blue are added to the S.H.I.E.L.D. operations database.",
+      "participants": [
+        "shield",
+        "shield-operations-database",
+        "bruce-banner",
+        "samuel-sterns"
+      ],
+      "evidence": "reported",
+      "notes": "Registration of aliases does not establish identification of the individuals behind them."
+    },
+    {
+      "id": "hulk-banner-communications-monitoring",
+      "type": "surveillance",
+      "description": "Ross's investigation monitors Banner's electronic communications.",
+      "participants": [
+        "thaddeus-ross",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "hulk-ross-banner-pursuit"
+      ]
+    }
+  ]
+}

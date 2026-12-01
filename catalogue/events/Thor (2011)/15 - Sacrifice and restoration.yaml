@@ -1,0 +1,211 @@
+{
+  "events": [
+    {
+      "id": "thor-destroyer-unarmed-approach",
+      "type": "approach",
+      "description": "Thor approaches the Destroyer without a weapon.",
+      "participants": [
+        "thor-odinson",
+        "destroyer"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-companions-withdrawal-request"
+      ],
+      "partOf": [
+        "thor-puente-antiguo-battle"
+      ]
+    },
+    {
+      "id": "thor-loki-apology",
+      "type": "apology",
+      "description": "Thor apologises to Loki for his previous actions.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "destroyer"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-destroyer-unarmed-approach"
+      ],
+      "partOf": [
+        "thor-puente-antiguo-battle"
+      ]
+    },
+    {
+      "id": "thor-self-sacrifice-offer",
+      "type": "offer",
+      "description": "Thor offers his life in exchange for the safety of the others.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "destroyer"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-loki-apology"
+      ],
+      "partOf": [
+        "thor-puente-antiguo-battle"
+      ]
+    },
+    {
+      "id": "thor-destroyer-thor-strike",
+      "type": "injury",
+      "description": "The Destroyer strikes Thor, critically injuring him.",
+      "participants": [
+        "destroyer",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-self-sacrifice-offer"
+      ],
+      "partOf": [
+        "thor-puente-antiguo-battle"
+      ],
+      "notes": "Death is not established."
+    },
+    {
+      "id": "thor-jane-injury-attendance",
+      "type": "attendance",
+      "description": "Jane rushes to the critically injured Thor.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-destroyer-thor-strike"
+      ]
+    },
+    {
+      "id": "thor-odin-emotional-reaction",
+      "type": "reaction",
+      "description": "A tear falls from Odin's eye while he remains in the Odinsleep.",
+      "participants": [
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "odin-bedchamber",
+      "partOf": [
+        "thor-odin-odinsleep"
+      ],
+      "notes": "The extent and mechanism of awareness are unknown."
+    },
+    {
+      "id": "thor-worthiness-restoration",
+      "type": "qualification",
+      "description": "Thor satisfies Mjölnir's worthiness condition following his self-sacrifice.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "thor-self-sacrifice-offer"
+      ],
+      "enabledBy": [
+        "thor-mjolnir-worthiness-enchantment"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-containment-departure",
+      "type": "departure",
+      "description": "Mjölnir leaves the S.H.I.E.L.D. containment facility.",
+      "participants": [
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "shield-mjolnir-containment-facility",
+      "follows": [
+        "thor-worthiness-restoration"
+      ]
+    },
+    {
+      "id": "thor-mjolnir-reunion",
+      "type": "encounter",
+      "description": "Mjölnir returns to Thor.",
+      "participants": [
+        "mjolnir",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-mjolnir-containment-departure",
+        "thor-destroyer-thor-strike"
+      ]
+    },
+    {
+      "id": "thor-critical-injury-recovery",
+      "type": "recovery",
+      "description": "Thor recovers from his critical injuries.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-mjolnir-reunion"
+      ]
+    },
+    {
+      "id": "thor-power-restoration",
+      "type": "restoration",
+      "description": "Thor regains his extraordinary powers.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-mjolnir-reunion",
+        "thor-power-deprivation"
+      ],
+      "enabledBy": [
+        "thor-worthiness-restoration"
+      ]
+    },
+    {
+      "id": "thor-armour-restoration",
+      "type": "restoration",
+      "description": "Thor's Asgardian armour reappears.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-mjolnir-reunion",
+        "thor-armour-removal"
+      ]
+    },
+    {
+      "id": "thor-destroyer-defeat",
+      "type": "defeat",
+      "description": "Thor defeats and renders the Destroyer inoperative.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "destroyer"
+      ],
+      "evidence": "observed",
+      "location": "puente-antiguo",
+      "follows": [
+        "thor-power-restoration"
+      ],
+      "partOf": [
+        "thor-puente-antiguo-battle"
+      ],
+      "notes": "Artefact lifecycle termination not established."
+    }
+  ]
+}

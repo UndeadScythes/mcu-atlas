@@ -1,0 +1,106 @@
+{
+  "events": [
+    {
+      "id": "im-everhart-encounter",
+      "type": "encounter",
+      "description": "Christine Everhart approaches Tony Stark outside the casino and requests an interview.",
+      "participants": [
+        "christine-everhart",
+        "tony-stark",
+        "vanity-fair"
+      ],
+      "location": "las-vegas",
+      "evidence": "observed"
+    },
+    {
+      "id": "im-everhart-interview",
+      "type": "interview",
+      "description": "Christine questions Tony about Stark Industries' weapons manufacturing and his moral responsibility.",
+      "participants": [
+        "christine-everhart",
+        "tony-stark",
+        "stark-industries"
+      ],
+      "location": "las-vegas",
+      "evidence": "observed"
+    },
+    {
+      "id": "im-weapons-defence",
+      "type": "assertion",
+      "description": "Tony defends his company's activities, arguing that military strength contributes to peace.",
+      "participants": [
+        "tony-stark",
+        "christine-everhart",
+        "stark-industries"
+      ],
+      "location": "las-vegas",
+      "evidence": "observed"
+    },
+    {
+      "id": "im-everhart-overnight",
+      "type": "encounter",
+      "description": "Tony and Christine spend the night together.",
+      "participants": [
+        "tony-stark",
+        "christine-everhart"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "inferred"
+    },
+    {
+      "id": "im-everhart-awakening",
+      "type": "awakening",
+      "description": "Christine wakes in Tony's Malibu residence.",
+      "participants": [
+        "christine-everhart"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "im-jarvis-everhart",
+      "type": "interaction",
+      "description": "JARVIS addresses Christine and informs her that she is not authorised to access certain areas.",
+      "participants": [
+        "jarvis-ai",
+        "christine-everhart"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "im-pepper-everhart-departure",
+      "type": "assistance",
+      "description": "Pepper Potts assists Christine with her departure.",
+      "participants": [
+        "pepper-potts",
+        "christine-everhart"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "im-hot-rod-maintenance",
+      "type": "maintenance",
+      "description": "Tony works on his car in his workshop with assistance from JARVIS.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "tony-ford-hot-rod"
+      ],
+      "location": "stark-malibu-workshop",
+      "evidence": "observed"
+    },
+    {
+      "id": "im-pepper-schedule",
+      "type": "conversation",
+      "description": "Pepper reminds Tony of his scheduled departure for Afghanistan and discusses his other commitments.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark"
+      ],
+      "location": "stark-malibu-workshop",
+      "evidence": "observed"
+    }
+  ]
+}

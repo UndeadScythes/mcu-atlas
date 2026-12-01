@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "id": "im-flight-arrival",
+      "type": "arrival",
+      "description": "Tony Stark arrives late for his scheduled flight to Afghanistan, having kept James Rhodes waiting.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "stark-private-aircraft"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-afghanistan-flight",
+      "type": "journey",
+      "description": "Tony Stark and James Rhodes travel to Afghanistan aboard Tony's private aircraft.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "stark-private-aircraft"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-flight-conversation",
+      "type": "conversation",
+      "description": "Tony and Rhodes drink and discuss their relationship during the flight.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "stark-private-aircraft"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im-jericho-presentation",
+      "type": "presentation",
+      "description": "Tony presents the Jericho missile system to US military representatives.",
+      "participants": [
+        "tony-stark",
+        "stark-industries",
+        "united-states-armed-forces",
+        "jericho-missile-design"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-jericho-demonstration",
+      "type": "demonstration",
+      "description": "Tony demonstrates the Jericho system's destructive capabilities.",
+      "participants": [
+        "tony-stark",
+        "jericho-demonstration-missile",
+        "jericho-demonstration-launcher",
+        "jericho-missile-design",
+        "united-states-armed-forces"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    },
+    {
+      "id": "im-jericho-drink",
+      "type": "consumption",
+      "description": "Tony drinks from his portable drinks cabinet following the demonstration.",
+      "participants": [
+        "tony-stark",
+        "stark-portable-drinks-cabinet"
+      ],
+      "evidence": "observed",
+      "location": "afghanistan"
+    }
+  ]
+}

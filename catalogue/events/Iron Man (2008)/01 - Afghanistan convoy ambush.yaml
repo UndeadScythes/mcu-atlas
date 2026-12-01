@@ -9,7 +9,10 @@
         "united-states-armed-forces"
       ],
       "location": "afghanistan",
-      "evidence": "observed"
+      "evidence": "observed",
+      "follows": [
+        "im-jericho-demonstration"
+      ]
     },
     {
       "id": "im-convoy-ambush",

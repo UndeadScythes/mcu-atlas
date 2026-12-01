@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "id": "hulk-banner-brazil-journey",
+      "type": "journey",
+      "description": "Banner travels to Brazil during his period as a fugitive.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "inferred",
+      "location": "brazil"
+    },
+    {
+      "id": "hulk-banner-brazil-residence",
+      "type": "residence",
+      "description": "Banner establishes a residence in Brazil.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "inferred",
+      "location": "banner-brazil-residence",
+      "follows": [
+        "hulk-banner-brazil-journey"
+      ]
+    },
+    {
+      "id": "hulk-banner-portuguese-study",
+      "type": "study",
+      "description": "Banner uses Portuguese-language television to develop his language skills.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence"
+    },
+    {
+      "id": "hulk-banner-breathing-training",
+      "type": "training",
+      "description": "Banner trains with an instructor to control his physiological responses.",
+      "participants": [
+        "bruce-banner",
+        "banner-breathing-instructor"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde"
+    },
+    {
+      "id": "hulk-banner-heart-rate-monitoring",
+      "type": "monitoring",
+      "description": "Banner monitors his heart rate using a wearable device.",
+      "participants": [
+        "bruce-banner",
+        "banner-heart-rate-monitor"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde",
+      "notes": "The opening present-day sequence indicates 158 days without an incident; the exact prior transformation date is not established."
+    },
+    {
+      "id": "hulk-banner-cure-research",
+      "type": "research",
+      "description": "Banner conducts research into reversing his gamma-induced condition.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-brazil-residence"
+    },
+    {
+      "id": "hulk-banner-factory-employment",
+      "type": "employment",
+      "description": "Banner works at a soft-drink bottling factory.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory"
+    },
+    {
+      "id": "hulk-banner-factory-repair",
+      "type": "repair",
+      "description": "Banner uses his technical knowledge to repair factory machinery.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory"
+    },
+    {
+      "id": "hulk-banner-promotion-refusal",
+      "type": "refusal",
+      "description": "Banner declines an opportunity to take on more technically skilled work at the factory.",
+      "participants": [
+        "bruce-banner",
+        "porto-verde-factory-manager"
+      ],
+      "evidence": "observed",
+      "location": "porto-verde-bottling-factory",
+      "follows": [
+        "hulk-banner-factory-repair"
+      ]
+    }
+  ]
+}

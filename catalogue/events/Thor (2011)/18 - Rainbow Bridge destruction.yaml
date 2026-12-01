@@ -1,0 +1,190 @@
+{
+  "events": [
+    {
+      "id": "thor-bifrost-brothers-confrontation",
+      "type": "encounter",
+      "description": "Thor confronts Loki over his attempt to destroy Jotunheim.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "thor-loki-bifrost-weaponisation"
+      ]
+    },
+    {
+      "id": "thor-loki-motivation-disclosure",
+      "type": "disclosure",
+      "description": "Loki explains his motivations concerning his heritage and Odin's approval.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "partOf": [
+        "thor-bifrost-brothers-confrontation"
+      ]
+    },
+    {
+      "id": "thor-loki-bifrost-battle",
+      "type": "battle",
+      "description": "Thor and Loki fight at the Bifrost observatory and Rainbow Bridge.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "mjolnir",
+        "gungnir",
+        "asgard-rainbow-bridge"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-bifrost-brothers-confrontation"
+      ],
+      "events": [
+        {
+          "id": "thor-loki-illusion-deception",
+          "type": "deception",
+          "description": "Loki uses illusions of himself during the confrontation.",
+          "participants": [
+            "loki",
+            "thor-odinson"
+          ],
+          "evidence": "observed"
+        },
+        {
+          "id": "thor-loki-mjolnir-restraint",
+          "type": "restraint",
+          "description": "Thor temporarily restrains Loki using Mjölnir.",
+          "participants": [
+            "thor-odinson",
+            "loki",
+            "mjolnir"
+          ],
+          "evidence": "observed"
+        }
+      ]
+    },
+    {
+      "id": "thor-rainbow-bridge-destruction-decision",
+      "type": "decision",
+      "description": "Thor decides to destroy the Rainbow Bridge to prevent Jotunheim's destruction.",
+      "participants": [
+        "thor-odinson",
+        "asgard-rainbow-bridge",
+        "jotunheim"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "thor-jotunheim-destruction-attempt"
+      ]
+    },
+    {
+      "id": "thor-rainbow-bridge-destruction",
+      "type": "destruction",
+      "description": "Thor destroys the Rainbow Bridge using Mjölnir.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "asgard-rainbow-bridge"
+      ],
+      "evidence": "observed",
+      "location": "asgard-rainbow-bridge",
+      "follows": [
+        "thor-rainbow-bridge-destruction-decision"
+      ]
+    },
+    {
+      "id": "thor-bifrost-observatory-destruction",
+      "type": "destruction",
+      "description": "The Bifrost observatory is destroyed following the bridge's collapse.",
+      "participants": [
+        "asgard-bifrost-observatory",
+        "bifrost",
+        "asgard-rainbow-bridge"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-rainbow-bridge-destruction"
+      ],
+      "notes": "Destruction of the transportation mechanism itself is not established."
+    },
+    {
+      "id": "thor-jotunheim-destruction-prevention",
+      "type": "interruption",
+      "description": "The destructive Bifrost transmission towards Jotunheim ends.",
+      "participants": [
+        "bifrost",
+        "jotunheim"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-rainbow-bridge-destruction",
+        "thor-jotunheim-destruction-attempt"
+      ]
+    },
+    {
+      "id": "thor-odin-odinsleep-awakening",
+      "type": "awakening",
+      "description": "Odin awakens from the Odinsleep.",
+      "participants": [
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-odin-odinsleep"
+      ]
+    },
+    {
+      "id": "thor-odin-sons-rescue",
+      "type": "rescue",
+      "description": "Odin prevents Thor and Loki from falling into the void.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki",
+        "gungnir"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-odin-odinsleep-awakening",
+        "thor-bifrost-observatory-destruction"
+      ]
+    },
+    {
+      "id": "thor-odin-loki-rejection",
+      "type": "rejection",
+      "description": "Odin rejects Loki's justification for his actions.",
+      "participants": [
+        "odin",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "follows": [
+        "thor-odin-sons-rescue"
+      ]
+    },
+    {
+      "id": "thor-loki-void-fall",
+      "type": "fall",
+      "description": "Loki deliberately releases his hold on Gungnir and falls into the void.",
+      "participants": [
+        "loki",
+        "gungnir"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "thor-odin-loki-rejection"
+      ],
+      "notes": "Destination and death not established."
+    }
+  ]
+}

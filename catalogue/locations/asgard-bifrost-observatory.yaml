@@ -2,5 +2,6 @@
   "id": "asgard-bifrost-observatory",
   "type": "location",
   "name": "Bifrost observatory",
-  "universe": "sacred"
+  "universe": "sacred",
+  "destruction": "thor-bifrost-observatory-destruction"
 }

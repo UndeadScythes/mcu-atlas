@@ -1,4 +1,7 @@
-id: anton-vanko
-type: character
-name: Anton Vanko
-universe: sacred
+{
+  "id": "anton-vanko",
+  "type": "character",
+  "name": "Anton Vanko",
+  "universe": "sacred",
+  "death": "im2-anton-death"
+}

@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "id": "im2-vanko-stark-revelation-observation",
+      "type": "observation",
+      "description": "Anton and Ivan Vanko watch television coverage of Tony Stark's public revelation that he is Iron Man.",
+      "participants": [
+        "anton-vanko",
+        "ivan-vanko",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im-iron-man-public-revelation"
+      ],
+      "notes": "Whether the coverage is live or a replay is unknown. The prologue is set in Moscow, Russia."
+    },
+    {
+      "id": "im2-anton-resentment",
+      "type": "statement",
+      "description": "Anton expresses bitterness about the Stark family's success to Ivan.",
+      "participants": [
+        "anton-vanko",
+        "ivan-vanko",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-vanko-stark-revelation-observation"
+      ]
+    },
+    {
+      "id": "im2-anton-death",
+      "type": "death",
+      "description": "Anton Vanko dies in Moscow with Ivan beside him.",
+      "participants": [
+        "anton-vanko",
+        "ivan-vanko"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-anton-resentment"
+      ]
+    },
+    {
+      "id": "im2-ivan-blueprints-examination",
+      "type": "examination",
+      "description": "Ivan examines arc reactor technical drawings bearing the names of Anton Vanko and Howard Stark.",
+      "participants": [
+        "ivan-vanko",
+        "anton-vanko",
+        "howard-stark",
+        "vanko-arc-reactor-blueprints"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-anton-death"
+      ]
+    },
+    {
+      "id": "im2-ivan-reactor-construction",
+      "type": "construction",
+      "description": "Ivan assembles and activates a miniature arc reactor during the opening montage.",
+      "participants": [
+        "ivan-vanko",
+        "ivan-vanko-miniature-arc-reactor",
+        "vanko-arc-reactor-blueprints"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-ivan-blueprints-examination"
+      ]
+    }
+  ]
+}

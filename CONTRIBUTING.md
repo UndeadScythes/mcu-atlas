@@ -6,7 +6,7 @@ Correctness and consistency matter; selection and granularity are editorial choi
 
 Reviewed means an editorial pass has occurred, not exhaustive coverage.
 
-- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008).
+- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010).
 - Partially reviewed: targeted Thunderbolts character collection and associated productions.
 - Other productions: no general review recorded here.
 - Known issues: contributors may document specific factual uncertainties or modelling questions here or in GitHub issues. Missing detail alone is not a defect.
@@ -24,6 +24,17 @@ The initial editorial pass is complete (16 approved batches, 177 authored events
 - Verify Fury's conversation with Coulson and the timing and extent of Fury's vision loss.
 - Verify the dating of the mid-credits scene and Tesseract regurgitation; do not infer a precise date solely from narrative placement.
 - Verify the precise escape-pod and restraint sequence during Carol's escape from the Skrull flagship.
+
+## Iron Man 2 retrospective — evidence review backlog
+
+The initial editorial pass is complete (21 approved batches, 236 authored events). The following points remain open for source verification; they are not established corrections:
+
+- Reconcile Anton Vanko's earlier presence in America with the reported 1963 defection and 1967 deportation without inventing intervening journeys.
+- Verify whether Tony's new-element reactor is an identity-preserving modification or a replacement assembly.
+- Verify the disputed identity of Ivan's original bird and the bird supplied by Hammer.
+- Preserve uncertainty about the identity of the child rescued at Stark Expo and the fate of undeployed drones and prototypes.
+- Reconcile overlapping occurrences when reviewing Thor and The Incredible Hulk, without duplicating events or inferring dates from narrative placement.
+- Verify specific dialogue, scene ordering, reported dates and the distinction between observed and inferred occurrences against the production.
 
 ## Editorial review principles
 

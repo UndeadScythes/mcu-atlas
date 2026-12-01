@@ -1,0 +1,159 @@
+{
+  "events": [
+    {
+      "id": "im2-natasha-avengers-assessment",
+      "type": "assessment",
+      "description": "Natasha compiles an assessment of Tony's suitability for the Avengers Initiative.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark",
+        "natasha-avengers-assessment",
+        "avengers-initiative"
+      ],
+      "evidence": "reported"
+    },
+    {
+      "id": "im2-fury-tony-assessment-meeting",
+      "type": "encounter",
+      "description": "Fury meets Tony to discuss the assessment.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "natasha-avengers-assessment"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-natasha-avengers-assessment"
+      ]
+    },
+    {
+      "id": "im2-avengers-assessment-revelation",
+      "type": "revelation",
+      "description": "Fury reveals that the assessment recommends Iron Man but does not recommend Tony Stark personally.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "natasha-avengers-assessment",
+        "avengers-initiative"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-fury-tony-assessment-meeting"
+      ],
+      "notes": "Iron Man and Tony Stark retain the same character identity."
+    },
+    {
+      "id": "im2-fury-consultancy-offer",
+      "type": "offer",
+      "description": "Fury offers Tony a consultancy role with S.H.I.E.L.D.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "shield"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-avengers-assessment-revelation"
+      ]
+    },
+    {
+      "id": "im2-tony-consultancy-agreement",
+      "type": "agreement",
+      "description": "Tony accepts on condition that Stern presents their forthcoming awards.",
+      "participants": [
+        "tony-stark",
+        "nick-fury",
+        "senator-stern",
+        "shield"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-fury-consultancy-offer"
+      ]
+    },
+    {
+      "id": "im2-fury-stern-ceremony-commitment",
+      "type": "commitment",
+      "description": "Fury agrees to arrange Stern's involvement in the ceremony.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "senator-stern"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-tony-consultancy-agreement"
+      ]
+    },
+    {
+      "id": "im2-tony-service-award",
+      "type": "award",
+      "description": "Senator Stern presents Tony with a medal recognising his actions.",
+      "participants": [
+        "senator-stern",
+        "tony-stark",
+        "tony-stark-expo-service-medal"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-fury-stern-ceremony-commitment"
+      ]
+    },
+    {
+      "id": "im2-rhodes-service-award",
+      "type": "award",
+      "description": "Senator Stern presents Rhodes with a medal recognising his actions.",
+      "participants": [
+        "senator-stern",
+        "james-rhodes",
+        "james-rhodes-expo-service-medal"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im2-fury-stern-ceremony-commitment"
+      ]
+    },
+    {
+      "id": "im2-coulson-new-mexico-journey",
+      "type": "journey",
+      "description": "Coulson travels to New Mexico following his reassignment.",
+      "participants": [
+        "phil-coulson"
+      ],
+      "evidence": "observed",
+      "location": "new-mexico",
+      "follows": [
+        "im2-coulson-malibu-departure",
+        "im2-coulson-new-mexico-assignment"
+      ]
+    },
+    {
+      "id": "im2-coulson-hammer-discovery",
+      "type": "discovery",
+      "description": "Coulson discovers a hammer situated within a crater.",
+      "participants": [
+        "phil-coulson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "follows": [
+        "im2-coulson-new-mexico-journey"
+      ]
+    },
+    {
+      "id": "im2-coulson-discovery-report",
+      "type": "communication",
+      "description": "Coulson reports the discovery to his superior by telephone.",
+      "participants": [
+        "phil-coulson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "mjolnir-new-mexico-crater",
+      "follows": [
+        "im2-coulson-hammer-discovery"
+      ]
+    }
+  ]
+}

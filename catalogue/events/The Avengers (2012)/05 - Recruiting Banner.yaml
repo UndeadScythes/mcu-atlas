@@ -1,0 +1,237 @@
+{
+  "events": [
+    {
+      "id": "avengers-romanoff-luchkov-infiltration",
+      "type": "infiltration",
+      "description": "Natasha infiltrates Georgi Luchkov's operation.",
+      "participants": [
+        "natasha-romanoff",
+        "georgi-luchkov"
+      ],
+      "evidence": "inferred"
+    },
+    {
+      "id": "avengers-luchkov-romanoff-interrogation",
+      "type": "interrogation",
+      "description": "Luchkov and his associates interrogate an apparently captive Natasha.",
+      "participants": [
+        "georgi-luchkov",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-romanoff-luchkov-infiltration"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-intelligence-gathering",
+      "type": "investigation",
+      "description": "Natasha obtains intelligence from Luchkov while allowing him to believe he controls the interrogation.",
+      "participants": [
+        "natasha-romanoff",
+        "georgi-luchkov"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "avengers-luchkov-romanoff-interrogation"
+      ]
+    },
+    {
+      "id": "avengers-coulson-luchkov-contact",
+      "type": "communication",
+      "description": "Coulson contacts Luchkov and threatens his operation unless he allows Natasha to speak.",
+      "participants": [
+        "phil-coulson",
+        "georgi-luchkov",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-fury-level-seven-declaration"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-recall-order",
+      "type": "order",
+      "description": "Coulson instructs Natasha to abandon her current assignment.",
+      "participants": [
+        "phil-coulson",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-coulson-luchkov-contact"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-barton-compromise-disclosure",
+      "type": "disclosure",
+      "description": "Coulson informs Natasha that Barton has been compromised.",
+      "participants": [
+        "phil-coulson",
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-barton-mind-control",
+        "avengers-romanoff-recall-order"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-luchkov-associates-defeat",
+      "type": "defeat",
+      "description": "Natasha overpowers Luchkov and his associates.",
+      "participants": [
+        "natasha-romanoff",
+        "georgi-luchkov"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-romanoff-barton-compromise-disclosure"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-banner-recruitment-assignment",
+      "type": "assignment",
+      "description": "Coulson instructs Natasha to recruit Bruce Banner.",
+      "participants": [
+        "phil-coulson",
+        "natasha-romanoff",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "avengers-romanoff-recall-order"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-india-journey",
+      "type": "journey",
+      "description": "Natasha travels to Kolkata, India.",
+      "participants": [
+        "natasha-romanoff"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "avengers-romanoff-banner-recruitment-assignment"
+      ]
+    },
+    {
+      "id": "avengers-banner-medical-work",
+      "type": "treatment",
+      "description": "Banner provides medical assistance to sick residents of Kolkata.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-kolkata-clinic"
+    },
+    {
+      "id": "avengers-banner-false-medical-request",
+      "type": "deception",
+      "description": "A young girl approaches Banner under the pretence that her father requires medical assistance.",
+      "participants": [
+        "banner-kolkata-recruitment-girl",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-kolkata-clinic"
+    },
+    {
+      "id": "avengers-banner-recruitment-lure",
+      "type": "journey",
+      "description": "The girl leads Banner to an isolated building where Natasha is waiting.",
+      "participants": [
+        "banner-kolkata-recruitment-girl",
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "kolkata",
+      "follows": [
+        "avengers-banner-false-medical-request"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-banner-encounter",
+      "type": "encounter",
+      "description": "Natasha introduces herself to Banner.",
+      "participants": [
+        "natasha-romanoff",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "location": "banner-kolkata-recruitment-building",
+      "follows": [
+        "avengers-banner-recruitment-lure",
+        "avengers-romanoff-india-journey"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Banner states he has gone more than a year without an incident. Exact last incident and calendar anchor remain unresolved."
+        ]
+      }
+    },
+    {
+      "id": "avengers-romanoff-tesseract-briefing",
+      "type": "briefing",
+      "description": "Natasha explains the Tesseract's disappearance and the need for Banner's expertise in gamma radiation.",
+      "participants": [
+        "natasha-romanoff",
+        "bruce-banner",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "location": "banner-kolkata-recruitment-building",
+      "partOf": [
+        "avengers-romanoff-banner-encounter"
+      ]
+    },
+    {
+      "id": "avengers-banner-anger-feint",
+      "type": "deception",
+      "description": "Banner feigns an angry outburst to test Natasha's response.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "banner-kolkata-recruitment-building",
+      "partOf": [
+        "avengers-romanoff-banner-encounter"
+      ]
+    },
+    {
+      "id": "avengers-romanoff-security-stand-down",
+      "type": "order",
+      "description": "Natasha instructs the surrounding S.H.I.E.L.D. personnel to stand down.",
+      "participants": [
+        "natasha-romanoff",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "banner-kolkata-recruitment-building",
+      "follows": [
+        "avengers-banner-anger-feint"
+      ]
+    },
+    {
+      "id": "avengers-banner-recruitment-acceptance",
+      "type": "agreement",
+      "description": "Banner agrees to assist S.H.I.E.L.D. in locating the Tesseract.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff",
+        "shield",
+        "tesseract"
+      ],
+      "evidence": "inferred",
+      "location": "banner-kolkata-recruitment-building",
+      "follows": [
+        "avengers-romanoff-tesseract-briefing",
+        "avengers-romanoff-security-stand-down"
+      ]
+    }
+  ]
+}

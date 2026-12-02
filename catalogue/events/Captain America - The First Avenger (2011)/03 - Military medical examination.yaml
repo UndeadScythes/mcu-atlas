@@ -1,6 +1,12 @@
 # Steve Rogers' military medical examination
 events:
   - id: steve-rogers-unsuccessful-enlistment-attempt
+    time: '1943-06-14'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/2019/01/05/marvel-timeline-captain-america-1/'
+        basis: "Dated enlistment form, as identified by Daut; same recruitment attempt."
+        verification: 'Secondary research; original film frames not independently checked.'
     participants: [steve-rogers, united-states-army]
     type: enlistment-attempt
     description: Steve Rogers attempts to enlist in the United States Army but is rejected on medical grounds.

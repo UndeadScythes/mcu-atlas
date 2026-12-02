@@ -1,6 +1,12 @@
 # World Exposition of Tomorrow
 events:
   - id: world-exposition-of-tomorrow
+    time: '1943-06-14'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/2019/01/05/marvel-timeline-captain-america-1/'
+        basis: "Same evening as the alleyway encounter; exposition advertisement corroborates 1943."
+        verification: 'Secondary research; original film frames not independently checked.'
     type: exhibition
     description: The World Exposition of Tomorrow takes place.
     evidence: observed

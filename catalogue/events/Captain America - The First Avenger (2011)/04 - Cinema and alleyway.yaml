@@ -2,6 +2,12 @@
 location: brooklyn
 events:
   - id: steve-bucky-alleyway-fight
+    time: '1943-06-14'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/2019/01/05/marvel-timeline-captain-america-1/'
+        basis: "Same-day continuity with the dated enlistment attempt."
+        verification: 'Secondary research; original film frames not independently checked.'
     participants: [steve-rogers, bucky-barnes, brooklyn-alleyway-bully]
     type: fight
     description: Steve Rogers fights a thug in an alleyway, and Bucky Barnes intervenes on Steve's side.

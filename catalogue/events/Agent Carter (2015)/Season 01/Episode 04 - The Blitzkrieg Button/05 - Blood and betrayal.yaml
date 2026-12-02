@@ -11,9 +11,19 @@
         "steve-blood-vial",
         "steve-blood-sample"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "peggy-griffith-apartment"
+      "location": "peggy-griffith-apartment",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-button-opening"
+      ]
     },
     {
       "id": "ac104-blood-extraction",
@@ -51,7 +61,10 @@
         "steve-blood-sample"
       ],
       "time": "unknown",
-      "evidence": "inferred"
+      "evidence": "inferred",
+      "follows": [
+        "ac104-blood-acquisition"
+      ]
     },
     {
       "id": "ac104-peggy-strikes-stark",
@@ -61,12 +74,19 @@
         "peggy-carter",
         "howard-stark"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "peggy-griffith-apartment",
       "partOf": [
         "ac104-blood-confrontation"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-stark-leave-instruction",
@@ -76,9 +96,19 @@
         "peggy-carter",
         "howard-stark"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "peggy-griffith-apartment"
+      "location": "peggy-griffith-apartment",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-peggy-strikes-stark"
+      ]
     },
     {
       "id": "ac104-mink-infiltration",
@@ -87,9 +117,19 @@
       "participants": [
         "otto-mink"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "griffith-hotel"
+      "location": "griffith-hotel",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-mink-following"
+      ]
     },
     {
       "id": "ac104-dottie-mink-encounter",
@@ -100,9 +140,19 @@
         "otto-mink",
         "mink-firearm"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "griffith-hotel"
+      "location": "griffith-hotel",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-mink-infiltration"
+      ]
     },
     {
       "id": "ac104-mink-killing",
@@ -112,9 +162,19 @@
         "dottie-underhill",
         "otto-mink"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "griffith-hotel"
+      "location": "griffith-hotel",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-dottie-mink-encounter"
+      ]
     },
     {
       "id": "ac104-firearm-acquisition",
@@ -124,12 +184,19 @@
         "dottie-underhill",
         "mink-firearm"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "griffith-hotel",
       "follows": [
         "ac104-mink-killing"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-body-concealment",
@@ -139,9 +206,19 @@
         "dottie-underhill",
         "otto-mink"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "griffith-hotel"
+      "location": "griffith-hotel",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-mink-killing"
+      ]
     },
     {
       "id": "ac104-vial-concealment",
@@ -152,9 +229,19 @@
         "steve-blood-vial",
         "steve-blood-sample"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "peggy-griffith-apartment"
+      "location": "peggy-griffith-apartment",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-blood-confrontation"
+      ]
     },
     {
       "id": "ac104-typewriter-activation",
@@ -164,8 +251,18 @@
         "remote-typewriter",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ssr-remote-typewriter-discovery"
+      ]
     }
   ]
 }

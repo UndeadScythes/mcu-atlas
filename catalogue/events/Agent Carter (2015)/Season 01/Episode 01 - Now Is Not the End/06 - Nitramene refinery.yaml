@@ -1,52 +1,99 @@
 events:
   - id: vanko-nitramene-examination
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-carter-nitramene-device-neutralisation]
     type: investigation
     description: Anton Vanko examines the recovered weapon.
-    time: '1946'
     participants: [anton-vanko, peggy-recovered-nitramene-device]
     evidence: observed
   - id: vanko-nitramene-origin-deduction
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [vanko-nitramene-examination]
     type: deduction
     description: Anton Vanko deduces the manufacturing origin of the weapon.
-    time: '1946'
     participants: [anton-vanko, peggy-recovered-nitramene-device]
     evidence: observed
   - id: peggy-carter-vita-ray-detector-acquisition
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [vanko-nitramene-origin-deduction]
     type: acquisition
     description: Peggy retrieves Erskine's Vita-Ray detector from the SSR archives.
-    time: '1946'
     participants: [peggy-carter, erskine-vita-ray-detector, ssr]
     evidence: observed
   - id: colleen-killer-remote-communication
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-carter-colleen-killer-combat]
     type: communication
     description: Colleen's killer remotely contacts his superiors.
-    time: '1946'
     participants: [colleen-obrien-killer, remote-typewriter]
     evidence: observed
   - id: peggy-carter-elimination-authorisation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [colleen-killer-remote-communication]
     type: authorisation
     description: Colleen's killer receives instructions to complete his mission at all costs.
-    time: '1946'
     participants: [colleen-obrien-killer, peggy-carter]
     evidence: observed
   - id: roxxon-refinery-investigation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-carter-vita-ray-detector-acquisition]
     type: investigation
     description: Peggy and Jarvis investigate the Roxxon refinery.
-    time: '1946'
     participants: [peggy-carter, edwin-jarvis]
     evidence: observed
     location: roxxon-nitramene-refinery
   - id: roxxon-nitramene-manufacture-discovery
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [roxxon-refinery-investigation]
     type: discovery
     description: Peggy discovers the ongoing manufacture of nitramene weapons.
-    time: '1946'
     participants: [peggy-carter, nitramene]
     evidence: observed
     location: roxxon-nitramene-refinery
   - id: roxxon-nitramene-weapons-manufacture
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
     type: manufacture
     description: Nitramene weapons are manufactured at the Roxxon refinery.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [nitramene]
     evidence: observed

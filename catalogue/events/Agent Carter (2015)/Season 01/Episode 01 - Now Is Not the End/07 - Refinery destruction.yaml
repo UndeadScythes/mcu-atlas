@@ -1,58 +1,105 @@
 events:
   - id: peggy-brannis-refinery-confrontation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [roxxon-nitramene-manufacture-discovery]
     type: confrontation
     description: Peggy confronts Leet Brannis at the refinery.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [peggy-carter, leet-brannis]
     evidence: observed
   - id: brannis-disagreement-disclosure
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-brannis-refinery-confrontation]
     type: disclosure
     description: Brannis reveals his disagreement with Colleen's killer.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [leet-brannis, peggy-carter, colleen-obrien-killer]
     evidence: observed
   - id: brannis-leviathan-warning
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-brannis-refinery-confrontation]
     type: communication
     description: Brannis warns Peggy about Leviathan.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [leet-brannis, peggy-carter, leviathan]
     evidence: observed
   - id: brannis-nitramene-activation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [brannis-leviathan-warning]
     type: activation
     description: Brannis activates a nitramene weapon.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [leet-brannis, roxxon-implosion-device]
     evidence: observed
   - id: brannis-refinery-escape
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [brannis-nitramene-activation]
     type: escape
     description: Brannis escapes with a truckload of nitramene weapons.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [leet-brannis, brannis-nitramene-truck, brannis-nitramene-cargo]
     evidence: observed
   - id: peggy-jarvis-refinery-escape
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [brannis-nitramene-activation]
     type: escape
     description: Peggy and Jarvis escape the refinery.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [peggy-carter, edwin-jarvis, stark-refinery-escape-car]
     evidence: observed
   - id: roxxon-refinery-destruction
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [brannis-refinery-escape]
     type: destruction
     description: The Roxxon refinery is destroyed by a nitramene implosion.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [roxxon-nitramene-refinery, roxxon-implosion-device]
     evidence: observed
     causedBy: [brannis-nitramene-activation]
   - id: stark-refinery-escape-car-damage
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
     type: damage
     description: Jarvis's car sustains damage during the implosion.
-    time: '1946'
     location: roxxon-nitramene-refinery
     participants: [stark-refinery-escape-car]
     evidence: observed

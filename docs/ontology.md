@@ -42,3 +42,7 @@ The reserved entity universe context `universal` denotes identity shared across 
 ## Descriptive appearance
 
 Entities may carry an optional `appearance` list of descriptive strings. These are editorial identifying characteristics, not implicit lifecycle events or assertions of permanence. Collective artefacts may retain identity independently of their constituents; extraction does not imply physical creation and dispersal need not imply constituent destruction. File placement is editorial, except for inherited metadata and provenance. Pure ID migrations should preserve normalised records modulo the identifier mapping; relocations with equivalent context should preserve semantic content modulo provenance.
+
+## Variant family references
+
+Optional entity `variantOf` references express editorial counterpart identity, distinct from universe ancestry. The reference root need not belong to the Sacred Timeline. An optional `nexusEvent` links a recorded divergence occurrence without implying that all members share its history or that the event is the variant's creation. Omission asserts nothing. Neither field implies temporal or lifecycle inheritance.

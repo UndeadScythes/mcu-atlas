@@ -193,3 +193,37 @@ def test_reject_nested_entity_collection(tmp_path):
     write(tmp_path, "scene.yaml", "events:\n- id: a\n  type: event\n  entities: []\n")
     with pytest.raises(ValueError, match="document root"):
         normalise(tmp_path)
+
+
+def test_variant_references_and_optional_nexus(tmp_path):
+    write(tmp_path, "mixed.yaml", """version: 0
+entities:
+- id: original
+  type: character
+- id: variant
+  type: character
+  variantOf: original
+  nexusEvent: divergence
+- id: further
+  type: character
+  variantOf: variant
+events:
+- id: divergence
+  type: occurrence
+""")
+    records = normalise(tmp_path)
+    by_id = index(records)
+    assert not validate(records)
+    by_id["variant"]["nexusEvent"] = "original"
+    assert any("wrong target type for nexusEvent" in e for e in validate(records))
+    by_id["variant"]["nexusEvent"] = "missing"
+    assert any("unresolved nexusEvent" in e for e in validate(records))
+    del by_id["variant"]["nexusEvent"]
+    by_id["variant"]["variantOf"] = "divergence"
+    assert any("wrong target type for variantOf" in e for e in validate(records))
+    by_id["variant"]["variantOf"] = "missing"
+    assert any("unresolved variantOf" in e for e in validate(records))
+    by_id["variant"]["variantOf"] = "variant"
+    assert any("Circular variantOf" in e for e in validate(records))
+    by_id["variant"]["variantOf"] = "further"
+    assert any("Circular variantOf" in e for e in validate(records))

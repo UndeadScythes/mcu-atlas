@@ -1,5 +1,5 @@
 import {describe,it,expect} from 'vitest';
-import {indexCatalogue,findRecords,timelineEvents,timelineGroups,availableTypes,updateFilter,constituentEvents,searchMatch} from './catalogue';
+import {indexCatalogue,findRecords,timelineEvents,timelineGroups,availableTypes,updateFilter,constituentEvents,searchMatch,variantFamily,variantLabel,familySearchMatch} from './catalogue';
 const entity={id:'tony',_kind:'entity',type:'character',name:'Tony Stark'};
 const event={id:'e',_kind:'event',type:'unknown-new-type',participants:['tony'],time:'2008',_production:{name:'opaque'}};
 const other={id:'f',_kind:'event',time:'unknown',participants:['tony']};
@@ -50,6 +50,32 @@ describe('ranked search',()=>{
  });
  it('retains filters and stable catalogue traversal for blank search',()=>{
   expect(findRecords(c,{...f,kind:'event'}).map(r=>r.id)).toEqual(['mention','incident']);
-  expect(findRecords(c,{...f,query:''})).toEqual(c.records);
+  expect(findRecords(c,{...f,query:''}).map(r=>r.id)).toEqual(['tony-stark','tony-stark-office','opaque','incident','mention']);
+ });
+});
+
+
+describe('variant families and category priority',()=>{
+ const root={id:'hero',_kind:'entity',type:'character',name:'Hero',universe:'u'};
+ const child={...root,id:'hero-b',variantOf:'hero',aliases:['Other Hero'],universe:'b'};
+ const further={...root,id:'hero-c',variantOf:'hero-b',universe:'b'};
+ const artefact={id:'device',_kind:'entity',type:'artefact',name:'Other Hero'};
+ const event={id:'hero-event',_kind:'event',description:'Other Hero'};
+ const c=indexCatalogue([artefact,event,child,further,root,{id:'u',_kind:'entity',name:'Sacred Timeline'},{id:'b',_kind:'entity',name:'Branch'}]);
+ const f={query:'Other Hero',kind:'',type:'',evidence:''};
+ it('groups aliases and transitive variants under the reference entity',()=>{
+  expect(findRecords(c,f).map(r=>r.id)).toEqual(['hero','device','hero-event']);
+  expect(variantFamily(c,further).map(r=>r.id)).toEqual(['hero','hero-b','hero-c']);
+  expect(familySearchMatch(c,root,'Other Hero')?.kind).toBe('Variant match');
+  expect(c.reverse.get('hero')).toContain(child);
+ });
+ it('allows individual selections and labels same-universe counterparts',()=>{
+  expect(findRecords(c,{...f,query:'Hero',kind:'entity'},{includeVariants:true}).slice(0,3).every(r=>r.type==='character')).toBe(true);
+  expect(variantLabel(c,child)).toBe('Hero · Branch · hero-b');
+  expect(variantLabel(c,root)).toBe('Hero · Sacred Timeline');
+ });
+ it('retains exact identifier priority and explicit type filters',()=>{
+  expect(findRecords(c,{...f,query:'hero-event'})[0]).toBe(event);
+  expect(findRecords(c,{...f,type:'artefact'})).toEqual([artefact]);
  });
 });

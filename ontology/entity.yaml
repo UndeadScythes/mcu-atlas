@@ -3,6 +3,8 @@ title: Common entity contract
 type: object
 required: [id, type]
 properties:
+  variantOf: {$ref: '#/$defs/nonempty'}
+  nexusEvent: {$ref: '#/$defs/nonempty'}
   birth: {$ref: '#/$defs/nonempty'}
   creation: {$ref: '#/$defs/nonempty'}
   death: {$ref: '#/$defs/nonempty'}

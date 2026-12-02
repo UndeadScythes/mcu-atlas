@@ -1,5 +1,5 @@
 import React,{useState} from 'react';
-import {asArray,referenceFields,summary,timelineEvents,title,constituentEvents} from './catalogue';
+import {asArray,referenceFields,summary,timelineEvents,title,constituentEvents,variantFamily,variantLabel} from './catalogue';
 import type {Catalogue,RecordData} from './catalogue';
 import {projectChronology} from './chronology';
 import type {Range} from './chronology';
@@ -81,6 +81,7 @@ function RecordView({record,c}:{record:RecordData;c:Catalogue}){
  const tabs:{id:Tab;label:string}[]=[{id:'overview',label:'Overview'},...(isEntity?[{id:'history' as const,label:'History ('+timelineEvents(record,c.records).length+')'}]:[]),...(!isEntity&&constituentEvents(c,id).length?[{id:'constituents' as const,label:'Constituents ('+constituentEvents(c,id).length+')'}]:[]),{id:'references',label:'References ('+incoming.length+')'},{id:'data',label:'Data'}];
  const entries=Object.entries(record).filter(([k])=>k!=='id'&&!k.startsWith('_'));
  const refs=referenceFields(record);
+ const variants=isEntity?variantFamily(c,record):[];
  const copyText=async(text:string)=>{try{await navigator.clipboard.writeText(text);setCopy('Copied')}catch{setCopy('Unable to copy; use the browser address bar or select the JSON.')}};
  const incomingGroups=refsForIncoming(record,c);
  return <>
@@ -88,6 +89,7 @@ function RecordView({record,c}:{record:RecordData;c:Catalogue}){
  <div className="record-meta"><span className="record-kind">{record._kind}</span>{record.type&&<span className="record-type">{record.type}</span>}{!isEntity&&<Evidence value={record.evidence}/>}</div>
  <h2>{title(record)}</h2>
  <div className="record-context">{record.universe!==undefined&&<span><Value value={record.universe} c={c} reference/></span>}{record.time!==undefined&&<span>Recorded time: <Value value={record.time} c={c}/></span>}</div>
+ {variants.length>1&&<div className="record-context"><label htmlFor="entity-variant">Universe / variant</label><select id="entity-variant" value={id} onChange={e=>{window.location.hash=href(e.target.value)}}>{variants.map(v=><option key={v.id} value={v.id}>{variantLabel(c,v)}{c.familyRoot.get(v.id)===v.id?' (reference)':''}</option>)}</select></div>}
  <div className="record-actions"><span className="record-id">{id}</span><button type="button" onClick={()=>void copyText(window.location.href)}>Copy record link</button><span role="status">{copy}</span></div>
  </div>
  <div className="record-tabs" role="group" aria-label="Record views">{tabs.map(t=><button key={t.id} type="button" aria-pressed={tab===t.id} onClick={()=>{setTab(t.id);setCopy('')}}>{t.label}</button>)}</div>

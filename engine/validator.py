@@ -67,9 +67,34 @@ def validate(records):
             for value in values:
                 ref(record, field, value, "entity" if field == "participants" else "event")
         if record["_kind"] == "entity":
+            for field, kind in (("variantOf", "entity"), ("nexusEvent", "event")):
+                if field in record:
+                    ref(record, field, record[field], kind)
             for field in LIFECYCLE:
                 if field in record:
                     ref(record, field, record[field], "event")
+    # Variant families are directed towards a reference entity, not timeline ancestry.
+    checked = set()
+    for identifier, record in by_id.items():
+        if record["_kind"] != "entity" or identifier in checked:
+            continue
+        chain = []
+        seen = set()
+        node = identifier
+        while node not in checked:
+            if node in seen:
+                errors.append("Circular variantOf: " + " -> ".join(chain[chain.index(node):] + [node]))
+                break
+            target = by_id.get(node)
+            if not target or target["_kind"] != "entity":
+                break
+            chain.append(node)
+            seen.add(node)
+            parent = target.get("variantOf")
+            if not isinstance(parent, str):
+                break
+            node = parent
+        checked.update(chain)
     # Containment is structural; causal and temporal links are not checked for cycles.
     done = set()
     active = set()

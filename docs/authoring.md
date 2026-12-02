@@ -61,6 +61,10 @@ All normalised events satisfy ontology/event.yaml. Only id, type and version are
 
 Entities may declare an editorially preferred name, a list of aliases and/or an editorial label. References always use stable IDs. Names and aliases may be shared by distinct entities and carry no implicit chronology or persona-adoption assertion. Renderers prefer name, then label, then id. Alias lists contain nonempty strings without duplicates within a list. The common entity schema is open to additional fields. Explicit lifecycle references may resolve to events of any type. Inline declarations generate events of the corresponding lifecycle type. Inline lifecycle declarations merge implicit and authored participants without duplication and preserve other authored properties. Conflicting generated IDs or types are rejected.
 
+## Variant families
+
+An entity may declare an optional `variantOf` reference to another entity. Prefer the Sacred Timeline counterpart where known, but neither it nor any particular entity type is required. Chains are allowed; self-references and cycles are invalid. An optional `nexusEvent` references an existing event associated with the divergence, when established. It need not be present, and no event type or exact divergence date is required. Neither reference changes identity, copies participation, establishes shared history, implies physical ancestry or generates events. The reference entity and all variants remain independently addressable. Browsers may group a family by its reference root while retaining individual selection in comparative views.
+
 ## Theorised occurrences
 
 Event evidence may be theorised when an occurrence rests on a speculative interpretation not sufficiently established by source material, including community theories. Community acceptance is distinct from evidential basis and does not establish canonical truth. Catalogue inclusion still requires editorial approval. Reports may filter evidence classifications independently; pipeline benchmark reports include all classifications, including theorised, by default.

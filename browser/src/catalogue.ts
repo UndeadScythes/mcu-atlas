@@ -1,7 +1,7 @@
 export type RecordData = {id:string; _kind:string; type?:string; [key:string]:unknown};
 export const title = (r:RecordData):string => [r.label,r.name,r.description,r.id].find(x=>typeof x==='string'&&x.length) as string;
 export const summary = (r:RecordData,showEvidence=true) => [r._kind,r.type,r.time,showEvidence?r.evidence:undefined].filter(x=>typeof x==='string').join(' · ');
-export const referenceFields = (r:RecordData) => r._kind==='event'?['universe','location','participants','partOf','follows','causedBy','enabledBy']:['universe','location','within','birth','creation','death','formation','destruction'];
+export const referenceFields = (r:RecordData) => r._kind==='event'?['universe','location','participants','partOf','follows','causedBy','enabledBy']:['universe','location','within','birth','creation','death','formation','destruction','variantOf','nexusEvent'];
 export const asArray = (v:unknown):unknown[] => Array.isArray(v)?v:[v];
 // Search normalisation is deliberately presentation-only; IDs remain unchanged.
 export const normaliseSearch=(s:string)=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -16,11 +16,24 @@ export function indexCatalogue(records:RecordData[]){
   const refs=[...ids].flatMap(id=>{const target=byId.get(id)!;return [id,...names(target)];});
   search.set(r.id,{id:normaliseSearch(r.id),names:names(r).map(normaliseSearch),description:normaliseSearch(strings(r.description).join(' ')),references:refs.map(normaliseSearch),body:normaliseSearch(JSON.stringify(Object.fromEntries(Object.entries(r).filter(([k])=>!k.startsWith('_')||k==='_kind'))))});
  }
- return {records,byId,reverse,search};
+ const familyRoot=new Map<string,string>(),families=new Map<string,RecordData[]>();
+ for(const r of records){
+  if(r._kind!=='entity')continue;
+  let root=r;const seen=new Set<string>();
+  while(typeof root.variantOf==='string'&&!seen.has(root.id)){
+   seen.add(root.id);const next=byId.get(root.variantOf);
+   if(!next||next._kind!=='entity'||seen.has(next.id))break;
+   root=next;
+  }
+  familyRoot.set(r.id,root.id);
+  families.set(root.id,[...(families.get(root.id)||[]),r]);
+ }
+ for(const [root,members] of families)members.sort((a,b)=>Number(b.id===root)-Number(a.id===root)||a.id.localeCompare(b.id));
+ return {records,byId,reverse,search,familyRoot,families};
 }
 export type Catalogue=ReturnType<typeof indexCatalogue>;
 export type Filters={query:string;kind:string;type:string;evidence:string};
-export type MatchKind='Exact ID'|'Exact name or alias'|'Name or alias'|'Description'|'Referenced record'|'Other recorded fields'|'';
+export type MatchKind='Exact ID'|'Exact name or alias'|'Name or alias'|'Description'|'Referenced record'|'Other recorded fields'|'Variant match'|'';
 export function searchMatch(c:Catalogue,r:RecordData,query:string):{rank:number;kind:MatchKind}|null{
  const q=normaliseSearch(query);
  if(!query.trim())return {rank:0,kind:''};
@@ -41,12 +54,39 @@ export function searchMatch(c:Catalogue,r:RecordData,query:string):{rank:number;
  if(all([doc.body,...doc.references].join(' ')))return {rank:5,kind:'Other recorded fields'};
  return null;
 }
-export function findRecords(c:Catalogue,f:Filters){
- return c.records.flatMap((r,i)=>{
-  if((f.kind&&r._kind!==f.kind)||(f.type&&r.type!==f.type)||(f.evidence&&r.evidence!==f.evidence))return [];
+export function variantFamily(c:Catalogue,r:RecordData){
+ return c.families.get(c.familyRoot.get(r.id)??r.id)??[r];
+}
+export function universeLabel(c:Catalogue,r:RecordData):string{
+ const u=r.universe;
+ return typeof u==='string'?(c.byId.has(u)?title(c.byId.get(u)!):u):'Universe not recorded';
+}
+export function variantLabel(c:Catalogue,r:RecordData):string{
+ const base=title(r)+' · '+universeLabel(c,r);
+ return variantFamily(c,r).filter(m=>title(m)+' · '+universeLabel(c,m)===base).length>1?base+' · '+r.id:base;
+}
+export function familySearchMatch(c:Catalogue,r:RecordData,query:string){
+ const direct=searchMatch(c,r,query);
+ const best=variantFamily(c,r).reduce<ReturnType<typeof searchMatch>>((best,m)=>{
+  const match=searchMatch(c,m,query);
+  return match&&(!best||match.rank<best.rank)?{rank:match.rank,kind:m.id===r.id?match.kind:'Variant match'}:best;
+ },direct);
+ return best;
+}
+const category=(r:RecordData)=>r._kind==='event'?2:r.type==='character'?0:1;
+export function findRecords(c:Catalogue,f:Filters,options:{includeVariants?:boolean}={}){
+ const matches=new Map<string,{r:RecordData;i:number;rank:number;exact:boolean}>();
+ c.records.forEach((r,i)=>{
+  if((f.kind&&r._kind!==f.kind)||(f.type&&r.type!==f.type)||(f.evidence&&r.evidence!==f.evidence))return;
   const match=searchMatch(c,r,f.query);
-  return match?[{r,i,rank:match.rank}]:[];
- }).sort((a,b)=>a.rank-b.rank||a.i-b.i).map(x=>x.r);
+  if(!match)return;
+  const root=options.includeVariants?r:c.byId.get(c.familyRoot.get(r.id)??r.id)??r;
+  const exact=match.kind==='Exact ID';
+  const existing=matches.get(root.id);
+  const item={r:root,i,rank:match.rank,exact};
+  if(!existing||match.rank<existing.rank)matches.set(root.id,item);
+ });
+ return [...matches.values()].sort((a,b)=>Number(b.exact)-Number(a.exact)||category(a.r)-category(b.r)||a.rank-b.rank||a.i-b.i).map(x=>x.r);
 }
 export function dateKey(e:RecordData){
  if(e.calendar&&e.calendar!=='gregorian')return null;

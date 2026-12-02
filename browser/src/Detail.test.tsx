@@ -70,3 +70,17 @@ describe('precision-aware history',()=>{
   expect(screen.getByRole('link',{name:'Nested occurrence'}).getAttribute('href')).toBe('#child');
  });
 });
+
+
+it('shows variant navigation with independent identity links',()=>{
+ const root={...entity,id:'hero',type:'character',universe:'u'};
+ const branch={...root,id:'hero-b',variantOf:'hero',universe:'b'};
+ const graph=indexCatalogue([root,branch,{id:'u',_kind:'entity',name:'Sacred Timeline'},{id:'b',_kind:'entity',name:'Branch'}]);
+ render(<Detail record={root} c={graph} id="hero"/>);
+ const select=screen.getByLabelText('Universe / variant') as HTMLSelectElement;
+ expect(select.value).toBe('hero');
+ expect(screen.getByRole('option',{name:'Example entity · Branch'})).toBeTruthy();
+ fireEvent.change(select,{target:{value:'hero-b'}});
+ expect(window.location.hash).toBe('#hero-b');
+ window.location.hash='';
+});

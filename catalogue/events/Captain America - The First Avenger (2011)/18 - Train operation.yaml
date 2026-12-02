@@ -1,6 +1,14 @@
 # HYDRA train operation
 events:
   - id: howling-commandos-hydra-train-operation
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Reconciled chronology of final HYDRA operations; museum display places Bucky's fall in 1944."
+        verification: 'Secondary chronology; original film frames not independently checked.'
+        conflictingEvidence:
+          - 'In-universe museum display places Bucky’s fall in 1944.'
     participants: [howling-commandos, hydra-zola-train, arnim-zola]
     type: operation
     description: The Howling Commandos undertake an operation against a train carrying Arnim Zola.

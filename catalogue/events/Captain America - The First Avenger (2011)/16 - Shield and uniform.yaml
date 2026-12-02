@@ -6,18 +6,37 @@ events:
     description: The circular vibranium shield is manufactured.
     evidence: inferred
   - id: steve-rogers-vibranium-shield-acquisition
-    follows: [captain-america-vibranium-shield-creation]
+    time: '1943-11'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Narrative continuity following November rescue and team recruitment."
+        verification: 'Secondary chronology; original film frames not independently checked.'
+    follows: [captain-america-vibranium-shield-creation, howling-commandos-formation]
     participants: [steve-rogers, captain-america-vibranium-shield]
     type: acquisition
     description: Steve Rogers selects the circular vibranium shield for his use.
     evidence: observed
   - id: peggy-carter-vibranium-shield-test
+    time: '1943-11'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Same equipment selection scene."
+        verification: 'Secondary chronology; original film frames not independently checked.'
+    follows: [steve-rogers-vibranium-shield-acquisition]
     participants: [peggy-carter, steve-rogers, captain-america-vibranium-shield]
     type: test
     description: Peggy Carter fires at the vibranium shield held by Steve Rogers. The shield stops the bullets.
     evidence: observed
     notes: Whether the impacts leave residue, superficial marks or material damage remains unverified.
   - id: steve-rogers-combat-uniform-commission
+    time: '1943-11'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Same equipment selection sequence."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers, howard-stark, captain-america-combat-uniform]
     type: commission
     description: Steve Rogers asks Howard Stark to produce a new combat uniform based on his design.

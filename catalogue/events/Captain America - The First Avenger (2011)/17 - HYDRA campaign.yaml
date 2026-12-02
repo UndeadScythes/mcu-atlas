@@ -1,6 +1,15 @@
 # Howling Commandos campaign montage
 events:
   - id: howling-commandos-hydra-campaign
+    time:
+      start: '1943-11'
+      end: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Broad interval from team formation to final HYDRA operations."
+        verification: 'Secondary chronology; original film frames not independently checked.'
+    follows: [steve-rogers-vibranium-shield-acquisition, steve-rogers-combat-uniform-commission]
     participants: [steve-rogers, howling-commandos, hydra]
     location: europe
     type: campaign

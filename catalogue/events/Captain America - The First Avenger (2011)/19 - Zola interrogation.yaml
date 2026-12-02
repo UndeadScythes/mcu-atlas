@@ -1,6 +1,13 @@
 # Interrogation of Arnim Zola
 events:
   - id: chester-phillips-arnim-zola-interrogation
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Follows Zola's capture in the final campaign."
+        verification: 'Secondary chronology; original film frames not independently checked.'
+    follows: [arnim-zola-allied-capture]
     participants: [chester-phillips, arnim-zola]
     type: interrogation
     description: Chester Phillips interrogates Arnim Zola following his capture. Zola divulges intelligence concerning HYDRA.

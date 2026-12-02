@@ -1,32 +1,61 @@
 events:
   - id: thompson-nightclub-photographs-acquisition
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [spider-raymond-death]
     type: acquisition
     description: Jack Thompson obtains photographic evidence relevant to Spider Raymond's murder.
-    time: '1946'
     participants: [jack-thompson, raymond-nightclub-photographs]
     evidence: observed
   - id: sousa-refinery-destruction-news
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [roxxon-refinery-destruction]
     type: communication
     description: Daniel Sousa receives news of the Roxxon refinery's destruction.
-    time: '1946'
     participants: [daniel-sousa]
     evidence: observed
   - id: jarvis-leviathan-research-agreement
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [brannis-leviathan-warning, peggy-jarvis-refinery-escape]
     type: agreement
     description: Jarvis agrees to search Stark's files for information about Leviathan.
-    time: '1946'
     participants: [edwin-jarvis, peggy-carter, leviathan]
     evidence: observed
   - id: peggy-angie-diner-intervention
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
     type: intervention
     description: Peggy intervenes when a diner customer harasses Angie.
-    time: '1946'
     participants: [peggy-carter, angie-martinelli]
     evidence: observed
     location: automat-diner
   - id: jarvis-stark-secret-report
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-jarvis-refinery-escape]
     type: communication
     description: Jarvis secretly reports to Howard Stark regarding Peggy's suitability for their plans.
-    time: '1946'
     participants: [edwin-jarvis, howard-stark, peggy-carter]
     evidence: observed

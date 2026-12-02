@@ -406,8 +406,18 @@
         "peggy-carter",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-return-flight"
+      ]
     },
     {
       "id": "ac108-thompson-commendation",
@@ -417,8 +427,18 @@
         "jack-thompson",
         "walt-cooper"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-return-flight"
+      ]
     },
     {
       "id": "ac108-sousa-invitation",
@@ -428,8 +448,18 @@
         "daniel-sousa",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-peggy-applause"
+      ]
     },
     {
       "id": "ac108-stark-housing-offer",
@@ -441,8 +471,18 @@
         "angie-martinelli",
         "howard-stark"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-return-flight"
+      ]
     },
     {
       "id": "ac108-jarvis-assistance-offer",
@@ -452,8 +492,18 @@
         "edwin-jarvis",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-housing-offer"
+      ]
     },
     {
       "id": "ac108-blood-return",
@@ -464,8 +514,18 @@
         "peggy-carter",
         "steve-blood-vial"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-housing-offer"
+      ]
     },
     {
       "id": "ac108-blood-disposal",
@@ -475,9 +535,19 @@
         "peggy-carter",
         "steve-blood-sample"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "brooklyn-bridge"
+      "location": "brooklyn-bridge",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-blood-return"
+      ]
     },
     {
       "id": "ac108-fennhoff-imprisonment",
@@ -487,7 +557,10 @@
         "johann-fennhoff"
       ],
       "time": "1946",
-      "evidence": "observed"
+      "evidence": "observed",
+      "follows": [
+        "ac108-fennhoff-capture"
+      ]
     },
     {
       "id": "ac108-zola-meeting",
@@ -498,7 +571,10 @@
         "arnim-zola"
       ],
       "time": "1946",
-      "evidence": "observed"
+      "evidence": "observed",
+      "follows": [
+        "ac108-fennhoff-imprisonment"
+      ]
     }
   ]
 }

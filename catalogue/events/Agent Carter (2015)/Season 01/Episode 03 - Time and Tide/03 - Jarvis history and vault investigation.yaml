@@ -1,59 +1,110 @@
 events:
   - id: "peggy-angie-invitation-decline"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: "communication"
     description: "Peggy declines Angie's invitation to socialise, concealing her plans."
     participants: ["peggy-carter","angie-martinelli"]
-    time: "1946"
     evidence: "observed"
   - id: "peggy-angie-dottie-introduction"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: "introduction"
     description: "Peggy and Angie are introduced to Dottie Underhill."
     participants: ["peggy-carter","angie-martinelli","dottie-underhill"]
-    time: "1946"
     evidence: "observed"
   - id: "peggy-jarvis-vault-breach-examination"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-vault-breach-investigation-proposal]
     type: "investigation"
     description: "Peggy and Jarvis examine the breach in Stark's vault."
     participants: ["peggy-carter","edwin-jarvis"]
     location: "stark-vault"
-    time: "1946"
     evidence: "observed"
   - id: "peggy-jarvis-storm-drain-journey"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-jarvis-vault-breach-examination]
     type: "journey"
     description: "Peggy and Jarvis descend into the storm drains."
     participants: ["peggy-carter","edwin-jarvis"]
     location: "new-york-storm-drain-system"
-    time: "1946"
     evidence: "observed"
   - id: "peggy-floodwater-transport-deduction"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-jarvis-storm-drain-journey]
     type: "deduction"
     description: "Peggy deduces that floodwater could have transported the stolen inventions."
     participants: ["peggy-carter","edwin-jarvis"]
-    time: "1946"
     evidence: "observed"
   - id: "thompson-demidov-identification"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [ssr-assassin-passports-discovery]
     type: "discovery"
     description: "Thompson identifies the deceased assassin as Sasha Demidov."
     participants: ["jack-thompson","colleen-obrien-killer"]
-    time: "1946"
     evidence: "observed"
   - id: "krzeminski-sousa-peggy-discouragement"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: "communication"
     description: "Krzeminski discourages Sousa from pursuing a relationship with Peggy."
     participants: ["ray-krzeminski","daniel-sousa","peggy-carter"]
-    time: "1946"
     evidence: "observed"
   - id: "jarvis-peggy-personal-history-disclosure"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [jarvis-ssr-release, jarvis-treason-charge-dismissal, jarvis-ana-marriage, jarvis-ana-america-relocation]
     type: "communication"
     description: "Jarvis recounts his military service and the circumstances surrounding his assistance to Ana and Stark's intervention."
     participants: ["edwin-jarvis","peggy-carter"]
-    time: "1946"
     evidence: "observed"
   - id: "peggy-heartbreak-identification"
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-brannis-symbol-research]
     type: "discovery"
     description: "Peggy identifies a vessel bearing a marking matching Brannis's drawing."
     participants: ["peggy-carter","heartbreak","brannis-heart-symbol"]
-    time: "1946"
     evidence: "observed"
   - id: "jarvis-british-army-service"
     type: "service"
@@ -71,6 +122,7 @@ events:
     evidence: "reported"
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "jarvis-general-ana-assistance-refusal"
+    follows: [jarvis-ana-meeting]
     type: "refusal"
     description: "The general refuses to authorise documents providing Ana safe passage."
     participants: ["jarvis-commanding-general","edwin-jarvis","ana-jarvis"]
@@ -78,6 +130,7 @@ events:
     evidence: "reported"
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "jarvis-transit-document-forgery"
+    follows: [jarvis-general-ana-assistance-refusal]
     type: "forgery"
     description: "Jarvis forges the general's signature on transit documents intended to assist Ana."
     participants: ["edwin-jarvis","jarvis-commanding-general","ana-jarvis","jarvis-ana-transit-letters"]
@@ -85,6 +138,7 @@ events:
     evidence: "reported"
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "jarvis-forgery-arrest"
+    follows: [jarvis-transit-document-forgery]
     type: "arrest"
     description: "Jarvis is arrested after his forgery is discovered."
     participants: ["edwin-jarvis"]
@@ -92,6 +146,7 @@ events:
     evidence: "reported"
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "jarvis-treason-charge"
+    follows: [jarvis-transit-document-forgery]
     type: "charge"
     description: "Jarvis is charged with treason."
     participants: ["edwin-jarvis"]
@@ -99,6 +154,7 @@ events:
     evidence: "reported"
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "jarvis-army-discharge"
+    follows: [jarvis-transit-document-forgery]
     type: "discharge"
     description: "Jarvis is dishonourably discharged from the British Army."
     participants: ["edwin-jarvis","british-army"]
@@ -106,6 +162,7 @@ events:
     evidence: "reported"
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "stark-jarvis-intervention"
+    follows: [jarvis-treason-charge]
     type: "intervention"
     description: "Stark uses his influence to assist Jarvis and Ana."
     participants: ["howard-stark","edwin-jarvis","ana-jarvis"]
@@ -113,6 +170,7 @@ events:
     evidence: "reported"
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "jarvis-treason-charge-dismissal"
+    follows: [jarvis-treason-charge, stark-jarvis-intervention]
     type: "dismissal"
     description: "Jarvis's treason charge is dropped."
     participants: ["edwin-jarvis"]
@@ -121,6 +179,7 @@ events:
     enabledBy: ["stark-jarvis-intervention"]
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "jarvis-ana-america-relocation"
+    follows: [stark-jarvis-intervention]
     type: "relocation"
     description: "Jarvis and Ana relocate to America."
     participants: ["edwin-jarvis","ana-jarvis"]
@@ -128,6 +187,7 @@ events:
     evidence: "reported"
     metadata: {"editorialNotes":["Reported by Jarvis in his 1946 conversation with Peggy; exact chronology unverified."]}
   - id: "jarvis-ana-marriage"
+    follows: [jarvis-ana-meeting]
     type: "marriage"
     description: "Jarvis and Ana marry."
     participants: ["edwin-jarvis","ana-jarvis"]

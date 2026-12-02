@@ -10,8 +10,18 @@
         "rick-ramirez",
         "howling-commandos"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-facility-escape"
+      ]
     },
     {
       "id": "ac105-ssr-return-journey",
@@ -23,8 +33,18 @@
         "rick-ramirez",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-commandos-departure"
+      ]
     },
     {
       "id": "ac105-thompson-confession",
@@ -34,8 +54,19 @@
         "jack-thompson",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-facility-escape",
+        "ac105-thompson-navy-cross-award"
+      ]
     },
     {
       "id": "ac105-thompson-wartime-killing",

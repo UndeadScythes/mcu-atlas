@@ -8,9 +8,19 @@
         "daniel-sousa",
         "peggy-carter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-sousa-scar-observation"
+      ]
     },
     {
       "id": "ac105-sousa-photo-comparison",
@@ -20,9 +30,19 @@
         "daniel-sousa",
         "peggy-carter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-sousa-record-inspection"
+      ]
     },
     {
       "id": "ac105-sousa-peggy-identification",
@@ -32,11 +52,21 @@
         "daniel-sousa",
         "peggy-carter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
       "evidence": "observed",
       "enabledBy": [
         "ac105-sousa-scar-observation",
+        "ac105-sousa-photo-comparison"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
         "ac105-sousa-photo-comparison"
       ]
     },
@@ -48,9 +78,16 @@
         "roger-dooley",
         "finow-journalist"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      }
     },
     {
       "id": "ac105-finow-coverup-testimony",
@@ -61,12 +98,19 @@
         "finow-journalist",
         "howard-stark"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
       "evidence": "observed",
       "partOf": [
         "ac105-dooley-journalist-interview"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      }
     },
     {
       "id": "ac105-dooley-jarvis-interview",
@@ -78,9 +122,19 @@
         "howard-stark",
         "john-mcguinness"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-dooley-journalist-interview"
+      ]
     },
     {
       "id": "ac105-dooley-contact-offer",
@@ -91,9 +145,19 @@
         "edwin-jarvis",
         "howard-stark"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-dooley-jarvis-interview"
+      ]
     }
   ]
 }

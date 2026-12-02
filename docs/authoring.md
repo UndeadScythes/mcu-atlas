@@ -109,3 +109,5 @@ events:
 ```
 
 These do not assert identity merger or ownership. Do not manufacture start/end occurrences for a known relationship with unknown boundaries. Existing catalogue migrations require editorial approval.
+
+Use quoted whole-event time values `"-infinity"` or `"+infinity"` only when the lower or upper ordering boundary is warranted. Neither asserts a literal date, eternal existence, or internal order among events at the same boundary. Replace with better evidence when available. Unknown time remains distinct. Do not fabricate an occurrence to supply a boundary.

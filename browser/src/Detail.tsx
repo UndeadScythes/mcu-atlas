@@ -38,13 +38,15 @@ function Timeline({entity,c}:{entity:RecordData;c:Catalogue}){
  const cards=(records:RecordData[],precision:string)=><RelativeGroups items={records} event={e=>e} render={e=><TimelineCard event={e} entity={entity} c={c} precision={precision}/>}/>;
  return <section className="timeline"><h3>Timeline ({events.length})</h3>
  <p>Calendar groups show recorded precision, not exact instants. Events at year or month precision may overlap finer dates. Related sequences use explicit follows links within a calendar group; other display order is not chronology. No cross-calendar or cross-universe sequence is inferred.</p>
- <div className="chronology-counts"><span>{projection.datedCount} dated</span><span>{projection.ranges.length} ranges or bounds</span><span>{projection.unplaced.length} unplaced</span></div>
+ <div className="chronology-counts"><span>{projection.datedCount} dated</span><span>{projection.past.length+projection.future.length} boundary events</span><span>{projection.ranges.length} ranges or bounds</span><span>{projection.unplaced.length} unplaced</span></div>
+ {projection.past.length>0&&<DateGroup level={0} className="date-group" label="Before recorded history" count={projection.past.length}><p className="empty-note">Equal ordering rank, not simultaneous events.</p>{cards(projection.past,'Negative infinity')}</DateGroup>}
  {projection.years.map(y=><DateGroup level={0} className="date-group year-group" key={y.label} label={y.label} count={y.count}>
  {y.events.length>0&&<div className="precision-group"><h4>Year precision · no month recorded</h4>{cards(y.events,'Year precision')}</div>}
  {y.months.map(m=><DateGroup level={1} className="date-group month-group" key={m.label} label={m.label} count={m.count}>
  {m.events.length>0&&<div className="precision-group"><h4>Month precision · no day recorded</h4>{cards(m.events,'Month precision')}</div>}
  {m.days.map(d=><DateGroup level={2} className="date-group day-group" key={d.label} label={d.label} count={d.events.length}>{cards(d.events,'Day precision')}</DateGroup>)}</DateGroup>)}</DateGroup>)}
  {projection.ranges.length>0&&<DateGroup level={0} className="date-group range-group" label="Ranges and bounds" count={projection.ranges.length}><p className="empty-note">Endpoints show recorded precision; connectors are schematic, not scaled durations. Unplaced endpoints remain unresolved.</p><RelativeGroups items={projection.ranges} event={r=>r.event} render={r=><div className="range-item"><RangeDisplay range={r}/><TimelineCard event={r.event} entity={entity} c={c} precision="Range or bound"/></div>}/></DateGroup>}
+ {projection.future.length>0&&<DateGroup level={0} className="date-group" label="After recorded history" count={projection.future.length}><p className="empty-note">Equal ordering rank, not simultaneous events.</p>{cards(projection.future,'Positive infinity')}</DateGroup>}
  {projection.unplaced.length>0&&<DateGroup level={0} className="date-group unplaced-group" label="Unplaced dates" count={projection.unplaced.length}><RelativeGroups items={projection.unplaced} event={r=>r.event} render={r=><TimelineCard event={r.event} entity={entity} c={c} precision="Unplaced" reason={r.reason}/>}/></DateGroup>}
  {!events.length&&<p>No explicitly associated events.</p>}</section>;
 }

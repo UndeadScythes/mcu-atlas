@@ -1,5 +1,7 @@
 import type {RecordData} from './catalogue';
 
+export const infinityRank=(value:unknown):number|null=>value==='-infinity'?-1:value==='+infinity'?1:null;
+export const infinityLabel=(value:unknown)=>value==='-infinity'?'Before recorded history':'After recorded history';
 export type Precision='year'|'month'|'day';
 export type DatePeriod={year:string;month?:string;day?:string;precision:Precision;label:string;first:number;last:number};
 export function parsePeriod(value:unknown):DatePeriod|null{
@@ -18,8 +20,11 @@ export type MonthGroup={label:string;events:RecordData[];days:{label:string;even
 export type YearGroup={label:string;events:RecordData[];months:MonthGroup[];count:number};
 export type Range={event:RecordData;start:DatePeriod|null;end:DatePeriod|null;invalid:boolean};
 export function projectChronology(events:RecordData[]){
+ const past:RecordData[]=[],future:RecordData[]=[];
  const years=new Map<string,YearGroup>(),ranges:Range[]=[],unplaced:{event:RecordData;reason:string}[]=[];
  for(const event of events){
+  if(event.time==='-infinity'){past.push(event);continue}
+  if(event.time==='+infinity'){future.push(event);continue}
   if(event.calendar!==undefined&&event.calendar!=='gregorian'){
    unplaced.push({event,reason:'Calendar not supported by this view'});continue;
   }
@@ -47,7 +52,7 @@ export function projectChronology(events:RecordData[]){
  }
  const ordered=[...years.values()].sort((a,b)=>a.label.localeCompare(b.label));
  for(const y of ordered){y.months.sort((a,b)=>a.label.localeCompare(b.label));for(const m of y.months)m.days.sort((a,b)=>a.label.localeCompare(b.label));}
- return {years:ordered,ranges,unplaced,datedCount:events.length-ranges.length-unplaced.length};
+ return {years:ordered,ranges,unplaced,past,future,datedCount:events.length-ranges.length-unplaced.length-past.length-future.length};
 }
 
 
@@ -63,6 +68,7 @@ export function relativeGroups<T>(items:readonly T[],event:(item:T)=>RecordData,
   for(const before of Array.isArray(e.follows)?e.follows:[]){
    if(typeof before!=='string'||!byId.has(before))continue;
    const prior=event(byId.get(before)!);
+   if(infinityRank(e.time)!==null&&e.time===prior.time)continue;
    if((prior.universe??'unknown')!==(e.universe??'unknown')||(prior.calendar??'gregorian')!==(e.calendar??'gregorian'))continue;
    out.get(before)!.add(e.id);incoming.get(e.id)!.add(before);
    neighbors.get(before)!.add(e.id);neighbors.get(e.id)!.add(before);

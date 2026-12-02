@@ -1,5 +1,5 @@
 import type {Catalogue,RecordData} from './catalogue';
-import {parsePeriod} from './chronology';
+import {parsePeriod,infinityRank} from './chronology';
 type Boundary=RecordData & {parent:string;child:string};
 const boundary=(e:RecordData):e is Boundary=>e._kind==='event'&&e.version===1&&(e.type==='combination'||e.type==='decoupling')&&typeof e.parent==='string'&&typeof e.child==='string';
 const scope=(a:RecordData,b:RecordData)=>typeof a.universe==='string'&&a.universe!=='unknown'&&a.universe===b.universe&&(a.calendar??'gregorian')===(b.calendar??'gregorian');
@@ -25,10 +25,14 @@ export function projectSpatialLocations(c:Catalogue,ids:readonly string[]){
  }
  function before(a:RecordData,b:RecordData){
   if(a.id===b.id||!scope(a,b))return false;
+  const ar=infinityRank(a.time),br=infinityRank(b.time);
+  if(ar!==null&&ar===br)return false;
   const ab=beforeIds(b).has(a.id),ba=beforeIds(a).has(b.id);
   const ap=(a.calendar??'gregorian')==='gregorian'?parsePeriod(a.time):null;
   const bp=(b.calendar??'gregorian')==='gregorian'?parsePeriod(b.time):null;
-  const datesAB=!!(ap&&bp&&ap.last<bp.first),datesBA=!!(ap&&bp&&bp.last<ap.first);
+  const rankedA=ar??(ap?0:null),rankedB=br??(bp?0:null);
+  const datesAB=!!(ap&&bp&&ap.last<bp.first)||(rankedA!==null&&rankedB!==null&&rankedA<rankedB);
+  const datesBA=!!(ap&&bp&&bp.last<ap.first)||(rankedA!==null&&rankedB!==null&&rankedB<rankedA);
   return (ab||datesAB)&&!(ba||datesBA);
  }
  // Resolve only an unambiguous relationship immediately before the target event.
@@ -41,8 +45,9 @@ export function projectSpatialLocations(c:Catalogue,ids:readonly string[]){
    const pair=changes.filter(e=>e.parent===parent);
    const possible=pair.filter(e=>e.id!==event.id&&!before(event,e));
    if(!possible.some(e=>e.type==='combination'))continue;
-   const latest=possible.filter(e=>before(e,event)&&possible.every(other=>other.id===e.id||before(other,e)));
-   if(latest.length!==1){uncertain=true;continue}
+   const tied=(a:RecordData,b:RecordData)=>scope(a,b)&&infinityRank(a.time)!==null&&a.time===b.time;
+   const latest=possible.filter(e=>before(e,event)&&possible.every(other=>other.id===e.id||before(other,e)||tied(other,e)));
+   if(!latest.length||new Set(latest.map(e=>e.type)).size!==1){uncertain=true;continue}
    if(latest[0].type==='combination')active.push(parent);
   }
   return {parent:!uncertain&&active.length===1?active[0]:undefined,uncertain:uncertain||active.length>1};

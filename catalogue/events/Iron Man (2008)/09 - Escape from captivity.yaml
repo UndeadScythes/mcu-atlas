@@ -10,7 +10,18 @@
         "mark-i-armour"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-i-creation"
+      ]
     },
     {
       "id": "im-mark-i-startup",
@@ -21,7 +32,18 @@
         "mark-i-armour"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-i-equipping"
+      ]
     },
     {
       "id": "im-cave-trap",
@@ -31,7 +53,15 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-yinsen-diversion",
@@ -43,7 +73,18 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-i-startup"
+      ]
     },
     {
       "id": "im-mark-i-operational",
@@ -57,7 +98,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-mark-i-startup"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-cave-combat",
@@ -69,7 +118,18 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-i-operational"
+      ]
     },
     {
       "id": "im-yinsen-injury",
@@ -80,7 +140,18 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-yinsen-diversion"
+      ]
     },
     {
       "id": "im-yinsen-discovery",
@@ -91,7 +162,18 @@
         "ho-yinsen"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-yinsen-injury"
+      ]
     },
     {
       "id": "im-yinsen-family-revelation",
@@ -103,7 +185,19 @@
         "yinsen-family"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-yinsen-discovery",
+        "im-yinsen-family-deaths"
+      ]
     },
     {
       "id": "im-yinsen-family-deaths",
@@ -112,7 +206,8 @@
       "participants": [
         "yinsen-family"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "unknown"
     },
     {
       "id": "im-yinsen-death",
@@ -125,11 +220,20 @@
       "evidence": "observed",
       "location": "ten-rings-captivity-cave",
       "follows": [
-        "im-yinsen-family-deaths"
+        "im-yinsen-family-deaths",
+        "im-yinsen-family-revelation"
       ],
       "causedBy": [
         "im-yinsen-injury"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-compound-combat",
@@ -141,7 +245,18 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-yinsen-death"
+      ]
     },
     {
       "id": "im-stockpile-destruction",
@@ -153,7 +268,15 @@
         "ten-rings-stark-weapons-stockpile"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-mark-i-escape",
@@ -164,7 +287,18 @@
         "mark-i-armour"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-compound-combat"
+      ]
     },
     {
       "id": "im-mark-i-crash",
@@ -178,7 +312,15 @@
       "location": "afghanistan",
       "follows": [
         "im-mark-i-escape"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-mark-i-separation",
@@ -192,7 +334,15 @@
       "location": "afghanistan",
       "follows": [
         "im-mark-i-crash"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     }
   ]
 }

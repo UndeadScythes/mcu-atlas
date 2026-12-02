@@ -11,7 +11,15 @@
       "location": "afghanistan",
       "follows": [
         "im-mark-i-separation"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-desert-discovery",
@@ -22,7 +30,15 @@
         "united-states-armed-forces"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-rhodes-rescue",
@@ -33,7 +49,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-desert-discovery"
+      ]
     },
     {
       "id": "im-return-america",
@@ -46,7 +73,15 @@
       "evidence": "observed",
       "follows": [
         "im-rhodes-rescue"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-pepper-reunion",
@@ -57,7 +92,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "united-states"
+      "location": "united-states",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-return-america"
+      ]
     },
     {
       "id": "im-hospital-refusal",
@@ -68,7 +114,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "united-states"
+      "location": "united-states",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-reunion"
+      ]
     },
     {
       "id": "im-cheeseburger-request",
@@ -79,7 +136,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "united-states"
+      "location": "united-states",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-hospital-refusal"
+      ]
     },
     {
       "id": "im-happy-transport",
@@ -91,7 +159,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "united-states"
+      "location": "united-states",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-cheeseburger-request"
+      ]
     },
     {
       "id": "im-cheeseburger-acquisition",
@@ -101,7 +180,18 @@
         "tony-stark"
       ],
       "evidence": "inferred",
-      "location": "united-states"
+      "location": "united-states",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-cheeseburger-request"
+      ]
     },
     {
       "id": "im-stane-reunion",
@@ -112,7 +202,18 @@
         "obadiah-stane"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-happy-transport"
+      ]
     },
     {
       "id": "im-press-statement",
@@ -123,7 +224,18 @@
         "stark-industries"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-stane-reunion"
+      ]
     },
     {
       "id": "im-weapons-closure-announcement",
@@ -135,7 +247,18 @@
         "stark-weapons-division"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-press-statement"
+      ]
     },
     {
       "id": "im-stane-press-intervention",
@@ -146,7 +269,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact escape and rescue dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-weapons-closure-announcement"
+      ]
     }
   ]
 }

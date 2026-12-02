@@ -8,8 +8,18 @@
         "jack-thompson",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-temporary-command"
+      ]
     },
     {
       "id": "ac104-lunch-orders",
@@ -19,8 +29,15 @@
         "jack-thompson",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-telephone-investigation",
@@ -29,12 +46,19 @@
       "participants": [
         "daniel-sousa"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "new-york-city",
       "follows": [
         "jarvis-sousa-anonymous-tip"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-experiments",
@@ -45,9 +69,19 @@
         "mr-doobin",
         "heartbreak-inventions-cache"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "ssr-new-york-laboratory"
+      "location": "ssr-new-york-laboratory",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ssr-heartbreak-cache-recovery"
+      ]
     },
     {
       "id": "ac104-photography",
@@ -59,12 +93,22 @@
         "heartbreak-inventions-cache",
         "stark-inventions-photographs"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "ssr-new-york-laboratory",
       "enabledBy": [
         "ac104-pen-transfer",
         "ac104-lunch-orders"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-pen-transfer"
       ]
     },
     {
@@ -75,8 +119,15 @@
         "daniel-sousa",
         "frank-wharf-witness"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-frank-transport",
@@ -86,8 +137,18 @@
         "daniel-sousa",
         "frank-wharf-witness"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-frank-apprehension"
+      ]
     },
     {
       "id": "ac104-mink-interrogation",
@@ -97,8 +158,18 @@
         "otto-mink",
         "mink-smugglers"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-confrontation"
+      ]
     },
     {
       "id": "ac104-associates-killing",
@@ -110,8 +181,18 @@
         "mink-associate-2",
         "mink-firearm"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-mink-interrogation"
+      ]
     },
     {
       "id": "ac104-photo-development",
@@ -122,9 +203,19 @@
         "howard-stark",
         "stark-inventions-photographs"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "peggy-griffith-apartment"
+      "location": "peggy-griffith-apartment",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-photography"
+      ]
     },
     {
       "id": "ac104-frank-interview",
@@ -134,8 +225,18 @@
         "daniel-sousa",
         "frank-wharf-witness"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-frank-transport"
+      ]
     },
     {
       "id": "ac104-inventory-inspection",
@@ -146,9 +247,19 @@
         "stark-inventions-photographs",
         "blitzkrieg-button"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "peggy-griffith-apartment"
+      "location": "peggy-griffith-apartment",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-photo-development"
+      ]
     },
     {
       "id": "ac104-button-request",
@@ -160,9 +271,19 @@
         "blitzkrieg-button",
         "blitzkrieg-button-replica"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "peggy-griffith-apartment"
+      "location": "peggy-griffith-apartment",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-inventory-inspection"
+      ]
     }
   ]
 }

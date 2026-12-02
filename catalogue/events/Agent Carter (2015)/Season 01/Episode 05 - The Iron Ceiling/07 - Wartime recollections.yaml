@@ -8,8 +8,18 @@
         "peggy-carter",
         "dum-dum-dugan"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-commandos-reunion"
+      ]
     },
     {
       "id": "ac105-trap-suspicion",
@@ -19,8 +29,18 @@
         "peggy-carter",
         "dum-dum-dugan"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-commandos-reunion"
+      ]
     },
     {
       "id": "ac105-overnight-camp",
@@ -36,8 +56,18 @@
         "junior-juniper",
         "pinky-pinkerton"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-soviet-border-crossing"
+      ]
     },
     {
       "id": "ac105-night-watch",
@@ -47,11 +77,18 @@
         "mike-li",
         "rick-ramirez"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "partOf": [
         "ac105-overnight-camp"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac105-wartime-reminiscence",
@@ -62,11 +99,18 @@
         "dum-dum-dugan",
         "howling-commandos"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "partOf": [
         "ac105-overnight-camp"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac105-thompson-war-account",
@@ -77,11 +121,18 @@
         "peggy-carter",
         "howling-commandos"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "partOf": [
         "ac105-overnight-camp"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     }
   ]
 }

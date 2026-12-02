@@ -8,9 +8,19 @@
         "peggy-carter",
         "ssr"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-peggy-mission-authorisation"
+      ]
     },
     {
       "id": "ac105-thompson-locker-prank",
@@ -21,9 +31,16 @@
         "daniel-sousa",
         "peggy-carter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac105-sousa-locker-encounter",
@@ -33,10 +50,20 @@
         "daniel-sousa",
         "peggy-carter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
       "evidence": "observed",
       "causedBy": [
+        "ac105-thompson-locker-prank"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
         "ac105-thompson-locker-prank"
       ]
     },
@@ -48,12 +75,19 @@
         "daniel-sousa",
         "peggy-carter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
       "evidence": "observed",
       "partOf": [
         "ac105-sousa-locker-encounter"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     }
   ]
 }

@@ -11,8 +11,18 @@
         "rick-ramirez"
       ],
       "location": "poland",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-mission-preparation"
+      ]
     },
     {
       "id": "ac105-commandos-reunion",
@@ -29,8 +39,19 @@
         "pinky-pinkerton"
       ],
       "location": "poland",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-ssr-europe-journey",
+        "ac105-commandos-support"
+      ]
     },
     {
       "id": "ac105-mission-briefing",
@@ -47,8 +68,18 @@
         "pinky-pinkerton"
       ],
       "location": "poland",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-commandos-reunion"
+      ]
     },
     {
       "id": "ac105-soviet-border-crossing",
@@ -65,8 +96,18 @@
         "pinky-pinkerton"
       ],
       "location": "soviet-union",
-      "time": "1946",
-      "evidence": "inferred"
+      "time": "1946-04",
+      "evidence": "inferred",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-mission-briefing"
+      ]
     }
   ]
 }

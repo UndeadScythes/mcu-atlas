@@ -73,7 +73,7 @@
     },
     {
       "id": "goose-tesseract-regurgitation",
-      "type": "regurgitation",
+      "type": "decoupling",
       "description": "Goose regurgitates the Tesseract onto Fury's desk.",
       "participants": [
         "goose",
@@ -83,7 +83,10 @@
       "time": "unknown",
       "follows": [
         "goose-tesseract-ingestion"
-      ]
+      ],
+      "version": 1,
+      "parent": "goose",
+      "child": "tesseract"
     }
   ]
 }

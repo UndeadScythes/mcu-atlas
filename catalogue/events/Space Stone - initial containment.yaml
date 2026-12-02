@@ -1,0 +1,10 @@
+events:
+  - id: space-stone-tesseract-combination
+    type: combination
+    version: 1
+    description: The Space Stone is enclosed within the Tesseract.
+    parent: tesseract
+    child: space-stone
+    participants: [tesseract, space-stone]
+    time: "-infinity"
+    evidence: inferred

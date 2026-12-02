@@ -32,7 +32,7 @@
     },
     {
       "id": "goose-tesseract-ingestion",
-      "type": "ingestion",
+      "type": "combination",
       "description": "Goose swallows the Tesseract.",
       "participants": [
         "goose",
@@ -43,7 +43,10 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "mar-vell-laboratory-battle"
-      ]
+      ],
+      "version": 1,
+      "parent": "goose",
+      "child": "tesseract"
     },
     {
       "id": "goose-kree-combat",

@@ -1,51 +1,92 @@
 events:
   - id: peggy-jarvis-mcfee-residence-arrival
+    time: '1946-04'
+    follows: [peggy-mcfee-address-discovery]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: arrival
     description: Peggy and Jarvis arrive at McFee's residence.
     participants: [peggy-carter, edwin-jarvis]
     location: sheldon-mcfee-residence
-    time: '1946'
     evidence: observed
   - id: peggy-missing-nitramene-cargo-discovery
+    time: '1946-04'
+    follows: [peggy-jarvis-mcfee-residence-arrival]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: discovery
     description: Peggy discovers the missing dairy truck and its nitramene cargo.
     participants: [peggy-carter, brannis-nitramene-truck, brannis-nitramene-cargo]
     location: sheldon-mcfee-residence
-    time: '1946'
     evidence: observed
   - id: peggy-brannis-mcfee-confrontation
+    time: '1946-04'
+    follows: [peggy-missing-nitramene-cargo-discovery]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: confrontation
     description: Peggy confronts Brannis.
     participants: [peggy-carter, leet-brannis]
     location: sheldon-mcfee-residence
-    time: '1946'
     evidence: observed
   - id: brannis-leviathan-protection-agreement
+    time: '1946-04'
+    follows: [peggy-brannis-mcfee-confrontation]
     type: agreement
     description: Brannis agrees to provide information about Leviathan in exchange for protection.
     participants: [leet-brannis, peggy-carter, leviathan]
     location: sheldon-mcfee-residence
-    time: '1946'
     evidence: observed
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
       editorialNotes:
         - Confirm the precise terms of the agreement against the production.
   - id: colleen-killer-mcfee-residence-arrival
+    time: '1946-04'
+    follows: [colleen-killer-buyer-location-report]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: arrival
     description: Colleen's killer arrives at McFee's residence.
     participants: [colleen-obrien-killer]
     location: sheldon-mcfee-residence
-    time: '1946'
     evidence: observed
   - id: peggy-jarvis-brannis-truck-escape
+    time: '1946-04'
+    follows: [brannis-leviathan-protection-agreement, colleen-killer-mcfee-residence-arrival]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: escape
     description: Peggy, Jarvis and Brannis flee in the dairy truck.
     participants: [peggy-carter, edwin-jarvis, leet-brannis, brannis-nitramene-truck]
-    time: '1946'
     evidence: observed
   - id: colleen-killer-dairy-truck-pursuit
+    time: '1946-04'
+    follows: [peggy-jarvis-brannis-truck-escape]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: pursuit
     description: Colleen's killer pursues the fleeing group.
     participants: [colleen-obrien-killer, peggy-carter, edwin-jarvis, leet-brannis, brannis-nitramene-truck]
-    time: '1946'
     evidence: observed

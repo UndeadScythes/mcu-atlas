@@ -1,75 +1,136 @@
 events:
   - id: colleen-killer-truck-attack
+    time: '1946-04'
+    follows: [colleen-killer-dairy-truck-pursuit]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: attack
     description: Colleen's killer attacks the occupants of the dairy truck.
     participants: [colleen-obrien-killer, peggy-carter, edwin-jarvis, leet-brannis, brannis-nitramene-truck]
-    time: '1946'
     evidence: observed
   - id: peggy-truck-combat
+    time: '1946-04'
+    follows: [colleen-killer-truck-attack]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: combat
     description: Peggy fights Colleen's killer aboard the truck.
     participants: [peggy-carter, colleen-obrien-killer, brannis-nitramene-truck]
-    time: '1946'
     evidence: observed
   - id: brannis-throat-injury
+    time: '1946-04'
+    follows: [colleen-killer-truck-attack]
     type: injury
     description: Brannis sustains a serious throat injury.
     participants: [leet-brannis]
-    time: '1946'
     evidence: observed
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
       editorialNotes:
         - Confirm precise circumstances against production footage.
   - id: brannis-truck-device-activation
+    time: '1946-04'
     type: activation
     description: A nitramene weapon from the cargo is activated.
     participants: [brannis-truck-implosion-device, brannis-nitramene-cargo]
-    time: '1946'
     evidence: observed
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
       editorialNotes:
         - Confirm precise circumstances against production footage.
   - id: peggy-jarvis-brannis-moving-truck-escape
+    time: '1946-04'
+    follows: [brannis-truck-device-activation]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: escape
     description: Peggy, Jarvis and Brannis escape the moving truck.
     participants: [peggy-carter, edwin-jarvis, leet-brannis, brannis-nitramene-truck]
-    time: '1946'
     evidence: observed
   - id: brannis-truck-road-accident
+    time: '1946-04'
+    follows: [peggy-jarvis-brannis-moving-truck-escape]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: accident
     description: The dairy truck leaves the road.
     participants: [brannis-nitramene-truck]
-    time: '1946'
     evidence: observed
   - id: brannis-truck-device-implosion
+    time: '1946-04'
+    follows: [brannis-truck-device-activation, brannis-truck-road-accident]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: implosion
     description: The activated nitramene weapon implodes.
     participants: [brannis-truck-implosion-device]
-    time: '1946'
     evidence: observed
   - id: brannis-truck-destruction
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: destruction
     description: The dairy truck is destroyed.
     participants: [brannis-nitramene-truck]
-    time: '1946'
     evidence: observed
     causedBy: [brannis-truck-device-implosion]
   - id: brannis-cargo-destruction
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: destruction
     description: The remaining nitramene cargo is destroyed.
     participants: [brannis-nitramene-cargo]
-    time: '1946'
     evidence: inferred
     causedBy: [brannis-truck-device-implosion]
   - id: brannis-heart-symbol-communication
+    time: '1946-04'
+    follows: [brannis-throat-injury, peggy-jarvis-brannis-moving-truck-escape]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: communication
     description: Brannis draws a heart-shaped symbol in the dirt.
     participants: [leet-brannis, brannis-heart-symbol]
-    time: '1946'
     evidence: observed
   - id: leet-brannis-death
+    time: '1946-04'
+    follows: [brannis-heart-symbol-communication]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: death
     description: Brannis dies from his injuries.
     participants: [leet-brannis]
-    time: '1946'
     evidence: observed

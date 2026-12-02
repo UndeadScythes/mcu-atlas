@@ -1,6 +1,13 @@
 # Super-soldier experiment
 events:
   - id: steve-rogers-super-soldier-experiment
+    time: '1943-06-22'
+    follows: [steve-rogers-super-soldier-selection]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Date given in Marvel Studios The Marvel Cinematic Universe: An Official Timeline (2023); secondary chronology research uses the subsequent newspaper."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers, vita-ray-apparatus, super-soldier-programme]
     location: ssr-super-soldier-laboratory
     type: experiment

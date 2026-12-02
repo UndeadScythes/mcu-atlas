@@ -2,6 +2,13 @@
 location: camp-lehigh
 events:
   - id: camp-lehigh-super-soldier-candidate-process
+    time: '1943-06'
+    follows: [erskine-steve-rogers-military-acceptance]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Training occurs between the June enlistment and experiment."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     type: candidate-selection-process
     description: Super-soldier candidates undergo training and assessment at Camp Lehigh.
     evidence: observed

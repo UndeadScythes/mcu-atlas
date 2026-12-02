@@ -1,6 +1,13 @@
 # Laboratory attack and pursuit of Heinz Kruger
 events:
   - id: hydra-ssr-laboratory-attack
+    time: '1943-06-22'
+    follows: [steve-rogers-super-soldier-experiment]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous scene following the dated experiment."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [hydra, heinz-kruger, ssr]
     location: ssr-super-soldier-laboratory
     type: attack
@@ -18,6 +25,12 @@ events:
         description: Heinz Kruger steals a vial of super-soldier serum.
         evidence: observed
   - id: steve-rogers-kruger-pursuit
+    time: '1943-06-22'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous pursuit immediately following laboratory attack."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers, heinz-kruger]
     location: brooklyn
     type: pursuit
@@ -35,6 +48,12 @@ events:
         description: Steve Rogers apprehends Heinz Kruger.
         evidence: observed
   - id: heinz-kruger-death
+    time: '1943-06-22'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous sequence following pursuit and capture."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     follows: [heinz-kruger-capture]
     participants: [heinz-kruger]
     location: brooklyn

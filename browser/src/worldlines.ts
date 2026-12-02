@@ -71,3 +71,11 @@ export function lanePath(l:Lane){
  const b=l.bottomX===l.x?'L '+l.x+' '+bottom:'C '+l.x+' 42 '+l.bottomX+' 42 '+l.bottomX+' '+bottom;
  return 'M '+l.topX+' '+top+' '+a+' '+b;
 }
+
+// A common identity universe is a presentation default, never an event-location assertion.
+export function commonSelectionUniverse(c:Catalogue,ids:readonly string[]):string|null{
+ if(!ids.length)return null;
+ const values=ids.map(id=>c.byId.get(id)?.universe);
+ const first=values[0];
+ return typeof first==='string'&&first!=='unknown'&&first!=='universal'&&values.every(v=>v===first)?first:null;
+}

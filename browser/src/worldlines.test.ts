@@ -1,6 +1,6 @@
 import {describe,it,expect} from 'vitest';
 import {indexCatalogue} from './catalogue';
-import {projectWorldlines,layoutWorldlines,lanePath} from './worldlines';
+import {projectWorldlines,layoutWorldlines,lanePath,commonSelectionUniverse} from './worldlines';
 import type {RecordData} from './catalogue';
 const e=(id:string,time:unknown,participants:string[],universe='sacred'):RecordData=>({id,_kind:'event',time,participants,universe});
 const c=indexCatalogue([{id:'a',_kind:'entity',creation:'old'},{id:'b',_kind:'entity'},e('old','1945',[]),e('shared','1995',['a','b']),e('unknown',undefined,['a','b']),e('range',{start:'1945',end:'1995'},['b']),e('other','1995',['a'],'branch'),{...e('alien','2000',['a']),calendar:'other'}]);
@@ -28,3 +28,9 @@ describe('continuous schematic lanes',()=>{
   expect(layout(false,true).get('reference')!.find(x=>x.id==='a')).toMatchObject({top:false,bottom:false});
  });
 });
+
+ describe('common selection universe',()=>{
+ const fixture=indexCatalogue([{id:'a',_kind:'entity',universe:'sacred'},{id:'b',_kind:'entity',universe:'sacred'},{id:'c',_kind:'entity',universe:'branch'},{id:'d',_kind:'entity',universe:'universal'},{id:'e',_kind:'entity',universe:'unknown'},{id:'f',_kind:'entity'}]);
+ it('uses a common known universe for one or multiple selections',()=>{expect(commonSelectionUniverse(fixture,['a'])).toBe('sacred');expect(commonSelectionUniverse(fixture,['a','b'])).toBe('sacred')});
+ it('preserves mixed, universal, missing and unknown context',()=>{for(const ids of [[],['a','c'],['a','d'],['d'],['e'],['f'],['missing']])expect(commonSelectionUniverse(fixture,ids)).toBeNull()});
+ });

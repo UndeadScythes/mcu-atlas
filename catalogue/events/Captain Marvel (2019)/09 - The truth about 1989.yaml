@@ -39,6 +39,9 @@
       "location": "lawson-crash-site",
       "causedBy": [
         "yon-rogg-lawson-interception"
+      ],
+      "follows": [
+        "yon-rogg-lawson-interception"
       ]
     },
     {
@@ -51,7 +54,10 @@
       ],
       "time": "1989",
       "evidence": "observed",
-      "location": "lawson-crash-site"
+      "location": "lawson-crash-site",
+      "follows": [
+        "lawson-aircraft-crash"
+      ]
     },
     {
       "id": "yon-rogg-mar-vell-killing",
@@ -63,7 +69,10 @@
       ],
       "time": "1989",
       "evidence": "observed",
-      "location": "lawson-crash-site"
+      "location": "lawson-crash-site",
+      "follows": [
+        "lawson-engine-destruction-attempt"
+      ]
     },
     {
       "id": "carol-engine-destruction",
@@ -75,7 +84,10 @@
       ],
       "time": "1989",
       "evidence": "observed",
-      "location": "lawson-crash-site"
+      "location": "lawson-crash-site",
+      "follows": [
+        "yon-rogg-mar-vell-killing"
+      ]
     },
     {
       "id": "carol-engine-energy-absorption",
@@ -89,6 +101,9 @@
       "evidence": "observed",
       "location": "lawson-crash-site",
       "causedBy": [
+        "carol-engine-destruction"
+      ],
+      "follows": [
         "carol-engine-destruction"
       ]
     },
@@ -104,6 +119,9 @@
       "location": "lawson-crash-site",
       "causedBy": [
         "carol-engine-energy-absorption"
+      ],
+      "follows": [
+        "carol-engine-energy-absorption"
       ]
     },
     {
@@ -116,7 +134,10 @@
       ],
       "time": "1989",
       "evidence": "observed",
-      "location": "lawson-crash-site"
+      "location": "lawson-crash-site",
+      "follows": [
+        "carol-power-acquisition"
+      ]
     },
     {
       "id": "carol-kree-hala-transfer",
@@ -188,10 +209,20 @@
       "participants": [
         "carol-danvers"
       ],
-      "time": "1995",
+      "time": "1995-06",
       "evidence": "observed",
       "location": "rambeau-residence",
       "enabledBy": [
+        "carol-lawson-recording-playback"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
         "carol-lawson-recording-playback"
       ]
     }

@@ -9,7 +9,18 @@
         "ronan",
         "accusers"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-carol-capture"
+      ]
     },
     {
       "id": "carol-fury-rambeau-arrival",
@@ -25,7 +36,15 @@
       "evidence": "observed",
       "partOf": [
         "carol-fury-louisiana-journey"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "monica-carol-reunion",
@@ -36,7 +55,18 @@
         "carol-danvers"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-fury-rambeau-arrival"
+      ]
     },
     {
       "id": "maria-carol-reunion",
@@ -47,7 +77,18 @@
         "carol-danvers"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-fury-rambeau-arrival"
+      ]
     },
     {
       "id": "carol-rambeau-memory-loss-disclosure",
@@ -59,7 +100,18 @@
         "monica-rambeau"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "maria-carol-reunion"
+      ]
     },
     {
       "id": "monica-carol-belongings-presentation",
@@ -72,7 +124,18 @@
         "carol-personal-belongings"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-rambeau-memory-loss-disclosure"
+      ]
     },
     {
       "id": "carol-rambeau-history-discovery",
@@ -84,7 +147,18 @@
         "monica-rambeau"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "monica-carol-belongings-presentation"
+      ]
     },
     {
       "id": "talos-rambeau-arrival",
@@ -94,7 +168,18 @@
         "talos"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-fury-confrontation"
+      ]
     },
     {
       "id": "talos-carol-intentions-disclosure",
@@ -107,7 +192,18 @@
         "maria-rambeau"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-rambeau-arrival"
+      ]
     },
     {
       "id": "talos-lawson-recording-presentation",
@@ -120,7 +216,18 @@
         "lawson-crash-audio-recording"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-carol-intentions-disclosure"
+      ]
     },
     {
       "id": "carol-lawson-recording-playback",
@@ -135,7 +242,18 @@
         "lawson-crash-recorded-conversation"
       ],
       "location": "rambeau-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-lawson-recording-presentation"
+      ]
     }
   ]
 }

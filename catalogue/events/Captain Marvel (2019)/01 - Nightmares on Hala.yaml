@@ -17,7 +17,12 @@
           "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
           "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
         }
-      }
+      },
+      "follows": [
+        "carol-kree-blood-transfusion",
+        "carol-kree-memory-suppression",
+        "carol-power-inhibitor-installation"
+      ]
     },
     {
       "id": "carol-hala-awakening",

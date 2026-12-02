@@ -9,9 +9,19 @@
         "jack-thompson",
         "roger-dooley"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-ssr-mission-proposal"
+      ]
     },
     {
       "id": "ac105-commandos-contact",
@@ -21,9 +31,19 @@
         "peggy-carter",
         "howling-commandos"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-peggy-mission-opposition"
+      ]
     },
     {
       "id": "ac105-commandos-support",
@@ -33,9 +53,19 @@
         "peggy-carter",
         "howling-commandos"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "reported"
+      "evidence": "reported",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-commandos-contact"
+      ]
     },
     {
       "id": "ac105-peggy-mission-authorisation",
@@ -46,10 +76,20 @@
         "roger-dooley",
         "ssr"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
       "evidence": "observed",
       "enabledBy": [
+        "ac105-commandos-support"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
         "ac105-commandos-support"
       ]
     }

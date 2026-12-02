@@ -8,12 +8,19 @@
         "remote-typewriter",
         "ssr"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
       "evidence": "observed",
       "follows": [
         "ac104-typewriter-activation"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac105-ssr-code-investigation",
@@ -23,9 +30,19 @@
         "ssr",
         "remote-typewriter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-typewriter-message"
+      ]
     },
     {
       "id": "ac105-peggy-code-decipherment",
@@ -36,9 +53,19 @@
         "ssr",
         "remote-typewriter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-typewriter-message"
+      ]
     },
     {
       "id": "ac105-stark-sale-discovery",
@@ -48,12 +75,19 @@
         "peggy-carter",
         "remote-typewriter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
       "evidence": "observed",
       "follows": [
         "ac105-peggy-code-decipherment"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac105-ssr-mission-proposal",
@@ -65,9 +99,19 @@
         "jack-thompson",
         "ssr"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "new-york-city",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-stark-sale-discovery"
+      ]
     }
   ]
 }

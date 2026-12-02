@@ -1,11 +1,27 @@
 # War bond promotional tour
 events:
   - id: steve-rogers-captain-america-persona-adoption
+    time: '1943'
+    follows: [steve-rogers-super-soldier-experiment]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "After June experiment and before November rescue."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers]
     type: identity-adoption
     description: Steve Rogers adopts the Captain America persona.
     evidence: observed
   - id: captain-america-war-bond-campaign
+    time:
+      start: '1943-06'
+      end: '1943-11'
+    follows: [steve-rogers-captain-america-persona-adoption]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Broad campaign interval between experiment and Italian deployment."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers]
     type: campaign
     description: Steve Rogers undertakes a war bond promotional tour as Captain America.

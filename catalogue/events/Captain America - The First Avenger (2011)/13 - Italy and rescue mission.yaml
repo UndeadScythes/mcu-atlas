@@ -1,13 +1,25 @@
 # Italian front
 events:
   - id: hydra-107th-infantry-battle
+    time: '1943-11'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Precedes November rescue; exact day unresolved."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [hydra, 107th-infantry-regiment]
     type: battle
     description: HYDRA engages the 107th Infantry Regiment, which suffers heavy losses.
     evidence: reported
   - id: steve-rogers-107th-rescue-mission
+    time: '1943-11-03'
+    follows: [hydra-107th-infantry-battle]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Day-level placement proposed in Daut secondary chronology; primary frames not independently verified."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers, peggy-carter, howard-stark]
     type: rescue-mission
-    time: '1943-11'
     description: Steve Rogers undertakes an unauthorised mission to rescue captured soldiers, assisted by Peggy Carter and Howard Stark.
     evidence: observed

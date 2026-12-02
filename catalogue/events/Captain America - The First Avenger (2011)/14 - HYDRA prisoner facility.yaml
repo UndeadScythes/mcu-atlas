@@ -1,6 +1,12 @@
 # Rescue at the HYDRA facility
 events:
   - id: bucky-barnes-hydra-capture
+    time: '1943-11'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Temporal context of 107th battle."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [hydra, bucky-barnes]
     type: capture
     description: HYDRA captures Bucky Barnes.
@@ -8,12 +14,25 @@ events:
     partOf: [hydra-107th-infantry-battle]
     relationshipEvidence: inferred
   - id: bucky-barnes-hydra-experiment
+    time: '1943-11'
+    follows: [bucky-barnes-hydra-capture]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Between capture and rescue."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [hydra, bucky-barnes]
     location: hydra-prisoner-facility
     type: experiment
     description: HYDRA conducts unspecified experiments on Bucky Barnes.
     evidence: inferred
   - id: steve-rogers-allied-prisoner-liberation
+    time: '1943-11-03'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Constituent occurrence of dated rescue mission."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers]
     location: hydra-prisoner-facility
     type: liberation
@@ -21,6 +40,13 @@ events:
     evidence: observed
     partOf: [steve-rogers-107th-rescue-mission]
   - id: steve-rogers-bucky-rescue
+    time: '1943-11-03'
+    follows: [bucky-barnes-hydra-experiment]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Constituent occurrence of dated rescue mission."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers, bucky-barnes]
     location: hydra-prisoner-facility
     type: rescue
@@ -28,6 +54,12 @@ events:
     evidence: observed
     partOf: [steve-rogers-107th-rescue-mission]
   - id: steve-rogers-schmidt-facility-confrontation
+    time: '1943-11-03'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Constituent occurrence of dated rescue mission."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers, johann-schmidt]
     location: hydra-prisoner-facility
     type: confrontation
@@ -35,6 +67,12 @@ events:
     evidence: observed
     partOf: [steve-rogers-107th-rescue-mission]
   - id: schmidt-hydra-facility-destruction
+    time: '1943-11-03'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Constituent occurrence of dated rescue mission."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [johann-schmidt]
     location: hydra-prisoner-facility
     type: destruction
@@ -42,6 +80,12 @@ events:
     evidence: observed
     partOf: [steve-rogers-107th-rescue-mission]
   - id: schmidt-zola-facility-escape
+    time: '1943-11-03'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Constituent occurrence of dated rescue mission."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [johann-schmidt, arnim-zola]
     location: hydra-prisoner-facility
     type: escape

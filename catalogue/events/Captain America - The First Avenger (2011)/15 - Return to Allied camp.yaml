@@ -1,16 +1,37 @@
 # Return to the Allied camp and subsequent preparations
 events:
   - id: steve-rogers-rescue-medal-award
+    time: '1943-11'
+    follows: [steve-rogers-107th-rescue-mission]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "After November rescue; precise day unresolved."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers]
     type: award
     description: Steve Rogers is awarded a medal for his rescue of Allied prisoners.
     evidence: reported
   - id: steve-rogers-hydra-operations-authorisation
+    time: '1943-11'
+    follows: [steve-rogers-107th-rescue-mission]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "After November rescue; precise day unresolved."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers, hydra]
     type: authorisation
     description: Steve Rogers receives authorisation to conduct operations against HYDRA.
     evidence: observed
   - id: howling-commandos-formation
+    time: '1943-11'
+    follows: [steve-rogers-hydra-operations-authorisation]
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Following authorisation of HYDRA operations."
+        verification: 'Secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers, howling-commandos]
     type: formation
     description: Steve Rogers recruits the team known as the Howling Commandos.

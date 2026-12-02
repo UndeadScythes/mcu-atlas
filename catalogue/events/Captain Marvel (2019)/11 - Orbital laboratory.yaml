@@ -22,7 +22,21 @@
       },
       "to": {
         "location": "mar-vell-orbital-laboratory"
-      }
+      },
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "norex-quadjet-modification",
+        "maria-laboratory-mission-agreement",
+        "carol-uniform-recolouring",
+        "mar-vell-laboratory-coordinates-discovery"
+      ]
     },
     {
       "id": "mar-vell-laboratory-arrival",
@@ -42,7 +56,15 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "quadjet-laboratory-journey"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "mar-vell-laboratory-exploration",
@@ -61,6 +83,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "mar-vell-laboratory-arrival"
       ]
     },
     {
@@ -75,6 +108,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "mar-vell-laboratory-arrival"
       ]
     },
     {
@@ -89,6 +133,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "mar-vell-laboratory-arrival"
       ]
     },
     {
@@ -104,7 +159,15 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "talos-refugee-reunion"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "talos-giah-reunion",
@@ -119,7 +182,15 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "talos-refugee-reunion"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "talos-refugee-reunion",
@@ -133,6 +204,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-refugee-discovery"
       ]
     },
     {
@@ -147,6 +229,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-refugee-discovery"
       ]
     },
     {
@@ -161,6 +254,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "mar-vell-laboratory-arrival"
       ]
     },
     {
@@ -181,6 +285,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "starforce-laboratory-arrival"
       ]
     },
     {
@@ -196,6 +311,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "starforce-laboratory-capture"
       ]
     },
     {
@@ -210,6 +336,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "starforce-goose-species-identification"
       ]
     }
   ]

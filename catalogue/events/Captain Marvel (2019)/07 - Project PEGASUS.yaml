@@ -12,7 +12,15 @@
       "evidence": "observed",
       "partOf": [
         "carol-fury-pegasus-journey"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "pegasus-carol-fury-detention",
@@ -23,7 +31,18 @@
         "nick-fury"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-fury-pegasus-arrival"
+      ]
     },
     {
       "id": "fury-pegasus-backup-request",
@@ -34,7 +53,18 @@
         "fury-pager"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "pegasus-carol-fury-detention"
+      ]
     },
     {
       "id": "carol-fury-detention-escape",
@@ -45,7 +75,18 @@
         "nick-fury"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "pegasus-carol-fury-detention"
+      ]
     },
     {
       "id": "carol-fury-goose-encounter",
@@ -57,7 +98,18 @@
         "goose"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-fury-detention-escape"
+      ]
     },
     {
       "id": "carol-pegasus-records-access",
@@ -68,7 +120,18 @@
         "lawson-pegasus-records"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-fury-detention-escape"
+      ]
     },
     {
       "id": "carol-lawson-design-discovery",
@@ -81,7 +144,18 @@
         "light-speed-engine-design"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-pegasus-records-access"
+      ]
     },
     {
       "id": "fury-lawson-crash-discovery",
@@ -95,7 +169,18 @@
         "pegasus-crash-reported-circumstances"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-pegasus-records-access"
+      ]
     },
     {
       "id": "carol-lawson-identity-discovery",
@@ -107,7 +192,18 @@
         "kree"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-lawson-design-discovery"
+      ]
     },
     {
       "id": "talos-pegasus-arrival",
@@ -117,7 +213,18 @@
         "talos"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "fury-pegasus-backup-request"
+      ]
     },
     {
       "id": "talos-fury-confrontation",
@@ -128,7 +235,18 @@
         "nick-fury"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-pegasus-arrival"
+      ]
     },
     {
       "id": "carol-fury-pegasus-rescue",
@@ -139,7 +257,18 @@
         "nick-fury"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-fury-confrontation"
+      ]
     },
     {
       "id": "coulson-fury-carol-protection",
@@ -151,7 +280,18 @@
         "nick-fury"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-fury-pegasus-rescue"
+      ]
     },
     {
       "id": "carol-fury-pegasus-escape",
@@ -163,7 +303,18 @@
         "pegasus-quadjet"
       ],
       "location": "pegasus-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "coulson-fury-carol-protection"
+      ]
     },
     {
       "id": "carol-fury-louisiana-journey",
@@ -181,7 +332,18 @@
       },
       "to": {
         "location": "louisiana"
-      }
+      },
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-fury-pegasus-escape"
+      ]
     },
     {
       "id": "fury-goose-stowaway-discovery",
@@ -195,7 +357,15 @@
       "evidence": "observed",
       "partOf": [
         "carol-fury-louisiana-journey"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     }
   ]
 }

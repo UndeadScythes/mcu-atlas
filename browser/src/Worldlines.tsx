@@ -6,6 +6,7 @@ import type {Association} from './worldlines';
 import {relativeGroups} from './chronology';
 import {RelativeGroups} from './RelativeGroups';
 import type {WorldlineOptions} from './worldlineRoute';
+import {projectSpatialLocations} from './spatial';
 import {worldlinePresets,resolveWorldlinePreset} from './worldlinePresets';
 const palette=['#69b4ff','#bda1ff','#ffc36c','#6ee2b1','#ff8c9d','#76dce5','#e5d875','#b6c4d4'];
 const href=(id:string)=>'#'+encodeURIComponent(id);
@@ -23,6 +24,7 @@ export function Worldlines({c,onOpen,options,onOptions}:{c:Catalogue;onOpen:(id:
  const setSharedOnly=(value:boolean)=>onOptions({...options,sharedOnly:value});
  const results=useMemo(()=>findRecords(c,{query,kind:'entity',type:'',evidence:''},{includeVariants:true}).filter(r=>!ids.includes(r.id)).slice(0,40),[c,query,ids]);
  const p=useMemo(()=>projectWorldlines(c,ids,newest),[c,ids,newest]);
+ const spatial=useMemo(()=>projectSpatialLocations(c,ids),[c,ids]);
  const orderedDated=useMemo(()=>p.dated.map(g=>({...g,rows:relativeGroups(g.rows.filter(r=>!sharedOnly||r.ids.length>1),r=>r.event,newest).flatMap(group=>group.items)})),[p.dated,newest,sharedOnly]);
  const lanes=useMemo(()=>layoutWorldlines(c,orderedDated,ids,newest,sharedOnly),[c,orderedDated,ids,newest,sharedOnly]);
  const rowLabel=(id:string)=>{if(commonUniverse)return selectionLabel(id);const r=c.byId.get(id)!;return ids.filter(other=>variantFamily(c,r).some(v=>v.id===other)||title(c.byId.get(other)!)===title(r)).length>1?variantLabel(c,r):title(r)};
@@ -46,5 +48,6 @@ export function Worldlines({c,onOpen,options,onOptions}:{c:Catalogue;onOpen:(id:
  {!ids.length?<p>Select entities to begin comparing their histories.</p>:<><div className="chronology-counts"><span>{p.total} associated events</span><span>{p.shared} shared events</span><span>{p.unplaced.length} unplaced</span></div><p className="empty-note">Calendar groups are schematic, not proportional to elapsed time. Explicit follows links group related rows; other row order is not chronology. Coarse dates may overlap finer dates. Universes are grouped separately. Persistence begins at a comparable lifecycle start or first dated association and extends to a comparable lifecycle end or the visible timeline edge. Undated lifecycle boundaries cannot be positioned. References outside known lifetimes remain visible as isolated nodes.</p>
  <div className="worldline-scroll"><div className="worldline-legend">{ids.map((id,i)=><span key={id} style={{color:palette[i%palette.length]}}>{selectionLabel(id)}</span>)}</div>{orderedDated.filter(g=>visible(g.rows).length).map(g=><section key={JSON.stringify([g.universe,g.label])} className="worldline-period"><h3>{g.label} <small>{g.universe!==commonUniverse?universeName(g.universe)+' · ':''}{visible(g.rows).length} events</small></h3><RelativeGroups items={visible(g.rows)} event={r=>r.event} newest={newest} render={r=>renderRow(r,true)}/></section>)}</div>
  {visible(p.unplaced).length>0&&<section><h3>Unplaced events ({visible(p.unplaced).length})</h3><p className="empty-note">Missing dates, ranges, or unsupported calendars remain outside the dated graph. Related sequences show explicit follows links only.</p><RelativeGroups items={visible(p.unplaced)} event={r=>r.event} newest={newest} render={r=>renderRow(r,false)}/></section>}
- {!(p.dated.some(g=>visible(g.rows).length)||visible(p.unplaced).length)&&<p>No matching associated events.</p>}</>}</article></main>
+ {!(p.dated.some(g=>visible(g.rows).length)||visible(p.unplaced).length)&&<p>No matching associated events.</p>}
+ <section><h3>Inherited spatial context ({spatial.locations.length})</h3><p className="empty-note">Supports combination v1 and decoupling v1 only. Locations are inferred from an ancestor's recorded event location; generic associations do not establish physical presence. No actions or participation are inherited. Open dependencies assume persistence; ambiguous ordering, conflicting parents and cycles are omitted. Journey semantics and v0 boundaries are not interpreted.</p>{spatial.unresolved>0&&<p className="empty-note">{spatial.unresolved} event/entity checks had unresolved spatial relationships.</p>}{spatial.locations.length===0?<p>No resolvable inherited locations in the current catalogue.</p>:<div className="worldline-spatial">{spatial.locations.map(r=><div className="timeline-event" key={r.id+'|'+r.event.id}><strong>{link(r.id,title(c.byId.get(r.id)!))}</strong> · {link(r.location,title(c.byId.get(r.location)!))}<small>Via {r.ancestors.map(id=>c.byId.has(id)?title(c.byId.get(id)!):id).join(' → ')} · {typeof r.event.time==='string'?r.event.time:'Time not comparable'}</small><small>Source: {link(r.event.id,title(r.event))}</small></div>)}</div>}</section></>}</article></main>
 }

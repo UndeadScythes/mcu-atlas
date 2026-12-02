@@ -1,7 +1,7 @@
 export type RecordData = {id:string; _kind:string; type?:string; [key:string]:unknown};
 export const title = (r:RecordData):string => [r.label,r.name,r.description,r.id].find(x=>typeof x==='string'&&x.length) as string;
 export const summary = (r:RecordData,showEvidence=true) => [r._kind,r.type,r.time,showEvidence?r.evidence:undefined].filter(x=>typeof x==='string').join(' · ');
-export const referenceFields = (r:RecordData) => r._kind==='event'?['universe','location','participants','partOf','follows','causedBy','enabledBy']:['universe','location','within','birth','creation','death','formation','destruction','variantOf','nexusEvent'];
+export const referenceFields = (r:RecordData) => r._kind==='event'?['universe','location','participants','partOf','follows','causedBy','enabledBy',...(r.version===1&&(r.type==='combination'||r.type==='decoupling')?['parent','child']:[])]:['universe','location','within','birth','creation','death','formation','destruction','variantOf','nexusEvent'];
 export const asArray = (v:unknown):unknown[] => Array.isArray(v)?v:[v];
 // Search normalisation is deliberately presentation-only; IDs remain unchanged.
 export const normaliseSearch=(s:string)=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();

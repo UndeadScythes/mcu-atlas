@@ -1,65 +1,123 @@
 events:
   - id: jones-nitramene-radiation-disclosure
+    time: '1946-04'
+    follows: [ssr-hugh-jones-interview]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: disclosure
     description: Hugh Jones informs the SSR of the relationship between nitramene and vita-radiation.
     participants: [hugh-jones, ssr, nitramene]
-    time: '1946'
     evidence: observed
   - id: ssr-roxxon-radiation-screening
+    time: '1946-04'
+    follows: [jones-nitramene-radiation-disclosure]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: investigation
     description: The SSR conducts radiation screening of Roxxon employees.
     participants: [ssr, roxxon]
-    time: '1946'
     evidence: observed
   - id: peggy-radiation-contaminated-watch-disposal
+    time: '1946-04'
+    follows: [roxxon-refinery-investigation]
     type: disposal
     description: Peggy discovers residual radiation on her wristwatch and discards it.
     participants: [peggy-carter]
-    time: '1946'
     evidence: observed
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
       editorialNotes:
         - Was this the same watch as peggy-safe-cracking-watch?
   - id: peggy-van-ert-recognition
+    time: '1946-04'
+    follows: [roxxon-refinery-investigation]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: recognition
     description: Peggy recognises Miles Van Ert from her undercover refinery investigation.
     participants: [peggy-carter, miles-van-ert]
-    time: '1946'
     evidence: observed
   - id: ssr-van-ert-arrest
+    time: '1946-04'
+    follows: [ssr-roxxon-radiation-screening]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: arrest
     description: The SSR arrests Van Ert.
     participants: [ssr, miles-van-ert]
-    time: '1946'
     evidence: observed
   - id: thompson-van-ert-interrogation
+    time: '1946-04'
+    follows: [ssr-van-ert-arrest]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: interrogation
     description: Thompson violently interrogates Van Ert and obtains Brannis's identity.
     participants: [jack-thompson, miles-van-ert, leet-brannis]
-    time: '1946'
     evidence: observed
   - id: jarvis-stark-car-disposal
+    time: '1946-04'
+    follows: [peggy-jarvis-car-disposal-instruction]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: disposal
     description: Jarvis reports abandoning Stark's damaged car in Hoboken with the keys in the ignition.
     participants: [edwin-jarvis, stark-refinery-escape-car]
     location: hoboken-new-jersey
-    time: '1946'
     evidence: reported
   - id: ssr-brannis-immigration-search
+    time: '1946-04'
+    follows: [thompson-van-ert-interrogation]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: investigation
     description: The SSR searches immigration records for Leet Brannis without finding a match.
     participants: [ssr, leet-brannis]
-    time: '1946'
     evidence: reported
   - id: sousa-mcfee-address-discovery
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: discovery
     description: Sousa independently obtains McFee's name and residential address from Daisy Clover Dairy.
     participants: [daniel-sousa, sheldon-mcfee, daisy-clover-dairy, sheldon-mcfee-residence]
-    time: '1946'
     evidence: observed
   - id: colleen-killer-buyer-location-report
+    time: '1946-04'
+    follows: [raymond-associate-interrogation]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: communication
     description: Colleen's killer reports locating the nitramene buyer and proceeds to intercept him.
     participants: [colleen-obrien-killer, remote-typewriter]
-    time: '1946'
     evidence: observed

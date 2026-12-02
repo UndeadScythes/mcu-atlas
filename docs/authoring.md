@@ -39,6 +39,20 @@ The shared loader resolves context and expands implicit events, including lifecy
 
 Paths are human-oriented authoring and provenance aids, not record identities or ontology. Use descriptive names and arbitrary nesting; numeric prefixes may aid narrative browsing but have no fictional semantic significance. Resolve defaults.yaml recursively from ancestor directories, then file and parent-event context and individual declarations. Production metadata is separate from fictional records. Preserve source paths for traceability. Stable identifiers resolve references independently of paths; an identifier-to-path index is derived independently of rendering. Moving records may change inherited context and should be checked. The First Avenger currently uses descriptive scene filenames and production.yaml metadata; scene descriptions are comments, not parsed source metadata. Directory discovery and contextual defaults are implemented.
 
+## Document structure
+
+A catalogue document is either a standalone entity (root id and type, optionally with nested events and lifecycle declarations), or a wrapper containing an entities list, an events list, or both. Each collection is normalised independently using the same inherited directory and file context. Entity fields and generated lifecycle events follow the existing contextual inheritance rules. Collections must be lists of record mappings. Entity collections are allowed only at the document root of a wrapper; combining a standalone entity with a root entities collection is rejected. A standalone event must be wrapped in an events list, even if it is the only event in a file. No new record-kind discriminator is authored; normalisation derives _kind from the document structure. Identifiers remain globally unique across all files and both record kinds. File and directory names do not determine record kind.
+
+```yaml
+entities:
+  - id: example-device
+    type: artefact
+events:
+  - id: example-discovery
+    type: discovery
+    participants: [example-device]
+```
+
 ## Common event contract
 
 All normalised events satisfy ontology/event.yaml. Only id, type and version are mandatory. Universe references one universe; location references any one entity. Time is a quoted value at known precision or a mapping with start and/or end; calendar identifies its reference system. Explicit unknown suppresses inherited temporal or spatial context. Event evidence classifies the basis for asserting occurrence, not every field. Relationships partOf, follows, causedBy and enabledBy are lists of event IDs; nested events add their parent to partOf. Follows means chronological ordering, not immediate succession. Inverses are derived rather than authored. Existing relationshipEvidence and notes are retained as annotations. Calendar conversion and temporal consistency checks are not implemented. Containment must be acyclic; causal loops are permitted. No cycle policy is established for follows or enabledBy. Inverse projections may be derived by consumers.

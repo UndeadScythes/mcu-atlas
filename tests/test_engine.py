@@ -130,3 +130,66 @@ def test_containment_cycles_only(tmp_path):
     assert any("Circular partOf" in e for e in validate(records))
     index(records)["a"]["partOf"] = ["a"]
     assert any("Circular partOf: a -> a" in e for e in validate(records))
+
+
+def test_mixed_document_context_and_references(tmp_path):
+    write(tmp_path, "defaults.yaml", "version: 0\nuniverse: u\ncalendar: gregorian\n")
+    write(tmp_path, "scene.yaml", """time: '1943'
+location: room
+entities:
+- id: u
+  type: universe
+- id: room
+  type: location
+- id: device
+  type: artefact
+  creation: {}
+events:
+- id: discovery
+  type: discovery
+  participants: [device]
+""")
+    records = normalise(tmp_path)
+    by_id = index(records)
+    assert not validate(records)
+    assert by_id["device"]["_kind"] == "entity"
+    assert by_id["device"]["universe"] == "u"
+    assert "time" not in by_id["device"]
+    assert "location" not in by_id["device"]
+    assert by_id["device.creation"]["time"] == "1943"
+    assert by_id["discovery"]["_kind"] == "event"
+    assert by_id["discovery"]["location"] == "room"
+    assert by_id["discovery"]["time"] == "1943"
+
+
+def test_entity_collection_equivalent_to_standalone(tmp_path):
+    write(tmp_path, "a.yaml", "id: a\ntype: artefact\ncreation: {}\nversion: 0\n")
+    first = normalise(tmp_path)
+    write(tmp_path, "a.yaml", "entities:\n- id: a\n  type: artefact\n  creation: {}\n  version: 0\n")
+    assert normalise(tmp_path) == first
+
+
+def test_mixed_document_duplicate_identifier(tmp_path):
+    write(tmp_path, "a.yaml", "id: a\ntype: artefact\n")
+    write(tmp_path, "scene.yaml", "entities:\n- id: a\n  type: artefact\nevents: []\n")
+    with pytest.raises(ValueError, match="Duplicate id"):
+        index(normalise(tmp_path))
+
+
+@pytest.mark.parametrize("key", ["entities", "events"])
+def test_malformed_document_collections(tmp_path, key):
+    write(tmp_path, "scene.yaml", f"{key}: {{}}\n")
+    with pytest.raises(ValueError, match=f"{key} must be a list"):
+        normalise(tmp_path)
+
+
+def test_reject_ambiguous_standalone_entity_collection(tmp_path):
+    write(tmp_path, "scene.yaml", "id: a\ntype: artefact\nentities: []\n")
+    with pytest.raises(ValueError, match="standalone entity"):
+        normalise(tmp_path)
+
+
+def test_reject_nested_entity_collection(tmp_path):
+    write(tmp_path, "scene.yaml", "events:\n- id: a\n  type: event\n  entities: []\n")
+    with pytest.raises(ValueError, match="document root"):
+        normalise(tmp_path)

@@ -8,6 +8,8 @@ def normalise(root):
     def emit(raw, inherited, production, path, event=False, parent=None):
         if not isinstance(raw, dict):
             raise ValueError(f"{path}: expected record mapping")
+        if "entities" in raw:
+            raise ValueError(f"{path}: entities collection must be at document root")
         ctx = inherited | context(raw)
         record = dict(raw)
         children = record.pop("events", [])
@@ -59,12 +61,18 @@ def normalise(root):
                 emit(generated, ctx, production, path, True)
     for data, inherited, production, path in discover(root):
         if "id" in data:
+            if "entities" in data:
+                raise ValueError(f"{path}: standalone entity cannot also declare an entities collection")
             emit(data, inherited, production, path)
-        elif "events" in data:
-            if not isinstance(data["events"], list):
-                raise ValueError(f"{path}: events must be a list")
-            for raw in data["events"]:
-                emit(raw, inherited | context(data), production, path, True)
+        elif "entities" in data or "events" in data:
+            ctx = inherited | context(data)
+            for key, event in (("entities", False), ("events", True)):
+                if key not in data:
+                    continue
+                if not isinstance(data[key], list):
+                    raise ValueError(f"{path}: {key} must be a list")
+                for raw in data[key]:
+                    emit(raw, ctx, production, path, event)
         else:
-            raise ValueError(f"{path}: no record or events")
+            raise ValueError(f"{path}: no record, entities or events")
     return records

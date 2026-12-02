@@ -8,9 +8,19 @@
         "peggy-carter",
         "howard-stark"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "griffith-hotel"
+      "location": "griffith-hotel",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-diversion"
+      ]
     },
     {
       "id": "ac104-fry-encounter",
@@ -20,9 +30,16 @@
         "peggy-carter",
         "miriam-fry"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "griffith-hotel"
+      "location": "griffith-hotel",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-finow-investigation",
@@ -34,8 +51,18 @@
         "leet-brannis",
         "ernst-mueller"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "thompson-brannis-military-history-discovery"
+      ]
     },
     {
       "id": "ac104-temporary-command",
@@ -46,8 +73,18 @@
         "roger-dooley",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-finow-investigation"
+      ]
     },
     {
       "id": "ac104-helen-encounter",
@@ -58,9 +95,19 @@
         "peggy-carter",
         "helen-griffith"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "griffith-hotel"
+      "location": "griffith-hotel",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-griffith-entry"
+      ]
     },
     {
       "id": "ac104-inventory-request",
@@ -71,9 +118,20 @@
         "peggy-carter",
         "heartbreak-inventions-cache"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "peggy-griffith-apartment"
+      "location": "peggy-griffith-apartment",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ssr-heartbreak-cache-recovery",
+        "ac104-reunion"
+      ]
     },
     {
       "id": "ac104-pen-transfer",
@@ -84,9 +142,19 @@
         "peggy-carter",
         "stark-camera-pen"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "peggy-griffith-apartment"
+      "location": "peggy-griffith-apartment",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-pen-creation"
+      ]
     },
     {
       "id": "ac104-pen-creation",

@@ -8,8 +8,15 @@
         "howard-stark",
         "otto-mink"
       ],
-      "time": "1946",
-      "evidence": "reported"
+      "time": "1946-04",
+      "evidence": "reported",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-return",
@@ -18,9 +25,19 @@
       "participants": [
         "howard-stark"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "reported",
-      "location": "new-york-city"
+      "location": "new-york-city",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-arrangement"
+      ]
     },
     {
       "id": "ac104-payment-demand",
@@ -30,9 +47,16 @@
         "edwin-jarvis",
         "mink-smugglers"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "stark-smuggling-collection-site"
+      "location": "stark-smuggling-collection-site",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-confrontation",
@@ -44,9 +68,19 @@
         "mink-smugglers",
         "jarvis-gas-briefcase"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "stark-smuggling-collection-site"
+      "location": "stark-smuggling-collection-site",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-payment-demand"
+      ]
     },
     {
       "id": "ac104-lookouts",
@@ -56,12 +90,19 @@
         "peggy-carter",
         "mink-smugglers"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "stark-smuggling-collection-site",
       "partOf": [
         "ac104-confrontation"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac104-negotiators",
@@ -74,11 +115,21 @@
         "mink-associate-2",
         "jarvis-gas-briefcase"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "stark-smuggling-collection-site",
       "partOf": [
         "ac104-confrontation"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-payment-demand"
       ]
     },
     {
@@ -90,10 +141,21 @@
         "edwin-jarvis",
         "howard-stark"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "stark-smuggling-collection-site",
       "enabledBy": [
+        "ac104-confrontation"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-return",
         "ac104-confrontation"
       ]
     },
@@ -107,14 +169,22 @@
         "agent-yauch",
         "agent-henry"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "stark-new-york-penthouse",
       "metadata": {
         "editorialNotes": [
           "Confirm second agent identity and exact surveillance position."
-        ]
-      }
+        ],
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-reunion"
+      ]
     },
     {
       "id": "ac104-diversion",
@@ -125,10 +195,20 @@
         "edwin-jarvis",
         "howard-stark"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
       "location": "griffith-hotel",
       "causedBy": [
+        "ac104-surveillance"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
         "ac104-surveillance"
       ]
     }

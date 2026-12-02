@@ -12,6 +12,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "starforce-laboratory-capture"
       ]
     },
     {
@@ -27,7 +38,15 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "carol-supreme-intelligence-final-consultation"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-human-resilience-recollection",
@@ -41,6 +60,17 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "carol-supreme-intelligence-final-consultation"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "supreme-intelligence-carol-subjugation-attempt"
       ]
     },
     {
@@ -56,6 +86,17 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "carol-supreme-intelligence-final-consultation"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-human-resilience-recollection"
       ]
     },
     {
@@ -71,6 +112,17 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "carol-supreme-intelligence-final-consultation"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-kree-authority-rejection"
       ]
     },
     {
@@ -85,6 +137,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-supreme-intelligence-resistance"
       ]
     },
     {
@@ -99,6 +162,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-power-inhibitor-removal"
       ]
     },
     {
@@ -116,6 +190,17 @@
       ],
       "causedBy": [
         "carol-power-inhibitor-removal"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-power-inhibitor-removal"
       ]
     },
     {
@@ -130,6 +215,17 @@
       "evidence": "observed",
       "partOf": [
         "mar-vell-laboratory-recovery-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-supreme-intelligence-resistance"
       ]
     },
     {
@@ -145,6 +241,18 @@
       "partOf": [
         "mar-vell-laboratory-recovery-mission",
         "mar-vell-laboratory-battle"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-power-liberation",
+        "carol-supreme-intelligence-disconnection"
       ]
     }
   ]

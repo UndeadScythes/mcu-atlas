@@ -49,3 +49,45 @@ export function projectChronology(events:RecordData[]){
  for(const y of ordered){y.months.sort((a,b)=>a.label.localeCompare(b.label));for(const m of y.months)m.days.sort((a,b)=>a.label.localeCompare(b.label));}
  return {years:ordered,ranges,unplaced,datedCount:events.length-ranges.length-unplaced.length};
 }
+
+
+// Relative ordering is an independent projection within a displayed calendar bucket.
+// Only explicit follows edges within a comparable recorded context are considered.
+export type RelativeGroup<T>={items:T[];layers:T[][];linked:boolean;cyclic:boolean;edges:{before:string;after:string}[]};
+export function relativeGroups<T>(items:readonly T[],event:(item:T)=>RecordData,newest=true):RelativeGroup<T>[]{
+ const byId=new Map(items.map(item=>[event(item).id,item]));
+ const neighbors=new Map<string,Set<string>>(),out=new Map<string,Set<string>>(),incoming=new Map<string,Set<string>>();
+ for(const id of byId.keys()){neighbors.set(id,new Set());out.set(id,new Set());incoming.set(id,new Set())}
+ for(const item of items){
+  const e=event(item);
+  for(const before of Array.isArray(e.follows)?e.follows:[]){
+   if(typeof before!=='string'||!byId.has(before))continue;
+   const prior=event(byId.get(before)!);
+   if((prior.universe??'unknown')!==(e.universe??'unknown')||(prior.calendar??'gregorian')!==(e.calendar??'gregorian'))continue;
+   out.get(before)!.add(e.id);incoming.get(e.id)!.add(before);
+   neighbors.get(before)!.add(e.id);neighbors.get(e.id)!.add(before);
+  }
+ }
+ const visited=new Set<string>(),groups:RelativeGroup<T>[]=[],unlinked:T[]=[];
+ for(const id of byId.keys()){
+  if(visited.has(id))continue;
+  if(!neighbors.get(id)!.size){visited.add(id);unlinked.push(byId.get(id)!);continue}
+  const component:string[]=[],stack=[id];visited.add(id);
+  while(stack.length){const n=stack.pop()!;component.push(n);for(const next of neighbors.get(n)!)if(!visited.has(next)){visited.add(next);stack.push(next)}}
+  const members=new Set(component),edges=component.flatMap(before=>[...out.get(before)!].filter(after=>members.has(after)).map(after=>({before,after})));
+  const degrees=new Map(component.map(n=>[n,incoming.get(n)!.size]));
+  let ready=component.filter(n=>degrees.get(n)===0),layers:T[][]=[],count=0;
+  while(ready.length){
+   layers.push(ready.map(n=>byId.get(n)!));count+=ready.length;
+   const next:string[]=[];
+   for(const n of ready)for(const after of out.get(n)!){const degree=degrees.get(after)!-1;degrees.set(after,degree);if(degree===0)next.push(after)}
+   ready=next;
+  }
+  const cyclic=count!==component.length;
+  if(cyclic)layers=[component.map(n=>byId.get(n)!)];
+  else if(newest)layers.reverse();
+  groups.push({items:layers.flat(),layers,linked:true,cyclic,edges});
+ }
+ if(unlinked.length)groups.push({items:unlinked,layers:[unlinked],linked:false,cyclic:false,edges:[]});
+ return groups;
+}

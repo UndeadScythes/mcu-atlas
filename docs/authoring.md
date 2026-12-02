@@ -82,3 +82,7 @@ Character references may contextually denote their physical embodiment, includin
 ## Editorial and consumer boundaries
 
 Participants are optional broad associations with any entity, without implied presence, agency or awareness. Additional properties are allowed at v0 but are not formal references or semantic roles unless a supported contract defines them. Consumers choose their own projections and temporal presentation; no canonical history or sorting is required. Preserve known temporal precision and explicit ordering only where supported. Omission without a default asserts nothing. Selection and granularity are editorial choices; missing information is not inherently incorrect. Production metadata may be retained as optional provenance but consumers must not depend on it. See [modelling patterns](patterns.md).
+
+## Relative chronology presentation
+
+Browser chronology views group explicitly linked `follows` occurrences within each visible calendar bucket, range collection or unplaced collection, and matching universe/calendar context. The projection preserves independent groups, unordered levels and cyclic constraints; it does not infer dates, causal ordering, cross-bucket placement or relationships through omitted records. The display direction is a presentation choice. No catalogue records are modified by this projection.

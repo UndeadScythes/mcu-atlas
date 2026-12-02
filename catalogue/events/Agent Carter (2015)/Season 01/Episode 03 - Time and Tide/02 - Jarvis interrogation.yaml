@@ -1,40 +1,75 @@
 events:
   - id: thompson-brannis-military-history-discovery
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [ssr-brannis-immigration-search]
     type: discovery
     description: Thompson discovers records of Brannis's Russian military service and reported death approximately two years earlier.
     participants: [jack-thompson, leet-brannis]
-    time: '1946'
     evidence: observed
   - id: sousa-stark-car-owner-identification
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: discovery
     description: Sousa traces the recovered licence plate to Howard Stark.
     participants: [daniel-sousa, howard-stark, stark-car-licence-plate, stark-refinery-escape-car]
     follows: [ssr-stark-car-connection-discovery]
-    time: '1946'
     evidence: observed
   - id: peggy-vault-breach-investigation-proposal
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [howard-stark-recruits-peggy-1946]
     type: communication
     description: Peggy proposes reconstructing the thieves' access and escape route to locate the stolen inventions.
     participants: [peggy-carter, edwin-jarvis]
-    time: '1946'
     evidence: observed
   - id: ssr-jarvis-car-questioning
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [sousa-stark-car-owner-identification]
     type: questioning
     description: Thompson and Sousa question Jarvis about the car. Jarvis claims it was stolen and reported missing; Peggy conceals her presence.
     participants: [jack-thompson, daniel-sousa, edwin-jarvis, peggy-carter, stark-refinery-escape-car]
     location: stark-new-york-penthouse
-    time: '1946'
     evidence: observed
   - id: jarvis-ssr-headquarters-journey
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [ssr-jarvis-car-questioning]
     type: journey
     description: Jarvis accompanies Thompson and Sousa to SSR headquarters.
     participants: [edwin-jarvis, jack-thompson, daniel-sousa]
-    time: '1946'
     evidence: observed
   - id: thompson-jarvis-interrogation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [jarvis-ssr-headquarters-journey]
     type: interrogation
     participants: [jack-thompson, edwin-jarvis]
-    time: '1946'
     evidence: observed
     events:
       - id: ssr-stolen-car-report-withholding
@@ -46,6 +81,7 @@ events:
         description: Thompson reveals his knowledge of Jarvis's treason charge and military discharge.
         participants: [jack-thompson, edwin-jarvis, british-army]
       - id: thompson-jarvis-immigration-threat
+        follows: [thompson-jarvis-military-history-disclosure]
         type: threat
         description: Thompson threatens immigration consequences for Jarvis and Ana.
         participants: [jack-thompson, edwin-jarvis, ana-jarvis]
@@ -54,21 +90,39 @@ events:
         description: Peggy observes Jarvis's interrogation.
         participants: [peggy-carter, edwin-jarvis]
   - id: peggy-jarvis-interrogation-intervention
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [ssr-stolen-car-report-withholding, thompson-jarvis-immigration-threat]
     type: intervention
     description: Peggy obtains and produces the stolen-car report, disguising her deliberate intervention as an administrative mistake.
     participants: [peggy-carter, roger-dooley, jack-thompson, edwin-jarvis, stark-car-stolen-report]
-    time: '1946'
     evidence: observed
   - id: jarvis-ssr-release
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-jarvis-interrogation-intervention]
     type: release
     description: Jarvis is permitted to leave following Peggy's intervention.
     participants: [edwin-jarvis, ssr]
     enabledBy: [peggy-jarvis-interrogation-intervention]
-    time: '1946'
     evidence: observed
   - id: peggy-stolen-car-report-reprimand
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-jarvis-interrogation-intervention]
     type: reprimand
     description: Dooley and Thompson criticise Peggy for her apparent mishandling of the police report.
     participants: [roger-dooley, jack-thompson, peggy-carter, stark-car-stolen-report]
-    time: '1946'
     evidence: observed

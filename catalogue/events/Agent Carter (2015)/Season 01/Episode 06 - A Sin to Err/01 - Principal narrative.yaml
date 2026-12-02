@@ -8,8 +8,18 @@
         "peggy-carter",
         "howard-stark"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac105-training-evidence-discovery"
+      ]
     },
     {
       "id": "ac106-acquaintances-search",
@@ -20,8 +30,18 @@
         "edwin-jarvis",
         "howard-stark"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-female-operative-theory"
+      ]
     },
     {
       "id": "ac106-dentist-killing",
@@ -31,8 +51,15 @@
         "dottie-underhill",
         "honicky"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      }
     },
     {
       "id": "ac106-dooley-interview",
@@ -42,8 +69,18 @@
         "roger-dooley",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac105-fennhoff-ssr-custody"
+      ]
     },
     {
       "id": "ac106-morse-contact",
@@ -53,8 +90,18 @@
         "dottie-underhill",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-dentist-killing"
+      ]
     },
     {
       "id": "ac106-peggy-killing-order",
@@ -65,8 +112,18 @@
         "dottie-underhill",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-morse-contact"
+      ]
     },
     {
       "id": "ac106-sousa-disclosure",
@@ -77,8 +134,18 @@
         "roger-dooley",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac105-sousa-peggy-identification"
+      ]
     },
     {
       "id": "ac106-peggy-pursuit",
@@ -88,8 +155,18 @@
         "ssr",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-sousa-disclosure"
+      ]
     },
     {
       "id": "ac106-yauch-hypnosis",
@@ -99,8 +176,18 @@
         "johann-fennhoff",
         "agent-yauch"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac105-fennhoff-ssr-custody"
+      ]
     },
     {
       "id": "ac106-weapons-access-disclosure",
@@ -110,8 +197,18 @@
         "agent-yauch",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-yauch-hypnosis"
+      ]
     },
     {
       "id": "ac106-exit-disclosure",
@@ -121,8 +218,18 @@
         "agent-yauch",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-yauch-hypnosis"
+      ]
     },
     {
       "id": "ac106-yauch-death",
@@ -132,8 +239,19 @@
         "agent-yauch",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-weapons-access-disclosure",
+        "ac106-exit-disclosure"
+      ]
     },
     {
       "id": "ac106-agents-confrontation",
@@ -144,8 +262,18 @@
         "edwin-jarvis",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-peggy-pursuit"
+      ]
     },
     {
       "id": "ac106-blood-retrieval",
@@ -155,8 +283,18 @@
         "peggy-carter",
         "steve-blood-vial"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-agents-confrontation"
+      ]
     },
     {
       "id": "ac106-angie-concealment",
@@ -167,8 +305,18 @@
         "peggy-carter",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-blood-retrieval"
+      ]
     },
     {
       "id": "ac106-dottie-sedation",
@@ -178,8 +326,19 @@
         "dottie-underhill",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-peggy-killing-order",
+        "ac106-angie-concealment"
+      ]
     },
     {
       "id": "ac106-dottie-identification",
@@ -189,8 +348,18 @@
         "peggy-carter",
         "dottie-underhill"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-dottie-sedation"
+      ]
     },
     {
       "id": "ac106-dottie-interruption",
@@ -201,8 +370,18 @@
         "peggy-carter",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-dottie-sedation"
+      ]
     },
     {
       "id": "ac106-peggy-arrest",
@@ -214,8 +393,18 @@
         "jack-thompson",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episode has conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-dottie-interruption"
+      ]
     }
   ]
 }

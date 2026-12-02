@@ -9,7 +9,18 @@
         "blockbuster-security-guard"
       ],
       "location": "blockbuster-store-1995",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-blockbuster-crash"
+      ]
     },
     {
       "id": "carol-communicator-construction",
@@ -20,7 +31,18 @@
         "carol-modified-communicator"
       ],
       "location": "los-angeles",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-blockbuster-security-encounter"
+      ]
     },
     {
       "id": "carol-yon-rogg-earth-contact",
@@ -31,7 +53,18 @@
         "yon-rogg"
       ],
       "location": "los-angeles",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-communicator-construction"
+      ]
     },
     {
       "id": "shield-blockbuster-investigation",
@@ -44,7 +77,18 @@
         "carol-danvers"
       ],
       "location": "blockbuster-store-1995",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-blockbuster-crash"
+      ]
     },
     {
       "id": "fury-carol-first-conversation",
@@ -58,7 +102,15 @@
       "evidence": "observed",
       "partOf": [
         "shield-blockbuster-investigation"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "skrull-carol-earth-attack",
@@ -69,7 +121,18 @@
         "skrull-train-infiltrator"
       ],
       "location": "los-angeles",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "fury-carol-first-conversation"
+      ]
     },
     {
       "id": "carol-skrull-los-angeles-pursuit",
@@ -80,7 +143,18 @@
         "skrull-train-infiltrator"
       ],
       "location": "los-angeles",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "skrull-carol-earth-attack"
+      ]
     },
     {
       "id": "carol-skrull-train-fight",
@@ -94,7 +168,15 @@
       "evidence": "observed",
       "partOf": [
         "carol-skrull-los-angeles-pursuit"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "fury-carol-los-angeles-pursuit",
@@ -107,7 +189,18 @@
         "skrull-coulson-impersonator"
       ],
       "location": "los-angeles",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "skrull-carol-earth-attack"
+      ]
     },
     {
       "id": "coulson-fury-radio-contact",
@@ -120,7 +213,15 @@
       "evidence": "observed",
       "partOf": [
         "fury-carol-los-angeles-pursuit"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "skrull-coulson-fury-attack",
@@ -131,7 +232,18 @@
         "skrull-coulson-impersonator",
         "fury-1995-car"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "coulson-fury-radio-contact"
+      ]
     },
     {
       "id": "fury-skrull-car-crash",
@@ -145,6 +257,17 @@
       "location": "los-angeles",
       "evidence": "observed",
       "causedBy": [
+        "skrull-coulson-fury-attack"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
         "skrull-coulson-fury-attack"
       ]
     }

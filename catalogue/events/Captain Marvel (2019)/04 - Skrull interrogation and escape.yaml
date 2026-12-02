@@ -13,6 +13,17 @@
       "location": "skrull-flagship",
       "partOf": [
         "skrull-flagship-earth-journey"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-skrull-flagship-transfer"
       ]
     },
     {
@@ -28,7 +39,15 @@
       "location": "skrull-flagship",
       "partOf": [
         "skrull-carol-memory-interrogation"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "skrull-lawson-earth-discovery",
@@ -43,7 +62,15 @@
       "evidence": "observed",
       "partOf": [
         "skrull-carol-memory-interrogation"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "skrull-flagship-earth-journey",
@@ -57,6 +84,14 @@
       "evidence": "observed",
       "to": {
         "location": "earth"
+      },
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
       }
     },
     {
@@ -68,7 +103,18 @@
         "talos"
       ],
       "evidence": "observed",
-      "location": "skrull-flagship"
+      "location": "skrull-flagship",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "skrull-carol-memory-interrogation"
+      ]
     },
     {
       "id": "carol-skrull-flagship-fight",
@@ -80,7 +126,18 @@
         "carol-skrull-restraints"
       ],
       "evidence": "observed",
-      "location": "skrull-flagship"
+      "location": "skrull-flagship",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-talos-memory-confrontation"
+      ]
     },
     {
       "id": "carol-skrull-restraints-removal",
@@ -94,7 +151,15 @@
       "location": "skrull-flagship",
       "partOf": [
         "carol-skrull-flagship-fight"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-skrull-flagship-escape",
@@ -105,7 +170,18 @@
         "skrull-flagship",
         "skrull-escape-pod"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-skrull-flagship-fight"
+      ]
     },
     {
       "id": "carol-earth-arrival-journey",
@@ -120,7 +196,18 @@
       },
       "to": {
         "location": "earth"
-      }
+      },
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-skrull-flagship-escape"
+      ]
     },
     {
       "id": "carol-blockbuster-crash",
@@ -133,7 +220,15 @@
       "location": "blockbuster-store-1995",
       "partOf": [
         "carol-earth-arrival-journey"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     }
   ]
 }

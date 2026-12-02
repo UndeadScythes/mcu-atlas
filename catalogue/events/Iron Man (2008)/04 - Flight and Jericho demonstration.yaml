@@ -9,7 +9,18 @@
         "james-rhodes",
         "stark-private-aircraft"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-schedule"
+      ]
     },
     {
       "id": "im-afghanistan-flight",
@@ -20,7 +31,18 @@
         "james-rhodes",
         "stark-private-aircraft"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-flight-arrival"
+      ]
     },
     {
       "id": "im-flight-conversation",
@@ -31,7 +53,18 @@
         "james-rhodes",
         "stark-private-aircraft"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "partOf": [
+        "im-afghanistan-flight"
+      ]
     },
     {
       "id": "im-jericho-presentation",
@@ -44,7 +77,18 @@
         "jericho-missile-design"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-afghanistan-flight"
+      ]
     },
     {
       "id": "im-jericho-demonstration",
@@ -58,7 +102,18 @@
         "united-states-armed-forces"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-jericho-presentation"
+      ]
     },
     {
       "id": "im-jericho-drink",
@@ -69,7 +124,18 @@
         "stark-portable-drinks-cabinet"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-jericho-demonstration"
+      ]
     }
   ]
 }

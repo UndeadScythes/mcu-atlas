@@ -12,7 +12,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-tony-capture"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-electromagnet-installation",
@@ -27,7 +35,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-shrapnel-treatment"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-battery-connection",
@@ -42,7 +58,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-electromagnet-installation"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-cave-awakening",
@@ -55,7 +79,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-battery-connection"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-electromagnet-discovery",
@@ -70,7 +102,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-cave-awakening"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-yinsen-medical-explanation",
@@ -85,7 +125,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-electromagnet-discovery"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-yinsen-bern-recollection",
@@ -96,7 +144,19 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-yinsen-medical-explanation",
+        "im-bern-encounter"
+      ]
     },
     {
       "id": "im-bern-encounter",
@@ -107,7 +167,8 @@
         "ho-yinsen"
       ],
       "evidence": "reported",
-      "location": "bern"
+      "location": "bern",
+      "time": "unknown"
     }
   ]
 }

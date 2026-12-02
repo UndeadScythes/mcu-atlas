@@ -11,7 +11,18 @@
         "ho-yinsen"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-cave-awakening"
+      ]
     },
     {
       "id": "im-jericho-demand",
@@ -24,7 +35,18 @@
         "jericho-missile-design"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-captors-arrival"
+      ]
     },
     {
       "id": "im-jericho-refusal",
@@ -38,7 +60,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-jericho-demand"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-tony-torture",
@@ -56,8 +86,14 @@
       "metadata": {
         "editorialNotes": [
           "Released-film transcripts support this occurrence; pre-release screenplay omits it. Footage verification pending."
-        ]
-      }
+        ],
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "time": "2008-02"
     },
     {
       "id": "im-stockpile-demonstration",
@@ -69,7 +105,18 @@
         "ten-rings-stark-weapons-stockpile"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-tony-torture"
+      ]
     },
     {
       "id": "im-stockpile-discovery",
@@ -85,7 +132,15 @@
       "location": "afghanistan",
       "enabledBy": [
         "im-stockpile-demonstration"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-freedom-offer",
@@ -97,7 +152,18 @@
         "jericho-missile-design"
       ],
       "evidence": "observed",
-      "location": "afghanistan"
+      "location": "afghanistan",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-stockpile-demonstration"
+      ]
     },
     {
       "id": "im-jericho-agreement",
@@ -112,7 +178,15 @@
       "location": "afghanistan",
       "follows": [
         "im-freedom-offer"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     },
     {
       "id": "im-yinsen-prediction",
@@ -124,7 +198,18 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      },
+      "follows": [
+        "im-jericho-agreement"
+      ]
     },
     {
       "id": "im-yinsen-legacy",
@@ -135,7 +220,15 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor, approximate captivity duration and narrative continuity.",
+          "verification": "Exact days and timing of initial captivity events not independently verified."
+        }
+      }
     }
   ]
 }

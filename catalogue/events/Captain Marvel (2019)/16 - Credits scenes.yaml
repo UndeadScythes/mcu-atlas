@@ -14,7 +14,10 @@
       ],
       "evidence": "observed",
       "time": "2018",
-      "location": "avengers-compound"
+      "location": "avengers-compound",
+      "follows": [
+        "carol-fury-emergency-contact-agreement"
+      ]
     },
     {
       "id": "fury-pager-signal-cessation",
@@ -25,7 +28,10 @@
       ],
       "evidence": "observed",
       "time": "2018",
-      "location": "avengers-compound"
+      "location": "avengers-compound",
+      "follows": [
+        "avengers-fury-pager-monitoring"
+      ]
     },
     {
       "id": "avengers-pager-investigation",
@@ -41,7 +47,10 @@
       ],
       "evidence": "observed",
       "time": "2018",
-      "location": "avengers-compound"
+      "location": "avengers-compound",
+      "follows": [
+        "fury-pager-signal-cessation"
+      ]
     },
     {
       "id": "carol-avengers-compound-arrival",
@@ -52,7 +61,10 @@
       ],
       "evidence": "observed",
       "time": "2018",
-      "location": "avengers-compound"
+      "location": "avengers-compound",
+      "follows": [
+        "carol-skrull-earth-departure"
+      ]
     },
     {
       "id": "carol-fury-whereabouts-inquiry",
@@ -69,7 +81,11 @@
       ],
       "evidence": "observed",
       "time": "2018",
-      "location": "avengers-compound"
+      "location": "avengers-compound",
+      "follows": [
+        "carol-avengers-compound-arrival",
+        "fury-pager-signal-cessation"
+      ]
     },
     {
       "id": "goose-tesseract-regurgitation",

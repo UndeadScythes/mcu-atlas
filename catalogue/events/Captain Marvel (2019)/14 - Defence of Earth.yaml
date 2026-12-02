@@ -8,7 +8,18 @@
         "ronan",
         "accuser-earth-fleet"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "yon-rogg-ronan-communication"
+      ]
     },
     {
       "id": "accuser-earth-bombardment",
@@ -20,7 +31,18 @@
         "accuser-earth-missiles",
         "earth"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "accuser-earth-fleet-arrival"
+      ]
     },
     {
       "id": "carol-atmospheric-fall",
@@ -29,7 +51,15 @@
       "participants": [
         "carol-danvers"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-flight-discovery",
@@ -38,7 +68,18 @@
       "participants": [
         "carol-danvers"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-atmospheric-fall"
+      ]
     },
     {
       "id": "carol-accuser-missile-interception",
@@ -48,7 +89,19 @@
         "carol-danvers",
         "accuser-earth-missiles"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-flight-discovery",
+        "accuser-earth-bombardment"
+      ]
     },
     {
       "id": "carol-accuser-missile-destruction",
@@ -58,7 +111,18 @@
         "carol-danvers",
         "accuser-earth-missiles"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-accuser-missile-interception"
+      ]
     },
     {
       "id": "carol-accuser-fleet-combat",
@@ -68,7 +132,18 @@
         "carol-danvers",
         "accuser-earth-fleet"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-accuser-missile-destruction"
+      ]
     },
     {
       "id": "ronan-carol-threat-assessment",
@@ -79,7 +154,18 @@
         "carol-danvers",
         "accuser-earth-fleet"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-accuser-missile-destruction"
+      ]
     },
     {
       "id": "ronan-accuser-retreat-command",
@@ -89,7 +175,18 @@
         "ronan",
         "accuser-earth-fleet"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "ronan-carol-threat-assessment"
+      ]
     },
     {
       "id": "accuser-earth-fleet-retreat",
@@ -99,7 +196,18 @@
         "accuser-earth-fleet",
         "ronan"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "ronan-accuser-retreat-command"
+      ]
     },
     {
       "id": "yon-rogg-fighter-crash",
@@ -111,7 +219,15 @@
         "carol-danvers"
       ],
       "evidence": "observed",
-      "location": "earth"
+      "location": "earth",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "yon-rogg-carol-challenge",
@@ -122,7 +238,18 @@
         "carol-danvers"
       ],
       "evidence": "observed",
-      "location": "earth"
+      "location": "earth",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "yon-rogg-fighter-crash"
+      ]
     },
     {
       "id": "carol-yon-rogg-defeat",
@@ -133,7 +260,18 @@
         "yon-rogg"
       ],
       "evidence": "observed",
-      "location": "earth"
+      "location": "earth",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "yon-rogg-carol-challenge"
+      ]
     },
     {
       "id": "carol-yon-rogg-warning",
@@ -145,7 +283,18 @@
         "supreme-intelligence"
       ],
       "evidence": "observed",
-      "location": "earth"
+      "location": "earth",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-yon-rogg-defeat"
+      ]
     },
     {
       "id": "carol-yon-rogg-expulsion",
@@ -157,7 +306,18 @@
         "yon-rogg-kree-fighter"
       ],
       "evidence": "observed",
-      "location": "earth"
+      "location": "earth",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-yon-rogg-warning"
+      ]
     }
   ]
 }

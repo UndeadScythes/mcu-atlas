@@ -18,7 +18,15 @@
       "partOf": [
         "starforce-torfa-mission",
         "starforce-torfa-journey"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "starforce-soh-larr-beacon-search",
@@ -36,6 +44,17 @@
       "evidence": "observed",
       "partOf": [
         "starforce-torfa-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "starforce-torfa-landing"
       ]
     },
     {
@@ -50,6 +69,17 @@
       "evidence": "observed",
       "partOf": [
         "starforce-torfa-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "starforce-soh-larr-beacon-search"
       ]
     },
     {
@@ -70,6 +100,17 @@
       "evidence": "observed",
       "partOf": [
         "starforce-torfa-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "starforce-torfa-landing"
       ]
     },
     {
@@ -85,6 +126,17 @@
       "partOf": [
         "starforce-torfa-mission",
         "skrull-starforce-ambush"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-talos-torfa-encounter"
       ]
     },
     {
@@ -101,6 +153,17 @@
       "partOf": [
         "starforce-torfa-mission",
         "skrull-starforce-ambush"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-soh-larr-transformation"
       ]
     },
     {
@@ -115,6 +178,17 @@
       "evidence": "observed",
       "partOf": [
         "starforce-torfa-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "skrull-starforce-ambush"
       ]
     },
     {
@@ -135,7 +209,18 @@
       },
       "to": {
         "location": "skrull-flagship"
-      }
+      },
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "talos-carol-capture"
+      ]
     }
   ]
 }

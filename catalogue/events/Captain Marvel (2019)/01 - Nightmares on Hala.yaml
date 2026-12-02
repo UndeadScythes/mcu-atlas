@@ -9,7 +9,15 @@
         "mar-vell"
       ],
       "location": "hala",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-hala-awakening",
@@ -22,7 +30,15 @@
       "evidence": "observed",
       "follows": [
         "carol-hala-nightmare"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-requests-training",
@@ -36,7 +52,15 @@
       "evidence": "observed",
       "follows": [
         "carol-hala-awakening"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-yon-rogg-training",
@@ -50,7 +74,15 @@
       "evidence": "observed",
       "follows": [
         "carol-requests-training"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-training-memory-discussion",
@@ -64,7 +96,15 @@
       "evidence": "observed",
       "partOf": [
         "carol-yon-rogg-training"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-training-energy-manifestation",
@@ -77,7 +117,15 @@
       "evidence": "observed",
       "partOf": [
         "carol-yon-rogg-training"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-training-energy-blast",
@@ -91,7 +139,15 @@
       "evidence": "observed",
       "partOf": [
         "carol-yon-rogg-training"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     }
   ]
 }

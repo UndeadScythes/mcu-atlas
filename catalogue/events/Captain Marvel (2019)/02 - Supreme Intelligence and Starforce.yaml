@@ -9,7 +9,18 @@
         "supreme-intelligence"
       ],
       "evidence": "observed",
-      "location": "hala"
+      "location": "hala",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-yon-rogg-training"
+      ]
     },
     {
       "id": "supreme-intelligence-skrull-assertion",
@@ -25,7 +36,15 @@
       "location": "hala",
       "partOf": [
         "carol-supreme-intelligence-consultation"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "supreme-intelligence-power-assertion",
@@ -39,7 +58,15 @@
       "location": "hala",
       "partOf": [
         "carol-supreme-intelligence-consultation"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "carol-torfa-mission-authorisation",
@@ -53,7 +80,15 @@
       "location": "hala",
       "partOf": [
         "carol-supreme-intelligence-consultation"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "starforce-torfa-mission",
@@ -69,7 +104,18 @@
         "bron-char",
         "soh-larr"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-torfa-mission-authorisation"
+      ]
     },
     {
       "id": "starforce-torfa-briefing",
@@ -88,7 +134,15 @@
       "partOf": [
         "starforce-torfa-mission",
         "starforce-torfa-journey"
-      ]
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      }
     },
     {
       "id": "starforce-torfa-journey",
@@ -112,6 +166,17 @@
       },
       "partOf": [
         "starforce-torfa-mission"
+      ],
+      "time": "1995-06",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement inferred through narrative continuity with the June 1995 Earth calendar anchor identified in secondary chronology research.",
+          "verification": "Extraterrestrial dates and exact days not independently verified; secondary research notes conflicting song release evidence."
+        }
+      },
+      "follows": [
+        "carol-torfa-mission-authorisation"
       ]
     }
   ]

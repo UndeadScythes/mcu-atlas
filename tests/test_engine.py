@@ -227,3 +227,33 @@ events:
     assert any("Circular variantOf" in e for e in validate(records))
     by_id["variant"]["variantOf"] = "further"
     assert any("Circular variantOf" in e for e in validate(records))
+
+@pytest.mark.parametrize("event_type", ["combination", "decoupling"])
+def test_spatial_relationship_v1(tmp_path, event_type):
+    write(tmp_path, "scene.yaml", f"""entities:
+- id: carrier
+  type: character
+- id: cargo
+  type: artefact
+events:
+- id: e
+  type: {event_type}
+  version: 1
+  parent: carrier
+  child: cargo
+  participants: [carrier, cargo]
+""")
+    records = normalise(tmp_path)
+    assert not validate(records)
+    e = index(records)["e"]
+    e["parent"] = "cargo"
+    assert any("must be distinct" in error for error in validate(records))
+    e["parent"] = "missing"
+    assert any("unresolved parent" in error for error in validate(records))
+    e["parent"] = "e"
+    assert any("wrong target type for parent" in error for error in validate(records))
+    e["parent"] = "carrier"
+    e["participants"] = ["cargo"]
+    assert any("parent must also be a participant" in error for error in validate(records))
+    del e["child"]
+    assert any("semantic schema" in error for error in validate(records))

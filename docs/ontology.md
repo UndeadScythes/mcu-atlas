@@ -46,3 +46,9 @@ Entities may carry an optional `appearance` list of descriptive strings. These a
 ## Variant family references
 
 Optional entity `variantOf` references express editorial counterpart identity, distinct from universe ancestry. The reference root need not belong to the Sacred Timeline. An optional `nexusEvent` links a recorded divergence occurrence without implying that all members share its history or that the event is the variant's creation. Omission asserts nothing. Neither field implies temporal or lifecycle inheritance.
+
+## Spatial dependency (phase one)
+
+The version 1 event types `combination` and `decoupling` respectively establish and terminate a directed spatial dependency between two distinct entities, with explicit `parent` and `child` roles. Both are also generic participants. Neither event merges identities, creates or destroys entities, nor implies possession or agency. A child follows its parent's spatial location while the dependency is active. Dependencies may nest; an active spatial hierarchy must be acyclic and have at most one immediate spatial parent per child. Unresolved ordering, contradictory boundaries, and cycles must not yield a definite location. No end date is fabricated when a boundary is missing. A decoupling only terminates the relationship with its specified parent.
+
+The initial projection reads the location of events associated with a spatial ancestor, where the dependency can be resolved from strict temporal ordering (non-overlapping Gregorian date periods or scoped explicit follows links). The resulting location is contextual/inferred, not a new event association or proof that a broadly associated ancestor was physically present. No v0 action, participation, journey, or subjective experience is inherited. Unsupported versions and incomplete boundaries limit completeness. Journey semantics are deferred. Entity location is not a manually maintained current-state field.

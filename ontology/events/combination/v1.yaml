@@ -1,0 +1,9 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Spatial combination v1
+type: object
+required: [parent, child, participants]
+properties:
+  type: {const: combination}
+  version: {const: 1}
+  parent: {type: string, minLength: 1, pattern: '\S'}
+  child: {type: string, minLength: 1, pattern: '\S'}

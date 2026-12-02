@@ -26,6 +26,11 @@ def validate(records):
     entity_schema = read(ONTOLOGY / "entity.yaml")
     Draft202012Validator.check_schema(entity_schema)
     entity_contract = Draft202012Validator(entity_schema)
+    semantic_contracts = {}
+    for path in (ONTOLOGY / "events").glob("*/v*.yaml"):
+        contract = read(path)
+        Draft202012Validator.check_schema(contract)
+        semantic_contracts[(path.parent.name, int(path.stem[1:]))] = Draft202012Validator(contract)
     def ref(record, field, value, kind=None, entity_type=None):
         if field == "universe" and value == "universal" and record["_kind"] == "entity":
             return
@@ -50,7 +55,20 @@ def validate(records):
                 errors.append(f"{identifier}: common schema: {error.json_path}: {error.message}")
             version = record.get("version")
             if type(version) is int and version > 0:
-                errors.append(f"{identifier}: unsupported semantic version {version}")
+                semantic = semantic_contracts.get((record.get("type"), version))
+                if semantic is None:
+                    errors.append(f"{identifier}: unsupported semantic version {version}")
+                else:
+                    for error in semantic.iter_errors(record):
+                        errors.append(f"{identifier}: semantic schema: {error.json_path}: {error.message}")
+                    if version == 1 and record.get("type") in ("combination", "decoupling"):
+                        for role in ("parent", "child"):
+                            if role in record:
+                                ref(record, role, record[role], "entity")
+                                if isinstance(record.get("participants"), list) and record[role] not in record["participants"]:
+                                    errors.append(f"{identifier}: {role} must also be a participant")
+                        if "parent" in record and record.get("parent") == record.get("child"):
+                            errors.append(f"{identifier}: spatial parent and child must be distinct")
         else:
             for error in entity_contract.iter_errors(record):
                 errors.append(f"{identifier}: entity schema: {error.json_path}: {error.message}")

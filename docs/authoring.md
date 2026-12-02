@@ -86,3 +86,26 @@ Participants are optional broad associations with any entity, without implied pr
 ## Relative chronology presentation
 
 Browser chronology views group explicitly linked `follows` occurrences within each visible calendar bucket, range collection or unplaced collection, and matching universe/calendar context. The projection preserves independent groups, unordered levels and cyclic constraints; it does not infer dates, causal ordering, cross-bucket placement or relationships through omitted records. The display direction is a presentation choice. No catalogue records are modified by this projection.
+
+## Spatial relationship boundaries
+
+Use `combination` v1 and `decoupling` v1 for occurrences that respectively begin and end a spatial dependency. Both roles must reference different entities and be included in participants. Keep the ordinary description, location, evidence and temporal constraints. For example (synthetic IDs):
+
+```yaml
+events:
+- id: example-loading
+  type: combination
+  version: 1
+  parent: example-carrier
+  child: example-cargo
+  participants: [example-carrier, example-cargo]
+- id: example-unloading
+  type: decoupling
+  version: 1
+  parent: example-carrier
+  child: example-cargo
+  participants: [example-carrier, example-cargo]
+  follows: [example-loading]
+```
+
+These do not assert identity merger or ownership. Do not manufacture start/end occurrences for a known relationship with unknown boundaries. Existing catalogue migrations require editorial approval.

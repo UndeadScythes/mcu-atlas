@@ -165,7 +165,10 @@
       ],
       "time": "unknown",
       "evidence": "reported",
-      "location": "finow"
+      "location": "finow",
+      "follows": [
+        "ac108-finow-gas-use"
+      ]
     },
     {
       "id": "ac104-finow-discovery",

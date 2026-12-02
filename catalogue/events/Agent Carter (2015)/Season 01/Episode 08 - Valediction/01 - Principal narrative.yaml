@@ -11,8 +11,18 @@
         "ssr",
         "midnight-oil-cinema"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-cinema-aftermath-discovery"
+      ]
     },
     {
       "id": "ac108-fennhoff-identification",
@@ -22,8 +32,18 @@
         "ssr",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-cinema-investigation"
+      ]
     },
     {
       "id": "ac108-stark-return",
@@ -34,8 +54,18 @@
         "edwin-jarvis",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-cinema-aftermath-discovery"
+      ]
     },
     {
       "id": "ac108-midnight-oil-development",
@@ -57,7 +87,10 @@
         "midnight-oil"
       ],
       "time": "unknown",
-      "evidence": "reported"
+      "evidence": "reported",
+      "follows": [
+        "ac108-midnight-oil-development"
+      ]
     },
     {
       "id": "ac108-midnight-oil-theft",
@@ -69,7 +102,10 @@
         "howard-stark"
       ],
       "time": "unknown",
-      "evidence": "reported"
+      "evidence": "reported",
+      "follows": [
+        "ac108-midnight-oil-development"
+      ]
     },
     {
       "id": "ac108-finow-gas-use",
@@ -82,7 +118,10 @@
       ],
       "time": "unknown",
       "evidence": "reported",
-      "location": "finow"
+      "location": "finow",
+      "follows": [
+        "ac108-midnight-oil-theft"
+      ]
     },
     {
       "id": "ac108-stark-bait-proposal",
@@ -92,8 +131,18 @@
         "howard-stark",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-return"
+      ]
     },
     {
       "id": "ac108-press-conference",
@@ -104,8 +153,18 @@
         "jack-thompson",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-bait-proposal"
+      ]
     },
     {
       "id": "ac108-diversion",
@@ -115,8 +174,18 @@
         "dottie-underhill",
         "howard-stark"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-press-conference"
+      ]
     },
     {
       "id": "ac108-stark-abduction",
@@ -126,8 +195,18 @@
         "howard-stark",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-diversion"
+      ]
     },
     {
       "id": "ac108-stark-hypnosis",
@@ -138,8 +217,18 @@
         "howard-stark",
         "steve-rogers"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-abduction"
+      ]
     },
     {
       "id": "ac108-stark-flight",
@@ -149,8 +238,18 @@
         "howard-stark",
         "midnight-oil"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-hypnosis"
+      ]
     },
     {
       "id": "ac108-jarvis-flight",
@@ -160,8 +259,18 @@
         "edwin-jarvis",
         "howard-stark"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-flight"
+      ]
     },
     {
       "id": "ac108-dottie-combat",
@@ -171,8 +280,18 @@
         "peggy-carter",
         "dottie-underhill"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-abduction"
+      ]
     },
     {
       "id": "ac108-dottie-defeat",
@@ -182,8 +301,18 @@
         "peggy-carter",
         "dottie-underhill"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-dottie-combat"
+      ]
     },
     {
       "id": "ac108-fennhoff-capture",
@@ -193,8 +322,18 @@
         "daniel-sousa",
         "johann-fennhoff"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-hypnosis"
+      ]
     },
     {
       "id": "ac108-stark-hypnosis-release",
@@ -204,8 +343,19 @@
         "peggy-carter",
         "howard-stark"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-flight",
+        "ac108-jarvis-flight"
+      ]
     },
     {
       "id": "ac108-stark-return-flight",
@@ -215,8 +365,18 @@
         "howard-stark",
         "edwin-jarvis"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-stark-hypnosis-release"
+      ]
     },
     {
       "id": "ac108-dottie-escape",
@@ -225,8 +385,18 @@
       "participants": [
         "dottie-underhill"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac108-dottie-defeat"
+      ]
     },
     {
       "id": "ac108-peggy-applause",

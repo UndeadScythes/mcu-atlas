@@ -8,9 +8,19 @@
         "otto-mink",
         "peggy-carter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "griffith-hotel"
+      "location": "griffith-hotel",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-mink-following"
+      ]
     },
     {
       "id": "ac104-peggy-jarvis-confrontation",
@@ -20,8 +30,18 @@
         "peggy-carter",
         "edwin-jarvis"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-blood-confrontation"
+      ]
     },
     {
       "id": "ac104-jarvis-stark-confrontation",
@@ -31,8 +51,18 @@
         "edwin-jarvis",
         "howard-stark"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-peggy-jarvis-confrontation"
+      ]
     },
     {
       "id": "ac104-sousa-photo-investigation",
@@ -42,8 +72,18 @@
         "daniel-sousa",
         "raymond-nightclub-photographs"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "sousa-nightclub-photographs-acquisition"
+      ]
     },
     {
       "id": "ac104-dooley-return-report",
@@ -54,8 +94,18 @@
         "jack-thompson",
         "ernst-mueller"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-mueller-testimony"
+      ]
     },
     {
       "id": "ac104-thompson-finow-report",
@@ -67,8 +117,18 @@
         "howard-stark",
         "finow"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-finow-investigation"
+      ]
     }
   ]
 }

@@ -1,56 +1,101 @@
 events:
   - id: ssr-refinery-remains-recovery
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: recovery
     description: The SSR recovers the compressed remains of the Roxxon refinery.
     participants: [ssr, roxxon-refinery-remains]
-    time: '1946'
     evidence: inferred
     follows: [roxxon-refinery-destruction]
   - id: ssr-refinery-remains-examination
+    time: '1946-04'
+    follows: [ssr-refinery-remains-recovery]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: investigation
     description: Dooley, Thompson and Krzeminski examine the refinery remains.
     participants: [roger-dooley, jack-thompson, ray-krzeminski, roxxon-refinery-remains]
-    time: '1946'
     evidence: observed
   - id: dooley-krzeminski-refinery-assignment
+    time: '1946-04'
+    follows: [ssr-refinery-remains-examination]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: assignment
     description: Dooley assigns Krzeminski to search the remains for evidence.
     participants: [roger-dooley, ray-krzeminski, roxxon-refinery-remains]
-    time: '1946'
     evidence: observed
   - id: ssr-stark-car-connection-discovery
+    time: '1946-04'
     type: recovery
     description: The SSR recovers a licence plate from the compressed remains of the Roxxon refinery.
     participants: [ssr, stark-car-licence-plate, roxxon-refinery-remains]
-    time: '1946'
     evidence: observed
     follows: [ssr-refinery-remains-recovery]
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Provisional episode attribution; exact days not independently verified.'
       editorialNotes:
         - Verify episode attribution and scene details against primary footage.
   - id: peggy-mcfee-address-discovery
+    time: '1946-04'
+    follows: [peggy-mcfee-absence-lead]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: discovery
     description: Peggy obtains McFee's address in Cedar Grove, New Jersey.
     participants: [peggy-carter, sheldon-mcfee, cedar-grove-new-jersey]
-    time: '1946'
     evidence: observed
   - id: sousa-nightclub-photographs-acquisition
+    time: '1946-04'
+    follows: [thompson-nightclub-photographs-acquisition]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: acquisition
     description: Sousa receives developed nightclub photographs and secures them in his desk.
     participants: [daniel-sousa, raymond-nightclub-photographs]
-    time: '1946'
     evidence: observed
   - id: peggy-jarvis-car-disposal-instruction
+    time: '1946-04'
+    follows: [stark-refinery-escape-car-damage]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: instruction
     description: Peggy instructs Jarvis to dispose of Stark's car to prevent the SSR tracing it to the refinery.
     participants: [peggy-carter, edwin-jarvis, stark-refinery-escape-car]
-    time: '1946'
     evidence: observed
   - id: ssr-hugh-jones-interview
+    time: '1946-04'
+    follows: [stark-roxxon-refinery-purchase-offer, stark-jones-friendship-deterioration]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: interrogation
     description: Dooley and Thompson interview Hugh Jones at Roxxon.
     participants: [roger-dooley, jack-thompson, hugh-jones, roxxon]
-    time: '1946'
     evidence: observed
   - id: stark-roxxon-refinery-purchase-offer
     type: offer
@@ -59,10 +104,16 @@ events:
     evidence: reported
     time: unknown
   - id: peggy-nightclub-photographs-attempt
+    time: '1946-04'
+    follows: [sousa-nightclub-photographs-acquisition]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: attempted-acquisition
     description: Peggy unsuccessfully attempts to retrieve the photographs from Sousa's locked desk.
     participants: [peggy-carter, raymond-nightclub-photographs]
-    time: '1946'
     evidence: observed
   - id: stark-jones-friendship
     type: friendship

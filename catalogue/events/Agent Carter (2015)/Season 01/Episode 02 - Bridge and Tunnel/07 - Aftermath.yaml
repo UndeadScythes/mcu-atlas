@@ -1,61 +1,105 @@
 events:
   - id: ssr-brannis-body-discovery
+    time: '1946-04'
+    follows: [leet-brannis-death]
     type: discovery
     description: The SSR discovers Brannis's body.
     participants: [ssr, leet-brannis]
-    time: '1946'
     evidence: observed
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Provisional episode attribution; exact days not independently verified.'
       editorialNotes:
         - Verify episode attribution and scene details against primary footage.
   - id: ssr-truck-destruction-site-investigation
+    time: '1946-04'
+    follows: [brannis-truck-destruction]
     type: investigation
     description: The SSR investigates the site of the truck's destruction.
     participants: [ssr, brannis-nitramene-truck]
-    time: '1946'
     evidence: observed
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Provisional episode attribution; exact days not independently verified.'
       editorialNotes:
         - Verify episode attribution and scene details against primary footage.
   - id: peggy-griffith-accommodation-agreement
+    time: '1946-04'
+    follows: [angie-peggy-accommodation-offer]
     type: agreement
     description: Peggy agrees to move into Angie's apartment building.
     participants: [peggy-carter, angie-martinelli, griffith-hotel]
-    time: '1946'
     evidence: observed
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Provisional episode attribution; exact days not independently verified.'
       editorialNotes:
         - Verify episode attribution and scene details against primary footage.
   - id: peggy-griffith-residence-relocation
+    time: '1946-04'
+    follows: [peggy-griffith-accommodation-agreement]
     type: relocation
     description: Peggy takes up residence at the Griffith Hotel.
     participants: [peggy-carter, griffith-hotel, peggy-griffith-apartment]
-    time: '1946'
     evidence: observed
     metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Provisional episode attribution; exact days not independently verified.'
       editorialNotes:
         - Verify episode attribution and scene details against primary footage.
   - id: "peggy-brannis-symbol-erasure"
+    time: '1946-04'
+    follows: [brannis-heart-symbol-communication]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: "erasure"
     description: "Peggy erases the symbol drawn by Brannis."
     participants: ["peggy-carter","brannis-heart-symbol"]
-    time: "1946"
     evidence: "observed"
   - id: "ssr-womens-footprints-discovery"
+    time: '1946-04'
+    follows: [peggy-jarvis-brannis-moving-truck-escape]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: "discovery"
     description: "The SSR discovers women's footprints at the scene."
     participants: ["ssr"]
-    time: "1946"
     evidence: "observed"
   - id: "ssr-cosmopolitan-key-recovery"
+    time: '1946-04'
+    follows: [brannis-truck-destruction]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: "recovery"
     description: "The SSR recovers the hotel room key."
     participants: ["ssr","hotel-cosmopolitan-room-key"]
-    time: "1946"
     evidence: "observed"
   - id: "jarvis-peggy-injury-treatment"
+    time: '1946-04'
+    follows: [peggy-truck-combat]
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: "treatment"
     description: "Jarvis treats Peggy's injuries."
     participants: ["edwin-jarvis","peggy-carter"]
-    time: "1946"
     evidence: "observed"

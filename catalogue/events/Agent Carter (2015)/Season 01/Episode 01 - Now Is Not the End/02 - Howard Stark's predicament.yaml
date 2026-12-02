@@ -5,11 +5,13 @@ events:
     participants: [howard-stark]
     evidence: reported
   - id: howard-stark-weapons-sale-accusation
+    follows: [howard-stark-inventions-theft]
     type: accusation
     description: Howard Stark is accused of selling weapons to enemies of the United States.
     participants: [howard-stark]
     evidence: reported
   - id: howard-stark-becomes-fugitive
+    follows: [howard-stark-weapons-sale-accusation]
     type: occurrence
     description: Howard Stark becomes a fugitive.
     participants: [howard-stark]

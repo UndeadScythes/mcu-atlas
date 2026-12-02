@@ -6,6 +6,8 @@ The catalogue is an independently maintained editorial record. External research
 
 - **David Daut — [The Unofficial MCU Timeline](https://davidmdaut.com/tag/marvel-timeline/)** (2018–2019). A production-by-production investigation of MCU chronology using on-screen details, including dates, dialogue and cross-film comparisons. MCU Atlas acknowledges Daut's independent research as a valuable secondary reference for retrospective enrichment and future editorial passes. The series predates later MCU releases and official chronology publications; its conclusions may differ from other sources.
 
+- **MCU Wiki — [Chronological Order / Viewing Timeline](https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline)**. Community-maintained chronology including television productions such as Agent Carter. Episode placements are secondary research, not independently verified primary evidence; exact days and conflicting props require additional review.
+
 ## Using secondary references
 
 - Consult relevant articles when reviewing a production, particularly for calendar dates, relative ordering, historical montages and overlapping occurrences.

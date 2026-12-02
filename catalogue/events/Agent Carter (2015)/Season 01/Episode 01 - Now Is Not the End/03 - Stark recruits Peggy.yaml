@@ -1,8 +1,14 @@
 events:
   - id: howard-stark-secret-meeting-peggy-1946
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [howard-stark-becomes-fugitive]
     type: meeting
     description: Howard Stark secretly meets Peggy Carter.
-    time: '1946'
     location: new-york-city
     participants: [howard-stark, peggy-carter]
     evidence: observed
@@ -12,14 +18,26 @@ events:
         description: Howard Stark recruits Peggy Carter to recover his stolen inventions and clear his name.
         participants: [howard-stark, peggy-carter]
   - id: howard-stark-assigns-jarvis-to-peggy
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
     type: assignment
     description: Howard Stark enlists Edwin Jarvis to assist Peggy Carter.
     participants: [howard-stark, edwin-jarvis, peggy-carter]
     evidence: reported
   - id: peggy-carter-meets-edwin-jarvis
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [howard-stark-assigns-jarvis-to-peggy]
     type: meeting
     description: Peggy Carter meets Edwin Jarvis.
-    time: '1946'
     location: new-york-city
     participants: [peggy-carter, edwin-jarvis]
     evidence: observed
@@ -30,9 +48,15 @@ events:
     participants: [edwin-jarvis, howard-stark]
     evidence: reported
   - id: howard-stark-new-york-departure-1946
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [howard-stark-recruits-peggy-1946]
     type: departure
     description: Howard Stark leaves New York by boat.
-    time: '1946'
     participants: [howard-stark]
     evidence: observed
     location: new-york-city

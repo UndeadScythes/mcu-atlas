@@ -1,47 +1,87 @@
 events:
   - id: roxxon-captain-america-radio-sponsorship
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: sponsorship
     description: Roxxon sponsors the Captain America Adventure Program.
     participants: [roxxon, captain-america-adventure-program]
-    time: '1946'
     evidence: observed
   - id: colleen-killer-brannis-instructions
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-carter-elimination-authorisation]
     type: communication
     description: Colleen's killer receives further instructions concerning Brannis and the nitramene.
     participants: [colleen-obrien-killer, remote-typewriter, leet-brannis, nitramene]
-    time: '1946'
     evidence: observed
   - id: raymond-associate-interrogation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [colleen-killer-brannis-instructions]
     type: interrogation
     description: Colleen's killer interrogates Raymond's associate, who identifies Gino DeLucia as a prospective buyer.
     participants: [colleen-obrien-killer, raymond-nitramene-prospect, gino-delucia]
-    time: '1946'
     evidence: observed
   - id: raymond-nitramene-prospect-death
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: death
     description: Colleen's killer murders the associate.
     participants: [colleen-obrien-killer, raymond-nitramene-prospect]
-    time: '1946'
     evidence: observed
     follows: [raymond-associate-interrogation]
   - id: peggy-ruth-barton-impersonation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-jarvis-nitramene-cargo-search-plan]
     type: impersonation
     description: Peggy impersonates a New York health inspector named Ruth Barton.
     participants: [peggy-carter, new-york-city-health-department]
     location: daisy-clover-distribution-hub
-    time: '1946'
     evidence: observed
   - id: peggy-dairy-vehicle-inspection
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-ruth-barton-impersonation]
     type: investigation
     description: Peggy inspects the dairy delivery vehicles using Erskine's vita-ray detector without locating the implicated truck.
     participants: [peggy-carter, erskine-vita-ray-detector, daisy-clover-dairy]
     location: daisy-clover-distribution-hub
-    time: '1946'
     evidence: observed
   - id: peggy-mcfee-absence-lead
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [peggy-dairy-vehicle-inspection]
     type: communication
     description: Peggy is told that Sheldon McFee has been off sick for two days and uses his delivery truck to commute.
     participants: [peggy-carter, sheldon-mcfee]
     location: daisy-clover-distribution-hub
-    time: '1946'
     evidence: observed

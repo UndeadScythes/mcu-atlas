@@ -1,42 +1,75 @@
 events:
   - id: captain-america-adventure-program-broadcast-1946
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: broadcast
     description: A radio drama fictionalising Captain America's wartime adventures is broadcast, featuring Betty Carver.
-    time: '1946'
     participants: [captain-america-adventure-program]
     evidence: observed
   - id: angie-peggy-accommodation-offer
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [colleen-obrien-death]
     type: offer
     description: Angie suggests Peggy move into her apartment building; Peggy declines.
-    time: '1946'
     location: automat-diner
     participants: [peggy-carter, angie-martinelli]
     evidence: observed
   - id: peggy-stark-temporary-accommodation-agreement
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [colleen-obrien-death]
     type: agreement
     description: Peggy agrees to stay temporarily at Stark's residence following Jarvis's offer on Stark's behalf.
-    time: '1946'
     location: stark-new-york-penthouse
     participants: [peggy-carter, edwin-jarvis, howard-stark]
     evidence: observed
   - id: jarvis-leviathan-files-search
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: investigation
     description: Jarvis reports searching Stark's files without finding mention of Leviathan.
-    time: '1946'
     participants: [edwin-jarvis, leviathan]
     evidence: reported
     follows: [jarvis-leviathan-research-agreement]
   - id: peggy-laryngotomy-records-search
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
     type: investigation
     description: Peggy reports finding no matching laryngotomy records in New York hospitals for the preceding three years.
-    time: '1946'
     participants: [peggy-carter, leet-brannis, colleen-obrien-killer]
     evidence: reported
     notes: Peggy suspects the men are from outside New York.
   - id: peggy-jarvis-nitramene-cargo-search-plan
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Month-level placement carried forward from preceding episode and narrative continuity.'
+        verification: 'Exact days not independently verified.'
+    follows: [brannis-refinery-escape]
     type: planning
     description: Peggy and Jarvis identify the Daisy Clover Dairy distribution hub as their next lead; Peggy initially declines Jarvis's assistance.
-    time: '1946'
     location: stark-new-york-penthouse
     participants: [peggy-carter, edwin-jarvis, daisy-clover-dairy, daisy-clover-distribution-hub]
     evidence: observed

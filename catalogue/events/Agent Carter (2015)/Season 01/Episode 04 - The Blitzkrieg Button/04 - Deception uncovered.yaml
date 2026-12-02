@@ -9,8 +9,18 @@
         "peggy-carter",
         "edwin-jarvis"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-mink-interrogation"
+      ]
     },
     {
       "id": "ac104-frank-negotiation",
@@ -21,8 +31,18 @@
         "frank-wharf-witness",
         "daniel-sousa"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-frank-transport"
+      ]
     },
     {
       "id": "ac104-frank-testimony",
@@ -34,8 +54,19 @@
         "daniel-sousa",
         "heartbreak"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-frank-negotiation",
+        "peggy-jarvis-heartbreak-departure"
+      ]
     },
     {
       "id": "ac104-dooley-germany",
@@ -44,9 +75,19 @@
       "participants": [
         "roger-dooley"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "nuremberg-prison"
+      "location": "nuremberg-prison",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-finow-investigation"
+      ]
     },
     {
       "id": "ac104-mueller-interview",
@@ -57,9 +98,19 @@
         "ernst-mueller",
         "dooley-tablet-watch"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "nuremberg-prison"
+      "location": "nuremberg-prison",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-dooley-germany"
+      ]
     },
     {
       "id": "ac104-jarvis-suspicion",
@@ -70,8 +121,18 @@
         "edwin-jarvis",
         "blitzkrieg-button"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-button-request"
+      ]
     },
     {
       "id": "ac104-mueller-testimony",
@@ -81,9 +142,19 @@
         "ernst-mueller",
         "roger-dooley"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "nuremberg-prison"
+      "location": "nuremberg-prison",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-finow-discovery"
+      ]
     },
     {
       "id": "ac104-finow-massacre",
@@ -119,9 +190,19 @@
         "ernst-mueller",
         "dooley-tablet-watch"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "nuremberg-prison"
+      "location": "nuremberg-prison",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-mueller-testimony"
+      ]
     },
     {
       "id": "ac104-button-substitution",
@@ -132,9 +213,19 @@
         "blitzkrieg-button",
         "blitzkrieg-button-replica"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "evidence": "observed",
-      "location": "ssr-new-york-laboratory"
+      "location": "ssr-new-york-laboratory",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-button-request"
+      ]
     },
     {
       "id": "ac104-button-opening",
@@ -145,8 +236,18 @@
         "blitzkrieg-button",
         "steve-blood-vial"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-button-substitution"
+      ]
     },
     {
       "id": "ac104-thompson-conversation",
@@ -156,8 +257,15 @@
         "jack-thompson",
         "peggy-carter"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     }
   ]
 }

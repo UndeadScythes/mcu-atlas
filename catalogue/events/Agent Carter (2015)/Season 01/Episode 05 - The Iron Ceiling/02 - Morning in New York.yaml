@@ -8,8 +8,18 @@
         "dottie-underhill"
       ],
       "location": "griffith-hotel",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-red-room-combat-training"
+      ]
     },
     {
       "id": "ac105-breakfast-sightseeing",
@@ -20,8 +30,18 @@
         "peggy-carter"
       ],
       "location": "automat-diner",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac105-dottie-morning-exercises"
+      ]
     },
     {
       "id": "ac105-jarvis-card-destruction",
@@ -32,8 +52,18 @@
         "jarvis-business-card"
       ],
       "location": "automat-diner",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-peggy-jarvis-confrontation"
+      ]
     },
     {
       "id": "ac105-handbag-distraction",
@@ -44,8 +74,15 @@
         "peggy-carter"
       ],
       "location": "automat-diner",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "ac105-apartment-key-acquisition",
@@ -56,8 +93,18 @@
         "peggy-griffith-apartment-key"
       ],
       "location": "automat-diner",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "enabledBy": [
+        "ac105-handbag-distraction"
+      ]
     },
     {
       "id": "ac105-jarvis-reconciliation",
@@ -68,8 +115,18 @@
         "peggy-carter"
       ],
       "location": "new-york-city",
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "ac104-peggy-jarvis-confrontation"
+      ]
     }
   ]
 }

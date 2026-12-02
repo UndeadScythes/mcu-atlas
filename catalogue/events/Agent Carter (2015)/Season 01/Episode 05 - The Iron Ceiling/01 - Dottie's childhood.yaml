@@ -50,7 +50,10 @@
       ],
       "time": "1937",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "follows": [
+        "ac105-dottie-anya-food-sharing"
+      ]
     },
     {
       "id": "ac105-instructor-killing-order",
@@ -84,7 +87,10 @@
       ],
       "time": "1937",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "follows": [
+        "ac105-dottie-anya-food-sharing"
+      ]
     }
   ]
 }

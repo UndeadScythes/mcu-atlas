@@ -1,8 +1,14 @@
 events:
   - id: peggy-carter-nitramene-investigation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [howard-stark-recruits-peggy-1946]
     type: investigation
     description: Peggy Carter investigates the illicit sale of the nitramene formula.
-    time: '1946'
     location: new-york-city
     participants: [peggy-carter, nitramene-formula]
     evidence: observed
@@ -12,14 +18,17 @@ events:
         description: Peggy Carter disguises herself as a blonde woman.
         participants: [peggy-carter]
       - id: peggy-carter-nightclub-infiltration
+        follows: [peggy-carter-blonde-disguise]
         type: infiltration
         description: Peggy Carter infiltrates the nightclub.
         participants: [peggy-carter]
       - id: peggy-carter-nitramene-device-discovery
+        follows: [peggy-carter-nightclub-infiltration, brannis-raymond-nitramene-formula-sale]
         type: discovery
         description: Peggy Carter discovers the nitramene device.
         participants: [peggy-carter, peggy-recovered-nitramene-device]
       - id: peggy-carter-nitramene-device-acquisition
+        follows: [peggy-carter-nitramene-device-discovery]
         type: acquisition
         description: Peggy Carter acquires the nitramene device.
         participants: [peggy-carter, peggy-recovered-nitramene-device]
@@ -29,8 +38,14 @@ events:
     participants: [leet-brannis, spider-raymond, peggy-recovered-nitramene-device]
     evidence: inferred
   - id: spider-raymond-death
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-carter-nitramene-device-acquisition]
     type: death
     description: Spider Raymond is murdered.
-    time: '1946'
     participants: [spider-raymond, colleen-obrien-killer]
     evidence: observed

@@ -1,27 +1,50 @@
 events:
   - id: peggy-carter-nitramene-device-examination
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-carter-nitramene-device-acquisition]
     type: investigation
     description: Peggy Carter examines the recovered nitramene device.
-    time: '1946'
     participants: [peggy-carter, peggy-recovered-nitramene-device]
     evidence: observed
   - id: peggy-carter-nitramene-device-neutralisation
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [peggy-carter-nitramene-device-examination]
     type: neutralisation
     description: Peggy Carter neutralises the recovered nitramene device.
-    time: '1946'
     participants: [peggy-carter, peggy-recovered-nitramene-device]
     evidence: observed
   - id: colleen-obrien-death
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
     type: death
     description: Colleen O'Brien is murdered.
-    time: '1946'
     location: peggy-carter-1946-apartment
     participants: [colleen-obrien, colleen-obrien-killer]
     evidence: observed
   - id: peggy-carter-colleen-killer-combat
+    time: '1946-04'
+    metadata:
+      temporalEvidence:
+        source: 'https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline'
+        basis: 'Secondary chronology places episode events in mid-April 1946.'
+        verification: 'Month-level placement; exact days not independently verified.'
+    follows: [colleen-obrien-death]
     type: combat
     description: Peggy Carter confronts and fights Colleen O'Brien's killer.
-    time: '1946'
     location: peggy-carter-1946-apartment
     participants: [peggy-carter, colleen-obrien-killer]
     evidence: observed

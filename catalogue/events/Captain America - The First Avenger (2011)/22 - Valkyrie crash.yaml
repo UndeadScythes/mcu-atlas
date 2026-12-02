@@ -1,11 +1,24 @@
 # Crash of the Valkyrie
 events:
   - id: steve-rogers-peggy-carter-dance-agreement
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous final flight sequence."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
+    follows: [tesseract-valkyrie-fall]
     participants: [steve-rogers, peggy-carter]
     type: agreement
     description: Steve Rogers and Peggy Carter arrange a future dance while communicating over the radio.
     evidence: observed
   - id: valkyrie-arctic-crash
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Conventional chronology; Daut originally favoured 1944."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
     follows: [steve-rogers-peggy-carter-dance-agreement]
     participants: [steve-rogers, valkyrie]
     location: arctic

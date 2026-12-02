@@ -1,17 +1,25 @@
 # Aftermath of the war
 events:
   - id: howard-stark-valkyrie-search
+    follows: [valkyrie-arctic-crash]
     participants: [howard-stark, steve-rogers, valkyrie]
     type: search
     description: Howard Stark searches for Steve Rogers and the Valkyrie.
     evidence: observed
     events:
       - id: howard-stark-tesseract-recovery
+        follows: [tesseract-valkyrie-fall]
         participants: [howard-stark, tesseract]
         type: recovery
         description: Howard Stark recovers the Tesseract from the ocean during the search.
         evidence: observed
   - id: allied-victory-europe
+    time: '1945-05-08'
+    metadata:
+      temporalEvidence:
+        source: 'https://www.iwm.org.uk/history/what-you-need-to-know-about-ve-day'
+        basis: "Historical VE Day anchor; depicted celebrations associated with Allied victory."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
     participants: [allied-powers]
     location: europe
     type: victory

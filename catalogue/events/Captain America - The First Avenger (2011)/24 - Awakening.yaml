@@ -1,18 +1,37 @@
 # Awakening of Steve Rogers
 events:
   - id: steve-rogers-suspended-animation-onset
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Following Valkyrie crash; exact onset unknown."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
+    follows: [valkyrie-arctic-crash]
     participants: [steve-rogers]
     type: state-transition
     description: Steve Rogers enters a prolonged state of suspended animation following the Valkyrie crash. The exact onset, mechanism and degree of biological ageing are not established.
     evidence: inferred
   - id: steve-rogers-arctic-recovery
-    follows: [steve-rogers-suspended-animation-onset]
+    time: '2011'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Conventional placement of recovery."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
+    follows: [steve-rogers-suspended-animation-onset, arctic-jet-investigation]
     participants: [steve-rogers]
     location: arctic
     type: recovery
     description: Steve Rogers is recovered from the Arctic.
     evidence: inferred
   - id: steve-rogers-awakening
+    time: '2011'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Conventional placement of awakening."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
     follows: [steve-rogers-arctic-recovery]
     participants: [steve-rogers]
     location: shield-recovery-facility
@@ -20,18 +39,40 @@ events:
     description: Steve Rogers awakens in a room designed to resemble a 1940s hospital. A radio broadcast causes him to become suspicious of his surroundings.
     evidence: observed
   - id: steve-rogers-shield-facility-escape
+    time: '2011'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous awakening sequence."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
+    follows: [steve-rogers-awakening]
     participants: [steve-rogers, shield]
     location: new-york-city
     type: escape
     description: Steve Rogers escapes the S.H.I.E.L.D. facility and emerges into Times Square.
     evidence: observed
   - id: nick-fury-steve-rogers-elapsed-time-disclosure
+    time: '2011'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous awakening sequence."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
+    follows: [steve-rogers-shield-facility-escape]
     participants: [nick-fury, steve-rogers]
     location: times-square
     type: disclosure
     description: Nick Fury informs Steve Rogers that he has been asleep for almost 70 years.
     evidence: observed
   - id: steve-rogers-suspended-animation-journey
+    time:
+      start: '1945'
+      end: '2011'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Crash and awakening year anchors; subjective duration unquantified."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
     participants: [steve-rogers]
     type: temporal-journey
     description: >

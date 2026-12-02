@@ -12,8 +12,17 @@
       "location": "rogers-training-gym",
       "follows": [
         "avengers-rogers-gym-training",
-        "avengers-fury-team-assembly-proposal"
-      ]
+        "avengers-fury-team-assembly-proposal",
+        "nick-fury-steve-rogers-elapsed-time-disclosure"
+      ],
+      "time": "2012",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Shared occurrence with The Avengers, conventionally placed in 2012.",
+          "verification": "Secondary chronology; original film frames not independently checked."
+        }
+      }
     }
   ]
 }

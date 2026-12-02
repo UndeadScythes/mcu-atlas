@@ -1,17 +1,36 @@
 # Confrontation aboard the Valkyrie
 events:
   - id: steve-rogers-johann-schmidt-valkyrie-combat
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous sequence of final assault."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
+    follows: [steve-rogers-valkyrie-boarding]
     participants: [steve-rogers, johann-schmidt, valkyrie]
     type: combat
     description: Steve Rogers confronts Johann Schmidt aboard the Valkyrie.
     evidence: observed
   - id: johann-schmidt-tesseract-interaction
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous sequence aboard Valkyrie."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
     follows: [steve-rogers-johann-schmidt-valkyrie-combat]
     participants: [johann-schmidt, tesseract]
     type: interaction
     description: Johann Schmidt physically handles the Tesseract.
     evidence: observed
   - id: johann-schmidt-valkyrie-disappearance
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous sequence aboard Valkyrie."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
     causedBy: [johann-schmidt-tesseract-interaction]
     relationshipEvidence: inferred
     participants: [johann-schmidt, tesseract]
@@ -19,6 +38,12 @@ events:
     description: Johann Schmidt disappears following contact with the Tesseract. His fate and destination are not established by this scene.
     evidence: observed
   - id: tesseract-valkyrie-fall
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Continuous sequence aboard Valkyrie."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
     follows: [johann-schmidt-valkyrie-disappearance]
     participants: [tesseract, valkyrie]
     type: fall

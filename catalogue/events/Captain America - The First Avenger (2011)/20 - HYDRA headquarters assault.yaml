@@ -1,6 +1,13 @@
 # Assault on HYDRA headquarters
 events:
   - id: allied-assault-hydra-headquarters
+    time: '1945'
+    metadata:
+      temporalEvidence:
+        source: 'https://davidmdaut.com/tag/marvel-timeline/'
+        basis: "Final wartime campaign; competing 1944 chronology preserved."
+        verification: 'Historical or secondary chronology; original film frames not independently checked.'
+    follows: [chester-phillips-arnim-zola-interrogation]
     participants: [steve-rogers, allied-powers, hydra]
     location: hydra-headquarters
     type: battle

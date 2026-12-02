@@ -10,7 +10,21 @@
         "ten-rings-stark-weapons-stockpile"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-jericho-agreement"
+      ]
     },
     {
       "id": "im-weapons-disassembly",
@@ -21,7 +35,18 @@
         "ten-rings-stark-weapons-stockpile"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-palladium-extraction",
@@ -33,7 +58,18 @@
         "ten-rings-stark-weapons-stockpile"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-miniature-reactor-design",
@@ -45,7 +81,18 @@
         "miniature-arc-reactor-design"
       ],
       "evidence": "inferred",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-miniature-reactor-creation",
@@ -59,7 +106,22 @@
         "palladium"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-miniature-reactor-design",
+        "im-palladium-extraction"
+      ]
     },
     {
       "id": "im-reactor-explanation",
@@ -72,7 +134,21 @@
         "tony-first-miniature-arc-reactor"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-miniature-reactor-creation"
+      ]
     },
     {
       "id": "im-reactor-connection",
@@ -85,7 +161,21 @@
         "tony-external-car-battery"
       ],
       "evidence": "inferred",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-miniature-reactor-creation"
+      ]
     },
     {
       "id": "im-reactor-capabilities",
@@ -97,7 +187,21 @@
         "tony-first-miniature-arc-reactor"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-miniature-reactor-creation"
+      ]
     }
   ]
 }

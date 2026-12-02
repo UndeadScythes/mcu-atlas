@@ -9,7 +9,18 @@
         "mark-i-armour-design"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-mark-i-revelation",
@@ -24,7 +35,18 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-mark-i-design"
-      ]
+      ],
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-mark-i-manufacturing",
@@ -40,6 +62,20 @@
       "location": "ten-rings-captivity-cave",
       "partOf": [
         "im-mark-i-creation"
+      ],
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-i-revelation"
       ]
     },
     {
@@ -52,7 +88,18 @@
         "gulmira"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-raza-suspicion",
@@ -64,7 +111,18 @@
         "ho-yinsen"
       ],
       "evidence": "inferred",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": {
+        "start": "2008-02",
+        "end": "2008-05"
+      },
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Occurrence window inferred from the February–May 2008 captivity interval; this is not a claim that the event lasted throughout the interval.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-raza-confrontation",
@@ -77,7 +135,18 @@
         "jericho-missile-design"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the deadline, escape and May 2008 return anchor.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-raza-suspicion"
+      ]
     },
     {
       "id": "im-raza-threat",
@@ -91,7 +160,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-raza-confrontation"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the deadline, escape and May 2008 return anchor.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-tony-intervention",
@@ -106,7 +183,15 @@
       "location": "ten-rings-captivity-cave",
       "follows": [
         "im-raza-threat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the deadline, escape and May 2008 return anchor.",
+          "verification": "Exact development dates not independently verified."
+        }
+      }
     },
     {
       "id": "im-raza-deadline",
@@ -118,7 +203,18 @@
         "ho-yinsen"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the deadline, escape and May 2008 return anchor.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-tony-intervention"
+      ]
     },
     {
       "id": "im-mark-i-creation",
@@ -131,7 +227,18 @@
         "mark-i-armour-design"
       ],
       "evidence": "observed",
-      "location": "ten-rings-captivity-cave"
+      "location": "ten-rings-captivity-cave",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the deadline, escape and May 2008 return anchor.",
+          "verification": "Exact development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-raza-deadline"
+      ]
     }
   ]
 }

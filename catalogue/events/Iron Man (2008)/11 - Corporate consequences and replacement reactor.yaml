@@ -10,7 +10,18 @@
         "shield"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-return-america"
+      ]
     },
     {
       "id": "im-coulson-meeting-request",
@@ -23,7 +34,18 @@
         "shield"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-coulson-pepper-encounter"
+      ]
     },
     {
       "id": "im-stane-closure-confrontation",
@@ -35,7 +57,18 @@
         "stark-industries"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-weapons-closure-announcement"
+      ]
     },
     {
       "id": "im-arc-reactor-proposal",
@@ -48,7 +81,18 @@
         "arc-reactor-design"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-stane-closure-confrontation"
+      ]
     },
     {
       "id": "im-stane-reactor-doubts",
@@ -60,7 +104,18 @@
         "arc-reactor-design"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-arc-reactor-proposal"
+      ]
     },
     {
       "id": "im-stane-reactor-revelation",
@@ -72,7 +127,18 @@
         "tony-first-miniature-arc-reactor"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-stane-reactor-doubts"
+      ]
     },
     {
       "id": "im-second-reactor-creation",
@@ -83,7 +149,18 @@
         "tony-second-miniature-arc-reactor"
       ],
       "evidence": "inferred",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-miniature-reactor-creation"
+      ]
     },
     {
       "id": "im-pepper-reactor-request",
@@ -94,7 +171,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-second-reactor-creation"
+      ]
     },
     {
       "id": "im-reactor-replacement",
@@ -108,7 +196,18 @@
         "tony-chest-electromagnet"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-reactor-request"
+      ]
     },
     {
       "id": "im-original-reactor-disposal-instruction",
@@ -120,7 +219,18 @@
         "tony-first-miniature-arc-reactor"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-reactor-replacement"
+      ]
     },
     {
       "id": "im-original-reactor-retention",
@@ -131,7 +241,18 @@
         "tony-first-miniature-arc-reactor"
       ],
       "evidence": "inferred",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-original-reactor-disposal-instruction"
+      ]
     }
   ]
 }

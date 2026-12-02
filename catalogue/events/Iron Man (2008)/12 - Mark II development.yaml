@@ -10,7 +10,18 @@
         "mark-i-armour-design"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-i-escape"
+      ]
     },
     {
       "id": "im-mark-ii-design",
@@ -23,7 +34,18 @@
         "mark-i-armour-design"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-ii-project"
+      ]
     },
     {
       "id": "im-mark-ii-privacy",
@@ -36,7 +58,18 @@
         "stark-industries"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-ii-project"
+      ]
     },
     {
       "id": "im-experimental-propulsion",
@@ -46,7 +79,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-ii-project"
+      ]
     },
     {
       "id": "im-initial-propulsion-test",
@@ -57,7 +101,18 @@
         "dum-e"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-experimental-propulsion"
+      ]
     },
     {
       "id": "im-hand-stabilisation",
@@ -67,7 +122,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-initial-propulsion-test"
+      ]
     },
     {
       "id": "im-further-propulsion-tests",
@@ -78,7 +144,18 @@
         "dum-e"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-hand-stabilisation"
+      ]
     },
     {
       "id": "im-controlled-hover",
@@ -88,7 +165,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-further-propulsion-tests"
+      ]
     },
     {
       "id": "im-original-reactor-gift",
@@ -101,7 +189,18 @@
         "tony-original-reactor-display-case"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-original-reactor-retention"
+      ]
     },
     {
       "id": "im-mark-ii-creation",
@@ -114,7 +213,19 @@
         "mark-ii-armour-design"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Individual development dates not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-ii-design",
+        "im-controlled-hover"
+      ]
     }
   ]
 }

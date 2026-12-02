@@ -7,9 +7,16 @@
       "participants": [
         "leviathan"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      }
     },
     {
       "id": "ac105-facility-battle",
@@ -26,9 +33,19 @@
         "johann-fennhoff",
         "leviathan"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-soviet-forces-arrival"
+      ]
     },
     {
       "id": "ac105-li-killing",
@@ -37,12 +54,19 @@
       "participants": [
         "mike-li"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
       "evidence": "observed",
       "partOf": [
         "ac105-facility-battle"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      }
     },
     {
       "id": "ac105-thompson-paralysis",
@@ -51,12 +75,19 @@
       "participants": [
         "jack-thompson"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
       "evidence": "observed",
       "partOf": [
         "ac105-facility-battle"
-      ]
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      }
     },
     {
       "id": "ac105-peggy-thompson-rescue",
@@ -66,11 +97,21 @@
         "peggy-carter",
         "jack-thompson"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
       "evidence": "observed",
       "partOf": [
         "ac105-facility-battle"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-thompson-paralysis"
       ]
     },
     {
@@ -86,11 +127,21 @@
         "pinky-pinkerton",
         "johann-fennhoff"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
       "evidence": "observed",
       "partOf": [
         "ac105-facility-battle"
+      ],
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-peggy-thompson-rescue"
       ]
     }
   ]

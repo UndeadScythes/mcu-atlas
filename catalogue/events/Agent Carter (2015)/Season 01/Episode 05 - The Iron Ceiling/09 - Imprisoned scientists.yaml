@@ -15,9 +15,19 @@
         "johann-fennhoff",
         "nikola-asimov"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-facility-entry"
+      ]
     },
     {
       "id": "ac105-leviathan-testimony",
@@ -34,9 +44,19 @@
         "sam-sawyer",
         "pinky-pinkerton"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-prisoner-discovery"
+      ]
     },
     {
       "id": "ac105-reactor-plans-discovery",
@@ -52,9 +72,19 @@
         "pinky-pinkerton",
         "photonic-amplifier-plans"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-facility-entry"
+      ]
     },
     {
       "id": "ac105-prisoner-release",
@@ -71,9 +101,19 @@
         "johann-fennhoff",
         "nikola-asimov"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-prisoner-discovery"
+      ]
     },
     {
       "id": "ac105-nikola-breakdown",
@@ -82,9 +122,16 @@
       "participants": [
         "nikola-asimov"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      }
     },
     {
       "id": "ac105-nikola-hostage-taking",
@@ -94,9 +141,19 @@
         "nikola-asimov",
         "sam-sawyer"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-nikola-breakdown"
+      ]
     },
     {
       "id": "ac105-nikola-killing",
@@ -107,9 +164,19 @@
         "nikola-asimov",
         "sam-sawyer"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-nikola-hostage-taking"
+      ]
     }
   ]
 }

@@ -14,9 +14,19 @@
         "junior-juniper",
         "pinky-pinkerton"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-overnight-camp"
+      ]
     },
     {
       "id": "ac105-facility-entry",
@@ -32,9 +42,19 @@
         "junior-juniper",
         "pinky-pinkerton"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-facility-arrival"
+      ]
     },
     {
       "id": "ac105-dormitory-discovery",
@@ -50,9 +70,19 @@
         "junior-juniper",
         "pinky-pinkerton"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-facility-entry"
+      ]
     },
     {
       "id": "ac105-training-evidence-discovery",
@@ -68,9 +98,19 @@
         "junior-juniper",
         "pinky-pinkerton"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-facility-entry"
+      ]
     },
     {
       "id": "ac105-subliminal-message-discovery",
@@ -79,9 +119,19 @@
       "participants": [
         "peggy-carter"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-training-evidence-discovery"
+      ]
     },
     {
       "id": "ac105-girl-encounter",
@@ -98,9 +148,19 @@
         "pinky-pinkerton",
         "eva-red-room"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-facility-entry"
+      ]
     },
     {
       "id": "ac105-eva-firearm-acquisition",
@@ -110,9 +170,19 @@
         "eva-red-room",
         "dum-dum-dugan"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-girl-encounter"
+      ]
     },
     {
       "id": "ac105-dugan-injury",
@@ -122,9 +192,19 @@
         "eva-red-room",
         "dum-dum-dugan"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-eva-firearm-acquisition"
+      ]
     },
     {
       "id": "ac105-juniper-killing",
@@ -134,9 +214,19 @@
         "eva-red-room",
         "junior-juniper"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-eva-firearm-acquisition"
+      ]
     },
     {
       "id": "ac105-dugan-retaliation-prevention",
@@ -147,9 +237,19 @@
         "dum-dum-dugan",
         "eva-red-room"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-juniper-killing"
+      ]
     },
     {
       "id": "ac105-girl-escape",
@@ -165,9 +265,19 @@
         "sam-sawyer",
         "pinky-pinkerton"
       ],
-      "time": "1946",
+      "time": "1946-04",
       "location": "red-room-training-facility",
-      "evidence": "observed"
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Exact days not independently verified. Previously noted secondary chronology disagreement between April 27 and May 6; April retained provisionally."
+        }
+      },
+      "follows": [
+        "ac105-dugan-retaliation-prevention"
+      ]
     }
   ]
 }

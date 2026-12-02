@@ -12,7 +12,15 @@
       "evidence": "observed",
       "follows": [
         "im-jericho-demonstration"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "im-convoy-ambush",
@@ -30,7 +38,15 @@
       ],
       "causedBy": [
         "im-stane-assassination-commission"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "im-tony-injury",
@@ -44,6 +60,17 @@
       "location": "afghanistan",
       "evidence": "observed",
       "causedBy": [
+        "im-convoy-ambush"
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
         "im-convoy-ambush"
       ]
     },
@@ -62,7 +89,15 @@
       ],
       "enabledBy": [
         "im-convoy-ambush"
-      ]
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "im-hostage-recording",
@@ -75,6 +110,17 @@
       ],
       "evidence": "observed",
       "enabledBy": [
+        "im-tony-capture"
+      ],
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
         "im-tony-capture"
       ]
     }

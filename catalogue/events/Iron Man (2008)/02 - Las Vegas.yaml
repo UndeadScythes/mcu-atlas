@@ -8,7 +8,8 @@
         "tony-stark",
         "tony-first-circuit-board"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "unknown"
     },
     {
       "id": "im-first-engine",
@@ -18,7 +19,11 @@
         "tony-stark",
         "tony-first-engine"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "unknown",
+      "follows": [
+        "im-first-circuit-board"
+      ]
     },
     {
       "id": "im-mit-graduation",
@@ -28,7 +33,11 @@
         "tony-stark",
         "mit"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "unknown",
+      "follows": [
+        "im-first-engine"
+      ]
     },
     {
       "id": "im-stark-parents-deaths",
@@ -38,7 +47,15 @@
         "howard-stark",
         "maria-stark"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "1991-12",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "Month-level placement from newspaper shown in the award presentation, as discussed in secondary chronology research.",
+          "verification": "Newspaper weekday discrepancy; exact day not asserted or independently verified."
+        }
+      }
     },
     {
       "id": "im-stane-leadership",
@@ -48,7 +65,11 @@
         "obadiah-stane",
         "stark-industries"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "unknown",
+      "follows": [
+        "im-stark-parents-deaths"
+      ]
     },
     {
       "id": "im-tony-leadership",
@@ -58,7 +79,11 @@
         "tony-stark",
         "stark-industries"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "unknown",
+      "follows": [
+        "im-stane-leadership"
+      ]
     },
     {
       "id": "im-apogee-presentation",
@@ -73,7 +98,18 @@
       ],
       "evidence": "observed",
       "location": "las-vegas",
-      "notes": "The film places the Las Vegas sequence 36 hours before the opening convoy sequence."
+      "notes": "The film places the Las Vegas sequence 36 hours before the opening convoy sequence.",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-tony-leadership"
+      ]
     },
     {
       "id": "im-apogee-award",
@@ -83,7 +119,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "las-vegas"
+      "location": "las-vegas",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-apogee-presentation"
+      ]
     },
     {
       "id": "im-apogee-acceptance",
@@ -95,7 +142,18 @@
         "tony-apogee-award-trophy"
       ],
       "evidence": "observed",
-      "location": "las-vegas"
+      "location": "las-vegas",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-apogee-award"
+      ]
     },
     {
       "id": "im-casino-gambling",
@@ -105,7 +163,15 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "las-vegas"
+      "location": "las-vegas",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "im-apogee-transfer",
@@ -117,7 +183,18 @@
         "tony-apogee-award-trophy"
       ],
       "evidence": "observed",
-      "location": "las-vegas"
+      "location": "las-vegas",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-apogee-acceptance"
+      ]
     }
   ]
 }

@@ -10,7 +10,18 @@
         "vanity-fair"
       ],
       "location": "las-vegas",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-apogee-transfer"
+      ]
     },
     {
       "id": "im-everhart-interview",
@@ -22,7 +33,18 @@
         "stark-industries"
       ],
       "location": "las-vegas",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-everhart-encounter"
+      ]
     },
     {
       "id": "im-weapons-defence",
@@ -34,7 +56,15 @@
         "stark-industries"
       ],
       "location": "las-vegas",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "im-everhart-overnight",
@@ -45,7 +75,18 @@
         "christine-everhart"
       ],
       "location": "stark-malibu-residence",
-      "evidence": "inferred"
+      "evidence": "inferred",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-everhart-interview"
+      ]
     },
     {
       "id": "im-everhart-awakening",
@@ -55,7 +96,18 @@
         "christine-everhart"
       ],
       "location": "stark-malibu-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-everhart-overnight"
+      ]
     },
     {
       "id": "im-jarvis-everhart",
@@ -66,7 +118,18 @@
         "christine-everhart"
       ],
       "location": "stark-malibu-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-everhart-awakening"
+      ]
     },
     {
       "id": "im-pepper-everhart-departure",
@@ -77,7 +140,18 @@
         "christine-everhart"
       ],
       "location": "stark-malibu-residence",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      },
+      "follows": [
+        "im-jarvis-everhart"
+      ]
     },
     {
       "id": "im-hot-rod-maintenance",
@@ -89,7 +163,15 @@
         "tony-ford-hot-rod"
       ],
       "location": "stark-malibu-workshop",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     },
     {
       "id": "im-pepper-schedule",
@@ -100,7 +182,15 @@
         "tony-stark"
       ],
       "location": "stark-malibu-workshop",
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-02",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "February placement inferred from the May 2008 return anchor and approximately three months of captivity; narrative continuity and the 36-hour opening offset.",
+          "verification": "Exact days not independently verified."
+        }
+      }
     }
   ]
 }

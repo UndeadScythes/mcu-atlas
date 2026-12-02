@@ -10,8 +10,18 @@
         "jack-thompson",
         "roger-dooley"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac106-peggy-arrest"
+      ]
     },
     {
       "id": "ac107-jarvis-false-confession",
@@ -23,8 +33,18 @@
         "peggy-carter",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-peggy-interrogation"
+      ]
     },
     {
       "id": "ac107-morse-observation",
@@ -35,8 +55,18 @@
         "johann-fennhoff",
         "dottie-underhill"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-peggy-interrogation"
+      ]
     },
     {
       "id": "ac107-peggy-disclosure",
@@ -46,8 +76,18 @@
         "peggy-carter",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-morse-observation"
+      ]
     },
     {
       "id": "ac107-dooley-hypnosis",
@@ -57,8 +97,18 @@
         "johann-fennhoff",
         "roger-dooley"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac105-fennhoff-ssr-custody"
+      ]
     },
     {
       "id": "ac107-invention-theft",
@@ -69,8 +119,18 @@
         "roger-dooley",
         "midnight-oil"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-dooley-hypnosis"
+      ]
     },
     {
       "id": "ac107-vest-placement",
@@ -81,8 +141,18 @@
         "roger-dooley",
         "stark-experimental-vest"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-dooley-hypnosis"
+      ]
     },
     {
       "id": "ac107-vest-assessment",
@@ -93,8 +163,18 @@
         "roger-dooley",
         "stark-experimental-vest"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-vest-placement"
+      ]
     },
     {
       "id": "ac107-dooley-sacrifice",
@@ -104,8 +184,18 @@
         "roger-dooley",
         "ssr"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-vest-assessment"
+      ]
     },
     {
       "id": "ac107-vest-detonation",
@@ -115,8 +205,18 @@
         "roger-dooley",
         "stark-experimental-vest"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-dooley-sacrifice"
+      ]
     },
     {
       "id": "ac107-cinema-test",
@@ -128,8 +228,18 @@
         "midnight-oil",
         "midnight-oil-cinema"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-invention-theft"
+      ]
     },
     {
       "id": "ac107-cinema-violence",
@@ -139,8 +249,18 @@
         "midnight-oil",
         "midnight-oil-cinema"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-cinema-test"
+      ]
     },
     {
       "id": "ac107-cinema-aftermath-discovery",
@@ -149,8 +269,18 @@
       "participants": [
         "midnight-oil-cinema"
       ],
-      "time": "1946",
-      "evidence": "observed"
+      "time": "1946-04",
+      "evidence": "observed",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://marvelcinematicuniverse.fandom.com/wiki/Chronological_Order/Viewing_Timeline",
+          "basis": "Provisional month-level placement carried forward from preceding episode and narrative continuity.",
+          "verification": "Episode dates not independently verified; preceding episodes have conflicting secondary chronology placements."
+        }
+      },
+      "follows": [
+        "ac107-cinema-violence"
+      ]
     }
   ]
 }

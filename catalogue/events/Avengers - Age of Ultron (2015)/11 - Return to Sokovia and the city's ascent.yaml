@@ -1,0 +1,304 @@
+{
+  "events": [
+    {
+      "id": "aou-sokovia-return",
+      "type": "arrival",
+      "description": "The Avengers return to Sokovia to confront Ultron and recover Romanoff.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "bruce-banner",
+        "steve-rogers",
+        "clint-barton",
+        "thor-odinson",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "vision",
+        "aou-avengers-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-avengers-vision-cooperation",
+        "aou-barton-signal-detection"
+      ]
+    },
+    {
+      "id": "aou-sokovia-evacuation-order",
+      "type": "order",
+      "description": "Rogers prioritises evacuation of civilians over combat.",
+      "participants": [
+        "steve-rogers",
+        "avengers",
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-sokovia-return"
+      ]
+    },
+    {
+      "id": "aou-maximoff-evacuation",
+      "type": "evacuation",
+      "description": "The twins assist with evacuating civilians from the city.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-sokovia-evacuation-order"
+      ]
+    },
+    {
+      "id": "aou-banner-romanoff-rescue",
+      "type": "rescue",
+      "description": "Banner finds and releases the captive Romanoff.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-sokovia-return",
+        "aou-romanoff-sokovia-captivity"
+      ]
+    },
+    {
+      "id": "aou-banner-escape-proposal",
+      "type": "proposal",
+      "description": "Banner suggests leaving together rather than participating in the battle.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-banner-romanoff-rescue"
+      ]
+    },
+    {
+      "id": "aou-stark-church-confrontation",
+      "type": "confrontation",
+      "description": "Stark confronts Ultron while the evacuation proceeds.",
+      "participants": [
+        "tony-stark",
+        "ultron",
+        "aou-ultron-final-primary-body",
+        "friday-ai"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-sokovia-return"
+      ]
+    },
+    {
+      "id": "aou-ultron-lift-device-disclosure",
+      "type": "disclosure",
+      "description": "Ultron reveals the machinery built to lift part of the city.",
+      "participants": [
+        "ultron",
+        "tony-stark",
+        "aou-sokovia-lift-device",
+        "aou-vibranium-stockpile"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-stark-church-confrontation"
+      ]
+    },
+    {
+      "id": "aou-vision-ultron-network-severance",
+      "type": "interference",
+      "description": "Vision blocks Ultron's access to the wider network, limiting his ability to escape through it.",
+      "participants": [
+        "vision",
+        "ultron",
+        "aou-ultron-network"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-stark-church-confrontation"
+      ],
+      "notes": "Network access restriction, not definitive erasure of every copy."
+    },
+    {
+      "id": "aou-city-lift-activation",
+      "type": "activation",
+      "description": "Ultron activates the lift machinery.",
+      "participants": [
+        "ultron",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-ultron-lift-device-disclosure"
+      ]
+    },
+    {
+      "id": "aou-city-ascent",
+      "type": "journey",
+      "description": "A large section of Novi Grad rises into the air.",
+      "participants": [
+        "aou-sokovia-lift-device",
+        "ultron",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-city-lift-activation"
+      ],
+      "causedBy": [
+        "aou-city-lift-activation"
+      ]
+    },
+    {
+      "id": "aou-ultron-extinction-plan-disclosure",
+      "type": "disclosure",
+      "description": "Ultron explains that he intends to use the falling landmass to cause global extinction.",
+      "participants": [
+        "ultron",
+        "tony-stark",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-city-ascent"
+      ]
+    },
+    {
+      "id": "aou-romanoff-hulk-activation",
+      "type": "intervention",
+      "description": "Romanoff pushes Banner into danger to induce his transformation into Hulk.",
+      "participants": [
+        "natasha-romanoff",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-banner-escape-proposal"
+      ]
+    },
+    {
+      "id": "aou-banner-hulk-transformation",
+      "type": "transformation",
+      "description": "Banner transforms into Hulk and joins the fight.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-romanoff-hulk-activation"
+      ]
+    },
+    {
+      "id": "aou-stark-friday-lift-analysis",
+      "type": "investigation",
+      "description": "Stark and FRIDAY assess the lift mechanism and the consequences of a fall.",
+      "participants": [
+        "tony-stark",
+        "friday-ai",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-city-ascent"
+      ]
+    },
+    {
+      "id": "aou-sokovia-battle",
+      "type": "battle",
+      "description": "The Avengers and their allies fight Ultron's robotic forces while protecting civilians.",
+      "participants": [
+        "avengers",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "vision",
+        "ultron",
+        "aou-ultron-sentries"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-city-ascent"
+      ]
+    },
+    {
+      "id": "aou-barton-wanda-shelter",
+      "type": "shelter",
+      "description": "Barton brings the distressed Wanda into shelter during the fighting.",
+      "participants": [
+        "clint-barton",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "partOf": [
+        "aou-sokovia-battle"
+      ]
+    },
+    {
+      "id": "aou-barton-wanda-encouragement",
+      "type": "appeal",
+      "description": "Barton encourages Wanda to choose whether to continue fighting.",
+      "participants": [
+        "clint-barton",
+        "wanda-maximoff",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-barton-wanda-shelter"
+      ]
+    },
+    {
+      "id": "aou-wanda-return-to-battle",
+      "type": "combat",
+      "description": "Wanda rejoins the battle against the sentries.",
+      "participants": [
+        "wanda-maximoff",
+        "aou-ultron-sentries"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-barton-wanda-encouragement"
+      ]
+    }
+  ]
+}

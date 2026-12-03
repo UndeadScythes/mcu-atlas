@@ -1,0 +1,232 @@
+{
+  "events": [
+    {
+      "id": "aou-ultron-hydra-facility-use",
+      "type": "occupation",
+      "description": "Ultron gains access to the abandoned HYDRA research facility.",
+      "participants": [
+        "ultron",
+        "hydra",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-ultron-network-escape",
+        "aou-sceptre-theft"
+      ]
+    },
+    {
+      "id": "aou-ultron-prime-construction",
+      "type": "creation",
+      "description": "Ultron constructs an upgraded physical form using the facility's resources.",
+      "participants": [
+        "ultron",
+        "aou-ultron-prime-body"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-ultron-hydra-facility-use"
+      ],
+      "notes": "Platform identity distinct from the distributed intelligence."
+    },
+    {
+      "id": "aou-ultron-sentry-production",
+      "type": "creation",
+      "description": "Ultron begins producing additional robotic units.",
+      "participants": [
+        "ultron",
+        "aou-ultron-sentries"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-ultron-hydra-facility-use"
+      ]
+    },
+    {
+      "id": "aou-maximoff-church-meeting",
+      "type": "meeting",
+      "description": "Ultron meets the Maximoff twins in a church.",
+      "participants": [
+        "ultron",
+        "aou-ultron-prime-body",
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-ultron-prime-construction"
+      ]
+    },
+    {
+      "id": "aou-ultron-maximoff-recruitment",
+      "type": "agreement",
+      "description": "The twins agree to work with Ultron against the Avengers.",
+      "participants": [
+        "ultron",
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-maximoff-church-meeting"
+      ]
+    },
+    {
+      "id": "aou-maximoff-childhood-account",
+      "type": "account",
+      "description": "The twins describe their parents' deaths and their ordeal with an unexploded Stark munition.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "ultron",
+        "tony-stark",
+        "aou-maximoff-parents",
+        "aou-stark-unexploded-munition"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-maximoff-church-meeting"
+      ]
+    },
+    {
+      "id": "aou-strucker-death",
+      "type": "death",
+      "description": "Ultron kills Strucker while he is in custody.",
+      "participants": [
+        "ultron",
+        "winter-soldier-strucker"
+      ],
+      "evidence": "reported",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-rogers-strucker-capture"
+      ],
+      "notes": "The Avengers attribute the death to Ultron from evidence at the crime scene; the killing itself is not depicted."
+    },
+    {
+      "id": "aou-strucker-death-discovery",
+      "type": "discovery",
+      "description": "The Avengers learn that Strucker has been killed.",
+      "participants": [
+        "avengers",
+        "winter-soldier-strucker",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-strucker-death"
+      ]
+    },
+    {
+      "id": "aou-hydra-record-erasure",
+      "type": "deletion",
+      "description": "Digital records concerning Strucker's associates are erased.",
+      "participants": [
+        "ultron",
+        "hydra"
+      ],
+      "evidence": "inferred",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-strucker-death"
+      ]
+    },
+    {
+      "id": "aou-paper-file-search",
+      "type": "investigation",
+      "description": "The team searches surviving paper records for associates of Strucker.",
+      "participants": [
+        "avengers",
+        "ulysses-klaue"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-strucker-death-discovery"
+      ]
+    },
+    {
+      "id": "aou-klaue-identification",
+      "type": "discovery",
+      "description": "The Avengers identify Klaue as an associate with access to vibranium.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "avengers",
+        "ulysses-klaue"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-paper-file-search"
+      ]
+    },
+    {
+      "id": "aou-wakanda-vibranium-discussion",
+      "type": "discussion",
+      "description": "The team identifies Wakanda as the origin of the metal sought by Klaue.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "bruce-banner",
+        "ulysses-klaue"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-klaue-identification"
+      ]
+    },
+    {
+      "id": "aou-african-interception-plan",
+      "type": "planning",
+      "description": "The team decides to intercept Ultron at Klaue's operation.",
+      "participants": [
+        "avengers",
+        "ulysses-klaue",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-klaue-identification"
+      ]
+    },
+    {
+      "time": "2015",
+      "evidence": "reported",
+      "id": "aou-ultron-resource-raids",
+      "type": "campaign",
+      "location": "unknown",
+      "participants": [
+        "ultron",
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ],
+      "description": "Reports describe raids on robotics, weapons and propulsion facilities by Ultron and his allies.",
+      "follows": [
+        "aou-ultron-maximoff-recruitment"
+      ]
+    }
+  ]
+}

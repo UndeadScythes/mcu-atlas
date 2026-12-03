@@ -1,0 +1,214 @@
+{
+  "events": [
+    {
+      "id": "aou-vision-wanda-rescue",
+      "type": "rescue",
+      "description": "Vision retrieves Wanda from the collapsing city.",
+      "participants": [
+        "vision",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-wanda-primary-body-destruction",
+        "aou-city-descent"
+      ]
+    },
+    {
+      "id": "aou-stark-thor-destruction-plan",
+      "type": "planning",
+      "description": "Stark and Thor coordinate an attempt to break apart the falling landmass.",
+      "participants": [
+        "tony-stark",
+        "thor-odinson",
+        "friday-ai",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-city-descent"
+      ]
+    },
+    {
+      "id": "aou-stark-lift-device-intervention",
+      "type": "intervention",
+      "description": "Stark acts on the lower portion of the lift mechanism.",
+      "participants": [
+        "tony-stark",
+        "aou-sokovia-lift-device",
+        "aou-mark-xlv-armour"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-stark-thor-destruction-plan"
+      ]
+    },
+    {
+      "id": "aou-thor-lift-device-strike",
+      "type": "attack",
+      "description": "Thor strikes the mechanism in coordination with Stark.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-stark-lift-device-intervention"
+      ]
+    },
+    {
+      "id": "aou-lift-device-destruction",
+      "type": "destruction",
+      "description": "The coordinated action destroys the mechanism and breaks up the falling landmass.",
+      "participants": [
+        "tony-stark",
+        "thor-odinson",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-thor-lift-device-strike"
+      ]
+    },
+    {
+      "id": "aou-extinction-prevention",
+      "type": "prevention",
+      "description": "The intended extinction-level impact is prevented.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "thor-odinson",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "earth",
+      "follows": [
+        "aou-lift-device-destruction"
+      ]
+    },
+    {
+      "id": "aou-romanoff-hulk-contact",
+      "type": "communication",
+      "description": "Romanoff contacts Hulk aboard the Quinjet and tries to persuade him to return.",
+      "participants": [
+        "natasha-romanoff",
+        "bruce-banner",
+        "aou-avengers-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "aou-hulk-quinjet-boarding"
+      ]
+    },
+    {
+      "id": "aou-hulk-communication-cutoff",
+      "type": "refusal",
+      "description": "Hulk terminates the communication rather than return to Romanoff.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-avengers-quinjet",
+      "follows": [
+        "aou-romanoff-hulk-contact"
+      ]
+    },
+    {
+      "id": "aou-hulk-quinjet-departure",
+      "type": "journey",
+      "description": "Hulk flies away in the Quinjet, destination unresolved.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-avengers-quinjet",
+      "follows": [
+        "aou-hulk-communication-cutoff"
+      ]
+    },
+    {
+      "id": "aou-last-sentry-encounter",
+      "type": "meeting",
+      "description": "Vision encounters a damaged surviving Ultron sentry after the battle.",
+      "participants": [
+        "vision",
+        "ultron",
+        "aou-ultron-last-sentry"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-lift-device-destruction",
+        "aou-vision-ultron-network-severance"
+      ]
+    },
+    {
+      "id": "aou-vision-ultron-final-discussion",
+      "type": "discussion",
+      "description": "Vision and Ultron discuss humanity and the brevity of human life.",
+      "participants": [
+        "vision",
+        "ultron",
+        "aou-ultron-last-sentry"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-last-sentry-encounter"
+      ]
+    },
+    {
+      "id": "aou-last-sentry-destruction",
+      "type": "destruction",
+      "description": "Vision destroys the final Ultron body encountered in the film.",
+      "participants": [
+        "vision",
+        "ultron",
+        "aou-ultron-last-sentry"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-vision-ultron-final-discussion"
+      ]
+    },
+    {
+      "id": "aou-ultron-defeat",
+      "type": "defeat",
+      "description": "The Avengers defeat Ultron's known active forces and network presence.",
+      "participants": [
+        "ultron",
+        "vision",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-last-sentry-destruction",
+        "aou-extinction-prevention"
+      ],
+      "notes": "No definitive lifecycle termination of distributed intelligence inferred beyond known forms and access."
+    }
+  ]
+}

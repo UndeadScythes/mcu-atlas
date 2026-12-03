@@ -1,0 +1,398 @@
+{
+  "events": [
+    {
+      "id": "aou-helicarrier-arrival",
+      "type": "arrival",
+      "description": "Fury arrives with the restored Helicarrier and its crew to evacuate the city.",
+      "participants": [
+        "nick-fury",
+        "maria-hill",
+        "james-rhodes",
+        "winter-soldier-cameron-klein",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-city-ascent"
+      ]
+    },
+    {
+      "id": "aou-fury-rescue-announcement",
+      "type": "communication",
+      "description": "Fury announces the availability of evacuation transport.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "aou-helicarrier-arrival"
+      ]
+    },
+    {
+      "id": "aou-evacuation-boats-deployment",
+      "type": "deployment",
+      "description": "The carrier deploys evacuation craft toward the raised city.",
+      "participants": [
+        "nick-fury",
+        "maria-hill",
+        "winter-soldier-cameron-klein",
+        "aou-sokovia-evacuation-boats"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "shield-helicarrier-64",
+      "follows": [
+        "aou-fury-rescue-announcement"
+      ]
+    },
+    {
+      "id": "aou-civilian-boat-evacuation",
+      "type": "evacuation",
+      "description": "Civilians board the rescue craft.",
+      "participants": [
+        "aou-sokovia-evacuation-boats",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-evacuation-boats-deployment"
+      ]
+    },
+    {
+      "id": "aou-rhodes-air-defence",
+      "type": "combat",
+      "description": "Rhodes protects the carrier and evacuation craft from sentries.",
+      "participants": [
+        "james-rhodes",
+        "aou-ultron-sentries",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "partOf": [
+        "aou-sokovia-battle"
+      ]
+    },
+    {
+      "id": "aou-vision-rhodes-assistance",
+      "type": "combat",
+      "description": "Vision assists Rhodes against attacking sentries.",
+      "participants": [
+        "vision",
+        "james-rhodes",
+        "aou-ultron-sentries"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-rhodes-air-defence"
+      ]
+    },
+    {
+      "id": "aou-rogers-church-defence-order",
+      "type": "order",
+      "description": "The team gathers to prevent Ultron from triggering the city's fall.",
+      "participants": [
+        "steve-rogers",
+        "avengers",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "vision",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-civilian-boat-evacuation"
+      ]
+    },
+    {
+      "id": "aou-church-defence",
+      "type": "battle",
+      "description": "The Avengers defend the lift mechanism against Ultron's sentries.",
+      "participants": [
+        "avengers",
+        "ultron",
+        "aou-ultron-sentries",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "vision",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-rogers-church-defence-order"
+      ]
+    },
+    {
+      "id": "aou-ultron-vision-confrontation",
+      "type": "combat",
+      "description": "Vision confronts Ultron's primary form.",
+      "participants": [
+        "vision",
+        "ultron",
+        "aou-ultron-final-primary-body"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "partOf": [
+        "aou-church-defence"
+      ]
+    },
+    {
+      "id": "aou-ultron-primary-damage",
+      "type": "damage",
+      "description": "Vision, Thor and Stark damage Ultron's main form with their combined attacks.",
+      "participants": [
+        "vision",
+        "thor-odinson",
+        "tony-stark",
+        "ultron",
+        "aou-ultron-final-primary-body"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-ultron-vision-confrontation"
+      ]
+    },
+    {
+      "id": "aou-hulk-ultron-displacement",
+      "type": "combat",
+      "description": "Hulk strikes the damaged Ultron and throws him away from the church.",
+      "participants": [
+        "bruce-banner",
+        "ultron",
+        "aou-ultron-final-primary-body"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-ultron-primary-damage"
+      ]
+    },
+    {
+      "id": "aou-ultron-sentry-retreat",
+      "type": "departure",
+      "description": "Surviving robotic units attempt to withdraw from the confrontation.",
+      "participants": [
+        "ultron",
+        "aou-ultron-sentries"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-hulk-ultron-displacement"
+      ]
+    },
+    {
+      "id": "aou-wanda-mechanism-guard",
+      "type": "assignment",
+      "description": "Wanda remains to guard the lift mechanism while the others evacuate civilians.",
+      "participants": [
+        "wanda-maximoff",
+        "aou-sokovia-lift-device",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-church-defence"
+      ]
+    },
+    {
+      "id": "aou-barton-final-rescue",
+      "type": "rescue",
+      "description": "Barton returns to retrieve a child separated from his mother.",
+      "participants": [
+        "clint-barton",
+        "aou-costel",
+        "aou-costel-mother"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-civilian-boat-evacuation"
+      ]
+    },
+    {
+      "id": "aou-ultron-quinjet-seizure",
+      "type": "seizure",
+      "description": "Ultron takes control of the Avengers' Quinjet during the battle.",
+      "participants": [
+        "ultron",
+        "aou-avengers-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-hulk-ultron-displacement"
+      ]
+    },
+    {
+      "id": "aou-ultron-quinjet-attack",
+      "type": "attack",
+      "description": "Ultron attacks the defenders and evacuation effort from the aircraft.",
+      "participants": [
+        "ultron",
+        "aou-avengers-quinjet",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-ultron-quinjet-seizure"
+      ]
+    },
+    {
+      "id": "aou-pietro-sacrifice",
+      "type": "rescue",
+      "description": "Pietro intervenes to shield Barton and the child.",
+      "participants": [
+        "pietro-maximoff",
+        "clint-barton",
+        "aou-costel"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-ultron-quinjet-attack",
+        "aou-barton-final-rescue"
+      ]
+    },
+    {
+      "id": "aou-pietro-death",
+      "type": "death",
+      "description": "Pietro dies from injuries sustained while saving Barton and the child.",
+      "participants": [
+        "pietro-maximoff",
+        "clint-barton",
+        "aou-costel"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-pietro-sacrifice"
+      ]
+    },
+    {
+      "id": "aou-wanda-grief-manifestation",
+      "type": "manifestation",
+      "description": "Wanda reacts to her brother's death with a destructive discharge of power.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "aou-ultron-sentries"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-pietro-death"
+      ],
+      "causedBy": [
+        "aou-pietro-death"
+      ]
+    },
+    {
+      "id": "aou-hulk-quinjet-boarding",
+      "type": "boarding",
+      "description": "Hulk boards the aircraft and removes Ultron from it.",
+      "participants": [
+        "bruce-banner",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-avengers-quinjet",
+      "follows": [
+        "aou-ultron-quinjet-attack"
+      ]
+    },
+    {
+      "id": "aou-wanda-guard-post-departure",
+      "type": "departure",
+      "description": "Wanda leaves the mechanism to confront Ultron after Pietro's death.",
+      "participants": [
+        "wanda-maximoff",
+        "ultron",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-wanda-grief-manifestation"
+      ]
+    },
+    {
+      "id": "aou-wanda-primary-body-destruction",
+      "type": "destruction",
+      "description": "Wanda tears the core from Ultron's damaged primary body.",
+      "participants": [
+        "wanda-maximoff",
+        "ultron",
+        "aou-ultron-final-primary-body"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-wanda-guard-post-departure"
+      ]
+    },
+    {
+      "id": "aou-sentry-lift-trigger",
+      "type": "activation",
+      "description": "A surviving sentry activates the mechanism while Wanda is absent.",
+      "participants": [
+        "ultron",
+        "aou-ultron-sentries",
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-sokovia-church",
+      "follows": [
+        "aou-wanda-guard-post-departure"
+      ]
+    },
+    {
+      "id": "aou-city-descent",
+      "type": "journey",
+      "description": "The raised landmass begins to fall.",
+      "participants": [
+        "aou-sokovia-lift-device"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-sentry-lift-trigger"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "events": [
+    {
+      "id": "aou-hydra-assault",
+      "type": "battle",
+      "description": "The Avengers attack Strucker's facility to recover the sceptre.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "bruce-banner",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "thor-odinson",
+        "winter-soldier-strucker",
+        "winter-soldier-list",
+        "hydra",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab"
+    },
+    {
+      "id": "aou-iron-legion-civilian-warning",
+      "type": "warning",
+      "description": "Iron Legion units warn nearby civilians to remain indoors.",
+      "participants": [
+        "aou-iron-legion",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "partOf": [
+        "aou-hydra-assault"
+      ]
+    },
+    {
+      "id": "aou-civilian-legion-hostility",
+      "type": "reaction",
+      "description": "Civilians express hostility toward the Iron Legion.",
+      "participants": [
+        "aou-iron-legion"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-novi-grad",
+      "follows": [
+        "aou-iron-legion-civilian-warning"
+      ]
+    },
+    {
+      "id": "aou-hydra-defensive-failure",
+      "type": "combat",
+      "description": "HYDRA's defences fail to stop the Avengers.",
+      "participants": [
+        "hydra",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "partOf": [
+        "aou-hydra-assault"
+      ]
+    },
+    {
+      "id": "aou-strucker-surrender-intention",
+      "type": "decision",
+      "description": "Strucker proposes surrendering while attempting to conceal the experiments.",
+      "participants": [
+        "winter-soldier-strucker",
+        "winter-soldier-list",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-hydra-defensive-failure"
+      ]
+    },
+    {
+      "id": "aou-maximoff-deployment",
+      "type": "departure",
+      "description": "The twins leave confinement to oppose the attackers.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "winter-soldier-strucker"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-strucker-surrender-intention"
+      ]
+    },
+    {
+      "id": "aou-pietro-barton-interference",
+      "type": "combat",
+      "description": "Pietro uses his speed to interfere with Barton's attack.",
+      "participants": [
+        "pietro-maximoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "partOf": [
+        "aou-hydra-assault"
+      ]
+    },
+    {
+      "id": "aou-barton-injury",
+      "type": "injury",
+      "description": "Barton is injured during the battle.",
+      "participants": [
+        "clint-barton",
+        "hydra",
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-pietro-barton-interference"
+      ]
+    },
+    {
+      "id": "aou-romanoff-barton-aid",
+      "type": "rescue",
+      "description": "Romanoff attends to the wounded Barton and requests assistance.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-barton-injury"
+      ]
+    },
+    {
+      "id": "aou-stark-laboratory-entry",
+      "type": "arrival",
+      "description": "Stark penetrates the facility and searches its laboratory.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "partOf": [
+        "aou-hydra-assault"
+      ]
+    },
+    {
+      "id": "aou-stark-hidden-lab-discovery",
+      "type": "discovery",
+      "description": "Stark discovers concealed research and recovered alien technology.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-stark-laboratory-entry"
+      ]
+    },
+    {
+      "id": "aou-rogers-strucker-capture",
+      "type": "apprehension",
+      "description": "Rogers apprehends Strucker.",
+      "participants": [
+        "steve-rogers",
+        "winter-soldier-strucker"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "partOf": [
+        "aou-hydra-assault"
+      ]
+    },
+    {
+      "id": "aou-wanda-stark-influence",
+      "type": "control",
+      "description": "Wanda induces a terrifying mental experience in Stark.",
+      "participants": [
+        "wanda-maximoff",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-stark-hidden-lab-discovery"
+      ]
+    },
+    {
+      "id": "aou-stark-avengers-death-vision",
+      "type": "vision",
+      "description": "Stark experiences a vision of his defeated teammates and a broken shield.",
+      "participants": [
+        "tony-stark",
+        "avengers",
+        "wanda-maximoff",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-wanda-stark-influence"
+      ]
+    },
+    {
+      "id": "aou-wanda-pietro-withdrawal",
+      "type": "departure",
+      "description": "The twins leave after Wanda allows Stark to recover the sceptre.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-wanda-stark-influence"
+      ]
+    },
+    {
+      "id": "aou-sceptre-recovery",
+      "type": "acquisition",
+      "description": "Stark obtains the sceptre from the laboratory.",
+      "participants": [
+        "tony-stark",
+        "loki-sceptre",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-wanda-stark-influence"
+      ]
+    },
+    {
+      "id": "aou-avengers-departure",
+      "type": "departure",
+      "description": "The team departs with the recovered sceptre.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "bruce-banner",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "thor-odinson",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-avengers-quinjet",
+      "follows": [
+        "aou-sceptre-recovery",
+        "aou-rogers-strucker-capture"
+      ]
+    },
+    {
+      "id": "aou-hulk-lullaby",
+      "type": "calming",
+      "description": "Romanoff helps Banner return to human form after the battle.",
+      "participants": [
+        "natasha-romanoff",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "partOf": [
+        "aou-hydra-assault"
+      ]
+    },
+    {
+      "id": "aou-barton-medical-transfer",
+      "type": "journey",
+      "description": "The injured Barton travels back with the team.",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-avengers-quinjet",
+      "follows": [
+        "aou-barton-injury"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "id": "aou-tower-reception",
+      "type": "gathering",
+      "description": "The Avengers and guests celebrate the recovery of the sceptre.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "bruce-banner",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "thor-odinson",
+        "james-rhodes",
+        "sam-wilson",
+        "maria-hill",
+        "aou-helen-cho"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room"
+    },
+    {
+      "id": "aou-rhodes-service-story",
+      "type": "account",
+      "description": "Rhodes recounts a military exploit to the guests.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "partOf": [
+        "aou-tower-reception"
+      ]
+    },
+    {
+      "id": "aou-rogers-wilson-conversation",
+      "type": "discussion",
+      "description": "Rogers and Wilson discuss their continuing search for Barnes.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "partOf": [
+        "aou-tower-reception"
+      ]
+    },
+    {
+      "id": "aou-banner-romanoff-flirtation",
+      "type": "discussion",
+      "description": "Banner and Romanoff express mutual affection.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "partOf": [
+        "aou-tower-reception"
+      ]
+    },
+    {
+      "id": "aou-mjolnir-lifting-challenge",
+      "type": "challenge",
+      "description": "The guests attempt to lift Thor's hammer.",
+      "participants": [
+        "thor-odinson",
+        "avengers",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "partOf": [
+        "aou-tower-reception"
+      ]
+    },
+    {
+      "id": "aou-rogers-hammer-movement",
+      "type": "attempt",
+      "description": "Rogers causes the hammer to move slightly during his attempt.",
+      "participants": [
+        "steve-rogers",
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "partOf": [
+        "aou-mjolnir-lifting-challenge"
+      ]
+    },
+    {
+      "id": "aou-ultron-party-arrival",
+      "type": "arrival",
+      "description": "Ultron enters the reception in a damaged robotic form.",
+      "participants": [
+        "ultron",
+        "aou-ultron-first-body",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "follows": [
+        "aou-ultron-first-body-occupation"
+      ]
+    },
+    {
+      "id": "aou-ultron-mission-declaration",
+      "type": "assertion",
+      "description": "Ultron explains his hostile interpretation of the peacekeeping mission.",
+      "participants": [
+        "ultron",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "follows": [
+        "aou-ultron-party-arrival"
+      ]
+    },
+    {
+      "id": "aou-iron-legion-party-attack",
+      "type": "attack",
+      "description": "Robotic units controlled by Ultron attack the assembled Avengers.",
+      "participants": [
+        "ultron",
+        "aou-iron-legion",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "follows": [
+        "aou-ultron-mission-declaration"
+      ]
+    },
+    {
+      "id": "aou-party-defence",
+      "type": "combat",
+      "description": "The team fights the attacking units.",
+      "participants": [
+        "avengers",
+        "james-rhodes",
+        "ultron",
+        "aou-iron-legion"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "follows": [
+        "aou-iron-legion-party-attack"
+      ]
+    },
+    {
+      "id": "aou-party-body-destruction",
+      "type": "destruction",
+      "description": "Thor destroys the body through which Ultron addressed the team.",
+      "participants": [
+        "thor-odinson",
+        "ultron",
+        "aou-ultron-first-body"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-party-room",
+      "follows": [
+        "aou-party-defence"
+      ]
+    },
+    {
+      "id": "aou-ultron-network-escape",
+      "type": "escape",
+      "description": "Ultron persists beyond the destruction of his first body.",
+      "participants": [
+        "ultron",
+        "aou-ultron-network"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-party-body-destruction"
+      ]
+    },
+    {
+      "id": "aou-sceptre-theft",
+      "type": "theft",
+      "description": "Ultron's forces take the sceptre during the attack.",
+      "participants": [
+        "ultron",
+        "aou-iron-legion",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-iron-legion-party-attack"
+      ]
+    },
+    {
+      "id": "aou-ultron-jarvis-damage-discovery",
+      "type": "discovery",
+      "description": "Stark discovers the damage to JARVIS after the attack.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-party-body-destruction"
+      ]
+    },
+    {
+      "id": "aou-ultron-responsibility-dispute",
+      "type": "disagreement",
+      "description": "The team confronts Stark and Banner over their secret project.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "thor-odinson",
+        "steve-rogers",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-ultron-jarvis-damage-discovery"
+      ]
+    },
+    {
+      "id": "aou-ultron-investigation",
+      "type": "investigation",
+      "description": "The Avengers begin investigating Ultron's activity and objectives.",
+      "participants": [
+        "avengers",
+        "ultron",
+        "aou-ultron-network"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-ultron-responsibility-dispute"
+      ]
+    },
+    {
+      "time": "2015",
+      "evidence": "observed",
+      "id": "aou-pepper-jane-absence-discussion",
+      "type": "discussion",
+      "location": "aou-tower-party-room",
+      "participants": [
+        "tony-stark",
+        "thor-odinson",
+        "pepper-potts",
+        "jane-foster"
+      ],
+      "description": "Stark and Thor discuss the achievements of Potts and Foster, who are absent from the celebration.",
+      "partOf": [
+        "aou-tower-reception"
+      ]
+    }
+  ]
+}

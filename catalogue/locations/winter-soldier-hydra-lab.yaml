@@ -2,5 +2,11 @@
   "id": "winter-soldier-hydra-lab",
   "type": "location",
   "name": "Strucker's HYDRA laboratory",
-  "universe": "sacred"
+  "universe": "sacred",
+  "within": "sokovia",
+  "metadata": {
+    "editorialNotes": [
+      "The Strucker facility shown in the Winter Soldier credits is identified with the Sokovian installation in Age of Ultron; verify exact continuity across the intervening productions."
+    ]
+  }
 }

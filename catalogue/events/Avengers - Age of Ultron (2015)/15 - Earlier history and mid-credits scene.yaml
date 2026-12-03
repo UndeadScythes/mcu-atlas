@@ -1,0 +1,157 @@
+{
+  "events": [
+    {
+      "id": "aou-maximoff-home-bombing",
+      "type": "attack",
+      "description": "The Maximoffs' childhood home is struck during a conflict; the twins attribute the weapons to Stark Industries.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "aou-maximoff-parents",
+        "aou-stark-unexploded-munition",
+        "tony-stark"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "aou-maximoff-parents-death",
+      "type": "death",
+      "description": "The twins' parents die in the bombing.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "aou-maximoff-parents"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "aou-maximoff-home-bombing"
+      ]
+    },
+    {
+      "id": "aou-maximoff-unexploded-munition-ordeal",
+      "type": "episode",
+      "description": "The twins remain trapped near an unexploded munition for two days, fearing it will detonate.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "aou-stark-unexploded-munition"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "aou-maximoff-home-bombing"
+      ],
+      "notes": "Pietro states the twins were ten; a Gregorian date is not established in this production."
+    },
+    {
+      "id": "aou-maximoff-hydra-volunteering",
+      "type": "agreement",
+      "description": "The twins volunteer for experiments under Strucker.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "winter-soldier-strucker",
+        "hydra"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "aou-maximoff-experimentation",
+      "type": "experiment",
+      "description": "HYDRA experiments on the twins using the sceptre.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "winter-soldier-strucker",
+        "hydra",
+        "loki-sceptre"
+      ],
+      "evidence": "reported",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-maximoff-hydra-volunteering"
+      ],
+      "notes": "Precedes the twins' already-catalogued confinement and demonstrations in The Winter Soldier; no exclusive origin of their powers asserted."
+    },
+    {
+      "id": "aou-romanoff-graduation-sterilisation",
+      "type": "treatment",
+      "description": "Romanoff undergoes sterilisation during her training, according to her account.",
+      "participants": [
+        "natasha-romanoff",
+        "red-room"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "aou-barton-farm-secrecy",
+      "type": "arrangement",
+      "description": "Fury helps Barton keep his family home outside ordinary SHIELD records.",
+      "participants": [
+        "clint-barton",
+        "nick-fury",
+        "aou-laura-barton"
+      ],
+      "evidence": "reported",
+      "location": "aou-barton-farm"
+    },
+    {
+      "id": "aou-ultron-project-development",
+      "type": "development",
+      "description": "Stark develops the original global peacekeeping initiative before the experiment with the sceptre.",
+      "participants": [
+        "tony-stark",
+        "aou-ultron-program"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "notes": "The prior program is distinct from Ultron's subsequent sentient activation."
+    },
+    {
+      "id": "aou-helicarrier-restoration-account",
+      "type": "account",
+      "description": "Fury explains that old associates helped restore the carrier used in the rescue.",
+      "participants": [
+        "nick-fury",
+        "shield-helicarrier-64"
+      ],
+      "evidence": "observed",
+      "location": "shield-helicarrier-64",
+      "time": "2015",
+      "follows": [
+        "aou-helicarrier-arrival"
+      ],
+      "notes": "Reuse Helicarrier 64 based on hull identification and cross-production corroboration; restoration itself remains undated."
+    },
+    {
+      "id": "aou-thanos-gauntlet-donning",
+      "type": "acquisition",
+      "description": "Thanos takes and dons a gauntlet from its storage location.",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "notes": "No identity link to the Asgard vault display, no asserted forging date or precise placement."
+    },
+    {
+      "id": "aou-thanos-stones-intention",
+      "type": "declaration",
+      "description": "Thanos declares his intention to act personally.",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "aou-thanos-gauntlet-donning"
+      ]
+    }
+  ]
+}

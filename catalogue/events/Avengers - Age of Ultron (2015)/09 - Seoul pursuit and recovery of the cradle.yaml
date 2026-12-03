@@ -1,0 +1,280 @@
+{
+  "events": [
+    {
+      "id": "aou-avengers-seoul-arrival",
+      "type": "arrival",
+      "description": "The three Avengers arrive in Seoul to intercept Ultron.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "aou-avengers-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "follows": [
+        "aou-avengers-seoul-plan"
+      ]
+    },
+    {
+      "id": "aou-cho-recovery-warning",
+      "type": "warning",
+      "description": "The injured Cho tells Rogers about Ultron's removal of the cradle.",
+      "participants": [
+        "aou-helen-cho",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-ultron-cho-attack",
+        "aou-avengers-seoul-arrival"
+      ]
+    },
+    {
+      "id": "aou-seoul-cradle-pursuit",
+      "type": "pursuit",
+      "description": "The Avengers pursue the vehicle transporting the cradle.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "ultron",
+        "aou-ultron-sentries",
+        "aou-regeneration-cradle",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "follows": [
+        "aou-cho-recovery-warning"
+      ]
+    },
+    {
+      "id": "aou-rogers-ultron-vehicle-fight",
+      "type": "combat",
+      "description": "Rogers confronts Ultron aboard the moving transport.",
+      "participants": [
+        "steve-rogers",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "partOf": [
+        "aou-seoul-cradle-pursuit"
+      ]
+    },
+    {
+      "id": "aou-barton-aerial-support",
+      "type": "combat",
+      "description": "Barton provides aerial support from the Quinjet.",
+      "participants": [
+        "clint-barton",
+        "ultron",
+        "aou-ultron-sentries"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-avengers-quinjet",
+      "partOf": [
+        "aou-seoul-cradle-pursuit"
+      ]
+    },
+    {
+      "id": "aou-romanoff-motorcycle-pursuit",
+      "type": "pursuit",
+      "description": "Romanoff pursues the cradle by motorcycle.",
+      "participants": [
+        "natasha-romanoff",
+        "aou-regeneration-cradle"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "partOf": [
+        "aou-seoul-cradle-pursuit"
+      ]
+    },
+    {
+      "id": "aou-rogers-train-fight",
+      "type": "combat",
+      "description": "The struggle between Rogers and Ultron reaches a passenger train.",
+      "participants": [
+        "steve-rogers",
+        "ultron",
+        "aou-seoul-train"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul-train",
+      "follows": [
+        "aou-rogers-ultron-vehicle-fight"
+      ]
+    },
+    {
+      "id": "aou-maximoff-rogers-assistance",
+      "type": "intervention",
+      "description": "The twins join the fight against Ultron.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "steve-rogers",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul-train",
+      "follows": [
+        "aou-rogers-train-fight"
+      ]
+    },
+    {
+      "id": "aou-ultron-train-departure",
+      "type": "departure",
+      "description": "Ultron leaves the confrontation on the train.",
+      "participants": [
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul-train",
+      "follows": [
+        "aou-maximoff-rogers-assistance"
+      ]
+    },
+    {
+      "id": "aou-train-control-loss",
+      "type": "failure",
+      "description": "The train runs out of control during the confrontation.",
+      "participants": [
+        "aou-seoul-train"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul-train",
+      "follows": [
+        "aou-rogers-train-fight"
+      ]
+    },
+    {
+      "id": "aou-pietro-civilian-rescue",
+      "type": "rescue",
+      "description": "Pietro clears civilians from the train's path.",
+      "participants": [
+        "pietro-maximoff",
+        "aou-seoul-train"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "follows": [
+        "aou-train-control-loss"
+      ]
+    },
+    {
+      "id": "aou-wanda-train-stop",
+      "type": "intervention",
+      "description": "Wanda uses her powers to stop the train.",
+      "participants": [
+        "wanda-maximoff",
+        "steve-rogers",
+        "aou-seoul-train"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul-train",
+      "follows": [
+        "aou-train-control-loss"
+      ]
+    },
+    {
+      "id": "aou-romanoff-cradle-recovery",
+      "type": "recovery",
+      "description": "Romanoff enables Barton to recover the cradle into the Quinjet.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton",
+        "aou-regeneration-cradle",
+        "vision",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "follows": [
+        "aou-romanoff-motorcycle-pursuit"
+      ]
+    },
+    {
+      "id": "aou-romanoff-abduction",
+      "type": "abduction",
+      "description": "Ultron captures Romanoff before she can return to the team.",
+      "participants": [
+        "ultron",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "follows": [
+        "aou-romanoff-cradle-recovery"
+      ]
+    },
+    {
+      "id": "aou-barton-cradle-return",
+      "type": "journey",
+      "description": "Barton returns the recovered cradle to the Avengers headquarters.",
+      "participants": [
+        "clint-barton",
+        "aou-regeneration-cradle",
+        "vision",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-avengers-quinjet",
+      "follows": [
+        "aou-romanoff-cradle-recovery"
+      ]
+    },
+    {
+      "id": "aou-rogers-maximoff-alliance",
+      "type": "agreement",
+      "description": "Rogers and the twins cooperate against Ultron after the train incident.",
+      "participants": [
+        "steve-rogers",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "follows": [
+        "aou-wanda-train-stop"
+      ]
+    },
+    {
+      "id": "aou-wanda-stark-warning",
+      "type": "warning",
+      "description": "Wanda warns Rogers that Stark might attempt to activate the body himself.",
+      "participants": [
+        "wanda-maximoff",
+        "steve-rogers",
+        "tony-stark",
+        "ultron",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-seoul",
+      "follows": [
+        "aou-rogers-maximoff-alliance"
+      ]
+    }
+  ]
+}

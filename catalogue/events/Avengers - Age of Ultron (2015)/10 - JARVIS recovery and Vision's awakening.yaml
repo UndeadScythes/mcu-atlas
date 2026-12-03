@@ -1,0 +1,434 @@
+{
+  "events": [
+    {
+      "id": "aou-jarvis-code-protection",
+      "type": "interference",
+      "description": "JARVIS's dispersed protocols obstruct Ultron's attempts to acquire nuclear codes.",
+      "participants": [
+        "jarvis-ai",
+        "ultron",
+        "aou-nuclear-access-codes"
+      ],
+      "evidence": "reported",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-jarvis-network-dispersal"
+      ]
+    },
+    {
+      "id": "aou-stark-nexus-arrival",
+      "type": "arrival",
+      "description": "Stark visits the Nexus facility to investigate the interference.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-nexus-oslo",
+      "follows": [
+        "aou-stark-nexus-plan"
+      ]
+    },
+    {
+      "id": "aou-jarvis-recovery",
+      "type": "recovery",
+      "description": "Stark identifies and reconstructs JARVIS from surviving network components.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-nexus-oslo",
+      "follows": [
+        "aou-stark-nexus-arrival",
+        "aou-jarvis-code-protection"
+      ]
+    },
+    {
+      "id": "aou-cradle-tower-arrival",
+      "type": "arrival",
+      "description": "The recovered cradle reaches the Avengers laboratory.",
+      "participants": [
+        "clint-barton",
+        "tony-stark",
+        "bruce-banner",
+        "aou-regeneration-cradle",
+        "vision",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-barton-cradle-return"
+      ]
+    },
+    {
+      "id": "aou-stark-banner-vision-proposal",
+      "type": "proposal",
+      "description": "Stark proposes reconfiguring JARVIS for use in the synthetic body.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "jarvis-ai",
+        "vision",
+        "aou-regeneration-cradle"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-cradle-tower-arrival",
+        "aou-jarvis-recovery"
+      ]
+    },
+    {
+      "id": "aou-banner-vision-agreement",
+      "type": "agreement",
+      "description": "Banner agrees to assist after expressing objections.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-stark-banner-vision-proposal"
+      ]
+    },
+    {
+      "id": "aou-jarvis-matrix-upload",
+      "type": "transfer",
+      "description": "The pair begin installing JARVIS's reconfigured operational matrix into the body.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "jarvis-ai",
+        "vision",
+        "aou-regeneration-cradle"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-banner-vision-agreement"
+      ],
+      "notes": "Reconfigured matrix used in a new entity; does not establish JARVIS's destruction or identity continuity."
+    },
+    {
+      "id": "aou-romanoff-sokovia-captivity",
+      "type": "imprisonment",
+      "description": "Ultron holds Romanoff at the Sokovia facility.",
+      "participants": [
+        "natasha-romanoff",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-romanoff-abduction"
+      ]
+    },
+    {
+      "id": "aou-ultron-new-body-disclosure",
+      "type": "disclosure",
+      "description": "Ultron reveals an upgraded primary body to Romanoff.",
+      "participants": [
+        "ultron",
+        "aou-ultron-final-primary-body",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-romanoff-sokovia-captivity"
+      ],
+      "notes": "Distinct platform, not a distinct Ultron character."
+    },
+    {
+      "id": "aou-romanoff-signal-transmission",
+      "type": "communication",
+      "description": "Romanoff uses improvised communications to signal her whereabouts.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "winter-soldier-hydra-lab",
+      "follows": [
+        "aou-romanoff-sokovia-captivity"
+      ]
+    },
+    {
+      "id": "aou-barton-signal-detection",
+      "type": "detection",
+      "description": "Barton receives Romanoff's signal and identifies her location.",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-romanoff-signal-transmission"
+      ]
+    },
+    {
+      "id": "aou-rogers-upload-intervention",
+      "type": "intervention",
+      "description": "Rogers and the twins arrive to stop Stark's experiment.",
+      "participants": [
+        "steve-rogers",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "tony-stark",
+        "bruce-banner",
+        "jarvis-ai",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-jarvis-matrix-upload",
+        "aou-wanda-stark-warning"
+      ]
+    },
+    {
+      "id": "aou-pietro-upload-disconnection",
+      "type": "interruption",
+      "description": "Pietro disconnects the equipment to interrupt the process.",
+      "participants": [
+        "pietro-maximoff",
+        "aou-regeneration-cradle"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-rogers-upload-intervention"
+      ]
+    },
+    {
+      "id": "aou-barton-upload-restoration",
+      "type": "intervention",
+      "description": "Barton stops Pietro's interference and restores the upload.",
+      "participants": [
+        "clint-barton",
+        "pietro-maximoff",
+        "aou-regeneration-cradle"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-pietro-upload-disconnection"
+      ]
+    },
+    {
+      "id": "aou-laboratory-avengers-dispute",
+      "type": "combat",
+      "description": "The disagreement becomes a physical confrontation.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "steve-rogers",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-rogers-upload-intervention"
+      ]
+    },
+    {
+      "id": "aou-thor-laboratory-arrival",
+      "type": "arrival",
+      "description": "Thor returns from his investigation.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-thor-infinity-stone-vision"
+      ]
+    },
+    {
+      "id": "aou-thor-cradle-energisation",
+      "type": "activation",
+      "description": "Thor energises the cradle with lightning.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "aou-regeneration-cradle",
+        "vision",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-thor-laboratory-arrival",
+        "aou-barton-upload-restoration"
+      ]
+    },
+    {
+      "id": "aou-vision-awakening",
+      "type": "creation",
+      "description": "The synthetic being awakens and emerges from the cradle.",
+      "participants": [
+        "vision",
+        "tony-stark",
+        "bruce-banner",
+        "jarvis-ai",
+        "thor-odinson",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-thor-cradle-energisation"
+      ]
+    },
+    {
+      "id": "aou-vision-thor-confrontation",
+      "type": "combat",
+      "description": "The newly awakened being briefly confronts Thor.",
+      "participants": [
+        "vision",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-vision-awakening"
+      ]
+    },
+    {
+      "id": "aou-vision-calm",
+      "type": "reaction",
+      "description": "Vision pauses and observes the city before addressing the team.",
+      "participants": [
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-vision-thor-confrontation"
+      ]
+    },
+    {
+      "id": "aou-thor-stone-identification",
+      "type": "disclosure",
+      "description": "Thor identifies the gem as the Mind Stone and explains his reason for aiding the creation.",
+      "participants": [
+        "thor-odinson",
+        "vision",
+        "mind-stone",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-vision-awakening"
+      ]
+    },
+    {
+      "id": "aou-vision-identity-assertion",
+      "type": "assertion",
+      "description": "Vision distinguishes himself from both JARVIS and Ultron.",
+      "participants": [
+        "vision",
+        "jarvis-ai",
+        "ultron",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-thor-stone-identification"
+      ]
+    },
+    {
+      "id": "aou-vision-life-allegiance",
+      "type": "declaration",
+      "description": "Vision declares that he supports life and intends to stop Ultron.",
+      "participants": [
+        "vision",
+        "avengers",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-vision-identity-assertion"
+      ]
+    },
+    {
+      "id": "aou-vision-mjolnir-lift",
+      "type": "demonstration",
+      "description": "Vision lifts Mjolnir and hands it to Thor.",
+      "participants": [
+        "vision",
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-vision-life-allegiance"
+      ]
+    },
+    {
+      "id": "aou-avengers-vision-cooperation",
+      "type": "agreement",
+      "description": "The team accepts Vision's assistance and prepares to stop Ultron.",
+      "participants": [
+        "avengers",
+        "vision",
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-vision-mjolnir-lift"
+      ]
+    },
+    {
+      "id": "aou-friday-activation",
+      "type": "activation",
+      "description": "Stark selects FRIDAY as his new assistant for the forthcoming operation.",
+      "participants": [
+        "tony-stark",
+        "friday-ai"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-avengers-vision-cooperation"
+      ]
+    }
+  ]
+}

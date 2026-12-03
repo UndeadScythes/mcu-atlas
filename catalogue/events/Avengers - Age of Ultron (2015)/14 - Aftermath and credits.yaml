@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "id": "aou-avengers-compound-establishment",
+      "type": "establishment",
+      "description": "The Avengers operate from a new headquarters after the battle.",
+      "participants": [
+        "avengers",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-ultron-defeat"
+      ]
+    },
+    {
+      "id": "aou-fury-romanoff-conversation",
+      "type": "discussion",
+      "description": "Fury discusses Banner's disappearance with Romanoff and offers reassurance.",
+      "participants": [
+        "nick-fury",
+        "natasha-romanoff",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-hulk-quinjet-departure"
+      ]
+    },
+    {
+      "id": "aou-quinjet-location-account",
+      "type": "account",
+      "description": "Fury describes a lead concerning the missing Quinjet without confirming Banner's whereabouts.",
+      "participants": [
+        "nick-fury",
+        "natasha-romanoff",
+        "aou-avengers-quinjet",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-fury-romanoff-conversation"
+      ]
+    },
+    {
+      "id": "aou-nathaniel-birth",
+      "type": "birth",
+      "description": "Laura gives birth to Nathaniel Pietro Barton after the conflict.",
+      "participants": [
+        "aou-nathaniel-barton",
+        "aou-laura-barton",
+        "clint-barton"
+      ],
+      "evidence": "inferred",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-barton-family-introduction",
+        "aou-ultron-defeat"
+      ],
+      "notes": "Birth is inferred from the later image of the child; year is coarse and placement after the battle provisional."
+    },
+    {
+      "id": "aou-barton-family-return",
+      "type": "arrival",
+      "description": "Barton returns to his family after the conflict.",
+      "participants": [
+        "clint-barton",
+        "aou-laura-barton",
+        "aou-cooper-barton",
+        "aou-lila-barton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-ultron-defeat"
+      ],
+      "notes": "The epilogue shows Barton at home; exact relation to the birth is not asserted."
+    },
+    {
+      "id": "aou-nathaniel-photo-communication",
+      "type": "communication",
+      "description": "Romanoff receives an image of Barton's newborn child.",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff",
+        "aou-nathaniel-barton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-nathaniel-birth"
+      ]
+    },
+    {
+      "id": "aou-thor-infinity-investigation-plan",
+      "type": "planning",
+      "description": "Thor resolves to investigate the increasing appearances of Infinity Stones.",
+      "participants": [
+        "thor-odinson",
+        "tony-stark",
+        "steve-rogers",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-ultron-defeat"
+      ]
+    },
+    {
+      "id": "aou-thor-departure",
+      "type": "departure",
+      "description": "Thor departs the new headquarters using the Bifrost.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-thor-infinity-investigation-plan"
+      ]
+    },
+    {
+      "id": "aou-stark-departure",
+      "type": "departure",
+      "description": "Stark leaves the team's active operations while discussing his future with Rogers.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-thor-departure"
+      ]
+    },
+    {
+      "id": "aou-rogers-romanoff-leadership",
+      "type": "agreement",
+      "description": "Rogers and Romanoff assume responsibility for training the Avengers' new active roster.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-stark-departure"
+      ]
+    },
+    {
+      "id": "aou-new-avengers-roster",
+      "type": "membership",
+      "description": "Vision, Wanda, Rhodes and Wilson assemble with Rogers and Romanoff at the new headquarters.",
+      "participants": [
+        "avengers",
+        "steve-rogers",
+        "natasha-romanoff",
+        "vision",
+        "wanda-maximoff",
+        "james-rhodes",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "aou-rogers-romanoff-leadership"
+      ]
+    }
+  ]
+}

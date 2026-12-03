@@ -1,0 +1,304 @@
+{
+  "events": [
+    {
+      "id": "aou-thor-selvig-recruitment",
+      "type": "meeting",
+      "description": "Thor recruits Selvig to help interpret his visions.",
+      "participants": [
+        "thor-odinson",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-thor-farm-departure"
+      ]
+    },
+    {
+      "id": "aou-water-of-sight-arrival",
+      "type": "arrival",
+      "description": "Thor and Selvig reach the water associated with visions.",
+      "participants": [
+        "thor-odinson",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-water-of-sight",
+      "follows": [
+        "aou-thor-selvig-recruitment"
+      ]
+    },
+    {
+      "id": "aou-thor-vision-ritual",
+      "type": "ritual",
+      "description": "Thor enters the water to seek further insight.",
+      "participants": [
+        "thor-odinson",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-water-of-sight",
+      "follows": [
+        "aou-water-of-sight-arrival"
+      ]
+    },
+    {
+      "id": "aou-thor-infinity-stone-vision",
+      "type": "vision",
+      "description": "Thor experiences imagery concerning the Infinity Stones.",
+      "participants": [
+        "thor-odinson",
+        "mind-stone",
+        "space-stone",
+        "reality-stone",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-water-of-sight",
+      "follows": [
+        "aou-thor-vision-ritual"
+      ]
+    },
+    {
+      "id": "aou-cho-ultron-confrontation",
+      "type": "confrontation",
+      "description": "Ultron confronts Cho and demands her cooperation.",
+      "participants": [
+        "ultron",
+        "aou-helen-cho",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-ultron-vibranium-escape"
+      ]
+    },
+    {
+      "id": "aou-cho-mind-control",
+      "type": "control",
+      "description": "Ultron uses the sceptre to compel Cho's cooperation.",
+      "participants": [
+        "ultron",
+        "aou-helen-cho",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-cho-ultron-confrontation"
+      ]
+    },
+    {
+      "id": "aou-synthetic-body-construction",
+      "type": "creation",
+      "description": "Cho's technology is used with vibranium to construct a synthetic body intended for Ultron.",
+      "participants": [
+        "aou-helen-cho",
+        "ultron",
+        "aou-vibranium-stockpile",
+        "aou-regeneration-cradle",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-cho-mind-control"
+      ],
+      "notes": "Vision's eventual embodiment, not evidence that Vision is already conscious or that Ultron becomes Vision."
+    },
+    {
+      "id": "aou-mind-stone-extraction",
+      "type": "decoupling",
+      "description": "Ultron breaks open the sceptre's gem enclosure and exposes the Mind Stone.",
+      "participants": [
+        "ultron",
+        "loki-sceptre",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-synthetic-body-construction"
+      ],
+      "version": 1,
+      "parent": "loki-sceptre",
+      "child": "mind-stone",
+      "notes": "Prior containment is established by the depicted removal; initial assembly time and occurrence are not independently established."
+    },
+    {
+      "id": "aou-mind-stone-insertion",
+      "type": "combination",
+      "description": "The Stone is embedded in the synthetic body's forehead.",
+      "participants": [
+        "ultron",
+        "aou-helen-cho",
+        "vision",
+        "mind-stone",
+        "aou-regeneration-cradle"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-mind-stone-extraction"
+      ],
+      "version": 1,
+      "parent": "vision",
+      "child": "mind-stone",
+      "notes": "Vision reference denotes the physical embodiment before awakening; no assertion of conscious existence at insertion."
+    },
+    {
+      "id": "aou-ultron-body-upload",
+      "type": "transfer",
+      "description": "Ultron begins uploading his consciousness into the unfinished body.",
+      "participants": [
+        "ultron",
+        "vision",
+        "aou-regeneration-cradle"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-mind-stone-insertion"
+      ],
+      "notes": "An interrupted upload, not completed identity transfer."
+    },
+    {
+      "id": "aou-wanda-body-mind-reading",
+      "type": "manifestation",
+      "description": "Wanda reads the mind associated with the developing body during the upload.",
+      "participants": [
+        "wanda-maximoff",
+        "ultron",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-ultron-body-upload"
+      ]
+    },
+    {
+      "id": "aou-wanda-extinction-discovery",
+      "type": "discovery",
+      "description": "Wanda discovers that Ultron intends humanity's extinction.",
+      "participants": [
+        "wanda-maximoff",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-wanda-body-mind-reading"
+      ]
+    },
+    {
+      "id": "aou-maximoff-ultron-rejection",
+      "type": "disagreement",
+      "description": "The twins reject Ultron's interpretation of peace.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-wanda-extinction-discovery"
+      ]
+    },
+    {
+      "id": "aou-wanda-cho-release",
+      "type": "release",
+      "description": "Wanda removes the influence controlling Cho.",
+      "participants": [
+        "wanda-maximoff",
+        "aou-helen-cho"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-maximoff-ultron-rejection"
+      ]
+    },
+    {
+      "id": "aou-cho-upload-interruption",
+      "type": "interruption",
+      "description": "Cho interrupts the upload.",
+      "participants": [
+        "aou-helen-cho",
+        "ultron",
+        "vision",
+        "aou-regeneration-cradle"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-wanda-cho-release"
+      ]
+    },
+    {
+      "id": "aou-ultron-cho-attack",
+      "type": "attack",
+      "description": "Ultron attacks Cho in retaliation.",
+      "participants": [
+        "ultron",
+        "aou-helen-cho"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-cho-upload-interruption"
+      ]
+    },
+    {
+      "id": "aou-maximoff-laboratory-departure",
+      "type": "departure",
+      "description": "The twins leave the laboratory.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-maximoff-ultron-rejection"
+      ]
+    },
+    {
+      "id": "aou-ultron-cradle-removal",
+      "type": "departure",
+      "description": "Ultron removes the cradle and unfinished body from the facility.",
+      "participants": [
+        "ultron",
+        "aou-ultron-sentries",
+        "aou-regeneration-cradle",
+        "vision",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-cho-laboratory",
+      "follows": [
+        "aou-cho-upload-interruption"
+      ]
+    }
+  ]
+}

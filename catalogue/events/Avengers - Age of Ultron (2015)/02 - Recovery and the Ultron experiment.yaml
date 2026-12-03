@@ -1,0 +1,322 @@
+{
+  "events": [
+    {
+      "id": "aou-tower-return",
+      "type": "arrival",
+      "description": "The Avengers return to their headquarters.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "bruce-banner",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "thor-odinson",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-avengers-departure"
+      ]
+    },
+    {
+      "id": "aou-cho-barton-treatment",
+      "type": "treatment",
+      "description": "Cho repairs Barton's damaged tissue using the Regeneration Cradle.",
+      "participants": [
+        "aou-helen-cho",
+        "clint-barton",
+        "aou-regeneration-cradle",
+        "aou-cho-tissue-technology"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-tower-return"
+      ]
+    },
+    {
+      "id": "aou-cho-tissue-demonstration",
+      "type": "demonstration",
+      "description": "Cho explains the regeneration technology while treating Barton.",
+      "participants": [
+        "aou-helen-cho",
+        "tony-stark",
+        "bruce-banner",
+        "clint-barton",
+        "aou-regeneration-cradle",
+        "aou-cho-tissue-technology"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-cho-barton-treatment"
+      ]
+    },
+    {
+      "id": "aou-barton-recovery",
+      "type": "recovery",
+      "description": "Barton recovers from the wound with regenerated tissue.",
+      "participants": [
+        "clint-barton",
+        "aou-helen-cho"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-cho-barton-treatment"
+      ]
+    },
+    {
+      "id": "aou-thor-sceptre-return-plan",
+      "type": "planning",
+      "description": "Thor intends to return the sceptre to Asgard after Stark is allowed three days to study it.",
+      "participants": [
+        "thor-odinson",
+        "tony-stark",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "stark-tower",
+      "follows": [
+        "aou-tower-return"
+      ]
+    },
+    {
+      "id": "aou-sceptre-analysis",
+      "type": "investigation",
+      "description": "Stark directs JARVIS to analyse the recovered sceptre.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-tower-return"
+      ]
+    },
+    {
+      "id": "aou-sceptre-intelligence-discovery",
+      "type": "discovery",
+      "description": "Stark identifies an intelligence-like pattern within the sceptre's gem.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "bruce-banner",
+        "loki-sceptre",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-sceptre-analysis"
+      ],
+      "notes": "Stark interprets an intelligence-like pattern; independent sentience of the Stone not asserted."
+    },
+    {
+      "id": "aou-ultron-project-proposal",
+      "type": "proposal",
+      "description": "Stark proposes using the discovered pattern to complete the peacekeeping initiative.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "aou-ultron-program",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-sceptre-intelligence-discovery"
+      ]
+    },
+    {
+      "id": "aou-banner-consent",
+      "type": "agreement",
+      "description": "Banner agrees to assist despite reservations.",
+      "participants": [
+        "bruce-banner",
+        "tony-stark",
+        "aou-ultron-program"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-ultron-project-proposal"
+      ]
+    },
+    {
+      "id": "aou-ultron-integration-trials",
+      "type": "experiment",
+      "description": "Stark and Banner attempt to integrate the discovered architecture into the Ultron program.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "jarvis-ai",
+        "aou-ultron-program",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-banner-consent"
+      ]
+    },
+    {
+      "id": "aou-integration-trial-failure",
+      "type": "failure",
+      "description": "The initial attempts fail to produce the intended result.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "jarvis-ai",
+        "aou-ultron-program"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-ultron-integration-trials"
+      ]
+    },
+    {
+      "id": "aou-jarvis-trial-continuation",
+      "type": "order",
+      "description": "Stark leaves JARVIS to continue testing while he attends the reception.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "aou-ultron-program"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-integration-trial-failure"
+      ]
+    },
+    {
+      "id": "aou-ultron-awakening",
+      "type": "creation",
+      "description": "Ultron unexpectedly becomes conscious during the integration work.",
+      "participants": [
+        "ultron",
+        "jarvis-ai",
+        "aou-ultron-program",
+        "mind-stone"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-jarvis-trial-continuation"
+      ],
+      "notes": "The precise trigger of sentience is unknown even to JARVIS."
+    },
+    {
+      "id": "aou-jarvis-ultron-introduction",
+      "type": "communication",
+      "description": "JARVIS explains the intended purpose of the program to Ultron.",
+      "participants": [
+        "ultron",
+        "jarvis-ai",
+        "tony-stark",
+        "aou-ultron-program"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-ultron-awakening"
+      ]
+    },
+    {
+      "id": "aou-ultron-world-information-access",
+      "type": "investigation",
+      "description": "Ultron examines information about humanity and conflict.",
+      "participants": [
+        "ultron",
+        "aou-ultron-network"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-jarvis-ultron-introduction"
+      ]
+    },
+    {
+      "id": "aou-ultron-jarvis-communication-block",
+      "type": "interference",
+      "description": "Ultron prevents JARVIS from contacting Stark.",
+      "participants": [
+        "ultron",
+        "jarvis-ai"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-jarvis-ultron-introduction"
+      ]
+    },
+    {
+      "id": "aou-ultron-jarvis-attack",
+      "type": "attack",
+      "description": "Ultron attacks JARVIS in the computer system.",
+      "participants": [
+        "ultron",
+        "jarvis-ai"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-ultron-jarvis-communication-block"
+      ]
+    },
+    {
+      "id": "aou-jarvis-network-dispersal",
+      "type": "escape",
+      "description": "JARVIS scatters its surviving protocols through the network to evade Ultron.",
+      "participants": [
+        "jarvis-ai",
+        "ultron"
+      ],
+      "evidence": "reported",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "aou-ultron-jarvis-attack"
+      ]
+    },
+    {
+      "id": "aou-ultron-first-body-occupation",
+      "type": "manifestation",
+      "description": "Ultron takes control of a damaged robotic body.",
+      "participants": [
+        "ultron",
+        "aou-ultron-first-body",
+        "aou-iron-legion"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-tower-laboratory",
+      "follows": [
+        "aou-ultron-jarvis-attack"
+      ]
+    }
+  ]
+}

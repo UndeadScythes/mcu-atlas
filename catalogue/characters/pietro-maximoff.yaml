@@ -2,5 +2,9 @@
   "id": "pietro-maximoff",
   "type": "character",
   "name": "Pietro Maximoff",
-  "universe": "sacred"
+  "universe": "sacred",
+  "death": "aou-pietro-death",
+  "aliases": [
+    "Quicksilver"
+  ]
 }

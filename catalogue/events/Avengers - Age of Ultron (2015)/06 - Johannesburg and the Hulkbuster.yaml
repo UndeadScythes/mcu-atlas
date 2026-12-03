@@ -1,0 +1,229 @@
+{
+  "events": [
+    {
+      "id": "aou-hulk-rampage",
+      "type": "rampage",
+      "description": "Banner transforms into the Hulk and rampages through Johannesburg after Wanda's influence.",
+      "participants": [
+        "bruce-banner",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-wanda-banner-influence"
+      ],
+      "causedBy": [
+        "aou-wanda-banner-influence"
+      ]
+    },
+    {
+      "id": "aou-veronica-deployment",
+      "type": "deployment",
+      "description": "Stark calls on the Veronica support system to contain Hulk.",
+      "participants": [
+        "tony-stark",
+        "aou-veronica",
+        "aou-hulkbuster-armour"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-hulk-rampage"
+      ]
+    },
+    {
+      "id": "aou-hulk-containment-attempt",
+      "type": "attempt",
+      "description": "The system deploys a temporary containment structure around Hulk.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "aou-veronica"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-veronica-deployment"
+      ]
+    },
+    {
+      "id": "aou-hulk-containment-escape",
+      "type": "escape",
+      "description": "Hulk breaks out of the containment structure.",
+      "participants": [
+        "bruce-banner",
+        "aou-veronica"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-hulk-containment-attempt"
+      ]
+    },
+    {
+      "id": "aou-hulkbuster-assembly",
+      "type": "assembly",
+      "description": "Stark equips the Hulkbuster system over his armour.",
+      "participants": [
+        "tony-stark",
+        "aou-hulkbuster-armour",
+        "aou-mark-xliii-armour",
+        "aou-veronica"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-veronica-deployment"
+      ],
+      "notes": "Physical nested armour noted; decoupling boundary requires further verification."
+    },
+    {
+      "id": "aou-stark-hulk-fight",
+      "type": "combat",
+      "description": "Stark fights Hulk to limit the danger to civilians.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "aou-hulkbuster-armour"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-hulk-containment-escape",
+        "aou-hulkbuster-assembly"
+      ]
+    },
+    {
+      "id": "aou-hulkbuster-component-replacement",
+      "type": "repair",
+      "description": "Veronica supplies replacement components during the fight.",
+      "participants": [
+        "tony-stark",
+        "aou-hulkbuster-armour",
+        "aou-veronica"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "partOf": [
+        "aou-stark-hulk-fight"
+      ]
+    },
+    {
+      "id": "aou-stark-building-acquisition",
+      "type": "request",
+      "description": "Stark asks how quickly the unfinished building can be bought before using it to contain Hulk; completion of the purchase is not established.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-stark-hulk-fight"
+      ]
+    },
+    {
+      "id": "aou-building-collapse",
+      "type": "destruction",
+      "description": "The confrontation damages and collapses the unfinished building.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "aou-hulkbuster-armour"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-stark-building-acquisition"
+      ]
+    },
+    {
+      "id": "aou-hulk-remorse-reaction",
+      "type": "reaction",
+      "description": "Hulk becomes aware of the frightened civilians and damage around him.",
+      "participants": [
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-building-collapse"
+      ]
+    },
+    {
+      "id": "aou-stark-hulk-incapacitation",
+      "type": "combat",
+      "description": "Stark incapacitates Hulk as the rampage subsides.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "aou-hulkbuster-armour"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-hulk-remorse-reaction"
+      ]
+    },
+    {
+      "id": "aou-johannesburg-aftermath",
+      "type": "reaction",
+      "description": "The battle draws public and governmental criticism of the Avengers.",
+      "participants": [
+        "avengers",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-johannesburg",
+      "follows": [
+        "aou-stark-hulk-incapacitation"
+      ]
+    },
+    {
+      "id": "aou-avengers-retreat",
+      "type": "departure",
+      "description": "The team leaves the area to recover and avoid further public confrontation.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "bruce-banner",
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-avengers-quinjet",
+      "follows": [
+        "aou-johannesburg-aftermath"
+      ]
+    },
+    {
+      "time": "2015",
+      "evidence": "reported",
+      "id": "aou-stark-relief-response",
+      "type": "assistance",
+      "location": "aou-johannesburg",
+      "participants": [
+        "tony-stark"
+      ],
+      "description": "Hill reports that Stark's relief organisation is already responding to the destruction.",
+      "follows": [
+        "aou-stark-hulk-incapacitation"
+      ]
+    }
+  ]
+}

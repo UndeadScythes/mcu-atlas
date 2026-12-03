@@ -1,0 +1,353 @@
+{
+  "events": [
+    {
+      "id": "aou-klaue-maximoff-meeting",
+      "type": "meeting",
+      "description": "The twins approach Klaue at the salvage ship.",
+      "participants": [
+        "ulysses-klaue",
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill"
+    },
+    {
+      "id": "aou-ultron-klaue-negotiation",
+      "type": "negotiation",
+      "description": "Ultron negotiates for Klaue's vibranium.",
+      "participants": [
+        "ultron",
+        "ulysses-klaue",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "aou-klaue-ship-vibranium"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-klaue-maximoff-meeting"
+      ]
+    },
+    {
+      "id": "aou-klaue-vibranium-disclosure",
+      "type": "disclosure",
+      "description": "Klaue reveals the vibranium he holds.",
+      "participants": [
+        "ulysses-klaue",
+        "ultron",
+        "aou-klaue-ship-vibranium"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-ultron-klaue-negotiation"
+      ]
+    },
+    {
+      "id": "aou-ultron-payment",
+      "type": "transfer",
+      "description": "Ultron transfers money to Klaue's accounts.",
+      "participants": [
+        "ultron",
+        "ulysses-klaue"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-klaue-vibranium-disclosure"
+      ]
+    },
+    {
+      "id": "aou-ultron-vibranium-acquisition",
+      "type": "acquisition",
+      "description": "Ultron acquires the metal from Klaue.",
+      "participants": [
+        "ultron",
+        "ulysses-klaue",
+        "aou-vibranium-stockpile",
+        "aou-klaue-ship-vibranium"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-ultron-payment"
+      ]
+    },
+    {
+      "id": "aou-klaue-stark-comparison",
+      "type": "assertion",
+      "description": "Klaue compares Ultron's words to Stark's.",
+      "participants": [
+        "ulysses-klaue",
+        "ultron",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-ultron-payment"
+      ]
+    },
+    {
+      "id": "aou-klaue-arm-loss",
+      "type": "injury",
+      "description": "Ultron severs Klaue's arm in anger at the comparison.",
+      "participants": [
+        "ultron",
+        "ulysses-klaue"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-klaue-stark-comparison"
+      ]
+    },
+    {
+      "id": "aou-klaue-withdrawal",
+      "type": "departure",
+      "description": "Klaue is forced away from the confrontation.",
+      "participants": [
+        "ulysses-klaue"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-klaue-arm-loss"
+      ]
+    },
+    {
+      "id": "aou-avengers-salvage-arrival",
+      "type": "arrival",
+      "description": "The Avengers arrive to intercept Ultron.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "steve-rogers",
+        "thor-odinson",
+        "natasha-romanoff",
+        "clint-barton",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-african-salvage-yard",
+      "follows": [
+        "aou-african-interception-plan"
+      ]
+    },
+    {
+      "id": "aou-salvage-yard-battle",
+      "type": "battle",
+      "description": "The Avengers engage Ultron, the twins and his sentries.",
+      "participants": [
+        "avengers",
+        "ultron",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "aou-ultron-sentries",
+        "aou-vibranium-stockpile"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-avengers-salvage-arrival",
+        "aou-ultron-vibranium-acquisition"
+      ]
+    },
+    {
+      "id": "aou-stark-ultron-confrontation",
+      "type": "combat",
+      "description": "Stark confronts Ultron during the fight.",
+      "participants": [
+        "tony-stark",
+        "ultron",
+        "aou-mark-xliii-armour"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "partOf": [
+        "aou-salvage-yard-battle"
+      ]
+    },
+    {
+      "id": "aou-pietro-rogers-combat",
+      "type": "combat",
+      "description": "Pietro engages Rogers using his speed.",
+      "participants": [
+        "pietro-maximoff",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "partOf": [
+        "aou-salvage-yard-battle"
+      ]
+    },
+    {
+      "id": "aou-wanda-thor-influence",
+      "type": "control",
+      "description": "Wanda induces a disturbing vision in Thor.",
+      "participants": [
+        "wanda-maximoff",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "partOf": [
+        "aou-salvage-yard-battle"
+      ]
+    },
+    {
+      "id": "aou-thor-asgard-vision",
+      "type": "vision",
+      "description": "Thor experiences an unsettling image of Asgard and a blinded Heimdall.",
+      "participants": [
+        "thor-odinson",
+        "wanda-maximoff",
+        "heimdall"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-wanda-thor-influence"
+      ]
+    },
+    {
+      "id": "aou-wanda-rogers-influence",
+      "type": "control",
+      "description": "Wanda induces a vision in Rogers.",
+      "participants": [
+        "wanda-maximoff",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "partOf": [
+        "aou-salvage-yard-battle"
+      ]
+    },
+    {
+      "id": "aou-rogers-peggy-vision",
+      "type": "vision",
+      "description": "Rogers experiences an imagined postwar reunion with Peggy Carter.",
+      "participants": [
+        "steve-rogers",
+        "peggy-carter",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-wanda-rogers-influence"
+      ]
+    },
+    {
+      "id": "aou-wanda-romanoff-influence",
+      "type": "control",
+      "description": "Wanda induces disturbing memories and images in Romanoff.",
+      "participants": [
+        "wanda-maximoff",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "partOf": [
+        "aou-salvage-yard-battle"
+      ]
+    },
+    {
+      "id": "aou-romanoff-red-room-vision",
+      "type": "vision",
+      "description": "Romanoff experiences images connected with her Red Room training.",
+      "participants": [
+        "natasha-romanoff",
+        "wanda-maximoff",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-wanda-romanoff-influence"
+      ]
+    },
+    {
+      "id": "aou-barton-wanda-counter",
+      "type": "combat",
+      "description": "Barton incapacitates Wanda briefly before she can influence him.",
+      "participants": [
+        "clint-barton",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-salvage-yard-battle"
+      ]
+    },
+    {
+      "id": "aou-pietro-wanda-rescue",
+      "type": "rescue",
+      "description": "Pietro carries Wanda away from Barton's counterattack.",
+      "participants": [
+        "pietro-maximoff",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-churchill",
+      "follows": [
+        "aou-barton-wanda-counter"
+      ]
+    },
+    {
+      "id": "aou-wanda-banner-influence",
+      "type": "control",
+      "description": "Wanda induces a violent altered state in Banner.",
+      "participants": [
+        "wanda-maximoff",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-african-salvage-yard",
+      "follows": [
+        "aou-pietro-wanda-rescue"
+      ]
+    },
+    {
+      "id": "aou-ultron-vibranium-escape",
+      "type": "escape",
+      "description": "Ultron's forces escape with the acquired vibranium.",
+      "participants": [
+        "ultron",
+        "aou-ultron-sentries",
+        "aou-vibranium-stockpile"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-african-salvage-yard",
+      "follows": [
+        "aou-salvage-yard-battle"
+      ]
+    }
+  ]
+}

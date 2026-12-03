@@ -1,0 +1,296 @@
+{
+  "events": [
+    {
+      "id": "aou-barton-farm-arrival",
+      "type": "arrival",
+      "description": "Barton brings the team to his family home.",
+      "participants": [
+        "avengers",
+        "clint-barton",
+        "aou-laura-barton",
+        "aou-cooper-barton",
+        "aou-lila-barton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-avengers-retreat"
+      ]
+    },
+    {
+      "id": "aou-barton-family-introduction",
+      "type": "meeting",
+      "description": "Barton introduces his wife and children to the other Avengers.",
+      "participants": [
+        "clint-barton",
+        "aou-laura-barton",
+        "aou-cooper-barton",
+        "aou-lila-barton",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-barton-farm-arrival"
+      ]
+    },
+    {
+      "id": "aou-barton-pregnancy-disclosure",
+      "type": "disclosure",
+      "description": "Laura's pregnancy and the family's expected child are discussed.",
+      "participants": [
+        "aou-laura-barton",
+        "clint-barton",
+        "natasha-romanoff",
+        "aou-nathaniel-barton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-barton-family-introduction"
+      ]
+    },
+    {
+      "id": "aou-thor-vision-concern",
+      "type": "discussion",
+      "description": "Thor indicates that his vision requires investigation.",
+      "participants": [
+        "thor-odinson",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-barton-farm-arrival"
+      ]
+    },
+    {
+      "id": "aou-thor-farm-departure",
+      "type": "departure",
+      "description": "Thor leaves to seek answers about his visions.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-thor-vision-concern"
+      ]
+    },
+    {
+      "id": "aou-romanoff-banner-conversation",
+      "type": "discussion",
+      "description": "Romanoff and Banner discuss leaving the conflict behind and their feelings for one another.",
+      "participants": [
+        "natasha-romanoff",
+        "bruce-banner"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-barton-farm-arrival"
+      ]
+    },
+    {
+      "id": "aou-romanoff-sterilisation-account",
+      "type": "account",
+      "description": "Romanoff describes being sterilised as part of her Red Room graduation.",
+      "participants": [
+        "natasha-romanoff",
+        "bruce-banner",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "partOf": [
+        "aou-romanoff-banner-conversation"
+      ]
+    },
+    {
+      "id": "aou-banner-family-concern",
+      "type": "assertion",
+      "description": "Banner expresses doubts about a possible life together and having children.",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "partOf": [
+        "aou-romanoff-banner-conversation"
+      ]
+    },
+    {
+      "id": "aou-stark-rogers-woodcutting",
+      "type": "activity",
+      "description": "Stark and Rogers cut wood while discussing their differing reactions to the visions.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-barton-farm-arrival"
+      ]
+    },
+    {
+      "id": "aou-stark-rogers-peace-dispute",
+      "type": "disagreement",
+      "description": "The pair debate Stark's desire to prevent future conflict through Ultron.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-stark-rogers-woodcutting"
+      ]
+    },
+    {
+      "id": "aou-laura-barton-counsel",
+      "type": "discussion",
+      "description": "Laura discusses the team's need for Barton and his role in keeping it together.",
+      "participants": [
+        "aou-laura-barton",
+        "clint-barton",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-barton-family-introduction"
+      ]
+    },
+    {
+      "id": "aou-fury-farm-arrival",
+      "type": "arrival",
+      "description": "Fury arrives at the farm to advise the team.",
+      "participants": [
+        "nick-fury",
+        "tony-stark",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-barton-farm-arrival"
+      ]
+    },
+    {
+      "id": "aou-fury-stark-conversation",
+      "type": "discussion",
+      "description": "Fury addresses Stark's fear of failing to save the Avengers.",
+      "participants": [
+        "nick-fury",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-fury-farm-arrival"
+      ]
+    },
+    {
+      "id": "aou-fury-team-briefing",
+      "type": "briefing",
+      "description": "Fury encourages the team to work together and identify Ultron's objective.",
+      "participants": [
+        "nick-fury",
+        "avengers",
+        "ultron"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-fury-stark-conversation"
+      ]
+    },
+    {
+      "id": "aou-nuclear-code-protection-account",
+      "type": "account",
+      "description": "Fury explains that an unknown party is preventing Ultron from acquiring nuclear launch codes.",
+      "participants": [
+        "nick-fury",
+        "avengers",
+        "ultron",
+        "jarvis-ai",
+        "aou-nuclear-access-codes"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-fury-team-briefing"
+      ]
+    },
+    {
+      "id": "aou-ultron-body-plan-inference",
+      "type": "inference",
+      "description": "The team reasons that Ultron seeks Cho's tissue technology and the vibranium to build a new body.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "avengers",
+        "aou-helen-cho",
+        "ultron",
+        "aou-vibranium-stockpile"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-fury-team-briefing"
+      ]
+    },
+    {
+      "id": "aou-avengers-seoul-plan",
+      "type": "planning",
+      "description": "Rogers, Romanoff and Barton prepare to intercept Ultron in Seoul.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "clint-barton",
+        "aou-helen-cho"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-ultron-body-plan-inference"
+      ]
+    },
+    {
+      "id": "aou-stark-nexus-plan",
+      "type": "planning",
+      "description": "Stark plans to investigate the unknown party obstructing Ultron's network access.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "aou-nuclear-access-codes"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "aou-barton-farm",
+      "follows": [
+        "aou-nuclear-code-protection-account"
+      ]
+    }
+  ]
+}

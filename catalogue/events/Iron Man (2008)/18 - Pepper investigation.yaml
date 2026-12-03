@@ -9,7 +9,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-armour-discovery"
+      ]
     },
     {
       "id": "im-pepper-investigation-refusal",
@@ -20,7 +31,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-investigation-request"
+      ]
     },
     {
       "id": "im-tony-purpose-statement",
@@ -31,7 +53,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-investigation-refusal"
+      ]
     },
     {
       "id": "im-pepper-investigation-agreement",
@@ -42,7 +75,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-tony-purpose-statement"
+      ]
     },
     {
       "id": "im-pepper-office-access",
@@ -53,7 +97,18 @@
         "stane-office-computer"
       ],
       "evidence": "observed",
-      "location": "stane-office"
+      "location": "stane-office",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-investigation-agreement"
+      ]
     },
     {
       "id": "im-pepper-project-discovery",
@@ -65,7 +120,19 @@
         "iron-monger-armour-design"
       ],
       "evidence": "observed",
-      "location": "stane-office"
+      "location": "stane-office",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-office-access",
+        "im-iron-monger-project"
+      ]
     },
     {
       "id": "im-pepper-recording-discovery",
@@ -80,8 +147,17 @@
       "location": "stane-office",
       "follows": [
         "im-hostage-recording",
-        "im-stane-assassination-commission"
-      ]
+        "im-stane-assassination-commission",
+        "im-pepper-office-access"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-stane-assassination-commission",
@@ -92,7 +168,8 @@
         "ten-rings",
         "tony-stark"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "unknown"
     },
     {
       "id": "im-pepper-file-copy",
@@ -104,7 +181,18 @@
         "iron-monger-project-files"
       ],
       "evidence": "observed",
-      "location": "stane-office"
+      "location": "stane-office",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-project-discovery"
+      ]
     },
     {
       "id": "im-stane-office-encounter",
@@ -115,7 +203,15 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "stane-office"
+      "location": "stane-office",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-pepper-investigation-deception",
@@ -126,7 +222,18 @@
         "obadiah-stane"
       ],
       "evidence": "observed",
-      "location": "stane-office"
+      "location": "stane-office",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-stane-office-encounter"
+      ]
     },
     {
       "id": "im-pepper-office-departure",
@@ -137,7 +244,19 @@
         "pepper-investigation-drive"
       ],
       "evidence": "observed",
-      "location": "stane-office"
+      "location": "stane-office",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-file-copy",
+        "im-pepper-investigation-deception"
+      ]
     },
     {
       "id": "im-pepper-coulson-assistance",
@@ -149,7 +268,18 @@
         "shield"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-office-departure"
+      ]
     }
   ]
 }

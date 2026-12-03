@@ -12,7 +12,15 @@
       "location": "afghanistan",
       "follows": [
         "im-mark-i-crash"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-mark-i-reassembly",
@@ -26,7 +34,15 @@
       "location": "ten-rings-recovery-camp",
       "follows": [
         "im-mark-i-recovery"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-stane-afghanistan-journey",
@@ -36,7 +52,15 @@
         "obadiah-stane",
         "raza"
       ],
-      "evidence": "inferred"
+      "evidence": "inferred",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-raza-mark-i-revelation",
@@ -48,7 +72,19 @@
         "mark-i-armour"
       ],
       "evidence": "observed",
-      "location": "ten-rings-recovery-camp"
+      "location": "ten-rings-recovery-camp",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-i-reassembly",
+        "im-stane-afghanistan-journey"
+      ]
     },
     {
       "id": "im-raza-armour-proposal",
@@ -60,7 +96,18 @@
         "mark-i-armour"
       ],
       "evidence": "observed",
-      "location": "ten-rings-recovery-camp"
+      "location": "ten-rings-recovery-camp",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-raza-mark-i-revelation"
+      ]
     },
     {
       "id": "im-raza-incapacitation",
@@ -72,7 +119,18 @@
         "stane-sonic-device"
       ],
       "evidence": "observed",
-      "location": "ten-rings-recovery-camp"
+      "location": "ten-rings-recovery-camp",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-raza-armour-proposal"
+      ]
     },
     {
       "id": "im-stane-elimination-order",
@@ -83,7 +141,18 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "ten-rings-recovery-camp"
+      "location": "ten-rings-recovery-camp",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-raza-incapacitation"
+      ]
     },
     {
       "id": "im-stane-camp-attack",
@@ -94,7 +163,18 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "ten-rings-recovery-camp"
+      "location": "ten-rings-recovery-camp",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-stane-elimination-order"
+      ]
     },
     {
       "id": "im-stane-mark-i-acquisition",
@@ -105,7 +185,18 @@
         "mark-i-armour"
       ],
       "evidence": "inferred",
-      "location": "ten-rings-recovery-camp"
+      "location": "ten-rings-recovery-camp",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-raza-incapacitation"
+      ]
     },
     {
       "id": "im-mark-i-stark-transport",
@@ -118,7 +209,15 @@
       "evidence": "inferred",
       "follows": [
         "im-stane-mark-i-acquisition"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-iron-monger-project",
@@ -130,7 +229,15 @@
         "iron-monger-armour-design"
       ],
       "evidence": "inferred",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-iron-monger-development",
@@ -143,7 +250,19 @@
         "iron-monger-armour-design"
       ],
       "evidence": "inferred",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-iron-monger-project",
+        "im-mark-i-stark-transport"
+      ]
     }
   ]
 }

@@ -13,6 +13,18 @@
       "location": "stark-industries-headquarters",
       "partOf": [
         "im-iron-monger-combat"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-pepper-confrontation",
+        "im-tony-stark-industries-flight"
       ]
     },
     {
@@ -25,7 +37,18 @@
         "mark-iii-armour",
         "iron-monger-armour"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-pepper-confrontation"
+      ]
     },
     {
       "id": "im-final-road-journey",
@@ -38,6 +61,17 @@
       "evidence": "observed",
       "partOf": [
         "im-iron-monger-combat"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-final-pepper-rescue"
       ]
     },
     {
@@ -51,7 +85,15 @@
       "evidence": "observed",
       "partOf": [
         "im-iron-monger-combat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-final-civilian-rescue",
@@ -64,6 +106,17 @@
       "evidence": "observed",
       "partOf": [
         "im-iron-monger-combat"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-civilian-attack"
       ]
     },
     {
@@ -77,7 +130,15 @@
       "evidence": "observed",
       "partOf": [
         "im-iron-monger-combat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-final-altitude-evasion",
@@ -93,6 +154,17 @@
       ],
       "enabledBy": [
         "im-mark-ii-icing"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-final-power-discovery"
       ]
     },
     {
@@ -106,7 +178,15 @@
       "evidence": "observed",
       "partOf": [
         "im-iron-monger-combat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-iron-monger-icing",
@@ -118,7 +198,15 @@
       "evidence": "observed",
       "partOf": [
         "im-iron-monger-combat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-iron-monger-malfunction",
@@ -133,6 +221,17 @@
         "im-iron-monger-combat"
       ],
       "causedBy": [
+        "im-iron-monger-icing"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
         "im-iron-monger-icing"
       ]
     },
@@ -150,6 +249,17 @@
       ],
       "causedBy": [
         "im-iron-monger-malfunction"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-malfunction"
       ]
     },
     {
@@ -164,6 +274,17 @@
       "location": "stark-industries-headquarters",
       "partOf": [
         "im-iron-monger-combat"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-altitude-fall"
       ]
     },
     {
@@ -180,6 +301,18 @@
       "location": "stark-industries-headquarters",
       "partOf": [
         "im-iron-monger-combat"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-final-roof-return",
+        "im-iron-monger-altitude-fall"
       ]
     },
     {
@@ -195,6 +328,17 @@
       "location": "stark-industries-headquarters",
       "partOf": [
         "im-iron-monger-combat"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-renewed-attack"
       ]
     },
     {
@@ -212,6 +356,17 @@
       ],
       "enabledBy": [
         "im-reactor-overload-instruction"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-reactor-overload-instruction"
       ]
     },
     {
@@ -227,6 +382,17 @@
         "im-iron-monger-combat"
       ],
       "causedBy": [
+        "im-reactor-overload"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
         "im-reactor-overload"
       ]
     },
@@ -246,6 +412,17 @@
       ],
       "causedBy": [
         "im-reactor-discharge"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-reactor-discharge"
       ]
     },
     {
@@ -262,6 +439,17 @@
       ],
       "causedBy": [
         "im-reactor-overload"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-reactor-discharge"
       ]
     },
     {
@@ -276,7 +464,15 @@
       "follows": [
         "im-stane-reactor-fall",
         "im-industrial-reactor-destruction"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-tony-final-survival",
@@ -286,7 +482,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-combat"
+      ]
     }
   ]
 }

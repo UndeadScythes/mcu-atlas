@@ -11,7 +11,15 @@
       "evidence": "observed",
       "follows": [
         "im-iron-monger-combat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-iron-man-naming",
@@ -20,7 +28,18 @@
       "participants": [
         "tony-stark"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-combat"
+      ]
     },
     {
       "id": "im-shield-cover-story-planning",
@@ -30,7 +49,18 @@
         "shield",
         "stark-incident-cover-story"
       ],
-      "evidence": "inferred"
+      "evidence": "inferred",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-combat"
+      ]
     },
     {
       "id": "im-coulson-cover-story-transfer",
@@ -44,7 +74,15 @@
       "evidence": "observed",
       "follows": [
         "im-shield-cover-story-planning"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-pepper-shield-name",
@@ -55,7 +93,15 @@
         "phil-coulson",
         "shield"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-rhodes-final-press-statement",
@@ -64,7 +110,18 @@
       "participants": [
         "james-rhodes"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-iron-monger-combat"
+      ]
     },
     {
       "id": "im-tony-final-press-attendance",
@@ -73,7 +130,18 @@
       "participants": [
         "tony-stark"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-coulson-cover-story-transfer"
+      ]
     },
     {
       "id": "im-everhart-final-question",
@@ -84,7 +152,18 @@
         "tony-stark",
         "stark-incident-cover-story"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-tony-final-press-attendance"
+      ]
     },
     {
       "id": "im-tony-cover-story-abandonment",
@@ -94,7 +173,18 @@
         "tony-stark",
         "stark-incident-cover-story"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-everhart-final-question"
+      ]
     },
     {
       "id": "im-iron-man-public-revelation",
@@ -106,7 +196,15 @@
       "evidence": "observed",
       "follows": [
         "im-tony-cover-story-abandonment"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-fury-malibu-access",
@@ -116,7 +214,15 @@
         "nick-fury"
       ],
       "evidence": "inferred",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      }
     },
     {
       "id": "im-fury-tony-encounter",
@@ -127,7 +233,19 @@
         "nick-fury"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-fury-malibu-access",
+        "im-iron-man-public-revelation"
+      ]
     },
     {
       "id": "im-fury-superhero-revelation",
@@ -138,7 +256,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-fury-tony-encounter"
+      ]
     },
     {
       "id": "im-fury-director-introduction",
@@ -150,7 +279,18 @@
         "shield"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-fury-superhero-revelation"
+      ]
     },
     {
       "id": "im-fury-avengers-discussion",
@@ -162,7 +302,19 @@
         "avengers-initiative"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified, including the timing of Fury's visit."
+        }
+      },
+      "follows": [
+        "im-fury-director-introduction",
+        "fury-avengers-initiative-renaming"
+      ]
     }
   ]
 }

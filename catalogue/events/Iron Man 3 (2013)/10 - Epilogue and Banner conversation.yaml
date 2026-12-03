@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "id": "im3-pepper-extremis-treatment",
+      "type": "treatment",
+      "description": "Tony reports that he has addressed Pepper's Extremis condition.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "extremis"
+      ],
+      "evidence": "observed",
+      "metadata": {
+        "editorialNotes": [
+          "Treatment outcome reported by Tony in narration; procedure not depicted in detail."
+        ]
+      }
+    },
+    {
+      "id": "im3-stark-shrapnel-surgery",
+      "type": "surgery",
+      "description": "Tony undergoes surgery to remove the shrapnel threatening his heart.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-arc-reactor-removal",
+      "type": "removal",
+      "description": "Tony no longer requires the implanted arc reactor following surgery.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-shrapnel-surgery"
+      ]
+    },
+    {
+      "id": "im3-stark-arc-reactor-disposal",
+      "type": "disposal",
+      "description": "Tony throws his former chest arc reactor into the sea near his destroyed home.",
+      "participants": [
+        "tony-stark"
+      ],
+      "location": "malibu",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-arc-reactor-removal"
+      ]
+    },
+    {
+      "id": "im3-harley-workshop-gift",
+      "type": "gift",
+      "description": "Harley discovers that Tony has provided new equipment for his garage.",
+      "participants": [
+        "harley-keener",
+        "tony-stark"
+      ],
+      "location": "harley-keener-garage",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-malibu-departure",
+      "type": "departure",
+      "description": "Tony leaves the ruins of his Malibu home with salvaged possessions.",
+      "participants": [
+        "tony-stark"
+      ],
+      "location": "malibu",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-arc-reactor-disposal"
+      ]
+    },
+    {
+      "id": "im3-stark-banner-account",
+      "type": "conversation",
+      "description": "Tony recounts his experiences to Bruce Banner.",
+      "participants": [
+        "tony-stark",
+        "bruce-banner"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-banner-falls-asleep",
+      "type": "sleep",
+      "description": "Bruce falls asleep during Tony's account.",
+      "participants": [
+        "bruce-banner",
+        "tony-stark"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-banner-therapist-response",
+      "type": "conversation",
+      "description": "Bruce explains that he is not a therapist.",
+      "participants": [
+        "bruce-banner",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-banner-falls-asleep"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "entities": [
+    {
+      "id": "harley-keener",
+      "type": "character",
+      "name": "Harley Keener"
+    },
+    {
+      "id": "tennessee",
+      "type": "location",
+      "name": "Tennessee"
+    },
+    {
+      "id": "rose-hill-tennessee",
+      "type": "location",
+      "name": "Rose Hill"
+    },
+    {
+      "id": "harley-keener-garage",
+      "type": "location",
+      "name": "Harley Keener's garage"
+    },
+    {
+      "id": "ellen-brandt",
+      "type": "character",
+      "name": "Ellen Brandt"
+    },
+    {
+      "id": "chad-davis",
+      "type": "character",
+      "name": "Chad Davis"
+    }
+  ],
+  "events": [
+    {
+      "id": "im3-tennessee-flight",
+      "type": "journey",
+      "description": "The Mark XLII carries Tony to Tennessee following his escape from Malibu.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42",
+        "jarvis-ai"
+      ],
+      "location": "tennessee",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-underwater-escape"
+      ]
+    },
+    {
+      "id": "im3-tennessee-landing",
+      "type": "arrival",
+      "description": "Tony lands in Tennessee with the armour's power depleted.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42"
+      ],
+      "location": "tennessee",
+      "evidence": "observed",
+      "follows": [
+        "im3-tennessee-flight"
+      ]
+    },
+    {
+      "id": "im3-harley-garage-entry",
+      "type": "arrival",
+      "description": "Tony takes the disabled armour into a garage for shelter.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42"
+      ],
+      "location": "harley-keener-garage",
+      "evidence": "observed",
+      "follows": [
+        "im3-tennessee-landing"
+      ]
+    },
+    {
+      "id": "im3-harley-encounter",
+      "type": "encounter",
+      "description": "Harley discovers Tony in the garage.",
+      "participants": [
+        "harley-keener",
+        "tony-stark"
+      ],
+      "location": "harley-keener-garage",
+      "evidence": "observed",
+      "follows": [
+        "im3-harley-garage-entry"
+      ]
+    },
+    {
+      "id": "im3-harley-assistance",
+      "type": "assistance",
+      "description": "Harley agrees to assist Tony with his needs while he investigates.",
+      "participants": [
+        "harley-keener",
+        "tony-stark"
+      ],
+      "location": "harley-keener-garage",
+      "evidence": "observed",
+      "follows": [
+        "im3-harley-encounter"
+      ]
+    },
+    {
+      "id": "im3-rose-hill-investigation",
+      "type": "investigation",
+      "description": "Tony investigates the site of an earlier explosion in Rose Hill.",
+      "participants": [
+        "tony-stark",
+        "harley-keener"
+      ],
+      "location": "rose-hill-tennessee",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-davis-mother-meeting",
+      "type": "encounter",
+      "description": "Tony meets Chad Davis's mother and receives information concerning her son.",
+      "participants": [
+        "tony-stark",
+        "chad-davis"
+      ],
+      "location": "rose-hill-tennessee",
+      "evidence": "observed",
+      "follows": [
+        "im3-rose-hill-investigation"
+      ]
+    },
+    {
+      "id": "im3-brandt-confrontation",
+      "type": "confrontation",
+      "description": "Brandt confronts Tony during his investigation.",
+      "participants": [
+        "ellen-brandt",
+        "tony-stark"
+      ],
+      "location": "rose-hill-tennessee",
+      "evidence": "observed",
+      "follows": [
+        "im3-davis-mother-meeting"
+      ]
+    },
+    {
+      "id": "im3-brandt-regeneration",
+      "type": "observation",
+      "description": "Tony witnesses Brandt's enhanced regenerative capabilities.",
+      "participants": [
+        "ellen-brandt",
+        "tony-stark",
+        "extremis"
+      ],
+      "location": "rose-hill-tennessee",
+      "evidence": "observed",
+      "follows": [
+        "im3-brandt-confrontation"
+      ]
+    },
+    {
+      "id": "im3-brandt-explosion",
+      "type": "explosion",
+      "description": "Tony causes an explosion during his fight with Brandt.",
+      "participants": [
+        "tony-stark",
+        "ellen-brandt"
+      ],
+      "location": "rose-hill-tennessee",
+      "evidence": "observed",
+      "follows": [
+        "im3-brandt-confrontation"
+      ]
+    },
+    {
+      "id": "im3-savin-harley-threat",
+      "type": "threat",
+      "description": "Savin threatens Harley during the confrontation in Rose Hill.",
+      "participants": [
+        "eric-savin",
+        "harley-keener"
+      ],
+      "location": "rose-hill-tennessee",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-savin-fight",
+      "type": "combat",
+      "description": "Tony fights Savin and protects Harley.",
+      "participants": [
+        "tony-stark",
+        "eric-savin",
+        "harley-keener"
+      ],
+      "location": "rose-hill-tennessee",
+      "evidence": "observed",
+      "follows": [
+        "im3-savin-harley-threat"
+      ]
+    }
+  ]
+}

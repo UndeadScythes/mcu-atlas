@@ -1,0 +1,98 @@
+{
+  "entities": [
+    {
+      "id": "trevor-slattery",
+      "type": "character",
+      "name": "Trevor Slattery"
+    },
+    {
+      "id": "mandarin-fabricated-persona",
+      "type": "persona",
+      "name": "The Mandarin",
+      "metadata": {
+        "editorialNotes": [
+          "Fabricated terrorist identity portrayed by Trevor Slattery; not an alias asserting identity equivalence."
+        ]
+      }
+    },
+    {
+      "id": "iron-man-mark-42",
+      "type": "artefact",
+      "name": "Iron Man Mark XLII armour"
+    }
+  ],
+  "events": [
+    {
+      "id": "im3-stark-armour-development",
+      "type": "development",
+      "description": "Tony develops armour components capable of travelling to him independently.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42"
+      ],
+      "location": "stark-malibu-workshop",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-mark-42-test",
+      "type": "test",
+      "description": "Tony tests the remotely summoned armour components, assembling the suit around himself.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42",
+        "jarvis-ai"
+      ],
+      "location": "stark-malibu-workshop",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-armour-development"
+      ]
+    },
+    {
+      "id": "im3-mandarin-broadcast",
+      "type": "broadcast",
+      "description": "A televised message presents the fabricated Mandarin as a terrorist leader and claims responsibility for violence.",
+      "participants": [
+        "mandarin-fabricated-persona"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-mandarin-broadcast-portrayal",
+      "type": "portrayal",
+      "description": "Trevor Slattery portrays the fabricated Mandarin in the recorded message.",
+      "participants": [
+        "trevor-slattery",
+        "mandarin-fabricated-persona"
+      ],
+      "evidence": "inferred",
+      "metadata": {
+        "editorialNotes": [
+          "Performer identity established by the later revelation in the same production; recording date and location not established."
+        ]
+      }
+    },
+    {
+      "id": "im3-stark-rhodes-discussion",
+      "type": "conversation",
+      "description": "Stark and Rhodes discuss the Mandarin threat and the military response.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-anxiety-episode",
+      "type": "medical-event",
+      "description": "Stark experiences acute anxiety after being reminded of the Battle of New York.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-rhodes-discussion"
+      ]
+    }
+  ]
+}

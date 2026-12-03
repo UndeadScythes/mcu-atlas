@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "id": "im3-rhodes-capture",
+      "type": "capture",
+      "description": "Rhodes is captured during his investigation.",
+      "participants": [
+        "james-rhodes"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-restraint",
+      "type": "captivity",
+      "description": "Tony is held captive at the Miami compound.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound"
+    },
+    {
+      "id": "im3-killian-stark-confrontation",
+      "type": "conversation",
+      "description": "Killian confronts the captive Tony and explains aspects of his operation.",
+      "participants": [
+        "aldrich-killian",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound",
+      "follows": [
+        "im3-stark-restraint"
+      ]
+    },
+    {
+      "id": "im3-pepper-extremis-exposure",
+      "type": "administration",
+      "description": "Pepper is subjected to Extremis while held captive.",
+      "participants": [
+        "pepper-potts",
+        "extremis"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-killian-pepper-footage",
+      "type": "demonstration",
+      "description": "Killian shows Tony footage of Pepper being subjected to Extremis.",
+      "participants": [
+        "aldrich-killian",
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound",
+      "follows": [
+        "im3-pepper-extremis-exposure"
+      ]
+    },
+    {
+      "id": "im3-maya-intervention",
+      "type": "intervention",
+      "description": "Maya threatens to inject herself with a lethal dose of Extremis in an attempt to persuade Killian to release Tony.",
+      "participants": [
+        "maya-hansen",
+        "aldrich-killian",
+        "tony-stark",
+        "extremis"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound"
+    },
+    {
+      "id": "im3-killian-shoots-maya",
+      "type": "attack",
+      "description": "Killian shoots Maya.",
+      "participants": [
+        "aldrich-killian",
+        "maya-hansen"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound",
+      "follows": [
+        "im3-maya-intervention"
+      ]
+    },
+    {
+      "id": "im3-maya-death",
+      "type": "death",
+      "description": "Maya dies following the shooting.",
+      "participants": [
+        "maya-hansen"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound",
+      "follows": [
+        "im3-killian-shoots-maya"
+      ],
+      "causedBy": [
+        "im3-killian-shoots-maya"
+      ]
+    },
+    {
+      "id": "im3-rhodes-armour-removal",
+      "type": "action",
+      "description": "Killian forces Rhodes out of his armour using heat.",
+      "participants": [
+        "aldrich-killian",
+        "james-rhodes"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound",
+      "follows": [
+        "im3-rhodes-capture"
+      ]
+    },
+    {
+      "id": "im3-stark-armour-assisted-escape",
+      "type": "escape",
+      "description": "Tony summons components of the Mark XLII and escapes his captors.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound",
+      "follows": [
+        "im3-stark-restraint"
+      ]
+    },
+    {
+      "id": "im3-stark-rhodes-reunion",
+      "type": "encounter",
+      "description": "Tony and Rhodes reunite at the compound.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes"
+      ],
+      "evidence": "observed",
+      "location": "aim-miami-compound",
+      "follows": [
+        "im3-stark-armour-assisted-escape"
+      ]
+    }
+  ]
+}

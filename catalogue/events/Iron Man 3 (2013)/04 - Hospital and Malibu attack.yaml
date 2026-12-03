@@ -1,0 +1,173 @@
+{
+  "events": [
+    {
+      "id": "im3-happy-hospitalisation",
+      "type": "hospitalisation",
+      "description": "Happy is hospitalised following the theatre explosion.",
+      "participants": [
+        "happy-hogan"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed",
+      "follows": [
+        "im3-happy-explosion-injury"
+      ],
+      "causedBy": [
+        "im3-happy-explosion-injury"
+      ]
+    },
+    {
+      "id": "im3-stark-hospital-visit",
+      "type": "visit",
+      "description": "Tony visits the injured Happy in hospital.",
+      "participants": [
+        "tony-stark",
+        "happy-hogan"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed",
+      "follows": [
+        "im3-happy-hospitalisation"
+      ]
+    },
+    {
+      "id": "im3-stark-public-challenge",
+      "type": "challenge",
+      "description": "Tony publicly challenges the Mandarin and discloses his home address.",
+      "participants": [
+        "tony-stark",
+        "mandarin-fabricated-persona"
+      ],
+      "location": "los-angeles",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-hospital-visit"
+      ]
+    },
+    {
+      "id": "im3-stark-explosion-investigation",
+      "type": "investigation",
+      "description": "Tony uses a reconstruction of the theatre explosion to investigate the incident.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai"
+      ],
+      "location": "stark-malibu-workshop",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-tennessee-lead",
+      "type": "discovery",
+      "description": "Tony identifies a similar explosion in Tennessee as an investigative lead.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai"
+      ],
+      "location": "stark-malibu-workshop",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-explosion-investigation"
+      ]
+    },
+    {
+      "id": "im3-maya-malibu-arrival",
+      "type": "arrival",
+      "description": "Maya Hansen arrives at Tony's home seeking to speak to him.",
+      "participants": [
+        "maya-hansen",
+        "tony-stark"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-malibu-attack",
+      "type": "attack",
+      "description": "Helicopters attack Tony's residence.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "maya-hansen"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed",
+      "follows": [
+        "im3-maya-malibu-arrival"
+      ]
+    },
+    {
+      "id": "im3-pepper-armour-protection",
+      "type": "protection",
+      "description": "Tony summons the Mark XLII armour onto Pepper to protect her.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "iron-man-mark-42"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed",
+      "follows": [
+        "im3-malibu-attack"
+      ]
+    },
+    {
+      "id": "im3-pepper-maya-escape",
+      "type": "escape",
+      "description": "Pepper and Maya escape the collapsing residence.",
+      "participants": [
+        "pepper-potts",
+        "maya-hansen"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed",
+      "follows": [
+        "im3-pepper-armour-protection"
+      ]
+    },
+    {
+      "id": "im3-stark-armour-recall",
+      "type": "action",
+      "description": "Tony recalls the armour from Pepper and uses it himself.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "iron-man-mark-42"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed",
+      "follows": [
+        "im3-pepper-armour-protection"
+      ]
+    },
+    {
+      "id": "im3-malibu-residence-collapse",
+      "type": "collapse",
+      "description": "The residence collapses into the sea during the attack.",
+      "participants": [
+        "stark-malibu-residence"
+      ],
+      "location": "stark-malibu-residence",
+      "evidence": "observed",
+      "follows": [
+        "im3-malibu-attack"
+      ],
+      "causedBy": [
+        "im3-malibu-attack"
+      ]
+    },
+    {
+      "id": "im3-stark-underwater-escape",
+      "type": "escape",
+      "description": "Tony escapes the submerged wreckage in the Mark XLII armour.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42"
+      ],
+      "location": "malibu",
+      "evidence": "observed",
+      "follows": [
+        "im3-malibu-residence-collapse"
+      ]
+    }
+  ]
+}

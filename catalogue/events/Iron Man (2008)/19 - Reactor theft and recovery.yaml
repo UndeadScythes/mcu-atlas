@@ -10,7 +10,18 @@
         "william-ginter-riva"
       ],
       "evidence": "reported",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-iron-monger-project"
+      ]
     },
     {
       "id": "im-iron-monger-reactor-failure",
@@ -21,7 +32,18 @@
         "william-ginter-riva"
       ],
       "evidence": "reported",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-iron-monger-reactor-development"
+      ]
     },
     {
       "id": "im-riva-limitation",
@@ -32,7 +54,18 @@
         "obadiah-stane"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-iron-monger-reactor-failure"
+      ]
     },
     {
       "id": "im-stane-riva-confrontation",
@@ -43,7 +76,18 @@
         "william-ginter-riva"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-riva-limitation"
+      ]
     },
     {
       "id": "im-stane-malibu-visit",
@@ -54,7 +98,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-riva-limitation"
+      ]
     },
     {
       "id": "im-tony-sonic-incapacitation",
@@ -66,7 +121,18 @@
         "stane-sonic-device"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-stane-malibu-visit"
+      ]
     },
     {
       "id": "im-stane-tony-revelation",
@@ -79,8 +145,17 @@
       "evidence": "observed",
       "location": "stark-malibu-residence",
       "follows": [
-        "im-stane-assassination-commission"
-      ]
+        "im-stane-assassination-commission",
+        "im-tony-sonic-incapacitation"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-second-reactor-removal",
@@ -92,7 +167,18 @@
         "tony-second-miniature-arc-reactor"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-tony-sonic-incapacitation"
+      ]
     },
     {
       "id": "im-second-reactor-theft",
@@ -104,7 +190,18 @@
         "tony-second-miniature-arc-reactor"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-residence"
+      "location": "stark-malibu-residence",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-second-reactor-removal"
+      ]
     },
     {
       "id": "im-tony-reactor-emergency",
@@ -118,6 +215,17 @@
       "location": "stark-malibu-residence",
       "causedBy": [
         "im-second-reactor-removal"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-second-reactor-removal"
       ]
     },
     {
@@ -129,7 +237,18 @@
         "tony-first-miniature-arc-reactor"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-second-reactor-removal"
+      ]
     },
     {
       "id": "im-dum-e-reactor-assistance",
@@ -141,7 +260,18 @@
         "tony-first-miniature-arc-reactor"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-original-reactor-gift"
+      ]
     },
     {
       "id": "im-original-reactor-reinstallation",
@@ -155,6 +285,17 @@
       "location": "stark-malibu-workshop",
       "enabledBy": [
         "im-dum-e-reactor-assistance"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-dum-e-reactor-assistance"
       ]
     },
     {
@@ -166,7 +307,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-original-reactor-reinstallation"
+      ]
     }
   ]
 }

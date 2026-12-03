@@ -9,7 +9,18 @@
         "shield",
         "obadiah-stane"
       ],
-      "evidence": "inferred"
+      "evidence": "inferred",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-coulson-assistance"
+      ]
     },
     {
       "id": "im-sector-16-journey",
@@ -20,7 +31,18 @@
         "phil-coulson",
         "shield"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-shield-disclosure"
+      ]
     },
     {
       "id": "im-sector-16-access",
@@ -31,7 +53,18 @@
         "shield"
       ],
       "evidence": "observed",
-      "location": "stark-sector-16"
+      "location": "stark-sector-16",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-sector-16-journey"
+      ]
     },
     {
       "id": "im-sector-16-mark-i-discovery",
@@ -43,7 +76,18 @@
         "mark-i-armour"
       ],
       "evidence": "observed",
-      "location": "stark-sector-16"
+      "location": "stark-sector-16",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-sector-16-access"
+      ]
     },
     {
       "id": "im-iron-monger-completion",
@@ -54,7 +98,18 @@
         "stark-industries"
       ],
       "evidence": "inferred",
-      "location": "stark-sector-16"
+      "location": "stark-sector-16",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-iron-monger-development"
+      ]
     },
     {
       "id": "im-iron-monger-reactor-installation",
@@ -69,6 +124,17 @@
       "location": "stark-sector-16",
       "enabledBy": [
         "im-second-reactor-theft"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-second-reactor-theft"
       ]
     },
     {
@@ -82,6 +148,18 @@
       "evidence": "inferred",
       "location": "stark-sector-16",
       "enabledBy": [
+        "im-iron-monger-reactor-installation"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-iron-monger-completion",
         "im-iron-monger-reactor-installation"
       ]
     },
@@ -98,6 +176,18 @@
       "location": "stark-sector-16",
       "enabledBy": [
         "im-iron-monger-activation"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-iron-monger-activation",
+        "im-sector-16-access"
       ]
     },
     {
@@ -108,7 +198,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "stark-sector-16"
+      "location": "stark-sector-16",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-sector-16-attack"
+      ]
     },
     {
       "id": "im-mark-iii-final-equipping",
@@ -123,6 +224,17 @@
       "location": "stark-malibu-workshop",
       "enabledBy": [
         "im-original-reactor-reinstallation"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-original-reactor-reinstallation"
       ]
     },
     {
@@ -134,7 +246,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-rhodes-tony-discovery"
+      ]
     },
     {
       "id": "im-rhodes-mark-ii-consideration",
@@ -145,7 +268,15 @@
         "mark-ii-armour"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-tony-stark-industries-flight",
@@ -155,7 +286,18 @@
         "tony-stark",
         "mark-iii-armour"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-iii-final-equipping"
+      ]
     },
     {
       "id": "im-iron-monger-pepper-confrontation",
@@ -167,7 +309,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "stark-industries-headquarters"
+      "location": "stark-industries-headquarters",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pepper-sector-16-escape"
+      ]
     }
   ]
 }

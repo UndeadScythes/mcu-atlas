@@ -1,0 +1,177 @@
+{
+  "events": [
+    {
+      "id": "im3-norco-battle",
+      "type": "combat",
+      "description": "Tony, Rhodes and the remotely controlled armours fight Killian's Extremis-enhanced forces.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "stark-house-party-armour-collection",
+        "aldrich-killian",
+        "roxxon-norco"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-house-party-arrival"
+      ]
+    },
+    {
+      "id": "im3-rhodes-ellis-rescue",
+      "type": "rescue",
+      "description": "Rhodes rescues President Ellis from captivity.",
+      "participants": [
+        "james-rhodes",
+        "matthew-ellis",
+        "roxxon-norco"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-norco-battle"
+      ]
+    },
+    {
+      "id": "im3-stark-pepper-rescue-attempt",
+      "type": "rescue-attempt",
+      "description": "Tony attempts to reach Pepper during the battle.",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "roxxon-norco"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-pepper-fall",
+      "type": "fall",
+      "description": "Pepper falls into the fire below.",
+      "participants": [
+        "pepper-potts",
+        "roxxon-norco"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-pepper-rescue-attempt"
+      ]
+    },
+    {
+      "id": "im3-killian-stark-combat",
+      "type": "combat",
+      "description": "Killian fights Tony, who uses successive armours during the confrontation.",
+      "participants": [
+        "aldrich-killian",
+        "tony-stark",
+        "stark-house-party-armour-collection"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-mark-42-killian-enclosure",
+      "type": "action",
+      "description": "Tony summons the Mark XLII around Killian.",
+      "participants": [
+        "tony-stark",
+        "aldrich-killian",
+        "iron-man-mark-42"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-killian-stark-combat"
+      ]
+    },
+    {
+      "id": "im3-mark-42-detonation",
+      "type": "explosion",
+      "description": "Tony orders the Mark XLII to self-destruct while Killian is enclosed in it.",
+      "participants": [
+        "tony-stark",
+        "aldrich-killian",
+        "iron-man-mark-42"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-mark-42-killian-enclosure"
+      ]
+    },
+    {
+      "id": "im3-killian-survives-detonation",
+      "type": "survival",
+      "description": "Killian survives the armour's detonation.",
+      "participants": [
+        "aldrich-killian",
+        "extremis"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-mark-42-detonation"
+      ]
+    },
+    {
+      "id": "im3-pepper-survival-revealed",
+      "type": "discovery",
+      "description": "Pepper reappears alive after her fall, displaying Extremis-enhanced abilities.",
+      "participants": [
+        "pepper-potts",
+        "tony-stark",
+        "extremis"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-pepper-fall"
+      ]
+    },
+    {
+      "id": "im3-pepper-killian-defeat",
+      "type": "combat",
+      "description": "Pepper intervenes and defeats Killian in an explosive confrontation.",
+      "participants": [
+        "pepper-potts",
+        "aldrich-killian"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-killian-survives-detonation",
+        "im3-pepper-survival-revealed"
+      ]
+    },
+    {
+      "id": "im3-clean-slate-order",
+      "type": "command",
+      "description": "Tony orders JARVIS to initiate the Clean Slate Protocol.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "stark-house-party-armour-collection"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-pepper-killian-defeat"
+      ]
+    },
+    {
+      "id": "im3-clean-slate-destruction",
+      "type": "destruction",
+      "description": "The remaining deployed armours self-destruct under the Clean Slate Protocol.",
+      "participants": [
+        "stark-house-party-armour-collection",
+        "jarvis-ai"
+      ],
+      "location": "roxxon-norco",
+      "evidence": "observed",
+      "follows": [
+        "im3-clean-slate-order"
+      ]
+    }
+  ]
+}

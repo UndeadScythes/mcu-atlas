@@ -1,0 +1,250 @@
+{
+  "events": [
+    {
+      "id": "g2-sovereign-pursuit",
+      "type": "pursuit",
+      "description": "Sovereign spacecraft pursue the departing Guardians.",
+      "participants": [
+        "gotg2-sovereign-pilot-fleet",
+        "guardians-of-the-galaxy",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-battery-theft-discovery",
+        "g2-milano-sovereign-departure"
+      ]
+    },
+    {
+      "id": "g2-rocket-theft-admission",
+      "type": "admission",
+      "description": "Rocket admits taking batteries after the pursuit begins.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "gamora",
+        "gotg2-ankulax-batteries"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "g2-sovereign-pursuit"
+      ]
+    },
+    {
+      "id": "g2-remote-pilot-disclosure",
+      "type": "account",
+      "description": "Gamora explains the attacking vessels are remotely controlled.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "rocket",
+        "gotg2-sovereign-pilot-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "g2-sovereign-pursuit"
+      ]
+    },
+    {
+      "id": "g2-quill-rocket-control-dispute",
+      "type": "disagreement",
+      "description": "Quill and Rocket compete for control of the Milano during the pursuit.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "g2-rocket-theft-admission"
+      ]
+    },
+    {
+      "id": "g2-milano-asteroid-entry",
+      "type": "journey",
+      "description": "The Milano enters a hazardous region of space to escape the fleet.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "milano",
+        "gotg2-sovereign-pilot-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-quill-rocket-control-dispute"
+      ]
+    },
+    {
+      "id": "g2-drax-exterior-defence",
+      "type": "combat",
+      "description": "Drax positions himself outside the ship and fights pursuing craft.",
+      "participants": [
+        "drax",
+        "milano",
+        "gotg2-sovereign-pilot-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-milano-asteroid-entry"
+      ]
+    },
+    {
+      "id": "g2-milano-damage",
+      "type": "damage",
+      "description": "The Milano suffers significant damage during the chase.",
+      "participants": [
+        "milano",
+        "gotg2-sovereign-pilot-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-sovereign-pursuit"
+      ]
+    },
+    {
+      "id": "g2-ego-fleet-intervention",
+      "type": "intervention",
+      "description": "Ego intervenes and destroys the pursuing craft.",
+      "participants": [
+        "ego",
+        "gotg2-ego-ship",
+        "gotg2-sovereign-pilot-fleet",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-milano-damage"
+      ]
+    },
+    {
+      "id": "g2-milano-jump",
+      "type": "journey",
+      "description": "The Milano reaches a jump point after the fleet is destroyed.",
+      "participants": [
+        "milano",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-fleet-intervention"
+      ]
+    },
+    {
+      "id": "g2-berhert-crash",
+      "type": "collision",
+      "description": "The damaged Milano crash-lands on Berhert.",
+      "participants": [
+        "milano",
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "gamora",
+        "drax",
+        "rocket",
+        "gotg-potted-sapling",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-milano-jump"
+      ]
+    },
+    {
+      "id": "g2-drax-crash-survival",
+      "type": "recovery",
+      "description": "Drax survives being dragged outside the crashing ship.",
+      "participants": [
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-berhert-crash"
+      ]
+    },
+    {
+      "id": "g2-milano-damage-dispute",
+      "type": "discussion",
+      "description": "Quill and Rocket blame each other for the crash.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "gamora",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-berhert-crash"
+      ]
+    },
+    {
+      "id": "g2-nebula-food-request",
+      "type": "request",
+      "description": "Nebula asks for food while still held prisoner.",
+      "participants": [
+        "nebula",
+        "gotg-potted-sapling",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-berhert-crash"
+      ]
+    },
+    {
+      "id": "g2-ego-arrival",
+      "type": "arrival",
+      "description": "Ego and Mantis arrive near the crash site.",
+      "participants": [
+        "ego",
+        "mantis",
+        "gotg2-ego-ship"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-berhert-crash"
+      ]
+    },
+    {
+      "id": "g2-ego-paternity-disclosure",
+      "type": "disclosure",
+      "description": "Ego identifies himself as Peter's father.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-ego-arrival"
+      ]
+    }
+  ]
+}

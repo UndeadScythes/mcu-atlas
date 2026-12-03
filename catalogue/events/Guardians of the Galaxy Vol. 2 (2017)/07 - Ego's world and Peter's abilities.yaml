@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "id": "g2-ego-world-arrival",
+      "type": "arrival",
+      "description": "The visitors reach Ego's planet.",
+      "participants": [
+        "ego",
+        "mantis",
+        "peter-quill",
+        "gamora",
+        "drax",
+        "gotg2-ego-ship"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-ego-ship-departure"
+      ]
+    },
+    {
+      "id": "g2-ego-celestial-identification",
+      "type": "disclosure",
+      "description": "Ego identifies himself as a Celestial.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gamora",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-ego-world-arrival"
+      ]
+    },
+    {
+      "id": "g2-ego-origin-account",
+      "type": "account",
+      "description": "Ego describes becoming aware as a lonely consciousness in space.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gamora",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-celestial-identification"
+      ]
+    },
+    {
+      "id": "g2-ego-planet-formation-account",
+      "type": "account",
+      "description": "Ego describes assembling matter around himself over millions of years.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "partOf": [
+        "g2-ego-origin-account"
+      ]
+    },
+    {
+      "id": "g2-ego-humanoid-form-account",
+      "type": "account",
+      "description": "Ego describes creating a humanoid form to explore the universe.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "partOf": [
+        "g2-ego-origin-account"
+      ]
+    },
+    {
+      "id": "g2-ego-meredith-account",
+      "type": "account",
+      "description": "Ego describes his relationship with Meredith and his departure from Earth.",
+      "participants": [
+        "ego",
+        "meredith-quill",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "partOf": [
+        "g2-ego-origin-account"
+      ]
+    },
+    {
+      "id": "g2-ego-search-xandar-account",
+      "type": "account",
+      "description": "Ego explains that reports of Peter surviving the Power Stone led him to find Peter.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-meredith-account"
+      ]
+    },
+    {
+      "id": "g2-mantis-drax-conversation",
+      "type": "discussion",
+      "description": "Mantis and Drax discuss their different experiences of companionship.",
+      "participants": [
+        "mantis",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-ego-world-arrival"
+      ]
+    },
+    {
+      "id": "g2-mantis-drax-grief-reading",
+      "type": "manifestation",
+      "description": "Mantis touches Drax and experiences his grief for his family.",
+      "participants": [
+        "mantis",
+        "drax",
+        "drax-wife",
+        "drax-daughter"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-mantis-drax-conversation"
+      ]
+    },
+    {
+      "id": "g2-ego-light-instruction",
+      "type": "instruction",
+      "description": "Ego teaches Peter to access the energy within the planet.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-origin-account"
+      ]
+    },
+    {
+      "id": "g2-quill-light-manifestation",
+      "type": "manifestation",
+      "description": "Quill creates a ball of energy using the newly discovered ability.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-light-instruction"
+      ]
+    },
+    {
+      "id": "g2-father-son-catch",
+      "type": "activity",
+      "description": "Peter and Ego play catch using the energy ball.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-quill-light-manifestation"
+      ]
+    },
+    {
+      "id": "g2-gamora-mantis-suspicion",
+      "type": "discussion",
+      "description": "Gamora questions Mantis about her reluctance to speak freely.",
+      "participants": [
+        "gamora",
+        "mantis"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-ego-world-arrival"
+      ]
+    },
+    {
+      "id": "g2-mantis-warning-attempt",
+      "type": "attempt",
+      "description": "Mantis hesitates to reveal the danger posed by Ego.",
+      "participants": [
+        "mantis",
+        "drax",
+        "gamora",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-gamora-mantis-suspicion"
+      ]
+    }
+  ]
+}

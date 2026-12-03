@@ -1,0 +1,254 @@
+{
+  "events": [
+    {
+      "id": "g2-quill-gamora-dance",
+      "type": "activity",
+      "description": "Quill and Gamora dance together while he explores his new circumstances.",
+      "participants": [
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-father-son-catch"
+      ]
+    },
+    {
+      "id": "g2-quill-romantic-appeal",
+      "type": "discussion",
+      "description": "Quill asks Gamora to acknowledge their mutual feelings.",
+      "participants": [
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-quill-gamora-dance"
+      ]
+    },
+    {
+      "id": "g2-gamora-ego-concern",
+      "type": "warning",
+      "description": "Gamora expresses concern about Mantis and the planet.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "mantis",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-quill-romantic-appeal"
+      ]
+    },
+    {
+      "id": "g2-rocket-contact-failure",
+      "type": "failure",
+      "description": "Gamora cannot reach Rocket using the communications equipment.",
+      "participants": [
+        "gamora",
+        "rocket",
+        "gotg2-guardians-transmitter"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-gamora-ego-concern"
+      ]
+    },
+    {
+      "id": "g2-quill-gamora-dispute",
+      "type": "disagreement",
+      "description": "Quill rejects Gamora's suspicions and the pair argue about family.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-gamora-ego-concern"
+      ]
+    },
+    {
+      "id": "g2-gamora-signal-search",
+      "type": "departure",
+      "description": "Gamora leaves to seek a better signal.",
+      "participants": [
+        "gamora",
+        "gotg2-guardians-transmitter"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-quill-gamora-dispute"
+      ]
+    },
+    {
+      "id": "g2-nebula-ego-arrival",
+      "type": "arrival",
+      "description": "Nebula reaches Ego's planet in the acquired craft.",
+      "participants": [
+        "nebula",
+        "gotg2-nebula-escape-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-nebula-ravager-departure"
+      ]
+    },
+    {
+      "id": "g2-nebula-gamora-attack",
+      "type": "attack",
+      "description": "Nebula attacks Gamora from her ship.",
+      "participants": [
+        "nebula",
+        "gamora",
+        "gotg2-nebula-escape-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-nebula-ego-arrival",
+        "g2-gamora-signal-search"
+      ]
+    },
+    {
+      "id": "g2-nebula-cavern-crash",
+      "type": "collision",
+      "description": "Nebula's craft crashes during the pursuit.",
+      "participants": [
+        "nebula",
+        "gotg2-nebula-escape-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-nebula-gamora-attack"
+      ]
+    },
+    {
+      "id": "g2-gamora-nebula-rescue",
+      "type": "rescue",
+      "description": "Gamora rescues Nebula from the wreckage.",
+      "participants": [
+        "gamora",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-nebula-cavern-crash"
+      ]
+    },
+    {
+      "id": "g2-sisters-combat",
+      "type": "combat",
+      "description": "Nebula resumes fighting Gamora after being rescued.",
+      "participants": [
+        "gamora",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-gamora-nebula-rescue"
+      ]
+    },
+    {
+      "id": "g2-nebula-victory-claim",
+      "type": "assertion",
+      "description": "Nebula declares she has beaten her sister.",
+      "participants": [
+        "nebula",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-sisters-combat"
+      ]
+    },
+    {
+      "id": "g2-nebula-sisterhood-disclosure",
+      "type": "disclosure",
+      "description": "Nebula explains that she wanted a sister, not a rival, and suffered for losing their childhood contests.",
+      "participants": [
+        "nebula",
+        "gamora",
+        "thanos"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-nebula-victory-claim"
+      ]
+    },
+    {
+      "id": "g2-gamora-abuse-recognition",
+      "type": "recognition",
+      "description": "Gamora recognises the suffering inflicted on Nebula by their adoptive father.",
+      "participants": [
+        "gamora",
+        "nebula",
+        "thanos"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-nebula-sisterhood-disclosure"
+      ]
+    },
+    {
+      "id": "g2-offspring-remains-discovery",
+      "type": "discovery",
+      "description": "The sisters discover a cavern filled with skeletal remains.",
+      "participants": [
+        "gamora",
+        "nebula",
+        "gotg2-ego-children-remains"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-gamora-abuse-recognition"
+      ]
+    },
+    {
+      "id": "g2-sisters-warning-decision",
+      "type": "decision",
+      "description": "The sisters decide to warn the others about what they have discovered.",
+      "participants": [
+        "gamora",
+        "nebula",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-offspring-remains-discovery"
+      ]
+    }
+  ]
+}

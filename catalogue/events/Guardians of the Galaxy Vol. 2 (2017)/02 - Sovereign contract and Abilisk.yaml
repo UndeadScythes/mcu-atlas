@@ -1,0 +1,315 @@
+{
+  "events": [
+    {
+      "id": "g2-battery-contract",
+      "type": "agreement",
+      "description": "The Guardians undertake to protect the Sovereign's batteries in exchange for custody of Nebula.",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "ayesha",
+        "sovereign",
+        "gotg2-ankulax-batteries",
+        "nebula"
+      ],
+      "evidence": "reported",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform"
+    },
+    {
+      "id": "g2-battery-platform-defence",
+      "type": "combat",
+      "description": "The Guardians defend the battery installation from an interdimensional creature.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "rocket",
+        "gotg-potted-sapling",
+        "abilisk",
+        "gotg2-ankulax-batteries",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "follows": [
+        "g2-battery-contract"
+      ]
+    },
+    {
+      "id": "g2-abilisk-arrival",
+      "type": "arrival",
+      "description": "The Abilisk emerges at the platform.",
+      "participants": [
+        "abilisk"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "partOf": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-rocket-music-setup",
+      "type": "preparation",
+      "description": "Rocket prepares music equipment before the fight.",
+      "participants": [
+        "rocket",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "partOf": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-groot-dance",
+      "type": "activity",
+      "description": "The young Groot dances while the other Guardians fight.",
+      "participants": [
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "partOf": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-guardians-abilisk-attack",
+      "type": "combat",
+      "description": "The Guardians attack the creature but its external hide withstands their initial efforts.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "rocket",
+        "abilisk"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "follows": [
+        "g2-abilisk-arrival"
+      ],
+      "partOf": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-drax-internal-attack",
+      "type": "combat",
+      "description": "Drax enters the creature believing it will be easier to attack from within.",
+      "participants": [
+        "drax",
+        "abilisk"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "follows": [
+        "g2-guardians-abilisk-attack"
+      ],
+      "partOf": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-gamora-wound-discovery",
+      "type": "discovery",
+      "description": "Gamora identifies a vulnerable area on the creature.",
+      "participants": [
+        "gamora",
+        "abilisk"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "follows": [
+        "g2-guardians-abilisk-attack"
+      ],
+      "partOf": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-quill-creature-distraction",
+      "type": "combat",
+      "description": "Quill and Rocket distract the creature while Gamora attacks its wound.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "abilisk"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "follows": [
+        "g2-gamora-wound-discovery"
+      ],
+      "partOf": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-abilisk-death",
+      "type": "death",
+      "description": "Gamora cuts the creature open, killing it and releasing Drax.",
+      "participants": [
+        "gamora",
+        "abilisk",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "follows": [
+        "g2-quill-creature-distraction"
+      ],
+      "partOf": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-drax-credit-claim",
+      "type": "assertion",
+      "description": "Drax claims credit for the creature's defeat.",
+      "participants": [
+        "drax",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "follows": [
+        "g2-abilisk-death"
+      ]
+    },
+    {
+      "id": "g2-rocket-battery-theft",
+      "type": "theft",
+      "description": "Rocket secretly takes Sovereign batteries.",
+      "participants": [
+        "rocket",
+        "gotg2-ankulax-batteries",
+        "sovereign"
+      ],
+      "evidence": "inferred",
+      "time": "2014",
+      "location": "gotg2-sovereign-battery-platform",
+      "follows": [
+        "g2-battery-platform-defence"
+      ]
+    },
+    {
+      "id": "g2-sovereign-audience",
+      "type": "meeting",
+      "description": "The Guardians meet High Priestess Ayesha following their successful defence.",
+      "participants": [
+        "ayesha",
+        "peter-quill",
+        "gamora",
+        "drax",
+        "rocket",
+        "gotg-potted-sapling",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-palace",
+      "follows": [
+        "g2-abilisk-death"
+      ]
+    },
+    {
+      "id": "g2-ayesha-genetics-account",
+      "type": "account",
+      "description": "Ayesha describes the Sovereign's engineered reproduction and questions Quill's ancestry.",
+      "participants": [
+        "ayesha",
+        "peter-quill",
+        "sovereign"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-palace",
+      "partOf": [
+        "g2-sovereign-audience"
+      ]
+    },
+    {
+      "id": "g2-nebula-custody-transfer",
+      "type": "transfer",
+      "description": "The Sovereign hands Nebula over to the Guardians as agreed.",
+      "participants": [
+        "ayesha",
+        "nebula",
+        "gamora",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-palace",
+      "follows": [
+        "g2-sovereign-audience"
+      ]
+    },
+    {
+      "id": "g2-rocket-remark",
+      "type": "communication",
+      "description": "Rocket insults the Sovereign during the audience.",
+      "participants": [
+        "rocket",
+        "ayesha"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-palace",
+      "follows": [
+        "g2-sovereign-audience"
+      ]
+    },
+    {
+      "id": "g2-milano-sovereign-departure",
+      "type": "departure",
+      "description": "The Guardians depart with Nebula aboard the Milano.",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "gamora",
+        "drax",
+        "rocket",
+        "gotg-potted-sapling",
+        "nebula",
+        "gotg2-ankulax-batteries"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "g2-nebula-custody-transfer"
+      ]
+    },
+    {
+      "id": "g2-battery-theft-discovery",
+      "type": "discovery",
+      "description": "The Sovereign discovers the theft and dispatches a remote-piloted fleet.",
+      "participants": [
+        "sovereign",
+        "ayesha",
+        "gotg2-ankulax-batteries",
+        "rocket"
+      ],
+      "evidence": "inferred",
+      "time": "2014",
+      "location": "gotg2-sovereign-palace",
+      "follows": [
+        "g2-rocket-battery-theft"
+      ]
+    }
+  ]
+}

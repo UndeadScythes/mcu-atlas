@@ -1,0 +1,328 @@
+{
+  "events": [
+    {
+      "id": "g2-ego-first-awareness",
+      "type": "awakening",
+      "description": "Ego first becomes aware of his own existence as an isolated consciousness.",
+      "participants": [
+        "ego"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "g2-ego-matter-control-development",
+      "type": "development",
+      "description": "Ego develops the ability to manipulate surrounding matter over immense spans of time.",
+      "participants": [
+        "ego"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-first-awareness"
+      ]
+    },
+    {
+      "id": "g2-ego-planet-formation",
+      "type": "formation",
+      "description": "Ego accumulates matter into the planetary body around his consciousness.",
+      "participants": [
+        "ego"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-matter-control-development"
+      ]
+    },
+    {
+      "id": "g2-ego-humanoid-manifestation-creation",
+      "type": "manifestation",
+      "description": "Ego develops a humanoid manifestation to travel beyond his planet.",
+      "participants": [
+        "ego"
+      ],
+      "evidence": "reported",
+      "location": "ego",
+      "follows": [
+        "g2-ego-planet-formation"
+      ]
+    },
+    {
+      "id": "g2-ego-universe-exploration",
+      "type": "journey",
+      "description": "Ego travels in search of other life.",
+      "participants": [
+        "ego"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-humanoid-manifestation-creation"
+      ]
+    },
+    {
+      "id": "g2-ego-expansion-conception",
+      "type": "planning",
+      "description": "Ego develops the intention to extend himself across other worlds.",
+      "participants": [
+        "ego",
+        "gotg2-expansion-project"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-universe-exploration"
+      ]
+    },
+    {
+      "id": "g2-ego-seed-distribution",
+      "type": "planting",
+      "description": "Ego plants seeds on many worlds during his travels.",
+      "participants": [
+        "ego",
+        "gotg2-ego-seeds",
+        "gotg2-expansion-project"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-expansion-conception"
+      ]
+    },
+    {
+      "id": "g2-ego-offspring-generation",
+      "type": "reproduction",
+      "description": "Ego produces offspring with individuals of other species in search of compatible Celestial power.",
+      "participants": [
+        "ego",
+        "gotg2-ego-offspring"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-expansion-conception"
+      ]
+    },
+    {
+      "id": "g2-ego-yondu-commission",
+      "type": "agreement",
+      "description": "Ego commissions Yondu to transport some of his offspring to him.",
+      "participants": [
+        "ego",
+        "yondu-udonta",
+        "gotg2-ego-offspring"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-offspring-generation"
+      ]
+    },
+    {
+      "id": "g2-ego-offspring-deliveries",
+      "type": "journey",
+      "description": "Yondu delivers multiple children to Ego under the commission.",
+      "participants": [
+        "yondu-udonta",
+        "ego",
+        "gotg2-ego-offspring"
+      ],
+      "evidence": "reported",
+      "location": "ego",
+      "follows": [
+        "g2-ego-yondu-commission"
+      ]
+    },
+    {
+      "id": "g2-ego-offspring-killings",
+      "type": "killing",
+      "description": "Ego kills offspring who fail to possess the desired power.",
+      "participants": [
+        "ego",
+        "gotg2-ego-offspring",
+        "gotg2-ego-children-remains"
+      ],
+      "evidence": "reported",
+      "location": "ego",
+      "follows": [
+        "g2-ego-offspring-generation"
+      ]
+    },
+    {
+      "id": "g2-yondu-kree-enslavement",
+      "type": "enslavement",
+      "description": "Yondu is sold into Kree servitude during his youth.",
+      "participants": [
+        "yondu-udonta",
+        "kree-empire"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "g2-stakar-yondu-liberation",
+      "type": "rescue",
+      "description": "Stakar liberates Yondu from his earlier servitude.",
+      "participants": [
+        "stakar-ogord",
+        "yondu-udonta"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-yondu-kree-enslavement"
+      ]
+    },
+    {
+      "id": "g2-yondu-ravager-admission",
+      "type": "membership",
+      "description": "Yondu becomes a Ravager after his liberation.",
+      "participants": [
+        "yondu-udonta",
+        "stakar-ogord",
+        "gotg2-ravager-alliance"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-stakar-yondu-liberation"
+      ]
+    },
+    {
+      "id": "g2-yondu-ravager-exclusion",
+      "type": "expulsion",
+      "description": "The other Ravagers exclude Yondu for violating their prohibition on trafficking children.",
+      "participants": [
+        "yondu-udonta",
+        "stakar-ogord",
+        "gotg2-ravager-alliance"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-offspring-deliveries",
+        "g2-yondu-ravager-admission"
+      ]
+    },
+    {
+      "id": "g2-ego-quill-conception",
+      "type": "reproduction",
+      "description": "Ego fathers Meredith's child Peter.",
+      "participants": [
+        "ego",
+        "meredith-quill",
+        "peter-quill"
+      ],
+      "evidence": "reported",
+      "location": "earth",
+      "notes": "The exact date is not established; do not infer a precise birth date from the 1980 prologue."
+    },
+    {
+      "id": "g2-ego-meredith-tumour",
+      "type": "injury",
+      "description": "Ego deliberately causes the tumour that subsequently kills Meredith.",
+      "participants": [
+        "ego",
+        "meredith-quill"
+      ],
+      "evidence": "reported",
+      "location": "earth",
+      "notes": "Ego's confession establishes reported causation; exact date and mechanism remain unknown."
+    },
+    {
+      "id": "g2-ego-quill-retrieval-commission",
+      "type": "agreement",
+      "description": "Ego commissions Yondu to retrieve Peter from Earth.",
+      "participants": [
+        "ego",
+        "yondu-udonta",
+        "peter-quill"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-quill-conception"
+      ],
+      "notes": "The commission predates the existing 1988 abduction."
+    },
+    {
+      "id": "g2-ego-quill-search",
+      "type": "search",
+      "description": "Ego searches for Peter after Yondu does not deliver him.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "gotg-peter-abduction"
+      ]
+    },
+    {
+      "id": "g2-ego-quill-power-report",
+      "type": "discovery",
+      "description": "Ego learns about Peter's survival of contact with the Power Stone.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "power-stone"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "gotg-stone-energy-control"
+      ]
+    },
+    {
+      "id": "g2-nebula-gamora-childhood-contests",
+      "type": "combat",
+      "description": "Thanos forces the two sisters to fight during their upbringing.",
+      "participants": [
+        "nebula",
+        "gamora",
+        "thanos"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "g2-nebula-repeated-modification",
+      "type": "modification",
+      "description": "Thanos replaces parts of Nebula's body as punishment for losing their contests.",
+      "participants": [
+        "nebula",
+        "thanos"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "g2-nebula-gamora-childhood-contests"
+      ]
+    },
+    {
+      "id": "g2-mantis-ego-service",
+      "type": "service",
+      "description": "Mantis serves Ego and uses her powers to help him sleep.",
+      "participants": [
+        "mantis",
+        "ego"
+      ],
+      "evidence": "reported",
+      "location": "ego"
+    },
+    {
+      "id": "g2-yondu-zune-acquisition",
+      "type": "acquisition",
+      "description": "Yondu acquires a music player intended for Peter.",
+      "participants": [
+        "yondu-udonta",
+        "gotg2-zune"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "events": [
+    {
+      "id": "g2-ego-core-battle",
+      "type": "battle",
+      "description": "The group attempts to destroy Ego while the Sovereign attacks.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "gamora",
+        "drax",
+        "nebula",
+        "mantis",
+        "yondu-udonta",
+        "gotg-potted-sapling",
+        "ego",
+        "gotg2-sovereign-pilot-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-core-descent",
+        "g2-sovereign-cavern-descent"
+      ]
+    },
+    {
+      "id": "g2-core-shell-discovery",
+      "type": "discovery",
+      "description": "The group finds the protective shell surrounding Ego's vulnerable core.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-core-chamber",
+      "follows": [
+        "g2-core-descent"
+      ]
+    },
+    {
+      "id": "g2-core-shell-drilling",
+      "type": "attempt",
+      "description": "Rocket uses the drilling craft to penetrate the protective shell.",
+      "participants": [
+        "rocket",
+        "gotg2-drilling-craft",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-core-chamber",
+      "follows": [
+        "g2-core-shell-discovery"
+      ]
+    },
+    {
+      "id": "g2-sovereign-drill-pursuit",
+      "type": "combat",
+      "description": "Sovereign craft pursue and attack the drilling craft.",
+      "participants": [
+        "gotg2-sovereign-pilot-fleet",
+        "rocket",
+        "gotg2-drilling-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "partOf": [
+        "g2-ego-core-battle"
+      ]
+    },
+    {
+      "id": "g2-nebula-craft-interface",
+      "type": "intervention",
+      "description": "Nebula connects herself to the craft's systems to help power its weapons.",
+      "participants": [
+        "nebula",
+        "gotg2-drilling-craft",
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-drilling-craft",
+      "follows": [
+        "g2-sovereign-drill-pursuit"
+      ]
+    },
+    {
+      "id": "g2-sovereign-craft-defeat",
+      "type": "combat",
+      "description": "The group destroys the pursuing Sovereign craft.",
+      "participants": [
+        "rocket",
+        "nebula",
+        "yondu-udonta",
+        "peter-quill",
+        "gotg2-drilling-craft",
+        "gotg2-sovereign-pilot-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-nebula-craft-interface"
+      ]
+    },
+    {
+      "id": "g2-drill-craft-crash",
+      "type": "collision",
+      "description": "The drilling craft crashes within the caverns.",
+      "participants": [
+        "gotg2-drilling-craft",
+        "peter-quill",
+        "rocket",
+        "gamora",
+        "drax",
+        "nebula",
+        "mantis",
+        "yondu-udonta",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-sovereign-craft-defeat"
+      ]
+    },
+    {
+      "id": "g2-core-access-discovery",
+      "type": "discovery",
+      "description": "Rocket identifies an opening small enough for Groot to enter.",
+      "participants": [
+        "rocket",
+        "gotg-potted-sapling",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-core-chamber",
+      "follows": [
+        "g2-core-shell-drilling"
+      ]
+    },
+    {
+      "id": "g2-bomb-assembly",
+      "type": "creation",
+      "description": "Rocket assembles an explosive device using stolen Sovereign batteries.",
+      "participants": [
+        "rocket",
+        "gotg2-ankulax-batteries",
+        "gotg2-ego-bomb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-core-access-discovery"
+      ]
+    },
+    {
+      "id": "g2-groot-bomb-instruction",
+      "type": "instruction",
+      "description": "Rocket attempts to teach Groot how to activate the device safely.",
+      "participants": [
+        "rocket",
+        "gotg-potted-sapling",
+        "gotg2-ego-bomb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-bomb-assembly"
+      ]
+    },
+    {
+      "id": "g2-groot-core-entry",
+      "type": "arrival",
+      "description": "Groot carries the device into the small opening toward Ego's core.",
+      "participants": [
+        "gotg-potted-sapling",
+        "gotg2-ego-bomb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-core-chamber",
+      "follows": [
+        "g2-groot-bomb-instruction"
+      ]
+    },
+    {
+      "id": "g2-mantis-ego-suppression",
+      "type": "control",
+      "description": "Mantis uses her abilities to render Ego temporarily dormant.",
+      "participants": [
+        "mantis",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-drill-craft-crash"
+      ]
+    },
+    {
+      "id": "g2-ego-quiescence",
+      "type": "incapacitation",
+      "description": "Ego's attacks subside while Mantis suppresses him.",
+      "participants": [
+        "ego",
+        "mantis"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-mantis-ego-suppression"
+      ]
+    },
+    {
+      "id": "g2-quadrant-evacuation-call",
+      "type": "communication",
+      "description": "The group calls Kraglin to bring the quadrant for evacuation.",
+      "participants": [
+        "rocket",
+        "kraglin-obfonteri",
+        "gotg2-eclector-quadrant"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-ego-quiescence"
+      ]
+    },
+    {
+      "id": "g2-sovereign-renewed-attack",
+      "type": "combat",
+      "description": "Remaining Sovereign craft attack during the attempt to escape.",
+      "participants": [
+        "gotg2-sovereign-pilot-fleet",
+        "peter-quill",
+        "rocket",
+        "gamora",
+        "drax",
+        "nebula",
+        "mantis",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "partOf": [
+        "g2-ego-core-battle"
+      ]
+    },
+    {
+      "id": "g2-mantis-debris-injury",
+      "type": "injury",
+      "description": "Falling debris strikes Mantis and renders her unconscious.",
+      "participants": [
+        "mantis"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-sovereign-renewed-attack"
+      ]
+    },
+    {
+      "id": "g2-ego-awakening",
+      "type": "awakening",
+      "description": "Ego resumes activity after Mantis is incapacitated.",
+      "participants": [
+        "ego",
+        "mantis"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-mantis-debris-injury"
+      ],
+      "causedBy": [
+        "g2-mantis-debris-injury"
+      ]
+    },
+    {
+      "id": "g2-ego-guardian-restraint",
+      "type": "restraint",
+      "description": "Ego's tendrils restrain members of the group.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gamora",
+        "drax",
+        "nebula",
+        "rocket",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-ego-awakening"
+      ]
+    },
+    {
+      "id": "g2-quill-energy-reextraction",
+      "type": "extraction",
+      "description": "Ego resumes drawing energy from Peter.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-expansion-project"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-ego-guardian-restraint"
+      ]
+    },
+    {
+      "id": "g2-expansion-resumption",
+      "type": "activation",
+      "description": "The planted seeds resume growing as Ego regains access to Peter's power.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-expansion-project",
+        "gotg2-ego-seeds"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-quill-energy-reextraction"
+      ],
+      "causedBy": [
+        "g2-quill-energy-reextraction"
+      ]
+    }
+  ]
+}

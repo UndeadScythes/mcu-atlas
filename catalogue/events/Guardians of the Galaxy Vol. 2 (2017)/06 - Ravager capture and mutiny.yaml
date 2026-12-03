@@ -1,0 +1,339 @@
+{
+  "events": [
+    {
+      "id": "g2-ravager-berhert-arrival",
+      "type": "arrival",
+      "description": "Yondu's Ravagers arrive on Berhert to capture the Guardians.",
+      "participants": [
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-yondu-contract-acceptance"
+      ]
+    },
+    {
+      "id": "g2-rocket-trap-preparation",
+      "type": "preparation",
+      "description": "Rocket prepares traps near the damaged Milano.",
+      "participants": [
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-rocket-repair"
+      ]
+    },
+    {
+      "id": "g2-ravager-search",
+      "type": "search",
+      "description": "The Ravagers search the woodland for the fugitives.",
+      "participants": [
+        "yondu-ravagers",
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-ravager-berhert-arrival"
+      ]
+    },
+    {
+      "id": "g2-rocket-forest-ambush",
+      "type": "combat",
+      "description": "Rocket disables several searching Ravagers with his prepared devices.",
+      "participants": [
+        "rocket",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-ravager-search",
+        "g2-rocket-trap-preparation"
+      ]
+    },
+    {
+      "id": "g2-yondu-rocket-confrontation",
+      "type": "confrontation",
+      "description": "Yondu corners Rocket using his controlled arrow.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "yondu-yaka-arrow"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-rocket-forest-ambush"
+      ]
+    },
+    {
+      "id": "g2-yondu-battery-deal",
+      "type": "proposal",
+      "description": "Yondu proposes taking the stolen batteries rather than surrendering the Guardians.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "gotg2-ankulax-batteries",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-yondu-rocket-confrontation"
+      ]
+    },
+    {
+      "id": "g2-kraglin-objection",
+      "type": "objection",
+      "description": "Kraglin protests Yondu's repeated preferential treatment of Quill.",
+      "participants": [
+        "kraglin-obfonteri",
+        "yondu-udonta",
+        "peter-quill",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-yondu-battery-deal"
+      ]
+    },
+    {
+      "id": "g2-mutiny-start",
+      "type": "mutiny",
+      "description": "Taserface and other crew members turn against Yondu.",
+      "participants": [
+        "taserface",
+        "gotg2-ravager-mutineers",
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-kraglin-objection"
+      ]
+    },
+    {
+      "id": "g2-yondu-arrow-threat",
+      "type": "threat",
+      "description": "Yondu uses the arrow to deter the mutineers.",
+      "participants": [
+        "yondu-udonta",
+        "gotg2-ravager-mutineers",
+        "yondu-yaka-arrow"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-mutiny-start"
+      ]
+    },
+    {
+      "id": "g2-groot-nebula-release",
+      "type": "release",
+      "description": "Groot releases Nebula from restraint.",
+      "participants": [
+        "gotg-potted-sapling",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-guardian-separation-agreement"
+      ],
+      "notes": "Groot assists Nebula's release; exact sequence of the exchange should be checked against footage."
+    },
+    {
+      "id": "g2-yondu-fin-damage",
+      "type": "damage",
+      "description": "Nebula disables Yondu's control fin, depriving him of control of the arrow.",
+      "participants": [
+        "nebula",
+        "yondu-udonta",
+        "gotg2-yondu-original-fin"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-groot-nebula-release",
+        "g2-yondu-arrow-threat"
+      ]
+    },
+    {
+      "id": "g2-rocket-capture",
+      "type": "apprehension",
+      "description": "Nebula incapacitates Rocket and the mutineers seize him.",
+      "participants": [
+        "nebula",
+        "rocket",
+        "gotg2-ravager-mutineers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-yondu-fin-damage"
+      ]
+    },
+    {
+      "id": "g2-mutineer-control",
+      "type": "seizure",
+      "description": "The mutineers assume control of Yondu's ship.",
+      "participants": [
+        "taserface",
+        "gotg2-ravager-mutineers",
+        "eclector"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-rocket-capture"
+      ]
+    },
+    {
+      "id": "g2-loyalist-executions",
+      "type": "killing",
+      "description": "The mutineers execute members of the crew who remain loyal to Yondu.",
+      "participants": [
+        "gotg2-ravager-mutineers",
+        "gotg2-horuz-loyalists",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-mutineer-control"
+      ]
+    },
+    {
+      "id": "g2-taserface-leadership",
+      "type": "appointment",
+      "description": "Taserface declares himself the new captain.",
+      "participants": [
+        "taserface",
+        "gotg2-ravager-mutineers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-mutineer-control"
+      ]
+    },
+    {
+      "id": "g2-yondu-rocket-imprisonment",
+      "type": "imprisonment",
+      "description": "Yondu and Rocket are held aboard the Eclector.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "gotg2-ravager-mutineers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-mutineer-control"
+      ]
+    },
+    {
+      "id": "g2-rocket-taserface-mockery",
+      "type": "confrontation",
+      "description": "Rocket ridicules Taserface's chosen name.",
+      "participants": [
+        "rocket",
+        "taserface"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-taserface-leadership"
+      ]
+    },
+    {
+      "id": "g2-nebula-prisoner-intervention",
+      "type": "intervention",
+      "description": "Nebula argues against immediate execution because the captives have monetary value.",
+      "participants": [
+        "nebula",
+        "taserface",
+        "rocket",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-rocket-taserface-mockery"
+      ]
+    },
+    {
+      "id": "g2-nebula-reward-negotiation",
+      "type": "agreement",
+      "description": "Nebula obtains a share of the expected reward and a ship in exchange for her assistance.",
+      "participants": [
+        "nebula",
+        "taserface",
+        "gotg2-ravager-mutineers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-nebula-prisoner-intervention"
+      ]
+    },
+    {
+      "id": "g2-nebula-ravager-departure",
+      "type": "departure",
+      "description": "Nebula departs to pursue Gamora.",
+      "participants": [
+        "nebula",
+        "gotg2-nebula-escape-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-nebula-reward-negotiation"
+      ]
+    },
+    {
+      "id": "g2-groot-mutineer-abuse",
+      "type": "abuse",
+      "description": "Mutineers mistreat Groot while he is held aboard their ship.",
+      "participants": [
+        "gotg-potted-sapling",
+        "gotg2-ravager-mutineers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-mutineer-control"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "events": [
+    {
+      "id": "g2-ego-song-analogy",
+      "type": "account",
+      "description": "Ego uses a song associated with Meredith to explain his competing obligations.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "meredith-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-father-son-catch"
+      ]
+    },
+    {
+      "id": "g2-ego-longevity-claim",
+      "type": "assertion",
+      "description": "Ego claims Peter will remain immortal while the planet's light persists.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-song-analogy"
+      ]
+    },
+    {
+      "id": "g2-ego-power-potential-discussion",
+      "type": "discussion",
+      "description": "Ego encourages Peter to imagine using Celestial abilities to create objects.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-longevity-claim"
+      ]
+    },
+    {
+      "id": "g2-mantis-drax-warning",
+      "type": "warning",
+      "description": "Mantis warns Drax that Ego's intentions endanger the visitors.",
+      "participants": [
+        "mantis",
+        "drax",
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-mantis-warning-attempt"
+      ]
+    },
+    {
+      "id": "g2-ego-quill-influence",
+      "type": "control",
+      "description": "Ego touches Peter and induces an altered state in which Peter perceives cosmic imagery.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-power-potential-discussion"
+      ]
+    },
+    {
+      "id": "g2-quill-eternity-vision",
+      "type": "vision",
+      "description": "Peter describes perceiving eternity under Ego's influence.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-quill-influence"
+      ]
+    },
+    {
+      "id": "g2-ego-expansion-disclosure",
+      "type": "disclosure",
+      "description": "Ego explains his plan to make other worlds extensions of himself.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-expansion-project",
+        "gotg2-ego-seeds"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-quill-influence"
+      ]
+    },
+    {
+      "id": "g2-ego-second-celestial-account",
+      "type": "account",
+      "description": "Ego states that activating the Expansion requires energy from two Celestials.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-expansion-project"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "partOf": [
+        "g2-ego-expansion-disclosure"
+      ]
+    },
+    {
+      "id": "g2-ego-offspring-account",
+      "type": "account",
+      "description": "Ego reveals his attempts to produce offspring with other species and their subsequent deaths.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-ego-offspring",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "partOf": [
+        "g2-ego-expansion-disclosure"
+      ]
+    },
+    {
+      "id": "g2-mantis-remains-identification",
+      "type": "identification",
+      "description": "Mantis identifies the remains as Ego's children.",
+      "participants": [
+        "mantis",
+        "gamora",
+        "nebula",
+        "drax",
+        "gotg2-ego-children-remains",
+        "gotg2-ego-offspring"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-offspring-remains-discovery"
+      ]
+    },
+    {
+      "id": "g2-gamora-family-decision",
+      "type": "decision",
+      "description": "Gamora insists that the group rescue Peter rather than abandon him.",
+      "participants": [
+        "gamora",
+        "nebula",
+        "drax",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-mantis-remains-identification"
+      ]
+    },
+    {
+      "id": "g2-quill-mother-question",
+      "type": "question",
+      "description": "Quill asks Ego about his professed love for Meredith.",
+      "participants": [
+        "peter-quill",
+        "ego",
+        "meredith-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-offspring-account"
+      ]
+    },
+    {
+      "id": "g2-ego-tumour-confession",
+      "type": "confession",
+      "description": "Ego admits deliberately causing Meredith's brain tumour.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "meredith-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-quill-mother-question"
+      ]
+    },
+    {
+      "id": "g2-quill-influence-break",
+      "type": "recovery",
+      "description": "Peter breaks out of the induced state on hearing the confession.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-tumour-confession"
+      ],
+      "causedBy": [
+        "g2-ego-tumour-confession"
+      ]
+    },
+    {
+      "id": "g2-quill-ego-shooting",
+      "type": "combat",
+      "description": "Peter fires on Ego's humanoid manifestation in anger.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-quill-influence-break"
+      ]
+    },
+    {
+      "id": "g2-ego-form-reconstruction",
+      "type": "recovery",
+      "description": "Ego reconstructs his damaged humanoid manifestation.",
+      "participants": [
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-quill-ego-shooting"
+      ]
+    },
+    {
+      "id": "g2-ego-walkman-destruction",
+      "type": "destruction",
+      "description": "Ego destroys Peter's portable cassette player.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "quill-walkman"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-form-reconstruction"
+      ]
+    },
+    {
+      "id": "g2-quill-energy-extraction",
+      "type": "extraction",
+      "description": "Ego forcibly draws energy from Peter to power the Expansion.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-expansion-project"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-ego-walkman-destruction"
+      ]
+    },
+    {
+      "id": "g2-expansion-activation",
+      "type": "activation",
+      "description": "The Expansion begins as Ego channels Peter's energy into the planted seeds.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-expansion-project",
+        "gotg2-ego-seeds"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-quill-energy-extraction"
+      ],
+      "causedBy": [
+        "g2-quill-energy-extraction"
+      ]
+    },
+    {
+      "id": "g2-earth-expansion-growth",
+      "type": "manifestation",
+      "description": "The seed in Missouri expands into surrounding terrain.",
+      "participants": [
+        "gotg2-ego-earth-seed",
+        "ego",
+        "gotg2-expansion-project"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-missouri-woodland",
+      "follows": [
+        "g2-expansion-activation"
+      ]
+    },
+    {
+      "id": "g2-other-world-expansion-growth",
+      "type": "manifestation",
+      "description": "Ego's seeds begin expanding on other worlds.",
+      "participants": [
+        "ego",
+        "gotg2-expansion-project",
+        "gotg2-ego-seeds"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-expansion-activation"
+      ]
+    }
+  ]
+}

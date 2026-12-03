@@ -1,0 +1,202 @@
+{
+  "events": [
+    {
+      "id": "g2-ego-abduction-account",
+      "type": "account",
+      "description": "Ego claims that he hired Yondu to collect Peter after Meredith's death.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "yondu-udonta",
+        "meredith-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-ego-paternity-disclosure"
+      ]
+    },
+    {
+      "id": "g2-ego-search-account",
+      "type": "account",
+      "description": "Ego says he has sought Peter since Yondu failed to deliver him.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-ego-abduction-account"
+      ]
+    },
+    {
+      "id": "g2-mantis-introduction",
+      "type": "meeting",
+      "description": "Mantis introduces herself as Ego's companion.",
+      "participants": [
+        "mantis",
+        "drax",
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-ego-arrival"
+      ]
+    },
+    {
+      "id": "g2-mantis-empathy-disclosure",
+      "type": "account",
+      "description": "Mantis explains that touch allows her to experience another person's emotions.",
+      "participants": [
+        "mantis",
+        "peter-quill",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-mantis-introduction"
+      ]
+    },
+    {
+      "id": "g2-mantis-quill-reading",
+      "type": "manifestation",
+      "description": "Mantis touches Quill and identifies his affection for Gamora.",
+      "participants": [
+        "mantis",
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-mantis-empathy-disclosure"
+      ]
+    },
+    {
+      "id": "g2-drax-laughter",
+      "type": "reaction",
+      "description": "Drax laughs at Quill's embarrassment.",
+      "participants": [
+        "drax",
+        "mantis",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-mantis-quill-reading"
+      ]
+    },
+    {
+      "id": "g2-ego-visit-invitation",
+      "type": "invitation",
+      "description": "Ego asks Quill to visit his world.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gamora",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-ego-search-account"
+      ]
+    },
+    {
+      "id": "g2-quill-gamora-consultation",
+      "type": "discussion",
+      "description": "Gamora encourages Quill to investigate his father's claims despite his doubts.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-ego-visit-invitation"
+      ]
+    },
+    {
+      "id": "g2-quill-father-childhood-account",
+      "type": "account",
+      "description": "Quill recalls inventing an explanation for his father's absence during childhood.",
+      "participants": [
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "partOf": [
+        "g2-quill-gamora-consultation"
+      ]
+    },
+    {
+      "id": "g2-guardian-separation-agreement",
+      "type": "agreement",
+      "description": "The team agrees that Rocket will repair the Milano and guard Nebula while the others accompany Ego.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "rocket",
+        "gotg-potted-sapling",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-quill-gamora-consultation"
+      ]
+    },
+    {
+      "id": "g2-ego-ship-departure",
+      "type": "departure",
+      "description": "Ego's spacecraft leaves Berhert carrying Quill, Gamora and Drax.",
+      "participants": [
+        "ego",
+        "mantis",
+        "peter-quill",
+        "gamora",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-ship",
+      "follows": [
+        "g2-guardian-separation-agreement"
+      ]
+    },
+    {
+      "id": "g2-rocket-repair",
+      "type": "repair",
+      "description": "Rocket remains with Groot to repair the crashed Milano.",
+      "participants": [
+        "rocket",
+        "gotg-potted-sapling",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-berhert",
+      "follows": [
+        "g2-guardian-separation-agreement"
+      ]
+    }
+  ]
+}

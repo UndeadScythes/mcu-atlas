@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "id": "g2-meredith-ego-drive",
+      "type": "journey",
+      "description": "Meredith and Ego drive together in Missouri.",
+      "participants": [
+        "meredith-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "1980",
+      "location": "earth"
+    },
+    {
+      "id": "g2-woodland-visit",
+      "type": "visit",
+      "description": "Ego takes Meredith into the woods to show her something.",
+      "participants": [
+        "meredith-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "1980",
+      "location": "gotg2-missouri-woodland",
+      "follows": [
+        "g2-meredith-ego-drive"
+      ]
+    },
+    {
+      "id": "g2-earth-seed-revelation",
+      "type": "disclosure",
+      "description": "Ego shows Meredith an unusual plant he has placed on Earth.",
+      "participants": [
+        "ego",
+        "meredith-quill",
+        "gotg2-ego-earth-seed"
+      ],
+      "evidence": "observed",
+      "time": "1980",
+      "location": "gotg2-missouri-woodland",
+      "follows": [
+        "g2-woodland-visit"
+      ]
+    },
+    {
+      "id": "g2-earth-seed-planting",
+      "type": "planting",
+      "description": "Ego plants a seed intended for his later Expansion.",
+      "participants": [
+        "ego",
+        "gotg2-ego-earth-seed",
+        "gotg2-ego-seeds"
+      ],
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "gotg2-missouri-woodland"
+    },
+    {
+      "id": "g2-meredith-ego-romance",
+      "type": "relationship",
+      "description": "Meredith and Ego express affection for each other.",
+      "participants": [
+        "meredith-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "1980",
+      "location": "gotg2-missouri-woodland",
+      "follows": [
+        "g2-woodland-visit"
+      ]
+    }
+  ]
+}

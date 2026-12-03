@@ -1,0 +1,253 @@
+{
+  "events": [
+    {
+      "id": "g2-ego-quill-last-appeal",
+      "type": "appeal",
+      "description": "Ego warns Peter that destroying him will cost Peter his Celestial abilities.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-quill-ego-battle"
+      ]
+    },
+    {
+      "id": "g2-quill-power-renunciation",
+      "type": "decision",
+      "description": "Peter rejects Ego's appeal and accepts the loss of his powers.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-ego-quill-last-appeal"
+      ]
+    },
+    {
+      "id": "g2-bomb-detonation",
+      "type": "destruction",
+      "description": "The explosive detonates at Ego's core.",
+      "participants": [
+        "gotg2-ego-bomb",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-core-chamber",
+      "follows": [
+        "g2-groot-bomb-activation",
+        "g2-quill-power-renunciation"
+      ]
+    },
+    {
+      "id": "g2-ego-death",
+      "type": "death",
+      "description": "Ego dies when his core is destroyed.",
+      "participants": [
+        "ego",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-bomb-detonation"
+      ],
+      "causedBy": [
+        "g2-bomb-detonation"
+      ]
+    },
+    {
+      "id": "g2-ego-planet-disintegration",
+      "type": "destruction",
+      "description": "The planetary structure that Ego formed collapses following his death.",
+      "participants": [
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-ego-death"
+      ],
+      "causedBy": [
+        "g2-ego-death"
+      ],
+      "notes": "Ego is a character used as a location; this describes destruction of his planetary body, not destruction of a separate planet entity."
+    },
+    {
+      "id": "g2-quill-light-loss",
+      "type": "loss",
+      "description": "Peter loses his connection to Ego's Celestial energy.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-death"
+      ],
+      "causedBy": [
+        "g2-ego-death"
+      ]
+    },
+    {
+      "id": "g2-expansion-termination",
+      "type": "cessation",
+      "description": "The Expansion stops after Ego's destruction.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-expansion-project",
+        "gotg2-ego-seeds"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-death"
+      ],
+      "causedBy": [
+        "g2-ego-death"
+      ]
+    },
+    {
+      "id": "g2-earth-expansion-collapse",
+      "type": "cessation",
+      "description": "The growth in Missouri recedes or becomes inactive.",
+      "participants": [
+        "gotg2-ego-earth-seed",
+        "gotg2-expansion-project"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-missouri-woodland",
+      "follows": [
+        "g2-expansion-termination"
+      ]
+    },
+    {
+      "id": "g2-other-world-expansion-collapse",
+      "type": "cessation",
+      "description": "Growth on other affected worlds ceases.",
+      "participants": [
+        "gotg2-ego-seeds",
+        "gotg2-expansion-project"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-expansion-termination"
+      ]
+    },
+    {
+      "id": "g2-yondu-quill-retrieval",
+      "type": "rescue",
+      "description": "Yondu reaches Peter and carries him away from the disintegrating planet.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "gotg2-aero-rig"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-ego-death",
+        "g2-yondu-quill-rescue-decision"
+      ]
+    },
+    {
+      "id": "g2-yondu-space-flight",
+      "type": "journey",
+      "description": "Yondu uses the aero-rig to take Peter into space.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "gotg2-aero-rig"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-yondu-quill-retrieval"
+      ]
+    },
+    {
+      "id": "g2-yondu-suit-transfer",
+      "type": "transfer",
+      "description": "Yondu gives Peter the only available spacesuit.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "gotg2-space-suit"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-yondu-space-flight"
+      ]
+    },
+    {
+      "id": "g2-yondu-farewell",
+      "type": "communication",
+      "description": "Yondu affirms his role in Peter's upbringing as Peter realises Yondu cannot survive without protection.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-yondu-suit-transfer"
+      ]
+    },
+    {
+      "id": "g2-yondu-death",
+      "type": "death",
+      "description": "Yondu dies from exposure to space while saving Peter.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-yondu-suit-transfer"
+      ],
+      "causedBy": [
+        "g2-yondu-suit-transfer"
+      ]
+    },
+    {
+      "id": "g2-quill-yondu-retrieval",
+      "type": "rescue",
+      "description": "The quadrant retrieves Peter and Yondu's remains.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "gotg2-eclector-quadrant",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-yondu-death"
+      ]
+    }
+  ]
+}

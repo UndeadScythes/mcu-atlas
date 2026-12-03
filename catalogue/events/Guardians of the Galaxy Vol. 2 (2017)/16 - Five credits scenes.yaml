@@ -1,0 +1,205 @@
+{
+  "events": [
+    {
+      "id": "g2-kraglin-fin-use",
+      "type": "activity",
+      "description": "Kraglin wears the control fin and practices directing Yondu's arrow.",
+      "participants": [
+        "kraglin-obfonteri",
+        "gotg2-yondu-prototype-fin",
+        "yondu-yaka-arrow"
+      ],
+      "evidence": "observed",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-quill-kraglin-arrow-transfer"
+      ]
+    },
+    {
+      "id": "g2-kraglin-drax-injury",
+      "type": "injury",
+      "description": "Kraglin inadvertently injures Drax with the arrow during practice.",
+      "participants": [
+        "kraglin-obfonteri",
+        "drax",
+        "yondu-yaka-arrow"
+      ],
+      "evidence": "observed",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-kraglin-fin-use"
+      ]
+    },
+    {
+      "id": "g2-kraglin-retreat",
+      "type": "departure",
+      "description": "Kraglin retreats after hearing Drax's reaction.",
+      "participants": [
+        "kraglin-obfonteri",
+        "drax"
+      ],
+      "evidence": "observed",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-kraglin-drax-injury"
+      ]
+    },
+    {
+      "id": "g2-stakar-team-reunion",
+      "type": "meeting",
+      "description": "Stakar gathers his former teammates after Yondu's funeral.",
+      "participants": [
+        "stakar-ogord",
+        "martinex",
+        "aleta-ogord",
+        "charlie-27",
+        "krugarr",
+        "mainframe",
+        "gotg2-retro-crew"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "g2-ravager-funeral-arrival"
+      ]
+    },
+    {
+      "id": "g2-stakar-team-reformation-proposal",
+      "type": "proposal",
+      "description": "Stakar proposes that the former teammates resume working together.",
+      "participants": [
+        "stakar-ogord",
+        "martinex",
+        "aleta-ogord",
+        "charlie-27",
+        "krugarr",
+        "mainframe",
+        "gotg2-retro-crew"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "g2-stakar-team-reunion"
+      ]
+    },
+    {
+      "id": "g2-stakar-team-agreement",
+      "type": "agreement",
+      "description": "The assembled former teammates express support for the proposal.",
+      "participants": [
+        "stakar-ogord",
+        "martinex",
+        "aleta-ogord",
+        "charlie-27",
+        "krugarr",
+        "mainframe",
+        "gotg2-retro-crew"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "g2-stakar-team-reformation-proposal"
+      ]
+    },
+    {
+      "id": "g2-ayesha-council-summons",
+      "type": "summons",
+      "description": "Ayesha is summoned to face questions about the resources expended pursuing the Guardians.",
+      "participants": [
+        "ayesha",
+        "sovereign"
+      ],
+      "evidence": "observed",
+      "location": "gotg2-sovereign-palace",
+      "follows": [
+        "g2-sovereign-craft-defeat"
+      ]
+    },
+    {
+      "id": "g2-ayesha-pod-disclosure",
+      "type": "disclosure",
+      "description": "Ayesha reveals a new birthing pod that she intends to produce a more powerful Sovereign.",
+      "participants": [
+        "ayesha",
+        "gotg2-adam-birthing-pod"
+      ],
+      "evidence": "observed",
+      "location": "gotg2-sovereign-palace",
+      "follows": [
+        "g2-ayesha-council-summons"
+      ]
+    },
+    {
+      "id": "g2-ayesha-adam-naming",
+      "type": "naming",
+      "description": "Ayesha announces the intended name Adam for the being associated with the pod.",
+      "participants": [
+        "ayesha",
+        "gotg2-adam-birthing-pod"
+      ],
+      "evidence": "observed",
+      "location": "gotg2-sovereign-palace",
+      "follows": [
+        "g2-ayesha-pod-disclosure"
+      ],
+      "notes": "No birth or independent identity of the occupant asserted; pod construction and the named prospective being are distinct."
+    },
+    {
+      "id": "g2-groot-adolescent-growth",
+      "type": "development",
+      "description": "The young Groot has grown to an adolescent form by the time of the later scene.",
+      "participants": [
+        "gotg-potted-sapling"
+      ],
+      "evidence": "inferred",
+      "location": "unknown",
+      "follows": [
+        "gotg-fragment-planting"
+      ],
+      "notes": "Reuses the prior film's observed sapling identity. No resolution of its relationship to original adult Groot."
+    },
+    {
+      "id": "g2-quill-groot-room-dispute",
+      "type": "discussion",
+      "description": "Peter reprimands the adolescent Groot for neglecting his room while playing a game.",
+      "participants": [
+        "peter-quill",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "g2-groot-adolescent-growth"
+      ]
+    },
+    {
+      "id": "g2-quill-yondu-empathy",
+      "type": "realisation",
+      "description": "Peter recognises a parallel between caring for Groot and Yondu's experience raising him.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "g2-quill-groot-room-dispute"
+      ]
+    },
+    {
+      "id": "g2-watcher-informant-departure",
+      "type": "departure",
+      "description": "The Watchers leave their informant behind despite his request for transport.",
+      "participants": [
+        "gotg2-watchers-informant",
+        "gotg2-watchers"
+      ],
+      "evidence": "observed",
+      "location": "gotg2-watchers-planetoid",
+      "follows": [
+        "g2-watcher-informant-encounter"
+      ]
+    }
+  ]
+}

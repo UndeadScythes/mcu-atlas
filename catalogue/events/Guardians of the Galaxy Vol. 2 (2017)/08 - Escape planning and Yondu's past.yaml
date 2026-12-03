@@ -1,0 +1,365 @@
+{
+  "events": [
+    {
+      "id": "g2-yondu-stakar-history",
+      "type": "account",
+      "description": "Yondu describes being sold into Kree servitude and freed by Stakar.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "stakar-ogord"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-yondu-rocket-imprisonment"
+      ]
+    },
+    {
+      "id": "g2-yondu-ravager-recruitment-account",
+      "type": "account",
+      "description": "Yondu describes joining the Ravagers after his liberation.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "stakar-ogord"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-yondu-stakar-history"
+      ]
+    },
+    {
+      "id": "g2-yondu-ego-delivery-account",
+      "type": "account",
+      "description": "Yondu admits delivering children to Ego without initially understanding their fate.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-yondu-stakar-history"
+      ]
+    },
+    {
+      "id": "g2-groot-cell-visit",
+      "type": "arrival",
+      "description": "Groot approaches the imprisoned Yondu and Rocket.",
+      "participants": [
+        "gotg-potted-sapling",
+        "yondu-udonta",
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-groot-mutineer-abuse"
+      ]
+    },
+    {
+      "id": "g2-prototype-fin-request",
+      "type": "request",
+      "description": "Yondu directs Groot to retrieve a replacement fin from his quarters.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "gotg-potted-sapling",
+        "gotg2-yondu-prototype-fin"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-groot-cell-visit"
+      ]
+    },
+    {
+      "id": "g2-groot-wrong-object-retrieval",
+      "type": "attempt",
+      "description": "Groot repeatedly brings objects other than the requested fin.",
+      "participants": [
+        "gotg-potted-sapling",
+        "yondu-udonta",
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-prototype-fin-request"
+      ]
+    },
+    {
+      "id": "g2-kraglin-remorse",
+      "type": "reaction",
+      "description": "Kraglin expresses regret over the mutiny and deaths of his crewmates.",
+      "participants": [
+        "kraglin-obfonteri",
+        "yondu-udonta",
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-prototype-fin-request"
+      ]
+    },
+    {
+      "id": "g2-kraglin-fin-recovery",
+      "type": "recovery",
+      "description": "Kraglin retrieves the prototype fin and assists the escape.",
+      "participants": [
+        "kraglin-obfonteri",
+        "gotg-potted-sapling",
+        "gotg2-yondu-prototype-fin"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-kraglin-remorse"
+      ]
+    },
+    {
+      "id": "g2-yondu-prototype-fin-installation",
+      "type": "modification",
+      "description": "Yondu installs the prototype fin and regains control of his arrow.",
+      "participants": [
+        "yondu-udonta",
+        "gotg2-yondu-prototype-fin"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-kraglin-fin-recovery"
+      ]
+    },
+    {
+      "id": "g2-yondu-rocket-cell-escape",
+      "type": "escape",
+      "description": "The prisoners escape their cell with Kraglin's assistance.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "gotg-potted-sapling",
+        "kraglin-obfonteri"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-yondu-prototype-fin-installation"
+      ]
+    },
+    {
+      "id": "g2-eclector-mutineer-fight",
+      "type": "combat",
+      "description": "Yondu and Rocket fight their way through the ship's mutineers.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "gotg-potted-sapling",
+        "gotg2-ravager-mutineers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-yondu-rocket-cell-escape"
+      ]
+    },
+    {
+      "id": "g2-groot-retaliation",
+      "type": "combat",
+      "description": "Groot retaliates against a Ravager who mistreated him.",
+      "participants": [
+        "gotg-potted-sapling",
+        "gotg2-ravager-mutineers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-eclector-mutineer-fight"
+      ]
+    },
+    {
+      "id": "g2-eclector-control-room-seizure",
+      "type": "capture",
+      "description": "Yondu's group takes control of the ship's systems.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "kraglin-obfonteri"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-eclector-mutineer-fight"
+      ]
+    },
+    {
+      "id": "g2-eclector-destruction-initiation",
+      "type": "sabotage",
+      "description": "Yondu damages the ship's systems to destroy the mutineers' vessel.",
+      "participants": [
+        "yondu-udonta",
+        "yondu-yaka-arrow",
+        "eclector"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-eclector-control-room-seizure"
+      ]
+    },
+    {
+      "id": "g2-taserface-coordinate-transmission",
+      "type": "communication",
+      "description": "Taserface transmits the escapees' coordinates to the Sovereign before the ship is destroyed.",
+      "participants": [
+        "taserface",
+        "ayesha",
+        "sovereign"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-eclector-destruction-initiation"
+      ]
+    },
+    {
+      "id": "g2-quadrant-detachment",
+      "type": "decoupling",
+      "description": "Kraglin detaches the quadrant from the Eclector to escape the impending explosion.",
+      "participants": [
+        "gotg2-eclector-quadrant",
+        "eclector",
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "rocket",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-eclector-destruction-initiation",
+        "g2-quadrant-initial-attachment"
+      ],
+      "version": 1,
+      "parent": "eclector",
+      "child": "gotg2-eclector-quadrant"
+    },
+    {
+      "id": "g2-eclector-destruction",
+      "type": "destruction",
+      "description": "The Eclector's main body explodes after the quadrant detaches.",
+      "participants": [
+        "eclector",
+        "gotg2-ravager-mutineers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-quadrant-detachment"
+      ],
+      "notes": "Main vessel destroyed after separation; the detached quadrant survives."
+    },
+    {
+      "id": "g2-taserface-death",
+      "type": "death",
+      "description": "Taserface dies when the Eclector explodes.",
+      "participants": [
+        "taserface"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "g2-eclector-destruction"
+      ],
+      "causedBy": [
+        "g2-eclector-destruction"
+      ]
+    },
+    {
+      "id": "g2-rocket-ego-destination",
+      "type": "decision",
+      "description": "Rocket sets their destination to Ego's world.",
+      "participants": [
+        "rocket",
+        "yondu-udonta",
+        "kraglin-obfonteri"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-quadrant-detachment"
+      ]
+    },
+    {
+      "id": "g2-rapid-jump-journey",
+      "type": "journey",
+      "description": "The escapees make a sequence of roughly seven hundred jumps despite Yondu's warning.",
+      "participants": [
+        "gotg2-eclector-quadrant",
+        "rocket",
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-rocket-ego-destination"
+      ]
+    },
+    {
+      "id": "g2-watcher-informant-encounter",
+      "type": "meeting",
+      "description": "An unidentified informant tells stories to a group of Watchers.",
+      "participants": [
+        "gotg2-watchers-informant",
+        "gotg2-watchers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-watchers-planetoid"
+    },
+    {
+      "id": "g2-watcher-flyby",
+      "type": "journey",
+      "description": "The escapees pass the planetoid occupied by the Watchers during their jumps.",
+      "participants": [
+        "gotg2-eclector-quadrant",
+        "rocket",
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-watchers-planetoid",
+      "follows": [
+        "g2-rapid-jump-journey"
+      ]
+    }
+  ]
+}

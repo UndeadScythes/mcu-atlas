@@ -1,0 +1,317 @@
+{
+  "events": [
+    {
+      "id": "g2-rocket-yondu-parallel",
+      "type": "discussion",
+      "description": "Yondu compares Rocket's defensive behaviour with his own.",
+      "participants": [
+        "rocket",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-rapid-jump-journey"
+      ]
+    },
+    {
+      "id": "g2-rocket-rescue-motivation",
+      "type": "admission",
+      "description": "Rocket acknowledges his intention to rescue Quill despite their quarrels.",
+      "participants": [
+        "rocket",
+        "yondu-udonta",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-rocket-yondu-parallel"
+      ]
+    },
+    {
+      "id": "g2-rocket-gamora-contact",
+      "type": "communication",
+      "description": "Rocket establishes contact with Gamora and obtains a position for the rescue.",
+      "participants": [
+        "rocket",
+        "gamora",
+        "gotg2-guardians-transmitter"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-gamora-family-decision",
+        "g2-rocket-rescue-motivation"
+      ]
+    },
+    {
+      "id": "g2-quadrant-ego-arrival",
+      "type": "arrival",
+      "description": "The quadrant reaches Ego's vicinity.",
+      "participants": [
+        "gotg2-eclector-quadrant",
+        "rocket",
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-rapid-jump-journey"
+      ]
+    },
+    {
+      "id": "g2-drill-craft-deployment",
+      "type": "departure",
+      "description": "Kraglin releases the drilling craft carrying Rocket, Yondu and Groot.",
+      "participants": [
+        "rocket",
+        "yondu-udonta",
+        "gotg-potted-sapling",
+        "kraglin-obfonteri",
+        "gotg2-drilling-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-quadrant-ego-arrival"
+      ]
+    },
+    {
+      "id": "g2-drill-craft-ego-impact",
+      "type": "combat",
+      "description": "The drilling craft strikes Ego's humanoid manifestation and disrupts his control of Quill.",
+      "participants": [
+        "rocket",
+        "yondu-udonta",
+        "gotg-potted-sapling",
+        "ego",
+        "gotg2-drilling-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-drill-craft-deployment",
+        "g2-quill-energy-extraction"
+      ]
+    },
+    {
+      "id": "g2-quill-extraction-rescue",
+      "type": "rescue",
+      "description": "The reunited group removes Peter from immediate danger.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "nebula",
+        "mantis",
+        "rocket",
+        "yondu-udonta",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-palace",
+      "follows": [
+        "g2-drill-craft-ego-impact"
+      ]
+    },
+    {
+      "id": "g2-expansion-interruption",
+      "type": "cessation",
+      "description": "Expansion growth pauses when Ego loses access to Peter's energy.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "gotg2-expansion-project",
+        "gotg2-ego-seeds"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-quill-extraction-rescue"
+      ]
+    },
+    {
+      "id": "g2-mantis-core-disclosure",
+      "type": "disclosure",
+      "description": "Mantis explains Ego's vulnerable centre beneath the planet's surface.",
+      "participants": [
+        "mantis",
+        "ego",
+        "rocket",
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-drilling-craft",
+      "follows": [
+        "g2-quill-extraction-rescue"
+      ]
+    },
+    {
+      "id": "g2-ego-drill-craft-attack",
+      "type": "combat",
+      "description": "Ego attacks the fleeing group and damages their craft's propulsion.",
+      "participants": [
+        "ego",
+        "peter-quill",
+        "rocket",
+        "yondu-udonta",
+        "gotg2-drilling-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-drilling-craft",
+      "follows": [
+        "g2-quill-extraction-rescue"
+      ]
+    },
+    {
+      "id": "g2-yondu-retention-explanation",
+      "type": "account",
+      "description": "Yondu reveals he kept Peter because he learned what happened to the other children.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-drilling-craft",
+      "follows": [
+        "g2-ego-drill-craft-attack"
+      ]
+    },
+    {
+      "id": "g2-drill-thruster-restoration",
+      "type": "repair",
+      "description": "The crew restores the craft's propulsion.",
+      "participants": [
+        "rocket",
+        "gotg2-drilling-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-drilling-craft",
+      "follows": [
+        "g2-ego-drill-craft-attack"
+      ]
+    },
+    {
+      "id": "g2-quill-ego-destruction-decision",
+      "type": "decision",
+      "description": "Peter insists the group must stop Ego rather than simply escape.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "gamora",
+        "drax",
+        "nebula",
+        "mantis",
+        "yondu-udonta",
+        "gotg-potted-sapling",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-drilling-craft",
+      "follows": [
+        "g2-drill-thruster-restoration",
+        "g2-mantis-core-disclosure"
+      ]
+    },
+    {
+      "id": "g2-core-descent",
+      "type": "journey",
+      "description": "The group descends through Ego's interior toward the core.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "gamora",
+        "drax",
+        "nebula",
+        "mantis",
+        "yondu-udonta",
+        "gotg-potted-sapling",
+        "gotg2-drilling-craft"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-quill-ego-destruction-decision"
+      ]
+    },
+    {
+      "id": "g2-sovereign-coordinate-response",
+      "type": "deployment",
+      "description": "Ayesha dispatches a new remote fleet toward the coordinates supplied by Taserface.",
+      "participants": [
+        "ayesha",
+        "gotg2-sovereign-pilot-fleet",
+        "sovereign"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-sovereign-palace",
+      "follows": [
+        "g2-taserface-coordinate-transmission"
+      ]
+    },
+    {
+      "id": "g2-sovereign-ego-arrival",
+      "type": "arrival",
+      "description": "The Sovereign fleet reaches Ego's world.",
+      "participants": [
+        "gotg2-sovereign-pilot-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-sovereign-coordinate-response"
+      ]
+    },
+    {
+      "id": "g2-sovereign-battery-detection",
+      "type": "detection",
+      "description": "The Sovereign detects the stolen batteries beneath the surface.",
+      "participants": [
+        "ayesha",
+        "gotg2-sovereign-pilot-fleet",
+        "gotg2-ankulax-batteries"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "ego",
+      "follows": [
+        "g2-sovereign-ego-arrival"
+      ]
+    },
+    {
+      "id": "g2-sovereign-cavern-descent",
+      "type": "journey",
+      "description": "The remote fleet enters the caverns to attack the Guardians.",
+      "participants": [
+        "gotg2-sovereign-pilot-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-sovereign-battery-detection"
+      ]
+    }
+  ]
+}

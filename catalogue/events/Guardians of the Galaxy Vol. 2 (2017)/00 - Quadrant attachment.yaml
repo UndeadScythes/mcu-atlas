@@ -1,0 +1,17 @@
+{
+  "events": [
+    {
+      "id": "g2-quadrant-initial-attachment",
+      "type": "combination",
+      "version": 1,
+      "parent": "eclector",
+      "child": "gotg2-eclector-quadrant",
+      "participants": [
+        "eclector",
+        "gotg2-eclector-quadrant"
+      ],
+      "description": "The quadrant is attached to the Eclector before its observed detachment; attachment time and procedure are unknown.",
+      "evidence": "inferred"
+    }
+  ]
+}

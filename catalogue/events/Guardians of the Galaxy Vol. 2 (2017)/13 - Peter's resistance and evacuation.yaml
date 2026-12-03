@@ -1,0 +1,312 @@
+{
+  "events": [
+    {
+      "id": "g2-yondu-quill-encouragement",
+      "type": "appeal",
+      "description": "Yondu encourages Peter to use his abilities through feeling rather than calculation.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-ego-guardian-restraint"
+      ]
+    },
+    {
+      "id": "g2-quill-family-recollection",
+      "type": "recollection",
+      "description": "Peter recalls significant moments with his loved ones.",
+      "participants": [
+        "peter-quill",
+        "meredith-quill",
+        "yondu-udonta",
+        "gamora",
+        "rocket",
+        "drax",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-yondu-quill-encouragement"
+      ]
+    },
+    {
+      "id": "g2-quill-energy-resistance",
+      "type": "manifestation",
+      "description": "Peter uses Celestial energy to break free and oppose Ego.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-quill-family-recollection"
+      ]
+    },
+    {
+      "id": "g2-quill-ego-battle",
+      "type": "combat",
+      "description": "Peter fights Ego by manipulating the surrounding matter and energy.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-quill-energy-resistance"
+      ]
+    },
+    {
+      "id": "g2-ego-pacman-form",
+      "type": "manifestation",
+      "description": "Peter shapes surrounding matter into a large construct during the fight.",
+      "participants": [
+        "peter-quill",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "partOf": [
+        "g2-quill-ego-battle"
+      ]
+    },
+    {
+      "id": "g2-groot-bomb-placement",
+      "type": "placement",
+      "description": "Groot places the explosive near Ego's core.",
+      "participants": [
+        "gotg-potted-sapling",
+        "gotg2-ego-bomb",
+        "ego"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-core-chamber",
+      "follows": [
+        "g2-groot-core-entry"
+      ]
+    },
+    {
+      "id": "g2-groot-bomb-activation",
+      "type": "activation",
+      "description": "Groot starts the device's countdown.",
+      "participants": [
+        "gotg-potted-sapling",
+        "gotg2-ego-bomb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-core-chamber",
+      "follows": [
+        "g2-groot-bomb-placement"
+      ]
+    },
+    {
+      "id": "g2-groot-core-exit",
+      "type": "escape",
+      "description": "Groot retreats from the core after activating the device.",
+      "participants": [
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-groot-bomb-activation"
+      ]
+    },
+    {
+      "id": "g2-drax-mantis-rescue",
+      "type": "rescue",
+      "description": "Drax carries the unconscious Mantis toward safety.",
+      "participants": [
+        "drax",
+        "mantis"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-quill-energy-resistance"
+      ]
+    },
+    {
+      "id": "g2-gamora-nebula-evacuation",
+      "type": "escape",
+      "description": "Gamora and Nebula help one another escape the collapsing interior.",
+      "participants": [
+        "gamora",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-quill-energy-resistance"
+      ]
+    },
+    {
+      "id": "g2-quadrant-rescue-arrival",
+      "type": "arrival",
+      "description": "Kraglin brings the quadrant close enough for the others to evacuate.",
+      "participants": [
+        "kraglin-obfonteri",
+        "gotg2-eclector-quadrant"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-quadrant-evacuation-call"
+      ]
+    },
+    {
+      "id": "g2-guardians-evacuation",
+      "type": "escape",
+      "description": "Gamora, Drax, Nebula and Mantis reach the quadrant.",
+      "participants": [
+        "gamora",
+        "drax",
+        "nebula",
+        "mantis"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-quadrant-rescue-arrival",
+        "g2-drax-mantis-rescue",
+        "g2-gamora-nebula-evacuation"
+      ]
+    },
+    {
+      "id": "g2-yondu-quill-rescue-decision",
+      "type": "decision",
+      "description": "Yondu insists on remaining behind to retrieve Peter.",
+      "participants": [
+        "yondu-udonta",
+        "rocket",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-groot-core-exit"
+      ]
+    },
+    {
+      "id": "g2-rocket-emergency-equipment-transfer",
+      "type": "transfer",
+      "description": "Rocket gives Yondu the only emergency spacesuit and aero-rig he has available.",
+      "participants": [
+        "rocket",
+        "yondu-udonta",
+        "gotg2-space-suit",
+        "gotg2-aero-rig"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-yondu-quill-rescue-decision"
+      ]
+    },
+    {
+      "id": "g2-yondu-guardian-welcome",
+      "type": "declaration",
+      "description": "Groot welcomes Yondu into the Guardians as they prepare to separate.",
+      "participants": [
+        "gotg-potted-sapling",
+        "yondu-udonta",
+        "rocket",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-ego-caverns",
+      "follows": [
+        "g2-rocket-emergency-equipment-transfer"
+      ]
+    },
+    {
+      "id": "g2-rocket-groot-evacuation",
+      "type": "escape",
+      "description": "Rocket takes Groot back to the quadrant.",
+      "participants": [
+        "rocket",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-yondu-guardian-welcome"
+      ]
+    },
+    {
+      "id": "g2-gamora-quill-absence-discovery",
+      "type": "discovery",
+      "description": "Gamora realises Peter and Yondu have not returned.",
+      "participants": [
+        "gamora",
+        "rocket",
+        "peter-quill",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-rocket-groot-evacuation"
+      ]
+    },
+    {
+      "id": "g2-rocket-departure-order",
+      "type": "order",
+      "description": "Rocket insists the ship must leave before Ego explodes.",
+      "participants": [
+        "rocket",
+        "kraglin-obfonteri",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-gamora-quill-absence-discovery"
+      ]
+    },
+    {
+      "id": "g2-quadrant-departure",
+      "type": "departure",
+      "description": "Kraglin pilots the quadrant away from Ego.",
+      "participants": [
+        "kraglin-obfonteri",
+        "gotg2-eclector-quadrant",
+        "rocket",
+        "gotg-potted-sapling",
+        "gamora",
+        "drax",
+        "nebula",
+        "mantis"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-rocket-departure-order"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "events": [
+    {
+      "id": "g2-quill-yondu-mourning",
+      "type": "mourning",
+      "description": "Peter grieves for Yondu and reflects on the father figure he had overlooked.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-quill-yondu-retrieval"
+      ]
+    },
+    {
+      "id": "g2-nebula-gamora-reconciliation",
+      "type": "reconciliation",
+      "description": "Gamora and Nebula acknowledge their sisterhood after surviving Ego.",
+      "participants": [
+        "nebula",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-guardians-evacuation"
+      ]
+    },
+    {
+      "id": "g2-nebula-thanos-intention",
+      "type": "declaration",
+      "description": "Nebula states that she intends to seek out and kill Thanos.",
+      "participants": [
+        "nebula",
+        "gamora",
+        "thanos"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-nebula-gamora-reconciliation"
+      ]
+    },
+    {
+      "id": "g2-gamora-nebula-embrace",
+      "type": "activity",
+      "description": "Gamora embraces Nebula before her departure.",
+      "participants": [
+        "gamora",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-nebula-thanos-intention"
+      ]
+    },
+    {
+      "id": "g2-nebula-guardians-departure",
+      "type": "departure",
+      "description": "Nebula leaves the group to pursue her own objective.",
+      "participants": [
+        "nebula",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-gamora-nebula-embrace"
+      ]
+    },
+    {
+      "id": "g2-mantis-guardian-membership",
+      "type": "membership",
+      "description": "Mantis remains with the Guardians following the escape from Ego.",
+      "participants": [
+        "mantis",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "inferred",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-guardians-evacuation"
+      ]
+    },
+    {
+      "id": "g2-yondu-funeral-preparation",
+      "type": "preparation",
+      "description": "The group prepares Yondu's remains and possessions for a Ravager funeral.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "rocket",
+        "kraglin-obfonteri",
+        "gamora",
+        "drax",
+        "gotg-potted-sapling",
+        "mantis"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-quill-yondu-mourning"
+      ]
+    },
+    {
+      "id": "g2-quill-eulogy",
+      "type": "commemoration",
+      "description": "Peter speaks about Yondu's role as his father figure.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-yondu-funeral-preparation"
+      ]
+    },
+    {
+      "id": "g2-yondu-cremation",
+      "type": "funeral",
+      "description": "Yondu's remains are cremated according to Ravager custom.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "rocket",
+        "kraglin-obfonteri",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-quill-eulogy"
+      ]
+    },
+    {
+      "id": "g2-rocket-ravager-notification",
+      "type": "communication",
+      "description": "Rocket informs the Ravager clans of Yondu's sacrifice.",
+      "participants": [
+        "rocket",
+        "stakar-ogord",
+        "gotg2-ravager-alliance",
+        "yondu-udonta"
+      ],
+      "evidence": "reported",
+      "time": "2014",
+      "location": "unknown"
+    },
+    {
+      "id": "g2-ravager-funeral-arrival",
+      "type": "arrival",
+      "description": "Ravager vessels arrive to honour Yondu after hearing of his sacrifice.",
+      "participants": [
+        "stakar-ogord",
+        "martinex",
+        "aleta-ogord",
+        "charlie-27",
+        "krugarr",
+        "mainframe",
+        "gotg2-ravager-alliance",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-rocket-ravager-notification",
+        "g2-yondu-cremation"
+      ]
+    },
+    {
+      "id": "g2-stakar-yondu-honour",
+      "type": "commemoration",
+      "description": "Stakar and the clans recognise Yondu's sacrifice and honour him as a Ravager.",
+      "participants": [
+        "stakar-ogord",
+        "yondu-udonta",
+        "gotg2-ravager-alliance"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "g2-ravager-funeral-arrival"
+      ]
+    },
+    {
+      "id": "g2-kraglin-funeral-reaction",
+      "type": "reaction",
+      "description": "Kraglin celebrates the arrival of the Ravager funeral fleet.",
+      "participants": [
+        "kraglin-obfonteri",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-ravager-funeral-arrival"
+      ]
+    },
+    {
+      "id": "g2-rocket-quill-reassurance",
+      "type": "discussion",
+      "description": "Rocket reflects on Yondu's actions and the acceptance shown by the Ravagers.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-ravager-funeral-arrival"
+      ]
+    },
+    {
+      "id": "g2-quill-kraglin-arrow-transfer",
+      "type": "transfer",
+      "description": "Peter passes Yondu's repaired arrow to Kraglin.",
+      "participants": [
+        "peter-quill",
+        "kraglin-obfonteri",
+        "yondu-yaka-arrow"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-yondu-cremation"
+      ]
+    },
+    {
+      "id": "g2-kraglin-zune-transfer",
+      "type": "transfer",
+      "description": "Kraglin gives Peter the music player Yondu had obtained for him.",
+      "participants": [
+        "kraglin-obfonteri",
+        "peter-quill",
+        "gotg2-zune"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-yondu-cremation"
+      ]
+    },
+    {
+      "id": "g2-quill-zune-listening",
+      "type": "activity",
+      "description": "Peter listens to music from the new player while Groot sits with him.",
+      "participants": [
+        "peter-quill",
+        "gotg2-zune",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-kraglin-zune-transfer"
+      ]
+    },
+    {
+      "id": "g2-quill-gamora-affection",
+      "type": "discussion",
+      "description": "Peter and Gamora acknowledge their connection during the funeral aftermath.",
+      "participants": [
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-eclector-quadrant",
+      "follows": [
+        "g2-ravager-funeral-arrival"
+      ]
+    }
+  ]
+}

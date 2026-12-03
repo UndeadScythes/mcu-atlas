@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "g2-contraxia-visit",
+      "type": "visit",
+      "description": "Yondu and members of his crew visit Contraxia.",
+      "participants": [
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-contraxia"
+    },
+    {
+      "id": "g2-stakar-yondu-encounter",
+      "type": "meeting",
+      "description": "Stakar encounters Yondu at an establishment on Contraxia.",
+      "participants": [
+        "stakar-ogord",
+        "yondu-udonta",
+        "martinex",
+        "yondu-ravagers",
+        "gotg2-ravager-alliance"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-contraxia-brothel",
+      "follows": [
+        "g2-contraxia-visit"
+      ]
+    },
+    {
+      "id": "g2-stakar-exclusion-reaffirmation",
+      "type": "declaration",
+      "description": "Stakar refuses to associate with Yondu because he broke the Ravager code.",
+      "participants": [
+        "stakar-ogord",
+        "yondu-udonta",
+        "gotg2-ravager-alliance"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-contraxia-brothel",
+      "follows": [
+        "g2-stakar-yondu-encounter"
+      ]
+    },
+    {
+      "id": "g2-yondu-child-trafficking-accusation",
+      "type": "accusation",
+      "description": "Stakar identifies trafficking children as the reason for Yondu's exclusion.",
+      "participants": [
+        "stakar-ogord",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-contraxia-brothel",
+      "follows": [
+        "g2-stakar-yondu-encounter"
+      ]
+    },
+    {
+      "id": "g2-yondu-honour-lament",
+      "type": "reaction",
+      "description": "Yondu protests the loss of his standing among the Ravagers.",
+      "participants": [
+        "yondu-udonta",
+        "stakar-ogord"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-contraxia-brothel",
+      "follows": [
+        "g2-stakar-exclusion-reaffirmation"
+      ]
+    },
+    {
+      "id": "g2-ayesha-yondu-meeting",
+      "type": "meeting",
+      "description": "Ayesha approaches Yondu and his crew.",
+      "participants": [
+        "ayesha",
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-contraxia",
+      "follows": [
+        "g2-stakar-yondu-encounter"
+      ]
+    },
+    {
+      "id": "g2-ayesha-bounty-offer",
+      "type": "offer",
+      "description": "Ayesha offers payment to recover the Guardians after the theft.",
+      "participants": [
+        "ayesha",
+        "yondu-udonta",
+        "guardians-of-the-galaxy",
+        "gotg2-ankulax-batteries"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-contraxia",
+      "follows": [
+        "g2-ayesha-yondu-meeting"
+      ]
+    },
+    {
+      "id": "g2-yondu-contract-acceptance",
+      "type": "agreement",
+      "description": "Yondu takes the commission.",
+      "participants": [
+        "yondu-udonta",
+        "ayesha",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "gotg2-contraxia",
+      "follows": [
+        "g2-ayesha-bounty-offer"
+      ]
+    }
+  ]
+}

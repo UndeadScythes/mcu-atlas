@@ -8,7 +8,18 @@
         "tony-stark",
         "stark-industries"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-iii-manufacture-start"
+      ]
     },
     {
       "id": "im-benefit-attendance",
@@ -19,7 +30,18 @@
         "stark-industries"
       ],
       "evidence": "observed",
-      "location": "walt-disney-concert-hall"
+      "location": "walt-disney-concert-hall",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-benefit-discovery"
+      ]
     },
     {
       "id": "im-benefit-stane-encounter",
@@ -30,7 +52,18 @@
         "obadiah-stane"
       ],
       "evidence": "observed",
-      "location": "walt-disney-concert-hall"
+      "location": "walt-disney-concert-hall",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-benefit-attendance"
+      ]
     },
     {
       "id": "im-benefit-coulson-request",
@@ -42,7 +75,18 @@
         "shield"
       ],
       "evidence": "observed",
-      "location": "walt-disney-concert-hall"
+      "location": "walt-disney-concert-hall",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-benefit-attendance"
+      ]
     },
     {
       "id": "im-benefit-dance",
@@ -53,7 +97,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "walt-disney-concert-hall"
+      "location": "walt-disney-concert-hall",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-benefit-attendance"
+      ]
     },
     {
       "id": "im-benefit-balcony",
@@ -64,7 +119,18 @@
         "pepper-potts"
       ],
       "evidence": "observed",
-      "location": "walt-disney-concert-hall"
+      "location": "walt-disney-concert-hall",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-benefit-dance"
+      ]
     },
     {
       "id": "im-christine-gulmira-confrontation",
@@ -77,7 +143,18 @@
         "gulmira"
       ],
       "evidence": "observed",
-      "location": "walt-disney-concert-hall"
+      "location": "walt-disney-concert-hall",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-benefit-attendance"
+      ]
     },
     {
       "id": "im-gulmira-photographs-revelation",
@@ -91,8 +168,17 @@
       "evidence": "observed",
       "location": "walt-disney-concert-hall",
       "follows": [
-        "im-gulmira-weapons-transfer"
-      ]
+        "im-gulmira-weapons-transfer",
+        "im-christine-gulmira-confrontation"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-gulmira-weapons-transfer",
@@ -103,7 +189,8 @@
         "gulmira"
       ],
       "evidence": "reported",
-      "location": "gulmira"
+      "location": "gulmira",
+      "time": "unknown"
     },
     {
       "id": "im-stane-weapons-confrontation",
@@ -114,7 +201,18 @@
         "obadiah-stane"
       ],
       "evidence": "observed",
-      "location": "walt-disney-concert-hall"
+      "location": "walt-disney-concert-hall",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-gulmira-photographs-revelation"
+      ]
     },
     {
       "id": "im-stane-injunction-revelation",
@@ -128,8 +226,17 @@
       "evidence": "observed",
       "location": "walt-disney-concert-hall",
       "follows": [
-        "im-stane-injunction"
-      ]
+        "im-stane-injunction",
+        "im-stane-weapons-confrontation"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-stane-injunction",
@@ -140,7 +247,18 @@
         "tony-stark",
         "stark-industries-board"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-weapons-closure-announcement"
+      ]
     },
     {
       "id": "im-board-restriction",
@@ -150,7 +268,18 @@
         "stark-industries-board",
         "tony-stark"
       ],
-      "evidence": "reported"
+      "evidence": "reported",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-stane-injunction"
+      ]
     }
   ]
 }

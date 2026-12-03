@@ -1,0 +1,306 @@
+{
+  "events": [
+    {
+      "id": "ws-fury-surgery",
+      "type": "treatment",
+      "description": "Medical staff operate on Fury.",
+      "participants": [
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-hospital-transfer"
+      ]
+    },
+    {
+      "id": "ws-romanoff-assassin-briefing",
+      "type": "discussion",
+      "description": "Rogers tells Romanoff about the assassin and his metal arm.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-assassin-escape"
+      ]
+    },
+    {
+      "id": "ws-fury-apparent-cardiac-arrest",
+      "type": "medical-emergency",
+      "description": "Fury's vital signs appear to fail during surgery.",
+      "participants": [
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-surgery"
+      ]
+    },
+    {
+      "id": "ws-fury-resuscitation-attempt",
+      "type": "attempt",
+      "description": "Medical staff attempt resuscitation.",
+      "participants": [
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-apparent-cardiac-arrest"
+      ]
+    },
+    {
+      "id": "ws-fury-death-pronouncement",
+      "type": "pronouncement",
+      "description": "A doctor pronounces Fury dead at 1:03 am; later events establish his survival.",
+      "participants": [
+        "nick-fury",
+        "natasha-romanoff",
+        "steve-rogers",
+        "maria-hill"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-resuscitation-attempt"
+      ]
+    },
+    {
+      "id": "ws-hill-body-custody",
+      "type": "custody",
+      "description": "Hill takes responsibility for Fury's apparently deceased body.",
+      "participants": [
+        "maria-hill",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-death-pronouncement"
+      ]
+    },
+    {
+      "id": "ws-romanoff-fury-question",
+      "type": "discussion",
+      "description": "Romanoff questions Rogers about Fury's visit; he withholds information.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-death-pronouncement"
+      ]
+    },
+    {
+      "id": "ws-rogers-drive-concealment",
+      "type": "concealment",
+      "description": "Rogers hides the drive in a hospital vending machine.",
+      "participants": [
+        "steve-rogers",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-drive-transfer"
+      ]
+    },
+    {
+      "id": "ws-strike-rogers-summons",
+      "type": "order",
+      "description": "Rumlow summons Rogers for questioning.",
+      "participants": [
+        "brock-rumlow",
+        "steve-rogers",
+        "strike-team"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-death-pronouncement"
+      ]
+    },
+    {
+      "id": "ws-pierce-rogers-interview",
+      "type": "interrogation",
+      "description": "Pierce questions Rogers about Fury's movements and final words.",
+      "participants": [
+        "alexander-pierce",
+        "steve-rogers",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-strike-rogers-summons"
+      ]
+    },
+    {
+      "id": "ws-bogota-embassy-seizure",
+      "type": "attack",
+      "description": "Rebels seize the embassy in Bogota and take hostages.",
+      "participants": [
+        "alexander-pierce",
+        "nick-fury"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "ws-bogota-fury-rescue",
+      "type": "rescue",
+      "description": "Fury rescues the embassy hostages, including Pierce's daughter.",
+      "participants": [
+        "alexander-pierce",
+        "nick-fury"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "ws-bogota-embassy-seizure"
+      ]
+    },
+    {
+      "id": "ws-pierce-friendship-account",
+      "type": "account",
+      "description": "Pierce describes the events that earned his trust in Fury.",
+      "participants": [
+        "alexander-pierce",
+        "nick-fury",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-pierce-rogers-interview"
+      ]
+    },
+    {
+      "id": "ws-batroc-apprehension",
+      "type": "apprehension",
+      "description": "SHIELD obtains custody of Batroc.",
+      "participants": [
+        "georges-batroc",
+        "shield"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-batroc-escape"
+      ]
+    },
+    {
+      "id": "ws-batroc-interrogation",
+      "type": "interrogation",
+      "description": "Agents interrogate Batroc about his employer.",
+      "participants": [
+        "georges-batroc",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-batroc-apprehension"
+      ]
+    },
+    {
+      "id": "ws-pierce-fury-piracy-claim",
+      "type": "assertion",
+      "description": "Pierce claims Fury hired Batroc.",
+      "participants": [
+        "alexander-pierce",
+        "steve-rogers",
+        "nick-fury",
+        "georges-batroc"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-pierce-rogers-interview"
+      ]
+    },
+    {
+      "id": "ws-rogers-refusal",
+      "type": "refusal",
+      "description": "Rogers does not disclose the drive or Fury's warning.",
+      "participants": [
+        "steve-rogers",
+        "alexander-pierce",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-pierce-rogers-interview"
+      ]
+    }
+  ]
+}

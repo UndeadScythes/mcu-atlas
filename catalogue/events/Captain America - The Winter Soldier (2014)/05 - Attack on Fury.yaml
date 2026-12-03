@@ -1,0 +1,330 @@
+{
+  "events": [
+    {
+      "id": "ws-fury-hill-rendezvous",
+      "type": "communication",
+      "description": "Fury contacts Hill and arranges to meet.",
+      "participants": [
+        "nick-fury",
+        "maria-hill"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-fury-ambush",
+      "type": "attack",
+      "description": "Assailants ambush Fury in his vehicle.",
+      "participants": [
+        "nick-fury",
+        "bucky-barnes",
+        "winter-soldier-fury-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-hill-rendezvous"
+      ]
+    },
+    {
+      "id": "ws-fury-vehicle-defence",
+      "type": "combat",
+      "description": "Fury uses the vehicle's defences against his attackers.",
+      "participants": [
+        "nick-fury",
+        "winter-soldier-fury-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-fury-ambush"
+      ]
+    },
+    {
+      "id": "ws-fury-vehicle-escape",
+      "type": "escape",
+      "description": "Fury drives away from the initial attack.",
+      "participants": [
+        "nick-fury",
+        "winter-soldier-fury-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-vehicle-defence"
+      ]
+    },
+    {
+      "id": "ws-winter-soldier-vehicle-disable",
+      "type": "attack",
+      "description": "The Winter Soldier disables Fury's vehicle.",
+      "participants": [
+        "bucky-barnes",
+        "nick-fury",
+        "winter-soldier-fury-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-vehicle-escape"
+      ]
+    },
+    {
+      "id": "ws-fury-vehicle-abandonment",
+      "type": "escape",
+      "description": "Fury escapes from the disabled vehicle.",
+      "participants": [
+        "nick-fury",
+        "winter-soldier-fury-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-winter-soldier-vehicle-disable"
+      ]
+    },
+    {
+      "id": "ws-winter-soldier-search",
+      "type": "search",
+      "description": "The assassin discovers Fury is gone.",
+      "participants": [
+        "bucky-barnes",
+        "nick-fury",
+        "winter-soldier-fury-vehicle"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-vehicle-abandonment"
+      ]
+    },
+    {
+      "id": "ws-rogers-neighbour-conversation",
+      "type": "meeting",
+      "description": "Rogers talks with his neighbour who presents herself as a nurse.",
+      "participants": [
+        "steve-rogers",
+        "sharon-carter"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-rogers-apartment",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-fury-apartment-entry",
+      "type": "arrival",
+      "description": "Fury takes refuge in Rogers's apartment.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-rogers-apartment",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-vehicle-abandonment"
+      ]
+    },
+    {
+      "id": "ws-fury-compromise-warning",
+      "type": "warning",
+      "description": "Fury warns Rogers in writing that SHIELD is compromised.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-rogers-apartment",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-apartment-entry"
+      ]
+    },
+    {
+      "id": "ws-fury-shooting",
+      "type": "attack",
+      "description": "The assassin shoots Fury through the apartment wall.",
+      "participants": [
+        "bucky-barnes",
+        "nick-fury",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-rogers-apartment",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-compromise-warning"
+      ]
+    },
+    {
+      "id": "ws-fury-drive-transfer",
+      "type": "transfer",
+      "description": "Fury hands Rogers the data drive.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-rogers-apartment",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-shooting"
+      ]
+    },
+    {
+      "id": "ws-sharon-identity-disclosure",
+      "type": "revelation",
+      "description": "The neighbour identifies herself as Agent 13 and reveals her protective assignment.",
+      "participants": [
+        "sharon-carter",
+        "steve-rogers",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-rogers-apartment",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-shooting"
+      ]
+    },
+    {
+      "id": "ws-sharon-medical-call",
+      "type": "communication",
+      "description": "Carter requests emergency medical assistance.",
+      "participants": [
+        "sharon-carter",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-rogers-apartment",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sharon-identity-disclosure"
+      ]
+    },
+    {
+      "id": "ws-rogers-assassin-pursuit",
+      "type": "pursuit",
+      "description": "Rogers pursues the assassin.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-shooting"
+      ]
+    },
+    {
+      "id": "ws-winter-soldier-shield-catch",
+      "type": "combat",
+      "description": "The assassin catches and returns Rogers's thrown shield.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-assassin-pursuit"
+      ]
+    },
+    {
+      "id": "ws-assassin-escape",
+      "type": "escape",
+      "description": "The assassin disappears.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-winter-soldier-shield-catch"
+      ]
+    },
+    {
+      "id": "ws-fury-hospital-transfer",
+      "type": "journey",
+      "description": "Fury is taken for emergency treatment.",
+      "participants": [
+        "nick-fury",
+        "sharon-carter"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sharon-medical-call"
+      ]
+    }
+  ]
+}

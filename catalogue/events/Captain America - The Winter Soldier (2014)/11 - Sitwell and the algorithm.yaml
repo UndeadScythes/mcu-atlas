@@ -1,0 +1,238 @@
+{
+  "events": [
+    {
+      "id": "ws-stern-sitwell-meeting",
+      "type": "meeting",
+      "description": "Stern and Sitwell leave a restaurant after a meeting.",
+      "participants": [
+        "senator-stern",
+        "jasper-sitwell"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-stern-hydra-revelation",
+      "type": "revelation",
+      "description": "Stern privately identifies himself with HYDRA to Sitwell.",
+      "participants": [
+        "senator-stern",
+        "jasper-sitwell",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-stern-sitwell-meeting"
+      ]
+    },
+    {
+      "id": "ws-sitwell-wilson-call",
+      "type": "communication",
+      "description": "Wilson contacts Sitwell and compels him to accompany the team.",
+      "participants": [
+        "sam-wilson",
+        "jasper-sitwell"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-stern-sitwell-meeting"
+      ]
+    },
+    {
+      "id": "ws-sitwell-apprehension",
+      "type": "apprehension",
+      "description": "The team captures Sitwell for questioning.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "jasper-sitwell"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-wilson-call"
+      ]
+    },
+    {
+      "id": "ws-sitwell-rooftop-questioning",
+      "type": "interrogation",
+      "description": "Rogers questions Sitwell about Zola's algorithm.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "jasper-sitwell",
+        "zola-algorithm"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-apprehension"
+      ]
+    },
+    {
+      "id": "ws-sitwell-initial-denial",
+      "type": "denial",
+      "description": "Sitwell denies knowledge of the algorithm.",
+      "participants": [
+        "jasper-sitwell",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-sitwell-rooftop-questioning"
+      ]
+    },
+    {
+      "id": "ws-sitwell-rooftop-fall",
+      "type": "fall",
+      "description": "Romanoff pushes Sitwell off the roof during the interrogation.",
+      "participants": [
+        "natasha-romanoff",
+        "jasper-sitwell"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-initial-denial"
+      ]
+    },
+    {
+      "id": "ws-sitwell-falcon-rescue",
+      "type": "rescue",
+      "description": "Wilson catches Sitwell and returns him to the rooftop.",
+      "participants": [
+        "sam-wilson",
+        "jasper-sitwell",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-rooftop-fall"
+      ]
+    },
+    {
+      "id": "ws-sitwell-algorithm-disclosure",
+      "type": "disclosure",
+      "description": "Sitwell explains that the algorithm uses personal data to predict potential opponents of HYDRA.",
+      "participants": [
+        "jasper-sitwell",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "zola-algorithm",
+        "project-insight",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-falcon-rescue"
+      ]
+    },
+    {
+      "id": "ws-sitwell-target-examples",
+      "type": "account",
+      "description": "Sitwell names examples of potential targets, including Banner and Stephen Strange.",
+      "participants": [
+        "jasper-sitwell",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "bruce-banner",
+        "zola-algorithm"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-sitwell-algorithm-disclosure"
+      ]
+    },
+    {
+      "id": "ws-sitwell-insight-purpose",
+      "type": "disclosure",
+      "description": "Sitwell reveals that the carriers are intended to kill people selected by the algorithm.",
+      "participants": [
+        "jasper-sitwell",
+        "project-insight",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-sitwell-algorithm-disclosure"
+      ]
+    },
+    {
+      "id": "ws-sitwell-access-plan",
+      "type": "planning",
+      "description": "The team discusses using Sitwell's access to reach the carriers.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "jasper-sitwell",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-insight-purpose"
+      ]
+    }
+  ]
+}

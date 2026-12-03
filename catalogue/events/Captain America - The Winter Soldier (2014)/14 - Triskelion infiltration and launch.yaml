@@ -1,0 +1,394 @@
+{
+  "events": [
+    {
+      "id": "ws-council-arrival",
+      "type": "arrival",
+      "description": "The Council members arrive for the Insight launch.",
+      "participants": [
+        "alexander-pierce",
+        "world-security-council",
+        "winter-soldier-councilwoman-hawley",
+        "winter-soldier-councilman-singh",
+        "winter-soldier-councilman-rockwell",
+        "winter-soldier-councilman-yen"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-council-security-pin-issue",
+      "type": "transfer",
+      "description": "Pierce distributes access pins to the Council members.",
+      "participants": [
+        "alexander-pierce",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-council-arrival"
+      ]
+    },
+    {
+      "id": "ws-romanoff-hawley-impersonation",
+      "type": "impersonation",
+      "description": "Romanoff enters the Council meeting disguised as Hawley.",
+      "participants": [
+        "natasha-romanoff",
+        "winter-soldier-councilwoman-hawley",
+        "alexander-pierce",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-council-arrival"
+      ]
+    },
+    {
+      "id": "ws-insight-launch-preparation",
+      "type": "preparation",
+      "description": "The crews begin launch preparations.",
+      "participants": [
+        "shield",
+        "project-insight",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-bay",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-triskelion-infiltration",
+      "type": "infiltration",
+      "description": "Rogers, Wilson and Hill enter the Triskelion to stop the launch.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "maria-hill"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-sabotage-plan"
+      ]
+    },
+    {
+      "id": "ws-command-centre-seizure",
+      "type": "capture",
+      "description": "The team gains access to the communications and control centre.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "maria-hill"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-triskelion-infiltration"
+      ]
+    },
+    {
+      "id": "ws-rogers-hydra-broadcast",
+      "type": "broadcast",
+      "description": "Rogers reveals HYDRA's infiltration to SHIELD personnel and calls on them to stop Insight.",
+      "participants": [
+        "steve-rogers",
+        "shield",
+        "hydra",
+        "alexander-pierce",
+        "nick-fury",
+        "strike-team"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-command-centre-seizure"
+      ]
+    },
+    {
+      "id": "ws-council-pierce-confrontation",
+      "type": "confrontation",
+      "description": "Council members confront Pierce after Rogers's broadcast.",
+      "participants": [
+        "alexander-pierce",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-hydra-broadcast"
+      ]
+    },
+    {
+      "id": "ws-pierce-council-detainment",
+      "type": "detention",
+      "description": "Pierce's personnel take control of the meeting.",
+      "participants": [
+        "alexander-pierce",
+        "world-security-council",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-council-pierce-confrontation"
+      ]
+    },
+    {
+      "id": "ws-premature-launch-order",
+      "type": "order",
+      "description": "Rumlow orders launch preparations accelerated.",
+      "participants": [
+        "brock-rumlow",
+        "project-insight",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-hydra-broadcast"
+      ]
+    },
+    {
+      "id": "ws-klein-launch-refusal",
+      "type": "refusal",
+      "description": "A technician refuses Rumlow's launch order, acting on Rogers's broadcast.",
+      "participants": [
+        "winter-soldier-cameron-klein",
+        "brock-rumlow",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-premature-launch-order"
+      ]
+    },
+    {
+      "id": "ws-rumlow-technician-threat",
+      "type": "threat",
+      "description": "Rumlow threatens the technician for refusing.",
+      "participants": [
+        "brock-rumlow",
+        "winter-soldier-cameron-klein"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-klein-launch-refusal"
+      ]
+    },
+    {
+      "id": "ws-carter-intervention",
+      "type": "intervention",
+      "description": "Carter intervenes to defend the technician.",
+      "participants": [
+        "sharon-carter",
+        "brock-rumlow",
+        "winter-soldier-cameron-klein"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rumlow-technician-threat"
+      ]
+    },
+    {
+      "id": "ws-launch-control-combat",
+      "type": "combat",
+      "description": "Fighting breaks out between opposing personnel at launch control.",
+      "participants": [
+        "brock-rumlow",
+        "sharon-carter",
+        "shield",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-carter-intervention"
+      ]
+    },
+    {
+      "id": "ws-bay-door-closure-attempt",
+      "type": "attempt",
+      "description": "Loyal personnel attempt to prevent the carriers leaving the launch bay.",
+      "participants": [
+        "shield",
+        "project-insight",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-bay",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-hydra-broadcast"
+      ]
+    },
+    {
+      "id": "ws-insight-launch",
+      "type": "launch",
+      "description": "The three carriers emerge despite resistance.",
+      "participants": [
+        "project-insight",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-bay",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-premature-launch-order"
+      ]
+    },
+    {
+      "id": "ws-rogers-wilson-airborne-assault",
+      "type": "combat",
+      "description": "Rogers and Wilson begin their effort to replace the targeting blades.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "sam-falcon-wingpack",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-launch"
+      ]
+    },
+    {
+      "id": "ws-romanoff-council-disarmament",
+      "type": "combat",
+      "description": "Romanoff overpowers Pierce's guards at the Council meeting.",
+      "participants": [
+        "natasha-romanoff",
+        "alexander-pierce",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-council-detainment"
+      ]
+    },
+    {
+      "id": "ws-romanoff-disguise-reveal",
+      "type": "revelation",
+      "description": "Romanoff removes the disguise and reveals her identity.",
+      "participants": [
+        "natasha-romanoff",
+        "winter-soldier-councilwoman-hawley",
+        "alexander-pierce",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-council-disarmament"
+      ]
+    },
+    {
+      "id": "ws-romanoff-data-publication-attempt",
+      "type": "attempt",
+      "description": "Romanoff begins removing protections on classified data.",
+      "participants": [
+        "natasha-romanoff",
+        "shield",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-disguise-reveal"
+      ]
+    }
+  ]
+}

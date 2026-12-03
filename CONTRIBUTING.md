@@ -6,7 +6,7 @@ Correctness and consistency matter; selection and granularity are editorial choi
 
 Reviewed means an editorial pass has occurred, not exhaustive coverage.
 
-- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008); Thor (2011); The Avengers (2012).
+- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008); Thor (2011); The Avengers (2012); Iron Man 3 (2013); Thor: The Dark World (2013); Captain America: The Winter Soldier (2014).
 - Partially reviewed: targeted Thunderbolts character collection and associated productions.
 - Other productions: no general review recorded here.
 - Known issues: contributors may document specific factual uncertainties or modelling questions here or in GitHub issues. Missing detail alone is not a defect.
@@ -71,7 +71,7 @@ The initial editorial pass is complete (24 approved batches, 381 authored events
 
 ## Cross-production retrospective
 
-Production cataloguing resumes after The Avengers under production-level approval and exception-based editorial review. The approved spoiler scope extends through Ironheart in MCU chronological order; ambiguous or off-timeline productions require confirmation. Continue retrospective review of existing histories, identities, relationships and chronology leads in [research references](docs/references.md). Introduce engine or renderer changes only when supported by concrete catalogue use cases.
+Production cataloguing continues under production-level approval and exception-based editorial review. The approved spoiler scope extends through Ironheart in MCU chronological order; ambiguous or off-timeline productions require confirmation. Continue retrospective review of existing histories, identities, relationships and chronology leads in [research references](docs/references.md). Introduce engine or renderer changes only when supported by concrete catalogue use cases.
 
 ## Editorial review principles
 
@@ -93,3 +93,14 @@ Initial narrative pass: 292 authored events in 15 scene files, including both cr
 - Loki's apparent death is not a lifecycle endpoint. The apparent guard's identity, injury mechanics, Odin's fate and precise point of throne substitution remain unresolved.
 - Verify ancient battle dating (approximately five millennia earlier; no exact Gregorian date asserted), duration of Jane's absence versus subjective experience, timing of sentencing, and credits scenes relative to one another. Verify specific inter-realm combat destinations and the recovery of the Aether; do not infer the latter's actors.
 - The London frost beast is distinct from the earlier catalogued deceased Jotunheim beast. Review location of the Collector's collection and assistant identity against later approved productions.
+
+## Captain America: The Winter Soldier retrospective
+
+Initial narrative pass: 310 authored events in 17 scene files; both credits scenes included. Transcript: https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-the-winter-soldier ; synopsis: https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier ; chronology: https://davidmdaut.com/2019/02/02/marvel-timeline-captain-america-the-winter-soldier/ and https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/ . These are secondary sources, not independent inspection of the film footage.
+
+- The official chronology is reported as spring 2014, but Daut documents conflicting 2013 prop dates. For the main narrative, retain a 2013–2014 uncertainty range rather than inventing exact dates; this is a placement envelope, not a claim of two-year duration. The current time range field does not formally distinguish placement uncertainty from event duration; this is an editorial convention pending review. Record Zola's reported 1972 diagnosis separately; preserve relative ordering and leave unsupported historical placements unknown. Review the Smithsonian 1944 claim against the existing 1945 train mission; no duplicated death or capture event.
+- Barnes is the same person as the Winter Soldier, with coercive conditioning and repeated suspended animation. Preserve the distinction between memory, action, and reported history. No separate persona or variant.
+- Zola's account of mind preservation is recorded as reported evidence, and the bunker system's behaviour as depicted. Do not assert that a new digital person was created, or that Zola's referential identity ended with his biological death or the bunker destruction. Digital identity and continuity require editorial review before formalising lifecycle semantics.
+- Fury's apparent death and use of Tetrodotoxin B do not establish a death lifecycle endpoint. SHIELD's collapse is not a definitive destruction event, and HYDRA persists. Romanoff's Hawley disguise is impersonation, not a constructed fictional persona.
+- Verify exact carrier names, individual impacts and damage extent, the precise identity of the wingpack and prosthetic-arm components, dates and participants of Barnes's conditioning, and exact historical chronology. The Stark deaths remain an account, not a duplicated assassination. Verify Council member outcomes and the individual status of the three carriers, and distinguish broad association from physical presence. No definitive origin of the Maximoffs' abilities asserted here.
+- Review the Aether/Reality Stone and Bifrost exceptions from the preceding production separately.

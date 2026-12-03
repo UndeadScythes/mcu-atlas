@@ -1,0 +1,456 @@
+{
+  "events": [
+    {
+      "id": "ws-alpha-assault",
+      "type": "combat",
+      "description": "Rogers fights through the first carrier's defenders.",
+      "participants": [
+        "steve-rogers",
+        "winter-soldier-insight-carrier-alpha"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-alpha",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-wilson-airborne-assault"
+      ]
+    },
+    {
+      "id": "ws-alpha-blade-replacement",
+      "type": "replacement",
+      "description": "Rogers replaces Alpha's targeting blade.",
+      "participants": [
+        "steve-rogers",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-replacement-blades"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-alpha",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-alpha-assault"
+      ]
+    },
+    {
+      "id": "ws-alpha-lock",
+      "type": "confirmation",
+      "description": "Hill confirms control of Alpha's replacement blade.",
+      "participants": [
+        "maria-hill",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-replacement-blades"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-alpha-blade-replacement"
+      ]
+    },
+    {
+      "id": "ws-bravo-assault",
+      "type": "combat",
+      "description": "Wilson fights through Bravo's defenders.",
+      "participants": [
+        "sam-wilson",
+        "sam-falcon-wingpack",
+        "winter-soldier-insight-carrier-bravo"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-bravo",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-wilson-airborne-assault"
+      ]
+    },
+    {
+      "id": "ws-bravo-blade-replacement",
+      "type": "replacement",
+      "description": "Wilson replaces Bravo's targeting blade.",
+      "participants": [
+        "sam-wilson",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-replacement-blades"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-bravo",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bravo-assault"
+      ]
+    },
+    {
+      "id": "ws-bravo-lock",
+      "type": "confirmation",
+      "description": "Hill confirms control of Bravo's replacement blade.",
+      "participants": [
+        "maria-hill",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-replacement-blades"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bravo-blade-replacement"
+      ]
+    },
+    {
+      "id": "ws-shield-pilot-support-order",
+      "type": "order",
+      "description": "Loyal SHIELD personnel attempt to provide aircraft support.",
+      "participants": [
+        "shield",
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-hydra-broadcast"
+      ]
+    },
+    {
+      "id": "ws-barnes-pilot-interception",
+      "type": "combat",
+      "description": "Barnes prevents loyal pilots from providing the intended support.",
+      "participants": [
+        "bucky-barnes",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-shield-pilot-support-order"
+      ]
+    },
+    {
+      "id": "ws-fury-council-arrival",
+      "type": "arrival",
+      "description": "Fury arrives at the Council room, revealing his survival to Pierce.",
+      "participants": [
+        "nick-fury",
+        "natasha-romanoff",
+        "alexander-pierce",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-data-publication-attempt"
+      ]
+    },
+    {
+      "id": "ws-pierce-fury-ideological-dispute",
+      "type": "discussion",
+      "description": "Pierce argues for Insight's intended sacrifice; Fury rejects his reasoning.",
+      "participants": [
+        "alexander-pierce",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-council-arrival"
+      ]
+    },
+    {
+      "id": "ws-fury-biometric-authorisation",
+      "type": "authorisation",
+      "description": "Fury uses an alternative retinal scan to supply the second high-level authorisation.",
+      "participants": [
+        "nick-fury",
+        "alexander-pierce",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-council-arrival"
+      ]
+    },
+    {
+      "id": "ws-encryption-removal",
+      "type": "deactivation",
+      "description": "The authorised operation removes the data safeguards.",
+      "participants": [
+        "nick-fury",
+        "alexander-pierce",
+        "natasha-romanoff",
+        "shield",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-biometric-authorisation"
+      ]
+    },
+    {
+      "id": "ws-romanoff-public-leak",
+      "type": "disclosure",
+      "description": "Romanoff releases the protected files to the public.",
+      "participants": [
+        "natasha-romanoff",
+        "shield",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-encryption-removal"
+      ]
+    },
+    {
+      "id": "ws-wilson-rogers-transfer",
+      "type": "journey",
+      "description": "Wilson carries Rogers toward the remaining carrier.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-alpha-lock",
+        "ws-bravo-lock"
+      ]
+    },
+    {
+      "id": "ws-barnes-wingpack-attack",
+      "type": "attack",
+      "description": "Barnes attacks Wilson during the approach to the third carrier.",
+      "participants": [
+        "bucky-barnes",
+        "sam-wilson",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-rogers-transfer"
+      ]
+    },
+    {
+      "id": "ws-wings-destroyed",
+      "type": "destruction",
+      "description": "The attack disables Wilson's wingpack, ending his flight capability.",
+      "participants": [
+        "bucky-barnes",
+        "sam-wilson",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-wingpack-attack"
+      ]
+    },
+    {
+      "id": "ws-wilson-emergency-landing",
+      "type": "escape",
+      "description": "Wilson survives the loss of his wingpack and returns to the ground.",
+      "participants": [
+        "sam-wilson",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wings-destroyed"
+      ]
+    },
+    {
+      "id": "ws-rogers-charlie-boarding",
+      "type": "boarding",
+      "description": "Rogers reaches the final carrier despite the loss of aerial assistance.",
+      "participants": [
+        "steve-rogers",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-rogers-transfer"
+      ]
+    },
+    {
+      "id": "ws-rumlow-council-approach",
+      "type": "journey",
+      "description": "Rumlow proceeds toward the Council room during the fighting.",
+      "participants": [
+        "brock-rumlow",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-hill-wilson-rumlow-warning",
+      "type": "communication",
+      "description": "Hill directs Wilson to intercept Rumlow.",
+      "participants": [
+        "maria-hill",
+        "sam-wilson",
+        "brock-rumlow"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rumlow-council-approach"
+      ]
+    },
+    {
+      "id": "ws-wilson-rumlow-confrontation",
+      "type": "combat",
+      "description": "Wilson intercepts and fights Rumlow.",
+      "participants": [
+        "sam-wilson",
+        "brock-rumlow"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-hill-wilson-rumlow-warning"
+      ]
+    },
+    {
+      "id": "ws-pierce-pin-threat",
+      "type": "threat",
+      "description": "Pierce reveals that the access pins also function as lethal devices.",
+      "participants": [
+        "alexander-pierce",
+        "world-security-council",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-public-leak"
+      ]
+    },
+    {
+      "id": "ws-pierce-council-killings",
+      "type": "killing",
+      "description": "Pierce uses the devices to kill Council members who oppose him.",
+      "participants": [
+        "alexander-pierce",
+        "winter-soldier-councilman-singh",
+        "winter-soldier-councilman-rockwell",
+        "winter-soldier-councilman-yen",
+        "world-security-council"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-pin-threat"
+      ]
+    },
+    {
+      "id": "ws-romanoff-pin-restraint",
+      "type": "restraint",
+      "description": "Pierce threatens Romanoff through the device attached to her clothing.",
+      "participants": [
+        "alexander-pierce",
+        "natasha-romanoff",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-pin-threat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "events": [
+    {
+      "id": "ws-rogers-hospital-recovery",
+      "type": "recovery",
+      "description": "Rogers wakes in hospital with Wilson at his bedside.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-potomac-rescue"
+      ]
+    },
+    {
+      "id": "ws-shield-collapse",
+      "type": "collapse",
+      "description": "SHIELD's operations are disrupted and its compromised structure collapses after exposure.",
+      "participants": [
+        "shield",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-public-leak",
+        "ws-insight-carriers-destroyed"
+      ]
+    },
+    {
+      "id": "ws-stern-apprehension",
+      "type": "apprehension",
+      "description": "Authorities take Senator Stern into custody after the exposure.",
+      "participants": [
+        "senator-stern",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-public-leak"
+      ]
+    },
+    {
+      "id": "ws-rumlow-medical-recovery",
+      "type": "treatment",
+      "description": "Rumlow is found alive and receives treatment for his injuries.",
+      "participants": [
+        "brock-rumlow"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rumlow-injury"
+      ]
+    },
+    {
+      "id": "ws-carter-cia-transition",
+      "type": "employment",
+      "description": "Carter is shown training in a new agency role after SHIELD's collapse.",
+      "participants": [
+        "sharon-carter"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-shield-collapse"
+      ]
+    },
+    {
+      "id": "ws-hill-stark-interview",
+      "type": "meeting",
+      "description": "Hill appears at Stark Industries for an employment-related interview.",
+      "participants": [
+        "maria-hill",
+        "stark-industries"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-shield-collapse"
+      ]
+    },
+    {
+      "id": "ws-romanoff-senate-hearing",
+      "type": "hearing",
+      "description": "Romanoff appears before a Senate committee regarding SHIELD's collapse.",
+      "participants": [
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-shield-collapse"
+      ]
+    },
+    {
+      "id": "ws-romanoff-defence",
+      "type": "assertion",
+      "description": "Romanoff defends her actions and argues that her expertise remains necessary.",
+      "participants": [
+        "natasha-romanoff",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-romanoff-senate-hearing"
+      ]
+    },
+    {
+      "id": "ws-fury-identity-concealment",
+      "type": "concealment",
+      "description": "Fury maintains the public fiction of his death after the exposure.",
+      "participants": [
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-survival-revelation"
+      ]
+    },
+    {
+      "id": "ws-fury-grave-visit",
+      "type": "visit",
+      "description": "Fury meets Rogers and Wilson at his own purported grave.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "sam-wilson",
+        "winter-soldier-fury-grave-marker"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-grave",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-hospital-recovery"
+      ]
+    },
+    {
+      "id": "ws-fury-hydra-investigation",
+      "type": "investigation",
+      "description": "Fury reports finding surviving HYDRA cells in the released files.",
+      "participants": [
+        "nick-fury",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-grave",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-grave-visit"
+      ]
+    },
+    {
+      "id": "ws-fury-europe-plan",
+      "type": "planning",
+      "description": "Fury intends to pursue surviving cells in Europe and asks the others to join him.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-grave",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-hydra-investigation"
+      ]
+    },
+    {
+      "id": "ws-rogers-wilson-decline",
+      "type": "refusal",
+      "description": "Rogers and Wilson decline Fury's invitation.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-grave",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-europe-plan"
+      ]
+    },
+    {
+      "id": "ws-romanoff-cover-change-plan",
+      "type": "planning",
+      "description": "Romanoff intends to establish a new cover after exposing her previous identities.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-grave",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-barnes-file-retrieval",
+      "type": "acquisition",
+      "description": "Romanoff obtains information about Barnes through contacts in Kyiv.",
+      "participants": [
+        "natasha-romanoff",
+        "bucky-barnes"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-barnes-file-transfer",
+      "type": "transfer",
+      "description": "Romanoff gives Rogers the information she obtained on Barnes.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-grave",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-file-retrieval"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-search-plan",
+      "type": "planning",
+      "description": "Rogers decides to search for Barnes.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-grave",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-file-transfer"
+      ]
+    },
+    {
+      "id": "ws-wilson-search-agreement",
+      "type": "agreement",
+      "description": "Wilson volunteers to accompany Rogers.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-grave",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-barnes-search-plan"
+      ]
+    },
+    {
+      "id": "ws-strucker-list-discussion",
+      "type": "discussion",
+      "description": "Strucker and List discuss the consequences of the public exposure.",
+      "participants": [
+        "winter-soldier-strucker",
+        "winter-soldier-list",
+        "hydra",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-hydra-lab",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-public-leak"
+      ]
+    },
+    {
+      "id": "ws-strucker-sceptre-possession",
+      "type": "possession",
+      "description": "The laboratory is shown holding Loki's sceptre.",
+      "participants": [
+        "winter-soldier-strucker",
+        "winter-soldier-list",
+        "loki-sceptre"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-hydra-lab",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-strucker-diversion-plan",
+      "type": "planning",
+      "description": "Strucker proposes allowing other HYDRA facilities to be discovered to protect his own work.",
+      "participants": [
+        "winter-soldier-strucker",
+        "winter-soldier-list",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-hydra-lab",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-strucker-list-discussion"
+      ]
+    },
+    {
+      "id": "ws-hydra-volunteer-death-account",
+      "type": "account",
+      "description": "Strucker and List discuss the deaths of volunteers involved in their experiments.",
+      "participants": [
+        "winter-soldier-strucker",
+        "winter-soldier-list"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-hydra-lab",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-strucker-list-discussion"
+      ]
+    },
+    {
+      "id": "ws-maximoff-confinement",
+      "type": "detention",
+      "description": "The Maximoff twins are shown confined in separate cells at the laboratory.",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "winter-soldier-strucker",
+        "winter-soldier-list"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-hydra-lab",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-pietro-speed-demonstration",
+      "type": "manifestation",
+      "description": "Pietro demonstrates superhuman speed while confined.",
+      "participants": [
+        "pietro-maximoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-hydra-lab",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-maximoff-confinement"
+      ]
+    },
+    {
+      "id": "ws-wanda-telekinesis-demonstration",
+      "type": "manifestation",
+      "description": "Wanda manipulates objects without physical contact.",
+      "participants": [
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-hydra-lab",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-maximoff-confinement"
+      ]
+    },
+    {
+      "id": "ws-barnes-smithsonian-visit",
+      "type": "visit",
+      "description": "Barnes visits the Smithsonian exhibit after leaving Rogers.",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "smithsonian-captain-america-exhibit",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-departure"
+      ]
+    },
+    {
+      "id": "ws-barnes-self-history-discovery",
+      "type": "discovery",
+      "description": "Barnes studies the display documenting his earlier life.",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "smithsonian-captain-america-exhibit",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-smithsonian-visit"
+      ]
+    }
+  ]
+}

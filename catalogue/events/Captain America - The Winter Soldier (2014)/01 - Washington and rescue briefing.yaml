@@ -1,0 +1,223 @@
+{
+  "events": [
+    {
+      "id": "ws-morning-run",
+      "type": "exercise",
+      "description": "Rogers repeatedly overtakes Wilson during a morning run.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-reflecting-pool",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-wilson-introduction",
+      "type": "meeting",
+      "description": "The veterans introduce themselves.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-reflecting-pool",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-morning-run"
+      ]
+    },
+    {
+      "id": "ws-wilson-service-account",
+      "type": "account",
+      "description": "Wilson describes his former pararescue service and work with veterans.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-reflecting-pool",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-introduction"
+      ]
+    },
+    {
+      "id": "ws-civilian-adjustment",
+      "type": "discussion",
+      "description": "The pair discuss their adjustment to civilian life.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-reflecting-pool",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-introduction"
+      ]
+    },
+    {
+      "id": "ws-music-recommendation",
+      "type": "recommendation",
+      "description": "Wilson recommends a Marvin Gaye album which Rogers adds to his list.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-reflecting-pool",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-civilian-adjustment"
+      ]
+    },
+    {
+      "id": "ws-va-invitation",
+      "type": "invitation",
+      "description": "Wilson invites Rogers to visit his workplace.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-reflecting-pool",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-music-recommendation"
+      ]
+    },
+    {
+      "id": "ws-romanoff-pickup",
+      "type": "departure",
+      "description": "Romanoff collects Rogers for a mission.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-reflecting-pool",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-va-invitation"
+      ]
+    },
+    {
+      "id": "ws-batroc-ship-seizure",
+      "type": "hijacking",
+      "description": "Batroc's mercenaries seize the satellite launch ship and take hostages.",
+      "participants": [
+        "georges-batroc",
+        "lemurian-star",
+        "jasper-sitwell"
+      ],
+      "evidence": "reported",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-batroc-ransom",
+      "type": "demand",
+      "description": "The captors demand payment.",
+      "participants": [
+        "georges-batroc",
+        "lemurian-star",
+        "shield"
+      ],
+      "evidence": "reported",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-batroc-ship-seizure"
+      ]
+    },
+    {
+      "id": "ws-rescue-briefing",
+      "type": "briefing",
+      "description": "Rumlow briefs the team on the hijacking.",
+      "participants": [
+        "brock-rumlow",
+        "steve-rogers",
+        "natasha-romanoff",
+        "jasper-sitwell",
+        "georges-batroc",
+        "strike-team",
+        "lemurian-star"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-batroc-ransom",
+        "ws-romanoff-pickup"
+      ]
+    },
+    {
+      "id": "ws-rescue-role-assignment",
+      "type": "order",
+      "description": "Rogers assigns boarding, engineering and hostage recovery tasks.",
+      "participants": [
+        "steve-rogers",
+        "brock-rumlow",
+        "natasha-romanoff",
+        "strike-team"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rescue-briefing"
+      ]
+    },
+    {
+      "id": "ws-fury-data-mission",
+      "type": "order",
+      "description": "Fury separately tasks Romanoff with retrieving data from the ship.",
+      "participants": [
+        "nick-fury",
+        "natasha-romanoff",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    }
+  ]
+}

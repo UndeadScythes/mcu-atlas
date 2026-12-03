@@ -1,0 +1,361 @@
+{
+  "events": [
+    {
+      "id": "ws-elevator-boarding",
+      "type": "boarding",
+      "description": "Rogers enters an elevator with Rumlow and other agents.",
+      "participants": [
+        "steve-rogers",
+        "brock-rumlow",
+        "winter-soldier-jack-rollins",
+        "strike-team"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-rogers-interview"
+      ]
+    },
+    {
+      "id": "ws-elevator-ambush",
+      "type": "attack",
+      "description": "The agents attempt to restrain Rogers.",
+      "participants": [
+        "steve-rogers",
+        "brock-rumlow",
+        "winter-soldier-jack-rollins",
+        "strike-team",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-elevator-boarding"
+      ]
+    },
+    {
+      "id": "ws-rogers-elevator-victory",
+      "type": "combat",
+      "description": "Rogers overpowers the agents.",
+      "participants": [
+        "steve-rogers",
+        "brock-rumlow",
+        "strike-team"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-elevator-ambush"
+      ]
+    },
+    {
+      "id": "ws-triskelion-lockdown",
+      "type": "closure",
+      "description": "Security forces attempt to contain Rogers.",
+      "participants": [
+        "shield",
+        "strike-team",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-elevator-ambush"
+      ]
+    },
+    {
+      "id": "ws-rogers-elevator-escape",
+      "type": "escape",
+      "description": "Rogers escapes through a glass elevator wall.",
+      "participants": [
+        "steve-rogers",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-elevator-victory"
+      ]
+    },
+    {
+      "id": "ws-rogers-motorcycle-escape",
+      "type": "escape",
+      "description": "Rogers rides away on a motorcycle.",
+      "participants": [
+        "steve-rogers",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-elevator-escape"
+      ]
+    },
+    {
+      "id": "ws-rogers-aircraft-disable",
+      "type": "combat",
+      "description": "Rogers disables an aircraft blocking his exit.",
+      "participants": [
+        "steve-rogers",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-motorcycle-escape"
+      ]
+    },
+    {
+      "id": "ws-rogers-triskelion-departure",
+      "type": "departure",
+      "description": "Rogers escapes the Triskelion.",
+      "participants": [
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-aircraft-disable"
+      ]
+    },
+    {
+      "id": "ws-manhunt-order",
+      "type": "order",
+      "description": "SHIELD orders a search for Rogers.",
+      "participants": [
+        "shield",
+        "strike-team",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-triskelion-departure"
+      ]
+    },
+    {
+      "id": "ws-sharon-manhunt-objection",
+      "type": "objection",
+      "description": "Carter challenges the justification for the search.",
+      "participants": [
+        "sharon-carter",
+        "shield",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-manhunt-order"
+      ]
+    },
+    {
+      "id": "ws-rogers-fugitive-declaration",
+      "type": "declaration",
+      "description": "Rogers is declared a fugitive.",
+      "participants": [
+        "alexander-pierce",
+        "shield",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-manhunt-order"
+      ]
+    },
+    {
+      "id": "ws-romanoff-drive-recovery",
+      "type": "recovery",
+      "description": "Romanoff obtains the hidden drive.",
+      "participants": [
+        "natasha-romanoff",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-drive-concealment"
+      ]
+    },
+    {
+      "id": "ws-rogers-romanoff-reunion",
+      "type": "meeting",
+      "description": "Rogers confronts Romanoff after finding the drive missing.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-drive-recovery"
+      ]
+    },
+    {
+      "id": "ws-romanoff-winter-soldier-account",
+      "type": "account",
+      "description": "Romanoff describes intelligence accounts of the Winter Soldier.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-romanoff-reunion"
+      ]
+    },
+    {
+      "id": "ws-odessa-engineer-escort",
+      "type": "journey",
+      "description": "Romanoff escorts a nuclear engineer out of Iran.",
+      "participants": [
+        "natasha-romanoff",
+        "winter-soldier-nuclear-engineer"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "ws-odessa-ambush",
+      "type": "attack",
+      "description": "The Winter Soldier intercepts them near Odessa.",
+      "participants": [
+        "bucky-barnes",
+        "natasha-romanoff",
+        "winter-soldier-nuclear-engineer"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "ws-odessa-engineer-escort"
+      ]
+    },
+    {
+      "id": "ws-romanoff-odessa-injury",
+      "type": "injury",
+      "description": "The assassin wounds Romanoff as she shields the engineer.",
+      "participants": [
+        "bucky-barnes",
+        "natasha-romanoff"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "ws-odessa-ambush"
+      ]
+    },
+    {
+      "id": "ws-engineer-death",
+      "type": "death",
+      "description": "The engineer is killed in the attack.",
+      "participants": [
+        "bucky-barnes",
+        "winter-soldier-nuclear-engineer",
+        "natasha-romanoff"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "ws-odessa-ambush"
+      ]
+    },
+    {
+      "id": "ws-romanoff-rogers-alliance",
+      "type": "agreement",
+      "description": "Rogers and Romanoff agree to investigate the drive.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-winter-soldier-account"
+      ]
+    },
+    {
+      "id": "ws-insight-reactivation",
+      "type": "authorisation",
+      "description": "The Council authorises resumption of Project Insight.",
+      "participants": [
+        "world-security-council",
+        "alexander-pierce",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-delay-agreement",
+        "ws-fury-death-pronouncement"
+      ]
+    }
+  ]
+}

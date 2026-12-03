@@ -1,0 +1,267 @@
+{
+  "events": [
+    {
+      "id": "ws-rogers-fury-confrontation",
+      "type": "discussion",
+      "description": "Rogers challenges Fury over the conflicting mission objectives.",
+      "participants": [
+        "steve-rogers",
+        "nick-fury",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-ship-rescue"
+      ]
+    },
+    {
+      "id": "ws-insight-clearance-override",
+      "type": "authorisation",
+      "description": "Fury overrides access restrictions to admit Rogers.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-fury-confrontation"
+      ]
+    },
+    {
+      "id": "ws-insight-disclosure",
+      "type": "disclosure",
+      "description": "Fury shows Rogers the new carriers and describes their targeting network.",
+      "participants": [
+        "steve-rogers",
+        "nick-fury",
+        "project-insight",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie",
+        "winter-soldier-insight-satellites"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-bay",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-clearance-override"
+      ]
+    },
+    {
+      "id": "ws-insight-approval-account",
+      "type": "account",
+      "description": "Fury attributes the new programme to the New York attack.",
+      "participants": [
+        "nick-fury",
+        "world-security-council",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-bay",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-insight-disclosure"
+      ]
+    },
+    {
+      "id": "ws-insight-engine-account",
+      "type": "account",
+      "description": "Fury credits Stark with suggestions for improving propulsion.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-bay",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-insight-disclosure"
+      ]
+    },
+    {
+      "id": "ws-rogers-insight-objection",
+      "type": "objection",
+      "description": "Rogers objects to the pre-emptive use of force.",
+      "participants": [
+        "steve-rogers",
+        "nick-fury",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-bay",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-disclosure"
+      ]
+    },
+    {
+      "id": "ws-smithsonian-visit",
+      "type": "visit",
+      "description": "Rogers visits an exhibit documenting his wartime history.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "peggy-carter"
+      ],
+      "evidence": "observed",
+      "location": "smithsonian-captain-america-exhibit",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-insight-objection"
+      ]
+    },
+    {
+      "id": "ws-bucky-memorial-claim",
+      "type": "assertion",
+      "description": "The exhibit presents Barnes as having died in wartime.",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "smithsonian-captain-america-exhibit",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-smithsonian-visit"
+      ]
+    },
+    {
+      "id": "ws-peggy-interview-screening",
+      "type": "viewing",
+      "description": "Rogers watches archival footage of Carter.",
+      "participants": [
+        "steve-rogers",
+        "peggy-carter"
+      ],
+      "evidence": "observed",
+      "location": "smithsonian-captain-america-exhibit",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-smithsonian-visit"
+      ]
+    },
+    {
+      "id": "ws-peggy-husband-rescue-account",
+      "type": "account",
+      "description": "The interview credits Rogers with rescuing Carter's future husband.",
+      "participants": [
+        "peggy-carter",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "smithsonian-captain-america-exhibit",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-peggy-interview-screening"
+      ]
+    },
+    {
+      "id": "ws-peggy-visit",
+      "type": "visit",
+      "description": "Rogers visits the elderly Carter.",
+      "participants": [
+        "steve-rogers",
+        "peggy-carter"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-peggy-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-smithsonian-visit"
+      ]
+    },
+    {
+      "id": "ws-rogers-service-doubts",
+      "type": "discussion",
+      "description": "Rogers confides his doubts about serving SHIELD.",
+      "participants": [
+        "steve-rogers",
+        "peggy-carter",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-peggy-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-peggy-visit"
+      ]
+    },
+    {
+      "id": "ws-peggy-advice",
+      "type": "advice",
+      "description": "Carter encourages Rogers to find a new direction.",
+      "participants": [
+        "peggy-carter",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-peggy-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-peggy-visit"
+      ]
+    },
+    {
+      "id": "ws-peggy-memory-lapse",
+      "type": "episode",
+      "description": "Carter reacts as though newly discovering Rogers is alive.",
+      "participants": [
+        "peggy-carter",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-peggy-hospital",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-peggy-advice"
+      ]
+    }
+  ]
+}

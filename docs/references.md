@@ -14,5 +14,5 @@ The catalogue is an independently maintained editorial record. External research
 - Prefer verification against the production itself. Distinguish directly depicted details from reported accounts, calculations, assumptions and competing interpretations.
 - Record specific article links and primary scene evidence where useful; do not copy a timeline wholesale or treat an inferred date as directly observed.
 - Preserve contradictions, uncertainty and source limitations. Compare against existing records before proposing changes; reuse stable identities and avoid duplicate occurrences.
-- All factual enrichments, corrections and new catalogue events require explicit editorial approval. A reference addition alone does not approve any catalogue change.
+- Obtain explicit approval for production scope. Routine evidence-supported additions, corrections and enrichment within approved scope may proceed independently; escalate material ambiguity, unusual entities or events, significant evidence contradictions and ontology changes. A reference addition alone does not approve a new production.
 - Avoid unnecessary spoilers when consulting articles about productions not yet reviewed.

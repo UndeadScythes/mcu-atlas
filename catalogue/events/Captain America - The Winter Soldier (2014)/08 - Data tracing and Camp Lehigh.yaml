@@ -1,0 +1,381 @@
+{
+  "events": [
+    {
+      "id": "ws-mall-arrival",
+      "type": "arrival",
+      "description": "Rogers and Romanoff enter a shopping mall to analyse the drive.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-rogers-alliance"
+      ]
+    },
+    {
+      "id": "ws-drive-homing-warning",
+      "type": "warning",
+      "description": "Romanoff warns that accessing the drive will reveal their location.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-mall-arrival"
+      ]
+    },
+    {
+      "id": "ws-drive-decryption-attempt",
+      "type": "attempt",
+      "description": "Romanoff attempts to access the encrypted contents.",
+      "participants": [
+        "natasha-romanoff",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-mall-arrival"
+      ]
+    },
+    {
+      "id": "ws-drive-adaptive-defence",
+      "type": "discovery",
+      "description": "Romanoff identifies an adaptive program defending the data.",
+      "participants": [
+        "natasha-romanoff",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-drive-decryption-attempt"
+      ]
+    },
+    {
+      "id": "ws-drive-source-trace",
+      "type": "investigation",
+      "description": "Romanoff traces the data to New Jersey.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-drive-adaptive-defence"
+      ]
+    },
+    {
+      "id": "ws-mall-clerk-interaction",
+      "type": "deception",
+      "description": "The agents pose as an engaged couple when questioned by a clerk.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "winter-soldier-mall-employee"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-drive-decryption-attempt"
+      ]
+    },
+    {
+      "id": "ws-strike-mall-search",
+      "type": "search",
+      "description": "A SHIELD team searches the mall.",
+      "participants": [
+        "brock-rumlow",
+        "strike-team",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-drive-decryption-attempt"
+      ]
+    },
+    {
+      "id": "ws-mall-kiss-distraction",
+      "type": "deception",
+      "description": "Romanoff kisses Rogers to evade the searching agents.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "strike-team"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-strike-mall-search"
+      ]
+    },
+    {
+      "id": "ws-mall-escape",
+      "type": "escape",
+      "description": "The pair leave without being captured.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-mall",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-mall-kiss-distraction"
+      ]
+    },
+    {
+      "id": "ws-car-acquisition",
+      "type": "acquisition",
+      "description": "The agents take a car for their journey.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "washington-dc",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-mall-escape"
+      ]
+    },
+    {
+      "id": "ws-rogers-romanoff-trust-discussion",
+      "type": "discussion",
+      "description": "The agents discuss trust and identity.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-car-acquisition"
+      ]
+    },
+    {
+      "id": "ws-camp-lehigh-arrival",
+      "type": "arrival",
+      "description": "They reach Rogers's former training camp.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "camp-lehigh",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-drive-source-trace",
+        "ws-car-acquisition"
+      ]
+    },
+    {
+      "id": "ws-camp-memory",
+      "type": "recollection",
+      "description": "Rogers remembers training at the camp.",
+      "participants": [
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "camp-lehigh",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-camp-lehigh-arrival"
+      ]
+    },
+    {
+      "id": "ws-camp-building-anomaly",
+      "type": "discovery",
+      "description": "Rogers recognises a building whose placement contradicts military storage rules.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "camp-lehigh",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-camp-lehigh-arrival"
+      ]
+    },
+    {
+      "id": "ws-shield-office-discovery",
+      "type": "discovery",
+      "description": "They find an early SHIELD office with photographs of founders.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "shield",
+        "howard-stark",
+        "peggy-carter"
+      ],
+      "evidence": "observed",
+      "location": "camp-lehigh",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-camp-building-anomaly"
+      ]
+    },
+    {
+      "id": "ws-bunker-elevator-discovery",
+      "type": "discovery",
+      "description": "They locate a concealed elevator.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "camp-lehigh",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-shield-office-discovery"
+      ]
+    },
+    {
+      "id": "ws-bunker-entry",
+      "type": "arrival",
+      "description": "They descend to an underground computer installation.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "winter-soldier-zola-mainframe"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bunker-elevator-discovery"
+      ]
+    },
+    {
+      "id": "ws-mainframe-activation",
+      "type": "activation",
+      "description": "The agents activate the system using the drive.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "winter-soldier-zola-mainframe",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bunker-entry"
+      ]
+    },
+    {
+      "id": "ws-zola-identification",
+      "type": "revelation",
+      "description": "The system identifies the visitors and presents itself as Arnim Zola.",
+      "participants": [
+        "arnim-zola",
+        "winter-soldier-zola-mainframe",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-mainframe-activation"
+      ]
+    },
+    {
+      "id": "ws-zola-nationality-correction",
+      "type": "assertion",
+      "description": "Zola corrects Romanoff's description of his nationality.",
+      "participants": [
+        "arnim-zola",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-zola-identification"
+      ]
+    }
+  ]
+}

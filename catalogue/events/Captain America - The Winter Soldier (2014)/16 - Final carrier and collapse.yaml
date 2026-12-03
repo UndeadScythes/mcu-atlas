@@ -1,0 +1,555 @@
+{
+  "events": [
+    {
+      "id": "ws-charlie-barnes-confrontation",
+      "type": "combat",
+      "description": "Barnes confronts Rogers at the last carrier.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "winter-soldier-insight-carrier-charlie",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-charlie-boarding"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-appeal",
+      "type": "appeal",
+      "description": "Rogers appeals to Barnes to allow him to stop Insight.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-charlie-barnes-confrontation"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-fight",
+      "type": "combat",
+      "description": "The two fight over access to the final targeting system.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-barnes-appeal"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-injury",
+      "type": "injury",
+      "description": "Rogers injures Barnes while attempting to reach the controls.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-rogers-barnes-fight"
+      ]
+    },
+    {
+      "id": "ws-rogers-carrier-injury",
+      "type": "injury",
+      "description": "Rogers sustains wounds as Barnes attempts to stop him.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-rogers-barnes-fight"
+      ]
+    },
+    {
+      "id": "ws-insight-satellite-link",
+      "type": "activation",
+      "description": "The carriers reach the altitude required for synchronisation with the satellites.",
+      "participants": [
+        "project-insight",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie",
+        "winter-soldier-insight-satellites"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-launch"
+      ]
+    },
+    {
+      "id": "ws-insight-algorithm-deployment",
+      "type": "activation",
+      "description": "The targeting algorithm is deployed.",
+      "participants": [
+        "project-insight",
+        "zola-algorithm",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-satellite-link"
+      ]
+    },
+    {
+      "id": "ws-insight-target-assignment",
+      "type": "selection",
+      "description": "The carriers establish targets selected by the algorithm.",
+      "participants": [
+        "project-insight",
+        "zola-algorithm",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-algorithm-deployment"
+      ]
+    },
+    {
+      "id": "ws-charlie-blade-replacement",
+      "type": "replacement",
+      "description": "Rogers installs the final replacement blade before the intended targets are attacked.",
+      "participants": [
+        "steve-rogers",
+        "winter-soldier-insight-carrier-charlie",
+        "winter-soldier-replacement-blades"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-barnes-fight",
+        "ws-insight-target-assignment"
+      ]
+    },
+    {
+      "id": "ws-charlie-lock",
+      "type": "confirmation",
+      "description": "Hill confirms control of the last carrier.",
+      "participants": [
+        "maria-hill",
+        "winter-soldier-insight-carrier-charlie",
+        "winter-soldier-replacement-blades"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-charlie-blade-replacement"
+      ]
+    },
+    {
+      "id": "ws-rogers-fire-order",
+      "type": "order",
+      "description": "Rogers orders Hill to fire despite his remaining aboard a carrier.",
+      "participants": [
+        "steve-rogers",
+        "maria-hill",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-charlie-lock"
+      ]
+    },
+    {
+      "id": "ws-hill-carrier-retargeting",
+      "type": "control",
+      "description": "Hill redirects the carriers' weapons against one another.",
+      "participants": [
+        "maria-hill",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-fire-order"
+      ]
+    },
+    {
+      "id": "ws-insight-carriers-destroyed",
+      "type": "destruction",
+      "description": "The three carriers are destroyed in the resulting exchange.",
+      "participants": [
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "potomac-river",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-hill-carrier-retargeting"
+      ]
+    },
+    {
+      "id": "ws-insight-attack-prevention",
+      "type": "prevention",
+      "description": "The intended attack on the algorithm's selected targets is prevented.",
+      "participants": [
+        "project-insight",
+        "steve-rogers",
+        "sam-wilson",
+        "maria-hill",
+        "natasha-romanoff",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-hill-carrier-retargeting"
+      ]
+    },
+    {
+      "id": "ws-romanoff-pin-disablement",
+      "type": "deactivation",
+      "description": "Romanoff incapacitates herself momentarily to disable Pierce's device.",
+      "participants": [
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-pin-restraint"
+      ]
+    },
+    {
+      "id": "ws-pierce-death",
+      "type": "death",
+      "description": "Fury fatally shoots Pierce after Romanoff disables the device.",
+      "participants": [
+        "nick-fury",
+        "alexander-pierce",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-pin-disablement"
+      ]
+    },
+    {
+      "id": "ws-romanoff-recovery",
+      "type": "recovery",
+      "description": "Fury helps Romanoff recover consciousness.",
+      "participants": [
+        "natasha-romanoff",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-council-room",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-death"
+      ]
+    },
+    {
+      "id": "ws-carrier-triskelion-impact",
+      "type": "collision",
+      "description": "A falling carrier collides with the Triskelion during the collapse.",
+      "participants": [
+        "winter-soldier-insight-carrier-charlie",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-carriers-destroyed"
+      ]
+    },
+    {
+      "id": "ws-rumlow-injury",
+      "type": "injury",
+      "description": "Rumlow is caught in the destruction of the building.",
+      "participants": [
+        "brock-rumlow",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-carrier-triskelion-impact",
+        "ws-wilson-rumlow-confrontation"
+      ]
+    },
+    {
+      "id": "ws-wilson-helicopter-call",
+      "type": "communication",
+      "description": "Wilson calls for evacuation from the collapsing building.",
+      "participants": [
+        "sam-wilson",
+        "nick-fury",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-carrier-triskelion-impact"
+      ]
+    },
+    {
+      "id": "ws-wilson-helicopter-rescue",
+      "type": "rescue",
+      "description": "Wilson leaps from the building into the evacuation helicopter.",
+      "participants": [
+        "sam-wilson",
+        "natasha-romanoff",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-helicopter-call"
+      ]
+    },
+    {
+      "id": "ws-triskelion-evacuation",
+      "type": "escape",
+      "description": "Fury, Romanoff and Wilson depart the damaged headquarters by helicopter.",
+      "participants": [
+        "nick-fury",
+        "natasha-romanoff",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-helicopter-rescue"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-extraction",
+      "type": "rescue",
+      "description": "Rogers frees Barnes from debris on the failing carrier.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-carriers-destroyed"
+      ]
+    },
+    {
+      "id": "ws-rogers-refusal-to-fight",
+      "type": "refusal",
+      "description": "Rogers discards his shield and refuses to continue fighting Barnes.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-barnes-extraction"
+      ]
+    },
+    {
+      "id": "ws-barnes-final-attack",
+      "type": "combat",
+      "description": "Barnes continues attacking Rogers while struggling with his memories.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-refusal-to-fight"
+      ]
+    },
+    {
+      "id": "ws-rogers-friendship-appeal",
+      "type": "appeal",
+      "description": "Rogers invokes their lifelong friendship and Barnes's earlier promise.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-insight-carrier-charlie",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-final-attack"
+      ]
+    },
+    {
+      "id": "ws-rogers-potomac-fall",
+      "type": "fall",
+      "description": "Rogers falls from the collapsing carrier into the Potomac.",
+      "participants": [
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "potomac-river",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-friendship-appeal"
+      ]
+    },
+    {
+      "id": "ws-barnes-potomac-rescue",
+      "type": "rescue",
+      "description": "Barnes pulls the unconscious Rogers out of the river.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "potomac-river",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-potomac-fall"
+      ]
+    },
+    {
+      "id": "ws-barnes-departure",
+      "type": "departure",
+      "description": "Barnes leaves Rogers on the riverbank and departs.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "potomac-river",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-potomac-rescue"
+      ]
+    }
+  ]
+}

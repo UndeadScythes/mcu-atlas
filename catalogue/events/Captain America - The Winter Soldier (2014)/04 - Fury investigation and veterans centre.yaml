@@ -1,0 +1,196 @@
+{
+  "events": [
+    {
+      "id": "ws-fury-data-access",
+      "type": "attempt",
+      "description": "Fury attempts to access the ship's launch files.",
+      "participants": [
+        "nick-fury",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-data-delivery"
+      ]
+    },
+    {
+      "id": "ws-fury-decryption-failure",
+      "type": "failure",
+      "description": "The system refuses decryption.",
+      "participants": [
+        "nick-fury",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-data-access"
+      ]
+    },
+    {
+      "id": "ws-fury-override-refusal",
+      "type": "refusal",
+      "description": "The system cites Fury's own credentials in denying his override.",
+      "participants": [
+        "nick-fury",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-decryption-failure"
+      ]
+    },
+    {
+      "id": "ws-council-piracy-review",
+      "type": "meeting",
+      "description": "The Council questions the hijacking.",
+      "participants": [
+        "alexander-pierce",
+        "world-security-council",
+        "lemurian-star",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-batroc-ship-seizure"
+      ]
+    },
+    {
+      "id": "ws-fury-delay-request",
+      "type": "request",
+      "description": "Fury asks Pierce to postpone the launch.",
+      "participants": [
+        "nick-fury",
+        "alexander-pierce",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-override-refusal"
+      ]
+    },
+    {
+      "id": "ws-pierce-delay-agreement",
+      "type": "agreement",
+      "description": "Pierce agrees to seek a delay.",
+      "participants": [
+        "alexander-pierce",
+        "nick-fury",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "triskelion",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-delay-request"
+      ]
+    },
+    {
+      "id": "ws-wilson-group-session",
+      "type": "counselling",
+      "description": "Wilson leads a veterans' support group.",
+      "participants": [
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-va-centre",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-rogers-va-visit",
+      "type": "visit",
+      "description": "Rogers visits Wilson at work.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-va-centre",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-va-invitation"
+      ]
+    },
+    {
+      "id": "ws-riley-service-account",
+      "type": "account",
+      "description": "Wilson describes losing his former teammate.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "winter-soldier-riley"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-va-centre",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-va-visit"
+      ]
+    },
+    {
+      "id": "ws-riley-death",
+      "type": "death",
+      "description": "Riley dies during a military mission.",
+      "participants": [
+        "sam-wilson",
+        "winter-soldier-riley"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "ws-wilson-civilian-choice",
+      "type": "account",
+      "description": "Wilson explains his decision to leave the military and help veterans.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-va-centre",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-va-visit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "events": [
+    {
+      "id": "ws-zola-terminal-diagnosis",
+      "type": "diagnosis",
+      "description": "Zola reports receiving a terminal diagnosis in 1972.",
+      "participants": [
+        "arnim-zola"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "time": "1972"
+    },
+    {
+      "id": "ws-zola-mind-preservation",
+      "type": "transfer",
+      "description": "Zola claims his mind was preserved in the computer installation following his diagnosis.",
+      "participants": [
+        "arnim-zola",
+        "winter-soldier-zola-mainframe"
+      ],
+      "evidence": "reported",
+      "location": "winter-soldier-zola-bunker",
+      "follows": [
+        "ws-zola-terminal-diagnosis"
+      ]
+    },
+    {
+      "id": "ws-zola-bodily-death",
+      "type": "death",
+      "description": "Zola's biological body dies; the system claiming his identity persists.",
+      "participants": [
+        "arnim-zola"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "ws-zola-terminal-diagnosis"
+      ]
+    },
+    {
+      "id": "ws-zola-paperclip-recruitment",
+      "type": "recruitment",
+      "description": "Zola describes being recruited through Operation Paperclip after the war.",
+      "participants": [
+        "arnim-zola",
+        "shield"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "arnim-zola-allied-capture"
+      ]
+    },
+    {
+      "id": "ws-hydra-shield-infiltration",
+      "type": "infiltration",
+      "description": "A covert HYDRA network grows inside SHIELD after Zola's recruitment.",
+      "participants": [
+        "arnim-zola",
+        "shield",
+        "hydra"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "ws-zola-paperclip-recruitment"
+      ]
+    },
+    {
+      "id": "ws-hydra-instability-campaign",
+      "type": "campaign",
+      "description": "Zola claims HYDRA manipulated crises and wars over subsequent decades.",
+      "participants": [
+        "hydra",
+        "arnim-zola"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "ws-hydra-shield-infiltration"
+      ]
+    },
+    {
+      "id": "ws-zola-archive-display",
+      "type": "disclosure",
+      "description": "Zola displays archived information to substantiate HYDRA's survival.",
+      "participants": [
+        "arnim-zola",
+        "steve-rogers",
+        "natasha-romanoff",
+        "hydra",
+        "winter-soldier-zola-mainframe"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-zola-identification"
+      ]
+    },
+    {
+      "id": "ws-stark-death-hydra-suggestion",
+      "type": "assertion",
+      "description": "Zola's archival imagery implies HYDRA involvement in the Starks' deaths.",
+      "participants": [
+        "arnim-zola",
+        "howard-stark",
+        "maria-stark",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-zola-archive-display"
+      ]
+    },
+    {
+      "id": "ws-zola-algorithm-development",
+      "type": "creation",
+      "description": "Zola develops an algorithm used by Project Insight.",
+      "participants": [
+        "arnim-zola",
+        "zola-algorithm",
+        "project-insight"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "ws-zola-algorithm-disclosure",
+      "type": "disclosure",
+      "description": "Zola reveals that he wrote an algorithm for Insight.",
+      "participants": [
+        "arnim-zola",
+        "zola-algorithm",
+        "steve-rogers",
+        "natasha-romanoff",
+        "project-insight"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-zola-archive-display"
+      ]
+    },
+    {
+      "id": "ws-bunker-missile-detection",
+      "type": "detection",
+      "description": "Romanoff detects an incoming missile attributed to SHIELD.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-zola-algorithm-disclosure"
+      ]
+    },
+    {
+      "id": "ws-zola-stalling-revelation",
+      "type": "revelation",
+      "description": "Zola admits delaying the visitors until the missile arrives.",
+      "participants": [
+        "arnim-zola",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bunker-missile-detection"
+      ]
+    },
+    {
+      "id": "ws-bunker-destruction",
+      "type": "destruction",
+      "description": "The missile destroys the bunker and its computer installation.",
+      "participants": [
+        "winter-soldier-zola-mainframe",
+        "arnim-zola",
+        "steve-rogers",
+        "natasha-romanoff",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bunker-missile-detection"
+      ]
+    },
+    {
+      "id": "ws-bunker-escape",
+      "type": "escape",
+      "description": "Rogers protects Romanoff as they survive the collapse.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-zola-bunker",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bunker-destruction"
+      ]
+    },
+    {
+      "id": "ws-bunker-departure",
+      "type": "departure",
+      "description": "The fugitives escape the destroyed installation.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "camp-lehigh",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bunker-escape"
+      ]
+    }
+  ]
+}

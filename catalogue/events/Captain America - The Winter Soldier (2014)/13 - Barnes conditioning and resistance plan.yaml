@@ -1,0 +1,369 @@
+{
+  "events": [
+    {
+      "id": "ws-barnes-recovery-after-fall",
+      "type": "recovery",
+      "description": "Barnes is recovered after his wartime fall, as depicted in his memories.",
+      "participants": [
+        "bucky-barnes",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "unknown"
+    },
+    {
+      "id": "ws-barnes-cybernetic-arm-installation",
+      "type": "modification",
+      "description": "Barnes receives a prosthetic arm during experimentation.",
+      "participants": [
+        "bucky-barnes",
+        "winter-soldier-bucky-arm",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "ws-barnes-recovery-after-fall"
+      ]
+    },
+    {
+      "id": "ws-barnes-hydra-conditioning",
+      "type": "conditioning",
+      "description": "HYDRA subjects Barnes to coercive conditioning and experimentation.",
+      "participants": [
+        "bucky-barnes",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "ws-barnes-recovery-after-fall"
+      ]
+    },
+    {
+      "id": "ws-barnes-cryogenic-storage",
+      "type": "journey",
+      "description": "Barnes is held in suspended animation between periods of activity.",
+      "participants": [
+        "bucky-barnes",
+        "hydra"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "ws-barnes-past-recollection",
+      "type": "recollection",
+      "description": "Barnes experiences fragmentary memories of his recovery and experimentation.",
+      "participants": [
+        "bucky-barnes",
+        "arnim-zola",
+        "hydra",
+        "winter-soldier-bucky-arm"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-conditioning-facility",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-highway-ambush"
+      ]
+    },
+    {
+      "id": "ws-barnes-arm-servicing",
+      "type": "repair",
+      "description": "Personnel attend to Barnes's prosthetic arm.",
+      "participants": [
+        "bucky-barnes",
+        "winter-soldier-bucky-arm",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-conditioning-facility",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-past-recollection"
+      ]
+    },
+    {
+      "id": "ws-barnes-instability-report",
+      "type": "report",
+      "description": "Personnel report Barnes's instability to Pierce.",
+      "participants": [
+        "bucky-barnes",
+        "alexander-pierce",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-conditioning-facility",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-arm-servicing"
+      ]
+    },
+    {
+      "id": "ws-pierce-mission-report-demand",
+      "type": "order",
+      "description": "Pierce demands a report from Barnes.",
+      "participants": [
+        "alexander-pierce",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-conditioning-facility",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-instability-report"
+      ]
+    },
+    {
+      "id": "ws-barnes-rogers-memory",
+      "type": "recollection",
+      "description": "Barnes insists he recognised Rogers.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers",
+        "alexander-pierce"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-conditioning-facility",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-mission-report-demand"
+      ]
+    },
+    {
+      "id": "ws-pierce-mission-justification",
+      "type": "assertion",
+      "description": "Pierce justifies Barnes's coerced work in ideological terms.",
+      "participants": [
+        "alexander-pierce",
+        "bucky-barnes",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-conditioning-facility",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-rogers-memory"
+      ]
+    },
+    {
+      "id": "ws-pierce-memory-wipe-order",
+      "type": "order",
+      "description": "Pierce orders Barnes's memory wiped again.",
+      "participants": [
+        "alexander-pierce",
+        "bucky-barnes",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-conditioning-facility",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-mission-justification"
+      ]
+    },
+    {
+      "id": "ws-barnes-memory-wipe",
+      "type": "conditioning",
+      "description": "Personnel subject Barnes to another forced memory-erasure procedure.",
+      "participants": [
+        "bucky-barnes",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-conditioning-facility",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-memory-wipe-order"
+      ]
+    },
+    {
+      "id": "ws-insight-sabotage-plan",
+      "type": "planning",
+      "description": "Fury proposes replacing the carriers' targeting blades before they synchronise with satellites.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "maria-hill",
+        "winter-soldier-insight-carrier-alpha",
+        "winter-soldier-insight-carrier-bravo",
+        "winter-soldier-insight-carrier-charlie",
+        "winter-soldier-replacement-blades"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-survival-revelation"
+      ]
+    },
+    {
+      "id": "ws-rogers-shield-dissolution-proposal",
+      "type": "proposal",
+      "description": "Rogers insists on dismantling SHIELD as well as stopping Insight.",
+      "participants": [
+        "steve-rogers",
+        "nick-fury",
+        "shield",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-insight-sabotage-plan"
+      ]
+    },
+    {
+      "id": "ws-hill-support",
+      "type": "agreement",
+      "description": "Hill agrees with Rogers's plan.",
+      "participants": [
+        "maria-hill",
+        "steve-rogers",
+        "nick-fury"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-shield-dissolution-proposal"
+      ]
+    },
+    {
+      "id": "ws-fury-command-concession",
+      "type": "agreement",
+      "description": "Fury accepts Rogers's leadership of the operation.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "sam-wilson",
+        "natasha-romanoff",
+        "maria-hill"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-hill-support"
+      ]
+    },
+    {
+      "id": "ws-rogers-mother-funeral",
+      "type": "funeral",
+      "description": "Rogers attends his mother's funeral.",
+      "participants": [
+        "steve-rogers"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "ws-barnes-rogers-support",
+      "type": "offer",
+      "description": "Barnes offers Rogers a home and support after his mother's funeral.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "ws-rogers-mother-funeral"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-recollection",
+      "type": "recollection",
+      "description": "Rogers recalls Barnes's promise of friendship after his mother's death.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-shield-dissolution-proposal"
+      ]
+    },
+    {
+      "id": "ws-wilson-barnes-warning",
+      "type": "warning",
+      "description": "Wilson warns Rogers that he may have to stop Barnes rather than save him.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-barnes-recollection"
+      ]
+    },
+    {
+      "id": "ws-rogers-uniform-acquisition",
+      "type": "acquisition",
+      "description": "Rogers obtains the historic uniform displayed at the Smithsonian.",
+      "participants": [
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "smithsonian-captain-america-exhibit",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-barnes-recollection"
+      ]
+    }
+  ]
+}

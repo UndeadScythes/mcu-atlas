@@ -1,0 +1,399 @@
+{
+  "events": [
+    {
+      "id": "ws-highway-ambush",
+      "type": "attack",
+      "description": "The Winter Soldier and HYDRA personnel intercept the fugitives during transit.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "jasper-sitwell",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-access-plan"
+      ]
+    },
+    {
+      "id": "ws-sitwell-death",
+      "type": "death",
+      "description": "The assassin pulls Sitwell out of the car; Sitwell is struck by traffic.",
+      "participants": [
+        "bucky-barnes",
+        "jasper-sitwell"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-highway-ambush"
+      ]
+    },
+    {
+      "id": "ws-fugitive-car-crash",
+      "type": "collision",
+      "description": "The fugitives' vehicle is disabled during the ambush.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-death"
+      ]
+    },
+    {
+      "id": "ws-highway-fight",
+      "type": "combat",
+      "description": "The fugitives fight their attackers and seek to protect nearby civilians.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "bucky-barnes",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fugitive-car-crash"
+      ]
+    },
+    {
+      "id": "ws-romanoff-barnes-combat",
+      "type": "combat",
+      "description": "Romanoff confronts the Winter Soldier.",
+      "participants": [
+        "natasha-romanoff",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-highway-fight"
+      ]
+    },
+    {
+      "id": "ws-romanoff-injury",
+      "type": "injury",
+      "description": "Romanoff is wounded by the assassin.",
+      "participants": [
+        "natasha-romanoff",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-highway-fight"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-combat",
+      "type": "combat",
+      "description": "Rogers fights the assassin at close quarters.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "captain-america-vibranium-shield",
+        "winter-soldier-bucky-arm"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-highway-fight"
+      ]
+    },
+    {
+      "id": "ws-barnes-mask-removal",
+      "type": "revelation",
+      "description": "The assassin loses his mask during the fight.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-barnes-combat"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-recognition",
+      "type": "recognition",
+      "description": "Rogers recognises his former friend Barnes.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-mask-removal"
+      ]
+    },
+    {
+      "id": "ws-barnes-identity-nonrecognition",
+      "type": "reaction",
+      "description": "Barnes fails to recognise the name Rogers uses for him.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-barnes-recognition"
+      ]
+    },
+    {
+      "id": "ws-barnes-withdrawal",
+      "type": "escape",
+      "description": "Barnes leaves the scene after the confrontation.",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-barnes-identity-nonrecognition"
+      ]
+    },
+    {
+      "id": "ws-strike-fugitive-capture",
+      "type": "apprehension",
+      "description": "SHIELD personnel capture the three fugitives.",
+      "participants": [
+        "strike-team",
+        "brock-rumlow",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-highway",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-highway-fight"
+      ]
+    },
+    {
+      "id": "ws-rogers-barnes-survival-inference",
+      "type": "inference",
+      "description": "Rogers reasons that Zola's experiments enabled Barnes to survive his wartime fall.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "arnim-zola"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-strike-fugitive-capture"
+      ]
+    },
+    {
+      "id": "ws-hill-transport-infiltration",
+      "type": "infiltration",
+      "description": "Hill infiltrates the prisoners' transport to extract them.",
+      "participants": [
+        "maria-hill",
+        "strike-team",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-strike-fugitive-capture"
+      ]
+    },
+    {
+      "id": "ws-hill-prisoner-release",
+      "type": "rescue",
+      "description": "Hill frees the captives from the transport.",
+      "participants": [
+        "maria-hill",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-hill-transport-infiltration"
+      ]
+    },
+    {
+      "id": "ws-safehouse-arrival",
+      "type": "arrival",
+      "description": "Hill brings the fugitives to a concealed safehouse.",
+      "participants": [
+        "maria-hill",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-hill-prisoner-release"
+      ]
+    },
+    {
+      "id": "ws-romanoff-medical-treatment",
+      "type": "treatment",
+      "description": "Romanoff receives treatment for her wound.",
+      "participants": [
+        "natasha-romanoff",
+        "maria-hill"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-safehouse-arrival"
+      ]
+    },
+    {
+      "id": "ws-fury-survival-revelation",
+      "type": "revelation",
+      "description": "The fugitives discover Fury alive and recovering from his injuries.",
+      "participants": [
+        "nick-fury",
+        "maria-hill",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-safehouse-arrival"
+      ]
+    },
+    {
+      "id": "ws-fury-tetrodotoxin-administration",
+      "type": "treatment",
+      "description": "Fury uses a substance that greatly slows his pulse to simulate death.",
+      "participants": [
+        "nick-fury",
+        "tetrodotoxin-b"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      }
+    },
+    {
+      "id": "ws-fury-death-deception-account",
+      "type": "account",
+      "description": "Fury explains how and why he faked his death.",
+      "participants": [
+        "nick-fury",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "tetrodotoxin-b"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-fury-safehouse",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-fury-survival-revelation"
+      ]
+    },
+    {
+      "id": "ws-banner-tetrodotoxin-development",
+      "type": "creation",
+      "description": "Fury attributes development of the substance to Banner's stress research.",
+      "participants": [
+        "bruce-banner",
+        "tetrodotoxin-b"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    }
+  ]
+}

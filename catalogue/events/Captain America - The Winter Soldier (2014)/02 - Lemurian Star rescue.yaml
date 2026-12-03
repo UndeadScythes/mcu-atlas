@@ -1,0 +1,286 @@
+{
+  "events": [
+    {
+      "id": "ws-ship-rescue",
+      "type": "rescue",
+      "description": "Rogers leads the operation to free the crew.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "brock-rumlow",
+        "strike-team",
+        "jasper-sitwell",
+        "georges-batroc",
+        "lemurian-star"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rescue-role-assignment"
+      ]
+    },
+    {
+      "id": "ws-rogers-airdrop",
+      "type": "arrival",
+      "description": "Rogers boards the ship after jumping from the transport.",
+      "participants": [
+        "steve-rogers",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "partOf": [
+        "ws-ship-rescue"
+      ]
+    },
+    {
+      "id": "ws-rogers-deck-sweep",
+      "type": "combat",
+      "description": "Rogers subdues mercenaries on deck.",
+      "participants": [
+        "steve-rogers",
+        "captain-america-vibranium-shield",
+        "georges-batroc"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-airdrop"
+      ],
+      "partOf": [
+        "ws-ship-rescue"
+      ]
+    },
+    {
+      "id": "ws-strike-boarding",
+      "type": "boarding",
+      "description": "The other agents board the ship.",
+      "participants": [
+        "brock-rumlow",
+        "strike-team",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-airdrop"
+      ],
+      "partOf": [
+        "ws-ship-rescue"
+      ]
+    },
+    {
+      "id": "ws-romanoff-engine-combat",
+      "type": "combat",
+      "description": "Romanoff defeats the engine-room guards.",
+      "participants": [
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-strike-boarding"
+      ],
+      "partOf": [
+        "ws-ship-rescue"
+      ]
+    },
+    {
+      "id": "ws-engine-room-secured",
+      "type": "capture",
+      "description": "Romanoff secures the engine room.",
+      "participants": [
+        "natasha-romanoff",
+        "lemurian-star"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-engine-combat"
+      ]
+    },
+    {
+      "id": "ws-hostage-recovery",
+      "type": "rescue",
+      "description": "Rumlow's team frees the hostages.",
+      "participants": [
+        "brock-rumlow",
+        "strike-team",
+        "jasper-sitwell"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-strike-boarding"
+      ],
+      "partOf": [
+        "ws-ship-rescue"
+      ]
+    },
+    {
+      "id": "ws-hostage-extraction",
+      "type": "evacuation",
+      "description": "The liberated hostages move toward evacuation.",
+      "participants": [
+        "brock-rumlow",
+        "strike-team",
+        "jasper-sitwell"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-hostage-recovery"
+      ]
+    },
+    {
+      "id": "ws-romanoff-data-copy",
+      "type": "copying",
+      "description": "Romanoff copies the ship's data onto a portable drive.",
+      "participants": [
+        "natasha-romanoff",
+        "winter-soldier-data-drive",
+        "lemurian-star"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-engine-room-secured",
+        "ws-fury-data-mission"
+      ]
+    },
+    {
+      "id": "ws-batroc-rogers-fight",
+      "type": "combat",
+      "description": "Rogers confronts and fights Batroc.",
+      "participants": [
+        "steve-rogers",
+        "georges-batroc",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-deck-sweep"
+      ],
+      "partOf": [
+        "ws-ship-rescue"
+      ]
+    },
+    {
+      "id": "ws-rogers-data-discovery",
+      "type": "discovery",
+      "description": "Rogers finds Romanoff copying data rather than supporting the rescue.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-batroc-rogers-fight",
+        "ws-romanoff-data-copy"
+      ]
+    },
+    {
+      "id": "ws-rogers-romanoff-dispute",
+      "type": "disagreement",
+      "description": "Rogers objects to the undisclosed assignment.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-data-discovery"
+      ]
+    },
+    {
+      "id": "ws-batroc-escape",
+      "type": "escape",
+      "description": "Batroc escapes after distracting the agents with an explosive.",
+      "participants": [
+        "georges-batroc",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "lemurian-star",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-rogers-data-discovery"
+      ]
+    },
+    {
+      "id": "ws-data-delivery",
+      "type": "transfer",
+      "description": "The extracted data reaches Fury.",
+      "participants": [
+        "natasha-romanoff",
+        "nick-fury",
+        "winter-soldier-data-drive"
+      ],
+      "evidence": "inferred",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-data-copy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "events": [
+    {
+      "id": "ws-pierce-asset-summons",
+      "type": "order",
+      "description": "Pierce summons HYDRA's assassin after the destruction of the bunker.",
+      "participants": [
+        "alexander-pierce",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bunker-destruction"
+      ]
+    },
+    {
+      "id": "ws-pierce-barnes-meeting",
+      "type": "meeting",
+      "description": "The Winter Soldier meets Pierce at his residence.",
+      "participants": [
+        "alexander-pierce",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-pierce-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-asset-summons"
+      ]
+    },
+    {
+      "id": "ws-pierce-kill-order",
+      "type": "order",
+      "description": "Pierce orders Barnes to eliminate the fugitives.",
+      "participants": [
+        "alexander-pierce",
+        "bucky-barnes",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-pierce-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-barnes-meeting"
+      ]
+    },
+    {
+      "id": "ws-renata-return",
+      "type": "arrival",
+      "description": "Pierce's housekeeper returns unexpectedly for her phone.",
+      "participants": [
+        "winter-soldier-renata",
+        "alexander-pierce",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-pierce-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-kill-order"
+      ]
+    },
+    {
+      "id": "ws-renata-death",
+      "type": "death",
+      "description": "Pierce kills Renata after she sees the assassin.",
+      "participants": [
+        "alexander-pierce",
+        "winter-soldier-renata",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-pierce-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-renata-return"
+      ]
+    },
+    {
+      "id": "ws-wilson-refuge",
+      "type": "shelter",
+      "description": "Wilson allows the fugitives to shelter at his home.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-wilson-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-bunker-departure"
+      ]
+    },
+    {
+      "id": "ws-romanoff-disillusionment",
+      "type": "discussion",
+      "description": "Romanoff expresses disillusionment after learning SHIELD was infiltrated.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "shield"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-wilson-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-refuge"
+      ]
+    },
+    {
+      "id": "ws-rogers-trust-reaffirmation",
+      "type": "discussion",
+      "description": "Rogers reassures Romanoff that he trusts her.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-wilson-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-romanoff-disillusionment"
+      ]
+    },
+    {
+      "id": "ws-pierce-leadership-inference",
+      "type": "inference",
+      "description": "The fugitives identify Pierce as a likely HYDRA leader.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "alexander-pierce",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-wilson-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-refuge"
+      ]
+    },
+    {
+      "id": "ws-sitwell-interrogation-plan",
+      "type": "planning",
+      "description": "The fugitives plan to question Sitwell about the algorithm.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "jasper-sitwell"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-wilson-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-pierce-leadership-inference"
+      ]
+    },
+    {
+      "id": "ws-wilson-service-file",
+      "type": "disclosure",
+      "description": "Wilson shows documentation of his former military role and equipment.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "natasha-romanoff",
+        "winter-soldier-riley",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-wilson-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-sitwell-interrogation-plan"
+      ]
+    },
+    {
+      "id": "ws-wilson-bakhmala-mission",
+      "type": "mission",
+      "description": "Wilson and Riley participate in the Khalid Khandil mission at Bakhmala.",
+      "participants": [
+        "sam-wilson",
+        "winter-soldier-riley",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "ws-wilson-assistance-offer",
+      "type": "agreement",
+      "description": "Wilson volunteers to assist the fugitives.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-wilson-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-service-file"
+      ]
+    },
+    {
+      "id": "ws-wingpack-location-disclosure",
+      "type": "disclosure",
+      "description": "Wilson identifies Fort Meade as the location of the remaining wingpack.",
+      "participants": [
+        "sam-wilson",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "location": "winter-soldier-wilson-house",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wilson-assistance-offer"
+      ]
+    },
+    {
+      "id": "ws-wingpack-acquisition",
+      "type": "acquisition",
+      "description": "The team obtains a Falcon wingpack before the Sitwell interrogation.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-falcon-wingpack"
+      ],
+      "evidence": "inferred",
+      "location": "fort-meade",
+      "time": {
+        "start": "2013",
+        "end": "2014"
+      },
+      "follows": [
+        "ws-wingpack-location-disclosure"
+      ]
+    }
+  ]
+}

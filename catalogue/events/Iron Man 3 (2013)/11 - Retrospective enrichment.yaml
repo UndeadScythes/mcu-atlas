@@ -1,0 +1,165 @@
+{
+  "entities": [
+    {
+      "id": "vice-president-rodriguez",
+      "type": "character",
+      "name": "Vice President Rodriguez"
+    }
+  ],
+  "events": [
+    {
+      "id": "im3-brandt-death",
+      "type": "death",
+      "description": "Brandt dies during the confrontation in Rose Hill.",
+      "participants": [
+        "ellen-brandt"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im3-brandt-explosion"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im3-savin-death",
+      "type": "death",
+      "description": "Savin dies during the confrontation aboard the presidential aircraft.",
+      "participants": [
+        "eric-savin"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im3-savin-defeat"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im3-killian-death",
+      "type": "death",
+      "description": "Killian dies following Pepper's intervention.",
+      "participants": [
+        "aldrich-killian"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im3-pepper-killian-defeat"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im3-pepper-abduction",
+      "type": "abduction",
+      "description": "Killian takes Pepper captive with Maya's assistance.",
+      "participants": [
+        "aldrich-killian",
+        "pepper-potts",
+        "maya-hansen"
+      ],
+      "evidence": "inferred",
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im3-trevor-arrest",
+      "type": "arrest",
+      "description": "Trevor is taken into custody.",
+      "participants": [
+        "trevor-slattery"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im3-norco-battle"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im3-vice-president-arrest",
+      "type": "arrest",
+      "description": "The vice president is taken into custody.",
+      "participants": [
+        "vice-president-rodriguez"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im3-norco-battle"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im3-happy-awakens",
+      "type": "recovery",
+      "description": "Happy regains consciousness in hospital.",
+      "participants": [
+        "happy-hogan"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im3-happy-hospitalisation"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im3-killian-mandarin-claim",
+      "type": "claim",
+      "description": "Killian claims the Mandarin identity during his confrontation with Stark.",
+      "participants": [
+        "aldrich-killian",
+        "tony-stark",
+        "mandarin-fabricated-persona"
+      ],
+      "evidence": "inferred",
+      "follows": [
+        "im3-killian-survives-detonation"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending."
+        ]
+      }
+    },
+    {
+      "id": "im3-davis-explosion",
+      "type": "explosion",
+      "description": "An earlier explosion in Rose Hill is associated with Chad Davis.",
+      "participants": [
+        "chad-davis",
+        "extremis",
+        "rose-hill-tennessee"
+      ],
+      "evidence": "inferred",
+      "metadata": {
+        "editorialNotes": [
+          "Retrospective source: https://en.wikipedia.org/wiki/Iron_Man_3 ; dialogue cross-check: https://movies.fandom.com/wiki/Iron_Man_3/Transcript. Direct film verification pending.",
+          "Predates the Rose Hill investigation; exact date not assigned."
+        ]
+      }
+    }
+  ]
+}

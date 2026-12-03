@@ -1,0 +1,168 @@
+{
+  "entities": [
+    {
+      "id": "miami",
+      "type": "location",
+      "name": "Miami"
+    },
+    {
+      "id": "aim-miami-compound",
+      "type": "location",
+      "name": "A.I.M. Miami compound"
+    },
+    {
+      "id": "extremis-trial-recordings",
+      "type": "artefact",
+      "name": "Extremis trial recordings"
+    }
+  ],
+  "events": [
+    {
+      "id": "im3-stark-aim-records",
+      "type": "investigation",
+      "description": "Tony accesses recordings of Extremis human trials.",
+      "participants": [
+        "tony-stark",
+        "extremis-trial-recordings",
+        "extremis"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-extremis-instability-discovery",
+      "type": "discovery",
+      "description": "Tony learns from the recordings that Extremis recipients can become unstable and explode.",
+      "participants": [
+        "tony-stark",
+        "extremis-trial-recordings",
+        "extremis"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-aim-records"
+      ]
+    },
+    {
+      "id": "im3-stark-miami-lead",
+      "type": "discovery",
+      "description": "Tony traces the Mandarin operation to Miami.",
+      "participants": [
+        "tony-stark",
+        "mandarin-fabricated-persona"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-rhodes-investigation",
+      "type": "investigation",
+      "description": "Rhodes investigates leads concerning the Mandarin.",
+      "participants": [
+        "james-rhodes",
+        "mandarin-fabricated-persona"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-anxiety-harley-call",
+      "type": "conversation",
+      "description": "Harley encourages Tony to use his engineering abilities when Tony becomes anxious without his functioning armour.",
+      "participants": [
+        "harley-keener",
+        "tony-stark"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-equipment-construction",
+      "type": "construction",
+      "description": "Tony constructs improvised equipment for infiltrating the compound.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-anxiety-harley-call"
+      ]
+    },
+    {
+      "id": "im3-stark-miami-journey",
+      "type": "journey",
+      "description": "Tony travels to Miami.",
+      "participants": [
+        "tony-stark"
+      ],
+      "location": "miami",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-compound-infiltration",
+      "type": "infiltration",
+      "description": "Tony infiltrates the compound using his improvised equipment.",
+      "participants": [
+        "tony-stark"
+      ],
+      "location": "aim-miami-compound",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-miami-journey"
+      ]
+    },
+    {
+      "id": "im3-stark-trevor-encounter",
+      "type": "encounter",
+      "description": "Tony encounters Trevor Slattery at the compound.",
+      "participants": [
+        "tony-stark",
+        "trevor-slattery"
+      ],
+      "location": "aim-miami-compound",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-compound-infiltration"
+      ]
+    },
+    {
+      "id": "im3-trevor-explains-portrayal",
+      "type": "conversation",
+      "description": "Trevor explains that he is an actor employed to portray the Mandarin.",
+      "participants": [
+        "trevor-slattery",
+        "tony-stark",
+        "mandarin-fabricated-persona"
+      ],
+      "location": "aim-miami-compound",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-trevor-encounter"
+      ]
+    },
+    {
+      "id": "im3-stark-mandarin-deception-discovery",
+      "type": "discovery",
+      "description": "Tony learns that the apparent terrorist leader is a fabricated identity.",
+      "participants": [
+        "tony-stark",
+        "trevor-slattery",
+        "mandarin-fabricated-persona"
+      ],
+      "location": "aim-miami-compound",
+      "evidence": "observed",
+      "follows": [
+        "im3-trevor-explains-portrayal"
+      ]
+    },
+    {
+      "id": "im3-stark-compound-capture",
+      "type": "capture",
+      "description": "Tony is captured at the compound.",
+      "participants": [
+        "tony-stark"
+      ],
+      "location": "aim-miami-compound",
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-mandarin-deception-discovery"
+      ]
+    }
+  ]
+}

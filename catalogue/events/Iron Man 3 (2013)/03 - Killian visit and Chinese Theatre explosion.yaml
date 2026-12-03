@@ -1,0 +1,183 @@
+{
+  "entities": [
+    {
+      "id": "advanced-idea-mechanics",
+      "type": "organisation",
+      "name": "Advanced Idea Mechanics",
+      "aliases": [
+        "A.I.M."
+      ]
+    },
+    {
+      "id": "eric-savin",
+      "type": "character",
+      "name": "Eric Savin"
+    },
+    {
+      "id": "jack-taggart",
+      "type": "character",
+      "name": "Jack Taggart"
+    },
+    {
+      "id": "chinese-theatre",
+      "type": "location",
+      "name": "TCL Chinese Theatre"
+    },
+    {
+      "id": "extremis",
+      "type": "substance",
+      "name": "Extremis"
+    }
+  ],
+  "events": [
+    {
+      "id": "im3-killian-stark-industries-visit",
+      "type": "visit",
+      "description": "Killian visits Stark Industries to meet Pepper Potts.",
+      "participants": [
+        "aldrich-killian",
+        "pepper-potts",
+        "stark-industries"
+      ],
+      "location": "stark-industries-headquarters",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-killian-brain-demonstration",
+      "type": "demonstration",
+      "description": "Killian shows Pepper a visualisation of his brain and discusses the potential of Extremis.",
+      "participants": [
+        "aldrich-killian",
+        "pepper-potts",
+        "extremis"
+      ],
+      "location": "stark-industries-headquarters",
+      "evidence": "observed",
+      "follows": [
+        "im3-killian-stark-industries-visit"
+      ]
+    },
+    {
+      "id": "im3-pepper-rejects-proposal",
+      "type": "decision",
+      "description": "Pepper declines Killian's proposal because of its potential military applications.",
+      "participants": [
+        "pepper-potts",
+        "aldrich-killian"
+      ],
+      "location": "stark-industries-headquarters",
+      "evidence": "observed",
+      "follows": [
+        "im3-killian-brain-demonstration"
+      ]
+    },
+    {
+      "id": "im3-happy-savin-suspicion",
+      "type": "observation",
+      "description": "Happy becomes suspicious of Killian's associate Savin.",
+      "participants": [
+        "happy-hogan",
+        "eric-savin"
+      ],
+      "location": "stark-industries-headquarters",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-happy-follows-savin",
+      "type": "pursuit",
+      "description": "Happy follows Savin to the Chinese Theatre.",
+      "participants": [
+        "happy-hogan",
+        "eric-savin"
+      ],
+      "location": "chinese-theatre",
+      "evidence": "observed",
+      "follows": [
+        "im3-happy-savin-suspicion"
+      ]
+    },
+    {
+      "id": "im3-savin-taggart-meeting",
+      "type": "encounter",
+      "description": "Savin meets Taggart outside the theatre.",
+      "participants": [
+        "eric-savin",
+        "jack-taggart"
+      ],
+      "location": "chinese-theatre",
+      "evidence": "observed",
+      "follows": [
+        "im3-happy-follows-savin"
+      ]
+    },
+    {
+      "id": "im3-happy-savin-confrontation",
+      "type": "confrontation",
+      "description": "Happy confronts Savin and a physical struggle follows.",
+      "participants": [
+        "happy-hogan",
+        "eric-savin"
+      ],
+      "location": "chinese-theatre",
+      "evidence": "observed",
+      "follows": [
+        "im3-savin-taggart-meeting"
+      ]
+    },
+    {
+      "id": "im3-taggart-instability",
+      "type": "medical-event",
+      "description": "Taggart exhibits extreme heat and loses control of his Extremis-enhanced condition.",
+      "participants": [
+        "jack-taggart",
+        "extremis"
+      ],
+      "location": "chinese-theatre",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-chinese-theatre-explosion",
+      "type": "explosion",
+      "description": "Taggart explodes outside the theatre.",
+      "participants": [
+        "jack-taggart",
+        "extremis"
+      ],
+      "location": "chinese-theatre",
+      "evidence": "observed",
+      "follows": [
+        "im3-taggart-instability"
+      ]
+    },
+    {
+      "id": "im3-happy-explosion-injury",
+      "type": "injury",
+      "description": "Happy is severely injured in the explosion.",
+      "participants": [
+        "happy-hogan"
+      ],
+      "location": "chinese-theatre",
+      "evidence": "observed",
+      "follows": [
+        "im3-chinese-theatre-explosion"
+      ],
+      "causedBy": [
+        "im3-chinese-theatre-explosion"
+      ]
+    },
+    {
+      "id": "im3-savin-explosion-survival",
+      "type": "survival",
+      "description": "Savin survives the explosion and recovers from his injuries.",
+      "participants": [
+        "eric-savin",
+        "extremis"
+      ],
+      "location": "chinese-theatre",
+      "evidence": "observed",
+      "follows": [
+        "im3-chinese-theatre-explosion"
+      ]
+    }
+  ]
+}

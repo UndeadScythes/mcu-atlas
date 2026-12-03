@@ -3,7 +3,7 @@ import type {Catalogue,RecordData} from './catalogue';
 import {parsePeriod,infinityRank,infinityLabel} from './chronology';
 export type Association={event:RecordData;ids:string[]};
 export type WorldlineGroup={label:string;universe:string;calendar?:string;first:number;last:number;rows:Association[]};
-export function projectWorldlines(c:Catalogue,selected:string[],newest=true){
+export function projectWorldlines(c:Catalogue,selected:string[],newest=false){
  const associations=new Map<string,Association>();
  for(const id of new Set(selected)){
   const entity=c.byId.get(id);

@@ -59,7 +59,7 @@ export function projectChronology(events:RecordData[]){
 // Relative ordering is an independent projection within a displayed calendar bucket.
 // Only explicit follows edges within a comparable recorded context are considered.
 export type RelativeGroup<T>={items:T[];layers:T[][];linked:boolean;cyclic:boolean;edges:{before:string;after:string}[]};
-export function relativeGroups<T>(items:readonly T[],event:(item:T)=>RecordData,newest=true):RelativeGroup<T>[]{
+export function relativeGroups<T>(items:readonly T[],event:(item:T)=>RecordData,newest=false):RelativeGroup<T>[]{
  const byId=new Map(items.map(item=>[event(item).id,item]));
  const neighbors=new Map<string,Set<string>>(),out=new Map<string,Set<string>>(),incoming=new Map<string,Set<string>>();
  for(const id of byId.keys()){neighbors.set(id,new Set());out.set(id,new Set());incoming.set(id,new Set())}

@@ -9,7 +9,10 @@ describe('Multiverse URL fragments',()=>{
   for(const hash of ['','#steve-rogers','#multiverse','#multiverse%3Ffoo'])expect(parseWorldlineHash(hash)).toBeNull();
  });
  it('defaults safely for empty or unsupported options',()=>{
+  expect(defaultWorldlineOptions().newest).toBe(false);
   expect(parseWorldlineHash('#multiverse?direction=invalid&shared=yes')).toEqual(defaultWorldlineOptions());
+  expect(parseWorldlineHash('#multiverse?entity=a')?.newest).toBe(false);
+  expect(parseWorldlineHash('#multiverse?direction=newest')?.newest).toBe(true);
  });
  it('deduplicates and limits selections while retaining their order',()=>{
   expect(parseWorldlineHash('#multiverse?entity=a&entity=a&entity=&entity=b&entity=c&entity=d&entity=e&entity=f&entity=g&entity=h&entity=i')?.ids).toEqual(['a','b','c','d','e','f','g','h']);

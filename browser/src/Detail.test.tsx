@@ -84,3 +84,10 @@ it('shows variant navigation with independent identity links',()=>{
  expect(window.location.hash).toBe('#hero-b');
  window.location.hash='';
 });
+
+ it('renders linked history events earlier to later by default',()=>{
+  const occurrence=(id:string,time:string,follows:string[]=[])=>({id,_kind:'event',description:id,participants:['e'],time,follows});
+  const graph=indexCatalogue([entity,occurrence('later','2008',['earlier']),occurrence('earliest','1945'),occurrence('earlier','2008'),occurrence('latest','2010')]);
+  const {container}=render(<Detail record={entity} c={graph} id="e"/>);
+  expect(Array.from(container.querySelectorAll('.timeline-event > a')).map(a=>a.textContent)).toEqual(['earliest','earlier','later','latest']);
+ });

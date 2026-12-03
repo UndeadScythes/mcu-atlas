@@ -1,10 +1,10 @@
 export type WorldlineOptions={ids:string[];newest:boolean;sharedOnly:boolean};
-export const defaultWorldlineOptions=():WorldlineOptions=>({ids:[],newest:true,sharedOnly:false});
+export const defaultWorldlineOptions=():WorldlineOptions=>({ids:[],newest:false,sharedOnly:false});
 const prefix='#multiverse?';
 export function parseWorldlineHash(hash:string):WorldlineOptions|null{
  if(!hash.startsWith(prefix))return null;
  const p=new URLSearchParams(hash.slice(prefix.length));
- return {ids:[...new Set(p.getAll('entity').filter(id=>id.trim()))].slice(0,8),newest:p.get('direction')!=='oldest',sharedOnly:p.get('shared')==='1'};
+ return {ids:[...new Set(p.getAll('entity').filter(id=>id.trim()))].slice(0,8),newest:p.get('direction')==='newest',sharedOnly:p.get('shared')==='1'};
 }
 export function worldlineHash(options:WorldlineOptions){
  const p=new URLSearchParams();

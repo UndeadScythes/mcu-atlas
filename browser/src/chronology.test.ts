@@ -35,15 +35,15 @@ describe('precision-aware calendar projection',()=>{
 
 describe('relative chronology groups',()=>{
  const e=(id:string,follows:string[]=[],universe='u'):RecordData=>({id,_kind:'event',follows,universe});
- it('groups chains with newest first and keeps unrelated records separate',()=>{
+ it('groups chains with oldest first and keeps unrelated records separate',()=>{
   const records=[e('a'),e('x'),e('c',['b']),e('b',['a'])];
   const groups=relativeGroups(records,r=>r);
-  expect(groups.map(g=>g.items.map(r=>r.id))).toEqual([['c','b','a'],['x']]);
-  expect(relativeGroups(records,r=>r,false)[0].items.map(r=>r.id)).toEqual(['a','b','c']);
+  expect(groups.map(g=>g.items.map(r=>r.id))).toEqual([['a','b','c'],['x']]);
+  expect(relativeGroups(records,r=>r,true)[0].items.map(r=>r.id)).toEqual(['c','b','a']);
  });
  it('preserves branching constraints without ordering siblings',()=>{
   const groups=relativeGroups([e('a'),e('b',['a']),e('c',['a'])],r=>r);
-  expect(groups[0].layers[0].map(r=>r.id).sort()).toEqual(['b','c']);
+  expect(groups[0].layers[1].map(r=>r.id).sort()).toEqual(['b','c']);
   expect(groups[0].edges).toHaveLength(2);
  });
  it('does not connect different universes or hidden records',()=>{

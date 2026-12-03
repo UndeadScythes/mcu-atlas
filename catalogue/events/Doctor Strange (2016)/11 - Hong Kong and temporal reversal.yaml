@@ -1,0 +1,250 @@
+{
+  "events": [
+    {
+      "id": "ds-hong-kong-defence",
+      "type": "defence",
+      "description": "Wong and other sorcerers defend the Hong Kong Sanctum against the zealots.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "wong",
+        "masters-of-the-mystic-arts",
+        "ds-hong-kong-sanctum"
+      ],
+      "follows": [
+        "ds-london-destruction"
+      ]
+    },
+    {
+      "id": "ds-hong-kong-attack",
+      "type": "attack",
+      "description": "The zealots attack the remaining Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "wong",
+        "ds-hong-kong-sanctum"
+      ],
+      "follows": [
+        "ds-ny-attack"
+      ]
+    },
+    {
+      "id": "ds-hong-kong-fall",
+      "type": "destruction",
+      "description": "The Hong Kong Sanctum is destroyed in the attack.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "ds-hong-kong-sanctum",
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-hong-kong-attack"
+      ],
+      "notes": "Destruction is subsequently reversed; no terminal lifecycle reference."
+    },
+    {
+      "id": "ds-wong-reversed-death",
+      "type": "death",
+      "description": "Wong is found dead following the attack; this outcome is subsequently reversed.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "wong"
+      ],
+      "follows": [
+        "ds-hong-kong-fall"
+      ],
+      "notes": "Outcome is reversed by temporal manipulation; not a definitive death lifecycle reference."
+    },
+    {
+      "id": "ds-dark-incursion",
+      "type": "incursion",
+      "description": "The Dark Dimension begins engulfing the surrounding area.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "dormammu",
+        "dark-dimension"
+      ],
+      "follows": [
+        "ds-hong-kong-fall"
+      ]
+    },
+    {
+      "id": "ds-hong-kong-arrival",
+      "type": "arrival",
+      "description": "Strange and Mordo arrive to find devastation.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-hong-kong-travel",
+        "ds-hong-kong-fall"
+      ]
+    },
+    {
+      "id": "ds-wong-discovery",
+      "type": "discovery",
+      "description": "The pair find Wong's body.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo",
+        "wong"
+      ],
+      "follows": [
+        "ds-hong-kong-arrival",
+        "ds-wong-reversed-death"
+      ]
+    },
+    {
+      "id": "ds-time-reversal",
+      "type": "temporal-manipulation",
+      "description": "Strange uses the Eye to reverse the destruction around them.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "follows": [
+        "ds-wong-discovery"
+      ]
+    },
+    {
+      "id": "ds-mordo-exemption",
+      "type": "intervention",
+      "description": "Mordo is able to act while the surrounding events run backwards.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "ds-time-reversal"
+      ]
+    },
+    {
+      "id": "ds-wong-restoration",
+      "type": "restoration",
+      "description": "The reversal restores Wong to life and Strange allows him to act independently of the reversing surroundings.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "wong",
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "follows": [
+        "ds-time-reversal"
+      ]
+    },
+    {
+      "id": "ds-reverse-combat",
+      "type": "combat",
+      "description": "The defenders fight the zealots amid reversing destruction.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo",
+        "wong",
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-wong-restoration"
+      ]
+    },
+    {
+      "id": "ds-zealot-exemption",
+      "type": "intervention",
+      "description": "The zealots break free of the surrounding temporal reversal.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-time-reversal"
+      ]
+    },
+    {
+      "id": "ds-reversal-interruption",
+      "type": "interruption",
+      "description": "The reversal is interrupted before the threat is fully resolved.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "stephen-strange",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "ds-reverse-combat"
+      ]
+    },
+    {
+      "id": "ds-strange-realisation",
+      "type": "decision",
+      "description": "Strange realises that introducing time to Dormammu's realm may provide leverage.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "dormammu",
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "follows": [
+        "ds-reversal-interruption"
+      ]
+    },
+    {
+      "id": "ds-dark-dimension-entry",
+      "type": "journey",
+      "description": "Strange enters the Dark Dimension to confront Dormammu.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "dark-dimension",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone",
+        "dormammu"
+      ],
+      "follows": [
+        "ds-strange-realisation"
+      ]
+    }
+  ]
+}

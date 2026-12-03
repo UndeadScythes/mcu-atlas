@@ -1,0 +1,236 @@
+{
+  "events": [
+    {
+      "id": "ds-rehab",
+      "type": "rehabilitation",
+      "description": "Strange undertakes physical rehabilitation to regain hand function.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "new-york-city",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-surgical-limitation"
+      ]
+    },
+    {
+      "id": "ds-treatment-search",
+      "type": "investigation",
+      "description": "Strange pursues further experimental treatment options.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "new-york-city",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-rehab"
+      ]
+    },
+    {
+      "id": "ds-financial-loss",
+      "type": "loss",
+      "description": "Strange spends much of his resources seeking recovery.",
+      "evidence": "inferred",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "new-york-city",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-treatment-search"
+      ]
+    },
+    {
+      "id": "ds-palmer-support",
+      "type": "discussion",
+      "description": "Palmer encourages Strange to find a life beyond his former work.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-strange-apartment",
+      "participants": [
+        "christine-palmer",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-treatment-search"
+      ]
+    },
+    {
+      "id": "ds-palmer-argument",
+      "type": "dispute",
+      "description": "Strange lashes out at Palmer and rejects her support.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-strange-apartment",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-palmer-support"
+      ]
+    },
+    {
+      "id": "ds-pangborn-lead",
+      "type": "disclosure",
+      "description": "A therapist tells Strange of a formerly paralysed patient who can now walk.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "new-york-city",
+      "participants": [
+        "stephen-strange",
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-rehab"
+      ]
+    },
+    {
+      "id": "ds-record-review",
+      "type": "investigation",
+      "description": "Strange examines Pangborn's medical records.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "new-york-city",
+      "participants": [
+        "stephen-strange",
+        "jonathan-pangborn",
+        "ds-pangborn-record"
+      ],
+      "follows": [
+        "ds-pangborn-lead"
+      ]
+    },
+    {
+      "id": "ds-pangborn-injury",
+      "type": "injury",
+      "description": "Pangborn previously suffered a severe spinal injury resulting in paralysis.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "jonathan-pangborn"
+      ]
+    },
+    {
+      "id": "ds-pangborn-kamar-taj",
+      "type": "journey",
+      "description": "Pangborn sought help at Kamar-Taj after conventional treatment failed.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "kamar-taj",
+      "participants": [
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-pangborn-injury"
+      ]
+    },
+    {
+      "id": "ds-pangborn-magic-training",
+      "type": "training",
+      "description": "Pangborn learned to use mystical power to overcome his impairment.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "kamar-taj",
+      "participants": [
+        "jonathan-pangborn",
+        "masters-of-the-mystic-arts"
+      ],
+      "follows": [
+        "ds-pangborn-kamar-taj"
+      ]
+    },
+    {
+      "id": "ds-pangborn-mobility",
+      "type": "recovery",
+      "description": "Pangborn regained the ability to walk using mystical power.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-pangborn-magic-training"
+      ]
+    },
+    {
+      "id": "ds-pangborn-meeting",
+      "type": "meeting",
+      "description": "Strange finds Pangborn playing basketball and asks about his recovery.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-basketball-court",
+      "participants": [
+        "stephen-strange",
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-record-review",
+        "ds-pangborn-mobility"
+      ]
+    },
+    {
+      "id": "ds-kamar-taj-lead",
+      "type": "disclosure",
+      "description": "Pangborn directs Strange to Kamar-Taj.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-basketball-court",
+      "participants": [
+        "jonathan-pangborn",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-pangborn-meeting"
+      ]
+    },
+    {
+      "id": "ds-nepal-journey",
+      "type": "journey",
+      "description": "Strange travels to Kathmandu to find Kamar-Taj.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kathmandu",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-kamar-taj-lead"
+      ]
+    }
+  ]
+}

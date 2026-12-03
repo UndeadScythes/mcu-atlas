@@ -1,0 +1,333 @@
+{
+  "events": [
+    {
+      "id": "ds-kathmandu-search",
+      "type": "search",
+      "description": "Strange asks people in Kathmandu for directions to Kamar-Taj.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-kathmandu-street",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-nepal-journey"
+      ]
+    },
+    {
+      "id": "ds-mugging",
+      "type": "attack",
+      "description": "Men attack Strange and attempt to take his watch.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-kathmandu-street",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-watch"
+      ],
+      "follows": [
+        "ds-kathmandu-search"
+      ]
+    },
+    {
+      "id": "ds-watch-damage",
+      "type": "damage",
+      "description": "Strange's watch is damaged in the encounter.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-kathmandu-street",
+      "participants": [
+        "ds-strange-watch",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-mugging"
+      ]
+    },
+    {
+      "id": "ds-mordo-rescue",
+      "type": "rescue",
+      "description": "Mordo intervenes and rescues Strange.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-kathmandu-street",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-mugging"
+      ]
+    },
+    {
+      "id": "ds-watch-return",
+      "type": "transfer",
+      "description": "Mordo returns the damaged watch.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-kathmandu-street",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange",
+        "ds-strange-watch"
+      ],
+      "follows": [
+        "ds-mordo-rescue"
+      ]
+    },
+    {
+      "id": "ds-kamar-taj-entry",
+      "type": "arrival",
+      "description": "Mordo leads Strange into Kamar-Taj.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-watch-return"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-meeting",
+      "type": "meeting",
+      "description": "Strange meets the Ancient One.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "ancient-one",
+        "stephen-strange",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-kamar-taj-entry"
+      ]
+    },
+    {
+      "id": "ds-healing-discussion",
+      "type": "discussion",
+      "description": "The Ancient One explains that Pangborn's recovery involved more than conventional medicine.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "ancient-one",
+        "stephen-strange",
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-ancient-one-meeting"
+      ]
+    },
+    {
+      "id": "ds-strange-scepticism",
+      "type": "dispute",
+      "description": "Strange rejects the explanation as unscientific.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-healing-discussion"
+      ]
+    },
+    {
+      "id": "ds-astral-separation",
+      "type": "experience",
+      "description": "The Ancient One forces Strange to experience separation from his physical body.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "ancient-one",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-strange-scepticism"
+      ]
+    },
+    {
+      "id": "ds-astral-return",
+      "type": "experience",
+      "description": "Strange returns to ordinary bodily awareness.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-astral-separation"
+      ]
+    },
+    {
+      "id": "ds-dimensional-demonstration",
+      "type": "experience",
+      "description": "The Ancient One exposes Strange to a succession of extraordinary realms and experiences.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "ancient-one",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-astral-return"
+      ]
+    },
+    {
+      "id": "ds-demonstration-return",
+      "type": "experience",
+      "description": "Strange returns to his ordinary surroundings after the demonstration.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-dimensional-demonstration"
+      ]
+    },
+    {
+      "id": "ds-training-request",
+      "type": "request",
+      "description": "Strange asks to be taught.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-demonstration-return"
+      ]
+    },
+    {
+      "id": "ds-rejection",
+      "type": "decision",
+      "description": "The Ancient One refuses Strange's initial request and has him removed.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "ancient-one",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-training-request"
+      ]
+    },
+    {
+      "id": "ds-strange-wait",
+      "type": "waiting",
+      "description": "Strange remains outside seeking admission.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-rejection"
+      ]
+    },
+    {
+      "id": "ds-mordo-advocacy",
+      "type": "discussion",
+      "description": "Mordo argues for giving Strange an opportunity despite the risk of another Kaecilius.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "karl-mordo",
+        "ancient-one",
+        "stephen-strange",
+        "kaecilius"
+      ],
+      "follows": [
+        "ds-strange-wait"
+      ]
+    },
+    {
+      "id": "ds-admission",
+      "type": "admission",
+      "description": "Strange is admitted for training.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "ancient-one",
+        "karl-mordo",
+        "stephen-strange",
+        "masters-of-the-mystic-arts"
+      ],
+      "follows": [
+        "ds-mordo-advocacy"
+      ]
+    }
+  ]
+}

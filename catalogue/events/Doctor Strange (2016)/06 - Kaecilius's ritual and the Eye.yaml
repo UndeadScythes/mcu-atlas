@@ -1,0 +1,261 @@
+{
+  "events": [
+    {
+      "id": "ds-kaecilius-history",
+      "type": "account",
+      "description": "Kaecilius formerly studied with the Ancient One and later departed in disillusionment.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "kamar-taj",
+      "participants": [
+        "ancient-one",
+        "karl-mordo",
+        "kaecilius"
+      ]
+    },
+    {
+      "id": "ds-ritual-study",
+      "type": "study",
+      "description": "Kaecilius and the zealots use the stolen pages to prepare a ritual.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "unknown",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "ds-stolen-pages",
+        "ds-dormammu-ritual"
+      ],
+      "follows": [
+        "ds-zealot-escape"
+      ]
+    },
+    {
+      "id": "ds-dormammu-invocation",
+      "type": "ritual",
+      "description": "The zealots invoke Dormammu and draw power from the Dark Dimension.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "unknown",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "dormammu",
+        "ds-dormammu-ritual"
+      ],
+      "follows": [
+        "ds-ritual-study"
+      ]
+    },
+    {
+      "id": "ds-zealot-transformation",
+      "type": "transformation",
+      "description": "The zealots display bodily changes after the ritual.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "unknown",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "dormammu"
+      ],
+      "follows": [
+        "ds-dormammu-invocation"
+      ],
+      "causedBy": [
+        "ds-dormammu-invocation"
+      ]
+    },
+    {
+      "id": "ds-eye-taking",
+      "type": "acquisition",
+      "description": "Strange takes the Eye of Agamotto to experiment with its powers.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-relic-chamber",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "ds-cagliostro-discovery"
+      ]
+    },
+    {
+      "id": "ds-eye-study",
+      "type": "study",
+      "description": "Strange consults the Book of Cagliostro and activates the Eye.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto",
+        "ds-book-cagliostro"
+      ],
+      "follows": [
+        "ds-eye-taking"
+      ]
+    },
+    {
+      "id": "ds-apple-reversal",
+      "type": "experiment",
+      "description": "Strange manipulates the condition of an apple by reversing and advancing time locally.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "ds-eye-study"
+      ]
+    },
+    {
+      "id": "ds-page-restoration-experiment",
+      "type": "experiment",
+      "description": "Strange temporarily restores the missing pages and accesses the forbidden text.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto",
+        "ds-book-cagliostro",
+        "ds-stolen-pages"
+      ],
+      "follows": [
+        "ds-apple-reversal"
+      ]
+    },
+    {
+      "id": "ds-experiment-interruption",
+      "type": "intervention",
+      "description": "Mordo and Wong stop Strange's experiment.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "karl-mordo",
+        "wong",
+        "stephen-strange",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "ds-page-restoration-experiment"
+      ]
+    },
+    {
+      "id": "ds-time-warning",
+      "type": "warning",
+      "description": "They warn that temporal manipulation may produce paradoxes and other dangerous effects.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "karl-mordo",
+        "wong",
+        "stephen-strange",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "ds-experiment-interruption"
+      ]
+    },
+    {
+      "id": "ds-sanctum-history",
+      "type": "account",
+      "description": "Wong describes Agamotto's establishment of a system of three protective Sanctums.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "wong",
+        "stephen-strange",
+        "ds-agamotto",
+        "masters-of-the-mystic-arts"
+      ]
+    },
+    {
+      "id": "ds-sanctum-establishment",
+      "type": "formation",
+      "description": "Agamotto established the Sanctums according to Wong's account.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "earth",
+      "participants": [
+        "ds-agamotto",
+        "masters-of-the-mystic-arts",
+        "new-york-sanctum",
+        "ds-london-sanctum",
+        "ds-hong-kong-sanctum"
+      ]
+    },
+    {
+      "id": "ds-dormammu-explanation",
+      "type": "account",
+      "description": "Wong explains the Dark Dimension and Dormammu's threat to Earth.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "wong",
+        "stephen-strange",
+        "dormammu"
+      ],
+      "follows": [
+        "ds-sanctum-history"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-longevity",
+      "type": "account",
+      "description": "Mordo describes the Ancient One's centuries-long life without explaining her method.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange",
+        "ancient-one"
+      ]
+    }
+  ]
+}

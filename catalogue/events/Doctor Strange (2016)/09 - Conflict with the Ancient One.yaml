@@ -1,0 +1,255 @@
+{
+  "events": [
+    {
+      "id": "ds-mordo-ancient-arrival",
+      "type": "arrival",
+      "description": "Mordo and the Ancient One reach the Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "karl-mordo",
+        "ancient-one"
+      ]
+    },
+    {
+      "id": "ds-sanctum-guardian-offer",
+      "type": "appointment",
+      "description": "The Ancient One assigns Strange responsibility for the New York Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "ancient-one",
+        "stephen-strange",
+        "masters-of-the-mystic-arts"
+      ],
+      "follows": [
+        "ds-ny-return",
+        "ds-mordo-ancient-arrival"
+      ]
+    },
+    {
+      "id": "ds-strange-resistance",
+      "type": "dispute",
+      "description": "Strange resists becoming a combatant and killing others.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "ancient-one",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-sanctum-guardian-offer"
+      ]
+    },
+    {
+      "id": "ds-dark-power-accusation",
+      "type": "accusation",
+      "description": "Strange challenges the Ancient One about her use of Dark Dimension power.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "ancient-one",
+        "karl-mordo",
+        "dormammu"
+      ],
+      "follows": [
+        "ds-kaecilius-argument"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-departure",
+      "type": "departure",
+      "description": "The Ancient One leaves the discussion.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-dark-power-accusation"
+      ]
+    },
+    {
+      "id": "ds-mordo-loyalty",
+      "type": "discussion",
+      "description": "Mordo expresses his loyalty to the Ancient One and rejects Strange's accusation.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-ancient-one-departure"
+      ]
+    },
+    {
+      "id": "ds-zealot-return",
+      "type": "attack",
+      "description": "Kaecilius and followers renew their assault.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "stephen-strange",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-kaecilius-escape"
+      ]
+    },
+    {
+      "id": "ds-mirror-transfer",
+      "type": "journey",
+      "description": "Strange draws the combatants into the Mirror Dimension to protect the ordinary city.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "mirror-dimension",
+      "participants": [
+        "stephen-strange",
+        "kaecilius",
+        "ds-zealots",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-zealot-return"
+      ]
+    },
+    {
+      "id": "ds-mirror-city-combat",
+      "type": "combat",
+      "description": "The combatants fight through the distorted cityscape.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "mirror-dimension",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo",
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-mirror-transfer"
+      ]
+    },
+    {
+      "id": "ds-zealot-advantage",
+      "type": "discovery",
+      "description": "The zealots' Dark Dimension power gives them an advantage within the Mirror Dimension.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "mirror-dimension",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo",
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-mirror-city-combat"
+      ]
+    },
+    {
+      "id": "ds-ring-loss",
+      "type": "loss",
+      "description": "Strange loses access to his sling ring during the encounter.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "mirror-dimension",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-sling-ring"
+      ],
+      "follows": [
+        "ds-mirror-city-combat"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-rescue",
+      "type": "intervention",
+      "description": "The Ancient One intervenes to protect Strange and Mordo.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "mirror-dimension",
+      "participants": [
+        "ancient-one",
+        "stephen-strange",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-zealot-advantage"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-mark",
+      "type": "discovery",
+      "description": "The Ancient One displays a mark associated with the Dark Dimension, confirming Mordo's concern.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "mirror-dimension",
+      "participants": [
+        "ancient-one",
+        "karl-mordo",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-ancient-one-rescue"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-wounding",
+      "type": "injury",
+      "description": "Kaecilius mortally wounds the Ancient One.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "mirror-dimension",
+      "participants": [
+        "ancient-one",
+        "kaecilius"
+      ],
+      "follows": [
+        "ds-ancient-one-rescue"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-fall",
+      "type": "fall",
+      "description": "The Ancient One falls into the ordinary city.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-city",
+      "participants": [
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-ancient-one-wounding"
+      ]
+    },
+    {
+      "id": "ds-hospital-transport",
+      "type": "journey",
+      "description": "Strange brings the wounded Ancient One to the hospital.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-ancient-one-fall"
+      ]
+    }
+  ]
+}

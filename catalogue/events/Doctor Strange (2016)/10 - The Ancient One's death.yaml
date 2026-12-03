@@ -1,0 +1,150 @@
+{
+  "events": [
+    {
+      "id": "ds-ancient-one-treatment",
+      "type": "treatment",
+      "description": "The hospital team attempts to treat the Ancient One.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "ancient-one",
+        "stephen-strange",
+        "christine-palmer",
+        "ds-nicodemus-west"
+      ],
+      "follows": [
+        "ds-hospital-transport"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-astral-departure",
+      "type": "experience",
+      "description": "Strange encounters the Ancient One outside their ordinary bodily awareness as her life ends.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "ancient-one",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-ancient-one-treatment"
+      ],
+      "notes": "Experience occurs during bodily treatment; no separate character or consciousness identity asserted."
+    },
+    {
+      "id": "ds-final-conversation",
+      "type": "discussion",
+      "description": "She explains her choices, the limits of her foresight, and Pangborn's use of magic to walk.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "ancient-one",
+        "stephen-strange",
+        "karl-mordo",
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-ancient-one-astral-departure"
+      ]
+    },
+    {
+      "id": "ds-last-advice",
+      "type": "instruction",
+      "description": "The Ancient One urges Strange to work with Mordo and to look beyond his own interests.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "ancient-one",
+        "stephen-strange",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-final-conversation"
+      ]
+    },
+    {
+      "id": "ds-ancient-one-death",
+      "type": "death",
+      "description": "The Ancient One dies despite the treatment.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "ancient-one",
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-last-advice",
+        "ds-ancient-one-treatment"
+      ]
+    },
+    {
+      "id": "ds-palmer-farewell",
+      "type": "discussion",
+      "description": "Strange and Palmer speak before he leaves to confront the threat.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-ancient-one-death"
+      ]
+    },
+    {
+      "id": "ds-mordo-reassessment",
+      "type": "discussion",
+      "description": "Mordo struggles with the revelation about the Ancient One.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-ancient-one-death"
+      ]
+    },
+    {
+      "id": "ds-hong-kong-decision",
+      "type": "decision",
+      "description": "Strange convinces Mordo to help defend the remaining Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo",
+        "wong"
+      ],
+      "follows": [
+        "ds-mordo-reassessment"
+      ]
+    },
+    {
+      "id": "ds-hong-kong-travel",
+      "type": "journey",
+      "description": "The two travel to Hong Kong.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "ds-hong-kong-decision"
+      ]
+    }
+  ]
+}

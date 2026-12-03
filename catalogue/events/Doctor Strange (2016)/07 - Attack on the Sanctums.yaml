@@ -1,0 +1,243 @@
+{
+  "events": [
+    {
+      "id": "ds-london-attack",
+      "type": "attack",
+      "description": "Kaecilius's followers attack the London Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-london-sanctum",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "ds-london-sanctum"
+      ],
+      "follows": [
+        "ds-dormammu-invocation"
+      ]
+    },
+    {
+      "id": "ds-london-destruction",
+      "type": "destruction",
+      "description": "The London Sanctum falls during the attack.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-london-sanctum",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "ds-london-sanctum"
+      ],
+      "follows": [
+        "ds-london-attack"
+      ],
+      "causedBy": [
+        "ds-london-attack"
+      ]
+    },
+    {
+      "id": "ds-kamar-taj-blast",
+      "type": "explosion",
+      "description": "The attack sends a blast through the linked Sanctum doorway.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo",
+        "wong"
+      ],
+      "follows": [
+        "ds-london-destruction"
+      ]
+    },
+    {
+      "id": "ds-strange-ny-transfer",
+      "type": "journey",
+      "description": "Strange is thrown through the doorway into the New York Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-kamar-taj-blast"
+      ]
+    },
+    {
+      "id": "ds-sanctum-investigation",
+      "type": "investigation",
+      "description": "Strange explores the unfamiliar Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-strange-ny-transfer"
+      ]
+    },
+    {
+      "id": "ds-ny-attack",
+      "type": "attack",
+      "description": "The zealots attack the New York Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "ds-daniel-drumm",
+        "new-york-sanctum"
+      ],
+      "follows": [
+        "ds-london-destruction"
+      ]
+    },
+    {
+      "id": "ds-drumm-death",
+      "type": "death",
+      "description": "Kaecilius kills the Sanctum's guardian.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "kaecilius",
+        "ds-daniel-drumm"
+      ],
+      "follows": [
+        "ds-ny-attack"
+      ]
+    },
+    {
+      "id": "ds-strange-ny-combat",
+      "type": "combat",
+      "description": "Strange confronts the attackers.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-drumm-death"
+      ]
+    },
+    {
+      "id": "ds-cloak-intervention",
+      "type": "intervention",
+      "description": "The Cloak of Levitation intervenes to protect Strange.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "cloak-of-levitation",
+        "stephen-strange",
+        "kaecilius"
+      ],
+      "partOf": [
+        "ds-strange-ny-combat"
+      ]
+    },
+    {
+      "id": "ds-cloak-selection",
+      "type": "attachment",
+      "description": "The Cloak attaches itself to Strange and assists him during the encounter.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "cloak-of-levitation"
+      ],
+      "follows": [
+        "ds-cloak-intervention"
+      ],
+      "notes": "The Cloak is self-moving and repeatedly separates; do not assert a lasting spatial dependency."
+    },
+    {
+      "id": "ds-relic-restraint",
+      "type": "capture",
+      "description": "Strange uses a relic to immobilise Kaecilius.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "kaecilius",
+        "ds-crimson-bands",
+        "cloak-of-levitation"
+      ],
+      "follows": [
+        "ds-cloak-intervention"
+      ]
+    },
+    {
+      "id": "ds-kaecilius-argument",
+      "type": "discussion",
+      "description": "Kaecilius argues that Dormammu offers eternal life and accuses the Ancient One of hypocrisy.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "kaecilius",
+        "stephen-strange",
+        "dormammu",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-relic-restraint"
+      ]
+    },
+    {
+      "id": "ds-strange-stabbing",
+      "type": "injury",
+      "description": "A surviving zealot stabs Strange during the confrontation.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "ds-lucian"
+      ],
+      "follows": [
+        "ds-kaecilius-argument"
+      ]
+    },
+    {
+      "id": "ds-strange-hospital-portal",
+      "type": "journey",
+      "description": "Strange opens a portal and reaches the hospital for emergency treatment.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-sling-ring",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-strange-stabbing"
+      ]
+    },
+    {
+      "id": "ds-kaecilius-escape",
+      "type": "escape",
+      "description": "Kaecilius escapes his restraint.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-relic-restraint"
+      ]
+    }
+  ]
+}

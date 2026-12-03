@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "ds-library-infiltration",
+      "type": "infiltration",
+      "description": "Kaecilius and his followers enter the Kamar-Taj library.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-library",
+      "participants": [
+        "kaecilius",
+        "ds-zealots"
+      ]
+    },
+    {
+      "id": "ds-librarian-restraint",
+      "type": "capture",
+      "description": "The intruders restrain the librarian.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-library",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "ds-former-librarian"
+      ],
+      "follows": [
+        "ds-library-infiltration"
+      ]
+    },
+    {
+      "id": "ds-librarian-death",
+      "type": "death",
+      "description": "The librarian is killed.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-library",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "ds-former-librarian"
+      ],
+      "follows": [
+        "ds-librarian-restraint"
+      ]
+    },
+    {
+      "id": "ds-page-removal",
+      "type": "decoupling",
+      "description": "Kaecilius cuts the pages containing the forbidden ritual from the book.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-library",
+      "participants": [
+        "kaecilius",
+        "ds-book-cagliostro",
+        "ds-stolen-pages"
+      ],
+      "follows": [
+        "ds-librarian-death"
+      ],
+      "version": 1,
+      "parent": "ds-book-cagliostro",
+      "child": "ds-stolen-pages",
+      "notes": "No separately established earlier assembly boundary."
+    },
+    {
+      "id": "ds-ancient-one-intervention",
+      "type": "interception",
+      "description": "The Ancient One intervenes against the thieves.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-library",
+      "participants": [
+        "ancient-one",
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-page-removal"
+      ]
+    },
+    {
+      "id": "ds-zealot-portal-flight",
+      "type": "journey",
+      "description": "The thieves escape through a portal into London.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "london",
+      "participants": [
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-ancient-one-intervention"
+      ]
+    },
+    {
+      "id": "ds-london-mirror-combat",
+      "type": "combat",
+      "description": "The Ancient One pursues the thieves and fights them in the altered cityscape.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "mirror-dimension",
+      "participants": [
+        "ancient-one",
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-zealot-portal-flight"
+      ]
+    },
+    {
+      "id": "ds-zealot-escape",
+      "type": "escape",
+      "description": "Kaecilius and surviving followers escape with the pages.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "ds-stolen-pages"
+      ],
+      "follows": [
+        "ds-london-mirror-combat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "events": [
+    {
+      "id": "ds-surgery",
+      "type": "treatment",
+      "description": "Strange undertakes a difficult neurosurgical procedure after challenging West's assessment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "ds-nicodemus-west",
+        "christine-palmer"
+      ]
+    },
+    {
+      "id": "ds-palmer-discussion",
+      "type": "discussion",
+      "description": "Strange and Palmer discuss their professional and personal relationship.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-surgery"
+      ]
+    },
+    {
+      "id": "ds-event-preparation",
+      "type": "preparation",
+      "description": "Strange prepares to attend a professional event.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-strange-apartment",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-watch"
+      ],
+      "follows": [
+        "ds-palmer-discussion"
+      ]
+    },
+    {
+      "id": "ds-drive",
+      "type": "journey",
+      "description": "Strange drives toward the event.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-crash-road",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-car"
+      ],
+      "follows": [
+        "ds-event-preparation"
+      ]
+    },
+    {
+      "id": "ds-patient-call",
+      "type": "communication",
+      "description": "Billy describes possible patients to Strange while he is travelling.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-crash-road",
+      "participants": [
+        "stephen-strange",
+        "ds-billy"
+      ],
+      "follows": [
+        "ds-drive"
+      ]
+    },
+    {
+      "id": "ds-car-crash",
+      "type": "accident",
+      "description": "Strange loses control of his car and crashes.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-crash-road",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-car"
+      ],
+      "follows": [
+        "ds-patient-call"
+      ]
+    },
+    {
+      "id": "ds-hand-injuries",
+      "type": "injury",
+      "description": "Strange sustains serious injuries to both hands.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-crash-road",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-car-crash"
+      ],
+      "causedBy": [
+        "ds-car-crash"
+      ]
+    },
+    {
+      "id": "ds-emergency-treatment",
+      "type": "treatment",
+      "description": "Strange receives surgery following the crash.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-hand-injuries"
+      ]
+    },
+    {
+      "id": "ds-hospital-awakening",
+      "type": "awakening",
+      "description": "Strange awakens in hospital and sees the condition of his hands.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-emergency-treatment"
+      ]
+    },
+    {
+      "id": "ds-injury-discussion",
+      "type": "disclosure",
+      "description": "Palmer explains the duration and severity of the surgical treatment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-hospital-awakening"
+      ]
+    },
+    {
+      "id": "ds-surgical-limitation",
+      "type": "discovery",
+      "description": "Strange learns that his hands cannot perform surgery as before.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-hospital-awakening"
+      ]
+    }
+  ]
+}

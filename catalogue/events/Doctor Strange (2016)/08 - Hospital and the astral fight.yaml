@@ -1,0 +1,154 @@
+{
+  "events": [
+    {
+      "id": "ds-palmer-emergency",
+      "type": "treatment",
+      "description": "Palmer begins emergency treatment of Strange's wound.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "christine-palmer",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-strange-hospital-portal"
+      ]
+    },
+    {
+      "id": "ds-strange-astral-guidance",
+      "type": "experience",
+      "description": "Strange's astral manifestation assists Palmer in treating his physical body.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-palmer-emergency"
+      ]
+    },
+    {
+      "id": "ds-lucian-pursuit",
+      "type": "journey",
+      "description": "The zealot follows Strange to the hospital.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "ds-lucian"
+      ]
+    },
+    {
+      "id": "ds-astral-combat",
+      "type": "combat",
+      "description": "Strange fights the zealot in astral form.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "astral-dimension",
+      "participants": [
+        "stephen-strange",
+        "ds-lucian"
+      ],
+      "follows": [
+        "ds-strange-astral-guidance",
+        "ds-lucian-pursuit"
+      ]
+    },
+    {
+      "id": "ds-resuscitation",
+      "type": "treatment",
+      "description": "Palmer applies electrical resuscitation during the emergency.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "christine-palmer",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-palmer-emergency"
+      ]
+    },
+    {
+      "id": "ds-astral-energy",
+      "type": "intervention",
+      "description": "Strange uses the energy associated with resuscitation during the astral encounter.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "astral-dimension",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer",
+        "ds-lucian"
+      ],
+      "follows": [
+        "ds-resuscitation"
+      ],
+      "partOf": [
+        "ds-astral-combat"
+      ]
+    },
+    {
+      "id": "ds-zealot-defeat",
+      "type": "defeat",
+      "description": "Strange defeats the zealot's astral manifestation.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "astral-dimension",
+      "participants": [
+        "stephen-strange",
+        "ds-lucian"
+      ],
+      "follows": [
+        "ds-astral-energy"
+      ]
+    },
+    {
+      "id": "ds-strange-bodily-return",
+      "type": "recovery",
+      "description": "Strange returns to ordinary bodily awareness following the fight.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-zealot-defeat"
+      ]
+    },
+    {
+      "id": "ds-palmer-explanation",
+      "type": "discussion",
+      "description": "Strange attempts to explain his changed circumstances to Palmer.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-hospital",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ],
+      "follows": [
+        "ds-strange-bodily-return"
+      ]
+    },
+    {
+      "id": "ds-ny-return",
+      "type": "journey",
+      "description": "Strange returns through a portal to the New York Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-palmer-explanation"
+      ]
+    }
+  ]
+}

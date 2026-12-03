@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "ds-loop-creation",
+      "type": "temporal-manipulation",
+      "description": "Strange creates a repeating temporal interval binding his confrontation with Dormammu.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "dark-dimension",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone",
+        "dormammu"
+      ],
+      "notes": "No assertion of a new branch, universal date, elapsed duration or internal Gregorian ordering."
+    },
+    {
+      "id": "ds-first-bargain",
+      "type": "negotiation",
+      "description": "Strange offers a bargain to Dormammu within the repeating interval.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "dark-dimension",
+      "participants": [
+        "stephen-strange",
+        "dormammu"
+      ],
+      "partOf": [
+        "ds-loop-creation"
+      ]
+    },
+    {
+      "id": "ds-loop-deaths",
+      "type": "death",
+      "description": "Dormammu repeatedly kills Strange within the interval, after which the encounter resets.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "dark-dimension",
+      "participants": [
+        "stephen-strange",
+        "dormammu"
+      ],
+      "partOf": [
+        "ds-loop-creation"
+      ],
+      "notes": "Repeated, reversed outcomes within the loop; not a terminal lifecycle reference. Exact iteration count unknown."
+    },
+    {
+      "id": "ds-loop-restorations",
+      "type": "restoration",
+      "description": "The interval repeatedly returns Strange to the encounter's starting condition.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "dark-dimension",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone",
+        "dormammu"
+      ],
+      "partOf": [
+        "ds-loop-creation"
+      ]
+    },
+    {
+      "id": "ds-loop-recognition",
+      "type": "discovery",
+      "description": "Dormammu recognises that the encounter is repeating.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "dark-dimension",
+      "participants": [
+        "dormammu",
+        "stephen-strange"
+      ],
+      "partOf": [
+        "ds-loop-creation"
+      ]
+    },
+    {
+      "id": "ds-loop-resistance",
+      "type": "conflict",
+      "description": "Strange persists in the bargain despite repeated deaths.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "dark-dimension",
+      "participants": [
+        "stephen-strange",
+        "dormammu"
+      ],
+      "partOf": [
+        "ds-loop-creation"
+      ]
+    },
+    {
+      "id": "ds-dormammu-agreement",
+      "type": "agreement",
+      "description": "Dormammu accepts withdrawal and the removal of his followers in exchange for ending the loop.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "dark-dimension",
+      "participants": [
+        "dormammu",
+        "stephen-strange",
+        "kaecilius",
+        "ds-zealots"
+      ],
+      "partOf": [
+        "ds-loop-creation"
+      ]
+    },
+    {
+      "id": "ds-loop-release",
+      "type": "termination",
+      "description": "Strange releases the temporal loop after agreement.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "dark-dimension",
+      "participants": [
+        "stephen-strange",
+        "dormammu",
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "partOf": [
+        "ds-loop-creation"
+      ]
+    },
+    {
+      "id": "ds-dark-dimension-return",
+      "type": "journey",
+      "description": "Strange returns to Hong Kong.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone"
+      ]
+    }
+  ]
+}

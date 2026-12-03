@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "ds-thor-visit",
+      "type": "meeting",
+      "description": "Thor visits Strange during his search for Odin.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "thor-odinson",
+        "loki",
+        "odin"
+      ],
+      "follows": [
+        "ds-strange-sanctum-role"
+      ],
+      "notes": "This encounter overlaps footage from Thor: Ragnarok; reuse this occurrence when cataloguing that production."
+    },
+    {
+      "id": "ds-threat-assessment",
+      "type": "discussion",
+      "description": "Strange explains his concern about Loki's presence on Earth.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "ds-thor-visit"
+      ]
+    },
+    {
+      "id": "ds-odin-search-offer",
+      "type": "agreement",
+      "description": "Strange agrees to assist Thor in locating Odin.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "thor-odinson",
+        "odin",
+        "loki"
+      ],
+      "follows": [
+        "ds-threat-assessment"
+      ]
+    },
+    {
+      "id": "ds-pangborn-confrontation",
+      "type": "confrontation",
+      "description": "Mordo visits Pangborn after departing the sorcerers.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-pangborn-workshop",
+      "participants": [
+        "karl-mordo",
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-mordo-departure"
+      ]
+    },
+    {
+      "id": "ds-pangborn-power-removal",
+      "type": "suppression",
+      "description": "Mordo removes the mystical power Pangborn uses to walk.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-pangborn-workshop",
+      "participants": [
+        "karl-mordo",
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-pangborn-confrontation"
+      ]
+    },
+    {
+      "id": "ds-pangborn-collapse",
+      "type": "injury",
+      "description": "Pangborn collapses after losing his ability to maintain mobility.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-pangborn-workshop",
+      "participants": [
+        "jonathan-pangborn",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-pangborn-power-removal"
+      ],
+      "causedBy": [
+        "ds-pangborn-power-removal"
+      ]
+    },
+    {
+      "id": "ds-mordo-declaration",
+      "type": "declaration",
+      "description": "Mordo declares that the world has too many sorcerers.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "ds-pangborn-workshop",
+      "participants": [
+        "karl-mordo",
+        "jonathan-pangborn"
+      ],
+      "follows": [
+        "ds-pangborn-power-removal"
+      ]
+    }
+  ]
+}

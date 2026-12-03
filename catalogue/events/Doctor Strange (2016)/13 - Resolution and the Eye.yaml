@@ -1,0 +1,184 @@
+{
+  "events": [
+    {
+      "id": "ds-bargain-announcement",
+      "type": "communication",
+      "description": "Strange tells the zealots of his agreement with Dormammu.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "stephen-strange",
+        "kaecilius",
+        "karl-mordo",
+        "wong",
+        "ds-zealots"
+      ],
+      "follows": [
+        "ds-dark-dimension-return"
+      ]
+    },
+    {
+      "id": "ds-zealot-removal",
+      "type": "journey",
+      "description": "Kaecilius and the zealots are drawn into the Dark Dimension under the bargain.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "kaecilius",
+        "ds-zealots",
+        "dormammu"
+      ],
+      "follows": [
+        "ds-bargain-announcement"
+      ]
+    },
+    {
+      "id": "ds-incursion-withdrawal",
+      "type": "withdrawal",
+      "description": "The Dark Dimension recedes from Earth.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "dormammu",
+        "dark-dimension"
+      ],
+      "follows": [
+        "ds-bargain-announcement"
+      ]
+    },
+    {
+      "id": "ds-sanctum-restoration",
+      "type": "restoration",
+      "description": "The Hong Kong Sanctum is restored by temporal manipulation.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "ds-hong-kong-sanctum",
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "follows": [
+        "ds-time-reversal"
+      ]
+    },
+    {
+      "id": "ds-mordo-disillusionment",
+      "type": "discussion",
+      "description": "Mordo rejects their violations of natural law despite the successful defence.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange",
+        "wong",
+        "ancient-one"
+      ],
+      "follows": [
+        "ds-incursion-withdrawal"
+      ]
+    },
+    {
+      "id": "ds-mordo-departure",
+      "type": "departure",
+      "description": "Mordo leaves his companions.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "hong-kong",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange",
+        "wong"
+      ],
+      "follows": [
+        "ds-mordo-disillusionment"
+      ]
+    },
+    {
+      "id": "ds-eye-return",
+      "type": "transfer",
+      "description": "Strange returns the Eye of Agamotto to Kamar-Taj.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "ds-relic-chamber",
+      "participants": [
+        "stephen-strange",
+        "eye-of-agamotto",
+        "wong"
+      ],
+      "follows": [
+        "ds-incursion-withdrawal"
+      ]
+    },
+    {
+      "id": "ds-stone-identification",
+      "type": "disclosure",
+      "description": "Wong identifies the Eye as containing an Infinity Stone.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "kamar-taj",
+      "participants": [
+        "wong",
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "follows": [
+        "ds-eye-return"
+      ]
+    },
+    {
+      "id": "ds-stone-containment",
+      "type": "containment-observation",
+      "description": "The Time Stone is contained within the Eye during Strange's demonstrated use; no assembly occurrence or start date is established.",
+      "evidence": "inferred",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "unknown",
+      "participants": [
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "notes": "Known containment state, not a fabricated combination boundary."
+    },
+    {
+      "id": "ds-strange-sanctum-role",
+      "type": "appointment",
+      "description": "Strange takes up his responsibilities at the New York Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "wong",
+        "masters-of-the-mystic-arts",
+        "new-york-sanctum"
+      ],
+      "follows": [
+        "ds-eye-return"
+      ]
+    },
+    {
+      "id": "ds-watch-keeping",
+      "type": "retention",
+      "description": "Strange retains the damaged watch as a personal memento.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-watch"
+      ],
+      "follows": [
+        "ds-watch-damage"
+      ]
+    }
+  ]
+}

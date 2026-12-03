@@ -1,0 +1,350 @@
+{
+  "events": [
+    {
+      "id": "ds-room-assignment",
+      "type": "allocation",
+      "description": "Mordo introduces Strange to his living quarters.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-admission"
+      ]
+    },
+    {
+      "id": "ds-mystic-lesson",
+      "type": "instruction",
+      "description": "The Ancient One explains drawing energy from other dimensions and shaping it into spells.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-training-courtyard",
+      "participants": [
+        "ancient-one",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-admission"
+      ]
+    },
+    {
+      "id": "ds-sling-ring-lesson",
+      "type": "instruction",
+      "description": "Mordo introduces portal creation using a sling ring.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-training-courtyard",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange",
+        "ds-strange-sling-ring"
+      ],
+      "follows": [
+        "ds-mystic-lesson"
+      ]
+    },
+    {
+      "id": "ds-portal-difficulty",
+      "type": "failure",
+      "description": "Strange initially struggles to produce a portal.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-training-courtyard",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-sling-ring"
+      ],
+      "follows": [
+        "ds-sling-ring-lesson"
+      ]
+    },
+    {
+      "id": "ds-hand-excuse",
+      "type": "discussion",
+      "description": "The Ancient One challenges Strange's belief that his damaged hands prevent magical ability.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-training-courtyard",
+      "participants": [
+        "stephen-strange",
+        "ancient-one",
+        "ds-hamiru"
+      ],
+      "follows": [
+        "ds-portal-difficulty"
+      ]
+    },
+    {
+      "id": "ds-everest-transfer",
+      "type": "journey",
+      "description": "The Ancient One brings Strange to Everest to confront his inability to create a portal.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-everest",
+      "participants": [
+        "ancient-one",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-hand-excuse"
+      ]
+    },
+    {
+      "id": "ds-everest-abandonment",
+      "type": "intervention",
+      "description": "She leaves Strange on the mountain to force him to open a portal himself.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-everest",
+      "participants": [
+        "ancient-one",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-everest-transfer"
+      ]
+    },
+    {
+      "id": "ds-portal-breakthrough",
+      "type": "achievement",
+      "description": "Strange succeeds in creating a portal under extreme pressure.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-everest",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-sling-ring"
+      ],
+      "follows": [
+        "ds-everest-abandonment"
+      ]
+    },
+    {
+      "id": "ds-everest-return",
+      "type": "journey",
+      "description": "Strange returns to Kamar-Taj through the portal.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-sling-ring"
+      ],
+      "follows": [
+        "ds-portal-breakthrough"
+      ]
+    },
+    {
+      "id": "ds-wong-meeting",
+      "type": "meeting",
+      "description": "Strange meets Wong, the current librarian.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "stephen-strange",
+        "wong"
+      ],
+      "follows": [
+        "ds-admission"
+      ]
+    },
+    {
+      "id": "ds-book-borrowing",
+      "type": "transfer",
+      "description": "Strange receives introductory books from Wong.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "stephen-strange",
+        "wong"
+      ],
+      "follows": [
+        "ds-wong-meeting"
+      ]
+    },
+    {
+      "id": "ds-study-progress",
+      "type": "training",
+      "description": "Strange advances rapidly through the assigned study material.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-book-borrowing"
+      ]
+    },
+    {
+      "id": "ds-astral-study",
+      "type": "training",
+      "description": "Strange studies while his physical body rests.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "kamar-taj",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-study-progress"
+      ]
+    },
+    {
+      "id": "ds-cagliostro-discovery",
+      "type": "discovery",
+      "description": "Strange notices the damaged Book of Cagliostro and learns of its missing pages.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "stephen-strange",
+        "wong",
+        "ds-book-cagliostro",
+        "ds-stolen-pages"
+      ],
+      "follows": [
+        "ds-study-progress"
+      ]
+    },
+    {
+      "id": "ds-library-warning",
+      "type": "warning",
+      "description": "Wong warns Strange of the consequences of misusing restricted knowledge.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "wong",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-cagliostro-discovery"
+      ]
+    },
+    {
+      "id": "ds-unauthorised-borrowing",
+      "type": "acquisition",
+      "description": "Strange uses portals to obtain books without Wong's permission.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-library",
+      "participants": [
+        "stephen-strange",
+        "wong"
+      ],
+      "follows": [
+        "ds-library-warning"
+      ]
+    },
+    {
+      "id": "ds-combat-training",
+      "type": "training",
+      "description": "Mordo trains Strange in magical combat and explains relics.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-training-courtyard",
+      "participants": [
+        "stephen-strange",
+        "karl-mordo"
+      ],
+      "follows": [
+        "ds-study-progress"
+      ]
+    },
+    {
+      "id": "ds-relic-demonstration",
+      "type": "demonstration",
+      "description": "Mordo demonstrates magical equipment used in combat.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "ds-training-courtyard",
+      "participants": [
+        "karl-mordo",
+        "stephen-strange",
+        "ds-mordo-staff",
+        "ds-mordo-boots"
+      ],
+      "follows": [
+        "ds-combat-training"
+      ]
+    },
+    {
+      "id": "ds-mirror-introduction",
+      "type": "instruction",
+      "description": "The Ancient One introduces the Mirror Dimension as a place to practise without ordinary-world effects.",
+      "evidence": "observed",
+      "time": {
+        "start": "2016",
+        "end": "2017"
+      },
+      "location": "mirror-dimension",
+      "participants": [
+        "ancient-one",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-study-progress"
+      ]
+    }
+  ]
+}

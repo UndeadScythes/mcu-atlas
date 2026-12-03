@@ -56,3 +56,9 @@ The initial projection reads the location of events associated with a spatial an
 ## Temporal ordering boundaries
 
 The common time values `"-infinity"` and `"+infinity"` represent lower and upper ordering boundaries, not actual dates or eternal existence. Within a comparable universe and calendar, negative infinity precedes finite placements and positive infinity follows them. Events sharing either sentinel have equal ordering rank, not asserted simultaneity; even explicit follows links do not order them internally in this iteration. Unknown time remains incomparable absent other evidence. Spatial projection evaluates same-ranked boundaries collectively; incompatible effects remain unresolved. These are whole-event ordering sentinels; range endpoint interpretation is deferred. Calendar conversion is not implied.
+
+## Personas and portrayal
+
+A `persona` is a constructed, in-universe fictional identity with independent referential identity. The construct exists within the universe, but the individual it represents need not exist. Distinguish personas from aliases adopted by actual characters and impersonation of existing individuals. Tony Stark's Iron Man identity is an alias; the fabricated Mandarin portrayed by Trevor Slattery is a persona, distinct from Trevor and from any real individual using the same name.
+
+A persona may be created and portrayed by different entities, and may persist independently of any performer. Record actual creation, portrayal and deception occurrences separately from fictional claims attributed to the persona. Use generic `portrayal` events at version 0 where useful; broad participation does not establish formal performer or persona roles. No new semantic contract is introduced.

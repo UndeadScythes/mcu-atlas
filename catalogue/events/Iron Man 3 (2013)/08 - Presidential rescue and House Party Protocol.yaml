@@ -1,0 +1,152 @@
+{
+  "entities": [
+    {
+      "id": "matthew-ellis",
+      "type": "character",
+      "name": "Matthew Ellis"
+    },
+    {
+      "id": "air-force-one-im3",
+      "type": "artefact",
+      "name": "Presidential aircraft",
+      "metadata": {
+        "editorialNotes": [
+          "Aircraft used as Air Force One in Iron Man 3; call sign is not a permanent aircraft identity."
+        ]
+      }
+    },
+    {
+      "id": "stark-house-party-armour-collection",
+      "type": "collection",
+      "name": "House Party armour collection"
+    },
+    {
+      "id": "roxxon-norco",
+      "type": "artefact",
+      "name": "Roxxon Norco"
+    }
+  ],
+  "events": [
+    {
+      "id": "im3-savin-presidential-aircraft",
+      "type": "infiltration",
+      "description": "Savin uses the appropriated Iron Patriot armour to gain access to the presidential aircraft.",
+      "participants": [
+        "eric-savin",
+        "air-force-one-im3"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-ellis-abduction",
+      "type": "abduction",
+      "description": "Savin abducts President Ellis using the armour.",
+      "participants": [
+        "eric-savin",
+        "matthew-ellis",
+        "air-force-one-im3"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-savin-presidential-aircraft"
+      ]
+    },
+    {
+      "id": "im3-stark-aircraft-intervention",
+      "type": "intervention",
+      "description": "Tony remotely operates the Mark XLII to intervene aboard the presidential aircraft.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42",
+        "air-force-one-im3"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-savin-defeat",
+      "type": "combat",
+      "description": "The remotely operated armour defeats Savin.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42",
+        "eric-savin"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-aircraft-intervention"
+      ]
+    },
+    {
+      "id": "im3-aircraft-passengers-fall",
+      "type": "fall",
+      "description": "Passengers fall from the damaged presidential aircraft.",
+      "participants": [
+        "air-force-one-im3"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-stark-passenger-rescue",
+      "type": "rescue",
+      "description": "Tony uses the remotely operated armour to rescue the falling passengers.",
+      "participants": [
+        "tony-stark",
+        "iron-man-mark-42"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-aircraft-passengers-fall"
+      ]
+    },
+    {
+      "id": "im3-mark-42-road-collision",
+      "type": "collision",
+      "description": "The remotely operated armour is struck by a truck after the rescue.",
+      "participants": [
+        "iron-man-mark-42"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-stark-passenger-rescue"
+      ]
+    },
+    {
+      "id": "im3-stark-rhodes-ship-approach",
+      "type": "journey",
+      "description": "Tony and Rhodes approach the site where Ellis is held.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "roxxon-norco"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-house-party-activation",
+      "type": "activation",
+      "description": "Tony orders JARVIS to activate the House Party Protocol.",
+      "participants": [
+        "tony-stark",
+        "jarvis-ai",
+        "stark-house-party-armour-collection"
+      ],
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-house-party-arrival",
+      "type": "arrival",
+      "description": "The remotely controlled armours arrive to assist Tony and Rhodes.",
+      "participants": [
+        "stark-house-party-armour-collection",
+        "tony-stark",
+        "james-rhodes",
+        "jarvis-ai",
+        "roxxon-norco"
+      ],
+      "evidence": "observed",
+      "follows": [
+        "im3-house-party-activation"
+      ]
+    }
+  ]
+}

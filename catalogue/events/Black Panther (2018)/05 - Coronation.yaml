@@ -1,0 +1,197 @@
+{
+  "events": [
+    {
+      "id": "bp-coronation-assembly",
+      "type": "assembly",
+      "description": "The tribes gather for the succession ceremony.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "tchalla",
+        "ramonda",
+        "shuri",
+        "zuri",
+        "bp-council",
+        "bp-dora"
+      ],
+      "follows": [
+        "bp-family-welcome"
+      ]
+    },
+    {
+      "id": "bp-power-removal",
+      "type": "suppression",
+      "description": "Zuri administers the ritual preparation that removes the prince's enhanced abilities.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "zuri",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-coronation-assembly"
+      ]
+    },
+    {
+      "id": "bp-tribes-decline",
+      "type": "decision",
+      "description": "The other tribes decline to challenge the prince.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "bp-border-tribe",
+        "bp-river-tribe",
+        "bp-mining-tribe",
+        "bp-merchant-tribe",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-power-removal"
+      ]
+    },
+    {
+      "id": "bp-jabari-arrival",
+      "type": "arrival",
+      "description": "M'Baku arrives with the Jabari delegation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "mbaku",
+        "bp-jabari",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-tribes-decline"
+      ]
+    },
+    {
+      "id": "bp-mbaku-challenge",
+      "type": "challenge",
+      "description": "M'Baku contests the succession.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "mbaku",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-jabari-arrival"
+      ]
+    },
+    {
+      "id": "bp-first-combat",
+      "type": "combat",
+      "description": "T'Challa and M'Baku fight for the throne.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "mbaku",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-mbaku-challenge"
+      ]
+    },
+    {
+      "id": "bp-mbaku-yield",
+      "type": "surrender",
+      "description": "T'Challa persuades M'Baku to yield instead of dying.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "mbaku",
+        "tchalla"
+      ],
+      "partOf": [
+        "bp-first-combat"
+      ]
+    },
+    {
+      "id": "bp-tchalla-accession",
+      "type": "accession",
+      "description": "T'Challa is recognised as king.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "tchalla",
+        "zuri",
+        "bp-council"
+      ],
+      "follows": [
+        "bp-mbaku-yield"
+      ],
+      "enabledBy": [
+        "bp-mbaku-yield"
+      ]
+    },
+    {
+      "id": "bp-herb-restoration",
+      "type": "enhancement",
+      "description": "T'Challa takes the herb and regains his abilities.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-garden",
+      "participants": [
+        "tchalla",
+        "zuri",
+        "bp-herbs"
+      ],
+      "follows": [
+        "bp-tchalla-accession"
+      ]
+    },
+    {
+      "id": "bp-ancestral-experience",
+      "type": "experience",
+      "description": "T'Challa experiences an encounter with his deceased father and ancestors.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "tchalla",
+        "tchaka"
+      ],
+      "follows": [
+        "bp-herb-restoration"
+      ]
+    },
+    {
+      "id": "bp-father-advice",
+      "type": "discussion",
+      "description": "T'Chaka advises his son about kingship within the experience.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "tchalla",
+        "tchaka"
+      ],
+      "partOf": [
+        "bp-ancestral-experience"
+      ]
+    },
+    {
+      "id": "bp-ritual-awakening",
+      "type": "awakening",
+      "description": "T'Challa awakens from the ritual.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-garden",
+      "participants": [
+        "tchalla",
+        "zuri"
+      ],
+      "follows": [
+        "bp-ancestral-experience"
+      ]
+    }
+  ]
+}

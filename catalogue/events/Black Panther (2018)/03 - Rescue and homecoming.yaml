@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "id": "bp-vienna-news",
+      "type": "communication",
+      "description": "A news report places the Vienna attack approximately one week earlier.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-talon",
+      "participants": [
+        "tchaka",
+        "tchalla"
+      ],
+      "follows": [
+        "cw-tchaka-death"
+      ]
+    },
+    {
+      "id": "bp-nakia-mission",
+      "type": "mission",
+      "description": "Nakia works undercover among captives.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-forest",
+      "participants": [
+        "nakia",
+        "bp-captives",
+        "bp-militants"
+      ]
+    },
+    {
+      "id": "bp-convoy-interception",
+      "type": "interception",
+      "description": "T'Challa intervenes against the convoy to retrieve Nakia.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-forest",
+      "participants": [
+        "tchalla",
+        "nakia",
+        "okoye",
+        "bp-militants"
+      ],
+      "follows": [
+        "bp-nakia-mission"
+      ]
+    },
+    {
+      "id": "bp-nakia-protects-boy",
+      "type": "intervention",
+      "description": "Nakia protects a coerced boy from being treated as an enemy.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-forest",
+      "participants": [
+        "nakia",
+        "tchalla"
+      ],
+      "partOf": [
+        "bp-convoy-interception"
+      ]
+    },
+    {
+      "id": "bp-okoye-intervention",
+      "type": "rescue",
+      "description": "Okoye intervenes when T'Challa hesitates.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-forest",
+      "participants": [
+        "okoye",
+        "tchalla",
+        "nakia"
+      ],
+      "partOf": [
+        "bp-convoy-interception"
+      ]
+    },
+    {
+      "id": "bp-captives-release",
+      "type": "rescue",
+      "description": "The captives are freed.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-forest",
+      "participants": [
+        "nakia",
+        "tchalla",
+        "okoye",
+        "bp-captives"
+      ],
+      "follows": [
+        "bp-convoy-interception"
+      ]
+    },
+    {
+      "id": "bp-coronation-invitation",
+      "type": "invitation",
+      "description": "T'Challa asks Nakia to attend his coronation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-forest",
+      "participants": [
+        "tchalla",
+        "nakia"
+      ],
+      "follows": [
+        "bp-captives-release",
+        "cw-tchaka-death"
+      ]
+    },
+    {
+      "id": "bp-royal-return",
+      "type": "journey",
+      "description": "The team returns to Wakanda.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-talon",
+      "participants": [
+        "tchalla",
+        "okoye",
+        "nakia",
+        "bp-talon"
+      ],
+      "follows": [
+        "bp-coronation-invitation"
+      ]
+    },
+    {
+      "id": "bp-city-revelation",
+      "type": "arrival",
+      "description": "The aircraft enters concealed Wakanda and approaches the capital.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-city",
+      "participants": [
+        "tchalla",
+        "okoye",
+        "nakia",
+        "bp-talon"
+      ],
+      "follows": [
+        "bp-royal-return"
+      ]
+    },
+    {
+      "id": "bp-family-welcome",
+      "type": "meeting",
+      "description": "Ramonda and Shuri welcome the returning prince.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-city",
+      "participants": [
+        "tchalla",
+        "ramonda",
+        "shuri",
+        "nakia"
+      ],
+      "follows": [
+        "bp-city-revelation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "events": [
+    {
+      "id": "bp-njobu-planning",
+      "type": "planning",
+      "description": "N'Jobu and his associate discuss an operation in the apartment.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "bp-njobu",
+        "zuri"
+      ]
+    },
+    {
+      "id": "bp-guards-arrival",
+      "type": "arrival",
+      "description": "Wakandan guards arrive.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "bp-dora",
+        "bp-njobu"
+      ],
+      "follows": [
+        "bp-njobu-planning"
+      ]
+    },
+    {
+      "id": "bp-tchaka-visit",
+      "type": "arrival",
+      "description": "King T'Chaka visits his brother.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "tchaka",
+        "bp-njobu",
+        "zuri"
+      ],
+      "follows": [
+        "bp-guards-arrival"
+      ]
+    },
+    {
+      "id": "bp-klaue-theft",
+      "type": "theft",
+      "description": "Klaue steals vibranium with N'Jobu's assistance, as later disclosed.",
+      "evidence": "reported",
+      "time": "1992",
+      "location": "wakanda",
+      "participants": [
+        "ulysses-klaue",
+        "bp-njobu"
+      ]
+    },
+    {
+      "id": "bp-tchaka-accusation",
+      "type": "accusation",
+      "description": "T'Chaka confronts N'Jobu over the theft.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "tchaka",
+        "bp-njobu",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-tchaka-visit",
+        "bp-klaue-theft"
+      ]
+    },
+    {
+      "id": "bp-zuri-revelation",
+      "type": "disclosure",
+      "description": "The associate reveals his identity as Zuri and confirms N'Jobu's role.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "zuri",
+        "bp-njobu",
+        "tchaka"
+      ],
+      "follows": [
+        "bp-tchaka-accusation"
+      ]
+    },
+    {
+      "id": "bp-return-order",
+      "type": "order",
+      "description": "T'Chaka orders his brother to return to Wakanda.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "tchaka",
+        "bp-njobu"
+      ],
+      "follows": [
+        "bp-zuri-revelation"
+      ]
+    }
+  ]
+}

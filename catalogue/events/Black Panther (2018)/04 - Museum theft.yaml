@@ -1,0 +1,146 @@
+{
+  "events": [
+    {
+      "id": "bp-erik-museum-visit",
+      "type": "arrival",
+      "description": "Erik visits the African collection at the museum.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "erik-killmonger"
+      ]
+    },
+    {
+      "id": "bp-axe-identification",
+      "type": "disclosure",
+      "description": "Erik identifies an exhibit as Wakandan vibranium.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "erik-killmonger",
+        "bp-museum-curator",
+        "bp-axe"
+      ],
+      "follows": [
+        "bp-erik-museum-visit"
+      ]
+    },
+    {
+      "id": "bp-curator-poisoning",
+      "type": "poisoning",
+      "description": "The curator collapses after drinking a poisoned beverage.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "bp-museum-curator",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-axe-identification"
+      ]
+    },
+    {
+      "id": "bp-klaue-infiltration",
+      "type": "infiltration",
+      "description": "The accomplices enter posing as emergency responders.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "ulysses-klaue",
+        "erik-killmonger",
+        "bp-linda"
+      ],
+      "follows": [
+        "bp-curator-poisoning"
+      ]
+    },
+    {
+      "id": "bp-security-attack",
+      "type": "attack",
+      "description": "The thieves attack museum security.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "ulysses-klaue",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-klaue-infiltration"
+      ]
+    },
+    {
+      "id": "bp-axe-extraction",
+      "type": "theft",
+      "description": "Klaue removes the stolen artefact from its display.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "ulysses-klaue",
+        "erik-killmonger",
+        "bp-axe"
+      ],
+      "follows": [
+        "bp-security-attack"
+      ]
+    },
+    {
+      "id": "bp-arm-demonstration",
+      "type": "demonstration",
+      "description": "Klaue demonstrates his prosthetic weapon.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "ulysses-klaue",
+        "bp-klaue-arm",
+        "bp-axe"
+      ],
+      "follows": [
+        "aou-klaue-arm-loss"
+      ],
+      "partOf": [
+        "bp-axe-extraction"
+      ]
+    },
+    {
+      "id": "bp-mask-taking",
+      "type": "theft",
+      "description": "Erik takes a mask from the collection.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "erik-killmonger",
+        "bp-mask"
+      ],
+      "follows": [
+        "bp-axe-identification"
+      ]
+    },
+    {
+      "id": "bp-museum-escape",
+      "type": "escape",
+      "description": "The thieves depart with the stolen objects.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-museum",
+      "participants": [
+        "ulysses-klaue",
+        "erik-killmonger",
+        "bp-linda",
+        "bp-axe",
+        "bp-mask"
+      ],
+      "follows": [
+        "bp-axe-extraction",
+        "bp-mask-taking"
+      ]
+    }
+  ]
+}

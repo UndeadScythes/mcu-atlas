@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "id": "bp-property-purchase",
+      "type": "acquisition",
+      "description": "T'Challa purchases buildings for a Wakandan outreach initiative, as he later explains.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "oakland",
+      "participants": [
+        "tchalla"
+      ],
+      "follows": [
+        "bp-rule-restored"
+      ]
+    },
+    {
+      "id": "bp-oakland-return",
+      "type": "arrival",
+      "description": "T'Challa brings Shuri to the Oakland neighbourhood where N'Jobu died.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "bp-court",
+      "participants": [
+        "tchalla",
+        "shuri"
+      ],
+      "follows": [
+        "bp-property-purchase"
+      ]
+    },
+    {
+      "id": "bp-outreach-announcement",
+      "type": "announcement",
+      "description": "T'Challa explains the outreach centre plan, with Nakia and Shuri leading different areas.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "bp-court",
+      "participants": [
+        "tchalla",
+        "shuri",
+        "nakia"
+      ],
+      "follows": [
+        "bp-oakland-return"
+      ]
+    },
+    {
+      "id": "bp-aircraft-display",
+      "type": "demonstration",
+      "description": "Local children approach the Wakandan aircraft and speak with T'Challa.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "bp-court",
+      "participants": [
+        "tchalla",
+        "shuri"
+      ],
+      "follows": [
+        "bp-oakland-return"
+      ]
+    }
+  ]
+}

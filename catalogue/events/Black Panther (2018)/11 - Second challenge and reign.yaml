@@ -1,0 +1,275 @@
+{
+  "events": [
+    {
+      "id": "bp-second-power-removal",
+      "type": "suppression",
+      "description": "T'Challa's enhanced abilities are removed before the challenge.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "tchalla",
+        "zuri"
+      ],
+      "follows": [
+        "bp-challenge-accepted"
+      ]
+    },
+    {
+      "id": "bp-second-combat",
+      "type": "combat",
+      "description": "T'Challa and Erik fight in ritual combat.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "tchalla",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-second-power-removal"
+      ]
+    },
+    {
+      "id": "bp-zuri-intervention",
+      "type": "intervention",
+      "description": "Zuri intervenes and accepts responsibility for N'Jobu's death.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "zuri",
+        "tchalla",
+        "erik-killmonger"
+      ],
+      "partOf": [
+        "bp-second-combat"
+      ]
+    },
+    {
+      "id": "bp-zuri-death",
+      "type": "death",
+      "description": "Erik kills Zuri during the intervention.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "zuri",
+        "erik-killmonger",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-zuri-intervention"
+      ],
+      "partOf": [
+        "bp-second-combat"
+      ]
+    },
+    {
+      "id": "bp-tchalla-fall",
+      "type": "injury",
+      "description": "Erik throws the wounded T'Challa over the waterfall.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "erik-killmonger",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-zuri-death"
+      ],
+      "partOf": [
+        "bp-second-combat"
+      ]
+    },
+    {
+      "id": "bp-erik-accession",
+      "type": "accession",
+      "description": "Erik is recognised as king after T'Challa's apparent defeat.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-falls",
+      "participants": [
+        "erik-killmonger",
+        "bp-council"
+      ],
+      "follows": [
+        "bp-tchalla-fall"
+      ]
+    },
+    {
+      "id": "bp-family-withdrawal",
+      "type": "escape",
+      "description": "Ramonda, Shuri and Nakia leave the royal centre.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "ramonda",
+        "shuri",
+        "nakia"
+      ],
+      "follows": [
+        "bp-tchalla-fall"
+      ]
+    },
+    {
+      "id": "bp-okoye-allegiance",
+      "type": "decision",
+      "description": "Okoye remains with the Dora Milaje because of her duty to the throne.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "okoye",
+        "bp-dora",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-erik-accession"
+      ]
+    },
+    {
+      "id": "bp-erik-enhancement",
+      "type": "enhancement",
+      "description": "Erik takes the herb and gains the Panther's abilities.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-garden",
+      "participants": [
+        "erik-killmonger",
+        "bp-herbs"
+      ],
+      "follows": [
+        "bp-erik-accession"
+      ]
+    },
+    {
+      "id": "bp-erik-ancestral-experience",
+      "type": "experience",
+      "description": "Erik experiences a meeting with his father in a representation of their Oakland home.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "erik-killmonger",
+        "bp-njobu"
+      ],
+      "follows": [
+        "bp-erik-enhancement"
+      ]
+    },
+    {
+      "id": "bp-erik-father-discussion",
+      "type": "discussion",
+      "description": "Erik and his father discuss loss and abandonment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "erik-killmonger",
+        "bp-njobu"
+      ],
+      "partOf": [
+        "bp-erik-ancestral-experience"
+      ]
+    },
+    {
+      "id": "bp-erik-awakening",
+      "type": "awakening",
+      "description": "Erik returns to awareness after the ritual.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-garden",
+      "participants": [
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-erik-ancestral-experience"
+      ]
+    },
+    {
+      "id": "bp-herb-burning-order",
+      "type": "order",
+      "description": "Erik orders the remaining cultivated herbs burned.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-garden",
+      "participants": [
+        "erik-killmonger",
+        "bp-herbs"
+      ],
+      "follows": [
+        "bp-erik-awakening"
+      ]
+    },
+    {
+      "id": "bp-herb-saving",
+      "type": "rescue",
+      "description": "Nakia secretly retrieves a surviving herb.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-garden",
+      "participants": [
+        "nakia",
+        "bp-saved-herb",
+        "bp-herbs"
+      ],
+      "follows": [
+        "bp-herb-burning-order"
+      ]
+    },
+    {
+      "id": "bp-herb-burning",
+      "type": "destruction",
+      "description": "The cultivated herb stock is burned under Erik's order.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-garden",
+      "participants": [
+        "erik-killmonger",
+        "bp-herbs"
+      ],
+      "follows": [
+        "bp-herb-burning-order"
+      ],
+      "causedBy": [
+        "bp-herb-burning-order"
+      ]
+    },
+    {
+      "id": "bp-weapons-order",
+      "type": "order",
+      "description": "Erik orders weapons sent to War Dogs overseas.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-throne",
+      "participants": [
+        "erik-killmonger",
+        "bp-war-dogs",
+        "bp-weapons",
+        "wkabi"
+      ],
+      "follows": [
+        "bp-erik-accession"
+      ]
+    },
+    {
+      "id": "bp-weapons-preparation",
+      "type": "preparation",
+      "description": "Wakandan weapons are prepared for overseas transport.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "bp-weapons",
+        "bp-transports",
+        "bp-border-tribe"
+      ],
+      "follows": [
+        "bp-weapons-order"
+      ]
+    }
+  ]
+}

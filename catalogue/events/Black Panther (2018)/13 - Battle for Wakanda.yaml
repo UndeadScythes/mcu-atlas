@@ -1,0 +1,413 @@
+{
+  "events": [
+    {
+      "id": "bp-battle",
+      "type": "battle",
+      "description": "T'Challa and allies fight to stop Erik's export plan and reclaim the throne.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "tchalla",
+        "erik-killmonger",
+        "okoye",
+        "nakia",
+        "shuri",
+        "wkabi",
+        "mbaku",
+        "everett-ross",
+        "bp-dora",
+        "bp-border-tribe",
+        "bp-jabari"
+      ],
+      "follows": [
+        "bp-return-decision",
+        "bp-weapons-preparation"
+      ]
+    },
+    {
+      "id": "bp-tchalla-return",
+      "type": "arrival",
+      "description": "T'Challa appears and declares the challenge unfinished because he did not yield.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "tchalla",
+        "erik-killmonger"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-erik-suit",
+      "type": "activation",
+      "description": "Erik deploys the gold-accented Panther suit.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "erik-killmonger",
+        "bp-gold-suit"
+      ],
+      "follows": [
+        "bp-tchalla-return"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-wkabi-attack-order",
+      "type": "order",
+      "description": "W'Kabi commits his forces against T'Challa.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "wkabi",
+        "bp-border-tribe",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-tchalla-return"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-dora-opposition",
+      "type": "decision",
+      "description": "Okoye and the Dora Milaje oppose Erik.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "okoye",
+        "bp-dora",
+        "erik-killmonger",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-tchalla-return"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-border-combat",
+      "type": "combat",
+      "description": "The Border Tribe fights T'Challa's supporters.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "bp-border-tribe",
+        "bp-dora",
+        "tchalla",
+        "nakia",
+        "shuri"
+      ],
+      "follows": [
+        "bp-wkabi-attack-order"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-dora-combat",
+      "type": "combat",
+      "description": "The Dora Milaje fight Erik.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "bp-dora",
+        "okoye",
+        "erik-killmonger",
+        "bp-gold-suit"
+      ],
+      "follows": [
+        "bp-dora-opposition"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-rhino-charge",
+      "type": "attack",
+      "description": "W'Kabi's armoured rhinoceroses enter the battle.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "wkabi",
+        "bp-rhinos",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-border-combat"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-ross-piloting",
+      "type": "operation",
+      "description": "Ross remotely pilots a fighter to intercept weapons transports.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "everett-ross",
+        "bp-fighter",
+        "bp-remote-piloting"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-transport-launch",
+      "type": "departure",
+      "description": "Aircraft carrying weapons attempt to leave Wakanda.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "bp-transports",
+        "bp-weapons"
+      ],
+      "follows": [
+        "bp-weapons-preparation"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-transport-interception",
+      "type": "interception",
+      "description": "Ross intercepts the outgoing transports.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "everett-ross",
+        "bp-fighter",
+        "bp-transports",
+        "bp-weapons"
+      ],
+      "follows": [
+        "bp-ross-piloting",
+        "bp-transport-launch"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-lab-threat",
+      "type": "attack",
+      "description": "A hostile aircraft threatens the laboratory while Ross continues piloting.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "everett-ross",
+        "bp-lab"
+      ],
+      "follows": [
+        "bp-ross-piloting"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-jabari-reinforcement",
+      "type": "arrival",
+      "description": "M'Baku and the Jabari arrive to assist T'Challa.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "mbaku",
+        "bp-jabari",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-border-combat"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-wkabi-confrontation",
+      "type": "confrontation",
+      "description": "Okoye confronts W'Kabi and refuses to abandon her duty to Wakanda.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "okoye",
+        "wkabi",
+        "bp-rhinos"
+      ],
+      "follows": [
+        "bp-rhino-charge"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-border-surrender",
+      "type": "surrender",
+      "description": "W'Kabi and the Border Tribe surrender.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "wkabi",
+        "bp-border-tribe",
+        "okoye"
+      ],
+      "follows": [
+        "bp-wkabi-confrontation"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-shuri-threat",
+      "type": "attack",
+      "description": "Erik attacks Shuri before T'Challa intervenes.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "erik-killmonger",
+        "shuri",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-dora-combat"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-mine-fall",
+      "type": "fall",
+      "description": "T'Challa and Erik fall into the mine.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-mine",
+      "participants": [
+        "tchalla",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-shuri-threat"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-train-activation",
+      "type": "operation",
+      "description": "Shuri activates the train and its sonic stabilisers at T'Challa's request.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-mine",
+      "participants": [
+        "shuri",
+        "tchalla",
+        "erik-killmonger",
+        "bp-train",
+        "bp-stabilisers"
+      ],
+      "follows": [
+        "bp-mine-fall"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-suit-disruption",
+      "type": "suppression",
+      "description": "The sonic stabilisers intermittently disrupt both Panther suits.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-mine",
+      "participants": [
+        "tchalla",
+        "erik-killmonger",
+        "bp-panther-suit",
+        "bp-gold-suit",
+        "bp-stabilisers"
+      ],
+      "follows": [
+        "bp-train-activation"
+      ],
+      "partOf": [
+        "bp-battle"
+      ]
+    },
+    {
+      "id": "bp-erik-wound",
+      "type": "injury",
+      "description": "T'Challa wounds Erik when his armour is disrupted.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-mine",
+      "participants": [
+        "tchalla",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-suit-disruption"
+      ],
+      "partOf": [
+        "bp-battle"
+      ],
+      "enabledBy": [
+        "bp-suit-disruption"
+      ]
+    },
+    {
+      "id": "bp-export-prevention",
+      "type": "prevention",
+      "description": "The attempted export is stopped.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-field",
+      "participants": [
+        "everett-ross",
+        "bp-weapons",
+        "bp-transports"
+      ],
+      "follows": [
+        "bp-transport-interception"
+      ],
+      "partOf": [
+        "bp-battle"
+      ],
+      "causedBy": [
+        "bp-transport-interception"
+      ]
+    }
+  ]
+}

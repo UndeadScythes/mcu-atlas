@@ -1,0 +1,83 @@
+{
+  "events": [
+    {
+      "id": "bp-erik-sunset",
+      "type": "experience",
+      "description": "T'Challa takes the wounded Erik to see the Wakandan sunset.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "tchalla",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-erik-wound"
+      ]
+    },
+    {
+      "id": "bp-treatment-refusal",
+      "type": "decision",
+      "description": "Erik refuses medical treatment rather than face captivity.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "erik-killmonger",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-erik-sunset"
+      ]
+    },
+    {
+      "id": "bp-erik-death",
+      "type": "death",
+      "description": "Erik removes the weapon from his wound and dies.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "erik-killmonger",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-treatment-refusal"
+      ],
+      "causedBy": [
+        "bp-erik-wound"
+      ]
+    },
+    {
+      "id": "bp-rule-restored",
+      "type": "restoration",
+      "description": "T'Challa resumes his position as king after the defeated challenge.",
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "tchalla",
+        "bp-council"
+      ],
+      "follows": [
+        "bp-erik-death",
+        "bp-border-surrender"
+      ]
+    },
+    {
+      "id": "bp-nakia-reconciliation",
+      "type": "discussion",
+      "description": "T'Challa and Nakia discuss their future and his support for her work abroad.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "tchalla",
+        "nakia"
+      ],
+      "follows": [
+        "bp-rule-restored"
+      ]
+    }
+  ]
+}

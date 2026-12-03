@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "bp-zuri-questioning",
+      "type": "interrogation",
+      "description": "T'Challa presses Zuri for the truth.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "tchalla",
+        "zuri",
+        "bp-ring"
+      ],
+      "follows": [
+        "bp-ring-recognition",
+        "bp-ross-journey"
+      ]
+    },
+    {
+      "id": "bp-njobu-mission",
+      "type": "mission",
+      "description": "N'Jobu lives undercover in America as a Wakandan operative.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "oakland",
+      "participants": [
+        "bp-njobu",
+        "bp-war-dogs"
+      ]
+    },
+    {
+      "id": "bp-njobu-family",
+      "type": "relationship",
+      "description": "N'Jobu forms a family and has a son in America.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "oakland",
+      "participants": [
+        "bp-njobu",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-njobu-mission"
+      ]
+    },
+    {
+      "id": "bp-njobu-motive",
+      "type": "account",
+      "description": "N'Jobu argues for arming oppressed people outside Wakanda.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "bp-njobu",
+        "tchaka"
+      ],
+      "follows": [
+        "bp-tchaka-accusation"
+      ]
+    },
+    {
+      "id": "bp-njobu-threat",
+      "type": "attack",
+      "description": "N'Jobu turns his weapon on Zuri.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "bp-njobu",
+        "zuri",
+        "tchaka"
+      ],
+      "follows": [
+        "bp-return-order"
+      ]
+    },
+    {
+      "id": "bp-njobu-death",
+      "type": "death",
+      "description": "T'Chaka fatally wounds N'Jobu while protecting Zuri.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "tchaka",
+        "bp-njobu",
+        "zuri"
+      ],
+      "follows": [
+        "bp-njobu-threat"
+      ],
+      "causedBy": [
+        "bp-njobu-threat"
+      ]
+    },
+    {
+      "id": "bp-concealment",
+      "type": "decision",
+      "description": "T'Chaka and Zuri conceal the circumstances and leave N'Jobu's son behind.",
+      "evidence": "reported",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "tchaka",
+        "zuri",
+        "erik-killmonger",
+        "bp-njobu"
+      ],
+      "follows": [
+        "bp-njobu-death"
+      ]
+    },
+    {
+      "id": "bp-father-discovery",
+      "type": "discovery",
+      "description": "Young Erik discovers his father's body.",
+      "evidence": "observed",
+      "time": "1992",
+      "location": "bp-apartment",
+      "participants": [
+        "erik-killmonger",
+        "bp-njobu"
+      ],
+      "follows": [
+        "bp-njobu-death"
+      ]
+    },
+    {
+      "id": "bp-zuri-confession",
+      "type": "disclosure",
+      "description": "Zuri reveals the circumstances of the death and abandonment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "zuri",
+        "tchalla",
+        "bp-njobu",
+        "erik-killmonger",
+        "tchaka"
+      ],
+      "follows": [
+        "bp-zuri-questioning"
+      ]
+    },
+    {
+      "id": "bp-erik-military-career",
+      "type": "career",
+      "description": "Erik serves in US military and covert operations, according to Ross's account.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-father-discovery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "id": "bp-nakia-proposal",
+      "type": "proposal",
+      "description": "Nakia urges T'Challa to help people beyond Wakanda.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-city",
+      "participants": [
+        "nakia",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-tchalla-accession"
+      ]
+    },
+    {
+      "id": "bp-border-discussion",
+      "type": "discussion",
+      "description": "W'Kabi and T'Challa discuss Wakanda's policy toward outsiders.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-border",
+      "participants": [
+        "wkabi",
+        "tchalla"
+      ]
+    },
+    {
+      "id": "bp-theft-intelligence",
+      "type": "disclosure",
+      "description": "Wakandan intelligence identifies the museum theft and proposed Busan sale.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-throne",
+      "participants": [
+        "tchalla",
+        "bp-council",
+        "ulysses-klaue",
+        "bp-axe"
+      ],
+      "follows": [
+        "bp-museum-escape"
+      ]
+    },
+    {
+      "id": "bp-wkabi-loss",
+      "type": "death",
+      "description": "W'Kabi's parents died during Klaue's earlier raid, according to his account.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "wkabi",
+        "ulysses-klaue"
+      ]
+    },
+    {
+      "id": "bp-wkabi-request",
+      "type": "request",
+      "description": "W'Kabi asks T'Challa to bring Klaue back.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-city",
+      "participants": [
+        "wkabi",
+        "tchalla",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-theft-intelligence"
+      ]
+    },
+    {
+      "id": "bp-mission-decision",
+      "type": "decision",
+      "description": "T'Challa decides to intercept the sale.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-city",
+      "participants": [
+        "tchalla",
+        "nakia",
+        "okoye",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-theft-intelligence"
+      ]
+    },
+    {
+      "id": "bp-suit-development",
+      "type": "development",
+      "description": "Shuri develops a new necklace-deployed Panther suit.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "bp-lab",
+      "participants": [
+        "shuri",
+        "bp-panther-suit"
+      ]
+    },
+    {
+      "id": "bp-lab-demonstration",
+      "type": "demonstration",
+      "description": "Shuri shows the king new equipment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "shuri",
+        "tchalla",
+        "bp-panther-suit",
+        "bp-gold-suit"
+      ],
+      "follows": [
+        "bp-mission-decision",
+        "bp-suit-development"
+      ]
+    },
+    {
+      "id": "bp-suit-selection",
+      "type": "selection",
+      "description": "T'Challa selects the less conspicuous necklace design.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "tchalla",
+        "shuri",
+        "bp-panther-suit"
+      ],
+      "follows": [
+        "bp-lab-demonstration"
+      ]
+    },
+    {
+      "id": "bp-kinetic-test",
+      "type": "experiment",
+      "description": "T'Challa tests the suit's kinetic energy storage and discharge.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "tchalla",
+        "shuri",
+        "bp-panther-suit"
+      ],
+      "follows": [
+        "bp-suit-selection"
+      ]
+    },
+    {
+      "id": "bp-busan-travel",
+      "type": "journey",
+      "description": "The Wakandan team travels to Busan.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "busan",
+      "participants": [
+        "tchalla",
+        "nakia",
+        "okoye"
+      ],
+      "follows": [
+        "bp-mission-decision",
+        "bp-kinetic-test"
+      ]
+    }
+  ]
+}

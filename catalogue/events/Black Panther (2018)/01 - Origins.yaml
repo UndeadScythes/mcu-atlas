@@ -1,0 +1,170 @@
+{
+  "events": [
+    {
+      "id": "bp-meteorite-impact",
+      "type": "impact",
+      "description": "A vibranium-bearing meteorite strikes Africa in Wakanda's traditional origin account.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-meteorite"
+      ]
+    },
+    {
+      "id": "bp-plant-alteration",
+      "type": "transformation",
+      "description": "The impact affects the surrounding vegetation.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-meteorite"
+      ],
+      "follows": [
+        "bp-meteorite-impact"
+      ],
+      "causedBy": [
+        "bp-meteorite-impact"
+      ]
+    },
+    {
+      "id": "bp-tribal-settlement",
+      "type": "settlement",
+      "description": "Five tribes settle around the impact region.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-jabari",
+        "bp-border-tribe",
+        "bp-river-tribe",
+        "bp-mining-tribe",
+        "bp-merchant-tribe"
+      ],
+      "follows": [
+        "bp-meteorite-impact"
+      ]
+    },
+    {
+      "id": "bp-tribal-conflicts",
+      "type": "conflict",
+      "description": "The tribes fight one another.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-jabari",
+        "bp-border-tribe",
+        "bp-river-tribe",
+        "bp-mining-tribe",
+        "bp-merchant-tribe"
+      ],
+      "follows": [
+        "bp-tribal-settlement"
+      ]
+    },
+    {
+      "id": "bp-first-vision",
+      "type": "experience",
+      "description": "A warrior shaman is said to receive guidance from Bast to the heart-shaped herb.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-first-panther"
+      ],
+      "follows": [
+        "bp-tribal-conflicts"
+      ]
+    },
+    {
+      "id": "bp-first-enhancement",
+      "type": "enhancement",
+      "description": "The warrior uses the herb and gains extraordinary abilities.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-first-panther"
+      ],
+      "follows": [
+        "bp-first-vision"
+      ]
+    },
+    {
+      "id": "bp-first-accession",
+      "type": "accession",
+      "description": "The warrior becomes king and the first Black Panther.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-first-panther"
+      ],
+      "follows": [
+        "bp-first-enhancement"
+      ]
+    },
+    {
+      "id": "bp-unification",
+      "type": "formation",
+      "description": "Four tribes accept the king's rule.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-first-panther",
+        "bp-border-tribe",
+        "bp-river-tribe",
+        "bp-mining-tribe",
+        "bp-merchant-tribe"
+      ],
+      "follows": [
+        "bp-first-accession"
+      ]
+    },
+    {
+      "id": "bp-jabari-separation",
+      "type": "separation",
+      "description": "The Jabari remain apart in the mountains.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "bp-jabari"
+      ],
+      "follows": [
+        "bp-first-accession"
+      ]
+    },
+    {
+      "id": "bp-vibranium-development",
+      "type": "development",
+      "description": "Wakandans develop advanced technology using vibranium.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "wakanda"
+      ],
+      "follows": [
+        "bp-unification"
+      ]
+    },
+    {
+      "id": "bp-isolation-policy",
+      "type": "decision",
+      "description": "Wakanda conceals its capabilities from outsiders to protect its resources.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "wakanda",
+      "participants": [
+        "wakanda"
+      ],
+      "follows": [
+        "bp-vibranium-development"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "events": [
+    {
+      "id": "bp-un-address",
+      "type": "communication",
+      "description": "T'Challa announces Wakanda's intention to share resources and knowledge at the United Nations.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "tchalla",
+        "cw-united-nations",
+        "nakia",
+        "okoye",
+        "everett-ross"
+      ],
+      "follows": [
+        "bp-rule-restored"
+      ]
+    },
+    {
+      "id": "bp-un-question",
+      "type": "discussion",
+      "description": "A delegate questions what Wakanda can offer; T'Challa smiles.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "tchalla",
+        "cw-united-nations"
+      ],
+      "follows": [
+        "bp-un-address"
+      ]
+    },
+    {
+      "id": "bp-barnes-awake",
+      "type": "recovery",
+      "description": "Barnes is shown awake outside cryogenic suspension in a Wakandan settlement.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "bp-hut",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "follows": [
+        "cw-barnes-wakanda-stasis"
+      ]
+    },
+    {
+      "id": "bp-white-wolf",
+      "type": "communication",
+      "description": "Local children refer to Barnes as White Wolf.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "bp-hut",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "follows": [
+        "bp-barnes-awake"
+      ]
+    },
+    {
+      "id": "bp-barnes-rehabilitation",
+      "type": "discussion",
+      "description": "Shuri visits Barnes and says he has more to learn.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "bp-hut",
+      "participants": [
+        "shuri",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "bp-barnes-awake"
+      ]
+    }
+  ]
+}

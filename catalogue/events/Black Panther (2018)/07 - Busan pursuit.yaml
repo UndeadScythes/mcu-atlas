@@ -1,0 +1,232 @@
+{
+  "events": [
+    {
+      "id": "bp-casino-entry",
+      "type": "infiltration",
+      "description": "The Wakandans enter the casino with Nakia's contact's help.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-casino",
+      "participants": [
+        "tchalla",
+        "nakia",
+        "okoye",
+        "bp-sofia"
+      ],
+      "follows": [
+        "bp-busan-travel"
+      ]
+    },
+    {
+      "id": "bp-ross-encounter",
+      "type": "meeting",
+      "description": "T'Challa recognises Ross at the casino.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-casino",
+      "participants": [
+        "tchalla",
+        "everett-ross"
+      ],
+      "follows": [
+        "bp-casino-entry"
+      ]
+    },
+    {
+      "id": "bp-klaue-arrival",
+      "type": "arrival",
+      "description": "Klaue and his associates arrive to sell the object.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-casino",
+      "participants": [
+        "ulysses-klaue",
+        "bp-axe"
+      ],
+      "follows": [
+        "bp-casino-entry"
+      ]
+    },
+    {
+      "id": "bp-ross-klaue-negotiation",
+      "type": "negotiation",
+      "description": "Ross negotiates for the artefact.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-casino",
+      "participants": [
+        "everett-ross",
+        "ulysses-klaue",
+        "bp-axe"
+      ],
+      "follows": [
+        "bp-klaue-arrival"
+      ]
+    },
+    {
+      "id": "bp-casino-fight",
+      "type": "combat",
+      "description": "The covert operation becomes an open fight.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-casino",
+      "participants": [
+        "okoye",
+        "nakia",
+        "tchalla",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-ross-klaue-negotiation"
+      ]
+    },
+    {
+      "id": "bp-klaue-escape",
+      "type": "escape",
+      "description": "Klaue flees the casino.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-casino",
+      "participants": [
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-casino-fight"
+      ]
+    },
+    {
+      "id": "bp-busan-pursuit",
+      "type": "pursuit",
+      "description": "The Wakandans pursue Klaue through Busan.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "busan",
+      "participants": [
+        "tchalla",
+        "nakia",
+        "okoye",
+        "shuri",
+        "ulysses-klaue",
+        "bp-remote-car",
+        "bp-nakia-car"
+      ],
+      "follows": [
+        "bp-klaue-escape"
+      ]
+    },
+    {
+      "id": "bp-shuri-driving",
+      "type": "operation",
+      "description": "Shuri drives the car remotely from her laboratory.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "shuri",
+        "bp-remote-car",
+        "bp-remote-piloting"
+      ],
+      "partOf": [
+        "bp-busan-pursuit"
+      ]
+    },
+    {
+      "id": "bp-kinetic-discharge",
+      "type": "attack",
+      "description": "T'Challa uses accumulated kinetic energy against a vehicle.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "busan",
+      "participants": [
+        "tchalla",
+        "bp-panther-suit"
+      ],
+      "partOf": [
+        "bp-busan-pursuit"
+      ]
+    },
+    {
+      "id": "bp-nakia-car-damage",
+      "type": "damage",
+      "description": "Klaue disables Nakia and Okoye's pursuit car.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "busan",
+      "participants": [
+        "nakia",
+        "okoye",
+        "ulysses-klaue",
+        "bp-nakia-car",
+        "bp-klaue-arm"
+      ],
+      "partOf": [
+        "bp-busan-pursuit"
+      ]
+    },
+    {
+      "id": "bp-remote-car-damage",
+      "type": "damage",
+      "description": "Klaue disrupts the remotely controlled pursuit vehicle.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "busan",
+      "participants": [
+        "shuri",
+        "tchalla",
+        "ulysses-klaue",
+        "bp-remote-car",
+        "bp-klaue-arm"
+      ],
+      "partOf": [
+        "bp-busan-pursuit"
+      ]
+    },
+    {
+      "id": "bp-klaue-capture",
+      "type": "capture",
+      "description": "T'Challa catches Klaue.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "busan",
+      "participants": [
+        "tchalla",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-busan-pursuit"
+      ]
+    },
+    {
+      "id": "bp-okoye-restraint",
+      "type": "intervention",
+      "description": "Okoye persuades T'Challa not to kill Klaue before watching civilians.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "busan",
+      "participants": [
+        "okoye",
+        "tchalla",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-klaue-capture"
+      ]
+    },
+    {
+      "id": "bp-ross-custody",
+      "type": "transfer",
+      "description": "Klaue is placed in Ross's custody.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "tchalla",
+        "everett-ross",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-okoye-restraint"
+      ]
+    }
+  ]
+}

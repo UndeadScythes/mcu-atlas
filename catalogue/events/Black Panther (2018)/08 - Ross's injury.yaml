@@ -1,0 +1,179 @@
+{
+  "events": [
+    {
+      "id": "bp-ross-interrogation",
+      "type": "interrogation",
+      "description": "Ross questions Klaue about Wakanda and the stolen material.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "everett-ross",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-ross-custody"
+      ]
+    },
+    {
+      "id": "bp-wakanda-disclosure",
+      "type": "disclosure",
+      "description": "Klaue describes Wakanda's concealed capabilities.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "everett-ross",
+        "ulysses-klaue",
+        "wakanda"
+      ],
+      "partOf": [
+        "bp-ross-interrogation"
+      ]
+    },
+    {
+      "id": "bp-extraction-attack",
+      "type": "attack",
+      "description": "Erik's team attacks the holding site to extract Klaue.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "erik-killmonger",
+        "bp-linda",
+        "ulysses-klaue",
+        "everett-ross"
+      ],
+      "follows": [
+        "bp-ross-interrogation"
+      ]
+    },
+    {
+      "id": "bp-ross-injury",
+      "type": "injury",
+      "description": "Ross shields Nakia from gunfire and is seriously wounded.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "everett-ross",
+        "nakia"
+      ],
+      "partOf": [
+        "bp-extraction-attack"
+      ]
+    },
+    {
+      "id": "bp-klaue-rescue",
+      "type": "escape",
+      "description": "Erik's team removes Klaue from custody.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "erik-killmonger",
+        "ulysses-klaue"
+      ],
+      "partOf": [
+        "bp-extraction-attack"
+      ]
+    },
+    {
+      "id": "bp-ring-recognition",
+      "type": "recognition",
+      "description": "T'Challa recognises a royal ring carried by the attacker.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "tchalla",
+        "erik-killmonger",
+        "bp-ring"
+      ],
+      "partOf": [
+        "bp-extraction-attack"
+      ]
+    },
+    {
+      "id": "bp-ross-stabilisation",
+      "type": "treatment",
+      "description": "Wakandan equipment stabilises Ross.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "everett-ross",
+        "nakia",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-ross-injury"
+      ]
+    },
+    {
+      "id": "bp-evacuation-decision",
+      "type": "decision",
+      "description": "T'Challa prioritises treatment for Ross over pursuing Klaue.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-cia-site",
+      "participants": [
+        "tchalla",
+        "everett-ross",
+        "okoye",
+        "nakia"
+      ],
+      "follows": [
+        "bp-ross-stabilisation",
+        "bp-klaue-rescue"
+      ]
+    },
+    {
+      "id": "bp-ross-journey",
+      "type": "journey",
+      "description": "The team brings Ross to Wakanda.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "tchalla",
+        "okoye",
+        "nakia",
+        "everett-ross"
+      ],
+      "follows": [
+        "bp-evacuation-decision"
+      ]
+    },
+    {
+      "id": "bp-ross-treatment",
+      "type": "treatment",
+      "description": "Shuri treats Ross's spinal injury.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "shuri",
+        "everett-ross"
+      ],
+      "follows": [
+        "bp-ross-journey"
+      ]
+    },
+    {
+      "id": "bp-wkabi-disappointment",
+      "type": "discussion",
+      "description": "W'Kabi learns that Klaue was not returned.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "wakanda",
+      "participants": [
+        "wkabi",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-ross-journey"
+      ]
+    }
+  ]
+}

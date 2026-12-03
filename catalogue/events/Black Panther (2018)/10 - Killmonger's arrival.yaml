@@ -1,0 +1,210 @@
+{
+  "events": [
+    {
+      "id": "bp-klaue-erik-dispute",
+      "type": "dispute",
+      "description": "Klaue confronts Erik over his intention to enter Wakanda.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "ulysses-klaue",
+        "erik-killmonger",
+        "bp-linda"
+      ],
+      "follows": [
+        "bp-klaue-rescue"
+      ]
+    },
+    {
+      "id": "bp-klaue-threat",
+      "type": "threat",
+      "description": "Klaue threatens Erik's accomplice.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "ulysses-klaue",
+        "erik-killmonger",
+        "bp-linda"
+      ],
+      "follows": [
+        "bp-klaue-erik-dispute"
+      ]
+    },
+    {
+      "id": "bp-linda-death",
+      "type": "death",
+      "description": "Erik shoots Linda.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "erik-killmonger",
+        "bp-linda",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-klaue-threat"
+      ]
+    },
+    {
+      "id": "bp-klaue-death",
+      "type": "death",
+      "description": "Erik kills Klaue to gain entry to Wakanda.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "erik-killmonger",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-linda-death"
+      ]
+    },
+    {
+      "id": "bp-border-arrival",
+      "type": "arrival",
+      "description": "Erik brings Klaue's body to the Wakandan border.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-border",
+      "participants": [
+        "erik-killmonger",
+        "ulysses-klaue",
+        "wkabi"
+      ],
+      "follows": [
+        "bp-klaue-death"
+      ]
+    },
+    {
+      "id": "bp-wkabi-acceptance",
+      "type": "decision",
+      "description": "W'Kabi accepts Erik's claim to an audience after seeing Klaue's remains.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-border",
+      "participants": [
+        "wkabi",
+        "erik-killmonger",
+        "ulysses-klaue"
+      ],
+      "follows": [
+        "bp-border-arrival"
+      ]
+    },
+    {
+      "id": "bp-ross-awakening",
+      "type": "awakening",
+      "description": "Ross awakens after treatment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "everett-ross",
+        "shuri"
+      ],
+      "follows": [
+        "bp-ross-treatment"
+      ]
+    },
+    {
+      "id": "bp-erik-identification",
+      "type": "disclosure",
+      "description": "Ross provides details of Erik's background.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-lab",
+      "participants": [
+        "everett-ross",
+        "tchalla",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-ross-awakening"
+      ]
+    },
+    {
+      "id": "bp-council-audience",
+      "type": "meeting",
+      "description": "Erik appears before the king and council.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-throne",
+      "participants": [
+        "erik-killmonger",
+        "tchalla",
+        "bp-council",
+        "wkabi"
+      ],
+      "follows": [
+        "bp-wkabi-acceptance"
+      ]
+    },
+    {
+      "id": "bp-royal-claim",
+      "type": "disclosure",
+      "description": "Erik identifies himself as N'Jadaka and presents his royal claim.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-throne",
+      "participants": [
+        "erik-killmonger",
+        "tchalla",
+        "bp-njobu",
+        "bp-ring"
+      ],
+      "partOf": [
+        "bp-council-audience"
+      ]
+    },
+    {
+      "id": "bp-weapons-proposal",
+      "type": "proposal",
+      "description": "Erik advocates distributing Wakandan weapons abroad.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-throne",
+      "participants": [
+        "erik-killmonger",
+        "bp-council",
+        "tchalla"
+      ],
+      "partOf": [
+        "bp-council-audience"
+      ]
+    },
+    {
+      "id": "bp-erik-challenge",
+      "type": "challenge",
+      "description": "Erik invokes his right to challenge T'Challa.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-throne",
+      "participants": [
+        "erik-killmonger",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-royal-claim"
+      ]
+    },
+    {
+      "id": "bp-challenge-accepted",
+      "type": "decision",
+      "description": "T'Challa accepts the challenge.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-throne",
+      "participants": [
+        "tchalla",
+        "erik-killmonger"
+      ],
+      "follows": [
+        "bp-erik-challenge"
+      ]
+    }
+  ]
+}

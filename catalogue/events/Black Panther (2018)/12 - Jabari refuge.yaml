@@ -1,0 +1,194 @@
+{
+  "events": [
+    {
+      "id": "bp-refuge-journey",
+      "type": "journey",
+      "description": "Nakia, Shuri, Ramonda and Ross travel to the Jabari.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "nakia",
+        "shuri",
+        "ramonda",
+        "everett-ross",
+        "bp-saved-herb"
+      ],
+      "follows": [
+        "bp-family-withdrawal",
+        "bp-herb-saving"
+      ]
+    },
+    {
+      "id": "bp-mbaku-audience",
+      "type": "meeting",
+      "description": "The fugitives seek M'Baku's help and offer the saved herb.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-hall",
+      "participants": [
+        "nakia",
+        "shuri",
+        "ramonda",
+        "everett-ross",
+        "mbaku",
+        "bp-saved-herb"
+      ],
+      "follows": [
+        "bp-refuge-journey"
+      ]
+    },
+    {
+      "id": "bp-fisherman-rescue",
+      "type": "rescue",
+      "description": "A Jabari fisherman finds T'Challa alive downstream.",
+      "evidence": "reported",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "bp-jabari-fisherman",
+        "tchalla",
+        "bp-jabari"
+      ],
+      "follows": [
+        "bp-tchalla-fall"
+      ]
+    },
+    {
+      "id": "bp-tchalla-preservation",
+      "type": "treatment",
+      "description": "The Jabari keep T'Challa alive in snow while he is unconscious.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "tchalla",
+        "bp-jabari"
+      ],
+      "follows": [
+        "bp-fisherman-rescue"
+      ]
+    },
+    {
+      "id": "bp-tchalla-discovery",
+      "type": "discovery",
+      "description": "M'Baku reveals the surviving T'Challa.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "mbaku",
+        "tchalla",
+        "ramonda",
+        "shuri",
+        "nakia",
+        "everett-ross"
+      ],
+      "follows": [
+        "bp-mbaku-audience",
+        "bp-tchalla-preservation"
+      ]
+    },
+    {
+      "id": "bp-saved-herb-treatment",
+      "type": "treatment",
+      "description": "The saved herb is administered to T'Challa.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "tchalla",
+        "ramonda",
+        "shuri",
+        "nakia",
+        "bp-saved-herb"
+      ],
+      "follows": [
+        "bp-tchalla-discovery"
+      ]
+    },
+    {
+      "id": "bp-second-ancestral-experience",
+      "type": "experience",
+      "description": "T'Challa encounters his ancestors again and challenges their isolationist choices.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "tchalla",
+        "tchaka"
+      ],
+      "follows": [
+        "bp-saved-herb-treatment"
+      ]
+    },
+    {
+      "id": "bp-tchalla-recovery",
+      "type": "recovery",
+      "description": "T'Challa regains consciousness and enhanced abilities.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "tchalla",
+        "ramonda",
+        "shuri",
+        "nakia",
+        "everett-ross"
+      ],
+      "follows": [
+        "bp-second-ancestral-experience"
+      ]
+    },
+    {
+      "id": "bp-mbaku-debt",
+      "type": "disclosure",
+      "description": "M'Baku recognises that T'Challa spared him in ritual combat.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "mbaku",
+        "tchalla"
+      ],
+      "follows": [
+        "bp-tchalla-recovery",
+        "bp-mbaku-yield"
+      ]
+    },
+    {
+      "id": "bp-reinforcement-request",
+      "type": "request",
+      "description": "T'Challa asks M'Baku for military support, initially refused.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "tchalla",
+        "mbaku",
+        "bp-jabari"
+      ],
+      "follows": [
+        "bp-tchalla-recovery"
+      ]
+    },
+    {
+      "id": "bp-return-decision",
+      "type": "decision",
+      "description": "T'Challa resolves to oppose Erik and stop the weapons export.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bp-jabari-lands",
+      "participants": [
+        "tchalla",
+        "nakia",
+        "shuri",
+        "everett-ross"
+      ],
+      "follows": [
+        "bp-tchalla-recovery",
+        "bp-weapons-order"
+      ]
+    }
+  ]
+}

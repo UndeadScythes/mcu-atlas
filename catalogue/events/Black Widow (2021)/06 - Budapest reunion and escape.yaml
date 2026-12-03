@@ -1,0 +1,330 @@
+{
+  "events": [
+    {
+      "id": "bw-natasha-budapest-arrival",
+      "type": "arrival",
+      "description": "Natasha travels to Budapest with the recovered vials.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-red-dust-vials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "budapest",
+      "follows": [
+        "bw-budapest-origin-discovery"
+      ]
+    },
+    {
+      "id": "bw-sisters-apartment-meeting",
+      "type": "meeting",
+      "description": "Natasha encounters Yelena at the safehouse.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-apartment",
+      "follows": [
+        "bw-natasha-budapest-arrival"
+      ]
+    },
+    {
+      "id": "bw-sisters-combat",
+      "type": "combat",
+      "description": "The sisters fight before agreeing to stop.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-apartment",
+      "follows": [
+        "bw-sisters-apartment-meeting"
+      ]
+    },
+    {
+      "id": "bw-sisters-truce",
+      "type": "agreement",
+      "description": "The pair agree to talk instead of continuing the fight.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-apartment",
+      "follows": [
+        "bw-sisters-combat"
+      ]
+    },
+    {
+      "id": "bw-yelena-control-account",
+      "type": "account",
+      "description": "Yelena explains the chemical control imposed on the newer Widows and her release by Oksana.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "red-room",
+        "bw-widow-control-agent",
+        "red-dust"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-apartment",
+      "follows": [
+        "bw-sisters-truce"
+      ]
+    },
+    {
+      "id": "bw-yelena-dreykov-survival-disclosure",
+      "type": "disclosure",
+      "description": "Yelena reveals that Dreykov survived and the Red Room continues to operate.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "general-dreykov",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-apartment",
+      "follows": [
+        "bw-yelena-control-account"
+      ]
+    },
+    {
+      "id": "bw-natasha-budapest-account",
+      "type": "account",
+      "description": "Natasha describes her earlier operation against Dreykov.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "clint-barton",
+        "general-dreykov",
+        "antonia-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-apartment",
+      "follows": [
+        "bw-yelena-dreykov-survival-disclosure"
+      ]
+    },
+    {
+      "id": "bw-yelena-avengers-antidote-plan",
+      "type": "account",
+      "description": "Yelena explains she hoped Natasha could use the antidote with help from the Avengers.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "avengers",
+        "bw-red-dust-vials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-apartment",
+      "follows": [
+        "bw-yelena-control-account"
+      ]
+    },
+    {
+      "id": "bw-widow-safehouse-attack",
+      "type": "attack",
+      "description": "Controlled Widows attack the safehouse.",
+      "participants": [
+        "bw-active-widows",
+        "natasha-romanoff",
+        "yelena-belova",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-apartment",
+      "follows": [
+        "bw-sisters-truce"
+      ]
+    },
+    {
+      "id": "bw-sisters-rooftop-escape",
+      "type": "escape",
+      "description": "The sisters flee across rooftops while pursued by the Widows.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-active-widows"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "budapest",
+      "follows": [
+        "bw-widow-safehouse-attack"
+      ]
+    },
+    {
+      "id": "bw-pursuing-widow-injury",
+      "type": "injury",
+      "description": "One pursuing Widow falls and is severely injured.",
+      "participants": [
+        "bw-active-widows",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "budapest",
+      "follows": [
+        "bw-sisters-rooftop-escape"
+      ]
+    },
+    {
+      "id": "bw-pursuing-widow-death",
+      "type": "death",
+      "description": "The injured Widow is compelled to end her life before Natasha can help.",
+      "participants": [
+        "bw-active-widows",
+        "red-room",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "budapest",
+      "follows": [
+        "bw-pursuing-widow-injury"
+      ],
+      "notes": "Unidentified here; individual identity and specific mechanism require verification. The compelled action is not voluntary."
+    },
+    {
+      "id": "bw-taskmaster-budapest-pursuit",
+      "type": "pursuit",
+      "description": "Taskmaster pursues the sisters through Budapest.",
+      "participants": [
+        "antonia-dreykov",
+        "natasha-romanoff",
+        "yelena-belova",
+        "taskmaster-armour"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "budapest",
+      "follows": [
+        "bw-sisters-rooftop-escape"
+      ]
+    },
+    {
+      "id": "bw-sisters-vehicle-escape",
+      "type": "escape",
+      "description": "The sisters escape the immediate pursuit in a vehicle.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "antonia-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "budapest",
+      "follows": [
+        "bw-taskmaster-budapest-pursuit"
+      ]
+    },
+    {
+      "id": "bw-sisters-metro-concealment",
+      "type": "shelter",
+      "description": "The sisters hide in the metro to evade Taskmaster.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-metro",
+      "follows": [
+        "bw-sisters-vehicle-escape"
+      ]
+    },
+    {
+      "id": "bw-natasha-barton-hideout-account",
+      "type": "account",
+      "description": "Natasha recalls hiding there with Barton after the earlier operation.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-budapest-metro",
+      "follows": [
+        "bw-sisters-metro-concealment"
+      ]
+    },
+    {
+      "id": "bw-sisters-red-room-decision",
+      "type": "decision",
+      "description": "The pair decide to find the Red Room and stop Dreykov.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "general-dreykov",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "budapest",
+      "follows": [
+        "bw-sisters-metro-concealment"
+      ]
+    },
+    {
+      "id": "bw-yelena-vest-discussion",
+      "type": "discussion",
+      "description": "Yelena discusses the vest she chose for herself after regaining autonomy.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "bw-yelena-vest"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-sisters-red-room-decision"
+      ],
+      "notes": "Yelena describes choosing and buying the vest after regaining autonomy; no precise purchase date asserted."
+    },
+    {
+      "id": "bw-mason-helicopter-request",
+      "type": "request",
+      "description": "Natasha asks Mason for transport and equipment.",
+      "participants": [
+        "natasha-romanoff",
+        "rick-mason",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-sisters-red-room-decision"
+      ]
+    },
+    {
+      "id": "bw-mason-helicopter-supply",
+      "type": "transfer",
+      "description": "Mason supplies a helicopter for the operation.",
+      "participants": [
+        "rick-mason",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-prison-helicopter"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-mason-helicopter-request"
+      ]
+    }
+  ]
+}

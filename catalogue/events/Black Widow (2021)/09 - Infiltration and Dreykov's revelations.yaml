@@ -1,0 +1,306 @@
+{
+  "events": [
+    {
+      "id": "bw-red-room-arrival",
+      "type": "arrival",
+      "description": "The captured group reaches the aerial facility.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-red-room-transfer"
+      ]
+    },
+    {
+      "id": "bw-alexei-cell-confinement",
+      "type": "imprisonment",
+      "description": "Alexei is confined in the facility.",
+      "participants": [
+        "alexei-shostakov",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-cell-block",
+      "follows": [
+        "bw-red-room-arrival"
+      ]
+    },
+    {
+      "id": "bw-yelena-laboratory-restraint",
+      "type": "restraint",
+      "description": "Yelena is restrained for examination.",
+      "participants": [
+        "yelena-belova",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-red-room-arrival"
+      ]
+    },
+    {
+      "id": "bw-natasha-dreykov-audience",
+      "type": "meeting",
+      "description": "Natasha enters Dreykov's office disguised as Melina.",
+      "participants": [
+        "natasha-romanoff",
+        "general-dreykov",
+        "melina-vostokoff",
+        "bw-facial-disguise-masks"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-red-room-arrival"
+      ]
+    },
+    {
+      "id": "bw-dreykov-yelena-examination-order",
+      "type": "order",
+      "description": "Dreykov orders examination of Yelena to identify the weakness of his control system.",
+      "participants": [
+        "general-dreykov",
+        "yelena-belova",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-dreykov-audience"
+      ]
+    },
+    {
+      "id": "bw-melina-alexei-release",
+      "type": "release",
+      "description": "Melina reveals herself to Alexei and releases him.",
+      "participants": [
+        "melina-vostokoff",
+        "alexei-shostakov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-cell-block",
+      "follows": [
+        "bw-alexei-cell-confinement"
+      ]
+    },
+    {
+      "id": "bw-melina-yelena-release",
+      "type": "release",
+      "description": "Melina frees Yelena from the examination restraints.",
+      "participants": [
+        "melina-vostokoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-yelena-laboratory-restraint"
+      ]
+    },
+    {
+      "id": "bw-dreykov-disguise-recognition",
+      "type": "recognition",
+      "description": "Dreykov recognises that Natasha is impersonating Melina.",
+      "participants": [
+        "general-dreykov",
+        "natasha-romanoff",
+        "melina-vostokoff",
+        "bw-facial-disguise-masks"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-dreykov-audience"
+      ]
+    },
+    {
+      "id": "bw-natasha-disguise-removal",
+      "type": "revelation",
+      "description": "Natasha removes her disguise before Dreykov.",
+      "participants": [
+        "natasha-romanoff",
+        "general-dreykov",
+        "bw-facial-disguise-masks"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-dreykov-disguise-recognition"
+      ]
+    },
+    {
+      "id": "bw-taskmaster-antonia-revelation",
+      "type": "disclosure",
+      "description": "Dreykov reveals Antonia's identity and survival.",
+      "participants": [
+        "general-dreykov",
+        "antonia-dreykov",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-disguise-removal"
+      ]
+    },
+    {
+      "id": "bw-dreykov-antonia-account",
+      "type": "account",
+      "description": "Dreykov describes Antonia's injuries and the technology used to turn her into Taskmaster.",
+      "participants": [
+        "general-dreykov",
+        "antonia-dreykov",
+        "natasha-romanoff",
+        "bw-antonia-control-implant",
+        "bw-taskmaster-protocol"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-taskmaster-antonia-revelation"
+      ]
+    },
+    {
+      "id": "bw-dreykov-pheromone-lock-disclosure",
+      "type": "disclosure",
+      "description": "Dreykov explains the inhibition preventing Widows attacking him.",
+      "participants": [
+        "general-dreykov",
+        "natasha-romanoff",
+        "bw-pheromone-lock"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-disguise-removal"
+      ]
+    },
+    {
+      "id": "bw-natasha-attack-inhibition",
+      "type": "failure",
+      "description": "Natasha cannot strike Dreykov while the pheromone inhibition remains effective.",
+      "participants": [
+        "natasha-romanoff",
+        "general-dreykov",
+        "bw-pheromone-lock"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-dreykov-pheromone-lock-disclosure"
+      ]
+    },
+    {
+      "id": "bw-dreykov-network-disclosure",
+      "type": "disclosure",
+      "description": "Dreykov reveals his global network of controlled operatives.",
+      "participants": [
+        "general-dreykov",
+        "natasha-romanoff",
+        "bw-active-widows",
+        "bw-widow-location-data"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-attack-inhibition"
+      ]
+    },
+    {
+      "id": "bw-dreykov-mother-admission",
+      "type": "assertion",
+      "description": "Dreykov admits responsibility for eliminating Natasha's mother.",
+      "participants": [
+        "general-dreykov",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-dreykov-network-disclosure"
+      ]
+    },
+    {
+      "id": "bw-natasha-dreykov-provocation",
+      "type": "communication",
+      "description": "Natasha provokes Dreykov in an attempt to defeat the inhibition.",
+      "participants": [
+        "natasha-romanoff",
+        "general-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-attack-inhibition"
+      ]
+    },
+    {
+      "id": "bw-dreykov-natasha-assault",
+      "type": "assault",
+      "description": "Dreykov assaults Natasha in response.",
+      "participants": [
+        "general-dreykov",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-dreykov-provocation"
+      ]
+    },
+    {
+      "id": "bw-natasha-inhibition-bypass",
+      "type": "intervention",
+      "description": "Natasha injures herself to overcome the pheromone inhibition.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-pheromone-lock"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-dreykov-natasha-assault"
+      ]
+    },
+    {
+      "id": "bw-natasha-dreykov-counterattack",
+      "type": "combat",
+      "description": "Natasha becomes able to attack Dreykov.",
+      "participants": [
+        "natasha-romanoff",
+        "general-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-inhibition-bypass"
+      ]
+    }
+  ]
+}

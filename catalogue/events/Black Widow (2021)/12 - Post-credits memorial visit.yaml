@@ -1,0 +1,95 @@
+{
+  "events": [
+    {
+      "id": "bw-yelena-memorial-visit",
+      "type": "visit",
+      "description": "Yelena visits Natasha's memorial accompanied by her dog.",
+      "participants": [
+        "yelena-belova",
+        "bw-fanny",
+        "natasha-romanoff",
+        "bw-natasha-grave-marker"
+      ],
+      "evidence": "observed",
+      "location": "bw-natasha-memorial-site",
+      "notes": "Undated within this pass. The film implies Natasha's death, but does not depict it; no death event or burial of remains is inferred."
+    },
+    {
+      "id": "bw-yelena-memorial-mourning",
+      "type": "mourning",
+      "description": "Yelena tends the memorial and mourns Natasha.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "bw-natasha-grave-marker"
+      ],
+      "evidence": "observed",
+      "location": "bw-natasha-memorial-site",
+      "follows": [
+        "bw-yelena-memorial-visit"
+      ]
+    },
+    {
+      "id": "bw-valentina-memorial-arrival",
+      "type": "arrival",
+      "description": "Valentina approaches Yelena at the memorial.",
+      "participants": [
+        "valentina-allegra-de-fontaine",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "location": "bw-natasha-memorial-site",
+      "follows": [
+        "bw-yelena-memorial-mourning"
+      ]
+    },
+    {
+      "id": "bw-yelena-valentina-employment-account",
+      "type": "account",
+      "description": "Their conversation indicates an existing working arrangement.",
+      "participants": [
+        "yelena-belova",
+        "valentina-allegra-de-fontaine"
+      ],
+      "evidence": "observed",
+      "location": "bw-natasha-memorial-site",
+      "follows": [
+        "bw-valentina-memorial-arrival"
+      ],
+      "notes": "Existing working relationship implied by dialogue; no employment start date or prior assignments inferred."
+    },
+    {
+      "id": "bw-valentina-barton-accusation",
+      "type": "assertion",
+      "description": "Valentina attributes responsibility for Natasha's death to Barton.",
+      "participants": [
+        "valentina-allegra-de-fontaine",
+        "yelena-belova",
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "location": "bw-natasha-memorial-site",
+      "follows": [
+        "bw-valentina-memorial-arrival"
+      ],
+      "notes": "Valentina's claim about responsibility is not established by the memorial or an independently verified causal relationship."
+    },
+    {
+      "id": "bw-valentina-barton-assignment",
+      "type": "assignment",
+      "description": "Valentina presents Barton as Yelena's next target and provides his photograph.",
+      "participants": [
+        "valentina-allegra-de-fontaine",
+        "yelena-belova",
+        "clint-barton",
+        "bw-barton-target-photo"
+      ],
+      "evidence": "observed",
+      "location": "bw-natasha-memorial-site",
+      "follows": [
+        "bw-valentina-barton-accusation"
+      ]
+    }
+  ]
+}

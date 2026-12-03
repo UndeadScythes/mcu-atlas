@@ -1,0 +1,208 @@
+{
+  "events": [
+    {
+      "id": "bw-yelena-natasha-reunion",
+      "type": "meeting",
+      "description": "Yelena and Natasha reunite after surviving the fall.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-natasha-yelena-parachute-rescue"
+      ]
+    },
+    {
+      "id": "bw-melina-alexei-recovery",
+      "type": "recovery",
+      "description": "Melina and Alexei survive the facility's destruction and reach the others.",
+      "participants": [
+        "melina-vostokoff",
+        "alexei-shostakov",
+        "bw-melina-escape-aircraft"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-melina-alexei-aircraft-escape"
+      ]
+    },
+    {
+      "id": "bw-freed-widows-arrival",
+      "type": "arrival",
+      "description": "The freed Widows gather to leave the crash site.",
+      "participants": [
+        "bw-active-widows",
+        "antonia-dreykov",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-widow-control-termination",
+        "bw-facility-crash"
+      ]
+    },
+    {
+      "id": "bw-antidote-data-transfer",
+      "type": "transfer",
+      "description": "Natasha gives Yelena the surviving antidote and location data for the other Widows.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-red-dust-vials",
+        "bw-widow-location-data"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-natasha-antonia-reassurance",
+        "bw-natasha-widow-data-retrieval"
+      ]
+    },
+    {
+      "id": "bw-yelena-widow-liberation-plan",
+      "type": "planning",
+      "description": "Yelena intends to locate and free the remaining controlled Widows.",
+      "participants": [
+        "yelena-belova",
+        "bw-active-widows",
+        "bw-widow-location-data",
+        "red-dust"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-antidote-data-transfer"
+      ]
+    },
+    {
+      "id": "bw-family-farewell",
+      "type": "gathering",
+      "description": "The family says goodbye before leaving the site.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "bw-ohio-cover-family"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-yelena-natasha-reunion",
+        "bw-melina-alexei-recovery"
+      ]
+    },
+    {
+      "id": "bw-freed-widows-departure",
+      "type": "departure",
+      "description": "Yelena, Alexei, Melina and Antonia depart with the freed Widows.",
+      "participants": [
+        "yelena-belova",
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "antonia-dreykov",
+        "bw-active-widows"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-family-farewell",
+        "bw-yelena-vest-transfer"
+      ]
+    },
+    {
+      "id": "bw-natasha-remaining-behind",
+      "type": "decision",
+      "description": "Natasha decides to stay behind while the others leave as Ross's forces approach.",
+      "participants": [
+        "natasha-romanoff",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-family-farewell"
+      ],
+      "notes": "No asserted capture or escape mechanism during the subsequent two-week gap."
+    },
+    {
+      "id": "bw-yelena-vest-transfer",
+      "type": "transfer",
+      "description": "Yelena gives Natasha her vest before their separation.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "bw-yelena-vest"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-family-farewell"
+      ],
+      "notes": "Yelena offers the vest before the departing group's final farewell."
+    },
+    {
+      "id": "bw-mason-quinjet-supply",
+      "type": "transfer",
+      "description": "Approximately two weeks later Mason provides Natasha with a Quinjet.",
+      "participants": [
+        "rick-mason",
+        "natasha-romanoff",
+        "bw-red-room-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-natasha-remaining-behind",
+        "bw-freed-widows-departure"
+      ]
+    },
+    {
+      "id": "bw-natasha-avengers-rescue-intention",
+      "type": "declaration",
+      "description": "Natasha explains her intention to help reunite the Avengers and free the imprisoned allies.",
+      "participants": [
+        "natasha-romanoff",
+        "rick-mason",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-mason-quinjet-supply"
+      ],
+      "notes": "Intention, not proof of direct participation in the already catalogued Raft rescue."
+    },
+    {
+      "id": "bw-natasha-quinjet-departure",
+      "type": "departure",
+      "description": "Natasha departs aboard the Quinjet.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-red-room-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-natasha-avengers-rescue-intention"
+      ]
+    }
+  ]
+}

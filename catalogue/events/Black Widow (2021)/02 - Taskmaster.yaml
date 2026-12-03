@@ -6,9 +6,16 @@
       "description": "The Red Room deploys Taskmaster to recover the stolen Red Dust.",
       "participants": [
         "red-room",
-        "antonia-dreykov"
+        "antonia-dreykov",
+        "bw-red-dust-vials",
+        "general-dreykov"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-yelena-tracker-removal"
+      ]
     },
     {
       "id": "bw-taskmaster-ambush",
@@ -16,20 +23,33 @@
       "description": "Antonia ambushes Natasha while she is transporting the Red Dust in Norway.",
       "participants": [
         "antonia-dreykov",
-        "natasha-romanoff"
+        "natasha-romanoff",
+        "bw-red-dust-vials"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-road",
+      "follows": [
+        "bw-taskmaster-deployment",
+        "bw-natasha-supply-journey"
+      ]
     },
     {
       "id": "bw-taskmaster-combat",
       "type": "combat",
-      "description": "Antonia and Natasha fight, with Natasha subsequently escaping.",
+      "description": "Antonia and Natasha fight on the Norwegian road; Natasha subsequently escapes with the antidote.",
       "participants": [
         "antonia-dreykov",
         "natasha-romanoff",
-        "taskmaster-armour"
+        "taskmaster-armour",
+        "bw-red-dust-vials"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-road",
+      "follows": [
+        "bw-taskmaster-ambush"
+      ]
     }
   ]
 }

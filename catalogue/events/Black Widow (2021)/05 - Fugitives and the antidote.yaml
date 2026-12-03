@@ -1,0 +1,299 @@
+{
+  "events": [
+    {
+      "id": "bw-ross-romanoff-pursuit",
+      "type": "pursuit",
+      "description": "Ross and his personnel seek to detain Natasha after the Accords conflict.",
+      "participants": [
+        "thaddeus-ross",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-romanoff-departure"
+      ]
+    },
+    {
+      "id": "bw-ross-romanoff-call",
+      "type": "communication",
+      "description": "Ross contacts Natasha while his personnel search for her.",
+      "participants": [
+        "thaddeus-ross",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-ross-romanoff-pursuit"
+      ]
+    },
+    {
+      "id": "bw-romanoff-pursuit-evasion",
+      "type": "escape",
+      "description": "Natasha evades Ross's operation.",
+      "participants": [
+        "natasha-romanoff",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-ross-romanoff-call"
+      ]
+    },
+    {
+      "id": "bw-yelena-oksana-assignment",
+      "type": "assignment",
+      "description": "Yelena and other Widows are sent to intercept a former operative carrying the antidote.",
+      "participants": [
+        "yelena-belova",
+        "bw-oksana",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown"
+    },
+    {
+      "id": "bw-yelena-oksana-pursuit",
+      "type": "pursuit",
+      "description": "Yelena pursues Oksana.",
+      "participants": [
+        "yelena-belova",
+        "bw-oksana"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-yelena-oksana-assignment"
+      ]
+    },
+    {
+      "id": "bw-oksana-fatal-injury",
+      "type": "injury",
+      "description": "Yelena inflicts a fatal injury on Oksana during their confrontation.",
+      "participants": [
+        "yelena-belova",
+        "bw-oksana"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-yelena-oksana-pursuit"
+      ]
+    },
+    {
+      "id": "bw-yelena-antidote-exposure",
+      "type": "release",
+      "description": "Oksana releases the antidote onto Yelena, breaking her chemical control.",
+      "participants": [
+        "yelena-belova",
+        "bw-oksana",
+        "red-dust",
+        "bw-red-dust-vials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-oksana-fatal-injury"
+      ]
+    },
+    {
+      "id": "bw-oksana-death",
+      "type": "death",
+      "description": "Oksana dies after exposing Yelena to the antidote.",
+      "participants": [
+        "bw-oksana",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-yelena-antidote-exposure"
+      ]
+    },
+    {
+      "id": "bw-yelena-control-recognition",
+      "type": "recognition",
+      "description": "Yelena realises her actions had been chemically controlled.",
+      "participants": [
+        "yelena-belova",
+        "bw-oksana",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-yelena-antidote-exposure"
+      ]
+    },
+    {
+      "id": "bw-yelena-tracker-removal",
+      "type": "removal",
+      "description": "Yelena removes her tracking device and evades her handlers.",
+      "participants": [
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-yelena-control-recognition"
+      ]
+    },
+    {
+      "id": "bw-yelena-antidote-dispatch",
+      "type": "transfer",
+      "description": "Yelena sends the remaining antidote to Natasha.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "bw-red-dust-vials",
+        "red-dust"
+      ],
+      "evidence": "reported",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-yelena-tracker-removal"
+      ]
+    },
+    {
+      "id": "bw-norway-arrival",
+      "type": "arrival",
+      "description": "Natasha reaches a Norwegian safehouse arranged by Mason.",
+      "participants": [
+        "natasha-romanoff",
+        "rick-mason",
+        "bw-natasha-trailer"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-safehouse",
+      "follows": [
+        "bw-romanoff-pursuit-evasion"
+      ]
+    },
+    {
+      "id": "bw-mason-supplies-transfer",
+      "type": "transfer",
+      "description": "Mason provides Natasha with supplies including items sent from Budapest.",
+      "participants": [
+        "rick-mason",
+        "natasha-romanoff",
+        "bw-natasha-trailer",
+        "bw-natasha-car",
+        "bw-red-dust-vials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-safehouse",
+      "follows": [
+        "bw-norway-arrival"
+      ],
+      "notes": "Mail forwarded from Budapest contains the antidote; Mason's awareness of its contents is not asserted."
+    },
+    {
+      "id": "bw-natasha-retreat",
+      "type": "activity",
+      "description": "Natasha settles temporarily into the isolated trailer.",
+      "participants": [
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-safehouse",
+      "follows": [
+        "bw-mason-supplies-transfer"
+      ]
+    },
+    {
+      "id": "bw-safehouse-power-failure",
+      "type": "failure",
+      "description": "The trailer loses electrical power.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-natasha-trailer"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-safehouse",
+      "follows": [
+        "bw-natasha-retreat"
+      ]
+    },
+    {
+      "id": "bw-natasha-supply-journey",
+      "type": "journey",
+      "description": "Natasha leaves to obtain fuel, unknowingly transporting the antidote.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-natasha-car",
+        "bw-red-dust-vials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-road",
+      "follows": [
+        "bw-safehouse-power-failure"
+      ]
+    },
+    {
+      "id": "bw-taskmaster-antidote-discovery",
+      "type": "discovery",
+      "description": "Natasha discovers the vials which Taskmaster is attempting to recover.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-red-dust-vials",
+        "red-dust"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-road",
+      "follows": [
+        "bw-taskmaster-combat"
+      ]
+    },
+    {
+      "id": "bw-natasha-norway-escape",
+      "type": "escape",
+      "description": "Natasha evades Taskmaster with the vials.",
+      "participants": [
+        "natasha-romanoff",
+        "antonia-dreykov",
+        "bw-red-dust-vials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-road",
+      "follows": [
+        "bw-taskmaster-antidote-discovery"
+      ]
+    },
+    {
+      "id": "bw-budapest-origin-discovery",
+      "type": "discovery",
+      "description": "Natasha identifies the package's connection to Budapest.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-red-dust-vials",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-norway-road",
+      "follows": [
+        "bw-natasha-norway-escape"
+      ]
+    }
+  ]
+}

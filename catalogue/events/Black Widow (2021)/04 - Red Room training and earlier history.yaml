@@ -1,0 +1,370 @@
+{
+  "events": [
+    {
+      "id": "bw-ohio-cover-assignment",
+      "type": "assignment",
+      "description": "Dreykov assigns the four agents and children to pose as a family in Ohio.",
+      "participants": [
+        "bw-ohio-cover-family",
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova",
+        "general-dreykov"
+      ],
+      "evidence": "reported",
+      "location": "ohio"
+    },
+    {
+      "id": "bw-north-institute-infiltration",
+      "type": "infiltration",
+      "description": "Alexei and Melina infiltrate the research organisation during the cover mission.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "bw-north-institute",
+        "hydra",
+        "shield"
+      ],
+      "evidence": "reported",
+      "location": "bw-north-institute-site",
+      "follows": [
+        "bw-ohio-cover-assignment"
+      ]
+    },
+    {
+      "id": "bw-north-institute-research",
+      "type": "research",
+      "description": "Scientists working under HYDRA develop research on neurological control.",
+      "participants": [
+        "bw-north-institute",
+        "hydra",
+        "bw-basal-ganglia-research"
+      ],
+      "evidence": "reported",
+      "location": "bw-north-institute-site"
+    },
+    {
+      "id": "bw-north-institute-data-theft",
+      "type": "theft",
+      "description": "The agents obtain a copy of the neurological research.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "bw-basal-ganglia-research",
+        "bw-ohio-intel-copy"
+      ],
+      "evidence": "reported",
+      "location": "bw-north-institute-site",
+      "follows": [
+        "bw-north-institute-infiltration",
+        "bw-north-institute-research"
+      ],
+      "time": "1995"
+    },
+    {
+      "id": "bw-north-institute-destruction",
+      "type": "destruction",
+      "description": "The research site is destroyed before the agents leave Ohio.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "bw-north-institute"
+      ],
+      "evidence": "reported",
+      "location": "bw-north-institute-site",
+      "follows": [
+        "bw-north-institute-data-theft"
+      ],
+      "time": "1995",
+      "notes": "Alexei reports the site destroyed; destruction of the organisation itself is not asserted."
+    },
+    {
+      "id": "bw-red-room-trainee-processing",
+      "type": "training",
+      "description": "The opening montage depicts girls subjected to coercive Red Room training following their removal from their families.",
+      "participants": [
+        "red-room",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "notes": "Montage spans unspecified time; individual stages and subjects not fully identified."
+    },
+    {
+      "id": "bw-yelena-assassin-training",
+      "type": "training",
+      "description": "Yelena is trained as a Red Room operative.",
+      "participants": [
+        "yelena-belova",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "bw-girls-red-room-return"
+      ]
+    },
+    {
+      "id": "bw-natasha-assassin-training",
+      "type": "training",
+      "description": "Natasha continues training as a Red Room operative.",
+      "participants": [
+        "natasha-romanoff",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "location": "unknown",
+      "follows": [
+        "bw-girls-red-room-return"
+      ]
+    },
+    {
+      "id": "bw-yelena-sterilisation",
+      "type": "treatment",
+      "description": "Yelena undergoes involuntary sterilisation during the programme.",
+      "participants": [
+        "yelena-belova",
+        "red-room"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "bw-alexei-enhancement",
+      "type": "modification",
+      "description": "Alexei becomes an enhanced Soviet operative.",
+      "participants": [
+        "alexei-shostakov"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "bw-alexei-dreykov-service",
+      "type": "service",
+      "description": "Alexei serves Dreykov as Red Guardian before the Ohio assignment.",
+      "participants": [
+        "alexei-shostakov",
+        "general-dreykov"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "bw-alexei-enhancement"
+      ]
+    },
+    {
+      "id": "bw-alexei-imprisonment",
+      "type": "imprisonment",
+      "description": "Dreykov has Alexei imprisoned after his years of service.",
+      "participants": [
+        "alexei-shostakov",
+        "general-dreykov"
+      ],
+      "evidence": "reported",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-ohio-family-separation"
+      ]
+    },
+    {
+      "id": "bw-melina-control-research",
+      "type": "research",
+      "description": "Melina continues refining chemical behavioural control based on the stolen research.",
+      "participants": [
+        "melina-vostokoff",
+        "general-dreykov",
+        "bw-widow-control-research",
+        "bw-basal-ganglia-research",
+        "bw-chemical-control-technology"
+      ],
+      "evidence": "reported",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-north-institute-data-theft"
+      ]
+    },
+    {
+      "id": "bw-widow-chemical-control-deployment",
+      "type": "modification",
+      "description": "Dreykov deploys chemically controlled Widows around the world.",
+      "participants": [
+        "general-dreykov",
+        "red-room",
+        "bw-active-widows",
+        "bw-widow-control-agent",
+        "bw-chemical-control-technology"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "bw-melina-control-research"
+      ],
+      "notes": "The chemical mechanism differs from earlier psychological conditioning; exact formulation and initial deployment dates unknown."
+    },
+    {
+      "id": "bw-natasha-mother-search",
+      "type": "investigation",
+      "description": "Natasha's unidentified biological mother seeks her after she is taken by the Red Room.",
+      "participants": [
+        "red-room",
+        "natasha-romanoff"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "bw-natasha-mother-killing",
+      "type": "killing",
+      "description": "The Red Room is reported to have killed Natasha's biological mother because her search threatened the programme.",
+      "participants": [
+        "general-dreykov",
+        "red-room",
+        "natasha-romanoff"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "bw-natasha-mother-search"
+      ],
+      "notes": "Reported history; identity, date and precise circumstances unknown."
+    },
+    {
+      "id": "bw-budapest-defection-plan",
+      "type": "planning",
+      "description": "Natasha and Barton arrange an operation against Dreykov as part of Natasha's defection.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton",
+        "general-dreykov",
+        "shield"
+      ],
+      "evidence": "reported",
+      "location": "budapest"
+    },
+    {
+      "id": "bw-budapest-antonia-observation",
+      "type": "observation",
+      "description": "Natasha observes Antonia and uses her presence to identify Dreykov's location.",
+      "participants": [
+        "natasha-romanoff",
+        "antonia-dreykov",
+        "general-dreykov"
+      ],
+      "evidence": "reported",
+      "location": "budapest",
+      "follows": [
+        "bw-budapest-defection-plan"
+      ]
+    },
+    {
+      "id": "bw-budapest-explosion",
+      "type": "explosion",
+      "description": "Natasha proceeds with the operation despite knowing Antonia is present.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton",
+        "general-dreykov",
+        "antonia-dreykov"
+      ],
+      "evidence": "reported",
+      "location": "budapest",
+      "follows": [
+        "bw-budapest-antonia-observation"
+      ]
+    },
+    {
+      "id": "bw-budapest-apparent-deaths",
+      "type": "belief",
+      "description": "Natasha believes Dreykov and Antonia died in the explosion.",
+      "participants": [
+        "natasha-romanoff",
+        "general-dreykov",
+        "antonia-dreykov"
+      ],
+      "evidence": "reported",
+      "location": "budapest",
+      "follows": [
+        "bw-budapest-explosion"
+      ]
+    },
+    {
+      "id": "bw-budapest-metro-concealment",
+      "type": "shelter",
+      "description": "Natasha and Barton hide in the metro following the operation.",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "evidence": "reported",
+      "location": "bw-budapest-metro",
+      "follows": [
+        "bw-budapest-explosion"
+      ]
+    },
+    {
+      "id": "bw-natasha-shield-defection",
+      "type": "defection",
+      "description": "Natasha leaves the Red Room and joins SHIELD.",
+      "participants": [
+        "natasha-romanoff",
+        "shield",
+        "red-room",
+        "clint-barton"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "bw-budapest-defection-plan"
+      ],
+      "notes": "Reported history; do not infer the date or exact order of all recruitment milestones."
+    },
+    {
+      "id": "bw-antonia-bombing-injury",
+      "type": "injury",
+      "description": "Antonia survives the bombing with serious injuries.",
+      "participants": [
+        "antonia-dreykov"
+      ],
+      "evidence": "reported",
+      "location": "budapest",
+      "follows": [
+        "bw-budapest-explosion"
+      ]
+    },
+    {
+      "id": "bw-antonia-implant-installation",
+      "type": "modification",
+      "description": "Dreykov has technology implanted in Antonia following her injuries.",
+      "participants": [
+        "antonia-dreykov",
+        "general-dreykov",
+        "bw-antonia-control-implant"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "bw-antonia-bombing-injury"
+      ]
+    },
+    {
+      "id": "bw-taskmaster-protocol-development",
+      "type": "development",
+      "description": "Dreykov turns Antonia into a controlled operative capable of reproducing observed fighting patterns.",
+      "participants": [
+        "general-dreykov",
+        "antonia-dreykov",
+        "bw-taskmaster-protocol",
+        "bw-antonia-control-implant"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "bw-antonia-implant-installation"
+      ],
+      "notes": "Preserve Antonia's personhood; the protocol is not an independent consciousness or a persona."
+    }
+  ]
+}

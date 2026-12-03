@@ -1,0 +1,325 @@
+{
+  "events": [
+    {
+      "id": "bw-yelena-knee-injury",
+      "type": "injury",
+      "description": "Yelena hurts her knee while playing and Melina comforts her.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "melina-vostokoff"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-family-home",
+      "follows": [
+        "bw-childhood-play"
+      ]
+    },
+    {
+      "id": "bw-alexei-evacuation-warning",
+      "type": "warning",
+      "description": "Alexei indicates that the family has very little time to leave.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-family-home",
+      "follows": [
+        "bw-family-dinner"
+      ]
+    },
+    {
+      "id": "bw-family-flight-preparation",
+      "type": "preparation",
+      "description": "The adults prepare to abandon their cover home with the stolen research.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-ohio-intel-copy"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-family-home",
+      "follows": [
+        "bw-alexei-evacuation-warning"
+      ]
+    },
+    {
+      "id": "bw-ohio-family-departure",
+      "type": "departure",
+      "description": "The family leaves its residence.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-family-home",
+      "follows": [
+        "bw-family-flight-preparation"
+      ]
+    },
+    {
+      "id": "bw-ohio-airfield-arrival",
+      "type": "arrival",
+      "description": "The family reaches a small aircraft.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-ohio-escape-plane"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-airfield",
+      "follows": [
+        "bw-ohio-family-departure"
+      ]
+    },
+    {
+      "id": "bw-shield-pursuit",
+      "type": "pursuit",
+      "description": "SHIELD personnel pursue the fugitives at the airfield.",
+      "participants": [
+        "shield",
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-ohio-escape-plane"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-airfield",
+      "follows": [
+        "bw-ohio-airfield-arrival"
+      ]
+    },
+    {
+      "id": "bw-melina-flight-injury",
+      "type": "injury",
+      "description": "Melina is wounded during the escape.",
+      "participants": [
+        "melina-vostokoff",
+        "bw-ohio-escape-plane"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-airfield",
+      "follows": [
+        "bw-shield-pursuit"
+      ]
+    },
+    {
+      "id": "bw-alexei-airfield-defence",
+      "type": "combat",
+      "description": "Alexei uses his enhanced strength to prevent the pursuers stopping their departure.",
+      "participants": [
+        "alexei-shostakov",
+        "shield"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-airfield",
+      "follows": [
+        "bw-shield-pursuit"
+      ]
+    },
+    {
+      "id": "bw-natasha-pilot-assistance",
+      "type": "intervention",
+      "description": "Natasha assists the wounded Melina in getting the aircraft airborne.",
+      "participants": [
+        "natasha-romanoff",
+        "melina-vostokoff",
+        "bw-ohio-escape-plane"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-airfield",
+      "follows": [
+        "bw-melina-flight-injury"
+      ]
+    },
+    {
+      "id": "bw-ohio-aircraft-departure",
+      "type": "departure",
+      "description": "The aircraft escapes with the family aboard.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-ohio-escape-plane",
+        "bw-ohio-intel-copy"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-ohio-airfield",
+      "follows": [
+        "bw-natasha-pilot-assistance"
+      ]
+    },
+    {
+      "id": "bw-cuba-arrival",
+      "type": "arrival",
+      "description": "The aircraft reaches Cuba where Dreykov and his personnel receive the family.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-ohio-escape-plane",
+        "general-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-cuba-airfield",
+      "follows": [
+        "bw-ohio-aircraft-departure"
+      ]
+    },
+    {
+      "id": "bw-melina-medical-transfer",
+      "type": "transfer",
+      "description": "The injured Melina is taken for medical attention.",
+      "participants": [
+        "melina-vostokoff",
+        "general-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-cuba-airfield",
+      "follows": [
+        "bw-cuba-arrival"
+      ]
+    },
+    {
+      "id": "bw-alexei-research-handover",
+      "type": "transfer",
+      "description": "Alexei delivers the stolen research to Dreykov.",
+      "participants": [
+        "alexei-shostakov",
+        "general-dreykov",
+        "bw-ohio-intel-copy",
+        "bw-basal-ganglia-research"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-cuba-airfield",
+      "follows": [
+        "bw-cuba-arrival"
+      ]
+    },
+    {
+      "id": "bw-alexei-institute-report",
+      "type": "report",
+      "description": "Alexei reports that the North Institute was destroyed.",
+      "participants": [
+        "alexei-shostakov",
+        "general-dreykov",
+        "bw-north-institute"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-cuba-airfield",
+      "follows": [
+        "bw-alexei-research-handover"
+      ]
+    },
+    {
+      "id": "bw-alexei-active-service-request",
+      "type": "request",
+      "description": "Alexei asks to resume active duty as Red Guardian.",
+      "participants": [
+        "alexei-shostakov",
+        "general-dreykov",
+        "bw-red-guardian-suit"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-cuba-airfield",
+      "follows": [
+        "bw-cuba-arrival"
+      ]
+    },
+    {
+      "id": "bw-natasha-yelena-protection",
+      "type": "intervention",
+      "description": "Natasha attempts to protect Yelena from the personnel separating them.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "alexei-shostakov",
+        "general-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-cuba-airfield",
+      "follows": [
+        "bw-melina-medical-transfer"
+      ]
+    },
+    {
+      "id": "bw-girls-sedation",
+      "type": "incapacitation",
+      "description": "The girls are subdued as Dreykov's personnel take them away.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-cuba-airfield",
+      "follows": [
+        "bw-natasha-yelena-protection"
+      ]
+    },
+    {
+      "id": "bw-girls-red-room-return",
+      "type": "transfer",
+      "description": "The girls are returned to the Red Room programme.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "unknown",
+      "follows": [
+        "bw-girls-sedation"
+      ]
+    },
+    {
+      "id": "bw-ohio-family-separation",
+      "type": "separation",
+      "description": "The undercover family is separated following completion of the mission.",
+      "participants": [
+        "bw-ohio-cover-family",
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "1995",
+      "location": "bw-cuba-airfield",
+      "follows": [
+        "bw-girls-sedation"
+      ],
+      "notes": "Operational cover arrangement ends; this does not assert that emotional family bonds end."
+    }
+  ]
+}

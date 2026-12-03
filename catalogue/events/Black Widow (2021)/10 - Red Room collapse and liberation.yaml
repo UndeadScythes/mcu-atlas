@@ -1,0 +1,453 @@
+{
+  "events": [
+    {
+      "id": "bw-alexei-taskmaster-fight",
+      "type": "combat",
+      "description": "Alexei confronts Taskmaster inside the facility.",
+      "participants": [
+        "alexei-shostakov",
+        "antonia-dreykov",
+        "taskmaster-armour"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-melina-alexei-release"
+      ]
+    },
+    {
+      "id": "bw-melina-engine-disablement",
+      "type": "sabotage",
+      "description": "Melina disables an engine to destabilise the facility.",
+      "participants": [
+        "melina-vostokoff",
+        "bw-red-room-aerial-facility"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-melina-yelena-release"
+      ]
+    },
+    {
+      "id": "bw-taskmaster-cell-confinement",
+      "type": "imprisonment",
+      "description": "Melina and Alexei contain Taskmaster in a cell.",
+      "participants": [
+        "melina-vostokoff",
+        "alexei-shostakov",
+        "antonia-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-cell-block",
+      "follows": [
+        "bw-alexei-taskmaster-fight"
+      ]
+    },
+    {
+      "id": "bw-facility-loss-of-stability",
+      "type": "failure",
+      "description": "The airborne facility begins failing after the engine is disabled.",
+      "participants": [
+        "bw-red-room-aerial-facility",
+        "melina-vostokoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-melina-engine-disablement"
+      ],
+      "causedBy": [
+        "bw-melina-engine-disablement"
+      ]
+    },
+    {
+      "id": "bw-dreykov-widow-summons",
+      "type": "order",
+      "description": "Dreykov summons his controlled Widows to attack Natasha.",
+      "participants": [
+        "general-dreykov",
+        "bw-active-widows",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-natasha-dreykov-counterattack"
+      ]
+    },
+    {
+      "id": "bw-dreykov-office-departure",
+      "type": "escape",
+      "description": "Dreykov leaves Natasha to his operatives.",
+      "participants": [
+        "general-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-dreykov-widow-summons"
+      ]
+    },
+    {
+      "id": "bw-widows-natasha-combat",
+      "type": "combat",
+      "description": "Natasha fights the controlled Widows.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-active-widows"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-dreykov-widow-summons"
+      ]
+    },
+    {
+      "id": "bw-yelena-widow-antidote-release",
+      "type": "release",
+      "description": "Yelena disperses the antidote in the room to free the attacking Widows.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "bw-active-widows",
+        "red-dust",
+        "bw-red-dust-vials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-widows-natasha-combat"
+      ]
+    },
+    {
+      "id": "bw-widow-control-termination",
+      "type": "release",
+      "description": "The exposed Widows regain control of their actions.",
+      "participants": [
+        "bw-active-widows",
+        "red-dust",
+        "bw-widow-control-agent"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-yelena-widow-antidote-release"
+      ],
+      "causedBy": [
+        "bw-yelena-widow-antidote-release"
+      ]
+    },
+    {
+      "id": "bw-natasha-widow-data-retrieval",
+      "type": "acquisition",
+      "description": "Natasha retrieves the locations of other active Widows from Dreykov's system.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-widow-location-data"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-widow-control-termination"
+      ]
+    },
+    {
+      "id": "bw-natasha-surviving-vial-recovery",
+      "type": "recovery",
+      "description": "Natasha recovers two intact antidote vials.",
+      "participants": [
+        "natasha-romanoff",
+        "bw-red-dust-vials",
+        "red-dust"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-dreykov-office",
+      "follows": [
+        "bw-widow-control-termination"
+      ]
+    },
+    {
+      "id": "bw-red-room-structural-breakup",
+      "type": "destruction",
+      "description": "The aerial facility starts breaking apart as it falls.",
+      "participants": [
+        "bw-red-room-aerial-facility"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-facility-loss-of-stability"
+      ]
+    },
+    {
+      "id": "bw-natasha-taskmaster-release",
+      "type": "release",
+      "description": "Natasha opens Taskmaster's cell rather than leave her to die.",
+      "participants": [
+        "natasha-romanoff",
+        "antonia-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-cell-block",
+      "follows": [
+        "bw-taskmaster-cell-confinement",
+        "bw-red-room-structural-breakup"
+      ]
+    },
+    {
+      "id": "bw-melina-alexei-aircraft-escape",
+      "type": "escape",
+      "description": "Melina and Alexei attempt to leave the collapsing facility aboard an aircraft.",
+      "participants": [
+        "melina-vostokoff",
+        "alexei-shostakov",
+        "bw-melina-escape-aircraft"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-red-room-structural-breakup"
+      ]
+    },
+    {
+      "id": "bw-dreykov-aircraft-boarding",
+      "type": "boarding",
+      "description": "Dreykov boards an aircraft with his personnel to escape.",
+      "participants": [
+        "general-dreykov",
+        "bw-dreykov-aircraft"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-dreykov-office-departure"
+      ]
+    },
+    {
+      "id": "bw-yelena-dreykov-intervention",
+      "type": "intervention",
+      "description": "Yelena confronts the departing aircraft to prevent Dreykov's escape.",
+      "participants": [
+        "yelena-belova",
+        "general-dreykov",
+        "bw-dreykov-aircraft"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-dreykov-aircraft-boarding"
+      ]
+    },
+    {
+      "id": "bw-dreykov-aircraft-destruction",
+      "type": "destruction",
+      "description": "Dreykov's aircraft explodes as a result of Yelena's intervention.",
+      "participants": [
+        "yelena-belova",
+        "general-dreykov",
+        "bw-dreykov-aircraft"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-yelena-dreykov-intervention"
+      ]
+    },
+    {
+      "id": "bw-dreykov-death",
+      "type": "death",
+      "description": "Dreykov dies in the destruction of his aircraft.",
+      "participants": [
+        "general-dreykov"
+      ],
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-dreykov-aircraft-destruction"
+      ],
+      "causedBy": [
+        "bw-dreykov-aircraft-destruction"
+      ]
+    },
+    {
+      "id": "bw-yelena-freefall",
+      "type": "fall",
+      "description": "Yelena falls from the facility following the aircraft's destruction.",
+      "participants": [
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-dreykov-aircraft-destruction"
+      ]
+    },
+    {
+      "id": "bw-natasha-yelena-parachute-rescue",
+      "type": "rescue",
+      "description": "Natasha reaches Yelena during the fall and gives her a parachute.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-yelena-freefall"
+      ]
+    },
+    {
+      "id": "bw-natasha-taskmaster-aerial-combat",
+      "type": "combat",
+      "description": "Taskmaster attacks Natasha during their descent.",
+      "participants": [
+        "natasha-romanoff",
+        "antonia-dreykov",
+        "taskmaster-armour"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-natasha-taskmaster-release",
+        "bw-natasha-yelena-parachute-rescue"
+      ]
+    },
+    {
+      "id": "bw-facility-crash",
+      "type": "destruction",
+      "description": "The falling structure breaks up and crashes.",
+      "participants": [
+        "bw-red-room-aerial-facility",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-red-room-structural-breakup"
+      ],
+      "notes": "Destruction of the physical headquarters, not necessarily the end of the Red Room organisation or every controlled Widow."
+    },
+    {
+      "id": "bw-natasha-taskmaster-landing",
+      "type": "arrival",
+      "description": "Natasha and Taskmaster reach the ground among the wreckage.",
+      "participants": [
+        "natasha-romanoff",
+        "antonia-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-natasha-taskmaster-aerial-combat"
+      ]
+    },
+    {
+      "id": "bw-natasha-taskmaster-ground-combat",
+      "type": "combat",
+      "description": "Natasha confronts Taskmaster again after landing.",
+      "participants": [
+        "natasha-romanoff",
+        "antonia-dreykov",
+        "taskmaster-armour"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-natasha-taskmaster-landing"
+      ]
+    },
+    {
+      "id": "bw-natasha-antonia-antidote-exposure",
+      "type": "release",
+      "description": "Natasha exposes Antonia to the remaining antidote during their struggle.",
+      "participants": [
+        "natasha-romanoff",
+        "antonia-dreykov",
+        "red-dust",
+        "bw-red-dust-vials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-natasha-taskmaster-ground-combat"
+      ]
+    },
+    {
+      "id": "bw-antonia-control-termination",
+      "type": "release",
+      "description": "Antonia regains autonomy after exposure to the antidote.",
+      "participants": [
+        "antonia-dreykov",
+        "red-dust",
+        "bw-widow-control-agent"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-natasha-antonia-antidote-exposure"
+      ],
+      "causedBy": [
+        "bw-natasha-antonia-antidote-exposure"
+      ]
+    },
+    {
+      "id": "bw-antonia-father-question",
+      "type": "question",
+      "description": "Antonia asks Natasha whether her father is gone.",
+      "participants": [
+        "antonia-dreykov",
+        "natasha-romanoff",
+        "general-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-antonia-control-termination"
+      ]
+    },
+    {
+      "id": "bw-natasha-antonia-reassurance",
+      "type": "communication",
+      "description": "Natasha confirms Dreykov is gone and apologises to Antonia.",
+      "participants": [
+        "natasha-romanoff",
+        "antonia-dreykov",
+        "general-dreykov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-crash-site",
+      "follows": [
+        "bw-antonia-father-question"
+      ]
+    }
+  ]
+}

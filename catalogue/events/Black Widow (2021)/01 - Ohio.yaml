@@ -9,7 +9,8 @@
         "natasha-romanoff"
       ],
       "evidence": "observed",
-      "time": "1995"
+      "time": "1995",
+      "location": "bw-ohio-family-home"
     },
     {
       "id": "bw-alexei-return",
@@ -19,7 +20,8 @@
         "alexei-shostakov"
       ],
       "evidence": "observed",
-      "time": "1995"
+      "time": "1995",
+      "location": "bw-ohio-family-home"
     },
     {
       "id": "bw-family-dinner",
@@ -32,7 +34,12 @@
         "melina-vostokoff"
       ],
       "evidence": "observed",
-      "time": "1995"
+      "time": "1995",
+      "location": "bw-ohio-family-home",
+      "follows": [
+        "bw-alexei-return",
+        "bw-yelena-knee-injury"
+      ]
     }
   ]
 }

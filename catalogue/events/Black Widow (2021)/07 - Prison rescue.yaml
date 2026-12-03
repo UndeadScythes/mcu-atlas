@@ -1,0 +1,278 @@
+{
+  "events": [
+    {
+      "id": "bw-alexei-prison-boast",
+      "type": "account",
+      "description": "Alexei claims to have fought Captain America during his career.",
+      "participants": [
+        "alexei-shostakov",
+        "bw-ursa",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "notes": "Alexei's disputed claim, not a separately asserted historical encounter."
+    },
+    {
+      "id": "bw-alexei-ursa-dispute",
+      "type": "confrontation",
+      "description": "Another prisoner challenges Alexei's account.",
+      "participants": [
+        "alexei-shostakov",
+        "bw-ursa"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-alexei-prison-boast"
+      ]
+    },
+    {
+      "id": "bw-alexei-prisoner-injury",
+      "type": "injury",
+      "description": "Alexei injures the prisoner during a contest of strength.",
+      "participants": [
+        "alexei-shostakov",
+        "bw-ursa"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-alexei-ursa-dispute"
+      ]
+    },
+    {
+      "id": "bw-prison-package-delivery",
+      "type": "transfer",
+      "description": "Alexei receives a package concealing a communication device.",
+      "participants": [
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-alexei-prison-boast"
+      ]
+    },
+    {
+      "id": "bw-natasha-alexei-contact",
+      "type": "communication",
+      "description": "Natasha contacts Alexei and directs him toward an escape.",
+      "participants": [
+        "natasha-romanoff",
+        "alexei-shostakov",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-prison-package-delivery"
+      ]
+    },
+    {
+      "id": "bw-helicopter-prison-arrival",
+      "type": "arrival",
+      "description": "Natasha and Yelena approach the prison in the helicopter.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-prison-helicopter"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-mason-helicopter-supply"
+      ]
+    },
+    {
+      "id": "bw-alexei-prison-escape-attempt",
+      "type": "escape",
+      "description": "Alexei attempts to escape through the prison's guarded areas.",
+      "participants": [
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-natasha-alexei-contact"
+      ]
+    },
+    {
+      "id": "bw-natasha-prison-intervention",
+      "type": "combat",
+      "description": "Natasha intervenes to help Alexei reach the helicopter.",
+      "participants": [
+        "natasha-romanoff",
+        "alexei-shostakov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-alexei-prison-escape-attempt"
+      ]
+    },
+    {
+      "id": "bw-yelena-prison-support",
+      "type": "combat",
+      "description": "Yelena provides support while piloting the helicopter.",
+      "participants": [
+        "yelena-belova",
+        "natasha-romanoff",
+        "alexei-shostakov",
+        "bw-prison-helicopter"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-natasha-prison-intervention"
+      ]
+    },
+    {
+      "id": "bw-prison-avalanche",
+      "type": "disaster",
+      "description": "An avalanche threatens the prison during the escape.",
+      "participants": [
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-yelena-prison-support"
+      ]
+    },
+    {
+      "id": "bw-alexei-helicopter-rescue",
+      "type": "rescue",
+      "description": "The sisters retrieve Alexei aboard the helicopter.",
+      "participants": [
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-prison-helicopter"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-russian-prison",
+      "follows": [
+        "bw-prison-avalanche"
+      ]
+    },
+    {
+      "id": "bw-alexei-red-room-questioning",
+      "type": "interrogation",
+      "description": "The sisters question Alexei about Dreykov and the Red Room.",
+      "participants": [
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova",
+        "general-dreykov",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-alexei-helicopter-rescue"
+      ]
+    },
+    {
+      "id": "bw-alexei-imprisonment-account",
+      "type": "account",
+      "description": "Alexei describes Dreykov's decision to imprison him.",
+      "participants": [
+        "alexei-shostakov",
+        "general-dreykov",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-alexei-red-room-questioning"
+      ]
+    },
+    {
+      "id": "bw-yelena-sterilisation-account",
+      "type": "account",
+      "description": "Yelena describes the sterilisation imposed on the Widows.",
+      "participants": [
+        "yelena-belova",
+        "alexei-shostakov",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-alexei-helicopter-rescue"
+      ]
+    },
+    {
+      "id": "bw-alexei-melina-location-disclosure",
+      "type": "disclosure",
+      "description": "Alexei reveals Melina is alive and working near Saint Petersburg.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "bw-alexei-red-room-questioning"
+      ]
+    },
+    {
+      "id": "bw-helicopter-fuel-exhaustion",
+      "type": "failure",
+      "description": "The helicopter runs out of fuel before reaching Melina.",
+      "participants": [
+        "natasha-romanoff",
+        "yelena-belova",
+        "alexei-shostakov",
+        "bw-prison-helicopter"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "russia",
+      "follows": [
+        "bw-alexei-melina-location-disclosure"
+      ]
+    },
+    {
+      "id": "bw-farm-overland-journey",
+      "type": "journey",
+      "description": "The three continue toward Melina's farm on foot.",
+      "participants": [
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "russia",
+      "follows": [
+        "bw-helicopter-fuel-exhaustion"
+      ]
+    }
+  ]
+}

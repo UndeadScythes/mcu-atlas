@@ -1,0 +1,326 @@
+{
+  "events": [
+    {
+      "id": "bw-melina-farm-arrival",
+      "type": "arrival",
+      "description": "The three reach Melina's farm and reunite with her.",
+      "participants": [
+        "melina-vostokoff",
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-farm-overland-journey"
+      ]
+    },
+    {
+      "id": "bw-alexei-suit-recovery",
+      "type": "recovery",
+      "description": "Alexei retrieves and wears his old Red Guardian suit.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "bw-red-guardian-suit"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-melina-farm-arrival"
+      ]
+    },
+    {
+      "id": "bw-family-dinner-reunion",
+      "type": "gathering",
+      "description": "The former cover family gathers for a meal.",
+      "participants": [
+        "bw-ohio-cover-family",
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-melina-farm-arrival"
+      ]
+    },
+    {
+      "id": "bw-melina-cover-family-account",
+      "type": "account",
+      "description": "Melina describes the staged marriage and undercover family arrangement.",
+      "participants": [
+        "melina-vostokoff",
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-ohio-cover-family"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-family-dinner-reunion"
+      ]
+    },
+    {
+      "id": "bw-natasha-red-room-demand",
+      "type": "request",
+      "description": "Natasha asks Melina for the Red Room's location.",
+      "participants": [
+        "natasha-romanoff",
+        "melina-vostokoff",
+        "general-dreykov",
+        "red-room"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-family-dinner-reunion"
+      ]
+    },
+    {
+      "id": "bw-melina-pig-demonstration",
+      "type": "demonstration",
+      "description": "Melina demonstrates behavioural control using a pig named Alexei.",
+      "participants": [
+        "melina-vostokoff",
+        "bw-pig-alexei",
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-chemical-control-technology"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-natasha-red-room-demand"
+      ]
+    },
+    {
+      "id": "bw-melina-pig-release",
+      "type": "release",
+      "description": "Melina releases the pig from the commanded behaviour.",
+      "participants": [
+        "melina-vostokoff",
+        "bw-pig-alexei"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-melina-pig-demonstration"
+      ]
+    },
+    {
+      "id": "bw-melina-north-institute-account",
+      "type": "account",
+      "description": "Melina explains the origin of the neurological research and its use in the Widow programme.",
+      "participants": [
+        "melina-vostokoff",
+        "alexei-shostakov",
+        "natasha-romanoff",
+        "yelena-belova",
+        "bw-basal-ganglia-research",
+        "hydra",
+        "shield",
+        "bw-widow-control-research"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-melina-pig-demonstration"
+      ]
+    },
+    {
+      "id": "bw-family-responsibility-dispute",
+      "type": "disagreement",
+      "description": "The family argues over responsibility for the girls' experiences.",
+      "participants": [
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-melina-north-institute-account"
+      ]
+    },
+    {
+      "id": "bw-yelena-family-assertion",
+      "type": "assertion",
+      "description": "Yelena explains that the family was emotionally real to her despite its cover purpose.",
+      "participants": [
+        "yelena-belova",
+        "alexei-shostakov",
+        "melina-vostokoff",
+        "natasha-romanoff",
+        "bw-ohio-cover-family"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-family-responsibility-dispute"
+      ]
+    },
+    {
+      "id": "bw-melina-red-room-contact",
+      "type": "communication",
+      "description": "Melina alerts the Red Room to the visitors' presence.",
+      "participants": [
+        "melina-vostokoff",
+        "general-dreykov",
+        "red-room"
+      ],
+      "evidence": "reported",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-melina-farm-arrival"
+      ]
+    },
+    {
+      "id": "bw-alexei-yelena-reconciliation",
+      "type": "discussion",
+      "description": "Alexei attempts to comfort Yelena and reconnects with her through a song from their childhood.",
+      "participants": [
+        "alexei-shostakov",
+        "yelena-belova"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-yelena-family-assertion"
+      ]
+    },
+    {
+      "id": "bw-natasha-melina-photo-discussion",
+      "type": "discussion",
+      "description": "Natasha and Melina discuss the family photographs and their shared past.",
+      "participants": [
+        "natasha-romanoff",
+        "melina-vostokoff",
+        "bw-ohio-cover-family"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-family-responsibility-dispute"
+      ]
+    },
+    {
+      "id": "bw-melina-mother-account",
+      "type": "account",
+      "description": "Melina explains what she knows about Natasha's biological mother and removal from her family.",
+      "participants": [
+        "melina-vostokoff",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-natasha-melina-photo-discussion"
+      ]
+    },
+    {
+      "id": "bw-natasha-melina-alliance",
+      "type": "agreement",
+      "description": "Natasha persuades Melina to help stop Dreykov.",
+      "participants": [
+        "natasha-romanoff",
+        "melina-vostokoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-natasha-melina-photo-discussion"
+      ]
+    },
+    {
+      "id": "bw-disguise-exchange-plan",
+      "type": "planning",
+      "description": "Natasha and Melina plan to exchange appearances using facial disguise technology.",
+      "participants": [
+        "natasha-romanoff",
+        "melina-vostokoff",
+        "bw-facial-disguise-masks"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-natasha-melina-alliance"
+      ]
+    },
+    {
+      "id": "bw-disguise-exchange",
+      "type": "impersonation",
+      "description": "The two assume each other's appearance to gain access to the Red Room.",
+      "participants": [
+        "natasha-romanoff",
+        "melina-vostokoff",
+        "bw-facial-disguise-masks"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-disguise-exchange-plan"
+      ]
+    },
+    {
+      "id": "bw-red-room-farm-intervention",
+      "type": "apprehension",
+      "description": "Red Room personnel arrive and take the group into custody.",
+      "participants": [
+        "red-room",
+        "alexei-shostakov",
+        "yelena-belova",
+        "natasha-romanoff",
+        "melina-vostokoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-melina-farm",
+      "follows": [
+        "bw-melina-red-room-contact",
+        "bw-disguise-exchange"
+      ]
+    },
+    {
+      "id": "bw-red-room-transfer",
+      "type": "journey",
+      "description": "The group is transported to the airborne Red Room.",
+      "participants": [
+        "red-room",
+        "alexei-shostakov",
+        "yelena-belova",
+        "natasha-romanoff",
+        "melina-vostokoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bw-red-room-aerial-facility",
+      "follows": [
+        "bw-red-room-farm-intervention"
+      ]
+    }
+  ]
+}

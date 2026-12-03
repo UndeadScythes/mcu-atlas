@@ -9,7 +9,15 @@
         "gulmira-inhabitants"
       ],
       "evidence": "observed",
-      "location": "gulmira"
+      "location": "gulmira",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-gulmira-report",
@@ -20,7 +28,15 @@
         "gulmira"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-repulsor-test",
@@ -30,7 +46,18 @@
         "tony-stark"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-gulmira-report"
+      ]
     },
     {
       "id": "im-mark-iii-creation",
@@ -44,7 +71,15 @@
       "location": "stark-malibu-workshop",
       "follows": [
         "im-mark-iii-manufacture-start"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-mark-iii-equipping",
@@ -55,7 +90,18 @@
         "mark-iii-armour"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-iii-creation"
+      ]
     },
     {
       "id": "im-gulmira-journey",
@@ -65,7 +111,19 @@
         "tony-stark",
         "mark-iii-armour"
       ],
-      "evidence": "inferred"
+      "evidence": "inferred",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-mark-iii-equipping",
+        "im-gulmira-report"
+      ]
     },
     {
       "id": "im-gulmira-combat",
@@ -77,7 +135,18 @@
         "ten-rings"
       ],
       "evidence": "observed",
-      "location": "gulmira"
+      "location": "gulmira",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-gulmira-journey"
+      ]
     },
     {
       "id": "im-gulmira-rescue",
@@ -92,7 +161,15 @@
       "location": "gulmira",
       "partOf": [
         "im-gulmira-combat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-abu-bakar-capture",
@@ -107,6 +184,17 @@
       "location": "gulmira",
       "partOf": [
         "im-gulmira-combat"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-gulmira-rescue"
       ]
     },
     {
@@ -122,7 +210,15 @@
       "location": "gulmira",
       "partOf": [
         "im-gulmira-combat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-gulmira-tank-destruction",
@@ -137,6 +233,17 @@
       "location": "gulmira",
       "partOf": [
         "im-gulmira-combat"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-gulmira-tank-attack"
       ]
     },
     {
@@ -152,7 +259,15 @@
       "location": "gulmira",
       "partOf": [
         "im-gulmira-combat"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-gulmira-departure",
@@ -163,7 +278,18 @@
         "mark-iii-armour"
       ],
       "evidence": "observed",
-      "location": "gulmira"
+      "location": "gulmira",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-gulmira-combat"
+      ]
     }
   ]
 }

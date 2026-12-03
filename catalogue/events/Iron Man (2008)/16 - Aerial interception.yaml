@@ -9,7 +9,21 @@
         "tony-stark",
         "mark-iii-armour"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-gulmira-combat"
+      ],
+      "partOf": [
+        "im-gulmira-return"
+      ]
     },
     {
       "id": "im-intercept-consultation",
@@ -19,7 +33,18 @@
         "united-states-air-force",
         "james-rhodes"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-intercept-detection"
+      ]
     },
     {
       "id": "im-intercept-call",
@@ -29,7 +54,18 @@
         "james-rhodes",
         "tony-stark"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-intercept-consultation"
+      ]
     },
     {
       "id": "im-intercept-deception",
@@ -39,7 +75,18 @@
         "tony-stark",
         "james-rhodes"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-intercept-call"
+      ]
     },
     {
       "id": "im-fighter-interception",
@@ -51,7 +98,21 @@
         "gulmira-intercept-f22-destroyed",
         "gulmira-intercept-f22-surviving"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-intercept-detection"
+      ],
+      "partOf": [
+        "im-gulmira-return"
+      ]
     },
     {
       "id": "im-rhodes-armour-revelation",
@@ -62,7 +123,21 @@
         "james-rhodes",
         "mark-iii-armour"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-intercept-deception"
+      ],
+      "partOf": [
+        "im-gulmira-return"
+      ]
     },
     {
       "id": "im-fighter-evasion",
@@ -74,7 +149,21 @@
         "gulmira-intercept-f22-destroyed",
         "gulmira-intercept-f22-surviving"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-fighter-interception"
+      ],
+      "partOf": [
+        "im-gulmira-return"
+      ]
     },
     {
       "id": "im-fighter-collision",
@@ -85,7 +174,21 @@
         "mark-iii-armour",
         "gulmira-intercept-f22-destroyed"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-fighter-evasion"
+      ],
+      "partOf": [
+        "im-gulmira-return"
+      ]
     },
     {
       "id": "im-pilot-ejection",
@@ -98,6 +201,20 @@
       "evidence": "observed",
       "causedBy": [
         "im-fighter-collision"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-fighter-collision"
+      ],
+      "partOf": [
+        "im-gulmira-return"
       ]
     },
     {
@@ -110,6 +227,17 @@
       "evidence": "observed",
       "follows": [
         "im-pilot-ejection"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "partOf": [
+        "im-gulmira-return"
       ]
     },
     {
@@ -124,6 +252,17 @@
       "evidence": "observed",
       "follows": [
         "im-pilot-parachute-malfunction"
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "partOf": [
+        "im-gulmira-return"
       ]
     },
     {
@@ -134,7 +273,18 @@
         "james-rhodes",
         "united-states-air-force"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-pilot-rescue"
+      ]
     },
     {
       "id": "im-gulmira-return",
@@ -147,7 +297,15 @@
       "evidence": "inferred",
       "follows": [
         "im-gulmira-departure"
-      ]
+      ],
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      }
     },
     {
       "id": "im-pepper-armour-discovery",
@@ -159,7 +317,18 @@
         "mark-iii-armour"
       ],
       "evidence": "observed",
-      "location": "stark-malibu-workshop"
+      "location": "stark-malibu-workshop",
+      "time": "2008-05",
+      "metadata": {
+        "temporalEvidence": {
+          "source": "https://davidmdaut.com/tag/marvel-timeline/",
+          "basis": "May placement inferred from the May 2008 return anchor and narrative continuity.",
+          "verification": "Exact calendar days not independently verified."
+        }
+      },
+      "follows": [
+        "im-gulmira-return"
+      ]
     }
   ]
 }

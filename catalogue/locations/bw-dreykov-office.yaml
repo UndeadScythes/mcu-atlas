@@ -3,5 +3,9 @@
   "type": "location",
   "name": "Dreykov's office",
   "universe": "sacred",
-  "within": "bw-red-room-aerial-facility"
+  "metadata": {
+    "editorialNotes": [
+      "Located aboard the Red Room aerial facility (bw-red-room-aerial-facility); static within references currently require a location entity, not an artefact."
+    ]
+  }
 }

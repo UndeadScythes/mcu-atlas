@@ -1,6 +1,6 @@
 # Contributing
 
-Correctness and consistency matter; selection and granularity are editorial choices. Propose additions, corrections and refinements through pull requests for review. Do not invent missing facts or semantic roles. See [authoring](docs/authoring.md), [patterns](docs/patterns.md) and [versioning](docs/versioning.md).
+Correctness and consistency matter; selection and granularity are editorial choices. Obtain maintainer approval for production scope before cataloguing. Within approved productions, routine evidence-supported additions, corrections and refinements may be committed independently in manageable batches. Escalate unusual or unique records, material ambiguity and ontology changes for editorial review before committing the affected records. Do not invent missing facts or semantic roles. See [authoring](docs/authoring.md), [patterns](docs/patterns.md) and [versioning](docs/versioning.md).
 
 ## Editorial progress
 
@@ -71,7 +71,7 @@ The initial editorial pass is complete (24 approved batches, 381 authored events
 
 ## Cross-production retrospective
 
-Production cataloguing is temporarily paused after The Avengers. Review the Multiverse Explorer against existing histories, audit entity identities and event relationships, and examine chronology leads in [research references](docs/references.md). Propose factual corrections and temporal enrichments in reviewed batches. Introduce engine or renderer changes only when supported by concrete catalogue use cases.
+Production cataloguing resumes after The Avengers under production-level approval and exception-based editorial review. The approved spoiler scope extends through Ironheart in MCU chronological order; ambiguous or off-timeline productions require confirmation. Continue retrospective review of existing histories, identities, relationships and chronology leads in [research references](docs/references.md). Introduce engine or renderer changes only when supported by concrete catalogue use cases.
 
 ## Editorial review principles
 
@@ -82,4 +82,4 @@ Production cataloguing is temporarily paused after The Avengers. Review the Mult
 - Distinguish a proposal (information), a project and its intended outcome; a promise is not evidence of fulfilment.
 - Distinguish accounts of occurrences from occurrences themselves; duplicated information does not imply independent corroboration. See [patterns](docs/patterns.md).
 - Preserve narrative and fictional chronology independently. Use explicit `unknown` to suppress inherited context, not `null`.
-- A successful validation run establishes structural validity, not factual accuracy. Evidence review and catalogue corrections remain subject to editorial approval.
+- A successful validation run establishes structural validity, not factual accuracy. Evidence review remains necessary; routine corrections within approved scope do not require separate approval, but material ambiguity and unusual cases do.

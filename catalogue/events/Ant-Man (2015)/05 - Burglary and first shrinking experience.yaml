@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "id": "am-pym-house-burglary",
+      "type": "burglary",
+      "description": "The crew enters Pym's residence in search of valuables.",
+      "participants": [
+        "scott-lang",
+        "luis",
+        "kurt",
+        "dave",
+        "ant-man-lang-crew",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-lang-burglary-agreement"
+      ]
+    },
+    {
+      "id": "am-lang-safe-discovery",
+      "type": "discovery",
+      "description": "Scott discovers the antique safe.",
+      "participants": [
+        "scott-lang",
+        "ant-man-pym-safe"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "partOf": [
+        "am-pym-house-burglary"
+      ]
+    },
+    {
+      "id": "am-lang-safe-opening",
+      "type": "opening",
+      "description": "Scott opens the safe and discovers the Ant-Man suit instead of money.",
+      "participants": [
+        "scott-lang",
+        "ant-man-pym-safe"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-lang-safe-discovery"
+      ]
+    },
+    {
+      "id": "am-ant-man-suit-removal",
+      "type": "acquisition",
+      "description": "Scott takes the suit from the safe.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-lang-safe-opening"
+      ]
+    },
+    {
+      "id": "am-pym-surveillance",
+      "type": "observation",
+      "description": "Pym secretly observes the burglary with his ant-assisted surveillance.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "inferred",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-house-burglary"
+      ]
+    },
+    {
+      "id": "am-suit-inspection",
+      "type": "investigation",
+      "description": "Scott examines the apparently unusual motorcycle suit after returning home.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-ant-man-suit-removal"
+      ]
+    },
+    {
+      "id": "am-suit-first-donning",
+      "type": "activity",
+      "description": "Scott puts on the suit and operates its unfamiliar controls.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-suit-inspection"
+      ]
+    },
+    {
+      "id": "am-scott-first-shrink",
+      "type": "transformation",
+      "description": "Scott unexpectedly shrinks to insect scale.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit",
+        "pym-particles"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-suit-first-donning"
+      ],
+      "causedBy": [
+        "am-suit-first-donning"
+      ]
+    },
+    {
+      "id": "am-pym-first-contact",
+      "type": "communication",
+      "description": "Pym speaks to Scott remotely through the suit's communications.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-scott-first-shrink"
+      ]
+    },
+    {
+      "id": "am-bathtub-water-incident",
+      "type": "episode",
+      "description": "Scott narrowly escapes a rush of water while reduced in size.",
+      "participants": [
+        "scott-lang",
+        "luis"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-scott-first-shrink"
+      ]
+    },
+    {
+      "id": "am-miniature-hazard-journey",
+      "type": "journey",
+      "description": "Scott encounters multiple hazards as his unfamiliar size carries him through the surrounding building and street.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-bathtub-water-incident"
+      ]
+    },
+    {
+      "id": "am-scott-normal-size-recovery",
+      "type": "transformation",
+      "description": "Scott returns to ordinary size following the ordeal.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-miniature-hazard-journey"
+      ]
+    },
+    {
+      "id": "am-pym-test-assessment",
+      "type": "communication",
+      "description": "Pym expresses approval of Scott's survival and tells him to retain the suit.",
+      "participants": [
+        "hank-pym",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-scott-normal-size-recovery"
+      ]
+    },
+    {
+      "id": "am-suit-return-attempt",
+      "type": "attempt",
+      "description": "Scott decides to return the suit to its owner.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-test-assessment"
+      ]
+    },
+    {
+      "id": "am-hope-police-notification",
+      "type": "communication",
+      "description": "Hope reports Scott to the police without Pym's agreement.",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "evidence": "reported",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-suit-return-attempt"
+      ],
+      "notes": "Hope later acknowledges calling the police; her precise location is not established."
+    },
+    {
+      "id": "am-scott-arrest",
+      "type": "apprehension",
+      "description": "Police arrest Scott after he attempts to return the suit.",
+      "participants": [
+        "scott-lang",
+        "jim-paxton",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-hope-police-notification"
+      ]
+    }
+  ]
+}

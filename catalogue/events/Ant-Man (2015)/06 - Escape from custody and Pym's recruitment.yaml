@@ -1,0 +1,295 @@
+{
+  "events": [
+    {
+      "id": "am-scott-detention",
+      "type": "detention",
+      "description": "Scott is held at the police station.",
+      "participants": [
+        "scott-lang",
+        "jim-paxton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-police-station",
+      "follows": [
+        "am-scott-arrest"
+      ]
+    },
+    {
+      "id": "am-paxton-scott-reprimand",
+      "type": "discussion",
+      "description": "Paxton reproaches Scott for returning to crime.",
+      "participants": [
+        "jim-paxton",
+        "scott-lang",
+        "cassie-lang",
+        "maggie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-police-station",
+      "follows": [
+        "am-scott-detention"
+      ]
+    },
+    {
+      "id": "am-pym-jail-visit",
+      "type": "meeting",
+      "description": "Pym visits Scott posing as his lawyer.",
+      "participants": [
+        "hank-pym",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-police-station",
+      "follows": [
+        "am-scott-detention"
+      ]
+    },
+    {
+      "id": "am-pym-suit-escape-offer",
+      "type": "offer",
+      "description": "Pym offers Scott a means of leaving custody using the suit.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-police-station",
+      "follows": [
+        "am-pym-jail-visit"
+      ]
+    },
+    {
+      "id": "am-ants-suit-delivery",
+      "type": "transfer",
+      "description": "Pym's ants deliver the miniaturised suit to Scott.",
+      "participants": [
+        "ant-man-ant-squadrons",
+        "scott-lang",
+        "ant-man-suit",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-police-station",
+      "follows": [
+        "am-pym-suit-escape-offer"
+      ]
+    },
+    {
+      "id": "am-scott-cell-escape",
+      "type": "escape",
+      "description": "Scott shrinks and escapes the cell with Pym's guidance.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-police-station",
+      "follows": [
+        "am-ants-suit-delivery"
+      ]
+    },
+    {
+      "id": "am-police-search",
+      "type": "search",
+      "description": "Police search for the missing prisoner.",
+      "participants": [
+        "jim-paxton",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-police-station",
+      "follows": [
+        "am-scott-cell-escape"
+      ]
+    },
+    {
+      "id": "am-ant-assisted-escape",
+      "type": "journey",
+      "description": "Scott escapes the search area with ant-assisted transport.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "anthony-ant",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-scott-cell-escape"
+      ]
+    },
+    {
+      "id": "am-scott-ant-flight",
+      "type": "journey",
+      "description": "Scott rides ant 247 during his escape.",
+      "participants": [
+        "scott-lang",
+        "anthony-ant"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-ant-assisted-escape"
+      ]
+    },
+    {
+      "id": "am-scott-consciousness-loss",
+      "type": "incapacitation",
+      "description": "Scott becomes light-headed and loses consciousness during the journey.",
+      "participants": [
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-scott-ant-flight"
+      ]
+    },
+    {
+      "id": "am-scott-pym-house-recovery",
+      "type": "recovery",
+      "description": "Scott awakens at Pym's home under Hope's supervision.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-scott-consciousness-loss"
+      ]
+    },
+    {
+      "id": "am-pym-hope-introduction",
+      "type": "meeting",
+      "description": "Pym introduces Hope as his daughter.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-scott-pym-house-recovery"
+      ]
+    },
+    {
+      "id": "am-pym-burglary-test-revelation",
+      "type": "revelation",
+      "description": "Pym reveals that he deliberately arranged the burglary to assess Scott.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "hope-van-dyne",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-hope-introduction"
+      ]
+    },
+    {
+      "id": "am-pym-ant-control-demonstration",
+      "type": "demonstration",
+      "description": "Pym demonstrates that he can direct ants using his technology.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "ant-man-ant-squadrons",
+        "ant-man-pym-control-system"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-burglary-test-revelation"
+      ]
+    },
+    {
+      "id": "am-pym-career-account",
+      "type": "account",
+      "description": "Pym explains his discovery, company history, conflict with Cross and Hope's role in removing him.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "darren-cross",
+        "hope-van-dyne",
+        "pym-technologies",
+        "ant-man-pym-formula"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-pym-ant-control-demonstration"
+      ]
+    },
+    {
+      "id": "am-pym-redemption-offer",
+      "type": "offer",
+      "description": "Pym offers Scott a chance to regain his daughter's trust by assisting him.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-pym-career-account"
+      ]
+    },
+    {
+      "id": "am-scott-recruitment-agreement",
+      "type": "agreement",
+      "description": "Scott agrees to help Pym.",
+      "participants": [
+        "scott-lang",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-pym-redemption-offer"
+      ]
+    },
+    {
+      "id": "am-cross-particle-risk-warning",
+      "type": "warning",
+      "description": "Pym warns that unprotected exposure to the technology may affect brain chemistry.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "darren-cross",
+        "cross-particles"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-pym-career-account"
+      ]
+    }
+  ]
+}

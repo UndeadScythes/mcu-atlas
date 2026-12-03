@@ -1,0 +1,299 @@
+{
+  "events": [
+    {
+      "id": "am-luis-guard-rescue",
+      "type": "rescue",
+      "description": "Luis carries an incapacitated guard to safety before the destruction.",
+      "participants": [
+        "luis",
+        "ant-man-gale"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "partOf": [
+        "am-pym-tech-operation"
+      ]
+    },
+    {
+      "id": "am-pym-hope-escape",
+      "type": "escape",
+      "description": "Hope helps the wounded Pym escape in his enlarged tank.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "ant-man-pym-tank"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-cross-pym-shooting"
+      ]
+    },
+    {
+      "id": "am-pym-building-implosion",
+      "type": "destruction",
+      "description": "The Pym Technologies headquarters collapses as the planted devices activate.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "pym-technologies",
+        "ant-man-pym-technologies-building"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-charges-placement",
+        "am-pym-hope-escape"
+      ],
+      "causedBy": [
+        "am-charges-placement"
+      ]
+    },
+    {
+      "id": "am-pym-medical-assistance",
+      "type": "rescue",
+      "description": "Hope and the crew arrange help for the injured Pym.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "luis"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-pym-hope-escape"
+      ]
+    },
+    {
+      "id": "am-scott-cross-pursuit",
+      "type": "pursuit",
+      "description": "Scott pursues Cross after he escapes the facility.",
+      "participants": [
+        "scott-lang",
+        "darren-cross",
+        "anthony-ant"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-cross-helicopter-escape"
+      ]
+    },
+    {
+      "id": "am-anthony-shot",
+      "type": "injury",
+      "description": "Cross shoots Ant-thony during Scott's pursuit; Scott loses his flying companion.",
+      "participants": [
+        "anthony-ant",
+        "darren-cross",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-scott-cross-pursuit"
+      ],
+      "notes": "Apparent fatal injury; no definitive lifecycle endpoint asserted without verification."
+    },
+    {
+      "id": "am-scott-helicopter-boarding",
+      "type": "boarding",
+      "description": "Scott reaches Cross's escape helicopter.",
+      "participants": [
+        "scott-lang",
+        "darren-cross",
+        "ant-man-cross-helicopter"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-anthony-shot"
+      ]
+    },
+    {
+      "id": "am-cross-yellowjacket-donning",
+      "type": "activity",
+      "description": "Cross equips the Yellowjacket suit.",
+      "participants": [
+        "darren-cross",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-scott-helicopter-boarding"
+      ]
+    },
+    {
+      "id": "am-helicopter-fight",
+      "type": "combat",
+      "description": "Scott and Cross fight while changing size aboard the helicopter.",
+      "participants": [
+        "scott-lang",
+        "darren-cross",
+        "ant-man-suit",
+        "yellowjacket-suit",
+        "ant-man-cross-helicopter"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-cross-yellowjacket-donning"
+      ]
+    },
+    {
+      "id": "am-helicopter-crash",
+      "type": "collision",
+      "description": "The helicopter crashes during the confrontation.",
+      "participants": [
+        "ant-man-cross-helicopter",
+        "scott-lang",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-helicopter-fight"
+      ]
+    },
+    {
+      "id": "am-briefcase-fight",
+      "type": "combat",
+      "description": "Scott and Cross continue their reduced-size fight within a falling briefcase.",
+      "participants": [
+        "scott-lang",
+        "darren-cross",
+        "ant-man-suit",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-helicopter-fight"
+      ]
+    },
+    {
+      "id": "am-yellowjacket-apparent-defeat",
+      "type": "combat",
+      "description": "Scott temporarily incapacitates Cross during the continuing fight.",
+      "participants": [
+        "scott-lang",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-briefcase-fight"
+      ]
+    },
+    {
+      "id": "am-paxton-scott-apprehension",
+      "type": "apprehension",
+      "description": "Paxton arrests Scott following the confrontation.",
+      "participants": [
+        "jim-paxton",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-yellowjacket-apparent-defeat"
+      ]
+    },
+    {
+      "id": "am-cross-cassie-targeting",
+      "type": "decision",
+      "description": "Cross targets Cassie to retaliate against Scott.",
+      "participants": [
+        "darren-cross",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-yellowjacket-apparent-defeat"
+      ]
+    },
+    {
+      "id": "am-cross-paxton-house-arrival",
+      "type": "arrival",
+      "description": "Cross reaches Cassie's home and threatens her.",
+      "participants": [
+        "darren-cross",
+        "cassie-lang",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-cross-cassie-targeting"
+      ]
+    },
+    {
+      "id": "am-cassie-emergency-call",
+      "type": "communication",
+      "description": "Police receive an emergency report concerning a threat at Cassie's house.",
+      "participants": [
+        "cassie-lang",
+        "jim-paxton",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-cross-paxton-house-arrival"
+      ],
+      "notes": "Exact caller not established."
+    },
+    {
+      "id": "am-paxton-home-response",
+      "type": "journey",
+      "description": "Paxton responds to the emergency at his home.",
+      "participants": [
+        "jim-paxton",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-cassie-emergency-call"
+      ]
+    },
+    {
+      "id": "am-scott-custody-escape",
+      "type": "escape",
+      "description": "Scott escapes police custody to reach his daughter.",
+      "participants": [
+        "scott-lang",
+        "jim-paxton",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "san-francisco",
+      "follows": [
+        "am-paxton-home-response"
+      ]
+    }
+  ]
+}

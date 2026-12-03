@@ -1,0 +1,457 @@
+{
+  "events": [
+    {
+      "id": "am-pym-formula-development",
+      "type": "creation",
+      "description": "Pym develops his formula for changing atomic relative distance, about forty years before the main story.",
+      "participants": [
+        "hank-pym",
+        "pym-particles",
+        "ant-man-pym-formula"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "am-pym-ant-man-operations",
+      "type": "mission",
+      "description": "Pym undertakes covert missions as Ant-Man during his SHIELD service.",
+      "participants": [
+        "hank-pym",
+        "ant-man-suit",
+        "shield"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-pym-formula-development"
+      ]
+    },
+    {
+      "id": "am-janet-wasp-operations",
+      "type": "mission",
+      "description": "Janet joins Hank on missions as the Wasp.",
+      "participants": [
+        "janet-van-dyne",
+        "hank-pym",
+        "janet-wasp-suit",
+        "shield"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-pym-ant-man-operations"
+      ]
+    },
+    {
+      "id": "am-pym-quantum-research",
+      "type": "investigation",
+      "description": "Hank spends years researching the Quantum Realm in the hope of recovering Janet.",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne",
+        "quantum-realm"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-janet-quantum-entry"
+      ]
+    },
+    {
+      "id": "am-pym-technologies-founding",
+      "type": "formation",
+      "description": "Hank establishes Pym Technologies after concealing his research.",
+      "participants": [
+        "hank-pym",
+        "pym-technologies"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-pym-formula-development"
+      ]
+    },
+    {
+      "id": "am-cross-mentorship",
+      "type": "mentorship",
+      "description": "Pym takes Cross on as a protégé at his company.",
+      "participants": [
+        "hank-pym",
+        "darren-cross",
+        "pym-technologies"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-pym-technologies-founding"
+      ]
+    },
+    {
+      "id": "am-cross-formula-research",
+      "type": "investigation",
+      "description": "Cross becomes determined to reproduce Pym's withheld research.",
+      "participants": [
+        "darren-cross",
+        "hank-pym",
+        "ant-man-cross-research",
+        "ant-man-pym-formula"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-cross-mentorship"
+      ]
+    },
+    {
+      "id": "am-pym-company-ouster",
+      "type": "dismissal",
+      "description": "Cross and Hope remove Pym from leadership of his company through a board vote.",
+      "participants": [
+        "darren-cross",
+        "hank-pym",
+        "hope-van-dyne",
+        "pym-technologies"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-cross-formula-research"
+      ]
+    },
+    {
+      "id": "am-hope-covert-alliance",
+      "type": "agreement",
+      "description": "Hope returns to her father's side after learning how close Cross is to reproducing the formula.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "darren-cross"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-pym-company-ouster"
+      ]
+    },
+    {
+      "id": "am-cross-inorganic-reduction",
+      "type": "experiment",
+      "description": "Cross develops a method of reducing inorganic material in size.",
+      "participants": [
+        "darren-cross",
+        "cross-particles",
+        "ant-man-cross-research"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-cross-formula-research"
+      ]
+    },
+    {
+      "id": "am-vista-overcharging-discovery",
+      "type": "discovery",
+      "description": "Scott discovers that VistaCorp has overcharged its customers.",
+      "participants": [
+        "scott-lang",
+        "vista-corp"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "am-vista-whistleblowing",
+      "type": "disclosure",
+      "description": "Scott reports the wrongdoing and loses his job.",
+      "participants": [
+        "scott-lang",
+        "vista-corp"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-vista-overcharging-discovery"
+      ]
+    },
+    {
+      "id": "am-vista-fund-redistribution",
+      "type": "transfer",
+      "description": "Scott accesses company accounts and returns money to customers.",
+      "participants": [
+        "scott-lang",
+        "vista-corp"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-vista-whistleblowing"
+      ]
+    },
+    {
+      "id": "am-vista-record-publication",
+      "type": "disclosure",
+      "description": "Scott publishes the company's financial records online.",
+      "participants": [
+        "scott-lang",
+        "vista-corp"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-vista-fund-redistribution"
+      ]
+    },
+    {
+      "id": "am-vista-bentley-incident",
+      "type": "damage",
+      "description": "Scott drives an executive's car into a swimming pool.",
+      "participants": [
+        "scott-lang",
+        "vista-corp"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-vista-fund-redistribution"
+      ]
+    },
+    {
+      "id": "am-scott-prison-sentence",
+      "type": "imprisonment",
+      "description": "Scott is imprisoned for his actions against VistaCorp for approximately three years.",
+      "participants": [
+        "scott-lang",
+        "vista-corp"
+      ],
+      "evidence": "reported",
+      "location": "ant-man-san-quentin",
+      "follows": [
+        "am-vista-fund-redistribution"
+      ]
+    },
+    {
+      "id": "am-luis-scott-cellmate-period",
+      "type": "association",
+      "description": "Scott and Luis share a cell during part of Scott's sentence.",
+      "participants": [
+        "scott-lang",
+        "luis"
+      ],
+      "evidence": "reported",
+      "location": "ant-man-san-quentin",
+      "follows": [
+        "am-scott-prison-sentence"
+      ]
+    },
+    {
+      "id": "am-pym-scott-surveillance-start",
+      "type": "investigation",
+      "description": "Pym takes an interest in Scott's abilities after the VistaCorp incident.",
+      "participants": [
+        "hank-pym",
+        "scott-lang"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-vista-fund-redistribution"
+      ]
+    },
+    {
+      "id": "am-pym-tip-arrangement",
+      "type": "planning",
+      "description": "Pym arranges for Scott to hear about his safe, intending to test him.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "luis"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-pym-scott-surveillance-start"
+      ]
+    },
+    {
+      "id": "am-emily-carlos-tip",
+      "type": "communication",
+      "description": "Emily tells Carlos about the safe in her employer's residence.",
+      "participants": [
+        "ant-man-emily",
+        "ant-man-carlos",
+        "hank-pym",
+        "ant-man-pym-safe"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-pym-tip-arrangement"
+      ]
+    },
+    {
+      "id": "am-carlos-ernesto-tip",
+      "type": "communication",
+      "description": "Carlos passes the information about the safe to Ernesto.",
+      "participants": [
+        "ant-man-carlos",
+        "ant-man-ernesto",
+        "hank-pym",
+        "ant-man-pym-safe"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-emily-carlos-tip"
+      ]
+    },
+    {
+      "id": "am-ernesto-luis-tip",
+      "type": "communication",
+      "description": "Ernesto tells Luis about the opportunity during a wine tasting.",
+      "participants": [
+        "ant-man-ernesto",
+        "luis",
+        "hank-pym",
+        "ant-man-pym-safe"
+      ],
+      "evidence": "reported",
+      "location": "ant-man-luis-tip-venue",
+      "follows": [
+        "am-carlos-ernesto-tip"
+      ]
+    },
+    {
+      "id": "am-pym-decoy-development",
+      "type": "creation",
+      "description": "Pym invents the signal decoy during his SHIELD career.",
+      "participants": [
+        "hank-pym",
+        "ant-man-signal-decoy",
+        "shield"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "am-janet-pym-prototype-development",
+      "type": "development",
+      "description": "Hank and Janet work together on an advanced Wasp prototype before her disappearance.",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne",
+        "wasp-prototype-suit"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "notes": "Timing relative to Janet's disappearance is given by dialogue; no precise date asserted."
+    },
+    {
+      "id": "am-falcon-ant-man-search",
+      "type": "investigation",
+      "description": "Wilson seeks information about the new Ant-Man.",
+      "participants": [
+        "sam-wilson",
+        "scott-lang"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-ant-man-falcon-fight"
+      ]
+    },
+    {
+      "id": "am-falcon-journalist-inquiry",
+      "type": "communication",
+      "description": "Wilson tells a journalist he is seeking the person who can shrink.",
+      "participants": [
+        "sam-wilson",
+        "ant-man-journalist",
+        "scott-lang"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-falcon-ant-man-search"
+      ]
+    },
+    {
+      "id": "am-journalist-ignacio-message",
+      "type": "communication",
+      "description": "The journalist relays the information to Ignacio.",
+      "participants": [
+        "ant-man-journalist",
+        "ant-man-ignacio",
+        "sam-wilson",
+        "scott-lang"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-falcon-journalist-inquiry"
+      ]
+    },
+    {
+      "id": "am-ignacio-luis-message",
+      "type": "communication",
+      "description": "Ignacio tells Luis about the search at an art museum.",
+      "participants": [
+        "ant-man-ignacio",
+        "luis",
+        "sam-wilson",
+        "scott-lang"
+      ],
+      "evidence": "reported",
+      "location": "ant-man-art-museum",
+      "follows": [
+        "am-journalist-ignacio-message"
+      ]
+    },
+    {
+      "id": "am-barnes-restraint",
+      "type": "detention",
+      "description": "Rogers and Wilson are shown with Barnes whose arm is restrained.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "location": "ant-man-barnes-restraint-site",
+      "notes": "Later credits scene, explicitly undated; reuse these records rather than duplicating the occurrence when cataloguing Civil War."
+    },
+    {
+      "id": "am-accords-assistance-discussion",
+      "type": "discussion",
+      "description": "Rogers and Wilson discuss why seeking Stark's assistance may be impractical.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "tony-stark",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "ant-man-barnes-restraint-site",
+      "follows": [
+        "am-barnes-restraint"
+      ]
+    },
+    {
+      "id": "am-falcon-ant-man-suggestion",
+      "type": "proposal",
+      "description": "Wilson suggests that he knows someone who can help.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "scott-lang",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "location": "ant-man-barnes-restraint-site",
+      "follows": [
+        "am-accords-assistance-discussion"
+      ]
+    }
+  ]
+}

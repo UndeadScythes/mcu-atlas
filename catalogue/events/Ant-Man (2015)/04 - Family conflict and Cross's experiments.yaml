@@ -1,0 +1,213 @@
+{
+  "events": [
+    {
+      "id": "am-cassie-birthday-party",
+      "type": "celebration",
+      "description": "Cassie's family hosts her birthday celebration.",
+      "participants": [
+        "cassie-lang",
+        "maggie-lang",
+        "jim-paxton"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house"
+    },
+    {
+      "id": "am-scott-birthday-arrival",
+      "type": "arrival",
+      "description": "Scott arrives without an invitation.",
+      "participants": [
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-cassie-birthday-party"
+      ]
+    },
+    {
+      "id": "am-cassie-gift-transfer",
+      "type": "transfer",
+      "description": "Scott gives Cassie a toy which she affectionately accepts.",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "ant-man-cassie-toy"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-scott-birthday-arrival"
+      ]
+    },
+    {
+      "id": "am-paxton-support-dispute",
+      "type": "disagreement",
+      "description": "Paxton challenges Scott about unpaid child support and his presence at the house.",
+      "participants": [
+        "jim-paxton",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-scott-birthday-arrival"
+      ]
+    },
+    {
+      "id": "am-maggie-visitation-conditions",
+      "type": "discussion",
+      "description": "Maggie tells Scott that employment, housing and child support are prerequisites for renewed visitation.",
+      "participants": [
+        "maggie-lang",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-paxton-support-dispute"
+      ]
+    },
+    {
+      "id": "am-scott-party-departure",
+      "type": "departure",
+      "description": "Scott leaves after discussing his situation with Maggie.",
+      "participants": [
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-maggie-visitation-conditions"
+      ]
+    },
+    {
+      "id": "am-cross-frank-confrontation",
+      "type": "confrontation",
+      "description": "Cross confronts Frank after his objections to Yellowjacket.",
+      "participants": [
+        "darren-cross",
+        "ant-man-frank",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-frank-objection"
+      ]
+    },
+    {
+      "id": "am-frank-death",
+      "type": "death",
+      "description": "Cross kills Frank with experimental shrinking technology.",
+      "participants": [
+        "darren-cross",
+        "ant-man-frank",
+        "cross-particles"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-cross-frank-confrontation"
+      ]
+    },
+    {
+      "id": "am-cross-hope-gratitude-conversation",
+      "type": "discussion",
+      "description": "Cross discusses his resentment of Pym and Hope encourages him to focus on his success.",
+      "participants": [
+        "darren-cross",
+        "hope-van-dyne",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-frank-death"
+      ]
+    },
+    {
+      "id": "am-scott-tip-reconsideration",
+      "type": "decision",
+      "description": "Scott asks Luis for the burglary details after the birthday dispute.",
+      "participants": [
+        "scott-lang",
+        "luis"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-scott-party-departure"
+      ]
+    },
+    {
+      "id": "am-luis-tip-account",
+      "type": "account",
+      "description": "Luis describes how a report of a retired executive's safe reached him through several acquaintances.",
+      "participants": [
+        "luis",
+        "scott-lang",
+        "ant-man-ernesto",
+        "ant-man-carlos",
+        "ant-man-emily",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-scott-tip-reconsideration",
+        "am-ernesto-luis-tip"
+      ]
+    },
+    {
+      "id": "am-lang-burglary-agreement",
+      "type": "agreement",
+      "description": "Scott agrees to join the crew's planned burglary.",
+      "participants": [
+        "scott-lang",
+        "luis",
+        "kurt",
+        "dave",
+        "ant-man-lang-crew"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-luis-tip-account"
+      ]
+    },
+    {
+      "id": "am-organic-test-failure",
+      "type": "experiment",
+      "description": "Cross's attempt to reduce a live animal's size fails lethally.",
+      "participants": [
+        "darren-cross",
+        "hope-van-dyne",
+        "ant-man-cross-experiment-subjects",
+        "cross-particles",
+        "ant-man-cross-research"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-yellowjacket-presentation"
+      ]
+    }
+  ]
+}

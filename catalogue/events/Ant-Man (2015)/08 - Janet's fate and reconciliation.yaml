@@ -1,0 +1,120 @@
+{
+  "events": [
+    {
+      "id": "am-scott-hope-reassurance",
+      "type": "discussion",
+      "description": "Scott explains that Pym's refusal reflects his desire to protect Hope.",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "hank-pym",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-hope-pym-dispute"
+      ]
+    },
+    {
+      "id": "am-hope-childhood-account",
+      "type": "account",
+      "description": "Hope describes losing her mother at seven and being sent to boarding school.",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "hank-pym",
+        "janet-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-scott-hope-reassurance"
+      ]
+    },
+    {
+      "id": "am-hope-ant-control-instruction",
+      "type": "instruction",
+      "description": "Hope helps Scott focus on Cassie to improve his ant control.",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "ant-man-ant-squadrons",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-scott-hope-reassurance"
+      ]
+    },
+    {
+      "id": "am-scott-ant-control-success",
+      "type": "demonstration",
+      "description": "Scott succeeds in directing the ants.",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-hope-ant-control-instruction"
+      ]
+    },
+    {
+      "id": "am-pym-janet-disclosure",
+      "type": "disclosure",
+      "description": "Pym reveals what happened to Janet during their 1987 mission.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "janet-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-hope-childhood-account",
+        "am-janet-quantum-entry"
+      ]
+    },
+    {
+      "id": "am-hope-pym-reconciliation",
+      "type": "reconciliation",
+      "description": "Hope accepts that Janet chose to sacrifice herself and reconciles with her father.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "janet-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-janet-disclosure"
+      ]
+    },
+    {
+      "id": "am-scott-anthony-flight-practice",
+      "type": "training",
+      "description": "Scott demonstrates improved control of Ant-thony during training.",
+      "participants": [
+        "scott-lang",
+        "anthony-ant"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-scott-ant-control-success"
+      ]
+    }
+  ]
+}

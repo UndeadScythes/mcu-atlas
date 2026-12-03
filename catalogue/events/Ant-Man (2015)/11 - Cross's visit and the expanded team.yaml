@@ -1,0 +1,189 @@
+{
+  "events": [
+    {
+      "id": "am-cross-pym-house-visit",
+      "type": "visit",
+      "description": "Cross unexpectedly visits Pym at home.",
+      "participants": [
+        "darren-cross",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-scott-decoy-return"
+      ]
+    },
+    {
+      "id": "am-cross-sale-announcement",
+      "type": "disclosure",
+      "description": "Cross tells Pym that his research has succeeded and the sale is approaching.",
+      "participants": [
+        "darren-cross",
+        "hank-pym",
+        "ant-man-cross-research",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-cross-pym-house-visit"
+      ]
+    },
+    {
+      "id": "am-cross-mentor-confrontation",
+      "type": "discussion",
+      "description": "Cross asks why Pym chose him as an assistant and later pushed him away.",
+      "participants": [
+        "darren-cross",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-cross-sale-announcement"
+      ]
+    },
+    {
+      "id": "am-cross-hope-security-order",
+      "type": "order",
+      "description": "Cross directs Hope to increase security and prepare production.",
+      "participants": [
+        "darren-cross",
+        "hope-van-dyne",
+        "pym-technologies"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-cross-pym-house-visit"
+      ]
+    },
+    {
+      "id": "am-hope-security-warning",
+      "type": "warning",
+      "description": "Hope tells the team about the changed security arrangements.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-cross-hope-security-order"
+      ]
+    },
+    {
+      "id": "am-mission-revision",
+      "type": "planning",
+      "description": "The team revises its plan to account for the additional security.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-hope-security-warning"
+      ]
+    },
+    {
+      "id": "am-crew-recruitment-proposal",
+      "type": "proposal",
+      "description": "Scott proposes recruiting Luis, Kurt and Dave to help.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "ant-man-lang-crew"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-mission-revision"
+      ]
+    },
+    {
+      "id": "am-crew-recruitment",
+      "type": "agreement",
+      "description": "Scott's friends agree to assist the operation despite Pym's reservations.",
+      "participants": [
+        "scott-lang",
+        "luis",
+        "kurt",
+        "dave",
+        "hank-pym",
+        "hope-van-dyne",
+        "ant-man-lang-crew"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-crew-recruitment-proposal"
+      ]
+    },
+    {
+      "id": "am-crew-suit-demonstration",
+      "type": "demonstration",
+      "description": "Scott demonstrates his shrinking ability and ant allies to the recruits.",
+      "participants": [
+        "scott-lang",
+        "luis",
+        "kurt",
+        "dave",
+        "ant-man-suit",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-crew-recruitment"
+      ]
+    },
+    {
+      "id": "am-crew-mission-briefing",
+      "type": "briefing",
+      "description": "The expanded group reviews the mission and each person's responsibilities.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "luis",
+        "kurt",
+        "dave"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-crew-suit-demonstration"
+      ]
+    },
+    {
+      "id": "am-hope-scott-rapport",
+      "type": "discussion",
+      "description": "Hope acknowledges her growing confidence in Scott.",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-crew-mission-briefing"
+      ]
+    }
+  ]
+}

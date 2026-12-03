@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "id": "am-soviet-silo-seizure",
+      "type": "seizure",
+      "description": "Separatists seize a Soviet missile installation in Kursk.",
+      "participants": [
+        "ant-man-soviet-missile"
+      ],
+      "evidence": "reported",
+      "time": "1987",
+      "location": "ant-man-kursk"
+    },
+    {
+      "id": "am-soviet-missile-launch",
+      "type": "launch",
+      "description": "The seized missile is launched toward the United States.",
+      "participants": [
+        "ant-man-soviet-missile"
+      ],
+      "evidence": "reported",
+      "time": "1987",
+      "location": "ant-man-kursk",
+      "follows": [
+        "am-soviet-silo-seizure"
+      ]
+    },
+    {
+      "id": "am-pym-janet-interception",
+      "type": "interception",
+      "description": "Hank and Janet intercept the missile while operating as Ant-Man and the Wasp.",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne",
+        "ant-man-suit",
+        "janet-wasp-suit",
+        "ant-man-soviet-missile"
+      ],
+      "evidence": "observed",
+      "time": "1987",
+      "location": "unknown",
+      "follows": [
+        "am-soviet-missile-launch"
+      ],
+      "notes": "Depicted in Pym's narrated flashback; exact physical sequence and timing require footage verification."
+    },
+    {
+      "id": "am-pym-regulator-damage",
+      "type": "damage",
+      "description": "Hank's regulator is damaged, preventing the required further reduction in size.",
+      "participants": [
+        "hank-pym",
+        "ant-man-suit"
+      ],
+      "evidence": "reported",
+      "time": "1987",
+      "location": "unknown",
+      "follows": [
+        "am-pym-janet-interception"
+      ]
+    },
+    {
+      "id": "am-janet-regulator-override",
+      "type": "transformation",
+      "description": "Janet overrides her regulator to reach the missile's interior.",
+      "participants": [
+        "janet-van-dyne",
+        "janet-wasp-suit"
+      ],
+      "evidence": "observed",
+      "time": "1987",
+      "location": "unknown",
+      "follows": [
+        "am-pym-regulator-damage"
+      ],
+      "notes": "Depicted in Pym's narrated flashback; exact physical sequence and timing require footage verification."
+    },
+    {
+      "id": "am-janet-missile-disarmament",
+      "type": "deactivation",
+      "description": "Janet disables the missile.",
+      "participants": [
+        "janet-van-dyne",
+        "ant-man-soviet-missile"
+      ],
+      "evidence": "observed",
+      "time": "1987",
+      "location": "unknown",
+      "follows": [
+        "am-janet-regulator-override"
+      ],
+      "notes": "Depicted in Pym's narrated flashback; exact physical sequence and timing require footage verification."
+    },
+    {
+      "id": "am-janet-quantum-entry",
+      "type": "journey",
+      "description": "Janet continues shrinking beyond ordinary scale and disappears into the Quantum Realm.",
+      "participants": [
+        "janet-van-dyne",
+        "janet-wasp-suit",
+        "quantum-realm"
+      ],
+      "evidence": "observed",
+      "time": "1987",
+      "location": "quantum-realm",
+      "follows": [
+        "am-janet-missile-disarmament"
+      ],
+      "causedBy": [
+        "am-janet-regulator-override"
+      ]
+    },
+    {
+      "id": "am-pym-janet-loss",
+      "type": "reaction",
+      "description": "Hank is unable to recover Janet following the interception.",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "1987",
+      "location": "unknown",
+      "follows": [
+        "am-janet-quantum-entry"
+      ],
+      "notes": "Janet's disappearance is not a death lifecycle endpoint."
+    },
+    {
+      "id": "am-pym-janet-plane-crash-account",
+      "type": "deception",
+      "description": "Hank later tells Hope that Janet died in a plane crash.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "janet-van-dyne"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-pym-janet-loss"
+      ],
+      "notes": "Pym's account to Hope is a deception, not evidence of an actual crash."
+    },
+    {
+      "id": "am-hope-boarding-school-placement",
+      "type": "placement",
+      "description": "Hope is sent to boarding school after her mother's disappearance.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "am-janet-quantum-entry"
+      ],
+      "notes": "Hope reports the placement after her mother's disappearance; exact date unspecified."
+    }
+  ]
+}

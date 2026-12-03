@@ -1,0 +1,203 @@
+{
+  "events": [
+    {
+      "id": "am-prison-farewell",
+      "type": "activity",
+      "description": "Lang takes part in a farewell sparring ritual before leaving prison.",
+      "participants": [
+        "scott-lang",
+        "ant-man-peachy"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-san-quentin"
+    },
+    {
+      "id": "am-prison-release",
+      "type": "release",
+      "description": "Lang is released after serving his sentence.",
+      "participants": [
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-san-quentin",
+      "follows": [
+        "am-prison-farewell",
+        "am-scott-prison-sentence"
+      ]
+    },
+    {
+      "id": "am-luis-pickup",
+      "type": "meeting",
+      "description": "Luis collects his former cellmate.",
+      "participants": [
+        "luis",
+        "scott-lang",
+        "ant-man-lang-van"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-san-quentin",
+      "follows": [
+        "am-prison-release"
+      ]
+    },
+    {
+      "id": "am-luis-family-account",
+      "type": "account",
+      "description": "Luis describes changes in his own family since Scott's imprisonment.",
+      "participants": [
+        "luis",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-luis-pickup"
+      ]
+    },
+    {
+      "id": "am-luis-lodging-offer",
+      "type": "agreement",
+      "description": "Luis provides Scott with a place to stay.",
+      "participants": [
+        "luis",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-luis-pickup"
+      ]
+    },
+    {
+      "id": "am-scott-legitimate-work-intention",
+      "type": "declaration",
+      "description": "Lang rejects returning to crime and intends to find legitimate work.",
+      "participants": [
+        "scott-lang",
+        "luis"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-luis-lodging-offer"
+      ]
+    },
+    {
+      "id": "am-baskin-employment",
+      "type": "employment",
+      "description": "Lang obtains work at an ice cream shop.",
+      "participants": [
+        "scott-lang",
+        "ant-man-dale"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-baskin-robbins",
+      "follows": [
+        "am-prison-release"
+      ]
+    },
+    {
+      "id": "am-dale-background-discovery",
+      "type": "discovery",
+      "description": "The manager discovers Scott's criminal record.",
+      "participants": [
+        "ant-man-dale",
+        "scott-lang",
+        "vista-corp"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-baskin-robbins",
+      "follows": [
+        "am-baskin-employment"
+      ]
+    },
+    {
+      "id": "am-scott-dismissal",
+      "type": "dismissal",
+      "description": "The manager dismisses Scott despite expressing admiration for his earlier actions.",
+      "participants": [
+        "ant-man-dale",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-baskin-robbins",
+      "follows": [
+        "am-dale-background-discovery"
+      ]
+    },
+    {
+      "id": "am-crew-introduction",
+      "type": "meeting",
+      "description": "Luis introduces Scott to Kurt and Dave.",
+      "participants": [
+        "luis",
+        "scott-lang",
+        "kurt",
+        "dave"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-scott-dismissal"
+      ]
+    },
+    {
+      "id": "am-vista-history-account",
+      "type": "account",
+      "description": "Luis recounts Scott's actions against his former employer.",
+      "participants": [
+        "luis",
+        "scott-lang",
+        "kurt",
+        "dave",
+        "vista-corp"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-crew-introduction"
+      ]
+    },
+    {
+      "id": "am-burglary-tip-offer",
+      "type": "offer",
+      "description": "Luis proposes a lucrative burglary.",
+      "participants": [
+        "luis",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-crew-introduction"
+      ]
+    },
+    {
+      "id": "am-scott-tip-refusal",
+      "type": "refusal",
+      "description": "Scott refuses the proposed job.",
+      "participants": [
+        "scott-lang",
+        "luis"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-luis-apartment",
+      "follows": [
+        "am-burglary-tip-offer"
+      ]
+    }
+  ]
+}

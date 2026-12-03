@@ -1,0 +1,231 @@
+{
+  "events": [
+    {
+      "id": "am-decoy-retrieval-assignment",
+      "type": "order",
+      "description": "Pym sends Scott to recover a signal decoy from what he believes is a former Stark storage facility.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "hope-van-dyne",
+        "ant-man-signal-decoy"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-scott-anthony-flight-practice"
+      ]
+    },
+    {
+      "id": "am-scott-upstate-flight",
+      "type": "journey",
+      "description": "Scott travels to the target site with ant support.",
+      "participants": [
+        "scott-lang",
+        "anthony-ant",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-decoy-retrieval-assignment"
+      ]
+    },
+    {
+      "id": "am-avengers-compound-discovery",
+      "type": "discovery",
+      "description": "Scott discovers that the target facility is now the Avengers headquarters.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-scott-upstate-flight",
+        "aou-avengers-compound-establishment"
+      ]
+    },
+    {
+      "id": "am-pym-abort-order",
+      "type": "order",
+      "description": "Pym and Hope order Scott to abandon the incursion.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-avengers-compound-discovery"
+      ]
+    },
+    {
+      "id": "am-scott-abort-refusal",
+      "type": "refusal",
+      "description": "Scott proceeds despite the order.",
+      "participants": [
+        "scott-lang",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-pym-abort-order"
+      ]
+    },
+    {
+      "id": "am-falcon-breach-detection",
+      "type": "detection",
+      "description": "Wilson detects the intruder using his equipment.",
+      "participants": [
+        "sam-wilson",
+        "scott-lang",
+        "ant-man-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-scott-abort-refusal"
+      ]
+    },
+    {
+      "id": "am-scott-falcon-introduction",
+      "type": "meeting",
+      "description": "Scott introduces himself as Ant-Man and explains why he needs the device.",
+      "participants": [
+        "scott-lang",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-falcon-breach-detection"
+      ]
+    },
+    {
+      "id": "am-falcon-detention-attempt",
+      "type": "attempt",
+      "description": "Wilson attempts to apprehend Scott.",
+      "participants": [
+        "sam-wilson",
+        "scott-lang",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-scott-falcon-introduction"
+      ]
+    },
+    {
+      "id": "am-ant-man-falcon-fight",
+      "type": "combat",
+      "description": "Scott and Wilson fight during the incursion.",
+      "participants": [
+        "scott-lang",
+        "sam-wilson",
+        "ant-man-suit",
+        "ant-man-falcon-wingpack",
+        "anthony-ant"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-falcon-detention-attempt"
+      ]
+    },
+    {
+      "id": "am-falcon-wingpack-disablement",
+      "type": "damage",
+      "description": "Scott interferes with Wilson's flight equipment and escapes.",
+      "participants": [
+        "scott-lang",
+        "sam-wilson",
+        "ant-man-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-ant-man-falcon-fight"
+      ],
+      "notes": "Prior wingpack was recorded destroyed in The Winter Soldier; reuse of components is not established."
+    },
+    {
+      "id": "am-signal-decoy-acquisition",
+      "type": "acquisition",
+      "description": "Scott recovers the requested signal decoy.",
+      "participants": [
+        "scott-lang",
+        "ant-man-signal-decoy"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-ant-man-falcon-fight"
+      ]
+    },
+    {
+      "id": "am-falcon-secrecy-request",
+      "type": "request",
+      "description": "Wilson asks that Rogers not be told about the incident.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "avengers-compound",
+      "follows": [
+        "am-falcon-wingpack-disablement"
+      ]
+    },
+    {
+      "id": "am-scott-decoy-return",
+      "type": "transfer",
+      "description": "Scott returns with the device despite Pym's objections.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "ant-man-signal-decoy"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-signal-decoy-acquisition"
+      ]
+    },
+    {
+      "id": "am-pym-scott-praise",
+      "type": "reaction",
+      "description": "Pym acknowledges Scott's success.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-scott-decoy-return"
+      ]
+    }
+  ]
+}

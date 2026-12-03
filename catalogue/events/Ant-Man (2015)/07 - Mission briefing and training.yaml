@@ -1,0 +1,303 @@
+{
+  "events": [
+    {
+      "id": "am-yellowjacket-heist-plan",
+      "type": "planning",
+      "description": "The group plans to seize the Yellowjacket and erase Cross's research.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "yellowjacket-suit",
+        "ant-man-cross-research"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-scott-recruitment-agreement"
+      ],
+      "notes": "Intention to prevent dissemination, not a guarantee of success."
+    },
+    {
+      "id": "am-avengers-help-proposal",
+      "type": "proposal",
+      "description": "Scott suggests involving the Avengers.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-yellowjacket-heist-plan"
+      ]
+    },
+    {
+      "id": "am-pym-avengers-refusal",
+      "type": "refusal",
+      "description": "Pym refuses to hand his technology to Stark and refers to the recent destruction in Sokovia.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "avengers",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-avengers-help-proposal",
+        "aou-lift-device-destruction"
+      ]
+    },
+    {
+      "id": "am-hope-renewed-suit-request",
+      "type": "request",
+      "description": "Hope argues that her knowledge and training make her the better candidate.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-yellowjacket-heist-plan"
+      ]
+    },
+    {
+      "id": "am-pym-renewed-refusal",
+      "type": "refusal",
+      "description": "Pym again refuses to risk Hope.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-hope-renewed-suit-request"
+      ]
+    },
+    {
+      "id": "am-pym-scott-appeal",
+      "type": "appeal",
+      "description": "Pym encourages Scott to become a hero for Cassie.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-pym-renewed-refusal"
+      ]
+    },
+    {
+      "id": "am-ant-man-training",
+      "type": "training",
+      "description": "Pym and Hope train Scott to operate the suit, fight and direct ants.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "ant-man-suit",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-pym-scott-appeal"
+      ]
+    },
+    {
+      "id": "am-size-transition-practice",
+      "type": "training",
+      "description": "Scott practices changing size while moving through obstacles.",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "partOf": [
+        "am-ant-man-training"
+      ]
+    },
+    {
+      "id": "am-hope-combat-training",
+      "type": "training",
+      "description": "Hope trains Scott in controlled close combat.",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "partOf": [
+        "am-ant-man-training"
+      ]
+    },
+    {
+      "id": "am-regulator-risk-warning",
+      "type": "warning",
+      "description": "Pym warns Scott that disabling the suit's regulator could send him into the Quantum Realm.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "ant-man-suit",
+        "quantum-realm"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-size-transition-practice"
+      ]
+    },
+    {
+      "id": "am-ant-species-briefing",
+      "type": "briefing",
+      "description": "Pym introduces Scott to ant species with different capabilities.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "partOf": [
+        "am-ant-man-training"
+      ]
+    },
+    {
+      "id": "am-anthony-naming",
+      "type": "naming",
+      "description": "Scott names his transport ant Ant-thony.",
+      "participants": [
+        "scott-lang",
+        "anthony-ant"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "follows": [
+        "am-ant-species-briefing"
+      ]
+    },
+    {
+      "id": "am-ant-control-practice",
+      "type": "training",
+      "description": "Scott struggles to direct ants using Pym's equipment.",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "ant-man-ant-squadrons",
+        "ant-man-pym-control-system"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-basement-laboratory",
+      "partOf": [
+        "am-ant-man-training"
+      ]
+    },
+    {
+      "id": "am-size-disc-training",
+      "type": "training",
+      "description": "Pym provides Scott with size-altering discs and trains him to use them.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "ant-man-shrink-discs",
+        "ant-man-enlarge-discs"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "partOf": [
+        "am-ant-man-training"
+      ]
+    },
+    {
+      "id": "am-cross-organic-test-success",
+      "type": "experiment",
+      "description": "Cross succeeds in shrinking a live lamb without immediately killing it.",
+      "participants": [
+        "darren-cross",
+        "hope-van-dyne",
+        "ant-man-cross-experiment-subjects",
+        "cross-particles",
+        "ant-man-cross-research"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-organic-test-failure"
+      ]
+    },
+    {
+      "id": "am-cross-production-acceleration",
+      "type": "decision",
+      "description": "Cross accelerates his plans after the breakthrough.",
+      "participants": [
+        "darren-cross",
+        "hope-van-dyne",
+        "ant-man-cross-research"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-cross-organic-test-success"
+      ]
+    },
+    {
+      "id": "am-hope-mission-urgency",
+      "type": "warning",
+      "description": "Hope warns that the remaining time for their operation has shortened.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-cross-production-acceleration"
+      ]
+    },
+    {
+      "id": "am-hope-pym-dispute",
+      "type": "disagreement",
+      "description": "Hope challenges Pym about his secrecy surrounding Janet and his refusal to let her take the risk.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "janet-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-hope-renewed-suit-request"
+      ]
+    }
+  ]
+}

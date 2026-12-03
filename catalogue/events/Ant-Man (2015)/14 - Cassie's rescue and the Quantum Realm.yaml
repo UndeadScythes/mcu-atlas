@@ -1,0 +1,262 @@
+{
+  "events": [
+    {
+      "id": "am-scott-cassie-arrival",
+      "type": "arrival",
+      "description": "Scott arrives at the house to protect Cassie.",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-scott-custody-escape"
+      ]
+    },
+    {
+      "id": "am-bedroom-fight",
+      "type": "combat",
+      "description": "Scott fights Cross in Cassie's bedroom.",
+      "participants": [
+        "scott-lang",
+        "darren-cross",
+        "cassie-lang",
+        "ant-man-suit",
+        "yellowjacket-suit",
+        "ant-man-toy-train"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-scott-cassie-arrival"
+      ]
+    },
+    {
+      "id": "am-toy-train-enlargement",
+      "type": "transformation",
+      "description": "The toy train grows to enormous size during the fight and damages the house.",
+      "participants": [
+        "ant-man-toy-train",
+        "ant-man-enlarge-discs",
+        "scott-lang",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "partOf": [
+        "am-bedroom-fight"
+      ]
+    },
+    {
+      "id": "am-ant-enlargement",
+      "type": "transformation",
+      "description": "An ant is accidentally enlarged during the confrontation.",
+      "participants": [
+        "ant-man-enlarged-ant",
+        "ant-man-enlarge-discs",
+        "scott-lang",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "partOf": [
+        "am-bedroom-fight"
+      ],
+      "notes": "Individual identity prior to enlargement is unknown; not identified with Ant-thony."
+    },
+    {
+      "id": "am-paxton-cassie-protection",
+      "type": "rescue",
+      "description": "Paxton attempts to protect Cassie as Cross threatens them.",
+      "participants": [
+        "jim-paxton",
+        "cassie-lang",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-bedroom-fight"
+      ]
+    },
+    {
+      "id": "am-scott-regulator-override",
+      "type": "transformation",
+      "description": "Scott overrides his regulator to penetrate Cross's armour.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-paxton-cassie-protection"
+      ]
+    },
+    {
+      "id": "am-yellowjacket-malfunction",
+      "type": "damage",
+      "description": "Scott damages the Yellowjacket's internal equipment, causing uncontrolled shrinking.",
+      "participants": [
+        "scott-lang",
+        "darren-cross",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-scott-regulator-override"
+      ]
+    },
+    {
+      "id": "am-cross-disappearance",
+      "type": "disappearance",
+      "description": "Cross and the damaged suit shrink out of sight.",
+      "participants": [
+        "darren-cross",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-yellowjacket-malfunction"
+      ],
+      "notes": "The film establishes disappearance and suit malfunction, not a confirmed death or destination.",
+      "causedBy": [
+        "am-yellowjacket-malfunction"
+      ]
+    },
+    {
+      "id": "am-scott-quantum-entry",
+      "type": "journey",
+      "description": "Scott continues shrinking until he enters the Quantum Realm.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit",
+        "quantum-realm"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "quantum-realm",
+      "follows": [
+        "am-scott-regulator-override"
+      ],
+      "notes": "Universal placement is anchored by the surrounding 2015 events; no internal Quantum Realm clock or elapsed duration established.",
+      "causedBy": [
+        "am-scott-regulator-override"
+      ]
+    },
+    {
+      "id": "am-scott-cassie-voice-experience",
+      "type": "experience",
+      "description": "Scott experiences Cassie's voice calling for him while he is reduced beyond ordinary scale.",
+      "participants": [
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "quantum-realm",
+      "follows": [
+        "am-scott-quantum-entry"
+      ],
+      "notes": "Subjective experience; physical transmission mechanism not asserted."
+    },
+    {
+      "id": "am-scott-regulator-intervention",
+      "type": "intervention",
+      "description": "Scott uses an enlarging disc to reverse the uncontrolled reduction.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit",
+        "ant-man-enlarge-discs"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "quantum-realm",
+      "follows": [
+        "am-scott-quantum-entry"
+      ]
+    },
+    {
+      "id": "am-scott-quantum-return",
+      "type": "journey",
+      "description": "Scott returns from the Quantum Realm to ordinary size at Cassie's home.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit",
+        "quantum-realm"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-scott-regulator-intervention"
+      ],
+      "notes": "No assertion of an internal calendar or temporal conversion.",
+      "enabledBy": [
+        "am-scott-regulator-intervention"
+      ]
+    },
+    {
+      "id": "am-cassie-scott-reunion",
+      "type": "meeting",
+      "description": "Scott embraces Cassie after returning.",
+      "participants": [
+        "cassie-lang",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-scott-quantum-return"
+      ]
+    },
+    {
+      "id": "am-maggie-cassie-reunion",
+      "type": "meeting",
+      "description": "Maggie reunites with Cassie and learns that she is safe.",
+      "participants": [
+        "maggie-lang",
+        "cassie-lang",
+        "jim-paxton",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-cassie-scott-reunion"
+      ]
+    },
+    {
+      "id": "am-cassie-rescue-outcome",
+      "type": "rescue",
+      "description": "Cassie survives Cross's attack.",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "jim-paxton",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-cross-disappearance",
+        "am-cassie-scott-reunion"
+      ]
+    }
+  ]
+}

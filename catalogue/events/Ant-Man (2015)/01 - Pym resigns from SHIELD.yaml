@@ -1,0 +1,150 @@
+{
+  "events": [
+    {
+      "id": "am-shield-replication-attempt",
+      "type": "experiment",
+      "description": "SHIELD attempts to reproduce Pym's particle research without his consent.",
+      "participants": [
+        "shield",
+        "howard-stark",
+        "hank-pym",
+        "pym-particles",
+        "ant-man-pym-formula"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "notes": "The 1989 meeting establishes an earlier, unsuccessful attempt; the specific defence laboratory and date are not established."
+    },
+    {
+      "id": "am-pym-replication-discovery",
+      "type": "discovery",
+      "description": "Pym discovers evidence of the attempted replication.",
+      "participants": [
+        "hank-pym",
+        "shield"
+      ],
+      "evidence": "observed",
+      "time": "1989",
+      "location": "triskelion",
+      "follows": [
+        "am-shield-replication-attempt"
+      ]
+    },
+    {
+      "id": "am-pym-shield-confrontation",
+      "type": "confrontation",
+      "description": "Pym confronts Stark, Carter and Carson over the research.",
+      "participants": [
+        "hank-pym",
+        "howard-stark",
+        "peggy-carter",
+        "mitchell-carson",
+        "shield"
+      ],
+      "evidence": "observed",
+      "time": "1989",
+      "location": "triskelion",
+      "follows": [
+        "am-pym-replication-discovery"
+      ]
+    },
+    {
+      "id": "am-carson-janet-provocation",
+      "type": "communication",
+      "description": "Carson invokes Janet's apparent death to criticise Pym.",
+      "participants": [
+        "mitchell-carson",
+        "hank-pym",
+        "janet-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "1989",
+      "location": "triskelion",
+      "follows": [
+        "am-pym-shield-confrontation"
+      ]
+    },
+    {
+      "id": "am-pym-carson-assault",
+      "type": "assault",
+      "description": "Pym strikes Carson in response.",
+      "participants": [
+        "hank-pym",
+        "mitchell-carson"
+      ],
+      "evidence": "observed",
+      "time": "1989",
+      "location": "triskelion",
+      "follows": [
+        "am-carson-janet-provocation"
+      ]
+    },
+    {
+      "id": "am-pym-resignation",
+      "type": "resignation",
+      "description": "Pym tenders his resignation and refuses to share the formula.",
+      "participants": [
+        "hank-pym",
+        "shield",
+        "howard-stark",
+        "peggy-carter",
+        "mitchell-carson"
+      ],
+      "evidence": "observed",
+      "time": "1989",
+      "location": "triskelion",
+      "follows": [
+        "am-pym-carson-assault"
+      ]
+    },
+    {
+      "id": "am-pym-departure",
+      "type": "departure",
+      "description": "Pym leaves after the leadership fails to persuade him to stay.",
+      "participants": [
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "1989",
+      "location": "triskelion",
+      "follows": [
+        "am-pym-resignation"
+      ]
+    },
+    {
+      "id": "am-shield-pym-risk-discussion",
+      "type": "discussion",
+      "description": "The remaining officials debate whether to prevent Pym leaving.",
+      "participants": [
+        "howard-stark",
+        "peggy-carter",
+        "mitchell-carson",
+        "shield",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "1989",
+      "location": "triskelion",
+      "follows": [
+        "am-pym-departure"
+      ]
+    },
+    {
+      "id": "am-stark-pym-defence",
+      "type": "assertion",
+      "description": "Stark argues against treating Pym as a security threat.",
+      "participants": [
+        "howard-stark",
+        "hank-pym",
+        "peggy-carter",
+        "mitchell-carson"
+      ],
+      "evidence": "observed",
+      "time": "1989",
+      "location": "triskelion",
+      "follows": [
+        "am-shield-pym-risk-discussion"
+      ]
+    }
+  ]
+}

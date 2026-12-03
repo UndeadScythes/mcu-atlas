@@ -1,0 +1,188 @@
+{
+  "events": [
+    {
+      "id": "am-pym-quantum-debrief",
+      "type": "discussion",
+      "description": "Pym questions Scott about his journey into and return from the Quantum Realm.",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "quantum-realm",
+        "janet-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-scott-quantum-return"
+      ]
+    },
+    {
+      "id": "am-scott-memory-gap",
+      "type": "account",
+      "description": "Scott reports having no clear memory of the experience.",
+      "participants": [
+        "scott-lang",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-quantum-debrief"
+      ]
+    },
+    {
+      "id": "am-pym-janet-survival-possibility",
+      "type": "hypothesis",
+      "description": "Scott's return leads Pym to reconsider whether Janet could have survived.",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne",
+        "scott-lang",
+        "quantum-realm"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-quantum-debrief"
+      ],
+      "causedBy": [
+        "am-scott-quantum-return"
+      ]
+    },
+    {
+      "id": "am-scott-hope-kiss",
+      "type": "activity",
+      "description": "Scott and Hope kiss, marking a change in their relationship.",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-quantum-debrief"
+      ]
+    },
+    {
+      "id": "am-paxton-report-intervention",
+      "type": "intervention",
+      "description": "Paxton tells his superior that Scott's processing was correct, avoiding renewed imprisonment over his escape.",
+      "participants": [
+        "jim-paxton",
+        "scott-lang"
+      ],
+      "evidence": "reported",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-scott-quantum-return"
+      ]
+    },
+    {
+      "id": "am-family-dinner",
+      "type": "gathering",
+      "description": "Scott joins his family for dinner in a more amicable relationship.",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "maggie-lang",
+        "jim-paxton",
+        "ant-man-enlarged-ant"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-paxton-report-intervention"
+      ]
+    },
+    {
+      "id": "am-paxton-gratitude",
+      "type": "discussion",
+      "description": "Paxton expresses gratitude and acknowledges Scott's protection of Cassie.",
+      "participants": [
+        "jim-paxton",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-family-dinner"
+      ]
+    },
+    {
+      "id": "am-cassie-ant-companion",
+      "type": "observation",
+      "description": "The enlarged ant remains at the house as a companion.",
+      "participants": [
+        "cassie-lang",
+        "ant-man-enlarged-ant"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-paxton-house",
+      "follows": [
+        "am-ant-enlargement"
+      ]
+    },
+    {
+      "id": "am-luis-falcon-message",
+      "type": "communication",
+      "description": "Luis relays the message that Falcon is looking for the man who can shrink.",
+      "participants": [
+        "luis",
+        "scott-lang",
+        "sam-wilson",
+        "ant-man-ignacio",
+        "ant-man-journalist"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "unknown",
+      "follows": [
+        "am-family-dinner",
+        "am-ignacio-luis-message"
+      ]
+    },
+    {
+      "id": "am-wasp-prototype-disclosure",
+      "type": "disclosure",
+      "description": "Pym shows Hope the advanced Wasp prototype he and Janet worked on.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "wasp-prototype-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-pym-janet-survival-possibility",
+        "am-janet-pym-prototype-development"
+      ]
+    },
+    {
+      "id": "am-wasp-prototype-completion-plan",
+      "type": "planning",
+      "description": "Pym proposes completing the suit for Hope, who accepts.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "wasp-prototype-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-house",
+      "follows": [
+        "am-wasp-prototype-disclosure"
+      ]
+    }
+  ]
+}

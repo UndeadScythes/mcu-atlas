@@ -1,0 +1,212 @@
+{
+  "events": [
+    {
+      "id": "am-cross-pym-invitation",
+      "type": "invitation",
+      "description": "Cross invites Pym to attend a presentation at his former company.",
+      "participants": [
+        "darren-cross",
+        "hank-pym",
+        "pym-technologies"
+      ],
+      "evidence": "reported",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building"
+    },
+    {
+      "id": "am-pym-headquarters-arrival",
+      "type": "arrival",
+      "description": "Pym arrives and encounters Hope and Cross.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "darren-cross",
+        "pym-technologies"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-cross-pym-invitation"
+      ]
+    },
+    {
+      "id": "am-pym-carson-reunion",
+      "type": "meeting",
+      "description": "Pym encounters Carson at the presentation.",
+      "participants": [
+        "hank-pym",
+        "mitchell-carson"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-pym-headquarters-arrival"
+      ]
+    },
+    {
+      "id": "am-cross-ant-man-archive-display",
+      "type": "viewing",
+      "description": "Cross presents archival imagery of Ant-Man's earlier operations.",
+      "participants": [
+        "darren-cross",
+        "hank-pym",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-pym-headquarters-arrival"
+      ]
+    },
+    {
+      "id": "am-cross-inorganic-breakthrough-account",
+      "type": "account",
+      "description": "Cross claims to have reproduced size alteration for inorganic material.",
+      "participants": [
+        "darren-cross",
+        "hank-pym",
+        "cross-particles",
+        "ant-man-cross-research"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-cross-ant-man-archive-display"
+      ]
+    },
+    {
+      "id": "am-yellowjacket-presentation",
+      "type": "demonstration",
+      "description": "Cross unveils his Yellowjacket technology to potential customers.",
+      "participants": [
+        "darren-cross",
+        "hank-pym",
+        "hope-van-dyne",
+        "mitchell-carson",
+        "ant-man-frank",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-cross-inorganic-breakthrough-account"
+      ]
+    },
+    {
+      "id": "am-frank-objection",
+      "type": "objection",
+      "description": "Frank expresses concern about the proposed technology.",
+      "participants": [
+        "ant-man-frank",
+        "darren-cross",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-yellowjacket-presentation"
+      ]
+    },
+    {
+      "id": "am-pym-cross-warning",
+      "type": "warning",
+      "description": "Pym urges Cross to abandon the work.",
+      "participants": [
+        "hank-pym",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-yellowjacket-presentation"
+      ]
+    },
+    {
+      "id": "am-carson-purchase-offer",
+      "type": "offer",
+      "description": "Carson offers to buy the technology at a premium.",
+      "participants": [
+        "mitchell-carson",
+        "darren-cross",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-yellowjacket-presentation"
+      ]
+    },
+    {
+      "id": "am-cross-carson-agreement",
+      "type": "agreement",
+      "description": "Cross accepts Carson's offer.",
+      "participants": [
+        "darren-cross",
+        "mitchell-carson",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-carson-purchase-offer"
+      ]
+    },
+    {
+      "id": "am-hope-pym-urgency",
+      "type": "discussion",
+      "description": "Hope warns Pym that they must act before Cross succeeds with organic subjects.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-cross-carson-agreement"
+      ]
+    },
+    {
+      "id": "am-hope-suit-request",
+      "type": "request",
+      "description": "Hope volunteers to use the original suit to stop Cross.",
+      "participants": [
+        "hope-van-dyne",
+        "hank-pym",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-hope-pym-urgency"
+      ]
+    },
+    {
+      "id": "am-pym-hope-refusal",
+      "type": "refusal",
+      "description": "Pym refuses and reveals that he has identified another candidate.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-hope-suit-request"
+      ]
+    }
+  ]
+}

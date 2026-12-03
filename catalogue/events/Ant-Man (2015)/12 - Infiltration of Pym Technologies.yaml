@@ -1,0 +1,402 @@
+{
+  "events": [
+    {
+      "id": "am-pym-tech-operation",
+      "type": "operation",
+      "description": "The team begins the operation to stop Cross's sale.",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "luis",
+        "kurt",
+        "dave",
+        "ant-man-lang-crew",
+        "ant-man-ant-squadrons",
+        "yellowjacket-suit",
+        "ant-man-cross-research"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-crew-mission-briefing"
+      ]
+    },
+    {
+      "id": "am-luis-security-disguise",
+      "type": "impersonation",
+      "description": "Luis enters the facility posing as a security employee.",
+      "participants": [
+        "luis",
+        "ant-man-lang-crew"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "partOf": [
+        "am-pym-tech-operation"
+      ]
+    },
+    {
+      "id": "am-scott-facility-infiltration",
+      "type": "infiltration",
+      "description": "Scott enters the building in miniature form.",
+      "participants": [
+        "scott-lang",
+        "anthony-ant",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "partOf": [
+        "am-pym-tech-operation"
+      ]
+    },
+    {
+      "id": "am-pym-sale-arrival",
+      "type": "arrival",
+      "description": "Pym arrives to attend Cross's sale.",
+      "participants": [
+        "hank-pym",
+        "darren-cross",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "partOf": [
+        "am-pym-tech-operation"
+      ]
+    },
+    {
+      "id": "am-paxton-pym-interception",
+      "type": "intervention",
+      "description": "Paxton attempts to question Pym about Scott.",
+      "participants": [
+        "jim-paxton",
+        "hank-pym",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-pym-sale-arrival"
+      ]
+    },
+    {
+      "id": "am-dave-pym-assistance",
+      "type": "intervention",
+      "description": "Dave distracts the officers so Pym can continue into the building.",
+      "participants": [
+        "dave",
+        "jim-paxton",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-paxton-pym-interception"
+      ]
+    },
+    {
+      "id": "am-signal-decoy-deployment",
+      "type": "deployment",
+      "description": "Hope places the signal decoy to support Scott's communications.",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "ant-man-signal-decoy"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "partOf": [
+        "am-pym-tech-operation"
+      ]
+    },
+    {
+      "id": "am-ant-server-destruction",
+      "type": "destruction",
+      "description": "Scott's ant allies disable the servers holding Cross's research.",
+      "participants": [
+        "scott-lang",
+        "ant-man-ant-squadrons",
+        "ant-man-cross-research"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "partOf": [
+        "am-pym-tech-operation"
+      ]
+    },
+    {
+      "id": "am-cross-data-erasure",
+      "type": "deletion",
+      "description": "The team reports that Cross's data backups have been erased.",
+      "participants": [
+        "scott-lang",
+        "kurt",
+        "ant-man-ant-squadrons",
+        "ant-man-cross-research"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-ant-server-destruction"
+      ],
+      "notes": "Team reports erasure of on-site data/backups; no assertion that all copies or knowledge cease to exist."
+    },
+    {
+      "id": "am-cross-hydra-meeting",
+      "type": "meeting",
+      "description": "Carson introduces HYDRA representatives to Cross for the transaction.",
+      "participants": [
+        "darren-cross",
+        "mitchell-carson",
+        "ant-man-hydra-buyers",
+        "hydra",
+        "hank-pym",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-pym-sale-arrival"
+      ]
+    },
+    {
+      "id": "am-pym-carson-confrontation",
+      "type": "confrontation",
+      "description": "Pym confronts Carson and strikes him during the meeting.",
+      "participants": [
+        "hank-pym",
+        "mitchell-carson",
+        "darren-cross"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-cross-hydra-meeting"
+      ]
+    },
+    {
+      "id": "am-charges-placement",
+      "type": "sabotage",
+      "description": "Scott places destructive devices intended to disable the facility.",
+      "participants": [
+        "scott-lang",
+        "ant-man-ant-squadrons"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "partOf": [
+        "am-pym-tech-operation"
+      ]
+    },
+    {
+      "id": "am-police-crew-interception",
+      "type": "apprehension",
+      "description": "Police intercept the crew's support vehicle during the operation.",
+      "participants": [
+        "jim-paxton",
+        "luis",
+        "kurt",
+        "dave"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "partOf": [
+        "am-pym-tech-operation"
+      ]
+    },
+    {
+      "id": "am-yellowjacket-recovery-attempt",
+      "type": "attempt",
+      "description": "Scott attempts to retrieve the Yellowjacket suit.",
+      "participants": [
+        "scott-lang",
+        "yellowjacket-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-cross-data-erasure",
+        "am-charges-placement"
+      ]
+    },
+    {
+      "id": "am-cross-scott-capture",
+      "type": "apprehension",
+      "description": "Cross traps Scott during his attempt to retrieve the suit.",
+      "participants": [
+        "darren-cross",
+        "scott-lang",
+        "ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-yellowjacket-recovery-attempt"
+      ]
+    },
+    {
+      "id": "am-cross-scott-identity-disclosure",
+      "type": "revelation",
+      "description": "Cross reveals he has discovered Scott's identity and role.",
+      "participants": [
+        "darren-cross",
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-cross-scott-capture"
+      ]
+    },
+    {
+      "id": "am-cross-hydra-sale-claim",
+      "type": "assertion",
+      "description": "Cross claims to have sold Yellowjacket to HYDRA while intending to retain exclusive control of the particles.",
+      "participants": [
+        "darren-cross",
+        "mitchell-carson",
+        "hydra",
+        "yellowjacket-suit",
+        "cross-particles"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-cross-scott-identity-disclosure"
+      ]
+    },
+    {
+      "id": "am-hope-cross-plea",
+      "type": "appeal",
+      "description": "Hope tries to persuade Cross to stop and attributes his behaviour to the particles.",
+      "participants": [
+        "hope-van-dyne",
+        "darren-cross",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-cross-hydra-sale-claim"
+      ]
+    },
+    {
+      "id": "am-cross-pym-shooting",
+      "type": "attack",
+      "description": "Cross wounds Pym during the confrontation.",
+      "participants": [
+        "darren-cross",
+        "hank-pym"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-hope-cross-plea"
+      ]
+    },
+    {
+      "id": "am-scott-capture-escape",
+      "type": "escape",
+      "description": "Scott escapes the trap using his size-altering equipment.",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit",
+        "ant-man-enlarge-discs"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-cross-scott-capture"
+      ]
+    },
+    {
+      "id": "am-laboratory-fight",
+      "type": "combat",
+      "description": "Scott and Hope fight Cross's security and HYDRA representatives.",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "darren-cross",
+        "ant-man-hydra-buyers",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-scott-capture-escape"
+      ]
+    },
+    {
+      "id": "am-carson-particle-theft",
+      "type": "acquisition",
+      "description": "Carson takes a vial of Cross's particles amid the fight.",
+      "participants": [
+        "mitchell-carson",
+        "ant-man-cross-particle-vial",
+        "cross-particles"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-futures-lab",
+      "follows": [
+        "am-laboratory-fight"
+      ]
+    },
+    {
+      "id": "am-carson-escape",
+      "type": "escape",
+      "description": "Carson leaves with the sample.",
+      "participants": [
+        "mitchell-carson",
+        "ant-man-cross-particle-vial"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-carson-particle-theft"
+      ]
+    },
+    {
+      "id": "am-cross-helicopter-escape",
+      "type": "escape",
+      "description": "Cross escapes with the Yellowjacket suit aboard a helicopter.",
+      "participants": [
+        "darren-cross",
+        "yellowjacket-suit",
+        "ant-man-cross-helicopter"
+      ],
+      "evidence": "observed",
+      "time": "2015",
+      "location": "ant-man-pym-technologies-building",
+      "follows": [
+        "am-laboratory-fight"
+      ]
+    }
+  ]
+}

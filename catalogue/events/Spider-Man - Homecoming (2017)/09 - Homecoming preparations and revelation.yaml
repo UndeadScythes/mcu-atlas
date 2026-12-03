@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "id": "smh-may-comfort",
+      "type": "discussion",
+      "description": "May comforts Peter following his distress over losing the internship opportunity.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "participants": [
+        "may-parker",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-suit-confiscation"
+      ]
+    },
+    {
+      "id": "smh-school-refocus",
+      "type": "decision",
+      "description": "Peter focuses on school and ordinary life again.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "smh-decathlon-team"
+      ],
+      "follows": [
+        "smh-suit-confiscation"
+      ]
+    },
+    {
+      "id": "smh-detention",
+      "type": "discipline",
+      "description": "Peter attends detention, where another recorded Captain America message is played.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "smh-rogers-psa"
+      ]
+    },
+    {
+      "id": "smh-liz-invitation",
+      "type": "invitation",
+      "description": "Peter asks Liz to attend homecoming with him.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "liz-toomes"
+      ],
+      "follows": [
+        "smh-school-refocus"
+      ]
+    },
+    {
+      "id": "smh-dance-preparation",
+      "type": "preparation",
+      "description": "May helps Peter prepare for the dance.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "participants": [
+        "peter-parker",
+        "may-parker"
+      ],
+      "follows": [
+        "smh-liz-invitation"
+      ]
+    },
+    {
+      "id": "smh-toomes-identity-discovery",
+      "type": "discovery",
+      "description": "Peter discovers that Toomes is Liz's father.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-toomes-home",
+      "participants": [
+        "peter-parker",
+        "adrian-toomes",
+        "liz-toomes"
+      ],
+      "follows": [
+        "smh-dance-preparation"
+      ]
+    },
+    {
+      "id": "smh-family-meeting",
+      "type": "meeting",
+      "description": "Peter meets Liz's parents before leaving for the dance.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-toomes-home",
+      "participants": [
+        "peter-parker",
+        "liz-toomes",
+        "adrian-toomes",
+        "smh-doris-toomes"
+      ],
+      "follows": [
+        "smh-toomes-identity-discovery"
+      ]
+    },
+    {
+      "id": "smh-dance-journey",
+      "type": "journey",
+      "description": "Toomes drives Peter and Liz to the school.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "adrian-toomes",
+        "peter-parker",
+        "liz-toomes"
+      ],
+      "follows": [
+        "smh-family-meeting"
+      ]
+    },
+    {
+      "id": "smh-toomes-deduction",
+      "type": "discovery",
+      "description": "Toomes deduces that Peter is Spider-Man from the conversation during the drive.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "adrian-toomes",
+        "peter-parker",
+        "liz-toomes"
+      ],
+      "follows": [
+        "smh-dance-journey"
+      ]
+    },
+    {
+      "id": "smh-toomes-threat",
+      "type": "threat",
+      "description": "Toomes threatens Peter if he interferes with the operation again.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "adrian-toomes",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-toomes-deduction"
+      ]
+    },
+    {
+      "id": "smh-dance-departure",
+      "type": "departure",
+      "description": "Peter leaves Liz at the dance to intervene against Toomes.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "liz-toomes"
+      ],
+      "follows": [
+        "smh-toomes-threat"
+      ]
+    },
+    {
+      "id": "smh-homemade-suit-return",
+      "type": "activation",
+      "description": "Peter resumes using his homemade Spider-Man equipment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-homemade-suit"
+      ],
+      "follows": [
+        "smh-dance-departure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "events": [
+    {
+      "id": "smh-school-return",
+      "type": "attendance",
+      "description": "Peter resumes attending Midtown following the Germany mission.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-decathlon-team"
+      ],
+      "follows": [
+        "cw-parker-queens-return"
+      ]
+    },
+    {
+      "id": "smh-mission-messages",
+      "type": "communication",
+      "description": "Peter sends Hogan repeated updates and requests for more work.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker",
+        "happy-hogan"
+      ],
+      "follows": [
+        "smh-school-return"
+      ]
+    },
+    {
+      "id": "smh-decathlon-withdrawal",
+      "type": "decision",
+      "description": "Peter withdraws from the decathlon team to leave time for his activities.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "smh-decathlon-team",
+        "smh-roger-harrington"
+      ],
+      "follows": [
+        "smh-school-return"
+      ]
+    },
+    {
+      "id": "smh-neighbourhood-patrol",
+      "type": "patrol",
+      "description": "Peter carries out small interventions around Queens.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-school-return"
+      ]
+    },
+    {
+      "id": "smh-bike-recovery",
+      "type": "recovery",
+      "description": "Peter recovers a bicycle and tries to identify its owner.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker"
+      ],
+      "partOf": [
+        "smh-neighbourhood-patrol"
+      ]
+    },
+    {
+      "id": "smh-street-directions",
+      "type": "assistance",
+      "description": "Peter helps a pedestrian find her destination.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker"
+      ],
+      "partOf": [
+        "smh-neighbourhood-patrol"
+      ]
+    },
+    {
+      "id": "smh-car-mistake",
+      "type": "mistake",
+      "description": "Peter mistakenly confronts a man accessing his own car.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker"
+      ],
+      "partOf": [
+        "smh-neighbourhood-patrol"
+      ]
+    },
+    {
+      "id": "smh-atm-robbery",
+      "type": "theft",
+      "description": "Masked thieves attempt to rob ATMs with advanced equipment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-atm-bank",
+      "participants": [
+        "smh-atm-robbers"
+      ]
+    },
+    {
+      "id": "smh-atm-intervention",
+      "type": "combat",
+      "description": "Peter intervenes against the thieves.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-atm-bank",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit",
+        "smh-atm-robbers"
+      ],
+      "follows": [
+        "smh-atm-robbery"
+      ]
+    },
+    {
+      "id": "smh-delmar-damage",
+      "type": "damage",
+      "description": "A discharge from the thieves' equipment damages the nearby shop.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-delmar-shop",
+      "participants": [
+        "smh-atm-robbers",
+        "smh-delmar"
+      ],
+      "follows": [
+        "smh-atm-intervention"
+      ]
+    },
+    {
+      "id": "smh-delmar-rescue",
+      "type": "rescue",
+      "description": "Peter helps Delmar escape the damaged shop.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-delmar-shop",
+      "participants": [
+        "peter-parker",
+        "smh-delmar"
+      ],
+      "follows": [
+        "smh-delmar-damage"
+      ]
+    },
+    {
+      "id": "smh-tower-sale-account",
+      "type": "communication",
+      "description": "Hogan tells Peter that Stark sold Avengers Tower and that equipment is being relocated.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "happy-hogan",
+        "peter-parker",
+        "stark-tower"
+      ],
+      "follows": [
+        "smh-atm-intervention"
+      ]
+    },
+    {
+      "id": "smh-ned-discovery",
+      "type": "discovery",
+      "description": "Ned discovers Peter's secret identity in his bedroom.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "participants": [
+        "ned-leeds",
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-atm-intervention"
+      ]
+    },
+    {
+      "id": "smh-ned-secrecy",
+      "type": "agreement",
+      "description": "Peter persuades Ned to conceal his identity from May.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "may-parker"
+      ],
+      "follows": [
+        "smh-ned-discovery"
+      ]
+    },
+    {
+      "id": "smh-may-news",
+      "type": "discussion",
+      "description": "May learns of the local robbery through a news broadcast and warns Peter away from danger.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker",
+        "may-parker"
+      ],
+      "follows": [
+        "smh-delmar-damage"
+      ]
+    },
+    {
+      "id": "smh-spider-bite-account",
+      "type": "account",
+      "description": "Peter tells Ned that a spider bit him and that the spider is dead.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "ned-leeds"
+      ],
+      "follows": [
+        "smh-ned-discovery"
+      ]
+    },
+    {
+      "id": "smh-spider-bite",
+      "type": "injury",
+      "description": "Peter was bitten by a spider, according to his account.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "smh-spider-death",
+      "type": "death",
+      "description": "The spider that bit Peter subsequently died, according to Peter.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "follows": [
+        "smh-spider-bite"
+      ]
+    },
+    {
+      "id": "smh-fitness-video",
+      "type": "screening",
+      "description": "Students watch a recorded Captain America fitness lesson.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-coach-wilson",
+        "steve-rogers",
+        "smh-rogers-psa"
+      ]
+    },
+    {
+      "id": "smh-party-invitation",
+      "type": "invitation",
+      "description": "Liz invites Peter and Ned to her party after Ned claims Peter knows Spider-Man.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "liz-toomes",
+        "peter-parker",
+        "ned-leeds",
+        "flash-thompson"
+      ],
+      "follows": [
+        "smh-ned-discovery"
+      ]
+    }
+  ]
+}

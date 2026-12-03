@@ -1,0 +1,251 @@
+{
+  "events": [
+    {
+      "id": "smh-davis-questioning",
+      "type": "interrogation",
+      "description": "Peter questions Davis about the dealers using the suit's interrogation mode.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker",
+        "aaron-davis",
+        "smh-karen"
+      ]
+    },
+    {
+      "id": "smh-davis-lead",
+      "type": "disclosure",
+      "description": "Davis identifies the ferry as the site of a forthcoming sale.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "aaron-davis",
+        "peter-parker",
+        "mac-gargan"
+      ],
+      "follows": [
+        "smh-davis-questioning"
+      ]
+    },
+    {
+      "id": "smh-ferry-arrival",
+      "type": "arrival",
+      "description": "Peter boards the ferry to intercept the deal.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-davis-lead"
+      ]
+    },
+    {
+      "id": "smh-gargan-arrival",
+      "type": "arrival",
+      "description": "Gargan and the dealers meet aboard the ferry.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "mac-gargan",
+        "smh-ferry-buyers",
+        "smh-toomes-crew"
+      ],
+      "follows": [
+        "smh-gargan-deal-plan"
+      ]
+    },
+    {
+      "id": "smh-fbi-operation",
+      "type": "operation",
+      "description": "Federal agents prepare to intercept the sale after Stark alerts them.",
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "smh-fbi",
+        "tony-stark"
+      ]
+    },
+    {
+      "id": "smh-ferry-intervention",
+      "type": "combat",
+      "description": "Peter intervenes and the operation becomes a confrontation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "peter-parker",
+        "mac-gargan",
+        "herman-schultz",
+        "smh-toomes-crew",
+        "smh-fbi"
+      ],
+      "follows": [
+        "smh-ferry-arrival",
+        "smh-gargan-arrival"
+      ]
+    },
+    {
+      "id": "smh-gargan-injury",
+      "type": "injury",
+      "description": "Gargan is injured during the confrontation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "mac-gargan"
+      ],
+      "partOf": [
+        "smh-ferry-intervention"
+      ]
+    },
+    {
+      "id": "smh-vulture-ferry-escape",
+      "type": "escape",
+      "description": "Toomes escapes the confrontation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit"
+      ],
+      "follows": [
+        "smh-ferry-intervention"
+      ]
+    },
+    {
+      "id": "smh-weapon-malfunction",
+      "type": "failure",
+      "description": "A damaged weapon discharges uncontrollably during the struggle.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "smh-ferry-weapon",
+        "peter-parker",
+        "adrian-toomes"
+      ],
+      "follows": [
+        "smh-ferry-intervention"
+      ]
+    },
+    {
+      "id": "smh-ferry-split",
+      "type": "damage",
+      "description": "The discharge splits the ferry's hull.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "smh-ferry",
+        "smh-ferry-weapon"
+      ],
+      "follows": [
+        "smh-weapon-malfunction"
+      ],
+      "causedBy": [
+        "smh-weapon-malfunction"
+      ]
+    },
+    {
+      "id": "smh-web-stabilisation",
+      "type": "intervention",
+      "description": "Peter attempts to hold the separated halves together.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit",
+        "smh-ferry"
+      ],
+      "follows": [
+        "smh-ferry-split"
+      ]
+    },
+    {
+      "id": "smh-web-failure",
+      "type": "failure",
+      "description": "Peter's attempt does not fully stabilise the ferry.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "peter-parker",
+        "smh-ferry"
+      ],
+      "follows": [
+        "smh-web-stabilisation"
+      ]
+    },
+    {
+      "id": "smh-stark-ferry-rescue",
+      "type": "rescue",
+      "description": "Stark arrives in armour and assists in saving the passengers.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "smh-ferry"
+      ],
+      "follows": [
+        "smh-web-failure"
+      ]
+    },
+    {
+      "id": "smh-ferry-repair",
+      "type": "intervention",
+      "description": "Stark uses assistance from his equipment to bring the halves together.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-ferry",
+      "participants": [
+        "tony-stark",
+        "smh-ferry"
+      ],
+      "follows": [
+        "smh-stark-ferry-rescue"
+      ]
+    },
+    {
+      "id": "smh-stark-reprimand",
+      "type": "discussion",
+      "description": "Stark confronts Peter over his actions and reveals he contacted federal authorities.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "tony-stark",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-stark-ferry-rescue"
+      ]
+    },
+    {
+      "id": "smh-suit-confiscation",
+      "type": "transfer",
+      "description": "Stark takes back the advanced suit.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-stark-reprimand"
+      ]
+    }
+  ]
+}

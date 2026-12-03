@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "id": "smh-liz-departure-account",
+      "type": "communication",
+      "description": "Liz tells Peter that her family will move away following her father's arrest.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "liz-toomes",
+        "peter-parker",
+        "adrian-toomes",
+        "smh-doris-toomes"
+      ],
+      "follows": [
+        "smh-toomes-arrest"
+      ]
+    },
+    {
+      "id": "smh-decathlon-leadership",
+      "type": "appointment",
+      "description": "Michelle becomes the team's new captain after Liz's departure.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "michelle-jones",
+        "smh-decathlon-team",
+        "smh-roger-harrington"
+      ],
+      "follows": [
+        "smh-liz-departure-account"
+      ]
+    },
+    {
+      "id": "smh-mj-name",
+      "type": "disclosure",
+      "description": "Michelle tells the group that her friends call her MJ.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "michelle-jones",
+        "smh-decathlon-team",
+        "peter-parker",
+        "ned-leeds"
+      ],
+      "follows": [
+        "smh-decathlon-leadership"
+      ]
+    },
+    {
+      "id": "smh-hogan-pickup",
+      "type": "meeting",
+      "description": "Hogan collects Peter and thanks him for saving the equipment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "happy-hogan",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-cargo-recovery"
+      ]
+    },
+    {
+      "id": "smh-compound-journey",
+      "type": "journey",
+      "description": "Hogan brings Peter to the Avengers Compound.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "participants": [
+        "happy-hogan",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-hogan-pickup"
+      ]
+    },
+    {
+      "id": "smh-stark-praise",
+      "type": "discussion",
+      "description": "Stark acknowledges Peter's accomplishment and his own misjudgment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "happy-hogan"
+      ],
+      "follows": [
+        "smh-compound-journey"
+      ]
+    },
+    {
+      "id": "smh-iron-spider-unveiling",
+      "type": "demonstration",
+      "description": "Stark reveals an advanced suit prepared for Peter.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "smh-iron-spider-suit"
+      ],
+      "follows": [
+        "smh-stark-praise"
+      ]
+    },
+    {
+      "id": "smh-avengers-offer",
+      "type": "offer",
+      "description": "Stark invites Peter to become an Avenger.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "smh-iron-spider-suit"
+      ],
+      "follows": [
+        "smh-iron-spider-unveiling"
+      ]
+    },
+    {
+      "id": "smh-avengers-refusal",
+      "type": "decision",
+      "description": "Peter declines the offer and chooses to remain a local hero.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "participants": [
+        "peter-parker",
+        "tony-stark"
+      ],
+      "follows": [
+        "smh-avengers-offer"
+      ]
+    },
+    {
+      "id": "smh-press-conference-problem",
+      "type": "discussion",
+      "description": "Potts emerges from the planned press event after Peter declines.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "participants": [
+        "tony-stark",
+        "happy-hogan",
+        "pepper-potts"
+      ],
+      "follows": [
+        "smh-avengers-refusal"
+      ]
+    },
+    {
+      "id": "smh-ring-transfer",
+      "type": "transfer",
+      "description": "Hogan provides Stark with a ring after the change in announcement plans.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "participants": [
+        "happy-hogan",
+        "tony-stark",
+        "smh-stark-ring"
+      ],
+      "follows": [
+        "smh-press-conference-problem"
+      ]
+    },
+    {
+      "id": "smh-engagement-announcement-plan",
+      "type": "decision",
+      "description": "Stark and Potts prepare an alternative announcement using the ring.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "happy-hogan"
+      ],
+      "follows": [
+        "smh-ring-transfer"
+      ]
+    },
+    {
+      "id": "smh-suit-return",
+      "type": "transfer",
+      "description": "Peter finds that Stark has returned the suit to his apartment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-avengers-refusal"
+      ]
+    },
+    {
+      "id": "smh-may-discovery",
+      "type": "discovery",
+      "description": "May enters the room and sees Peter wearing the Spider-Man suit.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "participants": [
+        "may-parker",
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-suit-return"
+      ]
+    }
+  ]
+}

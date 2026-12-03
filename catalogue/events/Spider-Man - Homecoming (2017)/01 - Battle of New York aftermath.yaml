@@ -1,0 +1,127 @@
+{
+  "events": [
+    {
+      "id": "smh-salvage-contract",
+      "type": "agreement",
+      "description": "Toomes's company is contracted to clear alien wreckage from the city.",
+      "evidence": "inferred",
+      "time": "2012",
+      "location": "new-york-city",
+      "participants": [
+        "adrian-toomes",
+        "smh-toomes-salvage"
+      ]
+    },
+    {
+      "id": "smh-salvage-work",
+      "type": "recovery",
+      "description": "The crew recovers wreckage from the Battle of New York.",
+      "evidence": "observed",
+      "time": "2012",
+      "location": "new-york-city",
+      "participants": [
+        "adrian-toomes",
+        "smh-toomes-salvage"
+      ],
+      "follows": [
+        "smh-salvage-contract"
+      ]
+    },
+    {
+      "id": "smh-damage-control-intervention",
+      "type": "intervention",
+      "description": "Damage Control takes over the recovery operation.",
+      "evidence": "observed",
+      "time": "2012",
+      "location": "new-york-city",
+      "participants": [
+        "damage-control",
+        "smh-anne-marie-hoag",
+        "adrian-toomes"
+      ],
+      "follows": [
+        "smh-salvage-work"
+      ]
+    },
+    {
+      "id": "smh-contract-dispute",
+      "type": "dispute",
+      "description": "Toomes protests the takeover and his financial losses.",
+      "evidence": "observed",
+      "time": "2012",
+      "location": "new-york-city",
+      "participants": [
+        "adrian-toomes",
+        "smh-anne-marie-hoag",
+        "damage-control"
+      ],
+      "follows": [
+        "smh-damage-control-intervention"
+      ]
+    },
+    {
+      "id": "smh-toomes-ejection",
+      "type": "removal",
+      "description": "Toomes and his workers are required to leave the site.",
+      "evidence": "observed",
+      "time": "2012",
+      "location": "new-york-city",
+      "participants": [
+        "adrian-toomes",
+        "damage-control"
+      ],
+      "follows": [
+        "smh-contract-dispute"
+      ]
+    },
+    {
+      "id": "smh-debris-retention",
+      "type": "decision",
+      "description": "Toomes decides to retain material already salvaged instead of surrendering it.",
+      "evidence": "observed",
+      "time": "2012",
+      "location": "new-york-city",
+      "participants": [
+        "adrian-toomes",
+        "smh-toomes-crew",
+        "smh-recovered-debris"
+      ],
+      "follows": [
+        "smh-toomes-ejection"
+      ]
+    },
+    {
+      "id": "smh-weapons-business",
+      "type": "formation",
+      "description": "The crew begins converting recovered technology into illicit merchandise.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "smh-toomes-crew",
+        "phineas-mason",
+        "smh-recovered-debris"
+      ],
+      "follows": [
+        "smh-debris-retention"
+      ]
+    },
+    {
+      "id": "smh-vulture-development",
+      "type": "development",
+      "description": "The crew develops winged equipment for Toomes's raids.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "phineas-mason",
+        "smh-vulture-suit"
+      ],
+      "follows": [
+        "smh-weapons-business"
+      ]
+    }
+  ]
+}

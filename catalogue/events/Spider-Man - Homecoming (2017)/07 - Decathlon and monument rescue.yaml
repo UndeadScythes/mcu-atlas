@@ -1,0 +1,248 @@
+{
+  "events": [
+    {
+      "id": "smh-decathlon-competition",
+      "type": "competition",
+      "description": "The team competes without Peter.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-decathlon-venue",
+      "participants": [
+        "smh-decathlon-team",
+        "ned-leeds",
+        "liz-toomes",
+        "flash-thompson",
+        "smh-roger-harrington"
+      ]
+    },
+    {
+      "id": "smh-decathlon-victory",
+      "type": "victory",
+      "description": "Midtown wins the national competition.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-decathlon-venue",
+      "participants": [
+        "smh-decathlon-team",
+        "ned-leeds",
+        "liz-toomes",
+        "flash-thompson"
+      ],
+      "follows": [
+        "smh-decathlon-competition"
+      ]
+    },
+    {
+      "id": "smh-monument-visit",
+      "type": "visit",
+      "description": "The team visits the Washington Monument with the recovered core in Ned's bag.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-washington-monument",
+      "participants": [
+        "smh-decathlon-team",
+        "ned-leeds",
+        "liz-toomes",
+        "flash-thompson",
+        "smh-chitauri-core"
+      ],
+      "follows": [
+        "smh-decathlon-victory"
+      ]
+    },
+    {
+      "id": "smh-core-activation",
+      "type": "activation",
+      "description": "The power core is activated after passing through security screening.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-washington-monument",
+      "participants": [
+        "smh-chitauri-core",
+        "ned-leeds"
+      ],
+      "follows": [
+        "smh-monument-visit"
+      ]
+    },
+    {
+      "id": "smh-core-explosion",
+      "type": "destruction",
+      "description": "The core explodes in the elevator, compromising its safety.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-washington-monument",
+      "participants": [
+        "smh-chitauri-core",
+        "smh-decathlon-team",
+        "ned-leeds",
+        "liz-toomes"
+      ],
+      "follows": [
+        "smh-core-activation"
+      ]
+    },
+    {
+      "id": "smh-peter-monument-arrival",
+      "type": "arrival",
+      "description": "Peter reaches the monument to prevent harm to his classmates.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-washington-monument",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-vault-escape",
+        "smh-core-danger"
+      ]
+    },
+    {
+      "id": "smh-monument-climb",
+      "type": "climb",
+      "description": "Peter climbs the monument's exterior to reach the trapped group.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-washington-monument",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-peter-monument-arrival"
+      ]
+    },
+    {
+      "id": "smh-window-entry",
+      "type": "entry",
+      "description": "Peter enters the monument through an upper window.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-washington-monument",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-monument-climb"
+      ]
+    },
+    {
+      "id": "smh-elevator-rescue",
+      "type": "rescue",
+      "description": "Peter saves the occupants of the failing elevator.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-washington-monument",
+      "participants": [
+        "peter-parker",
+        "smh-decathlon-team",
+        "ned-leeds",
+        "liz-toomes"
+      ],
+      "follows": [
+        "smh-window-entry",
+        "smh-core-explosion"
+      ]
+    },
+    {
+      "id": "smh-liz-rescue",
+      "type": "rescue",
+      "description": "Peter saves Liz as the elevator falls.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-washington-monument",
+      "participants": [
+        "peter-parker",
+        "liz-toomes"
+      ],
+      "partOf": [
+        "smh-elevator-rescue"
+      ]
+    },
+    {
+      "id": "smh-stark-postrescue-contact",
+      "type": "communication",
+      "description": "Stark contacts Peter following the incident.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "washington-dc",
+      "participants": [
+        "tony-stark",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-elevator-rescue"
+      ]
+    },
+    {
+      "id": "smh-school-recognition",
+      "type": "communication",
+      "description": "The school discusses the rescue and celebrates Spider-Man.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "smh-decathlon-team",
+        "peter-parker",
+        "smh-betty-brant",
+        "smh-jason-ionello"
+      ],
+      "follows": [
+        "smh-elevator-rescue"
+      ]
+    },
+    {
+      "id": "smh-crew-shortage",
+      "type": "discussion",
+      "description": "The failed acquisition leaves the crew with reduced material for future sales.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "phineas-mason",
+        "herman-schultz",
+        "smh-toomes-crew"
+      ],
+      "follows": [
+        "smh-truck-intervention"
+      ]
+    },
+    {
+      "id": "smh-eight-year-account",
+      "type": "account",
+      "description": "Toomes claims the operation had gone unnoticed by federal authorities for eight years.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "phineas-mason",
+        "smh-toomes-crew"
+      ],
+      "follows": [
+        "smh-crew-shortage"
+      ],
+      "notes": "Character statement and corresponding intertitle conflict with established 2012/2016 chronology; not an ordering constraint."
+    },
+    {
+      "id": "smh-gargan-deal-plan",
+      "type": "planning",
+      "description": "The crew prepares to complete a remaining sale to Gargan.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "phineas-mason",
+        "herman-schultz",
+        "mac-gargan"
+      ],
+      "follows": [
+        "smh-crew-shortage"
+      ]
+    }
+  ]
+}

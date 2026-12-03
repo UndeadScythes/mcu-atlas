@@ -1,0 +1,194 @@
+{
+  "events": [
+    {
+      "id": "smh-schultz-ambush",
+      "type": "attack",
+      "description": "Schultz ambushes Peter outside the school.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "herman-schultz",
+        "peter-parker",
+        "smh-shocker-gauntlet"
+      ],
+      "follows": [
+        "smh-homemade-suit-return"
+      ]
+    },
+    {
+      "id": "smh-ned-intervention",
+      "type": "intervention",
+      "description": "Ned uses a web-shooter to help Peter overcome Schultz.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "ned-leeds",
+        "peter-parker",
+        "herman-schultz",
+        "cw-spider-man-web-shooters"
+      ],
+      "follows": [
+        "smh-schultz-ambush"
+      ]
+    },
+    {
+      "id": "smh-schultz-restraint",
+      "type": "capture",
+      "description": "Peter restrains Schultz.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "herman-schultz"
+      ],
+      "follows": [
+        "smh-ned-intervention"
+      ]
+    },
+    {
+      "id": "smh-ned-assistance",
+      "type": "agreement",
+      "description": "Ned helps Peter locate Toomes and communicate with Hogan.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "ned-leeds",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-schultz-restraint"
+      ]
+    },
+    {
+      "id": "smh-hogan-warning",
+      "type": "communication",
+      "description": "Peter's warning about the equipment transport is relayed to Hogan.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "ned-leeds",
+        "peter-parker",
+        "happy-hogan"
+      ],
+      "follows": [
+        "smh-ned-assistance"
+      ]
+    },
+    {
+      "id": "smh-workshop-arrival",
+      "type": "arrival",
+      "description": "Peter confronts Toomes at his base.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-homemade-suit",
+        "adrian-toomes"
+      ],
+      "follows": [
+        "smh-ned-assistance"
+      ]
+    },
+    {
+      "id": "smh-toomes-justification",
+      "type": "discussion",
+      "description": "Toomes defends his criminal activity as a response to inequality and Stark's conduct.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-workshop-arrival"
+      ]
+    },
+    {
+      "id": "smh-workshop-attack",
+      "type": "attack",
+      "description": "Toomes uses the wings to damage structural supports while confronting Peter.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-toomes-justification"
+      ]
+    },
+    {
+      "id": "smh-workshop-collapse",
+      "type": "damage",
+      "description": "The structure collapses around Peter.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "peter-parker",
+        "smh-vulture-suit"
+      ],
+      "follows": [
+        "smh-workshop-attack"
+      ],
+      "causedBy": [
+        "smh-workshop-attack"
+      ]
+    },
+    {
+      "id": "smh-peter-entrapment",
+      "type": "imprisonment",
+      "description": "Peter is pinned beneath the rubble.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-workshop-collapse"
+      ]
+    },
+    {
+      "id": "smh-toomes-departure",
+      "type": "departure",
+      "description": "Toomes leaves Peter trapped and proceeds with his operation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit"
+      ],
+      "follows": [
+        "smh-workshop-collapse"
+      ]
+    },
+    {
+      "id": "smh-peter-self-rescue",
+      "type": "escape",
+      "description": "Peter frees himself by lifting the debris.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-homemade-suit"
+      ],
+      "follows": [
+        "smh-peter-entrapment"
+      ]
+    }
+  ]
+}

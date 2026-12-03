@@ -1,0 +1,81 @@
+{
+  "events": [
+    {
+      "id": "smh-prison-encounter",
+      "type": "meeting",
+      "description": "Gargan approaches Toomes in prison following their arrests.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "smh-prison",
+      "participants": [
+        "adrian-toomes",
+        "mac-gargan"
+      ],
+      "follows": [
+        "smh-toomes-arrest",
+        "smh-gargan-injury"
+      ]
+    },
+    {
+      "id": "smh-identity-question",
+      "type": "discussion",
+      "description": "Gargan asks whether Toomes knows Spider-Man's identity.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "smh-prison",
+      "participants": [
+        "mac-gargan",
+        "adrian-toomes",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-prison-encounter"
+      ]
+    },
+    {
+      "id": "smh-identity-concealment",
+      "type": "deception",
+      "description": "Toomes denies knowing Spider-Man's identity despite his earlier deduction.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "smh-prison",
+      "participants": [
+        "adrian-toomes",
+        "mac-gargan",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-identity-question",
+        "smh-toomes-deduction"
+      ]
+    },
+    {
+      "id": "smh-rogers-psa-recording",
+      "type": "recording",
+      "description": "Rogers records educational public-service material, including a message about patience.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "steve-rogers",
+        "smh-rogers-psa"
+      ]
+    },
+    {
+      "id": "smh-patience-message",
+      "type": "communication",
+      "description": "The recording shown after the credits contains Rogers's advice about patience.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "steve-rogers",
+        "smh-rogers-psa"
+      ],
+      "follows": [
+        "smh-rogers-psa-recording"
+      ],
+      "notes": "Non-diegetic presentation of a recording; no fictional audience or viewing date established."
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "events": [
+    {
+      "id": "smh-cargo-loading",
+      "type": "preparation",
+      "description": "Avengers equipment is loaded for relocation to the compound.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "stark-tower",
+      "participants": [
+        "happy-hogan",
+        "smh-avengers-cargo",
+        "smh-cargo-plane"
+      ]
+    },
+    {
+      "id": "smh-cargo-containment",
+      "type": "combination",
+      "description": "The equipment shipment is carried inside the aircraft.",
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "stark-tower",
+      "participants": [
+        "smh-cargo-plane",
+        "smh-avengers-cargo"
+      ],
+      "follows": [
+        "smh-cargo-loading"
+      ],
+      "version": 1,
+      "parent": "smh-cargo-plane",
+      "child": "smh-avengers-cargo"
+    },
+    {
+      "id": "smh-plane-departure",
+      "type": "departure",
+      "description": "The transport aircraft departs with the equipment shipment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "smh-cargo-plane",
+        "smh-avengers-cargo",
+        "happy-hogan"
+      ],
+      "follows": [
+        "smh-cargo-containment"
+      ]
+    },
+    {
+      "id": "smh-vulture-plane-interception",
+      "type": "interception",
+      "description": "Toomes intercepts the aircraft and uses specialised equipment to access it.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit",
+        "smh-cargo-plane",
+        "smh-vacuum-seal"
+      ],
+      "follows": [
+        "smh-plane-departure",
+        "smh-toomes-departure"
+      ]
+    },
+    {
+      "id": "smh-peter-plane-interception",
+      "type": "interception",
+      "description": "Peter reaches the transport aircraft to stop the theft.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-homemade-suit",
+        "adrian-toomes",
+        "smh-cargo-plane"
+      ],
+      "follows": [
+        "smh-peter-self-rescue",
+        "smh-vulture-plane-interception"
+      ]
+    },
+    {
+      "id": "smh-aircraft-combat",
+      "type": "combat",
+      "description": "Peter and Toomes struggle aboard and around the aircraft.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "peter-parker",
+        "adrian-toomes",
+        "smh-vulture-suit",
+        "smh-cargo-plane"
+      ],
+      "follows": [
+        "smh-peter-plane-interception"
+      ]
+    },
+    {
+      "id": "smh-plane-damage",
+      "type": "damage",
+      "description": "The confrontation damages the aircraft and compromises its flight.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "smh-cargo-plane",
+        "peter-parker",
+        "adrian-toomes"
+      ],
+      "follows": [
+        "smh-aircraft-combat"
+      ]
+    },
+    {
+      "id": "smh-plane-diversion",
+      "type": "intervention",
+      "description": "Peter attempts to direct the damaged aircraft away from populated areas.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "peter-parker",
+        "smh-cargo-plane"
+      ],
+      "follows": [
+        "smh-plane-damage"
+      ]
+    },
+    {
+      "id": "smh-plane-crash",
+      "type": "destruction",
+      "description": "The aircraft crashes at Coney Island.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "smh-cargo-plane",
+        "smh-avengers-cargo",
+        "peter-parker",
+        "adrian-toomes"
+      ],
+      "follows": [
+        "smh-plane-diversion"
+      ]
+    },
+    {
+      "id": "smh-cargo-dispersal",
+      "type": "decoupling",
+      "description": "The crash scatters the equipment shipment outside the aircraft.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "smh-cargo-plane",
+        "smh-avengers-cargo"
+      ],
+      "follows": [
+        "smh-plane-crash"
+      ],
+      "version": 1,
+      "parent": "smh-cargo-plane",
+      "child": "smh-avengers-cargo",
+      "notes": "Shipment disperses; individual item fates remain unresolved."
+    },
+    {
+      "id": "smh-beach-combat",
+      "type": "combat",
+      "description": "Peter and Toomes continue fighting among the wreckage.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "peter-parker",
+        "adrian-toomes",
+        "smh-vulture-suit"
+      ],
+      "follows": [
+        "smh-plane-crash"
+      ]
+    },
+    {
+      "id": "smh-vulture-suit-damage",
+      "type": "damage",
+      "description": "The flight suit is damaged during the confrontation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit"
+      ],
+      "follows": [
+        "smh-beach-combat"
+      ]
+    },
+    {
+      "id": "smh-toomes-cargo-attempt",
+      "type": "attempt",
+      "description": "Toomes attempts to escape with recovered equipment despite the damage.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit",
+        "smh-avengers-cargo"
+      ],
+      "follows": [
+        "smh-vulture-suit-damage"
+      ]
+    },
+    {
+      "id": "smh-vulture-suit-explosion",
+      "type": "destruction",
+      "description": "The damaged flight equipment explodes.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit"
+      ],
+      "follows": [
+        "smh-toomes-cargo-attempt"
+      ]
+    },
+    {
+      "id": "smh-toomes-rescue",
+      "type": "rescue",
+      "description": "Peter saves Toomes from the burning wreckage.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "peter-parker",
+        "adrian-toomes"
+      ],
+      "follows": [
+        "smh-vulture-suit-explosion"
+      ]
+    },
+    {
+      "id": "smh-toomes-restraint",
+      "type": "capture",
+      "description": "Peter leaves Toomes restrained for authorities.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "peter-parker",
+        "adrian-toomes"
+      ],
+      "follows": [
+        "smh-toomes-rescue"
+      ]
+    },
+    {
+      "id": "smh-cargo-recovery",
+      "type": "recovery",
+      "description": "Hogan and authorities recover the site and the scattered equipment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "happy-hogan",
+        "damage-control",
+        "smh-avengers-cargo"
+      ],
+      "follows": [
+        "smh-toomes-restraint"
+      ]
+    },
+    {
+      "id": "smh-toomes-arrest",
+      "type": "arrest",
+      "description": "Toomes is taken into custody after the crash.",
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "smh-coney-island",
+      "participants": [
+        "adrian-toomes",
+        "damage-control"
+      ],
+      "follows": [
+        "smh-toomes-restraint"
+      ]
+    }
+  ]
+}

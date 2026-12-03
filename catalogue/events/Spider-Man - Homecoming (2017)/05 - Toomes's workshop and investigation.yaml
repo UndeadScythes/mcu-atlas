@@ -1,0 +1,216 @@
+{
+  "events": [
+    {
+      "id": "smh-vacuum-seal-development",
+      "type": "development",
+      "description": "Mason reports designing equipment suitable for a high-altitude operation.",
+      "evidence": "reported",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "phineas-mason",
+        "smh-vacuum-seal"
+      ]
+    },
+    {
+      "id": "smh-brice-reprimand",
+      "type": "dispute",
+      "description": "Toomes reprimands Brice for drawing attention to their operation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "jackson-brice",
+        "herman-schultz",
+        "phineas-mason"
+      ],
+      "follows": [
+        "smh-weapons-intervention"
+      ]
+    },
+    {
+      "id": "smh-brice-dismissal",
+      "type": "dismissal",
+      "description": "Toomes expels Brice from the crew.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "jackson-brice"
+      ],
+      "follows": [
+        "smh-brice-reprimand"
+      ]
+    },
+    {
+      "id": "smh-brice-threat",
+      "type": "threat",
+      "description": "Brice threatens to expose the business.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "jackson-brice",
+        "adrian-toomes"
+      ],
+      "follows": [
+        "smh-brice-dismissal"
+      ]
+    },
+    {
+      "id": "smh-brice-death",
+      "type": "death",
+      "description": "Toomes kills Brice with the wrong weapon during their confrontation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "jackson-brice",
+        "smh-disintegration-gun"
+      ],
+      "follows": [
+        "smh-brice-threat"
+      ]
+    },
+    {
+      "id": "smh-shocker-transfer",
+      "type": "transfer",
+      "description": "Toomes gives Schultz the gauntlet and the Shocker designation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "herman-schultz",
+        "smh-shocker-gauntlet"
+      ],
+      "follows": [
+        "smh-brice-death"
+      ]
+    },
+    {
+      "id": "smh-weapon-search",
+      "type": "mission",
+      "description": "Toomes orders Schultz to retrieve the lost weapon.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-workshop",
+      "participants": [
+        "adrian-toomes",
+        "herman-schultz",
+        "smh-brice-weapon"
+      ],
+      "follows": [
+        "smh-shocker-transfer"
+      ]
+    },
+    {
+      "id": "smh-core-study",
+      "type": "investigation",
+      "description": "Peter and Ned investigate the recovered weapon at school.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-brice-weapon",
+        "smh-chitauri-core"
+      ],
+      "follows": [
+        "smh-weapon-recovery"
+      ]
+    },
+    {
+      "id": "smh-core-removal",
+      "type": "decoupling",
+      "description": "They remove the luminous core from the recovered equipment.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-brice-weapon",
+        "smh-chitauri-core"
+      ],
+      "follows": [
+        "smh-core-study"
+      ],
+      "version": 1,
+      "parent": "smh-brice-weapon",
+      "child": "smh-chitauri-core",
+      "notes": "Earlier attachment boundary not established; do not invent it."
+    },
+    {
+      "id": "smh-dealers-school-search",
+      "type": "search",
+      "description": "The dealers search for their missing equipment at the school.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "herman-schultz",
+        "phineas-mason",
+        "smh-brice-weapon"
+      ],
+      "follows": [
+        "smh-weapon-search"
+      ]
+    },
+    {
+      "id": "smh-schultz-tracking",
+      "type": "combination",
+      "description": "Peter attaches a tracking device to Schultz.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "herman-schultz",
+        "smh-tracker"
+      ],
+      "follows": [
+        "smh-dealers-school-search"
+      ],
+      "version": 1,
+      "parent": "herman-schultz",
+      "child": "smh-tracker"
+    },
+    {
+      "id": "smh-maryland-lead",
+      "type": "discovery",
+      "description": "Peter discovers that the tracker indicates movement toward Maryland.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-tracker"
+      ],
+      "follows": [
+        "smh-schultz-tracking"
+      ]
+    },
+    {
+      "id": "smh-decathlon-rejoin",
+      "type": "decision",
+      "description": "Peter rejoins the team to travel to Washington.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-midtown-school-site",
+      "participants": [
+        "peter-parker",
+        "smh-decathlon-team",
+        "smh-roger-harrington"
+      ],
+      "follows": [
+        "smh-maryland-lead"
+      ]
+    }
+  ]
+}

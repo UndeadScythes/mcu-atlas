@@ -1,0 +1,267 @@
+{
+  "events": [
+    {
+      "id": "smh-washington-journey",
+      "type": "journey",
+      "description": "The decathlon team travels to Washington.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "washington-dc",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "liz-toomes",
+        "smh-decathlon-team"
+      ],
+      "follows": [
+        "smh-decathlon-rejoin"
+      ]
+    },
+    {
+      "id": "smh-hotel-arrival",
+      "type": "arrival",
+      "description": "The team reaches its hotel.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-hotel",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-decathlon-team"
+      ],
+      "follows": [
+        "smh-washington-journey"
+      ]
+    },
+    {
+      "id": "smh-tracker-removal",
+      "type": "decoupling",
+      "description": "Ned helps remove the tracking device from the suit.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-hotel",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "cw-spider-man-stark-suit",
+        "smh-suit-tracker"
+      ],
+      "follows": [
+        "smh-hotel-arrival"
+      ],
+      "version": 1,
+      "parent": "cw-spider-man-stark-suit",
+      "child": "smh-suit-tracker",
+      "notes": "Earlier attachment boundary not established; do not invent it."
+    },
+    {
+      "id": "smh-tracker-decoy",
+      "type": "placement",
+      "description": "The tracker is left with a stationary decoy in the hotel.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-hotel",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-suit-tracker"
+      ],
+      "follows": [
+        "smh-tracker-removal"
+      ]
+    },
+    {
+      "id": "smh-training-unlock",
+      "type": "modification",
+      "description": "Ned disables the software restriction limiting the suit's functionality.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-hotel",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "cw-spider-man-stark-suit",
+        "smh-training-wheels"
+      ],
+      "follows": [
+        "smh-tracker-removal"
+      ]
+    },
+    {
+      "id": "smh-karen-interaction",
+      "type": "communication",
+      "description": "Peter first interacts with the newly accessible suit assistant.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-hotel",
+      "participants": [
+        "peter-parker",
+        "smh-karen",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-training-unlock"
+      ]
+    },
+    {
+      "id": "smh-tracking-route",
+      "type": "navigation",
+      "description": "The assistant guides Peter toward the tracked target.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-hotel",
+      "participants": [
+        "peter-parker",
+        "smh-karen",
+        "smh-tracker"
+      ],
+      "follows": [
+        "smh-karen-interaction"
+      ]
+    },
+    {
+      "id": "smh-truck-raid",
+      "type": "theft",
+      "description": "Toomes attempts to steal material from a Damage Control transport.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-maryland",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit",
+        "smh-toomes-crew",
+        "smh-dc-truck",
+        "damage-control"
+      ],
+      "follows": [
+        "smh-tracking-route"
+      ]
+    },
+    {
+      "id": "smh-truck-intervention",
+      "type": "combat",
+      "description": "Peter attempts to disrupt the raid.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-maryland",
+      "participants": [
+        "peter-parker",
+        "adrian-toomes",
+        "smh-vulture-suit",
+        "smh-dc-truck"
+      ],
+      "follows": [
+        "smh-truck-raid"
+      ]
+    },
+    {
+      "id": "smh-truck-entrapment",
+      "type": "imprisonment",
+      "description": "Peter is knocked inside the transport and carried away.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-dc-truck",
+      "participants": [
+        "peter-parker",
+        "smh-dc-truck"
+      ],
+      "follows": [
+        "smh-truck-intervention"
+      ]
+    },
+    {
+      "id": "smh-vault-arrival",
+      "type": "arrival",
+      "description": "The transport reaches Damage Control storage with Peter still inside.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-damage-control-vault",
+      "participants": [
+        "peter-parker",
+        "smh-dc-truck",
+        "damage-control"
+      ],
+      "follows": [
+        "smh-truck-entrapment"
+      ]
+    },
+    {
+      "id": "smh-vault-confinement",
+      "type": "imprisonment",
+      "description": "Peter discovers that he cannot immediately escape the storage facility.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-damage-control-vault",
+      "participants": [
+        "peter-parker",
+        "smh-karen"
+      ],
+      "follows": [
+        "smh-vault-arrival"
+      ]
+    },
+    {
+      "id": "smh-suit-practice",
+      "type": "training",
+      "description": "Peter experiments with previously restricted suit functions while confined.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-damage-control-vault",
+      "participants": [
+        "peter-parker",
+        "smh-karen",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-vault-confinement"
+      ]
+    },
+    {
+      "id": "smh-core-danger",
+      "type": "discovery",
+      "description": "Peter learns that the alien power core is an explosive hazard.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-damage-control-vault",
+      "participants": [
+        "peter-parker",
+        "smh-karen",
+        "smh-chitauri-core"
+      ],
+      "follows": [
+        "smh-vault-confinement"
+      ]
+    },
+    {
+      "id": "smh-ned-core-warning",
+      "type": "communication",
+      "description": "Peter attempts to warn Ned about the core.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-damage-control-vault",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-chitauri-core"
+      ],
+      "follows": [
+        "smh-core-danger"
+      ]
+    },
+    {
+      "id": "smh-vault-escape",
+      "type": "escape",
+      "description": "Peter escapes the storage facility.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-damage-control-vault",
+      "participants": [
+        "peter-parker",
+        "smh-karen"
+      ],
+      "follows": [
+        "smh-core-danger"
+      ]
+    }
+  ]
+}

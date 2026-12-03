@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "id": "smh-diary-recording",
+      "type": "recording",
+      "description": "Peter records his trip to Germany and interactions with Hogan.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "germany",
+      "participants": [
+        "peter-parker",
+        "smh-peter-video",
+        "happy-hogan"
+      ],
+      "follows": [
+        "cw-parker-recruitment"
+      ]
+    },
+    {
+      "id": "smh-hotel-preparation",
+      "type": "preparation",
+      "description": "Peter prepares for the airport confrontation in the equipment provided by Stark.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "germany",
+      "participants": [
+        "peter-parker",
+        "happy-hogan",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "cw-spider-man-suit-transfer"
+      ]
+    },
+    {
+      "id": "smh-diary-battle-recording",
+      "type": "recording",
+      "description": "Peter's diary captures portions of the already catalogued airport encounter.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "germany",
+      "participants": [
+        "peter-parker",
+        "smh-peter-video"
+      ],
+      "follows": [
+        "cw-spider-man-suit-transfer"
+      ],
+      "partOf": [
+        "cw-airport-battle"
+      ]
+    },
+    {
+      "id": "smh-diary-postbattle",
+      "type": "recording",
+      "description": "Peter records events following the battle.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "germany",
+      "participants": [
+        "peter-parker",
+        "smh-peter-video",
+        "tony-stark",
+        "happy-hogan"
+      ],
+      "follows": [
+        "cw-parker-withdrawal"
+      ]
+    },
+    {
+      "id": "smh-stark-return-briefing",
+      "type": "discussion",
+      "description": "Stark tells Peter he may keep the suit and to await further contact.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker",
+        "tony-stark",
+        "happy-hogan",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "cw-parker-withdrawal"
+      ]
+    },
+    {
+      "id": "smh-hogan-liaison",
+      "type": "appointment",
+      "description": "Hogan becomes Peter's point of contact.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "tony-stark",
+        "happy-hogan",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-stark-return-briefing"
+      ]
+    }
+  ]
+}

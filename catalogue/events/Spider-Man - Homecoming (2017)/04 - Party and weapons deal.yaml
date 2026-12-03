@@ -1,0 +1,192 @@
+{
+  "events": [
+    {
+      "id": "smh-party-arrival",
+      "type": "arrival",
+      "description": "Peter and Ned attend Liz's party.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-toomes-home",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "liz-toomes",
+        "flash-thompson"
+      ],
+      "follows": [
+        "smh-party-invitation"
+      ]
+    },
+    {
+      "id": "smh-party-plan",
+      "type": "planning",
+      "description": "Ned suggests that Peter appear as Spider-Man to impress their classmates.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-toomes-home",
+      "participants": [
+        "peter-parker",
+        "ned-leeds"
+      ],
+      "follows": [
+        "smh-party-arrival"
+      ]
+    },
+    {
+      "id": "smh-party-departure",
+      "type": "departure",
+      "description": "Peter abandons the planned appearance after noticing suspicious activity.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-toomes-home",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "follows": [
+        "smh-party-plan"
+      ]
+    },
+    {
+      "id": "smh-weapons-deal",
+      "type": "negotiation",
+      "description": "Brice and Schultz offer illicit equipment to Aaron Davis.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-suburban-deal-site",
+      "participants": [
+        "jackson-brice",
+        "herman-schultz",
+        "aaron-davis",
+        "smh-weapons-stock"
+      ]
+    },
+    {
+      "id": "smh-weapons-intervention",
+      "type": "combat",
+      "description": "Peter interrupts the sale and protects Davis from the dealers.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-suburban-deal-site",
+      "participants": [
+        "peter-parker",
+        "jackson-brice",
+        "herman-schultz",
+        "aaron-davis"
+      ],
+      "follows": [
+        "smh-weapons-deal",
+        "smh-party-departure"
+      ]
+    },
+    {
+      "id": "smh-dealer-pursuit",
+      "type": "pursuit",
+      "description": "Peter follows the fleeing dealers.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-queens",
+      "participants": [
+        "peter-parker",
+        "jackson-brice",
+        "herman-schultz"
+      ],
+      "follows": [
+        "smh-weapons-intervention"
+      ]
+    },
+    {
+      "id": "smh-vulture-interception",
+      "type": "interception",
+      "description": "Toomes grabs Peter and carries him away.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "adrian-toomes",
+        "smh-vulture-suit",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-dealer-pursuit"
+      ]
+    },
+    {
+      "id": "smh-parachute-deployment",
+      "type": "activation",
+      "description": "Peter's suit deploys its parachute as he falls.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit",
+        "smh-suit-parachute"
+      ],
+      "follows": [
+        "smh-vulture-interception"
+      ]
+    },
+    {
+      "id": "smh-lake-entanglement",
+      "type": "accident",
+      "description": "Peter becomes entangled in the parachute in the water.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-lake",
+      "participants": [
+        "peter-parker",
+        "smh-suit-parachute"
+      ],
+      "follows": [
+        "smh-parachute-deployment"
+      ]
+    },
+    {
+      "id": "smh-stark-lake-rescue",
+      "type": "rescue",
+      "description": "Stark remotely operates armour to rescue Peter from drowning.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-lake",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "smh-remote-armour"
+      ],
+      "follows": [
+        "smh-lake-entanglement"
+      ]
+    },
+    {
+      "id": "smh-stark-warning",
+      "type": "warning",
+      "description": "Stark warns Peter against investigating the dealers himself.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "smh-lake",
+      "participants": [
+        "tony-stark",
+        "peter-parker"
+      ],
+      "follows": [
+        "smh-stark-lake-rescue"
+      ]
+    },
+    {
+      "id": "smh-weapon-recovery",
+      "type": "recovery",
+      "description": "Peter recovers equipment abandoned during the confrontation.",
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "peter-parker",
+        "smh-brice-weapon"
+      ],
+      "follows": [
+        "smh-dealer-pursuit"
+      ]
+    }
+  ]
+}

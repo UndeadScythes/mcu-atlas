@@ -1,0 +1,274 @@
+{
+  "events": [
+    {
+      "id": "cw-rhodes-medical-assessment",
+      "type": "assessment",
+      "description": "Rhodes receives medical attention for his spinal injury.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-rhodes-fall"
+      ]
+    },
+    {
+      "id": "cw-vision-strike-discussion",
+      "type": "discussion",
+      "description": "Stark questions Vision about the mistake that injured Rhodes.",
+      "participants": [
+        "tony-stark",
+        "vision",
+        "james-rhodes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-rhodes-medical-assessment"
+      ]
+    },
+    {
+      "id": "cw-romanoff-stark-confrontation",
+      "type": "discussion",
+      "description": "Romanoff and Stark argue over her decision to allow Rogers to escape.",
+      "participants": [
+        "natasha-romanoff",
+        "tony-stark",
+        "tchalla"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-romanoff-panther-intervention"
+      ]
+    },
+    {
+      "id": "cw-romanoff-departure",
+      "type": "departure",
+      "description": "Romanoff leaves after learning her actions will have legal consequences.",
+      "participants": [
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-romanoff-stark-confrontation"
+      ]
+    },
+    {
+      "id": "cw-broussard-body-discovery",
+      "type": "discovery",
+      "description": "Authorities discover the body of the actual psychiatrist.",
+      "participants": [
+        "cw-theo-broussard",
+        "helmut-zemo"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-broussard-death"
+      ]
+    },
+    {
+      "id": "cw-zemo-vienna-evidence-discovery",
+      "type": "discovery",
+      "description": "Stark receives evidence linking Zemo to the Vienna attack and impersonation.",
+      "participants": [
+        "tony-stark",
+        "helmut-zemo",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-broussard-body-discovery"
+      ]
+    },
+    {
+      "id": "cw-stark-barnes-innocence-recognition",
+      "type": "recognition",
+      "description": "Stark recognises that Barnes was framed for the Vienna attack.",
+      "participants": [
+        "tony-stark",
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-zemo-vienna-evidence-discovery"
+      ]
+    },
+    {
+      "id": "cw-raft-imprisonment",
+      "type": "imprisonment",
+      "description": "The captured members of Rogers's team are imprisoned in the Raft.",
+      "participants": [
+        "clint-barton",
+        "wanda-maximoff",
+        "sam-wilson",
+        "scott-lang",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "the-raft",
+      "follows": [
+        "cw-airport-detainees-capture"
+      ]
+    },
+    {
+      "id": "cw-stark-raft-visit",
+      "type": "visit",
+      "description": "Stark visits the prisoners at the Raft.",
+      "participants": [
+        "tony-stark",
+        "thaddeus-ross",
+        "clint-barton",
+        "wanda-maximoff",
+        "sam-wilson",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "the-raft",
+      "follows": [
+        "cw-stark-barnes-innocence-recognition",
+        "cw-raft-imprisonment"
+      ]
+    },
+    {
+      "id": "cw-barton-stark-reproach",
+      "type": "confrontation",
+      "description": "Barton reproaches Stark for the team's imprisonment.",
+      "participants": [
+        "clint-barton",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "the-raft",
+      "follows": [
+        "cw-stark-raft-visit"
+      ]
+    },
+    {
+      "id": "cw-stark-wilson-cooperation",
+      "type": "agreement",
+      "description": "Wilson agrees to disclose Rogers's destination after Stark accepts the truth about Zemo.",
+      "participants": [
+        "tony-stark",
+        "sam-wilson",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "the-raft",
+      "follows": [
+        "cw-stark-raft-visit"
+      ]
+    },
+    {
+      "id": "cw-stark-siberia-departure",
+      "type": "departure",
+      "description": "Stark departs to join Rogers without informing Ross of his true destination.",
+      "participants": [
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-stark-wilson-cooperation"
+      ]
+    },
+    {
+      "id": "cw-tchalla-stark-following",
+      "type": "pursuit",
+      "description": "T'Challa follows Stark to Siberia.",
+      "participants": [
+        "tchalla",
+        "tony-stark"
+      ],
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-stark-siberia-departure"
+      ]
+    },
+    {
+      "id": "cw-rogers-barnes-siberia-arrival",
+      "type": "arrival",
+      "description": "Rogers and Barnes reach the Siberian facility.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "cw-airport-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-rogers-barnes-departure"
+      ]
+    },
+    {
+      "id": "cw-stark-siberia-arrival",
+      "type": "arrival",
+      "description": "Stark reaches the facility and proposes cooperation.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-stark-siberia-departure",
+        "cw-rogers-barnes-siberia-arrival"
+      ]
+    },
+    {
+      "id": "cw-siberia-truce",
+      "type": "agreement",
+      "description": "Stark, Rogers and Barnes agree to confront Zemo together.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-stark-siberia-arrival"
+      ]
+    },
+    {
+      "id": "cw-tchalla-siberia-arrival",
+      "type": "arrival",
+      "description": "T'Challa reaches the facility without joining their truce.",
+      "participants": [
+        "tchalla"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-tchalla-stark-following"
+      ]
+    }
+  ]
+}

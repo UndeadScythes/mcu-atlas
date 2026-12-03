@@ -419,7 +419,16 @@
       ],
       "evidence": "observed",
       "location": "ant-man-barnes-restraint-site",
-      "notes": "Later credits scene, explicitly undated; reuse these records rather than duplicating the occurrence when cataloguing Civil War."
+      "notes": "Originally authored from Ant-Man credits; Civil War provides 2016 placement.",
+      "time": "2016",
+      "metadata": {
+        "editorialNotes": [
+          "Same occurrence also depicted in Captain America: Civil War (2016); retain this ID. The two productions may use different takes."
+        ]
+      },
+      "follows": [
+        "cw-rogers-barnes-rescue"
+      ]
     },
     {
       "id": "am-accords-assistance-discussion",
@@ -434,8 +443,15 @@
       "evidence": "observed",
       "location": "ant-man-barnes-restraint-site",
       "follows": [
-        "am-barnes-restraint"
-      ]
+        "am-barnes-restraint",
+        "cw-rogers-siberia-plan"
+      ],
+      "time": "2016",
+      "metadata": {
+        "editorialNotes": [
+          "Same occurrence also depicted in Captain America: Civil War (2016); retain this ID. The two productions may use different takes."
+        ]
+      }
     },
     {
       "id": "am-falcon-ant-man-suggestion",
@@ -451,7 +467,13 @@
       "location": "ant-man-barnes-restraint-site",
       "follows": [
         "am-accords-assistance-discussion"
-      ]
+      ],
+      "time": "2016",
+      "metadata": {
+        "editorialNotes": [
+          "Same occurrence also depicted in Captain America: Civil War (2016); retain this ID. The two productions may use different takes."
+        ]
+      }
     }
   ]
 }

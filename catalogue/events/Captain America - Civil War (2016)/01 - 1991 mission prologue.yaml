@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "id": "cw-barnes-stasis-release",
+      "type": "awakening",
+      "description": "HYDRA personnel awaken Barnes from cryogenic suspension.",
+      "participants": [
+        "bucky-barnes",
+        "cw-vasily-karpov",
+        "cw-siberian-stasis-chambers"
+      ],
+      "evidence": "observed",
+      "time": "1991-12-16",
+      "location": "cw-siberian-hydra-base"
+    },
+    {
+      "id": "cw-barnes-conditioning",
+      "type": "conditioning",
+      "description": "Karpov activates Barnes's conditioned response.",
+      "participants": [
+        "bucky-barnes",
+        "cw-vasily-karpov",
+        "cw-winter-soldier-trigger-book"
+      ],
+      "evidence": "observed",
+      "time": "1991-12-16",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-barnes-stasis-release"
+      ]
+    },
+    {
+      "id": "cw-barnes-serum-assignment",
+      "type": "order",
+      "description": "Barnes is assigned a mission to intercept a vehicle carrying serum.",
+      "participants": [
+        "bucky-barnes",
+        "cw-vasily-karpov",
+        "hydra",
+        "cw-super-soldier-serum-samples"
+      ],
+      "evidence": "observed",
+      "time": "1991-12-16",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-barnes-conditioning"
+      ]
+    },
+    {
+      "id": "cw-stark-vehicle-interception",
+      "type": "attack",
+      "description": "Barnes intercepts the Starks' vehicle and causes it to crash.",
+      "participants": [
+        "bucky-barnes",
+        "howard-stark",
+        "maria-stark",
+        "cw-stark-car"
+      ],
+      "evidence": "observed",
+      "time": "1991-12-16",
+      "location": "cw-stark-assassination-road",
+      "follows": [
+        "cw-barnes-serum-assignment"
+      ],
+      "notes": "Historical occurrence shown in prologue and later recording; not duplicated."
+    },
+    {
+      "id": "cw-stark-serum-seizure",
+      "type": "acquisition",
+      "description": "Barnes takes the serum samples from the vehicle.",
+      "participants": [
+        "bucky-barnes",
+        "cw-stark-serum-case",
+        "cw-super-soldier-serum-samples"
+      ],
+      "evidence": "observed",
+      "time": "1991-12-16",
+      "location": "cw-stark-assassination-road",
+      "follows": [
+        "cw-stark-vehicle-interception"
+      ]
+    }
+  ]
+}

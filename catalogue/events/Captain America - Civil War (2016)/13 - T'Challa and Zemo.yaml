@@ -1,0 +1,112 @@
+{
+  "events": [
+    {
+      "id": "cw-tchalla-zemo-confrontation",
+      "type": "confrontation",
+      "description": "T'Challa confronts Zemo outside the facility.",
+      "participants": [
+        "tchalla",
+        "helmut-zemo",
+        "tchaka"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-tchalla-siberia-arrival"
+      ]
+    },
+    {
+      "id": "cw-zemo-family-loss-account",
+      "type": "account",
+      "description": "Zemo explains that his family died in Sokovia and that he sought to turn the Avengers against one another.",
+      "participants": [
+        "helmut-zemo",
+        "tchalla",
+        "cw-zemo-family"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-tchalla-zemo-confrontation"
+      ]
+    },
+    {
+      "id": "cw-tchalla-vengeance-renunciation",
+      "type": "decision",
+      "description": "T'Challa recognises the consequences of vengeance and chooses not to kill Zemo.",
+      "participants": [
+        "tchalla",
+        "helmut-zemo",
+        "tchaka"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-zemo-family-loss-account"
+      ]
+    },
+    {
+      "id": "cw-zemo-suicide-attempt",
+      "type": "attempt",
+      "description": "Zemo attempts to end his own life.",
+      "participants": [
+        "helmut-zemo"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-tchalla-vengeance-renunciation"
+      ]
+    },
+    {
+      "id": "cw-tchalla-zemo-rescue",
+      "type": "intervention",
+      "description": "T'Challa prevents Zemo's death and takes him into custody.",
+      "participants": [
+        "tchalla",
+        "helmut-zemo"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-zemo-suicide-attempt"
+      ]
+    },
+    {
+      "id": "cw-zemo-detention",
+      "type": "imprisonment",
+      "description": "Zemo is held in a secure facility under Everett Ross's supervision.",
+      "participants": [
+        "helmut-zemo",
+        "everett-ross"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-tchalla-zemo-rescue"
+      ]
+    },
+    {
+      "id": "cw-ross-zemo-conversation",
+      "type": "discussion",
+      "description": "Ross questions whether Zemo's plan was successful; Zemo indicates that it was.",
+      "participants": [
+        "everett-ross",
+        "helmut-zemo",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-zemo-detention"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "events": [
+    {
+      "id": "cw-peggy-funeral",
+      "type": "funeral",
+      "description": "Mourners attend Peggy Carter's funeral in London.",
+      "participants": [
+        "peggy-carter",
+        "steve-rogers",
+        "sharon-carter",
+        "sam-wilson",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-peggy-funeral-church",
+      "follows": [
+        "cw-peggy-death"
+      ]
+    },
+    {
+      "id": "cw-sharon-family-disclosure",
+      "type": "disclosure",
+      "description": "Sharon identifies Peggy as her aunt during the eulogy.",
+      "participants": [
+        "sharon-carter",
+        "peggy-carter",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-peggy-funeral-church",
+      "follows": [
+        "cw-peggy-funeral"
+      ]
+    },
+    {
+      "id": "cw-sharon-peggy-principles",
+      "type": "account",
+      "description": "Sharon recounts Peggy's advice about principles and compromise.",
+      "participants": [
+        "sharon-carter",
+        "peggy-carter",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-peggy-funeral-church",
+      "partOf": [
+        "cw-peggy-funeral"
+      ]
+    },
+    {
+      "id": "cw-romanoff-rogers-funeral-conversation",
+      "type": "discussion",
+      "description": "Romanoff comforts Rogers and discusses the forthcoming Accords conference.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "peggy-carter",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-peggy-funeral-church",
+      "follows": [
+        "cw-peggy-funeral"
+      ]
+    },
+    {
+      "id": "cw-vienna-conference",
+      "type": "meeting",
+      "description": "Delegates assemble in Vienna for the Accords conference.",
+      "participants": [
+        "cw-united-nations",
+        "tchaka",
+        "tchalla",
+        "natasha-romanoff",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-vienna-un-conference-site",
+      "follows": [
+        "cw-accords-presentation"
+      ]
+    },
+    {
+      "id": "cw-tchaka-tchalla-conversation",
+      "type": "discussion",
+      "description": "T'Chaka and T'Challa speak before the king's address.",
+      "participants": [
+        "tchaka",
+        "tchalla"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-vienna-un-conference-site",
+      "follows": [
+        "cw-vienna-conference"
+      ]
+    },
+    {
+      "id": "cw-tchaka-address",
+      "type": "communication",
+      "description": "T'Chaka addresses delegates on the need for accountability.",
+      "participants": [
+        "tchaka",
+        "cw-united-nations",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-vienna-un-conference-site",
+      "follows": [
+        "cw-vienna-conference"
+      ]
+    },
+    {
+      "id": "cw-vienna-explosion",
+      "type": "explosion",
+      "description": "An explosion interrupts the conference.",
+      "participants": [
+        "helmut-zemo",
+        "tchaka",
+        "tchalla",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-vienna-un-conference-site",
+      "follows": [
+        "cw-tchaka-address"
+      ]
+    },
+    {
+      "id": "cw-tchaka-death",
+      "type": "death",
+      "description": "T'Chaka dies from injuries sustained in the explosion.",
+      "participants": [
+        "tchaka",
+        "tchalla"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-vienna-un-conference-site",
+      "follows": [
+        "cw-vienna-explosion"
+      ],
+      "causedBy": [
+        "cw-vienna-explosion"
+      ]
+    },
+    {
+      "id": "cw-tchalla-grief",
+      "type": "mourning",
+      "description": "T'Challa grieves for his father.",
+      "participants": [
+        "tchalla",
+        "tchaka"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-vienna-un-conference-site",
+      "follows": [
+        "cw-tchaka-death"
+      ]
+    },
+    {
+      "id": "cw-vienna-barnes-suspicion",
+      "type": "accusation",
+      "description": "Authorities identify Barnes as a suspect on the basis of misleading evidence.",
+      "participants": [
+        "bucky-barnes",
+        "helmut-zemo",
+        "everett-ross"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "vienna",
+      "follows": [
+        "cw-vienna-explosion"
+      ]
+    },
+    {
+      "id": "cw-tchalla-vengeance-vow",
+      "type": "declaration",
+      "description": "T'Challa tells Romanoff he intends to avenge his father.",
+      "participants": [
+        "tchalla",
+        "tchaka",
+        "bucky-barnes",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "vienna",
+      "follows": [
+        "cw-vienna-barnes-suspicion",
+        "cw-tchaka-death"
+      ]
+    },
+    {
+      "id": "cw-romanoff-rogers-warning",
+      "type": "warning",
+      "description": "Romanoff warns Rogers not to interfere with the hunt for Barnes.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "vienna",
+      "follows": [
+        "cw-vienna-barnes-suspicion"
+      ]
+    },
+    {
+      "id": "cw-sharon-barnes-location-disclosure",
+      "type": "disclosure",
+      "description": "Sharon gives Rogers information about Barnes's location and the threat to him.",
+      "participants": [
+        "sharon-carter",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "vienna",
+      "follows": [
+        "cw-vienna-barnes-suspicion"
+      ]
+    },
+    {
+      "id": "cw-rogers-barnes-intervention-decision",
+      "type": "decision",
+      "description": "Rogers decides to reach Barnes before the authorities do.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "vienna",
+      "follows": [
+        "cw-sharon-barnes-location-disclosure"
+      ]
+    },
+    {
+      "id": "cw-accords-signature-account",
+      "type": "account",
+      "description": "Romanoff tells Rogers that Stark, Rhodes and Vision have signed the Accords; Barton is retired and Wanda's decision remains unsettled.",
+      "participants": [
+        "natasha-romanoff",
+        "steve-rogers",
+        "tony-stark",
+        "james-rhodes",
+        "vision",
+        "clint-barton",
+        "wanda-maximoff",
+        "cw-sokovia-accords"
+      ],
+      "location": "cw-peggy-funeral-church",
+      "follows": [
+        "cw-romanoff-rogers-funeral-conversation"
+      ],
+      "evidence": "observed",
+      "time": "2016"
+    }
+  ]
+}

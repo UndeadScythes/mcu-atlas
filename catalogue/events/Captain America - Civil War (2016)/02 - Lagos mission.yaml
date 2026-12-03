@@ -1,0 +1,227 @@
+{
+  "events": [
+    {
+      "id": "cw-rumlow-investigation",
+      "type": "investigation",
+      "description": "The Avengers track Rumlow after months of searching.",
+      "participants": [
+        "avengers",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "wanda-maximoff",
+        "brock-rumlow"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos"
+    },
+    {
+      "id": "cw-lagos-surveillance",
+      "type": "surveillance",
+      "description": "Rogers's team monitors suspected targets.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "wanda-maximoff",
+        "cw-redwing"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-rumlow-investigation"
+      ]
+    },
+    {
+      "id": "cw-rumlow-laboratory-attack",
+      "type": "attack",
+      "description": "Rumlow and his accomplices attack a laboratory to obtain a biological agent.",
+      "participants": [
+        "brock-rumlow",
+        "cw-lagos-bioweapon"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-lagos-laboratory",
+      "follows": [
+        "cw-lagos-surveillance"
+      ]
+    },
+    {
+      "id": "cw-avengers-intervention",
+      "type": "combat",
+      "description": "The team intervenes against Rumlow's group.",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "wanda-maximoff",
+        "avengers",
+        "brock-rumlow"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-lagos-laboratory",
+      "follows": [
+        "cw-rumlow-laboratory-attack"
+      ]
+    },
+    {
+      "id": "cw-rumlow-agent-removal",
+      "type": "theft",
+      "description": "Rumlow's group removes the agent from the laboratory.",
+      "participants": [
+        "brock-rumlow",
+        "cw-lagos-bioweapon"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-lagos-laboratory",
+      "follows": [
+        "cw-rumlow-laboratory-attack"
+      ]
+    },
+    {
+      "id": "cw-avengers-agent-recovery",
+      "type": "recovery",
+      "description": "Romanoff and Wilson recover the stolen agent.",
+      "participants": [
+        "natasha-romanoff",
+        "sam-wilson",
+        "cw-redwing",
+        "cw-lagos-bioweapon"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-avengers-intervention",
+        "cw-rumlow-agent-removal"
+      ]
+    },
+    {
+      "id": "cw-rogers-rumlow-fight",
+      "type": "combat",
+      "description": "Rogers confronts Rumlow.",
+      "participants": [
+        "steve-rogers",
+        "brock-rumlow"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-avengers-intervention"
+      ]
+    },
+    {
+      "id": "cw-rumlow-barnes-reference",
+      "type": "communication",
+      "description": "Rumlow distracts Rogers by referring to Barnes.",
+      "participants": [
+        "brock-rumlow",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-rogers-rumlow-fight"
+      ]
+    },
+    {
+      "id": "cw-rumlow-explosion",
+      "type": "explosion",
+      "description": "Rumlow triggers an explosion in an attempt to kill Rogers.",
+      "participants": [
+        "brock-rumlow",
+        "steve-rogers",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-rumlow-barnes-reference"
+      ]
+    },
+    {
+      "id": "cw-wanda-explosion-diversion",
+      "type": "intervention",
+      "description": "Wanda contains and redirects the explosion away from Rogers.",
+      "participants": [
+        "wanda-maximoff",
+        "steve-rogers",
+        "brock-rumlow"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-rumlow-explosion"
+      ]
+    },
+    {
+      "id": "cw-lagos-building-explosion",
+      "type": "explosion",
+      "description": "The redirected explosion damages a nearby building.",
+      "participants": [
+        "wanda-maximoff",
+        "brock-rumlow"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-wanda-explosion-diversion"
+      ]
+    },
+    {
+      "id": "cw-rumlow-death",
+      "type": "death",
+      "description": "Rumlow dies in the explosion.",
+      "participants": [
+        "brock-rumlow"
+      ],
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-rumlow-explosion"
+      ]
+    },
+    {
+      "id": "cw-lagos-civilian-deaths",
+      "type": "killing",
+      "description": "Civilians including Wakandan aid workers die in the explosion.",
+      "participants": [
+        "wanda-maximoff",
+        "wakanda"
+      ],
+      "evidence": "reported",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-lagos-building-explosion"
+      ]
+    },
+    {
+      "id": "cw-wanda-lagos-distress",
+      "type": "reaction",
+      "description": "Wanda is distressed by the unintended consequences.",
+      "participants": [
+        "wanda-maximoff",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "lagos",
+      "follows": [
+        "cw-lagos-building-explosion"
+      ]
+    }
+  ]
+}

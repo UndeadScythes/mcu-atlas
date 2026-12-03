@@ -1,0 +1,437 @@
+{
+  "events": [
+    {
+      "id": "cw-tchalla-panther-account",
+      "type": "account",
+      "description": "T'Challa explains the Black Panther role and his determination to avenge T'Chaka.",
+      "participants": [
+        "tchalla",
+        "steve-rogers",
+        "sam-wilson",
+        "tchaka",
+        "wakanda"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-berlin-detainee-transfer"
+      ]
+    },
+    {
+      "id": "cw-ross-rogers-confrontation",
+      "type": "discussion",
+      "description": "Everett Ross explains the detainees' situation and Barnes's impending evaluation.",
+      "participants": [
+        "everett-ross",
+        "steve-rogers",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-berlin-detainee-transfer"
+      ]
+    },
+    {
+      "id": "cw-stark-rogers-negotiation",
+      "type": "negotiation",
+      "description": "Stark offers to help Rogers and Barnes if Rogers signs the Accords.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-ross-rogers-confrontation"
+      ],
+      "notes": "The legal agreement is separate from individual signatures and support."
+    },
+    {
+      "id": "cw-stark-pens-presentation",
+      "type": "activity",
+      "description": "Stark presents historically significant pens while encouraging Rogers to sign.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-stark-rogers-negotiation"
+      ]
+    },
+    {
+      "id": "cw-wanda-confinement-disclosure",
+      "type": "disclosure",
+      "description": "Stark reveals Wanda is being kept at the compound under Vision's supervision.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "wanda-maximoff",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-stark-rogers-negotiation"
+      ]
+    },
+    {
+      "id": "cw-rogers-accords-refusal",
+      "type": "refusal",
+      "description": "Rogers refuses the proposed agreement after learning of Wanda's confinement.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-wanda-confinement-disclosure"
+      ]
+    },
+    {
+      "id": "cw-wanda-vision-cooking",
+      "type": "activity",
+      "description": "Vision attempts to prepare food for Wanda and the pair discuss their relationship.",
+      "participants": [
+        "wanda-maximoff",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound"
+    },
+    {
+      "id": "cw-wanda-departure-attempt",
+      "type": "attempt",
+      "description": "Wanda attempts to leave the compound.",
+      "participants": [
+        "wanda-maximoff",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-wanda-vision-cooking"
+      ]
+    },
+    {
+      "id": "cw-vision-wanda-restriction",
+      "type": "restraint",
+      "description": "Vision tells Wanda he has been instructed to keep her at the compound.",
+      "participants": [
+        "vision",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-wanda-departure-attempt"
+      ]
+    },
+    {
+      "id": "cw-broussard-death",
+      "type": "death",
+      "description": "The psychiatrist assigned to interview Barnes is killed before Zemo impersonates him.",
+      "participants": [
+        "helmut-zemo",
+        "cw-theo-broussard"
+      ],
+      "evidence": "reported",
+      "time": "2016",
+      "location": "unknown",
+      "notes": "His body is discovered later; precise killing circumstances not depicted."
+    },
+    {
+      "id": "cw-zemo-broussard-impersonation",
+      "type": "impersonation",
+      "description": "Zemo assumes the assigned psychiatrist's identity to gain access to Barnes.",
+      "participants": [
+        "helmut-zemo",
+        "cw-theo-broussard",
+        "cw-broussard-credentials"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-broussard-death"
+      ]
+    },
+    {
+      "id": "cw-zemo-barnes-interview",
+      "type": "meeting",
+      "description": "Zemo begins questioning Barnes.",
+      "participants": [
+        "helmut-zemo",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-zemo-broussard-impersonation"
+      ]
+    },
+    {
+      "id": "cw-berlin-power-failure",
+      "type": "failure",
+      "description": "A power failure disrupts the facility during the interview.",
+      "participants": [
+        "helmut-zemo",
+        "cw-joint-counter-terrorist-centre"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-zemo-barnes-interview"
+      ]
+    },
+    {
+      "id": "cw-zemo-barnes-conditioning",
+      "type": "conditioning",
+      "description": "Zemo activates Barnes's conditioned response using the notebook.",
+      "participants": [
+        "helmut-zemo",
+        "bucky-barnes",
+        "cw-winter-soldier-trigger-book"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-berlin-power-failure"
+      ]
+    },
+    {
+      "id": "cw-zemo-barnes-interrogation",
+      "type": "interrogation",
+      "description": "Zemo questions Barnes about his 1991 mission and the Siberian facility.",
+      "participants": [
+        "helmut-zemo",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-zemo-barnes-conditioning"
+      ]
+    },
+    {
+      "id": "cw-barnes-custody-escape",
+      "type": "escape",
+      "description": "Barnes breaks out of confinement under Zemo's influence.",
+      "participants": [
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-zemo-barnes-interrogation"
+      ]
+    },
+    {
+      "id": "cw-zemo-facility-escape",
+      "type": "escape",
+      "description": "Zemo leaves the facility while the others respond to Barnes.",
+      "participants": [
+        "helmut-zemo"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-barnes-custody-escape"
+      ]
+    },
+    {
+      "id": "cw-barnes-avengers-fight",
+      "type": "combat",
+      "description": "Barnes fights those attempting to restrain him.",
+      "participants": [
+        "bucky-barnes",
+        "tony-stark",
+        "natasha-romanoff",
+        "tchalla",
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-barnes-custody-escape"
+      ]
+    },
+    {
+      "id": "cw-stark-armour-gauntlet-use",
+      "type": "combat",
+      "description": "Stark uses a compact defensive device against Barnes.",
+      "participants": [
+        "tony-stark",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "partOf": [
+        "cw-barnes-avengers-fight"
+      ]
+    },
+    {
+      "id": "cw-romanoff-barnes-confrontation",
+      "type": "combat",
+      "description": "Romanoff attempts to stop Barnes.",
+      "participants": [
+        "natasha-romanoff",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "partOf": [
+        "cw-barnes-avengers-fight"
+      ]
+    },
+    {
+      "id": "cw-tchalla-barnes-confrontation",
+      "type": "combat",
+      "description": "T'Challa attempts to stop Barnes.",
+      "participants": [
+        "tchalla",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "partOf": [
+        "cw-barnes-avengers-fight"
+      ]
+    },
+    {
+      "id": "cw-barnes-helicopter-attempt",
+      "type": "attempt",
+      "description": "Barnes tries to leave the facility by helicopter.",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-barnes-avengers-fight"
+      ]
+    },
+    {
+      "id": "cw-rogers-helicopter-intervention",
+      "type": "intervention",
+      "description": "Rogers prevents the helicopter from departing successfully.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-barnes-helicopter-attempt"
+      ]
+    },
+    {
+      "id": "cw-barnes-rogers-water-fall",
+      "type": "collision",
+      "description": "Rogers and Barnes fall into the water during the intervention.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-rogers-helicopter-intervention"
+      ]
+    },
+    {
+      "id": "cw-rogers-barnes-rescue",
+      "type": "rescue",
+      "description": "Rogers rescues the unconscious Barnes and leaves with him.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-barnes-rogers-water-fall"
+      ]
+    },
+    {
+      "id": "cw-tchalla-kingship-account",
+      "type": "account",
+      "description": "T'Challa states that he now holds the royal mantle following his father's death.",
+      "participants": [
+        "tchalla",
+        "tchaka",
+        "wakanda"
+      ],
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-tchalla-panther-account",
+        "cw-tchaka-death"
+      ],
+      "evidence": "observed",
+      "time": "2016"
+    },
+    {
+      "id": "cw-tchalla-accession",
+      "type": "accession",
+      "description": "T'Challa becomes king following T'Chaka's death, according to his statement; no ceremony or exact accession date is asserted.",
+      "participants": [
+        "tchalla",
+        "tchaka",
+        "wakanda"
+      ],
+      "location": "unknown",
+      "follows": [
+        "cw-tchaka-death"
+      ],
+      "evidence": "reported",
+      "time": "2016"
+    },
+    {
+      "id": "cw-vision-mind-stone-account",
+      "type": "account",
+      "description": "Vision describes the Mind Stone as part of himself and expresses uncertainty about its nature.",
+      "participants": [
+        "vision",
+        "wanda-maximoff",
+        "mind-stone"
+      ],
+      "location": "avengers-compound",
+      "follows": [
+        "cw-wanda-vision-cooking"
+      ],
+      "evidence": "observed",
+      "time": "2016"
+    }
+  ]
+}

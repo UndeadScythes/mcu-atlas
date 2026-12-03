@@ -1,0 +1,226 @@
+{
+  "events": [
+    {
+      "id": "cw-rhodes-rehabilitation",
+      "type": "rehabilitation",
+      "description": "Rhodes begins using powered mobility assistance while recovering from his injuries.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark",
+        "cw-rhodes-mobility-aid"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-rhodes-medical-assessment"
+      ]
+    },
+    {
+      "id": "cw-rhodes-accords-reaffirmation",
+      "type": "assertion",
+      "description": "Rhodes tells Stark he does not regret his decision to support the Accords.",
+      "participants": [
+        "james-rhodes",
+        "tony-stark",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-rhodes-rehabilitation"
+      ]
+    },
+    {
+      "id": "cw-rogers-letter-delivery",
+      "type": "transfer",
+      "description": "Stark receives a letter and phone from Rogers.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "cw-rogers-letter",
+        "cw-rogers-phone"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-rogers-barnes-base-departure"
+      ]
+    },
+    {
+      "id": "cw-rogers-letter-reading",
+      "type": "reading",
+      "description": "Stark reads Rogers's explanation and offer of future assistance.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "cw-rogers-letter"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-rogers-letter-delivery"
+      ]
+    },
+    {
+      "id": "cw-raft-rescue",
+      "type": "rescue",
+      "description": "Rogers enters the Raft to free his imprisoned allies.",
+      "participants": [
+        "steve-rogers",
+        "clint-barton",
+        "wanda-maximoff",
+        "sam-wilson",
+        "scott-lang"
+      ],
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "the-raft",
+      "follows": [
+        "cw-raft-imprisonment"
+      ],
+      "notes": "Rogers is depicted entering the prison to free his allies; their individual departures are not shown."
+    },
+    {
+      "id": "cw-ross-raft-alert",
+      "type": "communication",
+      "description": "Ross contacts Stark about the Raft emergency.",
+      "participants": [
+        "thaddeus-ross",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-raft-rescue"
+      ]
+    },
+    {
+      "id": "cw-stark-ross-call-delay",
+      "type": "intervention",
+      "description": "Stark delays responding to Ross's call.",
+      "participants": [
+        "tony-stark",
+        "thaddeus-ross"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-ross-raft-alert"
+      ]
+    },
+    {
+      "id": "cw-barnes-wakanda-arrival",
+      "type": "arrival",
+      "description": "Barnes and Rogers reach a Wakandan facility.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers",
+        "tchalla"
+      ],
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "cw-wakandan-medical-facility",
+      "follows": [
+        "cw-rogers-barnes-base-departure"
+      ]
+    },
+    {
+      "id": "cw-barnes-stasis-decision",
+      "type": "decision",
+      "description": "Barnes elects to return to cryogenic suspension until his conditioning can be addressed.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-wakandan-medical-facility",
+      "follows": [
+        "cw-barnes-wakanda-arrival"
+      ]
+    },
+    {
+      "id": "cw-barnes-wakanda-stasis",
+      "type": "suspended-animation",
+      "description": "Barnes is placed in cryogenic suspension in Wakanda.",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-wakandan-medical-facility",
+      "follows": [
+        "cw-barnes-stasis-decision"
+      ],
+      "notes": "Voluntary suspended animation, not death; endpoint not established by this production."
+    },
+    {
+      "id": "cw-tchalla-asylum-offer",
+      "type": "agreement",
+      "description": "T'Challa assures Rogers that Barnes will be protected in Wakanda.",
+      "participants": [
+        "tchalla",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-wakandan-medical-facility",
+      "follows": [
+        "cw-barnes-stasis-decision"
+      ]
+    },
+    {
+      "id": "cw-parker-queens-return",
+      "type": "arrival",
+      "description": "Peter returns home after the airport conflict.",
+      "participants": [
+        "peter-parker",
+        "may-parker"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-parker-withdrawal"
+      ]
+    },
+    {
+      "id": "cw-may-parker-injury-discussion",
+      "type": "discussion",
+      "description": "May asks Peter about his injuries; he offers an incomplete explanation.",
+      "participants": [
+        "peter-parker",
+        "may-parker"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-parker-queens-return"
+      ]
+    },
+    {
+      "id": "cw-parker-signal-discovery",
+      "type": "discovery",
+      "description": "Peter discovers a projected Spider-Man signal in his equipment.",
+      "participants": [
+        "peter-parker",
+        "cw-spider-signal",
+        "cw-spider-man-stark-suit"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-may-parker-injury-discussion"
+      ]
+    }
+  ]
+}

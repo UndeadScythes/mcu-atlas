@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "id": "cw-stark-final-family-meeting",
+      "type": "meeting",
+      "description": "Stark recalls his last interaction with his parents before their fatal journey.",
+      "participants": [
+        "tony-stark",
+        "howard-stark",
+        "maria-stark"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "notes": "Underlying final meeting dated by the film's memory demonstration and mission report; changed dialogue is not asserted as literal history.",
+      "time": "1991-12-16"
+    },
+    {
+      "id": "cw-stark-public-accident-account",
+      "type": "assertion",
+      "description": "The Starks' deaths were publicly attributed to a vehicle accident.",
+      "participants": [
+        "howard-stark",
+        "maria-stark"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "cw-maria-stark-death"
+      ],
+      "notes": "Public explanation, not actual cause of death."
+    },
+    {
+      "id": "cw-winter-soldier-squad-enhancement",
+      "type": "experiment",
+      "description": "HYDRA uses the stolen serum to enhance other operatives.",
+      "participants": [
+        "hydra",
+        "cw-winter-soldier-squad",
+        "cw-super-soldier-serum-samples"
+      ],
+      "evidence": "reported",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-barnes-serum-delivery"
+      ]
+    },
+    {
+      "id": "cw-winter-soldier-squad-rebellion",
+      "type": "combat",
+      "description": "The newly enhanced operatives become uncontrollable during training.",
+      "participants": [
+        "cw-winter-soldier-squad",
+        "bucky-barnes",
+        "cw-vasily-karpov",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-winter-soldier-squad-enhancement"
+      ]
+    },
+    {
+      "id": "cw-winter-soldier-squad-stasis",
+      "type": "suspended-animation",
+      "description": "The additional Winter Soldiers are placed in cryogenic suspension.",
+      "participants": [
+        "cw-winter-soldier-squad",
+        "cw-siberian-stasis-chambers",
+        "hydra"
+      ],
+      "evidence": "reported",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-winter-soldier-squad-rebellion"
+      ]
+    },
+    {
+      "id": "cw-winter-soldier-squad-killings",
+      "type": "killing",
+      "description": "Zemo kills the additional Winter Soldiers before the Avengers reach the facility.",
+      "participants": [
+        "helmut-zemo",
+        "cw-winter-soldier-squad"
+      ],
+      "evidence": "reported",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-zemo-notebook-acquisition"
+      ],
+      "time": "2016",
+      "notes": "Killing established by Zemo's account and the discovered bodies; no individual identities invented."
+    },
+    {
+      "id": "cw-charles-spencer-death",
+      "type": "death",
+      "description": "Charles Spencer dies during the Sokovia disaster.",
+      "participants": [
+        "cw-charles-spencer"
+      ],
+      "evidence": "reported",
+      "location": "sokovia",
+      "time": "2015",
+      "follows": [
+        "aou-city-ascent"
+      ],
+      "notes": "Reported by his mother; relationship to any particular impact during the disaster is not established."
+    },
+    {
+      "id": "cw-zemo-family-deaths",
+      "type": "death",
+      "description": "Zemo's wife, son and father die in the Sokovia disaster.",
+      "participants": [
+        "cw-zemo-family",
+        "cw-zemo-wife",
+        "cw-zemo-son",
+        "cw-zemo-father"
+      ],
+      "evidence": "reported",
+      "location": "sokovia",
+      "time": "2015",
+      "follows": [
+        "aou-city-ascent"
+      ],
+      "notes": "Zemo reports finding his family after the disaster outside the city; exact circumstances and timing of each death unknown."
+    },
+    {
+      "id": "cw-zemo-revenge-planning",
+      "type": "planning",
+      "description": "Zemo develops a plan to fracture the Avengers after his family's deaths.",
+      "participants": [
+        "helmut-zemo",
+        "avengers",
+        "cw-zemo-family"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "cw-zemo-family-deaths"
+      ]
+    },
+    {
+      "id": "cw-zemo-hydra-record-investigation",
+      "type": "investigation",
+      "description": "Zemo researches the leaked HYDRA records to find information about Barnes.",
+      "participants": [
+        "helmut-zemo",
+        "hydra",
+        "natasha-romanoff"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "cw-zemo-revenge-planning"
+      ]
+    },
+    {
+      "id": "cw-zemo-vienna-framing",
+      "type": "deception",
+      "description": "Zemo creates misleading evidence implicating Barnes in the Vienna attack.",
+      "participants": [
+        "helmut-zemo",
+        "bucky-barnes"
+      ],
+      "evidence": "reported",
+      "location": "vienna",
+      "follows": [
+        "cw-zemo-hydra-record-investigation"
+      ],
+      "time": "2016",
+      "notes": "Zemo's responsibility is established by later evidence; exact fabrication process not asserted."
+    },
+    {
+      "id": "cw-ross-heart-attack",
+      "type": "injury",
+      "description": "Ross suffers a heart attack several years before the Accords debate.",
+      "participants": [
+        "thaddeus-ross"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "cw-parker-power-acquisition",
+      "type": "transformation",
+      "description": "Peter acquires superhuman abilities before meeting Stark; the exact incident is not depicted here.",
+      "participants": [
+        "peter-parker"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "notes": "Parker reports acquiring powers about six months earlier; no spider or exact acquisition mechanism is established in this film."
+    },
+    {
+      "id": "cw-parker-vigilante-activity",
+      "type": "activity",
+      "description": "Peter begins using his abilities and homemade equipment to help others before Stark recruits him.",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-homemade-suit",
+        "cw-spider-man-web-shooters"
+      ],
+      "evidence": "reported",
+      "location": "cw-queens",
+      "follows": [
+        "cw-parker-power-acquisition"
+      ]
+    },
+    {
+      "id": "cw-zemo-family-body-discovery",
+      "type": "discovery",
+      "description": "Zemo finds his family's bodies after searching following the Sokovia disaster.",
+      "participants": [
+        "helmut-zemo",
+        "cw-zemo-family",
+        "cw-zemo-wife",
+        "cw-zemo-son",
+        "cw-zemo-father"
+      ],
+      "location": "sokovia",
+      "follows": [
+        "cw-zemo-family-deaths"
+      ],
+      "evidence": "reported",
+      "time": "2015"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "events": [
+    {
+      "id": "cw-barnes-bucharest-visit",
+      "type": "activity",
+      "description": "Barnes is living in Bucharest and learns he is wanted.",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bucharest",
+      "follows": [
+        "cw-vienna-barnes-suspicion"
+      ]
+    },
+    {
+      "id": "cw-rogers-barnes-apartment-arrival",
+      "type": "arrival",
+      "description": "Rogers enters Barnes's apartment to find him.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-barnes-bucharest-apartment",
+      "follows": [
+        "cw-rogers-barnes-intervention-decision"
+      ]
+    },
+    {
+      "id": "cw-barnes-rogers-meeting",
+      "type": "meeting",
+      "description": "Barnes returns and encounters Rogers.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-barnes-bucharest-apartment",
+      "follows": [
+        "cw-rogers-barnes-apartment-arrival"
+      ]
+    },
+    {
+      "id": "cw-barnes-vienna-denial",
+      "type": "assertion",
+      "description": "Barnes denies responsibility for the Vienna explosion.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-barnes-bucharest-apartment",
+      "follows": [
+        "cw-barnes-rogers-meeting"
+      ]
+    },
+    {
+      "id": "cw-bucharest-police-intervention",
+      "type": "combat",
+      "description": "Authorities arrive to apprehend Barnes, and he and Rogers resist.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-barnes-bucharest-apartment",
+      "follows": [
+        "cw-barnes-vienna-denial"
+      ]
+    },
+    {
+      "id": "cw-barnes-apartment-escape",
+      "type": "escape",
+      "description": "Barnes escapes the apartment during the confrontation.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bucharest",
+      "follows": [
+        "cw-bucharest-police-intervention"
+      ]
+    },
+    {
+      "id": "cw-panther-barnes-interception",
+      "type": "combat",
+      "description": "T'Challa confronts Barnes as Black Panther.",
+      "participants": [
+        "tchalla",
+        "bucky-barnes",
+        "cw-black-panther-suit"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bucharest",
+      "follows": [
+        "cw-barnes-apartment-escape"
+      ]
+    },
+    {
+      "id": "cw-rogers-panther-pursuit",
+      "type": "pursuit",
+      "description": "Rogers pursues T'Challa and Barnes to prevent Barnes's killing.",
+      "participants": [
+        "steve-rogers",
+        "tchalla",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bucharest",
+      "follows": [
+        "cw-panther-barnes-interception"
+      ]
+    },
+    {
+      "id": "cw-falcon-pursuit-assistance",
+      "type": "intervention",
+      "description": "Wilson assists Rogers during the pursuit.",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers",
+        "bucky-barnes",
+        "cw-falcon-wingpack"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bucharest",
+      "follows": [
+        "cw-rogers-panther-pursuit"
+      ],
+      "notes": "Wingpack continuity with the Ant-Man equipment is unconfirmed."
+    },
+    {
+      "id": "cw-bucharest-apprehension",
+      "type": "apprehension",
+      "description": "Rhodes and the authorities bring the pursuit to an end and detain the four.",
+      "participants": [
+        "james-rhodes",
+        "steve-rogers",
+        "bucky-barnes",
+        "sam-wilson",
+        "tchalla",
+        "cw-war-machine-armour"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bucharest",
+      "follows": [
+        "cw-falcon-pursuit-assistance"
+      ]
+    },
+    {
+      "id": "cw-panther-identity-revelation",
+      "type": "disclosure",
+      "description": "T'Challa removes his mask following the apprehension.",
+      "participants": [
+        "tchalla",
+        "steve-rogers",
+        "bucky-barnes",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "bucharest",
+      "follows": [
+        "cw-bucharest-apprehension"
+      ]
+    },
+    {
+      "id": "cw-berlin-detainee-transfer",
+      "type": "journey",
+      "description": "The detained individuals are transferred to the counter-terrorism facility in Berlin.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "sam-wilson",
+        "tchalla",
+        "everett-ross",
+        "cw-joint-counter-terrorist-centre"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-bucharest-apprehension"
+      ]
+    },
+    {
+      "id": "cw-rogers-equipment-seizure",
+      "type": "seizure",
+      "description": "Rogers and Wilson lose access to their equipment.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "captain-america-vibranium-shield",
+        "cw-falcon-wingpack",
+        "cw-rogers-gear"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-berlin-detainee-transfer"
+      ],
+      "notes": "Wingpack continuity with the Ant-Man equipment is unconfirmed."
+    }
+  ]
+}

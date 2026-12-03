@@ -1,0 +1,500 @@
+{
+  "events": [
+    {
+      "id": "cw-airport-evacuation",
+      "type": "evacuation",
+      "description": "The airport is evacuated before the confrontation.",
+      "participants": [
+        "tony-stark",
+        "cw-stark-faction"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport"
+    },
+    {
+      "id": "cw-stark-rogers-confrontation",
+      "type": "confrontation",
+      "description": "Stark demands that Rogers surrender.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "james-rhodes",
+        "natasha-romanoff",
+        "tchalla"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rogers-faction-assembly",
+        "cw-stark-faction-assembly",
+        "cw-airport-evacuation"
+      ]
+    },
+    {
+      "id": "cw-parker-shield-seizure",
+      "type": "seizure",
+      "description": "Spider-Man takes Rogers's shield during the confrontation.",
+      "participants": [
+        "peter-parker",
+        "steve-rogers",
+        "captain-america-vibranium-shield",
+        "cw-spider-man-stark-suit"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-stark-rogers-confrontation"
+      ]
+    },
+    {
+      "id": "cw-rogers-zemo-warning",
+      "type": "warning",
+      "description": "Rogers attempts to explain the danger he believes Zemo poses.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark",
+        "helmut-zemo",
+        "cw-winter-soldier-squad"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-stark-rogers-confrontation"
+      ]
+    },
+    {
+      "id": "cw-airport-battle",
+      "type": "battle",
+      "description": "The two groups fight as Rogers's team attempts to reach transport.",
+      "participants": [
+        "cw-stark-faction",
+        "cw-rogers-faction",
+        "steve-rogers",
+        "tony-stark",
+        "bucky-barnes",
+        "sam-wilson",
+        "natasha-romanoff",
+        "wanda-maximoff",
+        "vision",
+        "james-rhodes",
+        "clint-barton",
+        "tchalla",
+        "peter-parker",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rogers-zemo-warning"
+      ]
+    },
+    {
+      "id": "cw-lang-shield-recovery",
+      "type": "recovery",
+      "description": "Lang helps recover Rogers's shield from Spider-Man.",
+      "participants": [
+        "scott-lang",
+        "steve-rogers",
+        "peter-parker",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "partOf": [
+        "cw-airport-battle"
+      ]
+    },
+    {
+      "id": "cw-parker-barnes-wilson-fight",
+      "type": "combat",
+      "description": "Spider-Man confronts Barnes and Wilson.",
+      "participants": [
+        "peter-parker",
+        "bucky-barnes",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "partOf": [
+        "cw-airport-battle"
+      ]
+    },
+    {
+      "id": "cw-redwing-parker-intervention",
+      "type": "combat",
+      "description": "Wilson uses Redwing to interfere with Spider-Man during their fight.",
+      "participants": [
+        "sam-wilson",
+        "cw-redwing",
+        "peter-parker"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-parker-barnes-wilson-fight"
+      ]
+    },
+    {
+      "id": "cw-rogers-panther-fight",
+      "type": "combat",
+      "description": "Rogers fights T'Challa to protect Barnes.",
+      "participants": [
+        "steve-rogers",
+        "tchalla",
+        "captain-america-vibranium-shield",
+        "cw-black-panther-suit"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "partOf": [
+        "cw-airport-battle"
+      ]
+    },
+    {
+      "id": "cw-barton-romanoff-fight",
+      "type": "combat",
+      "description": "Barton and Romanoff fight while recognising their longstanding friendship.",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "partOf": [
+        "cw-airport-battle"
+      ]
+    },
+    {
+      "id": "cw-wanda-barton-assistance",
+      "type": "combat",
+      "description": "Wanda intervenes in Barton's confrontation.",
+      "participants": [
+        "wanda-maximoff",
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "partOf": [
+        "cw-airport-battle"
+      ]
+    },
+    {
+      "id": "cw-lang-stark-armour-interference",
+      "type": "combat",
+      "description": "Lang interferes with Stark's armour from within.",
+      "participants": [
+        "scott-lang",
+        "tony-stark",
+        "cw-iron-man-mark-xlvi"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "partOf": [
+        "cw-airport-battle"
+      ]
+    },
+    {
+      "id": "cw-stark-lang-expulsion",
+      "type": "intervention",
+      "description": "Stark removes Lang from the armour.",
+      "participants": [
+        "tony-stark",
+        "scott-lang",
+        "cw-iron-man-mark-xlvi"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-lang-stark-armour-interference"
+      ]
+    },
+    {
+      "id": "cw-vision-airport-barrier",
+      "type": "intervention",
+      "description": "Vision attempts to prevent Rogers's team from reaching the aircraft.",
+      "participants": [
+        "vision",
+        "cw-rogers-faction"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-airport-battle"
+      ]
+    },
+    {
+      "id": "cw-rogers-escape-priority",
+      "type": "decision",
+      "description": "Rogers's team decides that reaching Siberia takes priority over everyone escaping.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "sam-wilson",
+        "clint-barton",
+        "wanda-maximoff",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-vision-airport-barrier"
+      ]
+    },
+    {
+      "id": "cw-lang-enlargement",
+      "type": "transformation",
+      "description": "Lang increases his size to distract Stark's team.",
+      "participants": [
+        "scott-lang",
+        "cw-ant-man-suit"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rogers-escape-priority"
+      ]
+    },
+    {
+      "id": "cw-giant-man-engagement",
+      "type": "combat",
+      "description": "Stark's allies attempt to stop the enlarged Lang.",
+      "participants": [
+        "scott-lang",
+        "tony-stark",
+        "james-rhodes",
+        "peter-parker"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-lang-enlargement"
+      ]
+    },
+    {
+      "id": "cw-parker-giant-man-counter",
+      "type": "combat",
+      "description": "Spider-Man helps immobilise Lang, allowing the others to bring him down.",
+      "participants": [
+        "peter-parker",
+        "scott-lang",
+        "tony-stark",
+        "james-rhodes",
+        "cw-spider-man-web-shooters"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-giant-man-engagement"
+      ]
+    },
+    {
+      "id": "cw-lang-incapacitation",
+      "type": "incapacitation",
+      "description": "Lang is incapacitated and returns to ordinary size.",
+      "participants": [
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-parker-giant-man-counter"
+      ]
+    },
+    {
+      "id": "cw-parker-withdrawal",
+      "type": "departure",
+      "description": "Stark directs the injured and exhausted Parker to stop fighting.",
+      "participants": [
+        "peter-parker",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-parker-giant-man-counter"
+      ]
+    },
+    {
+      "id": "cw-rogers-barnes-hangar-arrival",
+      "type": "arrival",
+      "description": "Rogers and Barnes reach the hangar containing the Quinjet.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "cw-airport-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rogers-escape-priority"
+      ]
+    },
+    {
+      "id": "cw-romanoff-panther-intervention",
+      "type": "intervention",
+      "description": "Romanoff prevents T'Challa from stopping Rogers and Barnes.",
+      "participants": [
+        "natasha-romanoff",
+        "tchalla",
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rogers-barnes-hangar-arrival"
+      ]
+    },
+    {
+      "id": "cw-rogers-barnes-departure",
+      "type": "departure",
+      "description": "Rogers and Barnes depart in the Quinjet.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "cw-airport-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-romanoff-panther-intervention"
+      ]
+    },
+    {
+      "id": "cw-stark-rhodes-pursuit",
+      "type": "pursuit",
+      "description": "Stark and Rhodes pursue the escaping aircraft.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "cw-airport-quinjet"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rogers-barnes-departure"
+      ]
+    },
+    {
+      "id": "cw-vision-rhodes-accidental-strike",
+      "type": "attack",
+      "description": "Vision accidentally strikes Rhodes's armour while attempting to stop Wilson.",
+      "participants": [
+        "vision",
+        "james-rhodes",
+        "sam-wilson",
+        "cw-war-machine-armour"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-stark-rhodes-pursuit"
+      ]
+    },
+    {
+      "id": "cw-rhodes-flight-failure",
+      "type": "failure",
+      "description": "Rhodes loses powered flight following the strike.",
+      "participants": [
+        "james-rhodes",
+        "cw-war-machine-armour"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-vision-rhodes-accidental-strike"
+      ]
+    },
+    {
+      "id": "cw-rhodes-fall",
+      "type": "collision",
+      "description": "Rhodes falls to the ground and suffers severe injuries.",
+      "participants": [
+        "james-rhodes",
+        "cw-war-machine-armour"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rhodes-flight-failure"
+      ]
+    },
+    {
+      "id": "cw-stark-rhodes-assistance",
+      "type": "rescue",
+      "description": "Stark reaches the injured Rhodes; Wilson also comes to assist.",
+      "participants": [
+        "tony-stark",
+        "james-rhodes",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rhodes-fall"
+      ]
+    },
+    {
+      "id": "cw-stark-wilson-reaction",
+      "type": "combat",
+      "description": "Stark strikes Wilson in anger following Rhodes's fall.",
+      "participants": [
+        "tony-stark",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-stark-rhodes-assistance"
+      ]
+    },
+    {
+      "id": "cw-airport-detainees-capture",
+      "type": "apprehension",
+      "description": "The remaining members of Rogers's team are taken into custody.",
+      "participants": [
+        "clint-barton",
+        "wanda-maximoff",
+        "sam-wilson",
+        "scott-lang"
+      ],
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rogers-barnes-departure"
+      ],
+      "notes": "Custody is established by subsequent imprisonment; precise individual arrests unshown."
+    }
+  ]
+}

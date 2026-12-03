@@ -1,0 +1,71 @@
+{
+  "events": [
+    {
+      "id": "cw-howard-stark-death",
+      "type": "death",
+      "description": "Barnes kills Howard Stark after the vehicle crash.",
+      "participants": [
+        "bucky-barnes",
+        "howard-stark",
+        "cw-stark-car"
+      ],
+      "evidence": "observed",
+      "time": "1991-12-16",
+      "location": "cw-stark-assassination-road",
+      "follows": [
+        "cw-stark-vehicle-interception"
+      ]
+    },
+    {
+      "id": "cw-maria-stark-death",
+      "type": "death",
+      "description": "Barnes kills Maria Stark after the crash.",
+      "participants": [
+        "bucky-barnes",
+        "maria-stark",
+        "cw-stark-car"
+      ],
+      "evidence": "observed",
+      "time": "1991-12-16",
+      "location": "cw-stark-assassination-road",
+      "follows": [
+        "cw-howard-stark-death"
+      ]
+    },
+    {
+      "id": "cw-stark-killings-recording",
+      "type": "recording",
+      "description": "A surveillance recording captures the killings.",
+      "participants": [
+        "bucky-barnes",
+        "howard-stark",
+        "maria-stark",
+        "cw-stark-assassination-recording"
+      ],
+      "evidence": "observed",
+      "time": "1991-12-16",
+      "location": "cw-stark-assassination-road",
+      "follows": [
+        "cw-stark-vehicle-interception"
+      ],
+      "notes": "Recording existence is depicted; exact camera ownership and recording mechanism not asserted."
+    },
+    {
+      "id": "cw-barnes-serum-delivery",
+      "type": "transfer",
+      "description": "The stolen samples are delivered to HYDRA for its enhancement programme.",
+      "participants": [
+        "bucky-barnes",
+        "cw-super-soldier-serum-samples",
+        "cw-stark-serum-case",
+        "hydra"
+      ],
+      "evidence": "inferred",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-stark-serum-seizure"
+      ],
+      "notes": "Delivery inferred from the subsequent use of the stolen serum; exact date not established."
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "events": [
+    {
+      "id": "cw-ross-heart-attack-account",
+      "type": "account",
+      "description": "Ross recounts a previous heart attack and his changed outlook.",
+      "participants": [
+        "thaddeus-ross",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-ross-compound-arrival"
+      ]
+    },
+    {
+      "id": "cw-ross-avengers-casualty-briefing",
+      "type": "briefing",
+      "description": "Ross presents examples of destruction associated with Avengers operations.",
+      "participants": [
+        "thaddeus-ross",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-ross-compound-arrival"
+      ]
+    },
+    {
+      "id": "cw-accords-presentation",
+      "type": "presentation",
+      "description": "Ross presents the proposed international oversight agreement.",
+      "participants": [
+        "thaddeus-ross",
+        "avengers",
+        "cw-united-nations",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-ross-avengers-casualty-briefing"
+      ]
+    },
+    {
+      "id": "cw-ross-retirement-warning",
+      "type": "warning",
+      "description": "Ross explains that those who refuse the agreement must retire from sanctioned operations.",
+      "participants": [
+        "thaddeus-ross",
+        "avengers",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-accords-presentation"
+      ]
+    },
+    {
+      "id": "cw-avengers-accords-debate",
+      "type": "discussion",
+      "description": "The Avengers debate whether accepting external oversight is justified.",
+      "participants": [
+        "avengers",
+        "tony-stark",
+        "steve-rogers",
+        "natasha-romanoff",
+        "wanda-maximoff",
+        "vision",
+        "james-rhodes",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-accords-presentation"
+      ]
+    },
+    {
+      "id": "cw-vision-escalation-argument",
+      "type": "assertion",
+      "description": "Vision argues that increased power and escalating threats may be causally associated.",
+      "participants": [
+        "vision",
+        "avengers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "partOf": [
+        "cw-avengers-accords-debate"
+      ]
+    },
+    {
+      "id": "cw-stark-oversight-support",
+      "type": "declaration",
+      "description": "Stark supports accepting oversight in response to his past mistakes.",
+      "participants": [
+        "tony-stark",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "partOf": [
+        "cw-avengers-accords-debate"
+      ]
+    },
+    {
+      "id": "cw-rogers-oversight-objection",
+      "type": "objection",
+      "description": "Rogers objects to surrendering independent judgement to political authorities.",
+      "participants": [
+        "steve-rogers",
+        "cw-sokovia-accords"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "partOf": [
+        "cw-avengers-accords-debate"
+      ]
+    },
+    {
+      "id": "cw-zemo-karpov-encounter",
+      "type": "confrontation",
+      "description": "Zemo finds and confronts former HYDRA handler Karpov.",
+      "participants": [
+        "helmut-zemo",
+        "cw-vasily-karpov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-karpov-home"
+    },
+    {
+      "id": "cw-zemo-hydra-file-account",
+      "type": "account",
+      "description": "Zemo explains that he analysed publicly leaked HYDRA records.",
+      "participants": [
+        "helmut-zemo",
+        "cw-vasily-karpov",
+        "natasha-romanoff",
+        "hydra"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-karpov-home",
+      "follows": [
+        "cw-zemo-karpov-encounter"
+      ]
+    },
+    {
+      "id": "cw-zemo-mission-report-demand",
+      "type": "interrogation",
+      "description": "Zemo seeks the report of Barnes's December 1991 mission.",
+      "participants": [
+        "helmut-zemo",
+        "cw-vasily-karpov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-karpov-home",
+      "follows": [
+        "cw-zemo-karpov-encounter"
+      ]
+    },
+    {
+      "id": "cw-karpov-refusal",
+      "type": "refusal",
+      "description": "Karpov refuses to provide the requested information.",
+      "participants": [
+        "cw-vasily-karpov",
+        "helmut-zemo"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-karpov-home",
+      "follows": [
+        "cw-zemo-mission-report-demand"
+      ]
+    },
+    {
+      "id": "cw-karpov-death",
+      "type": "death",
+      "description": "Zemo kills Karpov following the refusal.",
+      "participants": [
+        "helmut-zemo",
+        "cw-vasily-karpov"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-karpov-home",
+      "follows": [
+        "cw-karpov-refusal"
+      ]
+    },
+    {
+      "id": "cw-zemo-notebook-acquisition",
+      "type": "acquisition",
+      "description": "Zemo obtains the HYDRA activation notebook.",
+      "participants": [
+        "helmut-zemo",
+        "cw-winter-soldier-trigger-book"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-karpov-home",
+      "follows": [
+        "cw-karpov-death"
+      ]
+    },
+    {
+      "id": "cw-rogers-peggy-death-notification",
+      "type": "communication",
+      "description": "Rogers receives news that Peggy Carter has died.",
+      "participants": [
+        "steve-rogers",
+        "peggy-carter"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-avengers-accords-debate",
+        "cw-peggy-death"
+      ]
+    },
+    {
+      "id": "cw-peggy-death",
+      "type": "death",
+      "description": "Peggy Carter dies before her funeral.",
+      "participants": [
+        "peggy-carter"
+      ],
+      "evidence": "reported",
+      "time": "2016",
+      "location": "unknown",
+      "notes": "Death reported by message; exact date and location not established here."
+    }
+  ]
+}

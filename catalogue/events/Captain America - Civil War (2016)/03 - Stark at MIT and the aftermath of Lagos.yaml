@@ -1,0 +1,153 @@
+{
+  "events": [
+    {
+      "id": "cw-stark-barf-presentation",
+      "type": "demonstration",
+      "description": "Stark demonstrates technology recreating a memory of his last meeting with his parents.",
+      "participants": [
+        "tony-stark",
+        "cw-barf-system",
+        "howard-stark",
+        "maria-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-mit-auditorium"
+    },
+    {
+      "id": "cw-stark-parent-memory",
+      "type": "recollection",
+      "description": "Stark reconstructs and alters a memory of his last meeting with his parents through BARF.",
+      "participants": [
+        "tony-stark",
+        "howard-stark",
+        "maria-stark",
+        "cw-barf-system"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-mit-auditorium",
+      "partOf": [
+        "cw-stark-barf-presentation"
+      ],
+      "notes": "Recreated and altered memory, not a variant universe or literal historical event."
+    },
+    {
+      "id": "cw-stark-grant-announcement",
+      "type": "declaration",
+      "description": "Stark announces funding for the students' research.",
+      "participants": [
+        "tony-stark",
+        "cw-stark-grant"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-mit-auditorium",
+      "follows": [
+        "cw-stark-barf-presentation"
+      ]
+    },
+    {
+      "id": "cw-sharpe-stark-encounter",
+      "type": "confrontation",
+      "description": "Miriam Sharpe confronts Stark about her son's death in Sokovia.",
+      "participants": [
+        "cw-miriam-sharpe",
+        "tony-stark",
+        "cw-charles-spencer"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-mit-auditorium",
+      "follows": [
+        "cw-stark-grant-announcement"
+      ]
+    },
+    {
+      "id": "cw-sharpe-son-account",
+      "type": "account",
+      "description": "Sharpe describes her son's death while helping in Sokovia.",
+      "participants": [
+        "cw-miriam-sharpe",
+        "cw-charles-spencer",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-mit-auditorium",
+      "follows": [
+        "cw-sharpe-stark-encounter"
+      ]
+    },
+    {
+      "id": "cw-stark-guilt-reaction",
+      "type": "reaction",
+      "description": "Stark is confronted with the human consequences of the Avengers' actions.",
+      "participants": [
+        "tony-stark",
+        "cw-miriam-sharpe",
+        "cw-charles-spencer"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-mit-auditorium",
+      "follows": [
+        "cw-sharpe-son-account"
+      ]
+    },
+    {
+      "id": "cw-lagos-news-coverage",
+      "type": "communication",
+      "description": "News coverage reports the deaths and the Wakandan king's response.",
+      "participants": [
+        "wanda-maximoff",
+        "steve-rogers",
+        "tchaka",
+        "wakanda"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-lagos-civilian-deaths"
+      ]
+    },
+    {
+      "id": "cw-rogers-wanda-reassurance",
+      "type": "discussion",
+      "description": "Rogers attempts to reassure Wanda while acknowledging his own role in the outcome.",
+      "participants": [
+        "steve-rogers",
+        "wanda-maximoff"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-lagos-news-coverage"
+      ]
+    },
+    {
+      "id": "cw-ross-compound-arrival",
+      "type": "arrival",
+      "description": "Secretary Ross arrives to address the Avengers.",
+      "participants": [
+        "thaddeus-ross",
+        "avengers",
+        "tony-stark",
+        "steve-rogers",
+        "natasha-romanoff",
+        "wanda-maximoff",
+        "vision",
+        "james-rhodes",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-rogers-wanda-reassurance"
+      ]
+    }
+  ]
+}

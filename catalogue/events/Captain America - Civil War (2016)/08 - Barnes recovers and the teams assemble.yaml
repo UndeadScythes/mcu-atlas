@@ -1,0 +1,404 @@
+{
+  "events": [
+    {
+      "id": "cw-barnes-consciousness-return",
+      "type": "recovery",
+      "description": "Barnes regains consciousness and recognises Rogers.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers",
+        "sam-wilson"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ant-man-barnes-restraint-site",
+      "follows": [
+        "am-barnes-restraint"
+      ],
+      "notes": "The restraint is already authored in Ant-Man credits; use the same occurrence IDs."
+    },
+    {
+      "id": "cw-barnes-zemo-disclosure",
+      "type": "disclosure",
+      "description": "Barnes explains that the interviewer was seeking the Siberian facility.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers",
+        "sam-wilson",
+        "helmut-zemo"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ant-man-barnes-restraint-site",
+      "follows": [
+        "cw-barnes-consciousness-return"
+      ]
+    },
+    {
+      "id": "cw-barnes-squad-account",
+      "type": "account",
+      "description": "Barnes describes the other enhanced operatives created using the stolen serum.",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers",
+        "sam-wilson",
+        "cw-winter-soldier-squad",
+        "cw-super-soldier-serum-samples"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ant-man-barnes-restraint-site",
+      "follows": [
+        "cw-barnes-zemo-disclosure"
+      ]
+    },
+    {
+      "id": "cw-rogers-siberia-plan",
+      "type": "planning",
+      "description": "Rogers decides the group must reach Siberia before Zemo.",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "ant-man-barnes-restraint-site",
+      "follows": [
+        "cw-barnes-squad-account"
+      ]
+    },
+    {
+      "id": "cw-ross-stark-deadline",
+      "type": "order",
+      "description": "Ross gives Stark a short period to apprehend Rogers and Barnes.",
+      "participants": [
+        "thaddeus-ross",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-barnes-custody-escape"
+      ]
+    },
+    {
+      "id": "cw-stark-recruitment-plan",
+      "type": "planning",
+      "description": "Stark prepares a team to intercept Rogers.",
+      "participants": [
+        "tony-stark",
+        "natasha-romanoff",
+        "james-rhodes",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-ross-stark-deadline"
+      ]
+    },
+    {
+      "id": "cw-romanoff-tchalla-recruitment",
+      "type": "agreement",
+      "description": "Romanoff enlists T'Challa in the operation.",
+      "participants": [
+        "natasha-romanoff",
+        "tchalla"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-jctc-facility",
+      "follows": [
+        "cw-stark-recruitment-plan"
+      ]
+    },
+    {
+      "id": "cw-stark-parker-visit",
+      "type": "visit",
+      "description": "Stark visits Peter Parker at his home in Queens.",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "may-parker"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-stark-recruitment-plan"
+      ]
+    },
+    {
+      "id": "cw-stark-may-cover-story",
+      "type": "deception",
+      "description": "Stark uses a supposed grant opportunity to explain his visit.",
+      "participants": [
+        "tony-stark",
+        "may-parker",
+        "peter-parker"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-stark-parker-visit"
+      ]
+    },
+    {
+      "id": "cw-stark-parker-identity-disclosure",
+      "type": "disclosure",
+      "description": "Stark reveals that he knows Peter is Spider-Man.",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "cw-spider-man-homemade-suit",
+        "cw-spider-man-web-shooters"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-stark-parker-visit"
+      ]
+    },
+    {
+      "id": "cw-parker-ability-account",
+      "type": "account",
+      "description": "Peter explains his abilities and how recently he acquired them.",
+      "participants": [
+        "peter-parker",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-stark-parker-identity-disclosure"
+      ]
+    },
+    {
+      "id": "cw-parker-responsibility-account",
+      "type": "account",
+      "description": "Peter explains why he intervenes when he can prevent harm.",
+      "participants": [
+        "peter-parker",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-parker-ability-account"
+      ]
+    },
+    {
+      "id": "cw-parker-recruitment",
+      "type": "agreement",
+      "description": "Stark recruits Peter to assist his team.",
+      "participants": [
+        "tony-stark",
+        "peter-parker"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-parker-apartment",
+      "follows": [
+        "cw-parker-responsibility-account"
+      ]
+    },
+    {
+      "id": "cw-spider-man-suit-transfer",
+      "type": "transfer",
+      "description": "Stark provides Peter with improved Spider-Man equipment.",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "cw-spider-man-stark-suit"
+      ],
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-parker-recruitment"
+      ]
+    },
+    {
+      "id": "cw-barton-compound-arrival",
+      "type": "arrival",
+      "description": "Barton comes to the compound to recruit Wanda.",
+      "participants": [
+        "clint-barton",
+        "wanda-maximoff",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-rogers-siberia-plan"
+      ]
+    },
+    {
+      "id": "cw-barton-vision-confrontation",
+      "type": "combat",
+      "description": "Barton attempts to get Wanda past Vision.",
+      "participants": [
+        "clint-barton",
+        "vision"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-barton-compound-arrival"
+      ]
+    },
+    {
+      "id": "cw-wanda-vision-intervention",
+      "type": "combat",
+      "description": "Wanda uses her abilities to overcome Vision's attempt to prevent her leaving.",
+      "participants": [
+        "wanda-maximoff",
+        "vision",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-barton-vision-confrontation"
+      ]
+    },
+    {
+      "id": "cw-wanda-barton-departure",
+      "type": "departure",
+      "description": "Wanda leaves the compound with Barton.",
+      "participants": [
+        "wanda-maximoff",
+        "clint-barton"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "avengers-compound",
+      "follows": [
+        "cw-wanda-vision-intervention"
+      ]
+    },
+    {
+      "id": "cw-sharon-equipment-return",
+      "type": "transfer",
+      "description": "Sharon returns Rogers and Wilson's confiscated equipment.",
+      "participants": [
+        "sharon-carter",
+        "steve-rogers",
+        "sam-wilson",
+        "captain-america-vibranium-shield",
+        "cw-falcon-wingpack",
+        "cw-rogers-gear"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-rogers-equipment-seizure"
+      ],
+      "notes": "Wingpack continuity with the Ant-Man equipment is unconfirmed."
+    },
+    {
+      "id": "cw-rogers-sharon-kiss",
+      "type": "activity",
+      "description": "Rogers and Sharon kiss after the equipment transfer.",
+      "participants": [
+        "steve-rogers",
+        "sharon-carter"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "cw-sharon-equipment-return"
+      ]
+    },
+    {
+      "id": "cw-lang-recruitment",
+      "type": "agreement",
+      "description": "Lang agrees to assist Rogers's team.",
+      "participants": [
+        "scott-lang",
+        "clint-barton",
+        "sam-wilson",
+        "steve-rogers"
+      ],
+      "evidence": "inferred",
+      "time": "2016",
+      "location": "unknown",
+      "follows": [
+        "am-falcon-ant-man-suggestion",
+        "cw-rogers-siberia-plan"
+      ]
+    },
+    {
+      "id": "cw-rogers-lang-meeting",
+      "type": "meeting",
+      "description": "Lang meets Rogers and the others before the airport confrontation.",
+      "participants": [
+        "steve-rogers",
+        "scott-lang",
+        "clint-barton",
+        "wanda-maximoff",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-lang-recruitment"
+      ]
+    },
+    {
+      "id": "cw-rogers-faction-assembly",
+      "type": "formation",
+      "description": "Rogers's group assembles to reach Siberia.",
+      "participants": [
+        "cw-rogers-faction",
+        "steve-rogers",
+        "sam-wilson",
+        "bucky-barnes",
+        "clint-barton",
+        "wanda-maximoff",
+        "scott-lang"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-rogers-lang-meeting"
+      ]
+    },
+    {
+      "id": "cw-stark-faction-assembly",
+      "type": "formation",
+      "description": "Stark's group assembles to intercept Rogers.",
+      "participants": [
+        "cw-stark-faction",
+        "tony-stark",
+        "james-rhodes",
+        "natasha-romanoff",
+        "vision",
+        "tchalla",
+        "peter-parker"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-leipzig-airport",
+      "follows": [
+        "cw-parker-recruitment",
+        "cw-romanoff-tchalla-recruitment"
+      ]
+    }
+  ]
+}

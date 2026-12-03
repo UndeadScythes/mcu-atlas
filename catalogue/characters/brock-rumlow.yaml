@@ -2,5 +2,9 @@
   "id": "brock-rumlow",
   "type": "character",
   "name": "Brock Rumlow",
-  "universe": "sacred"
+  "universe": "sacred",
+  "death": "cw-rumlow-death",
+  "aliases": [
+    "Crossbones"
+  ]
 }

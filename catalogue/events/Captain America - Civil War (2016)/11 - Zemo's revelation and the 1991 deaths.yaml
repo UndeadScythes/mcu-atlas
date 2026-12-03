@@ -1,0 +1,296 @@
+{
+  "events": [
+    {
+      "id": "cw-winter-soldier-deaths-discovery",
+      "type": "discovery",
+      "description": "The group discovers the additional Winter Soldiers dead in their chambers.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "bucky-barnes",
+        "cw-winter-soldier-squad",
+        "cw-siberian-stasis-chambers"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-siberia-truce",
+        "cw-winter-soldier-squad-killings"
+      ]
+    },
+    {
+      "id": "cw-zemo-squad-killings-account",
+      "type": "account",
+      "description": "Zemo explains that he killed the other Winter Soldiers instead of activating them.",
+      "participants": [
+        "helmut-zemo",
+        "cw-winter-soldier-squad"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-winter-soldier-deaths-discovery",
+        "cw-winter-soldier-squad-killings"
+      ]
+    },
+    {
+      "id": "cw-zemo-revelation",
+      "type": "disclosure",
+      "description": "Zemo reveals that the facility and its recording are central to his plan.",
+      "participants": [
+        "helmut-zemo",
+        "tony-stark",
+        "steve-rogers",
+        "bucky-barnes",
+        "cw-stark-assassination-recording"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-winter-soldier-deaths-discovery"
+      ]
+    },
+    {
+      "id": "cw-stark-recording-viewing",
+      "type": "viewing",
+      "description": "Stark watches the recording of his parents' deaths.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "bucky-barnes",
+        "helmut-zemo",
+        "cw-stark-assassination-recording",
+        "howard-stark",
+        "maria-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-zemo-revelation"
+      ]
+    },
+    {
+      "id": "cw-stark-rogers-knowledge-question",
+      "type": "question",
+      "description": "Stark asks Rogers whether he knew the truth about his parents' deaths.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "howard-stark",
+        "maria-stark",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-stark-recording-viewing"
+      ]
+    },
+    {
+      "id": "cw-rogers-knowledge-admission",
+      "type": "disclosure",
+      "description": "Rogers admits knowing that the deaths were not an accident.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark",
+        "howard-stark",
+        "maria-stark",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-stark-rogers-knowledge-question",
+        "ws-stark-death-hydra-suggestion"
+      ],
+      "notes": "Rogers admits knowledge that the deaths were not accidental but denies knowing Barnes was responsible; prior Zola disclosure is recorded separately."
+    },
+    {
+      "id": "cw-stark-barnes-retaliation",
+      "type": "combat",
+      "description": "Stark attacks Barnes in anger.",
+      "participants": [
+        "tony-stark",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-rogers-knowledge-admission"
+      ]
+    },
+    {
+      "id": "cw-rogers-barnes-protection",
+      "type": "intervention",
+      "description": "Rogers intervenes to protect Barnes.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "tony-stark"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-stark-barnes-retaliation"
+      ]
+    },
+    {
+      "id": "cw-siberia-avengers-fight",
+      "type": "combat",
+      "description": "Rogers and Barnes fight Stark as their alliance collapses.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes",
+        "tony-stark",
+        "captain-america-vibranium-shield",
+        "winter-soldier-bucky-arm",
+        "cw-iron-man-mark-xlvi"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-rogers-barnes-protection"
+      ]
+    },
+    {
+      "id": "cw-stark-barnes-arm-destruction",
+      "type": "destruction",
+      "description": "Stark destroys Barnes's cybernetic arm during the confrontation.",
+      "participants": [
+        "tony-stark",
+        "bucky-barnes",
+        "winter-soldier-bucky-arm"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-siberia-avengers-fight"
+      ]
+    },
+    {
+      "id": "cw-rogers-stark-final-fight",
+      "type": "combat",
+      "description": "Rogers continues fighting Stark after Barnes is incapacitated.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark",
+        "captain-america-vibranium-shield",
+        "cw-iron-man-mark-xlvi"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-stark-barnes-arm-destruction"
+      ]
+    },
+    {
+      "id": "cw-rogers-armour-disablement",
+      "type": "damage",
+      "description": "Rogers disables Stark's armour, ending their fight.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark",
+        "captain-america-vibranium-shield",
+        "cw-iron-man-mark-xlvi"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-rogers-stark-final-fight"
+      ]
+    },
+    {
+      "id": "cw-stark-shield-claim",
+      "type": "assertion",
+      "description": "Stark challenges Rogers's right to retain the shield made by his father.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "howard-stark",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-rogers-armour-disablement"
+      ]
+    },
+    {
+      "id": "cw-rogers-shield-abandonment",
+      "type": "disposal",
+      "description": "Rogers leaves the shield behind as he departs with Barnes.",
+      "participants": [
+        "steve-rogers",
+        "tony-stark",
+        "captain-america-vibranium-shield"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-stark-shield-claim"
+      ]
+    },
+    {
+      "id": "cw-rogers-barnes-base-departure",
+      "type": "departure",
+      "description": "Rogers helps Barnes leave the facility.",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "evidence": "observed",
+      "time": "2016",
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-rogers-shield-abandonment"
+      ]
+    },
+    {
+      "id": "cw-stark-barnes-memory-account",
+      "type": "account",
+      "description": "Barnes states that he remembers his victims when Stark asks him about his parents.",
+      "participants": [
+        "bucky-barnes",
+        "tony-stark",
+        "howard-stark",
+        "maria-stark"
+      ],
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-siberia-avengers-fight"
+      ],
+      "evidence": "observed",
+      "time": "2016"
+    },
+    {
+      "id": "cw-stark-friday-combat-analysis",
+      "type": "analysis",
+      "description": "Stark asks FRIDAY to analyse Rogers's fighting pattern during their confrontation.",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "friday-ai"
+      ],
+      "location": "cw-siberian-hydra-base",
+      "follows": [
+        "cw-rogers-stark-final-fight"
+      ],
+      "evidence": "observed",
+      "time": "2016"
+    }
+  ]
+}

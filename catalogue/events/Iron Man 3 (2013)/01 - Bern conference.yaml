@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "id": "maya-hansen",
+      "type": "character",
+      "name": "Maya Hansen"
+    },
+    {
+      "id": "aldrich-killian",
+      "type": "character",
+      "name": "Aldrich Killian"
+    }
+  ],
+  "events": [
+    {
+      "id": "im3-bern-conference",
+      "type": "attendance",
+      "description": "Tony Stark attends the scientific conference in Bern.",
+      "participants": [
+        "tony-stark"
+      ],
+      "location": "bern",
+      "time": "1999",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-bern-hansen-encounter",
+      "type": "encounter",
+      "description": "Stark meets Maya Hansen.",
+      "participants": [
+        "tony-stark",
+        "maya-hansen"
+      ],
+      "location": "bern",
+      "time": "1999",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-bern-killian-proposal",
+      "type": "proposal",
+      "description": "Killian approaches Stark with a proposal involving Advanced Idea Mechanics.",
+      "participants": [
+        "aldrich-killian",
+        "tony-stark"
+      ],
+      "location": "bern",
+      "time": "1999",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-bern-rooftop-arrangement",
+      "type": "agreement",
+      "description": "Stark tells Killian to meet him on the roof.",
+      "participants": [
+        "tony-stark",
+        "aldrich-killian"
+      ],
+      "location": "bern",
+      "time": "1999",
+      "evidence": "observed",
+      "follows": [
+        "im3-bern-killian-proposal"
+      ]
+    },
+    {
+      "id": "im3-bern-extremis-demonstration",
+      "type": "demonstration",
+      "description": "Hansen shows Stark her experimental regenerative research using a plant.",
+      "participants": [
+        "maya-hansen",
+        "tony-stark"
+      ],
+      "location": "bern",
+      "time": "1999",
+      "evidence": "observed"
+    },
+    {
+      "id": "im3-bern-plant-explosion",
+      "type": "explosion",
+      "description": "The experimental plant explodes.",
+      "participants": [
+        "maya-hansen",
+        "tony-stark"
+      ],
+      "location": "bern",
+      "time": "1999",
+      "evidence": "observed",
+      "follows": [
+        "im3-bern-extremis-demonstration"
+      ]
+    },
+    {
+      "id": "im3-bern-killian-waits",
+      "type": "waiting",
+      "description": "Killian waits on the roof for Stark, who does not arrive.",
+      "participants": [
+        "aldrich-killian",
+        "tony-stark"
+      ],
+      "location": "bern",
+      "time": "1999",
+      "evidence": "observed",
+      "follows": [
+        "im3-bern-rooftop-arrangement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "events": [
+    {
+      "id": "gotg-morag-arrival",
+      "type": "arrival",
+      "description": "Quill reaches the abandoned planet Morag.",
+      "participants": [
+        "peter-quill",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag"
+    },
+    {
+      "id": "gotg-morag-survey",
+      "type": "investigation",
+      "description": "Quill scans the ruins to reconstruct the route to the temple.",
+      "participants": [
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag",
+      "follows": [
+        "gotg-morag-arrival"
+      ]
+    },
+    {
+      "id": "gotg-morag-music",
+      "type": "activity",
+      "description": "Quill listens to music and dances while crossing the ruins.",
+      "participants": [
+        "peter-quill",
+        "quill-walkman",
+        "awesome-mix-vol-1"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag",
+      "follows": [
+        "gotg-morag-survey"
+      ]
+    },
+    {
+      "id": "gotg-morag-creature-encounter",
+      "type": "encounter",
+      "description": "Quill encounters small creatures as he enters the ruins.",
+      "participants": [
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag",
+      "follows": [
+        "gotg-morag-music"
+      ]
+    },
+    {
+      "id": "gotg-temple-entry",
+      "type": "arrival",
+      "description": "Quill enters the chamber holding the Orb.",
+      "participants": [
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag-orb-temple",
+      "follows": [
+        "gotg-morag-survey"
+      ]
+    },
+    {
+      "id": "gotg-orb-extraction",
+      "type": "acquisition",
+      "description": "Quill uses a device to extract the Orb from its containment field.",
+      "participants": [
+        "peter-quill",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag-orb-temple",
+      "follows": [
+        "gotg-temple-entry",
+        "gotg-orb-initial-containment"
+      ]
+    },
+    {
+      "id": "gotg-korath-arrival",
+      "type": "arrival",
+      "description": "Korath and his soldiers enter the chamber.",
+      "participants": [
+        "korath",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag-orb-temple",
+      "follows": [
+        "gotg-orb-extraction"
+      ]
+    },
+    {
+      "id": "gotg-korath-interrogation",
+      "type": "interrogation",
+      "description": "Korath questions Quill about his identity and the Orb.",
+      "participants": [
+        "korath",
+        "peter-quill",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag-orb-temple",
+      "follows": [
+        "gotg-korath-arrival"
+      ]
+    },
+    {
+      "id": "gotg-quill-star-lord-claim",
+      "type": "assertion",
+      "description": "Quill introduces himself by his outlaw alias.",
+      "participants": [
+        "peter-quill",
+        "korath"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag-orb-temple",
+      "follows": [
+        "gotg-korath-interrogation"
+      ]
+    },
+    {
+      "id": "gotg-morag-fight",
+      "type": "combat",
+      "description": "Quill fights his way out while retaining the Orb.",
+      "participants": [
+        "peter-quill",
+        "korath",
+        "ronan-forces",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag-orb-temple",
+      "follows": [
+        "gotg-korath-interrogation"
+      ]
+    },
+    {
+      "id": "gotg-quill-morag-flight",
+      "type": "escape",
+      "description": "Quill boards the Milano and escapes the pursuing soldiers.",
+      "participants": [
+        "peter-quill",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag",
+      "follows": [
+        "gotg-morag-fight"
+      ]
+    },
+    {
+      "id": "gotg-bereet-discovery",
+      "type": "discovery",
+      "description": "Quill discovers Bereet is still aboard his ship.",
+      "participants": [
+        "peter-quill",
+        "bereet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-quill-morag-flight"
+      ]
+    },
+    {
+      "id": "gotg-yondu-morag-arrival",
+      "type": "arrival",
+      "description": "Yondu and his crew arrive and discover the Orb has already been taken.",
+      "participants": [
+        "yondu-udonta",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "morag",
+      "follows": [
+        "gotg-orb-extraction"
+      ]
+    },
+    {
+      "id": "gotg-yondu-quill-call",
+      "type": "communication",
+      "description": "Yondu contacts Quill and demands that he surrender the Orb.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-yondu-morag-arrival"
+      ]
+    },
+    {
+      "id": "gotg-quill-deal-rejection",
+      "type": "refusal",
+      "description": "Quill refuses and terminates the conversation.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-yondu-quill-call"
+      ]
+    },
+    {
+      "id": "gotg-yondu-bounty",
+      "type": "offer",
+      "description": "Yondu places a bounty on Quill, specifying that he be taken alive.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-quill-deal-rejection"
+      ]
+    },
+    {
+      "id": "gotg-kraglin-contract-complaint",
+      "type": "discussion",
+      "description": "Kraglin complains about Yondu's failure to deliver Quill as originally contracted.",
+      "participants": [
+        "kraglin-obfonteri",
+        "yondu-udonta",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-yondu-bounty"
+      ]
+    }
+  ]
+}

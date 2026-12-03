@@ -1,0 +1,290 @@
+{
+  "events": [
+    {
+      "id": "gotg-nova-kree-protest",
+      "type": "communication",
+      "description": "Nova Prime asks the Kree government to condemn Ronan's attacks.",
+      "participants": [
+        "irani-rael",
+        "kree-empire",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters"
+    },
+    {
+      "id": "gotg-kree-response",
+      "type": "refusal",
+      "description": "A Kree representative refuses further intervention.",
+      "participants": [
+        "kree-empire",
+        "irani-rael"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-nova-kree-protest"
+      ]
+    },
+    {
+      "id": "gotg-ronan-outpost-attacks",
+      "type": "campaign",
+      "description": "Ronan attacks Xandarian settlements despite the treaty.",
+      "participants": [
+        "ronan",
+        "ronan-forces",
+        "nova-empire"
+      ],
+      "evidence": "reported",
+      "time": "2014",
+      "location": "unknown"
+    },
+    {
+      "id": "gotg-nova-prisoner-intake",
+      "type": "processing",
+      "description": "The Nova Corps records the four prisoners' backgrounds.",
+      "participants": [
+        "nova-corps",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-nova-apprehension"
+      ]
+    },
+    {
+      "id": "gotg-gamora-background-account",
+      "type": "account",
+      "description": "Nova personnel describe Gamora's modifications, adoption and assignment to Ronan.",
+      "participants": [
+        "gamora",
+        "thanos",
+        "nebula",
+        "ronan",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "partOf": [
+        "gotg-nova-prisoner-intake"
+      ]
+    },
+    {
+      "id": "gotg-rocket-background-account",
+      "type": "account",
+      "description": "Nova personnel describe Rocket as the product of prohibited experiments.",
+      "participants": [
+        "rocket",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "partOf": [
+        "gotg-nova-prisoner-intake"
+      ]
+    },
+    {
+      "id": "gotg-quill-background-account",
+      "type": "account",
+      "description": "Nova personnel describe Quill's origin and upbringing among the Ravagers.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "yondu-ravagers",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "partOf": [
+        "gotg-nova-prisoner-intake"
+      ]
+    },
+    {
+      "id": "gotg-groot-background-account",
+      "type": "account",
+      "description": "Nova personnel describe Groot's association with Rocket.",
+      "participants": [
+        "groot",
+        "rocket",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "partOf": [
+        "gotg-nova-prisoner-intake"
+      ]
+    },
+    {
+      "id": "gotg-kyln-transfer",
+      "type": "journey",
+      "description": "The four are transferred to the Kyln prison.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-nova-prisoner-intake"
+      ]
+    },
+    {
+      "id": "gotg-rocket-escape-history",
+      "type": "account",
+      "description": "Rocket claims to have escaped twenty-two earlier prisons.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-transfer"
+      ]
+    },
+    {
+      "id": "gotg-gamora-betrayal-disclosure",
+      "type": "disclosure",
+      "description": "Gamora explains she intended to sell the Orb to a third party rather than give it to Ronan.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "rocket",
+        "groot",
+        "ronan",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-transfer"
+      ]
+    },
+    {
+      "id": "gotg-walkman-confiscation",
+      "type": "seizure",
+      "description": "A guard takes possession of Quill's music player and listens to it.",
+      "participants": [
+        "peter-quill",
+        "kyln-walkman-guard",
+        "quill-walkman",
+        "awesome-mix-vol-1"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-transfer"
+      ]
+    },
+    {
+      "id": "gotg-quill-guard-confrontation",
+      "type": "confrontation",
+      "description": "Quill objects to the guard using his belongings.",
+      "participants": [
+        "peter-quill",
+        "kyln-walkman-guard",
+        "quill-walkman"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-walkman-confiscation"
+      ]
+    },
+    {
+      "id": "gotg-quill-guard-punishment",
+      "type": "assault",
+      "description": "The guard subdues Quill for protesting.",
+      "participants": [
+        "peter-quill",
+        "kyln-walkman-guard"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-quill-guard-confrontation"
+      ]
+    },
+    {
+      "id": "gotg-prisoner-gamora-threats",
+      "type": "threat",
+      "description": "Prisoners threaten Gamora for her association with Ronan.",
+      "participants": [
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-transfer"
+      ]
+    },
+    {
+      "id": "gotg-prisoner-quill-threat",
+      "type": "threat",
+      "description": "An inmate threatens Quill.",
+      "participants": [
+        "peter-quill",
+        "moloka-dar"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-transfer"
+      ]
+    },
+    {
+      "id": "gotg-groot-prisoner-deterrence",
+      "type": "intervention",
+      "description": "Groot and Rocket deter the inmate and declare Quill under their protection.",
+      "participants": [
+        "groot",
+        "rocket",
+        "peter-quill",
+        "moloka-dar"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-prisoner-quill-threat"
+      ]
+    },
+    {
+      "id": "gotg-groot-arm-recovery",
+      "type": "recovery",
+      "description": "Groot's damaged limbs regenerate following the plaza fight.",
+      "participants": [
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-groot-arm-severance"
+      ]
+    }
+  ]
+}

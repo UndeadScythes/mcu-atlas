@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "id": "gotg-group-plan-discussion",
+      "type": "discussion",
+      "description": "The group debates whether and how to confront Ronan.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-group-ravager-reunion"
+      ]
+    },
+    {
+      "id": "gotg-quill-resistance-appeal",
+      "type": "appeal",
+      "description": "Quill asks the others to risk their lives to protect Xandar.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-group-plan-discussion"
+      ]
+    },
+    {
+      "id": "gotg-gamora-commitment",
+      "type": "agreement",
+      "description": "Gamora agrees to fight alongside Quill.",
+      "participants": [
+        "gamora",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-quill-resistance-appeal"
+      ]
+    },
+    {
+      "id": "gotg-drax-commitment",
+      "type": "agreement",
+      "description": "Drax commits to the effort.",
+      "participants": [
+        "drax",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-gamora-commitment"
+      ]
+    },
+    {
+      "id": "gotg-groot-commitment",
+      "type": "agreement",
+      "description": "Groot pledges his support.",
+      "participants": [
+        "groot",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-drax-commitment"
+      ]
+    },
+    {
+      "id": "gotg-rocket-commitment",
+      "type": "agreement",
+      "description": "Rocket reluctantly agrees to remain with the group.",
+      "participants": [
+        "rocket",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-groot-commitment"
+      ]
+    },
+    {
+      "id": "gotg-guardians-commitment",
+      "type": "formation",
+      "description": "The five collectively commit to protecting Xandar rather than pursuing personal gain.",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-rocket-commitment"
+      ]
+    },
+    {
+      "id": "gotg-dark-aster-plan",
+      "type": "planning",
+      "description": "The group and Ravagers plan to infiltrate the Dark Aster and confront Ronan.",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "yondu-udonta",
+        "rocket-hadron-enforcer"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-guardians-commitment"
+      ]
+    },
+    {
+      "id": "gotg-gamora-security-plan",
+      "type": "planning",
+      "description": "Gamora explains how to reach Ronan by disabling his ship's security doors.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "rocket",
+        "drax",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "partOf": [
+        "gotg-dark-aster-plan"
+      ]
+    },
+    {
+      "id": "gotg-quill-nova-warning",
+      "type": "communication",
+      "description": "Quill sends Dey a warning about Ronan and the Stone.",
+      "participants": [
+        "peter-quill",
+        "rhomann-dey",
+        "nova-corps",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-dark-aster-plan"
+      ]
+    },
+    {
+      "id": "gotg-dey-warning-relay",
+      "type": "communication",
+      "description": "Dey relays Quill's warning to Nova Prime.",
+      "participants": [
+        "rhomann-dey",
+        "irani-rael",
+        "peter-quill",
+        "ronan",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-quill-nova-warning"
+      ]
+    },
+    {
+      "id": "gotg-nova-defence-mobilisation",
+      "type": "deployment",
+      "description": "Nova Prime mobilises the Nova Corps to defend Xandar.",
+      "participants": [
+        "irani-rael",
+        "rhomann-dey",
+        "garthan-saal",
+        "nova-corps",
+        "nova-corps-xandar-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-dey-warning-relay"
+      ]
+    },
+    {
+      "id": "gotg-ravager-fleet-approach",
+      "type": "journey",
+      "description": "The Ravager fleet approaches Xandar with the Guardians.",
+      "participants": [
+        "yondu-udonta",
+        "yondu-ravagers",
+        "ravager-xandar-fleet",
+        "guardians-of-the-galaxy"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-dark-aster-plan"
+      ]
+    }
+  ]
+}

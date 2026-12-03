@@ -1,0 +1,158 @@
+{
+  "events": [
+    {
+      "id": "gotg-hospital-wait",
+      "type": "waiting",
+      "description": "Peter listens to his mother's music outside her hospital room.",
+      "participants": [
+        "peter-quill",
+        "meredith-quill",
+        "quill-walkman",
+        "awesome-mix-vol-1"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "quill-missouri-hospital"
+    },
+    {
+      "id": "gotg-grandfather-summons",
+      "type": "communication",
+      "description": "Peter's grandfather brings him to his mother's bedside.",
+      "participants": [
+        "quill-grandfather",
+        "peter-quill",
+        "meredith-quill"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "quill-missouri-hospital",
+      "follows": [
+        "gotg-hospital-wait"
+      ]
+    },
+    {
+      "id": "gotg-meredith-father-account",
+      "type": "account",
+      "description": "Meredith describes Peter's absent father in affectionate, figurative terms.",
+      "participants": [
+        "meredith-quill",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "quill-missouri-hospital",
+      "follows": [
+        "gotg-grandfather-summons"
+      ]
+    },
+    {
+      "id": "gotg-meredith-gift",
+      "type": "transfer",
+      "description": "Meredith gives Peter a wrapped present to open after her death.",
+      "participants": [
+        "meredith-quill",
+        "peter-quill",
+        "meredith-final-gift",
+        "awesome-mix-vol-2"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "quill-missouri-hospital",
+      "follows": [
+        "gotg-grandfather-summons"
+      ]
+    },
+    {
+      "id": "gotg-meredith-hand-offer",
+      "type": "request",
+      "description": "Meredith asks Peter to take her hand.",
+      "participants": [
+        "meredith-quill",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "quill-missouri-hospital",
+      "follows": [
+        "gotg-meredith-gift"
+      ]
+    },
+    {
+      "id": "gotg-meredith-death",
+      "type": "death",
+      "description": "Meredith dies before Peter accepts her hand.",
+      "participants": [
+        "meredith-quill",
+        "peter-quill",
+        "quill-grandfather"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "quill-missouri-hospital",
+      "follows": [
+        "gotg-meredith-hand-offer"
+      ]
+    },
+    {
+      "id": "gotg-grandfather-comfort",
+      "type": "intervention",
+      "description": "Peter's grandfather takes the distraught child out of the room.",
+      "participants": [
+        "quill-grandfather",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "quill-missouri-hospital",
+      "follows": [
+        "gotg-meredith-death"
+      ]
+    },
+    {
+      "id": "gotg-peter-hospital-flight",
+      "type": "departure",
+      "description": "Peter runs out of the hospital.",
+      "participants": [
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "quill-missouri-hospital",
+      "follows": [
+        "gotg-grandfather-comfort"
+      ]
+    },
+    {
+      "id": "gotg-peter-abduction",
+      "type": "abduction",
+      "description": "A Ravager ship takes Peter from Earth shortly after his mother's death.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "1988",
+      "location": "earth",
+      "follows": [
+        "gotg-peter-hospital-flight"
+      ]
+    },
+    {
+      "id": "gotg-peter-retention",
+      "type": "decision",
+      "description": "Yondu retains the child instead of delivering him to the party who commissioned the retrieval.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "yondu-ravagers"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "gotg-peter-abduction"
+      ],
+      "notes": "The specific client is not named in this film."
+    }
+  ]
+}

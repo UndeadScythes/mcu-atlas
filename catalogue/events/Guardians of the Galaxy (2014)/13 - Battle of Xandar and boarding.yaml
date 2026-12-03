@@ -1,0 +1,333 @@
+{
+  "events": [
+    {
+      "id": "gotg-xandar-battle",
+      "type": "battle",
+      "description": "The Guardians, Ravagers and Nova Corps oppose Ronan's attack.",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "nova-corps",
+        "yondu-ravagers",
+        "ronan-forces",
+        "ronan",
+        "power-stone",
+        "nova-corps-xandar-fleet",
+        "ravager-xandar-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-ravager-fleet-approach",
+        "gotg-nova-defence-mobilisation"
+      ]
+    },
+    {
+      "id": "gotg-dark-aster-arrival",
+      "type": "arrival",
+      "description": "Ronan's flagship approaches the city.",
+      "participants": [
+        "ronan",
+        "ronan-forces",
+        "dark-aster",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "partOf": [
+        "gotg-xandar-battle"
+      ]
+    },
+    {
+      "id": "gotg-ravager-engagement",
+      "type": "combat",
+      "description": "Ravager pilots engage Ronan's defenders.",
+      "participants": [
+        "yondu-udonta",
+        "yondu-ravagers",
+        "ravager-xandar-fleet",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "partOf": [
+        "gotg-xandar-battle"
+      ]
+    },
+    {
+      "id": "gotg-rocket-breach",
+      "type": "attack",
+      "description": "Rocket and the Ravagers open a breach for the boarding party.",
+      "participants": [
+        "rocket",
+        "ravager-xandar-fleet",
+        "dark-aster"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "partOf": [
+        "gotg-xandar-battle"
+      ]
+    },
+    {
+      "id": "gotg-guardians-boarding",
+      "type": "boarding",
+      "description": "The Milano enters the Dark Aster through the breach.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "groot",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-rocket-breach"
+      ]
+    },
+    {
+      "id": "gotg-ronan-surface-order",
+      "type": "order",
+      "description": "Ronan orders his ship to continue toward the surface.",
+      "participants": [
+        "ronan",
+        "ronan-forces",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-dark-aster-arrival"
+      ]
+    },
+    {
+      "id": "gotg-nova-blockade-order",
+      "type": "order",
+      "description": "Nova command orders the pilots to form a linked blockade.",
+      "participants": [
+        "irani-rael",
+        "garthan-saal",
+        "nova-corps",
+        "nova-corps-xandar-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-ronan-surface-order"
+      ]
+    },
+    {
+      "id": "gotg-nova-blockade-formation",
+      "type": "formation",
+      "description": "Nova ships connect into a barrier to prevent the flagship reaching the surface.",
+      "participants": [
+        "garthan-saal",
+        "nova-corps",
+        "nova-corps-xandar-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-nova-blockade-order"
+      ]
+    },
+    {
+      "id": "gotg-yondu-craft-crash",
+      "type": "collision",
+      "description": "Yondu's craft crashes during the battle.",
+      "participants": [
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "partOf": [
+        "gotg-xandar-battle"
+      ]
+    },
+    {
+      "id": "gotg-yondu-ground-confrontation",
+      "type": "confrontation",
+      "description": "Ronan's troops surround Yondu after his crash.",
+      "participants": [
+        "yondu-udonta",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-yondu-craft-crash"
+      ]
+    },
+    {
+      "id": "gotg-yondu-arrow-defence",
+      "type": "combat",
+      "description": "Yondu defeats the soldiers with his controlled arrow.",
+      "participants": [
+        "yondu-udonta",
+        "yondu-yaka-arrow",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-yondu-ground-confrontation"
+      ]
+    },
+    {
+      "id": "gotg-groot-light-generation",
+      "type": "manifestation",
+      "description": "Groot emits luminous particles to illuminate the ship's dark interior.",
+      "participants": [
+        "groot",
+        "peter-quill",
+        "gamora",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-guardians-boarding"
+      ]
+    },
+    {
+      "id": "gotg-drax-friendship-declaration",
+      "type": "declaration",
+      "description": "Drax expresses gratitude for the group's acceptance and friendship.",
+      "participants": [
+        "drax",
+        "peter-quill",
+        "gamora",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-groot-light-generation"
+      ]
+    },
+    {
+      "id": "gotg-nebula-guardians-interception",
+      "type": "confrontation",
+      "description": "Nebula confronts the boarding party.",
+      "participants": [
+        "nebula",
+        "gamora",
+        "drax",
+        "peter-quill",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-guardians-boarding"
+      ]
+    },
+    {
+      "id": "gotg-drax-nebula-intervention",
+      "type": "combat",
+      "description": "Drax attacks Nebula after she insults Gamora.",
+      "participants": [
+        "drax",
+        "nebula",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-nebula-guardians-interception"
+      ]
+    },
+    {
+      "id": "gotg-gamora-security-departure",
+      "type": "departure",
+      "description": "Gamora leaves to disable the security doors.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "drax",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-drax-nebula-intervention"
+      ]
+    },
+    {
+      "id": "gotg-necrocraft-city-attack",
+      "type": "attack",
+      "description": "Ronan's pilots begin attacking the city directly.",
+      "participants": [
+        "ronan",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-nova-blockade-formation"
+      ]
+    },
+    {
+      "id": "gotg-nova-blockade-maintenance",
+      "type": "order",
+      "description": "Saal orders the Nova pilots to maintain formation despite attacks below.",
+      "participants": [
+        "garthan-saal",
+        "nova-corps-xandar-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-necrocraft-city-attack"
+      ]
+    },
+    {
+      "id": "gotg-rocket-civilian-defence",
+      "type": "combat",
+      "description": "Rocket directs available pilots to intercept the craft threatening civilians.",
+      "participants": [
+        "rocket",
+        "ravager-xandar-fleet",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-necrocraft-city-attack"
+      ]
+    },
+    {
+      "id": "gotg-city-evacuation",
+      "type": "evacuation",
+      "description": "The city's civilians are evacuated during the battle.",
+      "participants": [
+        "nova-corps"
+      ],
+      "evidence": "reported",
+      "time": "2014",
+      "location": "xandar",
+      "partOf": [
+        "gotg-xandar-battle"
+      ]
+    }
+  ]
+}

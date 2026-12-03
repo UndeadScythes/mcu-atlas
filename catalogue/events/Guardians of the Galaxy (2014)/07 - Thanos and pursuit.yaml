@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "id": "gotg-ronan-thanos-audience",
+      "type": "meeting",
+      "description": "Ronan meets Thanos after Gamora's betrayal.",
+      "participants": [
+        "ronan",
+        "thanos",
+        "the-other",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "sanctuary-thanos",
+      "follows": [
+        "gotg-gamora-betrayal-disclosure"
+      ]
+    },
+    {
+      "id": "gotg-other-ronan-rebuke",
+      "type": "confrontation",
+      "description": "The Other reprimands Ronan during the audience.",
+      "participants": [
+        "the-other",
+        "ronan",
+        "thanos"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "sanctuary-thanos",
+      "follows": [
+        "gotg-ronan-thanos-audience"
+      ]
+    },
+    {
+      "id": "gotg-other-death",
+      "type": "death",
+      "description": "Ronan kills the Other during the confrontation.",
+      "participants": [
+        "ronan",
+        "the-other"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "sanctuary-thanos",
+      "follows": [
+        "gotg-other-ronan-rebuke"
+      ]
+    },
+    {
+      "id": "gotg-thanos-ronan-warning",
+      "type": "warning",
+      "description": "Thanos threatens consequences if Ronan fails to deliver the Orb.",
+      "participants": [
+        "thanos",
+        "ronan",
+        "nebula",
+        "gamora",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "sanctuary-thanos",
+      "follows": [
+        "gotg-other-death"
+      ]
+    },
+    {
+      "id": "gotg-ronan-kyln-arrival",
+      "type": "arrival",
+      "description": "Ronan's forces reach the prison after the escape.",
+      "participants": [
+        "ronan",
+        "ronan-forces",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-departure"
+      ]
+    },
+    {
+      "id": "gotg-kyln-interrogation",
+      "type": "interrogation",
+      "description": "Ronan's forces question surviving prison personnel.",
+      "participants": [
+        "ronan",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-ronan-kyln-arrival"
+      ]
+    },
+    {
+      "id": "gotg-kyln-search-order",
+      "type": "order",
+      "description": "Ronan orders a wider search for the Orb.",
+      "participants": [
+        "ronan",
+        "ronan-forces",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-interrogation"
+      ]
+    },
+    {
+      "id": "gotg-kyln-cleansing-order",
+      "type": "order",
+      "description": "Ronan orders the prison eliminated to conceal his objective.",
+      "participants": [
+        "ronan",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-interrogation"
+      ]
+    },
+    {
+      "id": "gotg-yondu-broker-interrogation",
+      "type": "interrogation",
+      "description": "Yondu and Kraglin pressure the Broker for the identity of the Orb's buyer.",
+      "participants": [
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "the-broker",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-broker-shop",
+      "follows": [
+        "gotg-broker-transaction-refusal"
+      ]
+    },
+    {
+      "id": "gotg-collector-carina-rebuke",
+      "type": "threat",
+      "description": "The Collector demands that Carina clean his exhibits and threatens punishment.",
+      "participants": [
+        "taneleer-tivan",
+        "dark-world-collector-assistant"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site"
+    }
+  ]
+}

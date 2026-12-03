@@ -1,0 +1,252 @@
+{
+  "events": [
+    {
+      "id": "gotg-knowhere-arrival",
+      "type": "arrival",
+      "description": "The Milano approaches Knowhere.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-gamora-buyer-contact"
+      ]
+    },
+    {
+      "id": "gotg-knowhere-origin-account",
+      "type": "account",
+      "description": "Gamora describes Knowhere as the severed head of a Celestial and explains its exploitation.",
+      "participants": [
+        "gamora",
+        "knowhere-celestial",
+        "tivan-group"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-knowhere-arrival"
+      ]
+    },
+    {
+      "id": "gotg-boot-arrival",
+      "type": "arrival",
+      "description": "The group waits in a drinking and gambling establishment for the buyer's representative.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-knowhere-arrival"
+      ]
+    },
+    {
+      "id": "gotg-drax-gambling",
+      "type": "gambling",
+      "description": "Drax and Rocket drink and gamble on small creatures.",
+      "participants": [
+        "drax",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-boot-arrival"
+      ]
+    },
+    {
+      "id": "gotg-quill-gamora-conversation",
+      "type": "discussion",
+      "description": "Quill and Gamora discuss their backgrounds while waiting.",
+      "participants": [
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-boot-arrival"
+      ]
+    },
+    {
+      "id": "gotg-gamora-thanos-account",
+      "type": "account",
+      "description": "Gamora describes losing her parents, being taken by Thanos and being turned into an assassin.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "thanos"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "partOf": [
+        "gotg-quill-gamora-conversation"
+      ]
+    },
+    {
+      "id": "gotg-quill-music-sharing",
+      "type": "activity",
+      "description": "Quill shares music with Gamora and explains its connection to his mother.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "quill-walkman",
+        "awesome-mix-vol-1"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "partOf": [
+        "gotg-quill-gamora-conversation"
+      ]
+    },
+    {
+      "id": "gotg-gamora-quill-rebuff",
+      "type": "refusal",
+      "description": "Gamora rejects Quill's attempt to kiss her.",
+      "participants": [
+        "gamora",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-quill-music-sharing"
+      ]
+    },
+    {
+      "id": "gotg-rocket-drax-dispute",
+      "type": "disagreement",
+      "description": "Rocket and Drax become involved in a drunken confrontation.",
+      "participants": [
+        "rocket",
+        "drax",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-drax-gambling"
+      ]
+    },
+    {
+      "id": "gotg-rocket-experiment-account",
+      "type": "account",
+      "description": "Rocket describes the suffering caused by his repeated modifications.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "gamora",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-rocket-drax-dispute"
+      ]
+    },
+    {
+      "id": "gotg-quill-rocket-deescalation",
+      "type": "intervention",
+      "description": "Quill persuades Rocket to delay his conflict with the others.",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "drax",
+        "groot",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-rocket-drax-dispute"
+      ]
+    },
+    {
+      "id": "gotg-drax-departure",
+      "type": "departure",
+      "description": "Drax leaves the group in anger.",
+      "participants": [
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-quill-rocket-deescalation"
+      ]
+    },
+    {
+      "id": "gotg-drax-ronan-message",
+      "type": "communication",
+      "description": "Drax summons Ronan to Knowhere.",
+      "participants": [
+        "drax",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-drax-departure"
+      ]
+    },
+    {
+      "id": "gotg-carina-arrival",
+      "type": "arrival",
+      "description": "Carina arrives to escort the sellers to the Collector.",
+      "participants": [
+        "dark-world-collector-assistant",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere-boot-bar",
+      "follows": [
+        "gotg-boot-arrival"
+      ]
+    },
+    {
+      "id": "gotg-collector-escort",
+      "type": "journey",
+      "description": "Carina brings the group to the collection.",
+      "participants": [
+        "dark-world-collector-assistant",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-carina-arrival"
+      ]
+    }
+  ]
+}

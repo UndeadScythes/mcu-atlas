@@ -6,7 +6,7 @@ Correctness and consistency matter; selection and granularity are editorial choi
 
 Reviewed means an editorial pass has occurred, not exhaustive coverage.
 
-- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008); Thor (2011); The Avengers (2012); Iron Man 3 (2013); Thor: The Dark World (2013); Captain America: The Winter Soldier (2014).
+- Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008); Thor (2011); The Avengers (2012); Iron Man 3 (2013); Thor: The Dark World (2013); Captain America: The Winter Soldier (2014); Guardians of the Galaxy (2014).
 - Partially reviewed: targeted Thunderbolts character collection and associated productions.
 - Other productions: no general review recorded here.
 - Known issues: contributors may document specific factual uncertainties or modelling questions here or in GitHub issues. Missing detail alone is not a defect.
@@ -104,3 +104,13 @@ Initial narrative pass: 310 authored events in 17 scene files; both credits scen
 - Fury's apparent death and use of Tetrodotoxin B do not establish a death lifecycle endpoint. SHIELD's collapse is not a definitive destruction event, and HYDRA persists. Romanoff's Hawley disguise is impersonation, not a constructed fictional persona.
 - Verify exact carrier names, individual impacts and damage extent, the precise identity of the wingpack and prosthetic-arm components, dates and participants of Barnes's conditioning, and exact historical chronology. The Stark deaths remain an account, not a duplicated assassination. Verify Council member outcomes and the individual status of the three carriers, and distinguish broad association from physical presence. No definitive origin of the Maximoffs' abilities asserted here.
 - Review the Aether/Reality Stone and Bifrost exceptions from the preceding production separately.
+
+## Guardians of the Galaxy retrospective
+
+Initial narrative pass: 281 authored events in 18 files (17 narrative/history groups and one containment record), including both credits scenes. Research: https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy ; https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film) ; https://davidmdaut.com/2019/02/09/the-unofficial-mcu-timeline-part-10-guardians-of-the-galaxy/ ; https://movies.disney.com/marvels-guardians-of-the-galaxy . Prologue 1988 and main narrative 2014 are supported by the film's date cards; undated background occurrences and the exact elapsed times remain uncertain. Secondary research, not direct footage verification.
+
+- Reuse the existing Collector assistant identity (Carina) and collection site, now identified within Knowhere; see https://marvel.fandom.com/wiki/Carina_(Earth-199999) for cross-production corroboration. Preserve Ronan, Korath, Thanos and the Other identities.
+- Power Stone and Orb are separate artefacts. Use existing combination/decoupling v1 for known container and hammer transitions, with an undated inferred initial containment. Carina's contact and intervening containment boundaries need primary footage review; no new semantic contracts. The initial event does not imply an infinite past placement.
+- Groot's body is shattered after the sacrifice. Record the fragment and the observed growing sapling without deciding continuity of personal identity, a definitive lifecycle endpoint, or variant status. Review before attributing the sapling's later history to the adult or introducing a birth event.
+- The severed Celestial head forms the location Knowhere; no separate head artefact or formal spatial dependency asserted. Review any proposed identity model before changes. Quill's father's identity remains unspecified here, and Gamora/Nebula/Rocket histories preserve reported evidence.
+- Review the exact location and sequence of the opening of the Orb, Stone recontainment, escape and crash craft identities, Nova blockade and individual casualties; verify the Milano's repair/reconstruction continuity, the naming point of the Guardians, and the dating of the two credits scenes. Explicit causal and constituent relationship enrichment is partial.

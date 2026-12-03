@@ -1,0 +1,340 @@
+{
+  "events": [
+    {
+      "id": "gotg-ronan-knowhere-arrival",
+      "type": "arrival",
+      "description": "Ronan's forces arrive in response to Drax's message.",
+      "participants": [
+        "ronan",
+        "nebula",
+        "ronan-forces",
+        "dark-aster"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-drax-ronan-message"
+      ]
+    },
+    {
+      "id": "gotg-drax-ronan-challenge",
+      "type": "challenge",
+      "description": "Drax confronts Ronan and demands vengeance.",
+      "participants": [
+        "drax",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-ronan-knowhere-arrival"
+      ]
+    },
+    {
+      "id": "gotg-drax-ronan-combat",
+      "type": "combat",
+      "description": "Ronan easily defeats Drax.",
+      "participants": [
+        "drax",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-drax-ronan-challenge"
+      ]
+    },
+    {
+      "id": "gotg-drax-liquid-immersion",
+      "type": "attack",
+      "description": "Ronan leaves Drax submerged in a vat of liquid.",
+      "participants": [
+        "ronan",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-drax-ronan-combat"
+      ]
+    },
+    {
+      "id": "gotg-nebula-orb-pursuit-order",
+      "type": "order",
+      "description": "Ronan directs Nebula to retrieve the Orb from Gamora.",
+      "participants": [
+        "ronan",
+        "nebula",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-ronan-knowhere-arrival"
+      ]
+    },
+    {
+      "id": "gotg-mining-pod-escape",
+      "type": "escape",
+      "description": "Quill, Gamora and Rocket take mining pods to evade the attackers.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-nebula-orb-pursuit-order"
+      ]
+    },
+    {
+      "id": "gotg-groot-drax-rescue",
+      "type": "rescue",
+      "description": "Groot pulls Drax from the liquid and revives him.",
+      "participants": [
+        "groot",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-drax-liquid-immersion"
+      ]
+    },
+    {
+      "id": "gotg-nebula-pod-pursuit",
+      "type": "pursuit",
+      "description": "Nebula and Ronan's pilots pursue Gamora.",
+      "participants": [
+        "nebula",
+        "gamora",
+        "ronan-forces",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-mining-pod-escape"
+      ]
+    },
+    {
+      "id": "gotg-rocket-pod-defence",
+      "type": "combat",
+      "description": "Rocket uses a mining pod to interfere with the pursuing craft.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "gamora",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-nebula-pod-pursuit"
+      ]
+    },
+    {
+      "id": "gotg-gamora-space-flight",
+      "type": "escape",
+      "description": "Gamora flies her pod outside Knowhere when she cannot reach the Milano.",
+      "participants": [
+        "gamora",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-nebula-pod-pursuit"
+      ]
+    },
+    {
+      "id": "gotg-nebula-gamora-pod-destruction",
+      "type": "destruction",
+      "description": "Nebula destroys Gamora's pod, leaving her exposed to space.",
+      "participants": [
+        "nebula",
+        "gamora",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-gamora-space-flight"
+      ]
+    },
+    {
+      "id": "gotg-nebula-orb-seizure",
+      "type": "acquisition",
+      "description": "Ronan's forces recover the Orb from the wreckage.",
+      "participants": [
+        "nebula",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-nebula-gamora-pod-destruction"
+      ]
+    },
+    {
+      "id": "gotg-quill-yondu-rescue-call",
+      "type": "communication",
+      "description": "Quill transmits his position to Yondu to obtain a rescue.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-nebula-gamora-pod-destruction"
+      ]
+    },
+    {
+      "id": "gotg-quill-gamora-rescue",
+      "type": "rescue",
+      "description": "Quill leaves his pod and gives Gamora his helmet to sustain her in space.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "quill-helmet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-quill-yondu-rescue-call"
+      ]
+    },
+    {
+      "id": "gotg-yondu-quill-gamora-recovery",
+      "type": "rescue",
+      "description": "Yondu's ship retrieves the two from space.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "gamora",
+        "yondu-ravagers",
+        "eclector"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-quill-gamora-rescue"
+      ]
+    },
+    {
+      "id": "gotg-gamora-consciousness-return",
+      "type": "recovery",
+      "description": "Gamora regains consciousness aboard the Ravager ship.",
+      "participants": [
+        "gamora",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-yondu-quill-gamora-recovery"
+      ]
+    },
+    {
+      "id": "gotg-quill-rescue-explanation",
+      "type": "account",
+      "description": "Quill explains his decision to risk himself to save her.",
+      "participants": [
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-gamora-consciousness-return"
+      ]
+    },
+    {
+      "id": "gotg-drax-remorse",
+      "type": "reaction",
+      "description": "Drax acknowledges that his desire for revenge put the others in danger.",
+      "participants": [
+        "drax",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-groot-drax-rescue"
+      ]
+    },
+    {
+      "id": "gotg-rocket-flight-proposal",
+      "type": "proposal",
+      "description": "Rocket proposes fleeing before Ronan can use the Stone.",
+      "participants": [
+        "rocket",
+        "groot",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-nebula-orb-seizure"
+      ]
+    },
+    {
+      "id": "gotg-groot-rescue-proposal",
+      "type": "proposal",
+      "description": "Groot persuades Rocket to try to rescue their companions.",
+      "participants": [
+        "groot",
+        "rocket",
+        "drax",
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-rocket-flight-proposal"
+      ]
+    },
+    {
+      "id": "gotg-drax-rescue-commitment",
+      "type": "agreement",
+      "description": "Drax joins the effort to recover Quill and Gamora.",
+      "participants": [
+        "drax",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-groot-rescue-proposal"
+      ]
+    }
+  ]
+}

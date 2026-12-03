@@ -1,0 +1,303 @@
+{
+  "events": [
+    {
+      "id": "gotg-nova-stone-transfer",
+      "type": "transfer",
+      "description": "The actual Orb and Stone are entrusted to the Nova Corps.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "nova-corps",
+        "irani-rael",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-stone-recontainment"
+      ]
+    },
+    {
+      "id": "gotg-nova-stone-storage",
+      "type": "containment",
+      "description": "The Nova Corps secures the Orb in its vault.",
+      "participants": [
+        "nova-corps",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-nova-stone-transfer"
+      ]
+    },
+    {
+      "id": "gotg-quill-genetic-investigation",
+      "type": "investigation",
+      "description": "Nova personnel investigate an anomaly identified during Quill's earlier arrest.",
+      "participants": [
+        "peter-quill",
+        "nova-corps"
+      ],
+      "evidence": "reported",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-nova-prisoner-intake"
+      ]
+    },
+    {
+      "id": "gotg-quill-ancestry-disclosure",
+      "type": "disclosure",
+      "description": "Nova Prime tells Quill that his father belongs to an unidentified ancient species and that Quill is only partly human.",
+      "participants": [
+        "irani-rael",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-quill-genetic-investigation"
+      ]
+    },
+    {
+      "id": "gotg-quill-stone-tolerance-hypothesis",
+      "type": "hypothesis",
+      "description": "Nova Prime suggests Quill's ancestry may explain his ability to survive contact with the Stone.",
+      "participants": [
+        "irani-rael",
+        "peter-quill",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-quill-ancestry-disclosure"
+      ]
+    },
+    {
+      "id": "gotg-nova-guardians-gratitude",
+      "type": "declaration",
+      "description": "Nova Prime thanks the group for defending Xandar.",
+      "participants": [
+        "irani-rael",
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-xandar-attack-prevention"
+      ]
+    },
+    {
+      "id": "gotg-guardians-record-expungement",
+      "type": "pardon",
+      "description": "Nova authorities clear the team's criminal records.",
+      "participants": [
+        "nova-corps",
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "drax",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-nova-guardians-gratitude"
+      ]
+    },
+    {
+      "id": "gotg-milano-restoration",
+      "type": "repair",
+      "description": "The Nova Corps presents Quill with a rebuilt Milano.",
+      "participants": [
+        "nova-corps",
+        "milano",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-nova-guardians-gratitude"
+      ],
+      "notes": "Rebuilt vessel presented as the Milano; precise material continuity not established."
+    },
+    {
+      "id": "gotg-rocket-fragment-recovery",
+      "type": "recovery",
+      "description": "Rocket retains a fragment of Groot's shattered body.",
+      "participants": [
+        "rocket",
+        "groot",
+        "groot-wood-fragment"
+      ],
+      "evidence": "inferred",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-groot-fragmentation"
+      ]
+    },
+    {
+      "id": "gotg-fragment-planting",
+      "type": "cultivation",
+      "description": "A fragment of Groot is planted and begins growing into a sapling.",
+      "participants": [
+        "rocket",
+        "groot-wood-fragment",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "inferred",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-rocket-fragment-recovery"
+      ]
+    },
+    {
+      "id": "gotg-quill-gift-opening",
+      "type": "opening",
+      "description": "Quill finally opens his mother's last present.",
+      "participants": [
+        "peter-quill",
+        "meredith-quill",
+        "meredith-final-gift",
+        "awesome-mix-vol-2"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-meredith-gift"
+      ]
+    },
+    {
+      "id": "gotg-quill-letter-reading",
+      "type": "reading",
+      "description": "Quill reads his mother's accompanying letter.",
+      "participants": [
+        "peter-quill",
+        "meredith-quill",
+        "meredith-final-gift"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-quill-gift-opening"
+      ]
+    },
+    {
+      "id": "gotg-awesome-mix-two-playback",
+      "type": "activity",
+      "description": "Quill listens to the second cassette his mother left him.",
+      "participants": [
+        "peter-quill",
+        "awesome-mix-vol-2",
+        "quill-walkman"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-quill-gift-opening"
+      ]
+    },
+    {
+      "id": "gotg-guardians-departure",
+      "type": "departure",
+      "description": "The team leaves Xandar aboard the restored Milano.",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "drax",
+        "gotg-potted-sapling"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-milano-restoration"
+      ]
+    },
+    {
+      "id": "gotg-sapling-dance",
+      "type": "activity",
+      "description": "The potted sapling dances to music while Drax is nearby.",
+      "participants": [
+        "gotg-potted-sapling",
+        "drax",
+        "awesome-mix-vol-2"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-fragment-planting"
+      ]
+    },
+    {
+      "id": "gotg-collector-survival",
+      "type": "recovery",
+      "description": "The Collector is seen alive amid the ruins of his collection.",
+      "participants": [
+        "taneleer-tivan",
+        "collector-collection"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collection-explosion"
+      ]
+    },
+    {
+      "id": "gotg-cosmo-collector-contact",
+      "type": "activity",
+      "description": "Cosmo licks the seated Collector.",
+      "participants": [
+        "cosmo",
+        "taneleer-tivan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collector-survival"
+      ]
+    },
+    {
+      "id": "gotg-howard-collector-conversation",
+      "type": "discussion",
+      "description": "Howard comments on the encounter between Cosmo and the Collector.",
+      "participants": [
+        "howard-the-duck",
+        "taneleer-tivan",
+        "cosmo"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-cosmo-collector-contact"
+      ]
+    }
+  ]
+}

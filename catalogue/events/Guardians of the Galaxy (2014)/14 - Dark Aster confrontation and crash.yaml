@@ -1,0 +1,373 @@
+{
+  "events": [
+    {
+      "id": "gotg-korath-boarding-party-interception",
+      "type": "combat",
+      "description": "Korath and Ronan's soldiers intercept the boarding party.",
+      "participants": [
+        "korath",
+        "peter-quill",
+        "drax",
+        "groot",
+        "ronan-forces"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-guardians-boarding"
+      ]
+    },
+    {
+      "id": "gotg-drax-korath-combat",
+      "type": "combat",
+      "description": "Drax confronts Korath during the fighting.",
+      "participants": [
+        "drax",
+        "korath"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-korath-boarding-party-interception"
+      ]
+    },
+    {
+      "id": "gotg-korath-death",
+      "type": "death",
+      "description": "Drax kills Korath.",
+      "participants": [
+        "drax",
+        "korath"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-drax-korath-combat"
+      ]
+    },
+    {
+      "id": "gotg-gamora-nebula-duel",
+      "type": "combat",
+      "description": "Gamora and Nebula fight near the ship's security controls.",
+      "participants": [
+        "gamora",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-gamora-security-departure"
+      ]
+    },
+    {
+      "id": "gotg-gamora-nebula-rescue-offer",
+      "type": "offer",
+      "description": "Gamora offers to help Nebula instead of letting her fall.",
+      "participants": [
+        "gamora",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-gamora-nebula-duel"
+      ]
+    },
+    {
+      "id": "gotg-nebula-hand-severance",
+      "type": "injury",
+      "description": "Nebula severs her own prosthetic hand to escape Gamora's grasp.",
+      "participants": [
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-gamora-nebula-rescue-offer"
+      ]
+    },
+    {
+      "id": "gotg-nebula-ship-seizure",
+      "type": "acquisition",
+      "description": "Nebula takes another craft and escapes the flagship.",
+      "participants": [
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-nebula-hand-severance"
+      ]
+    },
+    {
+      "id": "gotg-gamora-security-disable",
+      "type": "deactivation",
+      "description": "Gamora disables the security doors.",
+      "participants": [
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-nebula-ship-seizure"
+      ]
+    },
+    {
+      "id": "gotg-ronan-blockade-attack",
+      "type": "attack",
+      "description": "Ronan uses the Stone's power against the Nova blockade.",
+      "participants": [
+        "ronan",
+        "power-stone",
+        "ronan-warhammer",
+        "nova-corps-xandar-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-nova-blockade-maintenance"
+      ]
+    },
+    {
+      "id": "gotg-nova-blockade-collapse",
+      "type": "destruction",
+      "description": "The linked fleet fails under Ronan's attack.",
+      "participants": [
+        "nova-corps-xandar-fleet",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-ronan-blockade-attack"
+      ]
+    },
+    {
+      "id": "gotg-saal-death",
+      "type": "death",
+      "description": "Saal dies as his ship is destroyed during the blockade collapse.",
+      "participants": [
+        "garthan-saal",
+        "nova-corps-xandar-fleet"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-nova-blockade-collapse"
+      ]
+    },
+    {
+      "id": "gotg-ronan-guardians-confrontation",
+      "type": "confrontation",
+      "description": "The boarding party reaches Ronan.",
+      "participants": [
+        "ronan",
+        "peter-quill",
+        "gamora",
+        "drax",
+        "groot",
+        "ronan-warhammer",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-gamora-security-disable",
+        "gotg-korath-death"
+      ]
+    },
+    {
+      "id": "gotg-hadron-enforcer-strike",
+      "type": "attack",
+      "description": "Quill fires the Hadron Enforcer at Ronan.",
+      "participants": [
+        "peter-quill",
+        "rocket-hadron-enforcer",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-guardians-confrontation"
+      ]
+    },
+    {
+      "id": "gotg-ronan-survival",
+      "type": "recovery",
+      "description": "Ronan survives the strike and confronts the party again.",
+      "participants": [
+        "ronan",
+        "ronan-warhammer",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-hadron-enforcer-strike"
+      ]
+    },
+    {
+      "id": "gotg-rocket-dark-aster-impact",
+      "type": "collision",
+      "description": "Rocket crashes a craft into the confrontation area to intervene.",
+      "participants": [
+        "rocket",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-survival"
+      ]
+    },
+    {
+      "id": "gotg-dark-aster-loss-of-control",
+      "type": "failure",
+      "description": "The damaged flagship falls toward the city.",
+      "participants": [
+        "dark-aster"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-rocket-dark-aster-impact"
+      ]
+    },
+    {
+      "id": "gotg-groot-protective-enclosure",
+      "type": "protection",
+      "description": "Groot grows branches around his companions to shield them from the imminent crash.",
+      "participants": [
+        "groot",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-dark-aster-loss-of-control"
+      ]
+    },
+    {
+      "id": "gotg-groot-sacrifice",
+      "type": "sacrifice",
+      "description": "Groot accepts the apparent fatal consequence of protecting the group.",
+      "participants": [
+        "groot",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-groot-protective-enclosure"
+      ]
+    },
+    {
+      "id": "gotg-dark-aster-crash",
+      "type": "destruction",
+      "description": "The flagship crashes on Xandar.",
+      "participants": [
+        "dark-aster",
+        "groot",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "drax",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-groot-sacrifice"
+      ]
+    },
+    {
+      "id": "gotg-guardians-crash-survival",
+      "type": "recovery",
+      "description": "The four emerge alive from Groot's protective enclosure.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-dark-aster-crash"
+      ]
+    },
+    {
+      "id": "gotg-groot-fragmentation",
+      "type": "destruction",
+      "description": "The adult Groot's protective body is shattered in the crash.",
+      "participants": [
+        "groot",
+        "groot-wood-fragment"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-dark-aster-crash"
+      ],
+      "notes": "Physical destruction of the adult body; no definitive personal lifecycle link pending editorial review."
+    },
+    {
+      "id": "gotg-rocket-groot-grief",
+      "type": "mourning",
+      "description": "Rocket grieves for Groot.",
+      "participants": [
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-groot-fragmentation"
+      ]
+    },
+    {
+      "id": "gotg-ronan-crash-survival",
+      "type": "recovery",
+      "description": "Ronan emerges from the wreckage with the Stone still in his hammer.",
+      "participants": [
+        "ronan",
+        "power-stone",
+        "ronan-warhammer"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-dark-aster-crash"
+      ]
+    }
+  ]
+}

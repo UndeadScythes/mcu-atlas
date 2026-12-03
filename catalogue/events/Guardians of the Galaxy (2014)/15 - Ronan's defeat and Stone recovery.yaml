@@ -1,0 +1,325 @@
+{
+  "events": [
+    {
+      "id": "gotg-ronan-xandar-threat",
+      "type": "threat",
+      "description": "Ronan addresses Xandar's inhabitants and prepares to use the Stone against the planet.",
+      "participants": [
+        "ronan",
+        "power-stone",
+        "ronan-warhammer"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-ronan-crash-survival"
+      ]
+    },
+    {
+      "id": "gotg-quill-dance-distraction",
+      "type": "deception",
+      "description": "Quill distracts Ronan by dancing and challenging him.",
+      "participants": [
+        "peter-quill",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-ronan-xandar-threat"
+      ]
+    },
+    {
+      "id": "gotg-rocket-enforcer-repair",
+      "type": "repair",
+      "description": "Rocket and Drax prepare the damaged Hadron Enforcer for another shot.",
+      "participants": [
+        "rocket",
+        "drax",
+        "rocket-hadron-enforcer"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-quill-dance-distraction"
+      ]
+    },
+    {
+      "id": "gotg-ronan-hammer-break",
+      "type": "decoupling",
+      "description": "Drax fires the weapon at Ronan's hammer, breaking it and exposing the Stone.",
+      "participants": [
+        "drax",
+        "rocket",
+        "rocket-hadron-enforcer",
+        "ronan-warhammer",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-rocket-enforcer-repair",
+        "gotg-ronan-hammer-stone-insertion"
+      ],
+      "version": 1,
+      "parent": "ronan-warhammer",
+      "child": "power-stone",
+      "notes": "Physical destruction of hammer and separation from Stone are simultaneous in this depiction."
+    },
+    {
+      "id": "gotg-quill-stone-contact",
+      "type": "contact",
+      "description": "Quill catches the Power Stone before Ronan can recover it.",
+      "participants": [
+        "peter-quill",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-ronan-hammer-break"
+      ]
+    },
+    {
+      "id": "gotg-quill-energy-overload",
+      "type": "manifestation",
+      "description": "The Stone's energy begins overwhelming Quill.",
+      "participants": [
+        "peter-quill",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-quill-stone-contact"
+      ]
+    },
+    {
+      "id": "gotg-quill-mother-vision",
+      "type": "vision",
+      "description": "Quill experiences an image of his mother offering her hand.",
+      "participants": [
+        "peter-quill",
+        "meredith-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-quill-energy-overload"
+      ]
+    },
+    {
+      "id": "gotg-gamora-hand-contact",
+      "type": "contact",
+      "description": "Gamora takes Quill's hand to share the Stone's energy.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-quill-energy-overload"
+      ]
+    },
+    {
+      "id": "gotg-drax-hand-contact",
+      "type": "contact",
+      "description": "Drax joins the physical chain sharing the energy.",
+      "participants": [
+        "drax",
+        "gamora",
+        "peter-quill",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-gamora-hand-contact"
+      ]
+    },
+    {
+      "id": "gotg-rocket-hand-contact",
+      "type": "contact",
+      "description": "Rocket joins the chain.",
+      "participants": [
+        "rocket",
+        "drax",
+        "peter-quill",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-drax-hand-contact"
+      ]
+    },
+    {
+      "id": "gotg-stone-energy-control",
+      "type": "control",
+      "description": "The four endure the Stone's energy together long enough to direct it.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "rocket",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-rocket-hand-contact"
+      ]
+    },
+    {
+      "id": "gotg-ronan-death",
+      "type": "death",
+      "description": "The group destroys Ronan using the Stone's energy.",
+      "participants": [
+        "ronan",
+        "peter-quill",
+        "gamora",
+        "drax",
+        "rocket",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-stone-energy-control"
+      ]
+    },
+    {
+      "id": "gotg-stone-recontainment",
+      "type": "combination",
+      "description": "Gamora closes the Orb around the Stone, ending the group's exposure.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-ronan-death",
+        "gotg-ronan-hammer-break"
+      ],
+      "version": 1,
+      "parent": "power-stone-orb",
+      "child": "power-stone"
+    },
+    {
+      "id": "gotg-xandar-attack-prevention",
+      "type": "prevention",
+      "description": "Ronan's intended destruction of Xandar is prevented.",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "nova-corps",
+        "yondu-ravagers",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-ronan-death"
+      ]
+    },
+    {
+      "id": "gotg-yondu-stone-demand",
+      "type": "demand",
+      "description": "Yondu demands the promised Orb from Quill.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-stone-recontainment"
+      ]
+    },
+    {
+      "id": "gotg-quill-decoy-transfer",
+      "type": "transfer",
+      "description": "Quill gives Yondu a substitute container instead of the Stone.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "quill-decoy-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-yondu-stone-demand"
+      ]
+    },
+    {
+      "id": "gotg-yondu-departure",
+      "type": "departure",
+      "description": "Yondu and his remaining crew leave Xandar with the decoy.",
+      "participants": [
+        "yondu-udonta",
+        "kraglin-obfonteri",
+        "yondu-ravagers",
+        "quill-decoy-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar",
+      "follows": [
+        "gotg-quill-decoy-transfer"
+      ]
+    },
+    {
+      "id": "gotg-kraglin-contract-discussion",
+      "type": "discussion",
+      "description": "Kraglin and Yondu discuss their earlier decision not to deliver Quill to his father.",
+      "participants": [
+        "kraglin-obfonteri",
+        "yondu-udonta",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-yondu-departure"
+      ]
+    },
+    {
+      "id": "gotg-yondu-decoy-discovery",
+      "type": "discovery",
+      "description": "Yondu opens the decoy and discovers a small figurine instead of the Stone.",
+      "participants": [
+        "yondu-udonta",
+        "quill-decoy-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-yondu-departure"
+      ]
+    }
+  ]
+}

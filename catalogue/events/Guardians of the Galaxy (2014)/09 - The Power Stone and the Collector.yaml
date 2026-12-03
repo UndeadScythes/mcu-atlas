@@ -1,0 +1,275 @@
+{
+  "events": [
+    {
+      "id": "gotg-collector-greeting",
+      "type": "meeting",
+      "description": "The Collector greets the group and expresses interest in Groot.",
+      "participants": [
+        "taneleer-tivan",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "dark-world-collector-assistant"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collector-escort"
+      ]
+    },
+    {
+      "id": "gotg-cosmo-exhibit-observation",
+      "type": "observation",
+      "description": "Rocket encounters a dog confined in the collection.",
+      "participants": [
+        "cosmo",
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collector-escort"
+      ]
+    },
+    {
+      "id": "gotg-collector-orb-presentation",
+      "type": "transfer",
+      "description": "The sellers present the Orb to the Collector.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "taneleer-tivan",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collector-greeting"
+      ]
+    },
+    {
+      "id": "gotg-collector-orb-opening",
+      "type": "opening",
+      "description": "The Collector opens the Orb and exposes the Stone.",
+      "participants": [
+        "taneleer-tivan",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collector-orb-presentation"
+      ]
+    },
+    {
+      "id": "gotg-collector-stones-account",
+      "type": "account",
+      "description": "The Collector describes the origin and extreme power of the six Infinity Stones.",
+      "participants": [
+        "taneleer-tivan",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collector-orb-opening"
+      ]
+    },
+    {
+      "id": "gotg-celestial-stone-use-account",
+      "type": "account",
+      "description": "The Collector shows an image of a Celestial using a Stone to devastate a world.",
+      "participants": [
+        "taneleer-tivan",
+        "power-stone",
+        "celestials"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "partOf": [
+        "gotg-collector-stones-account"
+      ]
+    },
+    {
+      "id": "gotg-collector-shared-power-account",
+      "type": "account",
+      "description": "The Collector describes an earlier group failing to endure shared contact with a Stone.",
+      "participants": [
+        "taneleer-tivan",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "partOf": [
+        "gotg-collector-stones-account"
+      ]
+    },
+    {
+      "id": "gotg-collector-payment-preparation",
+      "type": "preparation",
+      "description": "The Collector prepares to pay the group.",
+      "participants": [
+        "taneleer-tivan",
+        "gamora",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collector-stones-account"
+      ]
+    },
+    {
+      "id": "gotg-carina-rebellion",
+      "type": "defiance",
+      "description": "Carina defies the Collector and rejects her enslavement.",
+      "participants": [
+        "dark-world-collector-assistant",
+        "taneleer-tivan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collector-payment-preparation"
+      ]
+    },
+    {
+      "id": "gotg-carina-stone-contact",
+      "type": "contact",
+      "description": "Carina takes hold of the exposed Power Stone.",
+      "participants": [
+        "dark-world-collector-assistant",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-carina-rebellion"
+      ]
+    },
+    {
+      "id": "gotg-collection-explosion",
+      "type": "explosion",
+      "description": "Energy released through Carina causes a destructive explosion in the collection.",
+      "participants": [
+        "dark-world-collector-assistant",
+        "taneleer-tivan",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "power-stone",
+        "collector-collection"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-carina-stone-contact"
+      ],
+      "causedBy": [
+        "gotg-carina-stone-contact"
+      ]
+    },
+    {
+      "id": "gotg-carina-death",
+      "type": "death",
+      "description": "Carina is killed by the Stone's release of energy.",
+      "participants": [
+        "dark-world-collector-assistant",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collection-explosion"
+      ]
+    },
+    {
+      "id": "gotg-orb-recovery",
+      "type": "recovery",
+      "description": "The sellers recover the Orb containing the Stone after the explosion.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "collector-collection-site",
+      "follows": [
+        "gotg-collection-explosion"
+      ]
+    },
+    {
+      "id": "gotg-collector-sale-abandonment",
+      "type": "decision",
+      "description": "The group abandons the planned sale.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-orb-recovery"
+      ]
+    },
+    {
+      "id": "gotg-gamora-nova-delivery-plan",
+      "type": "proposal",
+      "description": "Gamora proposes entrusting the Stone to the Nova Corps.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "rocket",
+        "power-stone-orb",
+        "power-stone",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-orb-recovery"
+      ]
+    },
+    {
+      "id": "gotg-rocket-nova-objection",
+      "type": "objection",
+      "description": "Rocket objects to returning to the authorities.",
+      "participants": [
+        "rocket",
+        "gamora",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "knowhere",
+      "follows": [
+        "gotg-gamora-nova-delivery-plan"
+      ]
+    }
+  ]
+}

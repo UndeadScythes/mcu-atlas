@@ -1,0 +1,153 @@
+{
+  "events": [
+    {
+      "id": "gotg-quill-ravager-upbringing",
+      "type": "upbringing",
+      "description": "Quill grows up among Yondu's Ravagers after leaving Earth.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "yondu-ravagers"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "gotg-peter-abduction"
+      ]
+    },
+    {
+      "id": "gotg-drax-family-killing",
+      "type": "death",
+      "description": "Ronan kills Drax's wife and daughter, as described by Drax.",
+      "participants": [
+        "ronan",
+        "drax-wife",
+        "drax-daughter",
+        "drax"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "gotg-gamora-parent-killing",
+      "type": "killing",
+      "description": "Gamora reports that Thanos killed her parents during his conquest of her homeworld.",
+      "participants": [
+        "gamora",
+        "thanos"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "gotg-gamora-adoption",
+      "type": "adoption",
+      "description": "Thanos takes Gamora into his household.",
+      "participants": [
+        "gamora",
+        "thanos"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "gotg-gamora-parent-killing"
+      ]
+    },
+    {
+      "id": "gotg-gamora-modification",
+      "type": "modification",
+      "description": "Gamora is subjected to training and physical modifications.",
+      "participants": [
+        "gamora",
+        "thanos"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "gotg-gamora-adoption"
+      ]
+    },
+    {
+      "id": "gotg-nebula-adoption",
+      "type": "adoption",
+      "description": "Thanos takes Nebula as an adopted daughter.",
+      "participants": [
+        "nebula",
+        "thanos"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "gotg-rocket-experimentation",
+      "type": "modification",
+      "description": "Rocket is subjected to genetic and cybernetic experimentation.",
+      "participants": [
+        "rocket"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "gotg-kree-nova-war",
+      "type": "war",
+      "description": "The Kree and Xandarians wage a prolonged war prior to the peace agreement.",
+      "participants": [
+        "kree-empire",
+        "nova-empire"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "gotg-kree-nova-peace",
+      "type": "agreement",
+      "description": "The governments reach a peace agreement.",
+      "participants": [
+        "kree-empire",
+        "nova-empire"
+      ],
+      "evidence": "reported",
+      "location": "unknown",
+      "follows": [
+        "gotg-kree-nova-war"
+      ]
+    },
+    {
+      "id": "gotg-knowhere-celestial-death",
+      "type": "death",
+      "description": "An ancient Celestial dies, leaving the head that becomes Knowhere.",
+      "participants": [
+        "knowhere-celestial"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    },
+    {
+      "id": "gotg-knowhere-mining",
+      "type": "exploitation",
+      "description": "Tivan Group establishes extraction of resources from the severed head.",
+      "participants": [
+        "tivan-group",
+        "knowhere-celestial"
+      ],
+      "evidence": "reported",
+      "location": "knowhere",
+      "follows": [
+        "gotg-knowhere-celestial-death"
+      ]
+    },
+    {
+      "id": "gotg-thanos-ronan-bargain",
+      "type": "agreement",
+      "description": "Thanos agrees to destroy Xandar if Ronan retrieves the Orb.",
+      "participants": [
+        "thanos",
+        "ronan",
+        "power-stone-orb"
+      ],
+      "evidence": "reported",
+      "location": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "events": [
+    {
+      "id": "gotg-watchtower-entry",
+      "type": "capture",
+      "description": "The group reaches and takes control of the watchtower.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "kyln-quarnyx-battery",
+        "kyln-security-band",
+        "kyln-prosthetic-leg"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln-watchtower",
+      "follows": [
+        "gotg-groot-battery-removal",
+        "gotg-gamora-band-acquisition",
+        "gotg-quill-leg-acquisition",
+        "gotg-drax-escape-assistance"
+      ]
+    },
+    {
+      "id": "gotg-rocket-leg-prank-reveal",
+      "type": "revelation",
+      "description": "Rocket admits that the prosthetic leg was unnecessary.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "kyln-prosthetic-leg"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln-watchtower",
+      "follows": [
+        "gotg-watchtower-entry"
+      ]
+    },
+    {
+      "id": "gotg-watchtower-controls-access",
+      "type": "activation",
+      "description": "Rocket accesses the tower's controls using the acquired components.",
+      "participants": [
+        "rocket",
+        "kyln-quarnyx-battery",
+        "kyln-security-band"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln-watchtower",
+      "follows": [
+        "gotg-watchtower-entry"
+      ]
+    },
+    {
+      "id": "gotg-watchtower-gravity-disable",
+      "type": "deactivation",
+      "description": "Rocket disables artificial gravity outside the watchtower.",
+      "participants": [
+        "rocket",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-watchtower-controls-access"
+      ]
+    },
+    {
+      "id": "gotg-watchtower-thruster-control",
+      "type": "control",
+      "description": "Rocket uses security drones to move the detached tower.",
+      "participants": [
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln-watchtower",
+      "follows": [
+        "gotg-watchtower-gravity-disable"
+      ]
+    },
+    {
+      "id": "gotg-watchtower-escape",
+      "type": "escape",
+      "description": "The group leaves the prison's main occupied area aboard the tower.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-watchtower-thruster-control"
+      ]
+    },
+    {
+      "id": "gotg-prison-property-recovery",
+      "type": "recovery",
+      "description": "The escapees recover their confiscated belongings, including the Orb.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-watchtower-escape"
+      ]
+    },
+    {
+      "id": "gotg-milano-boarding",
+      "type": "boarding",
+      "description": "The group boards the Milano while Quill remains behind for his music player.",
+      "participants": [
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "milano"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-prison-property-recovery"
+      ]
+    },
+    {
+      "id": "gotg-quill-walkman-recovery",
+      "type": "recovery",
+      "description": "Quill confronts the guard and recovers his player.",
+      "participants": [
+        "peter-quill",
+        "kyln-walkman-guard",
+        "quill-walkman",
+        "awesome-mix-vol-1"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-prison-property-recovery"
+      ]
+    },
+    {
+      "id": "gotg-quill-ship-reentry",
+      "type": "arrival",
+      "description": "Quill returns to the ship.",
+      "participants": [
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-quill-walkman-recovery"
+      ]
+    },
+    {
+      "id": "gotg-kyln-departure",
+      "type": "escape",
+      "description": "The Milano leaves the Kyln.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "milano",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-milano-boarding",
+        "gotg-quill-ship-reentry"
+      ]
+    },
+    {
+      "id": "gotg-drax-revenge-arrangement",
+      "type": "agreement",
+      "description": "Drax intends to remain with the group until he can confront Ronan.",
+      "participants": [
+        "drax",
+        "gamora",
+        "peter-quill",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-kyln-departure"
+      ]
+    },
+    {
+      "id": "gotg-orb-purpose-discussion",
+      "type": "discussion",
+      "description": "The escapees debate the Orb's purpose and its potential danger.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-kyln-departure"
+      ]
+    },
+    {
+      "id": "gotg-sale-partnership",
+      "type": "agreement",
+      "description": "The group agrees to pursue the sale, despite differing motives.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-orb-purpose-discussion"
+      ]
+    },
+    {
+      "id": "gotg-gamora-buyer-contact",
+      "type": "communication",
+      "description": "Gamora contacts the prospective buyer to arrange delivery.",
+      "participants": [
+        "gamora",
+        "taneleer-tivan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "milano",
+      "follows": [
+        "gotg-sale-partnership"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "events": [
+    {
+      "id": "gotg-gamora-prisoner-attack",
+      "type": "attack",
+      "description": "Prisoners take Gamora from her cell to kill her.",
+      "participants": [
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-prisoner-gamora-threats"
+      ]
+    },
+    {
+      "id": "gotg-gamora-prisoner-defence",
+      "type": "combat",
+      "description": "Gamora fights her captors.",
+      "participants": [
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-gamora-prisoner-attack"
+      ]
+    },
+    {
+      "id": "gotg-drax-intervention",
+      "type": "confrontation",
+      "description": "Drax interrupts the confrontation and claims the right to avenge his family.",
+      "participants": [
+        "drax",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-gamora-prisoner-attack"
+      ]
+    },
+    {
+      "id": "gotg-drax-family-account",
+      "type": "account",
+      "description": "Drax identifies Ronan as responsible for killing his wife and daughter.",
+      "participants": [
+        "drax",
+        "gamora",
+        "ronan",
+        "drax-wife",
+        "drax-daughter"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-drax-intervention"
+      ]
+    },
+    {
+      "id": "gotg-quill-drax-intervention",
+      "type": "intervention",
+      "description": "Quill persuades Drax that keeping Gamora alive can bring Ronan within reach.",
+      "participants": [
+        "peter-quill",
+        "drax",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-drax-intervention"
+      ]
+    },
+    {
+      "id": "gotg-gamora-sale-offer",
+      "type": "proposal",
+      "description": "Gamora offers to share the proceeds of the planned sale if the others help her escape.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "rocket",
+        "groot",
+        "power-stone-orb",
+        "taneleer-tivan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-quill-drax-intervention"
+      ]
+    },
+    {
+      "id": "gotg-rocket-payment-agreement",
+      "type": "agreement",
+      "description": "Rocket agrees to help after hearing the proposed price.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "gamora",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-gamora-sale-offer"
+      ]
+    },
+    {
+      "id": "gotg-escape-plan",
+      "type": "planning",
+      "description": "Rocket proposes taking control of the prison watchtower.",
+      "participants": [
+        "rocket",
+        "groot",
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-rocket-payment-agreement"
+      ]
+    },
+    {
+      "id": "gotg-security-band-assignment",
+      "type": "order",
+      "description": "Rocket asks Gamora to obtain a guard's security band.",
+      "participants": [
+        "rocket",
+        "gamora",
+        "kyln-security-band"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "partOf": [
+        "gotg-escape-plan"
+      ]
+    },
+    {
+      "id": "gotg-prosthetic-leg-request",
+      "type": "request",
+      "description": "Rocket asks Quill to obtain a prisoner's prosthetic leg as a prank.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "kyln-prosthetic-leg"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "partOf": [
+        "gotg-escape-plan"
+      ]
+    },
+    {
+      "id": "gotg-battery-assignment",
+      "type": "order",
+      "description": "Rocket identifies a battery necessary for the escape.",
+      "participants": [
+        "rocket",
+        "groot",
+        "kyln-quarnyx-battery"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "partOf": [
+        "gotg-escape-plan"
+      ]
+    },
+    {
+      "id": "gotg-battery-timing-warning",
+      "type": "warning",
+      "description": "Rocket warns that removing the battery will initiate emergency procedures.",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "gamora",
+        "groot",
+        "kyln-quarnyx-battery"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "partOf": [
+        "gotg-escape-plan"
+      ]
+    },
+    {
+      "id": "gotg-groot-battery-removal",
+      "type": "removal",
+      "description": "Groot removes the battery prematurely.",
+      "participants": [
+        "groot",
+        "kyln-quarnyx-battery"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-battery-assignment"
+      ]
+    },
+    {
+      "id": "gotg-kyln-alarm",
+      "type": "alarm",
+      "description": "The prison enters emergency mode.",
+      "participants": [
+        "nova-corps",
+        "groot",
+        "kyln-quarnyx-battery"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-groot-battery-removal"
+      ],
+      "causedBy": [
+        "gotg-groot-battery-removal"
+      ]
+    },
+    {
+      "id": "gotg-kyln-guard-fire",
+      "type": "combat",
+      "description": "Guards and security systems attack Groot.",
+      "participants": [
+        "groot",
+        "nova-corps"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-alarm"
+      ]
+    },
+    {
+      "id": "gotg-rocket-groot-defence",
+      "type": "combat",
+      "description": "Rocket and Groot fight the prison's automated defences.",
+      "participants": [
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-guard-fire"
+      ]
+    },
+    {
+      "id": "gotg-gamora-band-acquisition",
+      "type": "acquisition",
+      "description": "Gamora takes the security band from a guard.",
+      "participants": [
+        "gamora",
+        "kyln-security-band"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-security-band-assignment"
+      ]
+    },
+    {
+      "id": "gotg-quill-leg-acquisition",
+      "type": "acquisition",
+      "description": "Quill obtains the prosthetic leg from its owner for payment.",
+      "participants": [
+        "peter-quill",
+        "kyln-prosthetic-leg-prisoner",
+        "kyln-prosthetic-leg"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-prosthetic-leg-request"
+      ]
+    },
+    {
+      "id": "gotg-drax-escape-assistance",
+      "type": "intervention",
+      "description": "Drax joins the escaping group and assists them.",
+      "participants": [
+        "drax",
+        "peter-quill",
+        "rocket",
+        "groot",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "kyln",
+      "follows": [
+        "gotg-kyln-alarm",
+        "gotg-quill-drax-intervention"
+      ]
+    }
+  ]
+}

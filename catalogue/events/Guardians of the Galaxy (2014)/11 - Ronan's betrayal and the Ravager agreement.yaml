@@ -1,0 +1,249 @@
+{
+  "events": [
+    {
+      "id": "gotg-ronan-orb-possession",
+      "type": "acquisition",
+      "description": "The captured Orb reaches Ronan.",
+      "participants": [
+        "ronan",
+        "nebula",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-nebula-orb-seizure"
+      ]
+    },
+    {
+      "id": "gotg-ronan-thanos-call",
+      "type": "communication",
+      "description": "Ronan contacts Thanos after recovering the Orb.",
+      "participants": [
+        "ronan",
+        "thanos",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-orb-possession"
+      ]
+    },
+    {
+      "id": "gotg-ronan-agreement-renunciation",
+      "type": "refusal",
+      "description": "Ronan renounces the agreement and decides to destroy Xandar himself.",
+      "participants": [
+        "ronan",
+        "thanos",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-thanos-call"
+      ]
+    },
+    {
+      "id": "gotg-ronan-stone-removal",
+      "type": "decoupling",
+      "description": "Ronan removes the Power Stone from the Orb.",
+      "participants": [
+        "ronan",
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-agreement-renunciation",
+        "gotg-orb-initial-containment"
+      ],
+      "version": 1,
+      "parent": "power-stone-orb",
+      "child": "power-stone"
+    },
+    {
+      "id": "gotg-ronan-hammer-stone-insertion",
+      "type": "combination",
+      "description": "Ronan embeds the Power Stone in his warhammer.",
+      "participants": [
+        "ronan",
+        "ronan-warhammer",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-stone-removal"
+      ],
+      "version": 1,
+      "parent": "ronan-warhammer",
+      "child": "power-stone"
+    },
+    {
+      "id": "gotg-ronan-thanos-threat",
+      "type": "threat",
+      "description": "Ronan threatens to turn on Thanos after attacking Xandar.",
+      "participants": [
+        "ronan",
+        "thanos",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-hammer-stone-insertion"
+      ]
+    },
+    {
+      "id": "gotg-nebula-ronan-alliance",
+      "type": "agreement",
+      "description": "Nebula promises to aid Ronan if he will turn against Thanos.",
+      "participants": [
+        "nebula",
+        "ronan",
+        "thanos"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-thanos-threat"
+      ]
+    },
+    {
+      "id": "gotg-yondu-quill-confrontation",
+      "type": "confrontation",
+      "description": "Yondu accuses Quill of betrayal and prepares to punish him.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "gamora",
+        "yondu-ravagers"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-yondu-quill-gamora-recovery"
+      ]
+    },
+    {
+      "id": "gotg-gamora-xandar-warning",
+      "type": "warning",
+      "description": "Gamora warns the Ravagers of the threat to Xandar.",
+      "participants": [
+        "gamora",
+        "yondu-udonta",
+        "peter-quill",
+        "power-stone",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-yondu-quill-confrontation"
+      ]
+    },
+    {
+      "id": "gotg-quill-score-proposal",
+      "type": "proposal",
+      "description": "Quill proposes stealing the Stone from Ronan using Gamora's knowledge.",
+      "participants": [
+        "peter-quill",
+        "yondu-udonta",
+        "gamora",
+        "power-stone",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-gamora-xandar-warning"
+      ]
+    },
+    {
+      "id": "gotg-yondu-deal",
+      "type": "agreement",
+      "description": "Yondu agrees to the proposed operation and releases Quill.",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "gamora",
+        "yondu-ravagers",
+        "power-stone"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-quill-score-proposal"
+      ]
+    },
+    {
+      "id": "gotg-rocket-ravager-warning-shot",
+      "type": "attack",
+      "description": "Rocket fires a warning shot at the Ravager ship and demands the prisoners' release.",
+      "participants": [
+        "rocket",
+        "drax",
+        "groot",
+        "rocket-hadron-enforcer",
+        "eclector"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "unknown",
+      "follows": [
+        "gotg-drax-rescue-commitment"
+      ]
+    },
+    {
+      "id": "gotg-quill-rocket-reunion",
+      "type": "communication",
+      "description": "Quill contacts Rocket and explains that a deal has been reached.",
+      "participants": [
+        "peter-quill",
+        "rocket"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-rocket-ravager-warning-shot",
+        "gotg-yondu-deal"
+      ]
+    },
+    {
+      "id": "gotg-group-ravager-reunion",
+      "type": "meeting",
+      "description": "The five reunite with the Ravagers.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "drax",
+        "yondu-udonta"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "eclector",
+      "follows": [
+        "gotg-quill-rocket-reunion"
+      ]
+    }
+  ]
+}

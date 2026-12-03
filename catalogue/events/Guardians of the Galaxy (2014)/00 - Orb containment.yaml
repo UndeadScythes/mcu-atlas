@@ -1,0 +1,17 @@
+{
+  "events": [
+    {
+      "id": "gotg-orb-initial-containment",
+      "type": "combination",
+      "version": 1,
+      "parent": "power-stone-orb",
+      "child": "power-stone",
+      "participants": [
+        "power-stone-orb",
+        "power-stone"
+      ],
+      "description": "At an unknown time before the Morag retrieval the Power Stone is placed in the Orb; the earlier containment is inferred from its later opening.",
+      "evidence": "inferred"
+    }
+  ]
+}

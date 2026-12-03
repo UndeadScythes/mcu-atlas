@@ -1,0 +1,320 @@
+{
+  "events": [
+    {
+      "id": "gotg-ronan-ritual",
+      "type": "ritual",
+      "description": "Ronan prepares himself ceremonially aboard his flagship.",
+      "participants": [
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster"
+    },
+    {
+      "id": "gotg-ronan-prisoner-confrontation",
+      "type": "confrontation",
+      "description": "Ronan denounces the peace agreement while confronting a Xandarian prisoner.",
+      "participants": [
+        "ronan",
+        "nova-empire"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-ritual"
+      ]
+    },
+    {
+      "id": "gotg-ronan-prisoner-killing",
+      "type": "killing",
+      "description": "Ronan kills the prisoner.",
+      "participants": [
+        "ronan",
+        "nova-empire"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-ronan-prisoner-confrontation"
+      ]
+    },
+    {
+      "id": "gotg-korath-orb-report",
+      "type": "report",
+      "description": "Korath reports the theft and identifies Quill's intended intermediary.",
+      "participants": [
+        "korath",
+        "ronan",
+        "peter-quill",
+        "power-stone-orb",
+        "the-broker"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-morag-fight"
+      ]
+    },
+    {
+      "id": "gotg-ronan-thanos-agreement-account",
+      "type": "account",
+      "description": "Ronan describes his agreement to obtain the Orb for Thanos in exchange for Xandar's destruction.",
+      "participants": [
+        "ronan",
+        "thanos",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-korath-orb-report"
+      ]
+    },
+    {
+      "id": "gotg-nebula-assignment",
+      "type": "order",
+      "description": "Ronan initially assigns Nebula to retrieve the Orb.",
+      "participants": [
+        "ronan",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-korath-orb-report"
+      ]
+    },
+    {
+      "id": "gotg-gamora-volunteers",
+      "type": "proposal",
+      "description": "Gamora requests the assignment instead.",
+      "participants": [
+        "gamora",
+        "ronan",
+        "nebula"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-nebula-assignment"
+      ]
+    },
+    {
+      "id": "gotg-ronan-gamora-assignment",
+      "type": "order",
+      "description": "Ronan sends Gamora to retrieve the Orb.",
+      "participants": [
+        "ronan",
+        "gamora",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "dark-aster",
+      "follows": [
+        "gotg-gamora-volunteers"
+      ]
+    },
+    {
+      "id": "gotg-rocket-groot-surveillance",
+      "type": "investigation",
+      "description": "Rocket surveys pedestrians for profitable bounties while Groot drinks from a fountain.",
+      "participants": [
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza"
+    },
+    {
+      "id": "gotg-rocket-bounty-detection",
+      "type": "discovery",
+      "description": "Rocket identifies the bounty on Quill.",
+      "participants": [
+        "rocket",
+        "groot",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza",
+      "follows": [
+        "gotg-rocket-groot-surveillance",
+        "gotg-yondu-bounty"
+      ]
+    },
+    {
+      "id": "gotg-quill-broker-meeting",
+      "type": "meeting",
+      "description": "Quill approaches the Broker to complete his transaction.",
+      "participants": [
+        "peter-quill",
+        "the-broker",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-broker-shop",
+      "follows": [
+        "gotg-quill-morag-flight"
+      ]
+    },
+    {
+      "id": "gotg-broker-transaction-refusal",
+      "type": "refusal",
+      "description": "The Broker refuses the transaction after learning Ronan seeks the Orb.",
+      "participants": [
+        "the-broker",
+        "peter-quill",
+        "power-stone-orb",
+        "ronan"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-broker-shop",
+      "follows": [
+        "gotg-quill-broker-meeting"
+      ]
+    },
+    {
+      "id": "gotg-gamora-quill-meeting",
+      "type": "meeting",
+      "description": "Gamora approaches Quill outside the shop.",
+      "participants": [
+        "gamora",
+        "peter-quill"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza",
+      "follows": [
+        "gotg-broker-transaction-refusal"
+      ]
+    },
+    {
+      "id": "gotg-gamora-orb-theft",
+      "type": "theft",
+      "description": "Gamora takes the Orb from Quill.",
+      "participants": [
+        "gamora",
+        "peter-quill",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza",
+      "follows": [
+        "gotg-gamora-quill-meeting"
+      ]
+    },
+    {
+      "id": "gotg-quill-gamora-pursuit",
+      "type": "pursuit",
+      "description": "Quill pursues Gamora through the plaza.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza",
+      "follows": [
+        "gotg-gamora-orb-theft"
+      ]
+    },
+    {
+      "id": "gotg-rocket-groot-capture-attempt",
+      "type": "attempt",
+      "description": "Rocket and Groot intervene to capture Quill.",
+      "participants": [
+        "rocket",
+        "groot",
+        "peter-quill",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza",
+      "follows": [
+        "gotg-rocket-bounty-detection",
+        "gotg-quill-gamora-pursuit"
+      ]
+    },
+    {
+      "id": "gotg-xandar-plaza-fight",
+      "type": "combat",
+      "description": "The four fight over the Orb and Quill's bounty.",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot",
+        "power-stone-orb"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza",
+      "follows": [
+        "gotg-rocket-groot-capture-attempt"
+      ]
+    },
+    {
+      "id": "gotg-groot-arm-severance",
+      "type": "injury",
+      "description": "Gamora severs Groot's extended limbs during the fight.",
+      "participants": [
+        "groot",
+        "gamora"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza",
+      "partOf": [
+        "gotg-xandar-plaza-fight"
+      ]
+    },
+    {
+      "id": "gotg-nova-apprehension",
+      "type": "apprehension",
+      "description": "Nova officers arrest the four after the disturbance.",
+      "participants": [
+        "nova-corps",
+        "rhomann-dey",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "groot"
+      ],
+      "evidence": "observed",
+      "time": "2014",
+      "location": "xandar-plaza",
+      "follows": [
+        "gotg-xandar-plaza-fight"
+      ]
+    },
+    {
+      "id": "gotg-orb-impoundment",
+      "type": "seizure",
+      "description": "Nova authorities impound the Orb with the prisoners' possessions.",
+      "participants": [
+        "nova-corps",
+        "power-stone-orb"
+      ],
+      "evidence": "inferred",
+      "time": "2014",
+      "location": "nova-corps-headquarters",
+      "follows": [
+        "gotg-nova-apprehension"
+      ]
+    }
+  ]
+}

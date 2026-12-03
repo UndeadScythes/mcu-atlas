@@ -1,6 +1,10 @@
 {
   "id": "dark-world-collector-assistant",
   "type": "character",
-  "name": "Collector's assistant",
-  "universe": "sacred"
+  "name": "Carina",
+  "universe": "sacred",
+  "aliases": [
+    "Collector's assistant"
+  ],
+  "death": "gotg-carina-death"
 }

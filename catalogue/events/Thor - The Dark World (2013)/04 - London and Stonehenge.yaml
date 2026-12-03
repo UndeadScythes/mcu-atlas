@@ -1,0 +1,291 @@
+{
+  "events": [
+    {
+      "id": "tdw-jane-london-research",
+      "type": "journey",
+      "description": "Jane comes to London in response to Selvig's research lead.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig"
+      ],
+      "evidence": "reported",
+      "location": "london",
+      "time": "2013"
+    },
+    {
+      "id": "tdw-richard-date",
+      "type": "meeting",
+      "description": "Jane meets Richard for lunch.",
+      "participants": [
+        "jane-foster",
+        "richard-dark-world"
+      ],
+      "evidence": "observed",
+      "location": "london",
+      "time": "2013"
+    },
+    {
+      "id": "tdw-darcy-anomaly-warning",
+      "type": "report",
+      "description": "Darcy shows Jane unusual instrument readings.",
+      "participants": [
+        "darcy-lewis",
+        "jane-foster",
+        "dark-world-phase-meter"
+      ],
+      "evidence": "observed",
+      "location": "london",
+      "time": "2013",
+      "follows": [
+        "tdw-richard-date"
+      ]
+    },
+    {
+      "id": "tdw-jane-date-departure",
+      "type": "departure",
+      "description": "Jane leaves the date to investigate.",
+      "participants": [
+        "jane-foster",
+        "richard-dark-world",
+        "darcy-lewis"
+      ],
+      "evidence": "observed",
+      "location": "london",
+      "time": "2013",
+      "follows": [
+        "tdw-darcy-anomaly-warning"
+      ]
+    },
+    {
+      "id": "tdw-ian-introduction",
+      "type": "meeting",
+      "description": "Jane discovers Darcy has recruited Ian as an intern.",
+      "participants": [
+        "ian-boothby",
+        "jane-foster",
+        "darcy-lewis"
+      ],
+      "evidence": "observed",
+      "location": "london",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-date-departure"
+      ]
+    },
+    {
+      "id": "tdw-jane-selvig-call",
+      "type": "communication",
+      "description": "Jane leaves Selvig a message seeking his whereabouts.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "london",
+      "time": "2013",
+      "follows": [
+        "tdw-ian-introduction"
+      ]
+    },
+    {
+      "id": "tdw-selvig-stonehenge",
+      "type": "investigation",
+      "description": "Selvig visits Stonehenge with scientific instruments.",
+      "participants": [
+        "erik-selvig",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "location": "stonehenge",
+      "time": "2013"
+    },
+    {
+      "id": "tdw-selvig-stonehenge-disruption",
+      "type": "disturbance",
+      "description": "Selvig disrobes and alarms visitors while attempting to warn them.",
+      "participants": [
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "stonehenge",
+      "time": "2013",
+      "follows": [
+        "tdw-selvig-stonehenge"
+      ]
+    },
+    {
+      "id": "tdw-selvig-arrest",
+      "type": "apprehension",
+      "description": "Police take Selvig into custody.",
+      "participants": [
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "stonehenge",
+      "time": "2013",
+      "follows": [
+        "tdw-selvig-stonehenge-disruption"
+      ]
+    },
+    {
+      "id": "tdw-stonehenge-news",
+      "type": "reporting",
+      "description": "A television report identifies Selvig and describes the incident.",
+      "participants": [
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "location": "stonehenge",
+      "time": "2013",
+      "follows": [
+        "tdw-selvig-arrest"
+      ]
+    },
+    {
+      "id": "tdw-factory-arrival",
+      "type": "arrival",
+      "description": "The research team arrives at the abandoned factory.",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis",
+        "ian-boothby",
+        "dark-world-phase-meter"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-selvig-call"
+      ]
+    },
+    {
+      "id": "tdw-factory-children",
+      "type": "meeting",
+      "description": "The researchers encounter children who found anomalies.",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis",
+        "ian-boothby",
+        "dark-world-maddie",
+        "dark-world-navid"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-factory-arrival"
+      ]
+    },
+    {
+      "id": "tdw-floating-truck",
+      "type": "demonstration",
+      "description": "The children demonstrate a vehicle floating with very little applied force.",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis",
+        "ian-boothby",
+        "dark-world-navid"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-factory-children"
+      ]
+    },
+    {
+      "id": "tdw-looping-bottle",
+      "type": "demonstration",
+      "description": "A dropped object repeatedly falls through connected openings.",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis",
+        "ian-boothby",
+        "dark-world-maddie",
+        "dark-world-navid"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-floating-truck"
+      ]
+    },
+    {
+      "id": "tdw-missing-can",
+      "type": "experiment",
+      "description": "Jane drops a can that fails to return.",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-looping-bottle"
+      ]
+    },
+    {
+      "id": "tdw-jane-anomaly-recognition",
+      "type": "discovery",
+      "description": "Jane recognises readings resembling her New Mexico research.",
+      "participants": [
+        "jane-foster",
+        "dark-world-phase-meter"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-missing-can"
+      ]
+    },
+    {
+      "id": "tdw-factory-object-tests",
+      "type": "experiment",
+      "description": "Darcy and Ian continue dropping objects through the anomaly.",
+      "participants": [
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-missing-can"
+      ]
+    },
+    {
+      "id": "tdw-ian-keys-loss",
+      "type": "loss",
+      "description": "Ian drops the vehicle keys into an opening and they do not return.",
+      "participants": [
+        "ian-boothby",
+        "darcy-lewis"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-factory-object-tests"
+      ]
+    },
+    {
+      "id": "tdw-jane-separation",
+      "type": "departure",
+      "description": "Jane follows the strongest readings away from the others.",
+      "participants": [
+        "jane-foster",
+        "dark-world-phase-meter"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-anomaly-recognition"
+      ]
+    }
+  ]
+}

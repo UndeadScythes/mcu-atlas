@@ -1,0 +1,260 @@
+{
+  "events": [
+    {
+      "id": "tdw-frigga-funeral",
+      "type": "funeral",
+      "description": "Asgard holds a funeral for Frigga and other victims of the assault.",
+      "participants": [
+        "frigga",
+        "odin",
+        "thor-odinson",
+        "sif",
+        "volstagg",
+        "fandral",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-frigga-death"
+      ]
+    },
+    {
+      "id": "tdw-frigga-funeral-boat",
+      "type": "ritual",
+      "description": "Frigga's body is sent away in a funeral vessel and consumed in the ceremonial flames.",
+      "participants": [
+        "frigga",
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "partOf": [
+        "tdw-frigga-funeral"
+      ]
+    },
+    {
+      "id": "tdw-loki-death-notification",
+      "type": "communication",
+      "description": "Loki receives news of Frigga's death.",
+      "participants": [
+        "loki",
+        "frigga",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-dungeons",
+      "follows": [
+        "tdw-frigga-death"
+      ]
+    },
+    {
+      "id": "tdw-loki-grief-outburst",
+      "type": "reaction",
+      "description": "Loki disrupts the furnishings in his cell in grief.",
+      "participants": [
+        "loki",
+        "frigga"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-dungeons",
+      "follows": [
+        "tdw-loki-death-notification"
+      ]
+    },
+    {
+      "id": "tdw-selvig-ward-lecture",
+      "type": "explanation",
+      "description": "Selvig explains his alignment model and proposed gravimetric countermeasures to fellow patients.",
+      "participants": [
+        "erik-selvig",
+        "dark-world-ward-patient",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-psychiatric-facility",
+      "follows": [
+        "tdw-selvig-arrest"
+      ]
+    },
+    {
+      "id": "tdw-selvig-cycle-account",
+      "type": "account",
+      "description": "Selvig describes a roughly five-thousand-year alignment cycle.",
+      "participants": [
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-psychiatric-facility",
+      "partOf": [
+        "tdw-selvig-ward-lecture"
+      ]
+    },
+    {
+      "id": "tdw-malekith-recovery",
+      "type": "recovery",
+      "description": "Algrim tends the injured Malekith.",
+      "participants": [
+        "malekith",
+        "algrim"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-elf-ark",
+      "follows": [
+        "tdw-elf-asgard-retreat"
+      ]
+    },
+    {
+      "id": "tdw-jane-vision-asgard",
+      "type": "vision",
+      "description": "Jane experiences another disturbance associated with the Aether.",
+      "participants": [
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-elf-asgard-retreat"
+      ]
+    },
+    {
+      "id": "tdw-jane-custody",
+      "type": "detention",
+      "description": "Guards take Jane under royal control.",
+      "participants": [
+        "jane-foster",
+        "asgardian-army",
+        "odin"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-jane-vision-asgard"
+      ]
+    },
+    {
+      "id": "tdw-palace-damage-assessment",
+      "type": "assessment",
+      "description": "Odin learns the damaged defences cannot reliably protect the palace.",
+      "participants": [
+        "odin",
+        "fandral",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-kurse-shield-disable"
+      ]
+    },
+    {
+      "id": "tdw-thor-draw-enemy-plan",
+      "type": "proposal",
+      "description": "Thor proposes taking Jane away to expose the Aether for destruction and divert Malekith.",
+      "participants": [
+        "thor-odinson",
+        "odin",
+        "jane-foster",
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-jane-custody"
+      ]
+    },
+    {
+      "id": "tdw-odin-plan-rejection",
+      "type": "refusal",
+      "description": "Odin refuses the plan and insists on defending Asgard despite possible losses.",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-thor-draw-enemy-plan"
+      ]
+    },
+    {
+      "id": "tdw-bifrost-closure",
+      "type": "closure",
+      "description": "Odin prohibits travel through the Bifrost.",
+      "participants": [
+        "odin",
+        "heimdall",
+        "bifrost"
+      ],
+      "evidence": "reported",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-dark-elf-assault"
+      ]
+    },
+    {
+      "id": "tdw-darcy-shield-contact",
+      "type": "attempt",
+      "description": "Darcy attempts to contact S.H.I.E.L.D. without a response.",
+      "participants": [
+        "darcy-lewis",
+        "shield"
+      ],
+      "evidence": "reported",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-thor-jane-asgard-journey"
+      ]
+    },
+    {
+      "id": "tdw-darcy-selvig-message",
+      "type": "communication",
+      "description": "Darcy leaves Selvig a message about Jane's departure.",
+      "participants": [
+        "darcy-lewis",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-thor-jane-asgard-journey"
+      ]
+    },
+    {
+      "id": "tdw-ian-news-discovery",
+      "type": "discovery",
+      "description": "Ian and Darcy identify Selvig in the report of his arrest.",
+      "participants": [
+        "ian-boothby",
+        "darcy-lewis",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-stonehenge-news"
+      ]
+    }
+  ]
+}

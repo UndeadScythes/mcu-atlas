@@ -1,0 +1,323 @@
+{
+  "events": [
+    {
+      "id": "tdw-jane-convergence-weapon-analysis",
+      "type": "analysis",
+      "description": "Jane and Selvig reason Malekith intends to amplify the Aether through the alignment.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "thor-odinson",
+        "reality-stone",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-laboratory-reunion"
+      ]
+    },
+    {
+      "id": "tdw-selvig-ancient-site-analysis",
+      "type": "analysis",
+      "description": "Selvig interprets ancient sites as clues to the alignment focal point.",
+      "participants": [
+        "erik-selvig",
+        "jane-foster",
+        "thor-odinson",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-jane-convergence-weapon-analysis"
+      ]
+    },
+    {
+      "id": "tdw-greenwich-target-discovery",
+      "type": "discovery",
+      "description": "The team identifies Greenwich as the likely focal point.",
+      "participants": [
+        "erik-selvig",
+        "jane-foster",
+        "thor-odinson",
+        "darcy-lewis",
+        "ian-boothby",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-selvig-ancient-site-analysis"
+      ]
+    },
+    {
+      "id": "tdw-gravimetric-countermeasure-plan",
+      "type": "planning",
+      "description": "The team prepares to use Selvig's apparatus to manipulate spatial anomalies.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "ian-boothby",
+        "thor-odinson",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-greenwich-target-discovery"
+      ]
+    },
+    {
+      "id": "tdw-greenwich-deployment",
+      "type": "deployment",
+      "description": "Darcy and Ian position gravimetric spikes around the site.",
+      "participants": [
+        "darcy-lewis",
+        "ian-boothby",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-gravimetric-countermeasure-plan"
+      ]
+    },
+    {
+      "id": "tdw-control-equipment-setup",
+      "type": "preparation",
+      "description": "Jane and Selvig set up the apparatus for remote activation.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-gravimetric-countermeasure-plan"
+      ]
+    },
+    {
+      "id": "tdw-greenwich-ark-arrival",
+      "type": "arrival",
+      "description": "The Dark Elf flagship arrives by the Thames and advances onto the Greenwich grounds.",
+      "participants": [
+        "dark-elf-ark",
+        "malekith",
+        "dark-elf-army",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich"
+    },
+    {
+      "id": "tdw-greenwich-disembarkation",
+      "type": "disembarkation",
+      "description": "Malekith and his troops emerge from the ship.",
+      "participants": [
+        "malekith",
+        "dark-elf-army",
+        "dark-elf-ark",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-greenwich-ark-arrival"
+      ]
+    },
+    {
+      "id": "tdw-thor-greenwich-arrival",
+      "type": "arrival",
+      "description": "Thor arrives to confront Malekith.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-greenwich-target-discovery"
+      ]
+    },
+    {
+      "id": "tdw-greenwich-battle",
+      "type": "battle",
+      "description": "Thor and his allies oppose Malekith during the Convergence.",
+      "participants": [
+        "thor-odinson",
+        "malekith",
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "ian-boothby",
+        "dark-elf-army",
+        "dark-elf-ark",
+        "reality-stone",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-greenwich-disembarkation",
+        "tdw-thor-greenwich-arrival"
+      ]
+    },
+    {
+      "id": "tdw-malekith-thor-threat",
+      "type": "threat",
+      "description": "Malekith announces his intention to extinguish Thor's world.",
+      "participants": [
+        "malekith",
+        "thor-odinson",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "partOf": [
+        "tdw-greenwich-battle"
+      ]
+    },
+    {
+      "id": "tdw-aether-thor-attack",
+      "type": "combat",
+      "description": "Malekith attacks Thor with the Aether and Thor counters with Mjolnir.",
+      "participants": [
+        "malekith",
+        "thor-odinson",
+        "reality-stone",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "partOf": [
+        "tdw-greenwich-battle"
+      ]
+    },
+    {
+      "id": "tdw-greenwich-spike-placement-complete",
+      "type": "completion",
+      "description": "Ian and Darcy finish positioning the devices.",
+      "participants": [
+        "ian-boothby",
+        "darcy-lewis",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-greenwich-deployment"
+      ]
+    },
+    {
+      "id": "tdw-selvig-peak-countdown",
+      "type": "prediction",
+      "description": "Selvig predicts full alignment in seven minutes.",
+      "participants": [
+        "erik-selvig",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-control-equipment-setup"
+      ]
+    },
+    {
+      "id": "tdw-jane-spikes-activation",
+      "type": "activation",
+      "description": "Jane activates the apparatus and displaces nearby Dark Elf soldiers.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "dark-world-gravimetric-spikes",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-greenwich-spike-placement-complete"
+      ]
+    },
+    {
+      "id": "tdw-jane-darcy-ian-displacement",
+      "type": "journey",
+      "description": "Jane inadvertently displaces Darcy and Ian during another activation.",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis",
+        "ian-boothby",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "unknown",
+      "follows": [
+        "tdw-jane-spikes-activation"
+      ]
+    },
+    {
+      "id": "tdw-darcy-ian-return",
+      "type": "journey",
+      "description": "Darcy and Ian return as displaced Dark Elf soldiers also reappear.",
+      "participants": [
+        "darcy-lewis",
+        "ian-boothby",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-jane-darcy-ian-displacement"
+      ]
+    },
+    {
+      "id": "tdw-civilian-evacuation-request",
+      "type": "warning",
+      "description": "Jane urges spectators inside the building to evacuate.",
+      "participants": [
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "partOf": [
+        "tdw-greenwich-battle"
+      ]
+    },
+    {
+      "id": "tdw-spectator-recording",
+      "type": "recording",
+      "description": "A spectator records Thor's battle rather than immediately evacuating.",
+      "participants": [
+        "thor-odinson",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "partOf": [
+        "tdw-greenwich-battle"
+      ]
+    }
+  ]
+}

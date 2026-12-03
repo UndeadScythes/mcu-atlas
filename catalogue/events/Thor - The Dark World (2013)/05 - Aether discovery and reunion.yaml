@@ -1,0 +1,315 @@
+{
+  "events": [
+    {
+      "id": "tdw-jane-hidden-world",
+      "type": "journey",
+      "description": "An anomaly draws Jane into the Aether's hiding place.",
+      "participants": [
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "aether-hiding-place",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-separation"
+      ]
+    },
+    {
+      "id": "tdw-jane-aether-contact",
+      "type": "contact",
+      "description": "Jane approaches the sealed material.",
+      "participants": [
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "aether-hiding-place",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-hidden-world"
+      ]
+    },
+    {
+      "id": "tdw-aether-jane-absorption",
+      "type": "absorption",
+      "description": "The Aether enters Jane's body.",
+      "participants": [
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "aether-hiding-place",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-aether-contact"
+      ]
+    },
+    {
+      "id": "tdw-jane-unconsciousness",
+      "type": "incapacitation",
+      "description": "Jane loses consciousness.",
+      "participants": [
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "aether-hiding-place",
+      "time": "2013",
+      "follows": [
+        "tdw-aether-jane-absorption"
+      ]
+    },
+    {
+      "id": "tdw-malekith-awakening",
+      "type": "awakening",
+      "description": "Malekith awakens and attributes his awakening to the Aether.",
+      "participants": [
+        "malekith",
+        "reality-stone",
+        "algrim",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "location": "dark-elf-ark",
+      "time": "2013",
+      "follows": [
+        "tdw-elf-hibernation",
+        "tdw-aether-jane-absorption"
+      ]
+    },
+    {
+      "id": "tdw-elf-convergence-recognition",
+      "type": "recognition",
+      "description": "Malekith recognises the approaching alignment.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "location": "dark-elf-ark",
+      "time": "2013",
+      "follows": [
+        "tdw-malekith-awakening"
+      ]
+    },
+    {
+      "id": "tdw-thor-heimdall-visit",
+      "type": "meeting",
+      "description": "Thor visits Heimdall after the celebration.",
+      "participants": [
+        "thor-odinson",
+        "heimdall"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "time": "2013",
+      "follows": [
+        "tdw-asgard-feast"
+      ]
+    },
+    {
+      "id": "tdw-heimdall-alignment-account",
+      "type": "account",
+      "description": "Heimdall discusses the Convergence and his ability to see the realms.",
+      "participants": [
+        "heimdall",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "time": "2013",
+      "partOf": [
+        "tdw-thor-heimdall-visit"
+      ]
+    },
+    {
+      "id": "tdw-heimdall-jane-observation-loss",
+      "type": "discovery",
+      "description": "Heimdall discovers he cannot see Jane.",
+      "participants": [
+        "heimdall",
+        "jane-foster",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "time": "2013",
+      "follows": [
+        "tdw-thor-heimdall-visit"
+      ]
+    },
+    {
+      "id": "tdw-darcy-police-call",
+      "type": "communication",
+      "description": "Darcy summons police after Jane disappears.",
+      "participants": [
+        "darcy-lewis",
+        "jane-foster"
+      ],
+      "evidence": "reported",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-separation"
+      ]
+    },
+    {
+      "id": "tdw-jane-return-factory",
+      "type": "journey",
+      "description": "Jane reappears at the factory.",
+      "participants": [
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-unconsciousness"
+      ]
+    },
+    {
+      "id": "tdw-jane-elapsed-time",
+      "type": "report",
+      "description": "Darcy reports that Jane was absent for five hours.",
+      "participants": [
+        "darcy-lewis",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-return-factory"
+      ]
+    },
+    {
+      "id": "tdw-thor-earth-arrival",
+      "type": "journey",
+      "description": "Thor travels to London after Heimdall loses sight of Jane.",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-heimdall-jane-observation-loss"
+      ]
+    },
+    {
+      "id": "tdw-rain-deflection",
+      "type": "manifestation",
+      "description": "Rain is deflected around Jane.",
+      "participants": [
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-return-factory"
+      ]
+    },
+    {
+      "id": "tdw-thor-jane-reunion",
+      "type": "meeting",
+      "description": "Jane reunites with Thor and confronts him over his absence.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-thor-earth-arrival"
+      ]
+    },
+    {
+      "id": "tdw-thor-absence-explanation",
+      "type": "account",
+      "description": "Thor attributes his absence to the broken Bifrost and wars.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "partOf": [
+        "tdw-thor-jane-reunion"
+      ]
+    },
+    {
+      "id": "tdw-police-trespass-intervention",
+      "type": "intervention",
+      "description": "Police attempt to detain the researchers for trespassing.",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-darcy-police-call"
+      ]
+    },
+    {
+      "id": "tdw-aether-police-repulse",
+      "type": "manifestation",
+      "description": "A burst from Jane repels an officer.",
+      "participants": [
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "dark-world-london-factory",
+      "time": "2013",
+      "follows": [
+        "tdw-police-trespass-intervention"
+      ]
+    },
+    {
+      "id": "tdw-thor-jane-asgard-journey",
+      "type": "journey",
+      "description": "Thor takes Jane to Asgard for help.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "heimdall",
+        "bifrost",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "time": "2013",
+      "follows": [
+        "tdw-aether-police-repulse"
+      ]
+    },
+    {
+      "id": "tdw-heimdall-jane-welcome",
+      "type": "meeting",
+      "description": "Heimdall welcomes Jane to Asgard.",
+      "participants": [
+        "heimdall",
+        "jane-foster",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "time": "2013",
+      "follows": [
+        "tdw-thor-jane-asgard-journey"
+      ]
+    }
+  ]
+}

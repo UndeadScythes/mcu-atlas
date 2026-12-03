@@ -83,3 +83,13 @@ Production cataloguing resumes after The Avengers under production-level approva
 - Distinguish accounts of occurrences from occurrences themselves; duplicated information does not imply independent corroboration. See [patterns](docs/patterns.md).
 - Preserve narrative and fictional chronology independently. Use explicit `unknown` to suppress inherited context, not `null`.
 - A successful validation run establishes structural validity, not factual accuracy. Evidence review remains necessary; routine corrections within approved scope do not require separate approval, but material ambiguity and unusual cases do.
+
+## Thor: The Dark World retrospective
+
+Initial narrative pass: 292 authored events in 15 scene files, including both credits scenes. Secondary transcript/scene references: https://www.springfieldspringfield.co.uk/movie_script.php?movie=thor-the-dark-world and https://movies.fandom.com/wiki/Thor:_The_Dark_World/Transcript ; chronology: https://davidmdaut.com/2019/01/26/marvel-timeline-thor-the-dark-world/ and https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/ . Main story assigned 2013 at year precision, consistent with secondary chronology; ancient prologue and Loki's sentencing remain undated, with explicit ordering where established. No claim of primary footage verification or exhaustive coverage.
+
+- Defer identity continuity of reconstructed Rainbow Bridge components; retain earlier destruction reference and record restoration of Bifrost functionality separately. No inferred Tesseract use without evidence review.
+- Treat Aether as the Reality Stone's form/alias, not a newly created Infinity Stone. Defer v1 host spatial dependency and any separate weapon-form identity pending editorial review; preserve absorption and extraction at v0.
+- Loki's apparent death is not a lifecycle endpoint. The apparent guard's identity, injury mechanics, Odin's fate and precise point of throne substitution remain unresolved.
+- Verify ancient battle dating (approximately five millennia earlier; no exact Gregorian date asserted), duration of Jane's absence versus subjective experience, timing of sentencing, and credits scenes relative to one another. Verify specific inter-realm combat destinations and the recovery of the Aether; do not infer the latter's actors.
+- The London frost beast is distinct from the earlier catalogued deceased Jotunheim beast. Review location of the Collector's collection and assistant identity against later approved productions.

@@ -1,0 +1,212 @@
+{
+  "events": [
+    {
+      "id": "tdw-ancient-war",
+      "type": "war",
+      "description": "Bor's forces contest Malekith's attempt to extinguish the light of the universe.",
+      "participants": [
+        "bor",
+        "malekith",
+        "dark-elf-army",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim"
+    },
+    {
+      "id": "tdw-aether-weapon-making",
+      "type": "creation",
+      "description": "Odin attributes the fashioning of the Aether as a weapon to Malekith.",
+      "participants": [
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "reported",
+      "notes": "Not an assertion that Malekith created the underlying Infinity Stone."
+    },
+    {
+      "id": "tdw-ancient-convergence",
+      "type": "alignment",
+      "description": "The Nine Realms align during the ancient conflict.",
+      "participants": [
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "partOf": [
+        "tdw-ancient-war"
+      ],
+      "notes": "Selvig later describes a roughly five-millennium recurrence."
+    },
+    {
+      "id": "tdw-bor-attack",
+      "type": "battle",
+      "description": "Asgard's army engages the Dark Elves.",
+      "participants": [
+        "bor",
+        "asgardian-army",
+        "dark-elf-army",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "partOf": [
+        "tdw-ancient-war"
+      ]
+    },
+    {
+      "id": "tdw-kursed-deployment",
+      "type": "deployment",
+      "description": "Malekith deploys transformed warriors against Asgard.",
+      "participants": [
+        "malekith",
+        "dark-elf-army",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-bor-attack"
+      ],
+      "partOf": [
+        "tdw-ancient-war"
+      ]
+    },
+    {
+      "id": "tdw-ancient-aether-attempt",
+      "type": "attempt",
+      "description": "Malekith prepares to exploit the alignment to release the Aether.",
+      "participants": [
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-ancient-convergence"
+      ],
+      "partOf": [
+        "tdw-ancient-war"
+      ]
+    },
+    {
+      "id": "tdw-bor-aether-seizure",
+      "type": "acquisition",
+      "description": "The Asgardians seize the Aether before Malekith can use it.",
+      "participants": [
+        "bor",
+        "asgardian-army",
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-ancient-aether-attempt"
+      ],
+      "partOf": [
+        "tdw-ancient-war"
+      ]
+    },
+    {
+      "id": "tdw-elf-sacrifice",
+      "type": "sacrifice",
+      "description": "Malekith sacrifices his own forces in an attempt to defeat Bor's army.",
+      "participants": [
+        "malekith",
+        "dark-elf-army",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-bor-aether-seizure"
+      ],
+      "partOf": [
+        "tdw-ancient-war"
+      ]
+    },
+    {
+      "id": "tdw-elf-escape",
+      "type": "escape",
+      "description": "Malekith and surviving Dark Elves flee aboard their vessel.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "dark-elf-army",
+        "dark-elf-ark"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-elf-sacrifice"
+      ],
+      "partOf": [
+        "tdw-ancient-war"
+      ]
+    },
+    {
+      "id": "tdw-elf-hibernation",
+      "type": "journey",
+      "description": "The survivors enter suspended animation until the Aether is rediscovered.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "dark-elf-army",
+        "dark-elf-ark"
+      ],
+      "evidence": "inferred",
+      "location": "dark-elf-ark",
+      "follows": [
+        "tdw-elf-escape"
+      ]
+    },
+    {
+      "id": "tdw-bor-victory",
+      "type": "victory",
+      "description": "Bor's forces win the ancient conflict.",
+      "participants": [
+        "bor",
+        "asgardian-army",
+        "dark-elf-army"
+      ],
+      "evidence": "reported",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-elf-sacrifice"
+      ],
+      "partOf": [
+        "tdw-ancient-war"
+      ]
+    },
+    {
+      "id": "tdw-bor-burial-order",
+      "type": "order",
+      "description": "Bor orders concealment of the Aether because his forces cannot destroy it.",
+      "participants": [
+        "bor",
+        "reality-stone",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-bor-aether-seizure"
+      ]
+    },
+    {
+      "id": "tdw-aether-concealment",
+      "type": "concealment",
+      "description": "The Aether is sealed in a remote hiding place.",
+      "participants": [
+        "reality-stone",
+        "asgardian-army"
+      ],
+      "evidence": "inferred",
+      "location": "aether-hiding-place",
+      "follows": [
+        "tdw-bor-burial-order"
+      ]
+    }
+  ]
+}

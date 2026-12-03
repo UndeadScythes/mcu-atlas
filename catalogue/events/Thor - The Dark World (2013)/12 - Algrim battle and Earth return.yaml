@@ -1,0 +1,391 @@
+{
+  "events": [
+    {
+      "id": "tdw-svartalfheim-battle",
+      "type": "battle",
+      "description": "Thor and Loki fight the remaining Dark Elves after Malekith acquires the Aether.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "jane-foster",
+        "algrim",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-malekith-aether-absorption"
+      ]
+    },
+    {
+      "id": "tdw-thor-elf-combat",
+      "type": "combat",
+      "description": "Thor defeats attacking Dark Elf soldiers.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-kurse-vortex-attack",
+      "type": "attack",
+      "description": "Algrim deploys a vortex weapon near Jane and Loki.",
+      "participants": [
+        "algrim",
+        "loki",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-loki-jane-rescue",
+      "type": "rescue",
+      "description": "Loki pushes Jane away from the vortex.",
+      "participants": [
+        "loki",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-kurse-vortex-attack"
+      ],
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-thor-loki-rescue",
+      "type": "rescue",
+      "description": "Thor pulls Loki away from the vortex.",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-loki-jane-rescue"
+      ],
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-kurse-thor-combat",
+      "type": "combat",
+      "description": "Algrim overpowers Thor during their fight.",
+      "participants": [
+        "algrim",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-loki-algrim-impalement",
+      "type": "attack",
+      "description": "Loki impales Algrim while intervening.",
+      "participants": [
+        "loki",
+        "algrim"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-kurse-thor-combat"
+      ],
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-algrim-loki-impalement",
+      "type": "injury",
+      "description": "Algrim pulls Loki against the protruding blade, apparently impaling him.",
+      "participants": [
+        "algrim",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-loki-algrim-impalement"
+      ],
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-kurse-grenade",
+      "type": "activation",
+      "description": "Loki activates a vortex grenade on Algrim.",
+      "participants": [
+        "loki",
+        "algrim",
+        "dark-world-vortex-grenade"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-algrim-loki-impalement"
+      ],
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-algrim-death",
+      "type": "death",
+      "description": "Algrim is consumed by the vortex.",
+      "participants": [
+        "algrim",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-kurse-grenade"
+      ],
+      "partOf": [
+        "tdw-svartalfheim-battle"
+      ],
+      "causedBy": [
+        "tdw-kurse-grenade"
+      ]
+    },
+    {
+      "id": "tdw-loki-apology",
+      "type": "apology",
+      "description": "Loki apologises to Thor during their apparent farewell.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-algrim-loki-impalement"
+      ]
+    },
+    {
+      "id": "tdw-loki-apparent-death",
+      "type": "apparent-death",
+      "description": "Loki becomes motionless and appears to die in Thor's arms.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-loki-apology"
+      ],
+      "notes": "The final throne scene establishes his survival; no death lifecycle endpoint."
+    },
+    {
+      "id": "tdw-thor-loki-mourning",
+      "type": "mourning",
+      "description": "Thor grieves for Loki, believing him dead.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-loki-apparent-death"
+      ]
+    },
+    {
+      "id": "tdw-thor-jane-cave-shelter",
+      "type": "shelter",
+      "description": "Thor and Jane enter a cave as the weather deteriorates.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-thor-loki-mourning"
+      ]
+    },
+    {
+      "id": "tdw-jane-earth-target-inference",
+      "type": "inference",
+      "description": "Jane relates her vision and Thor connects the attack with the Convergence.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-thor-jane-cave-shelter"
+      ]
+    },
+    {
+      "id": "tdw-richard-call",
+      "type": "communication",
+      "description": "Richard reaches Jane by phone despite her being on Svartalfheim.",
+      "participants": [
+        "richard-dark-world",
+        "jane-foster",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-thor-jane-cave-shelter"
+      ]
+    },
+    {
+      "id": "tdw-jane-missing-objects-discovery",
+      "type": "discovery",
+      "description": "Jane finds objects lost through the factory anomaly, including the vehicle keys.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-richard-call"
+      ]
+    },
+    {
+      "id": "tdw-jane-thor-earth-return",
+      "type": "journey",
+      "description": "Jane leads Thor through a passage returning them to the London factory.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-london-factory",
+      "follows": [
+        "tdw-jane-missing-objects-discovery"
+      ]
+    },
+    {
+      "id": "tdw-jane-vehicle-recovery",
+      "type": "recovery",
+      "description": "Jane uses the recovered keys to depart in the group's vehicle.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-london-factory",
+      "follows": [
+        "tdw-jane-thor-earth-return"
+      ]
+    },
+    {
+      "id": "tdw-laboratory-reunion",
+      "type": "meeting",
+      "description": "Jane and Thor reunite with Selvig, Darcy and Ian.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "erik-selvig",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-jane-vehicle-recovery",
+        "tdw-selvig-release"
+      ]
+    },
+    {
+      "id": "tdw-thor-loki-death-report",
+      "type": "report",
+      "description": "Thor tells Selvig Loki died, reflecting his belief.",
+      "participants": [
+        "thor-odinson",
+        "erik-selvig",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-laboratory-reunion"
+      ]
+    },
+    {
+      "id": "tdw-guard-dark-world-search",
+      "type": "search",
+      "description": "An apparent Asgardian guard investigates the confrontation site.",
+      "participants": [
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-loki-apparent-death"
+      ],
+      "notes": "The actual identity of the guard is unresolved."
+    },
+    {
+      "id": "tdw-guard-odin-report",
+      "type": "report",
+      "description": "An apparent guard reports finding a body and no sign of Thor or the weapon.",
+      "participants": [
+        "odin",
+        "loki",
+        "thor-odinson",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-guard-dark-world-search"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "events": [
+    {
+      "id": "tdw-thor-loki-restraint",
+      "type": "restraint",
+      "description": "Thor restrains Loki with cuffs.",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-loki-rogers-impersonation"
+      ]
+    },
+    {
+      "id": "tdw-heimdall-odin-distraction",
+      "type": "deception",
+      "description": "Heimdall draws Odin away by disclosing his involvement in treason.",
+      "participants": [
+        "heimdall",
+        "odin"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-bifrost-observatory",
+      "follows": [
+        "tdw-escape-conspiracy"
+      ]
+    },
+    {
+      "id": "tdw-sif-jane-release",
+      "type": "release",
+      "description": "Sif overpowers a guard to free Jane.",
+      "participants": [
+        "sif",
+        "jane-foster",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-jane-custody"
+      ]
+    },
+    {
+      "id": "tdw-jane-loki-meeting",
+      "type": "meeting",
+      "description": "Jane meets Loki and slaps him for the attack on New York.",
+      "participants": [
+        "jane-foster",
+        "loki",
+        "thor-odinson",
+        "sif"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-sif-jane-release",
+        "tdw-loki-release"
+      ]
+    },
+    {
+      "id": "tdw-sif-loki-warning",
+      "type": "warning",
+      "description": "Sif warns Loki against betraying Thor.",
+      "participants": [
+        "sif",
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-jane-loki-meeting"
+      ]
+    },
+    {
+      "id": "tdw-sif-guard-delay",
+      "type": "combat",
+      "description": "Sif delays pursuers as the others leave.",
+      "participants": [
+        "sif",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-jane-loki-meeting"
+      ]
+    },
+    {
+      "id": "tdw-volstagg-loki-warning",
+      "type": "warning",
+      "description": "Volstagg also warns Loki against betraying Thor.",
+      "participants": [
+        "volstagg",
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-jane-loki-meeting"
+      ]
+    },
+    {
+      "id": "tdw-escape-flight",
+      "type": "escape",
+      "description": "The conspirators evade Asgard's guards and leave through a concealed route.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "loki",
+        "volstagg",
+        "fandral",
+        "dark-world-attack-craft",
+        "dark-world-escape-skiff"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-escape-conspiracy"
+      ]
+    },
+    {
+      "id": "tdw-attack-craft-boarding",
+      "type": "boarding",
+      "description": "Thor, Jane and Loki board the crashed Dark Elf craft.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "loki",
+        "dark-world-attack-craft"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-elf-craft-palace-crash",
+        "tdw-jane-loki-meeting"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-volstagg-guard-delay",
+      "type": "combat",
+      "description": "Volstagg confronts guards while Thor starts the craft.",
+      "participants": [
+        "volstagg",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-attack-craft-boarding"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-craft-activation",
+      "type": "activation",
+      "description": "Thor manages to start the unfamiliar craft.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "dark-world-attack-craft"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-attack-craft-boarding"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-craft-palace-exit",
+      "type": "departure",
+      "description": "The craft breaks through palace structures during departure.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "jane-foster",
+        "dark-world-attack-craft"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-craft-activation"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-jane-flight-collapse",
+      "type": "incapacitation",
+      "description": "Jane collapses and then responds weakly during the flight.",
+      "participants": [
+        "jane-foster",
+        "reality-stone",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-attack-craft",
+      "follows": [
+        "tdw-craft-palace-exit"
+      ]
+    },
+    {
+      "id": "tdw-asgard-craft-pursuit",
+      "type": "pursuit",
+      "description": "Asgardian craft pursue and fire upon the commandeered vessel.",
+      "participants": [
+        "asgardian-army",
+        "dark-world-attack-craft",
+        "thor-odinson",
+        "loki",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-craft-palace-exit"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-bor-monument-damage",
+      "type": "collision",
+      "description": "The commandeered craft damages a statue of Bor.",
+      "participants": [
+        "thor-odinson",
+        "dark-world-attack-craft",
+        "bor"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-loki-skiff-transfer",
+      "type": "transfer",
+      "description": "Thor pushes Loki from the craft onto Fandral's waiting skiff.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "fandral",
+        "dark-world-escape-skiff"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-asgard-craft-pursuit"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-thor-jane-skiff-transfer",
+      "type": "transfer",
+      "description": "Thor follows with Jane onto the skiff.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "fandral",
+        "dark-world-escape-skiff"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-loki-skiff-transfer"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-decoy-craft-pursuit",
+      "type": "deception",
+      "description": "The pursuing guards initially continue after the vacated craft.",
+      "participants": [
+        "asgardian-army",
+        "dark-world-attack-craft",
+        "dark-world-escape-skiff"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-thor-jane-skiff-transfer"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-loki-skiff-piloting",
+      "type": "piloting",
+      "description": "Loki takes the skiff's controls to guide the escape.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "jane-foster",
+        "dark-world-escape-skiff"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-thor-jane-skiff-transfer"
+      ]
+    },
+    {
+      "id": "tdw-fandral-pursuer-interception",
+      "type": "combat",
+      "description": "Fandral swings onto a pursuing craft and disables its crew.",
+      "participants": [
+        "fandral",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-loki-skiff-piloting"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-secret-route-journey",
+      "type": "journey",
+      "description": "Loki pilots the skiff through a concealed passage to Svartalfheim.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "jane-foster",
+        "dark-world-escape-skiff"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-fandral-pursuer-interception"
+      ],
+      "partOf": [
+        "tdw-escape-flight"
+      ]
+    },
+    {
+      "id": "tdw-malekith-aether-return-sensing",
+      "type": "recognition",
+      "description": "Malekith senses the Aether has arrived at his homeland and abandons the immediate attack on Asgard.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-elf-ark",
+      "follows": [
+        "tdw-secret-route-journey"
+      ]
+    },
+    {
+      "id": "tdw-thor-loki-mortality-discussion",
+      "type": "discussion",
+      "description": "The brothers discuss Jane's mortality and argue over Frigga's death.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-escape-skiff",
+      "follows": [
+        "tdw-secret-route-journey"
+      ]
+    },
+    {
+      "id": "tdw-thor-loki-reconciliation",
+      "type": "reconciliation",
+      "description": "Thor restrains his anger and the brothers find a temporary common purpose.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "frigga"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-escape-skiff",
+      "follows": [
+        "tdw-thor-loki-mortality-discussion"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "events": [
+    {
+      "id": "tdw-thor-asgard-return",
+      "type": "journey",
+      "description": "Thor returns to Asgard to address his disobedience and the succession.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "reported",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-thor-consciousness-return"
+      ]
+    },
+    {
+      "id": "tdw-london-breakfast",
+      "type": "meeting",
+      "description": "Jane and her colleagues discuss Thor's absence and his return to Asgard.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-thor-asgard-return"
+      ],
+      "notes": "Jane states he has been away for two days."
+    },
+    {
+      "id": "tdw-loki-odin-impersonation",
+      "type": "impersonation",
+      "description": "Loki occupies the throne while presenting Odin's appearance.",
+      "participants": [
+        "loki",
+        "odin"
+      ],
+      "evidence": "inferred",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-loki-apparent-death"
+      ],
+      "notes": "The exact beginning of the impersonation and Odin's whereabouts are unresolved."
+    },
+    {
+      "id": "tdw-thor-throne-audience",
+      "type": "meeting",
+      "description": "Thor meets the apparent Odin, actually Loki, following the battle.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "odin"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-thor-asgard-return",
+        "tdw-loki-odin-impersonation"
+      ]
+    },
+    {
+      "id": "tdw-apparent-odin-throne-offer",
+      "type": "proposal",
+      "description": "The apparent Odin offers Thor the kingship.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "partOf": [
+        "tdw-thor-throne-audience"
+      ]
+    },
+    {
+      "id": "tdw-thor-throne-refusal",
+      "type": "refusal",
+      "description": "Thor declines the throne while pledging continued protection of the realms.",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-apparent-odin-throne-offer"
+      ],
+      "partOf": [
+        "tdw-thor-throne-audience"
+      ]
+    },
+    {
+      "id": "tdw-thor-mjolnir-offer",
+      "type": "offer",
+      "description": "Thor offers Mjolnir back to the apparent Odin.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-thor-throne-refusal"
+      ],
+      "partOf": [
+        "tdw-thor-throne-audience"
+      ]
+    },
+    {
+      "id": "tdw-loki-mjolnir-retention",
+      "type": "permission",
+      "description": "Loki, posing as Odin, tells Thor to retain Mjolnir.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-thor-mjolnir-offer"
+      ],
+      "partOf": [
+        "tdw-thor-throne-audience"
+      ]
+    },
+    {
+      "id": "tdw-thor-throne-departure",
+      "type": "departure",
+      "description": "Thor leaves following the conversation.",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-thor-throne-refusal",
+        "tdw-loki-mjolnir-retention"
+      ]
+    },
+    {
+      "id": "tdw-loki-throne-reveal",
+      "type": "revelation",
+      "description": "After Thor leaves, Loki dismisses Odin's appearance, establishing his survival.",
+      "participants": [
+        "loki",
+        "odin"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-thor-throne-departure"
+      ]
+    },
+    {
+      "id": "tdw-aether-recovery",
+      "type": "recovery",
+      "description": "The Aether is recovered after Malekith's defeat, as established by its later delivery.",
+      "participants": [
+        "reality-stone"
+      ],
+      "evidence": "inferred",
+      "time": "2013",
+      "location": "unknown",
+      "follows": [
+        "tdw-malekith-death"
+      ],
+      "notes": "The recovery actor, procedure and place are not depicted."
+    },
+    {
+      "id": "tdw-aether-container-placement",
+      "type": "containment",
+      "description": "The recovered Aether is placed in a transport container.",
+      "participants": [
+        "reality-stone",
+        "dark-world-aether-container"
+      ],
+      "evidence": "inferred",
+      "time": "2013",
+      "location": "unknown",
+      "follows": [
+        "tdw-aether-recovery"
+      ]
+    },
+    {
+      "id": "tdw-collector-visit",
+      "type": "meeting",
+      "description": "Sif and Volstagg meet Taneleer Tivan to entrust the Aether to him.",
+      "participants": [
+        "sif",
+        "volstagg",
+        "taneleer-tivan",
+        "reality-stone",
+        "dark-world-collector-assistant"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "collector-collection-site",
+      "follows": [
+        "tdw-aether-container-placement"
+      ]
+    },
+    {
+      "id": "tdw-collector-introduction",
+      "type": "introduction",
+      "description": "An assistant introduces the Collector to the Asgardians.",
+      "participants": [
+        "taneleer-tivan",
+        "dark-world-collector-assistant",
+        "sif",
+        "volstagg"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "collector-collection-site",
+      "partOf": [
+        "tdw-collector-visit"
+      ]
+    },
+    {
+      "id": "tdw-stone-separation-rationale",
+      "type": "explanation",
+      "description": "The visitors explain their concern about keeping two Infinity Stones together.",
+      "participants": [
+        "sif",
+        "volstagg",
+        "taneleer-tivan",
+        "tesseract",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "collector-collection-site",
+      "partOf": [
+        "tdw-collector-visit"
+      ]
+    },
+    {
+      "id": "tdw-aether-collector-transfer",
+      "type": "transfer",
+      "description": "The Asgardians deliver the Aether to the Collector for safekeeping.",
+      "participants": [
+        "sif",
+        "volstagg",
+        "taneleer-tivan",
+        "reality-stone",
+        "dark-world-aether-container"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "collector-collection-site",
+      "follows": [
+        "tdw-collector-introduction"
+      ],
+      "partOf": [
+        "tdw-collector-visit"
+      ]
+    },
+    {
+      "id": "tdw-collector-stone-intention",
+      "type": "declaration",
+      "description": "The Collector expresses his intention to acquire the other five Stones after his guests leave.",
+      "participants": [
+        "taneleer-tivan",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "collector-collection-site",
+      "follows": [
+        "tdw-aether-collector-transfer"
+      ]
+    },
+    {
+      "id": "tdw-thor-earth-return",
+      "type": "journey",
+      "description": "Thor returns to Earth after declining the throne.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "london",
+      "follows": [
+        "tdw-thor-throne-departure"
+      ]
+    },
+    {
+      "id": "tdw-thor-jane-final-reunion",
+      "type": "meeting",
+      "description": "Thor and Jane embrace after his return.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "foster-london-laboratory",
+      "follows": [
+        "tdw-thor-earth-return"
+      ]
+    },
+    {
+      "id": "tdw-frost-beast-london-survival",
+      "type": "activity",
+      "description": "The displaced frost beast remains alive and runs through the London factory area.",
+      "participants": [
+        "dark-world-frost-beast"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-london-factory",
+      "follows": [
+        "tdw-frost-beast-displacement"
+      ]
+    }
+  ]
+}

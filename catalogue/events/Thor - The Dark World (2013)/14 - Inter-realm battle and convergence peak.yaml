@@ -1,0 +1,551 @@
+{
+  "events": [
+    {
+      "id": "tdw-thor-malekith-portal-battle",
+      "type": "combat",
+      "description": "Thor and Malekith continue fighting as openings repeatedly transfer them between realms.",
+      "participants": [
+        "thor-odinson",
+        "malekith",
+        "reality-stone",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "unknown",
+      "follows": [
+        "tdw-aether-thor-attack"
+      ],
+      "partOf": [
+        "tdw-greenwich-battle"
+      ]
+    },
+    {
+      "id": "tdw-thor-mjolnir-separation",
+      "type": "separation",
+      "description": "Thor and Mjolnir become spatially separated as Thor crosses between realms.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "unknown",
+      "partOf": [
+        "tdw-thor-malekith-portal-battle"
+      ]
+    },
+    {
+      "id": "tdw-mjolnir-interrealm-pursuit",
+      "type": "journey",
+      "description": "Mjolnir repeatedly changes direction while attempting to return to Thor.",
+      "participants": [
+        "mjolnir",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "unknown",
+      "follows": [
+        "tdw-thor-mjolnir-separation"
+      ]
+    },
+    {
+      "id": "tdw-jet-interception",
+      "type": "intervention",
+      "description": "Military aircraft engage the hostile vessel.",
+      "participants": [
+        "dark-elf-ark"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "partOf": [
+        "tdw-greenwich-battle"
+      ]
+    },
+    {
+      "id": "tdw-jet-missile-displacement",
+      "type": "journey",
+      "description": "Missiles fail to reach the ship as spatial anomalies redirect them.",
+      "participants": [
+        "dark-elf-ark"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "unknown",
+      "follows": [
+        "tdw-jet-interception"
+      ]
+    },
+    {
+      "id": "tdw-jet-realm-displacement",
+      "type": "journey",
+      "description": "A fighter is displaced through an opening while its pilot reports loss of control.",
+      "participants": [],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "unknown",
+      "follows": [
+        "tdw-jet-missile-displacement"
+      ]
+    },
+    {
+      "id": "tdw-control-signal-loss",
+      "type": "failure",
+      "description": "Jane loses the control signal to the devices.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "partOf": [
+        "tdw-greenwich-battle"
+      ]
+    },
+    {
+      "id": "tdw-jane-selvig-flight",
+      "type": "escape",
+      "description": "Jane and Selvig flee pursuing Dark Elves.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-control-signal-loss"
+      ]
+    },
+    {
+      "id": "tdw-thor-malekith-jotunheim",
+      "type": "journey",
+      "description": "Thor and Malekith are transported to Jotunheim during their fight.",
+      "participants": [
+        "thor-odinson",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "jotunheim",
+      "partOf": [
+        "tdw-thor-malekith-portal-battle"
+      ]
+    },
+    {
+      "id": "tdw-frost-beast-displacement",
+      "type": "journey",
+      "description": "A frost beast is transferred from Jotunheim to London.",
+      "participants": [
+        "dark-world-frost-beast"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-thor-malekith-jotunheim"
+      ]
+    },
+    {
+      "id": "tdw-ian-car-rescue",
+      "type": "rescue",
+      "description": "Ian moves a vehicle under altered gravity to fend off Darcy's attackers.",
+      "participants": [
+        "ian-boothby",
+        "darcy-lewis",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "partOf": [
+        "tdw-greenwich-battle"
+      ]
+    },
+    {
+      "id": "tdw-darcy-ian-kiss",
+      "type": "relationship",
+      "description": "Darcy and Ian kiss after he rescues her.",
+      "participants": [
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-ian-car-rescue"
+      ]
+    },
+    {
+      "id": "tdw-research-team-regrouping",
+      "type": "meeting",
+      "description": "The four researchers regroup during the battle.",
+      "participants": [
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-jane-selvig-flight",
+        "tdw-ian-car-rescue"
+      ]
+    },
+    {
+      "id": "tdw-malekith-greenwich-return",
+      "type": "journey",
+      "description": "Malekith returns to Greenwich as alignment approaches its peak.",
+      "participants": [
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "partOf": [
+        "tdw-thor-malekith-portal-battle"
+      ]
+    },
+    {
+      "id": "tdw-thor-underground-displacement",
+      "type": "journey",
+      "description": "Thor emerges in a London Underground station instead of Greenwich.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-london-underground",
+      "partOf": [
+        "tdw-thor-malekith-portal-battle"
+      ]
+    },
+    {
+      "id": "tdw-thor-underground-journey",
+      "type": "journey",
+      "description": "Thor boards a train after asking how to reach Greenwich.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-london-underground",
+      "follows": [
+        "tdw-thor-underground-displacement"
+      ]
+    },
+    {
+      "id": "tdw-convergence-peak",
+      "type": "alignment",
+      "description": "The Nine Realms reach their closest alignment at Greenwich.",
+      "participants": [
+        "reality-stone",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-selvig-peak-countdown"
+      ]
+    },
+    {
+      "id": "tdw-malekith-aether-release",
+      "type": "activation",
+      "description": "Malekith releases the Aether into the alignment to spread darkness.",
+      "participants": [
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-convergence-peak",
+        "tdw-malekith-greenwich-return"
+      ]
+    },
+    {
+      "id": "tdw-thor-greenwich-return",
+      "type": "arrival",
+      "description": "Thor returns to the scientists as Malekith's attack progresses.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-thor-underground-journey"
+      ]
+    },
+    {
+      "id": "tdw-thor-spikes-acquisition",
+      "type": "acquisition",
+      "description": "Thor takes the remaining devices to carry them near Malekith.",
+      "participants": [
+        "thor-odinson",
+        "erik-selvig",
+        "jane-foster",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-thor-greenwich-return"
+      ]
+    },
+    {
+      "id": "tdw-thor-aether-penetration",
+      "type": "combat",
+      "description": "Thor pushes through the spreading Aether to confront Malekith.",
+      "participants": [
+        "thor-odinson",
+        "malekith",
+        "reality-stone",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-thor-spikes-acquisition",
+        "tdw-malekith-aether-release"
+      ]
+    },
+    {
+      "id": "tdw-malekith-first-arm-displacement",
+      "type": "displacement",
+      "description": "Thor delivers a spike and Jane activates it, displacing one of Malekith's arms.",
+      "participants": [
+        "thor-odinson",
+        "malekith",
+        "jane-foster",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-thor-aether-penetration"
+      ]
+    },
+    {
+      "id": "tdw-malekith-second-arm-displacement",
+      "type": "displacement",
+      "description": "A second spike enables displacement of Malekith's other arm.",
+      "participants": [
+        "thor-odinson",
+        "malekith",
+        "jane-foster",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-malekith-first-arm-displacement"
+      ]
+    },
+    {
+      "id": "tdw-thor-mjolnir-recovery",
+      "type": "recovery",
+      "description": "Mjolnir reaches Thor again during the final confrontation.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-mjolnir-interrealm-pursuit"
+      ]
+    },
+    {
+      "id": "tdw-malekith-banishment",
+      "type": "journey",
+      "description": "Thor and Jane use the equipment and Mjolnir to send Malekith back to Svartalfheim.",
+      "participants": [
+        "thor-odinson",
+        "malekith",
+        "jane-foster",
+        "dark-world-gravimetric-spikes",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-malekith-second-arm-displacement",
+        "tdw-thor-mjolnir-recovery"
+      ]
+    },
+    {
+      "id": "tdw-malekith-attack-cessation",
+      "type": "cessation",
+      "description": "Malekith's attempt to spread the Aether through the alignment ends.",
+      "participants": [
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-malekith-banishment"
+      ]
+    },
+    {
+      "id": "tdw-thor-incapacitation",
+      "type": "incapacitation",
+      "description": "Thor lies unconscious following the confrontation.",
+      "participants": [
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-malekith-banishment"
+      ]
+    },
+    {
+      "id": "tdw-ark-fall",
+      "type": "collision",
+      "description": "The damaged flagship begins falling toward Thor and Jane.",
+      "participants": [
+        "dark-elf-ark"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-malekith-banishment"
+      ]
+    },
+    {
+      "id": "tdw-jane-thor-protection",
+      "type": "protection",
+      "description": "Jane attempts to move Thor and then shields him with her body.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-thor-incapacitation",
+        "tdw-ark-fall"
+      ]
+    },
+    {
+      "id": "tdw-ark-displacement",
+      "type": "journey",
+      "description": "The falling flagship vanishes from Greenwich and reappears on Svartalfheim.",
+      "participants": [
+        "dark-elf-ark",
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-jane-thor-protection"
+      ]
+    },
+    {
+      "id": "tdw-ark-crash",
+      "type": "destruction",
+      "description": "The flagship falls onto Malekith on his homeworld.",
+      "participants": [
+        "dark-elf-ark",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-ark-displacement"
+      ]
+    },
+    {
+      "id": "tdw-malekith-death",
+      "type": "death",
+      "description": "Malekith is crushed by his own vessel.",
+      "participants": [
+        "malekith",
+        "dark-elf-ark"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-ark-crash"
+      ]
+    },
+    {
+      "id": "tdw-thor-consciousness-return",
+      "type": "recovery",
+      "description": "Thor regains consciousness after the immediate danger passes.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "erik-selvig",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-ark-displacement",
+        "tdw-thor-incapacitation"
+      ]
+    },
+    {
+      "id": "tdw-convergence-end",
+      "type": "cessation",
+      "description": "The alignment passes without the intended universal catastrophe.",
+      "participants": [],
+      "evidence": "inferred",
+      "time": "2013",
+      "location": "unknown",
+      "follows": [
+        "tdw-convergence-peak",
+        "tdw-malekith-attack-cessation"
+      ]
+    },
+    {
+      "id": "tdw-darcy-ian-celebration",
+      "type": "relationship",
+      "description": "Darcy and Ian embrace and kiss after surviving the battle.",
+      "participants": [
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "greenwich",
+      "follows": [
+        "tdw-ark-displacement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "events": [
+    {
+      "id": "tdw-malekith-homecoming",
+      "type": "journey",
+      "description": "Malekith returns to the devastated Dark Elf homeland.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "dark-elf-ark"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "time": "2013",
+      "follows": [
+        "tdw-malekith-awakening"
+      ]
+    },
+    {
+      "id": "tdw-malekith-revenge-vow",
+      "type": "declaration",
+      "description": "Malekith promises to reclaim the Aether and take revenge.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "svartalfheim",
+      "time": "2013",
+      "follows": [
+        "tdw-malekith-homecoming"
+      ]
+    },
+    {
+      "id": "tdw-jane-soul-forge-exam",
+      "type": "examination",
+      "description": "Asgardian healers examine Jane with the Soul Forge.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "eir",
+        "dark-world-soul-forge",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-thor-jane-asgard-journey"
+      ]
+    },
+    {
+      "id": "tdw-jane-energy-prognosis",
+      "type": "assessment",
+      "description": "The healers warn Jane cannot survive the energy inside her.",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "eir",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-soul-forge-exam"
+      ]
+    },
+    {
+      "id": "tdw-jane-soul-forge-identification",
+      "type": "recognition",
+      "description": "Jane identifies a scientific analogue to the device.",
+      "participants": [
+        "jane-foster",
+        "eir",
+        "dark-world-soul-forge"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-soul-forge-exam"
+      ]
+    },
+    {
+      "id": "tdw-odin-jane-removal-order",
+      "type": "order",
+      "description": "Odin orders Jane returned to Earth.",
+      "participants": [
+        "odin",
+        "jane-foster",
+        "thor-odinson",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-energy-prognosis"
+      ]
+    },
+    {
+      "id": "tdw-aether-guard-repulse",
+      "type": "manifestation",
+      "description": "The Aether repels guards attempting to remove Jane.",
+      "participants": [
+        "jane-foster",
+        "reality-stone",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-odin-jane-removal-order"
+      ]
+    },
+    {
+      "id": "tdw-odin-aether-identification",
+      "type": "recognition",
+      "description": "Odin recognises the Aether.",
+      "participants": [
+        "odin",
+        "jane-foster",
+        "reality-stone",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-aether-guard-repulse"
+      ]
+    },
+    {
+      "id": "tdw-thor-aether-defence-belief",
+      "type": "belief",
+      "description": "Thor interprets the protective response as the Aether defending itself.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-aether-guard-repulse"
+      ]
+    },
+    {
+      "id": "tdw-odin-ancient-history",
+      "type": "account",
+      "description": "Odin uses an ancient text to explain the Dark Elves and the Aether.",
+      "participants": [
+        "odin",
+        "jane-foster",
+        "thor-odinson",
+        "reality-stone",
+        "malekith",
+        "bor"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-odin-aether-identification"
+      ]
+    },
+    {
+      "id": "tdw-odin-elf-extinction-belief",
+      "type": "belief",
+      "description": "Odin insists the Dark Elves were exterminated despite their depicted survival.",
+      "participants": [
+        "odin",
+        "dark-elf-army",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "partOf": [
+        "tdw-odin-ancient-history"
+      ]
+    },
+    {
+      "id": "tdw-odin-removal-ignorance",
+      "type": "admission",
+      "description": "Odin acknowledges the text does not explain how to extract the Aether.",
+      "participants": [
+        "odin",
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "partOf": [
+        "tdw-odin-ancient-history"
+      ]
+    },
+    {
+      "id": "tdw-algrim-volunteers",
+      "type": "agreement",
+      "description": "Algrim accepts a transformation to aid Malekith's attack.",
+      "participants": [
+        "malekith",
+        "algrim"
+      ],
+      "evidence": "observed",
+      "location": "dark-elf-ark",
+      "time": "2013",
+      "follows": [
+        "tdw-malekith-revenge-vow"
+      ]
+    },
+    {
+      "id": "tdw-kurse-stone-implantation",
+      "type": "implantation",
+      "description": "Malekith implants the transformation stone in Algrim.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "dark-world-kurse-stone"
+      ],
+      "evidence": "observed",
+      "location": "dark-elf-ark",
+      "time": "2013",
+      "follows": [
+        "tdw-algrim-volunteers"
+      ]
+    },
+    {
+      "id": "tdw-algrim-disguise",
+      "type": "disguise",
+      "description": "Algrim adopts a concealed prisoner's appearance.",
+      "participants": [
+        "algrim",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "location": "dark-elf-ark",
+      "time": "2013",
+      "follows": [
+        "tdw-kurse-stone-implantation"
+      ]
+    },
+    {
+      "id": "tdw-algrim-asgard-infiltration",
+      "type": "infiltration",
+      "description": "Algrim enters Asgard among captured prisoners.",
+      "participants": [
+        "algrim",
+        "volstagg",
+        "fandral",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-algrim-disguise"
+      ]
+    },
+    {
+      "id": "tdw-frigga-loki-projection",
+      "type": "communication",
+      "description": "Frigga communicates with Loki via a magical projection.",
+      "participants": [
+        "frigga",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-loki-imprisonment"
+      ]
+    },
+    {
+      "id": "tdw-loki-frigga-dispute",
+      "type": "discussion",
+      "description": "Loki hurts Frigga by rejecting her parental role.",
+      "participants": [
+        "loki",
+        "frigga",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "partOf": [
+        "tdw-frigga-loki-projection"
+      ]
+    },
+    {
+      "id": "tdw-frigga-projection-end",
+      "type": "departure",
+      "description": "Frigga's projected presence disappears.",
+      "participants": [
+        "frigga",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-frigga-loki-projection"
+      ]
+    },
+    {
+      "id": "tdw-thor-jane-frigga-meeting",
+      "type": "meeting",
+      "description": "Thor introduces Jane to Frigga.",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "frigga"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013"
+    }
+  ]
+}

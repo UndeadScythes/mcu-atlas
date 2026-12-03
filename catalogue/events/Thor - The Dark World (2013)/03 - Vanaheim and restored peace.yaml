@@ -1,0 +1,238 @@
+{
+  "events": [
+    {
+      "id": "tdw-vanaheim-battle",
+      "type": "battle",
+      "description": "Asgardian fighters oppose Marauders on Vanaheim.",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "volstagg",
+        "fandral",
+        "hogun",
+        "asgardian-army",
+        "marauders"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013"
+    },
+    {
+      "id": "tdw-thor-vanaheim-arrival",
+      "type": "arrival",
+      "description": "Thor arrives to assist his companions.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "sif"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013",
+      "follows": [
+        "tdw-bifrost-restoration"
+      ],
+      "partOf": [
+        "tdw-vanaheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-sif-thor-rescue",
+      "type": "combat",
+      "description": "Thor intervenes in Sif's fight.",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "marauders"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013",
+      "partOf": [
+        "tdw-vanaheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-warriors-combat",
+      "type": "combat",
+      "description": "The Warriors Three fight the raiders.",
+      "participants": [
+        "volstagg",
+        "fandral",
+        "hogun",
+        "marauders"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013",
+      "partOf": [
+        "tdw-vanaheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-golem-challenge",
+      "type": "challenge",
+      "description": "A large stone warrior confronts Thor.",
+      "participants": [
+        "thor-odinson",
+        "dark-world-golem",
+        "marauders"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013",
+      "partOf": [
+        "tdw-vanaheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-golem-defeat",
+      "type": "death",
+      "description": "Thor shatters the stone warrior with Mjolnir.",
+      "participants": [
+        "thor-odinson",
+        "dark-world-golem",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013",
+      "follows": [
+        "tdw-golem-challenge"
+      ],
+      "partOf": [
+        "tdw-vanaheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-marauder-surrender",
+      "type": "surrender",
+      "description": "The remaining opponents yield.",
+      "participants": [
+        "marauders",
+        "asgardian-army",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013",
+      "follows": [
+        "tdw-golem-defeat"
+      ],
+      "partOf": [
+        "tdw-vanaheim-battle"
+      ]
+    },
+    {
+      "id": "tdw-marauder-capture",
+      "type": "apprehension",
+      "description": "Asgardian soldiers take captured raiders into custody.",
+      "participants": [
+        "marauders",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013",
+      "follows": [
+        "tdw-marauder-surrender"
+      ]
+    },
+    {
+      "id": "tdw-hogun-remains",
+      "type": "decision",
+      "description": "Thor encourages Hogun to stay among his people.",
+      "participants": [
+        "hogun",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "vanaheim",
+      "time": "2013",
+      "follows": [
+        "tdw-marauder-surrender"
+      ]
+    },
+    {
+      "id": "tdw-warriors-return",
+      "type": "journey",
+      "description": "Thor and his companions return by Bifrost.",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "volstagg",
+        "fandral",
+        "heimdall",
+        "bifrost"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "time": "2013",
+      "follows": [
+        "tdw-hogun-remains"
+      ]
+    },
+    {
+      "id": "tdw-nine-realms-peace",
+      "type": "report",
+      "description": "Thor reports Vanaheim and other territories secured.",
+      "participants": [
+        "thor-odinson",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-warriors-return"
+      ]
+    },
+    {
+      "id": "tdw-odin-succession-offer",
+      "type": "proposal",
+      "description": "Odin tells Thor he is ready to succeed him.",
+      "participants": [
+        "odin",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-nine-realms-peace"
+      ]
+    },
+    {
+      "id": "tdw-asgard-feast",
+      "type": "celebration",
+      "description": "The warriors celebrate peace.",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "volstagg",
+        "fandral"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-warriors-return"
+      ]
+    },
+    {
+      "id": "tdw-sif-counsel",
+      "type": "discussion",
+      "description": "Sif urges Thor to look beyond his preoccupation with Jane.",
+      "participants": [
+        "sif",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-asgard-feast"
+      ]
+    }
+  ]
+}

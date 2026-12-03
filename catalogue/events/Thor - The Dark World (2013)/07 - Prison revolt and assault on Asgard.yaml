@@ -1,0 +1,486 @@
+{
+  "events": [
+    {
+      "id": "tdw-prison-break",
+      "type": "escape",
+      "description": "Algrim initiates a prison revolt to aid the attack.",
+      "participants": [
+        "algrim",
+        "asgardian-army",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-algrim-asgard-infiltration"
+      ]
+    },
+    {
+      "id": "tdw-kurse-stone-crush",
+      "type": "destruction",
+      "description": "Algrim crushes the implanted stone.",
+      "participants": [
+        "algrim",
+        "dark-world-kurse-stone"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "partOf": [
+        "tdw-prison-break"
+      ]
+    },
+    {
+      "id": "tdw-algrim-transformation",
+      "type": "transformation",
+      "description": "Algrim takes on his enhanced Kurse form.",
+      "participants": [
+        "algrim"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-kurse-stone-crush"
+      ],
+      "partOf": [
+        "tdw-prison-break"
+      ],
+      "causedBy": [
+        "tdw-kurse-stone-crush"
+      ]
+    },
+    {
+      "id": "tdw-kurse-cell-break",
+      "type": "escape",
+      "description": "Algrim breaks out of his cell.",
+      "participants": [
+        "algrim"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-algrim-transformation"
+      ],
+      "partOf": [
+        "tdw-prison-break"
+      ]
+    },
+    {
+      "id": "tdw-kurse-prisoner-release",
+      "type": "release",
+      "description": "Algrim releases other prisoners.",
+      "participants": [
+        "algrim",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-kurse-cell-break"
+      ],
+      "partOf": [
+        "tdw-prison-break"
+      ]
+    },
+    {
+      "id": "tdw-loki-directions",
+      "type": "communication",
+      "description": "Loki directs Algrim toward a staircase.",
+      "participants": [
+        "loki",
+        "algrim"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-kurse-prisoner-release"
+      ]
+    },
+    {
+      "id": "tdw-prison-alarm",
+      "type": "alarm",
+      "description": "The prison emergency alerts the palace.",
+      "participants": [
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-kurse-cell-break"
+      ]
+    },
+    {
+      "id": "tdw-frigga-jane-protection",
+      "type": "protection",
+      "description": "Frigga undertakes Jane's protection as Thor responds.",
+      "participants": [
+        "frigga",
+        "jane-foster",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-prison-alarm"
+      ]
+    },
+    {
+      "id": "tdw-dungeon-response",
+      "type": "combat",
+      "description": "Thor and the warriors fight escaped prisoners.",
+      "participants": [
+        "thor-odinson",
+        "volstagg",
+        "fandral",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "time": "2013",
+      "follows": [
+        "tdw-prison-alarm"
+      ]
+    },
+    {
+      "id": "tdw-dark-elf-assault",
+      "type": "battle",
+      "description": "The Dark Elves attack Asgard while the prison revolt occupies defenders.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "dark-elf-army",
+        "asgardian-army",
+        "dark-elf-ark"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "time": "2013",
+      "follows": [
+        "tdw-prison-break"
+      ]
+    },
+    {
+      "id": "tdw-heimdall-cloak-detection",
+      "type": "discovery",
+      "description": "Heimdall senses a concealed craft.",
+      "participants": [
+        "heimdall",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "time": "2013",
+      "partOf": [
+        "tdw-dark-elf-assault"
+      ]
+    },
+    {
+      "id": "tdw-heimdall-craft-disable",
+      "type": "combat",
+      "description": "Heimdall attacks the concealed craft, which falls into the water.",
+      "participants": [
+        "heimdall",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-bifrost-observatory",
+      "time": "2013",
+      "follows": [
+        "tdw-heimdall-cloak-detection"
+      ],
+      "partOf": [
+        "tdw-dark-elf-assault"
+      ]
+    },
+    {
+      "id": "tdw-elf-fleet-arrival",
+      "type": "arrival",
+      "description": "Malekith's flagship launches smaller assault craft.",
+      "participants": [
+        "dark-elf-ark",
+        "malekith",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "time": "2013",
+      "partOf": [
+        "tdw-dark-elf-assault"
+      ]
+    },
+    {
+      "id": "tdw-palace-shield-activation",
+      "type": "activation",
+      "description": "Heimdall initiates the palace shield.",
+      "participants": [
+        "heimdall",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "time": "2013",
+      "follows": [
+        "tdw-elf-fleet-arrival"
+      ],
+      "partOf": [
+        "tdw-dark-elf-assault"
+      ]
+    },
+    {
+      "id": "tdw-kurse-shield-disable",
+      "type": "sabotage",
+      "description": "Algrim disables the shield from inside.",
+      "participants": [
+        "algrim",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-kurse-cell-break",
+        "tdw-palace-shield-activation"
+      ],
+      "partOf": [
+        "tdw-dark-elf-assault"
+      ]
+    },
+    {
+      "id": "tdw-elf-craft-palace-crash",
+      "type": "collision",
+      "description": "A Dark Elf craft crashes inside the palace.",
+      "participants": [
+        "dark-world-attack-craft",
+        "malekith",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-kurse-shield-disable"
+      ],
+      "partOf": [
+        "tdw-dark-elf-assault"
+      ]
+    },
+    {
+      "id": "tdw-palace-defender-attack",
+      "type": "combat",
+      "description": "Dark Elves kill defenders and advance.",
+      "participants": [
+        "malekith",
+        "dark-elf-army",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-elf-craft-palace-crash"
+      ],
+      "partOf": [
+        "tdw-dark-elf-assault"
+      ]
+    },
+    {
+      "id": "tdw-odin-vault-defence-order",
+      "type": "order",
+      "description": "Odin orders defenders to secure the vault and dungeon.",
+      "participants": [
+        "odin",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-prison-alarm"
+      ]
+    },
+    {
+      "id": "tdw-odin-frigga-separation",
+      "type": "departure",
+      "description": "Odin sends Frigga and Jane to safety.",
+      "participants": [
+        "odin",
+        "frigga",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-odin-vault-defence-order"
+      ]
+    },
+    {
+      "id": "tdw-frigga-jane-illusion",
+      "type": "illusion",
+      "description": "Frigga conceals Jane's actual presence using an illusion.",
+      "participants": [
+        "frigga",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-frigga-jane-protection"
+      ]
+    },
+    {
+      "id": "tdw-malekith-frigga-confrontation",
+      "type": "confrontation",
+      "description": "Malekith confronts Frigga while seeking the Aether.",
+      "participants": [
+        "malekith",
+        "frigga",
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-palace-defender-attack"
+      ]
+    },
+    {
+      "id": "tdw-frigga-malekith-duel",
+      "type": "combat",
+      "description": "Frigga overpowers Malekith in close combat.",
+      "participants": [
+        "frigga",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-malekith-frigga-confrontation"
+      ]
+    },
+    {
+      "id": "tdw-kurse-frigga-restraint",
+      "type": "restraint",
+      "description": "Algrim restrains Frigga.",
+      "participants": [
+        "algrim",
+        "frigga",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-frigga-malekith-duel"
+      ]
+    },
+    {
+      "id": "tdw-jane-illusion-discovery",
+      "type": "discovery",
+      "description": "Malekith discovers the apparent Jane is an illusion.",
+      "participants": [
+        "malekith",
+        "frigga",
+        "jane-foster"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-malekith-frigga-confrontation"
+      ]
+    },
+    {
+      "id": "tdw-frigga-refusal",
+      "type": "refusal",
+      "description": "Frigga refuses to reveal the Aether's location.",
+      "participants": [
+        "frigga",
+        "malekith",
+        "algrim",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-jane-illusion-discovery"
+      ]
+    },
+    {
+      "id": "tdw-frigga-death",
+      "type": "death",
+      "description": "Algrim fatally strikes Frigga.",
+      "participants": [
+        "frigga",
+        "algrim",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-frigga-refusal"
+      ]
+    },
+    {
+      "id": "tdw-thor-malekith-lightning",
+      "type": "combat",
+      "description": "Thor strikes Malekith with lightning.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-frigga-death"
+      ]
+    },
+    {
+      "id": "tdw-elf-asgard-retreat",
+      "type": "retreat",
+      "description": "The surviving attackers withdraw.",
+      "participants": [
+        "malekith",
+        "algrim",
+        "dark-elf-ark",
+        "dark-elf-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard",
+      "time": "2013",
+      "follows": [
+        "tdw-thor-malekith-lightning"
+      ]
+    },
+    {
+      "id": "tdw-odin-frigga-discovery",
+      "type": "discovery",
+      "description": "Odin and Thor confront Frigga's death.",
+      "participants": [
+        "odin",
+        "frigga",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "location": "asgard-royal-palace",
+      "time": "2013",
+      "follows": [
+        "tdw-frigga-death"
+      ]
+    }
+  ]
+}

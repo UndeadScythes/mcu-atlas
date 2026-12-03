@@ -1,0 +1,105 @@
+{
+  "events": [
+    {
+      "id": "tdw-loki-trial",
+      "type": "trial",
+      "description": "Loki is brought in restraints before Odin after returning from Earth.",
+      "participants": [
+        "loki",
+        "odin",
+        "frigga"
+      ],
+      "evidence": "observed",
+      "location": "asgard-throne-room",
+      "follows": [
+        "avengers-thor-loki-asgard-return"
+      ]
+    },
+    {
+      "id": "tdw-frigga-appeal",
+      "type": "appeal",
+      "description": "Frigga urges Loki not to aggravate his situation.",
+      "participants": [
+        "frigga",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard-throne-room",
+      "partOf": [
+        "tdw-loki-trial"
+      ]
+    },
+    {
+      "id": "tdw-loki-rule-justification",
+      "type": "assertion",
+      "description": "Loki defends his attempted rule of Earth.",
+      "participants": [
+        "loki",
+        "odin"
+      ],
+      "evidence": "observed",
+      "location": "asgard-throne-room",
+      "partOf": [
+        "tdw-loki-trial"
+      ]
+    },
+    {
+      "id": "tdw-odin-adoption-account",
+      "type": "account",
+      "description": "Odin recalls rescuing Loki as an abandoned infant.",
+      "participants": [
+        "odin",
+        "loki"
+      ],
+      "evidence": "observed",
+      "location": "asgard-throne-room",
+      "partOf": [
+        "tdw-loki-trial"
+      ]
+    },
+    {
+      "id": "tdw-odin-loki-sentence",
+      "type": "sentencing",
+      "description": "Odin condemns Loki to lifelong imprisonment and forbids contact with Frigga.",
+      "participants": [
+        "odin",
+        "loki",
+        "frigga"
+      ],
+      "evidence": "observed",
+      "location": "asgard-throne-room",
+      "follows": [
+        "tdw-loki-trial"
+      ]
+    },
+    {
+      "id": "tdw-loki-imprisonment",
+      "type": "imprisonment",
+      "description": "Loki is confined in the dungeon.",
+      "participants": [
+        "loki",
+        "asgardian-army"
+      ],
+      "evidence": "observed",
+      "location": "asgard-dungeons",
+      "follows": [
+        "tdw-odin-loki-sentence"
+      ]
+    },
+    {
+      "id": "tdw-bifrost-restoration",
+      "type": "repair",
+      "description": "The Bifrost becomes operational again after its earlier destruction.",
+      "participants": [
+        "bifrost",
+        "heimdall"
+      ],
+      "evidence": "inferred",
+      "location": "asgard",
+      "follows": [
+        "thor-rainbow-bridge-destruction"
+      ],
+      "notes": "The reconstruction mechanism and bridge component identities remain unresolved."
+    }
+  ]
+}

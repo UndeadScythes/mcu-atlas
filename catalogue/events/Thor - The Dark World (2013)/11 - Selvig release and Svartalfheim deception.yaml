@@ -1,0 +1,341 @@
+{
+  "events": [
+    {
+      "id": "tdw-ian-selvig-relative-claim",
+      "type": "deception",
+      "description": "Ian poses as Selvig's son to facilitate his release.",
+      "participants": [
+        "ian-boothby",
+        "erik-selvig",
+        "darcy-lewis"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-psychiatric-facility",
+      "follows": [
+        "tdw-ian-news-discovery"
+      ]
+    },
+    {
+      "id": "tdw-selvig-belongings-return",
+      "type": "transfer",
+      "description": "The facility returns Selvig's possessions and instruments.",
+      "participants": [
+        "ian-boothby",
+        "erik-selvig",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-psychiatric-facility",
+      "follows": [
+        "tdw-ian-selvig-relative-claim"
+      ]
+    },
+    {
+      "id": "tdw-selvig-release",
+      "type": "release",
+      "description": "Darcy and Ian collect Selvig from the facility.",
+      "participants": [
+        "erik-selvig",
+        "ian-boothby",
+        "darcy-lewis"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-psychiatric-facility",
+      "follows": [
+        "tdw-ian-selvig-relative-claim"
+      ]
+    },
+    {
+      "id": "tdw-selvig-mind-control-account",
+      "type": "account",
+      "description": "Selvig describes the experience of having been mentally controlled.",
+      "participants": [
+        "erik-selvig",
+        "loki",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-psychiatric-facility",
+      "follows": [
+        "tdw-selvig-release"
+      ]
+    },
+    {
+      "id": "tdw-selvig-device-alert",
+      "type": "detection",
+      "description": "Selvig's equipment signals an anomaly earlier than he expected.",
+      "participants": [
+        "erik-selvig",
+        "ian-boothby",
+        "dark-world-gravimetric-spikes"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "dark-world-psychiatric-facility",
+      "follows": [
+        "tdw-selvig-release"
+      ]
+    },
+    {
+      "id": "tdw-starling-portal",
+      "type": "journey",
+      "description": "A flock of starlings disappears through an anomaly and reappears behind the observers.",
+      "participants": [
+        "erik-selvig",
+        "darcy-lewis",
+        "ian-boothby"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "earth",
+      "follows": [
+        "tdw-selvig-device-alert"
+      ]
+    },
+    {
+      "id": "tdw-selvig-medication-discard",
+      "type": "disposal",
+      "description": "Selvig discards his medication and requests a return to the laboratory.",
+      "participants": [
+        "erik-selvig"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "earth",
+      "follows": [
+        "tdw-starling-portal"
+      ]
+    },
+    {
+      "id": "tdw-jane-malekith-sensing",
+      "type": "recognition",
+      "description": "Jane wakes and identifies Malekith's presence.",
+      "participants": [
+        "jane-foster",
+        "reality-stone",
+        "malekith",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-secret-route-journey"
+      ]
+    },
+    {
+      "id": "tdw-skiff-landing",
+      "type": "arrival",
+      "description": "The group lands near the Dark Elf forces.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "jane-foster",
+        "dark-world-escape-skiff"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-jane-malekith-sensing"
+      ]
+    },
+    {
+      "id": "tdw-loki-uncuffing",
+      "type": "release",
+      "description": "Thor removes Loki's restraints ahead of their deception.",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-skiff-landing"
+      ]
+    },
+    {
+      "id": "tdw-loki-false-betrayal",
+      "type": "deception",
+      "description": "Loki simulates betrayal to convince Malekith that Thor has been defeated.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "jane-foster",
+        "malekith",
+        "algrim"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-loki-uncuffing"
+      ]
+    },
+    {
+      "id": "tdw-thor-hand-illusion",
+      "type": "illusion",
+      "description": "Loki makes Thor appear to lose his hand; no actual amputation occurs.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "partOf": [
+        "tdw-loki-false-betrayal"
+      ]
+    },
+    {
+      "id": "tdw-loki-jane-offer",
+      "type": "deception",
+      "description": "Loki presents Jane to Malekith while professing allegiance to him.",
+      "participants": [
+        "loki",
+        "jane-foster",
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "partOf": [
+        "tdw-loki-false-betrayal"
+      ]
+    },
+    {
+      "id": "tdw-algrim-loki-vouching",
+      "type": "assertion",
+      "description": "Algrim confirms Loki had been imprisoned by Asgard.",
+      "participants": [
+        "algrim",
+        "loki",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "partOf": [
+        "tdw-loki-false-betrayal"
+      ]
+    },
+    {
+      "id": "tdw-malekith-aether-extraction",
+      "type": "extraction",
+      "description": "Malekith draws the Aether out of Jane.",
+      "participants": [
+        "malekith",
+        "jane-foster",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-loki-jane-offer"
+      ]
+    },
+    {
+      "id": "tdw-jane-earth-vision",
+      "type": "vision",
+      "description": "Jane experiences a vision associated with Malekith's intended attack on Earth.",
+      "participants": [
+        "jane-foster",
+        "reality-stone",
+        "malekith",
+        "earth"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "partOf": [
+        "tdw-malekith-aether-extraction"
+      ]
+    },
+    {
+      "id": "tdw-loki-betrayal-illusion-end",
+      "type": "revelation",
+      "description": "Loki drops the deception and Thor reveals his intact hand.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-malekith-aether-extraction"
+      ]
+    },
+    {
+      "id": "tdw-thor-aether-destruction-attempt",
+      "type": "attempt",
+      "description": "Thor strikes the exposed Aether with lightning but fails to destroy it.",
+      "participants": [
+        "thor-odinson",
+        "mjolnir",
+        "reality-stone",
+        "malekith"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-loki-betrayal-illusion-end"
+      ]
+    },
+    {
+      "id": "tdw-aether-reassembly",
+      "type": "recovery",
+      "description": "The dispersed Aether reconstitutes after the lightning strike.",
+      "participants": [
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-thor-aether-destruction-attempt"
+      ]
+    },
+    {
+      "id": "tdw-malekith-aether-absorption",
+      "type": "absorption",
+      "description": "Malekith incorporates the Aether into himself.",
+      "participants": [
+        "malekith",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-aether-reassembly"
+      ]
+    },
+    {
+      "id": "tdw-malekith-svartalfheim-departure",
+      "type": "departure",
+      "description": "Malekith leaves with the Aether aboard his flagship.",
+      "participants": [
+        "malekith",
+        "dark-elf-ark",
+        "reality-stone"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "svartalfheim",
+      "follows": [
+        "tdw-malekith-aether-absorption"
+      ]
+    }
+  ]
+}

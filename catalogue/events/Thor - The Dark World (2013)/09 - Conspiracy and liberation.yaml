@@ -1,0 +1,194 @@
+{
+  "events": [
+    {
+      "id": "tdw-thor-heimdall-recruitment",
+      "type": "agreement",
+      "description": "Thor persuades Heimdall to assist an unauthorised departure.",
+      "participants": [
+        "thor-odinson",
+        "heimdall"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-odin-plan-rejection",
+        "tdw-bifrost-closure"
+      ]
+    },
+    {
+      "id": "tdw-escape-conspiracy",
+      "type": "planning",
+      "description": "Thor and his allies plan to get Jane and the Aether off Asgard without royal permission.",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "sif",
+        "volstagg",
+        "fandral",
+        "jane-foster",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "follows": [
+        "tdw-thor-heimdall-recruitment"
+      ]
+    },
+    {
+      "id": "tdw-tesseract-vault-status",
+      "type": "report",
+      "description": "Sif states the Tesseract is secured in a vault.",
+      "participants": [
+        "sif",
+        "tesseract"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "partOf": [
+        "tdw-escape-conspiracy"
+      ]
+    },
+    {
+      "id": "tdw-loki-route-identification",
+      "type": "planning",
+      "description": "The conspirators identify Loki as a potential guide through a secret route.",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "loki"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard",
+      "partOf": [
+        "tdw-escape-conspiracy"
+      ]
+    },
+    {
+      "id": "tdw-loki-grief-illusion",
+      "type": "illusion",
+      "description": "Loki presents an illusion concealing his grief and the disorder of his cell.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-dungeons",
+      "follows": [
+        "tdw-loki-grief-outburst"
+      ]
+    },
+    {
+      "id": "tdw-loki-illusion-dismissal",
+      "type": "revelation",
+      "description": "Thor recognises the illusion and Loki dismisses it.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-dungeons",
+      "follows": [
+        "tdw-loki-grief-illusion"
+      ]
+    },
+    {
+      "id": "tdw-thor-loki-offer",
+      "type": "proposal",
+      "description": "Thor offers Loki a chance to avenge Frigga in exchange for helping him escape.",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "frigga"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-dungeons",
+      "follows": [
+        "tdw-loki-illusion-dismissal"
+      ]
+    },
+    {
+      "id": "tdw-loki-escape-agreement",
+      "type": "agreement",
+      "description": "Loki agrees to cooperate despite Thor's expressed distrust.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-dungeons",
+      "follows": [
+        "tdw-thor-loki-offer"
+      ]
+    },
+    {
+      "id": "tdw-loki-release",
+      "type": "release",
+      "description": "Thor removes Loki from prison without permission.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-dungeons",
+      "follows": [
+        "tdw-loki-escape-agreement"
+      ]
+    },
+    {
+      "id": "tdw-loki-guard-disguise",
+      "type": "illusion",
+      "description": "Loki temporarily adopts an Asgardian guard's appearance.",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-loki-release"
+      ]
+    },
+    {
+      "id": "tdw-thor-sif-illusion",
+      "type": "illusion",
+      "description": "Loki projects Sif's appearance onto Thor.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "sif"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-loki-guard-disguise"
+      ]
+    },
+    {
+      "id": "tdw-loki-rogers-impersonation",
+      "type": "impersonation",
+      "description": "Loki briefly adopts Captain America's appearance while teasing Thor.",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "steve-rogers"
+      ],
+      "evidence": "observed",
+      "time": "2013",
+      "location": "asgard-royal-palace",
+      "follows": [
+        "tdw-thor-sif-illusion"
+      ]
+    }
+  ]
+}

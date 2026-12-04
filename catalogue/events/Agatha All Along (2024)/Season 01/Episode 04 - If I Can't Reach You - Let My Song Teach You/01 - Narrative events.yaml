@@ -1,0 +1,195 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-sharon-burial",
+      "type": "burial",
+      "name": "The coven buries Sharon",
+      "description": "The surviving group mourns and buries Sharon before proceeding.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-sharon",
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice"
+      ],
+      "follows": [
+        "aa-evt-sharon-death"
+      ]
+    },
+    {
+      "id": "aa-evt-green-witch-summon",
+      "type": "magic",
+      "name": "The coven summons a replacement green witch",
+      "description": "A summoning ritual brings Rio to the Road.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-sharon-burial"
+      ]
+    },
+    {
+      "id": "aa-evt-studio-trial",
+      "type": "arrival",
+      "name": "The coven enters the recording studio trial",
+      "description": "The next trial resembles a recording studio and evokes Alice's family history.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-green-witch-summon"
+      ]
+    },
+    {
+      "id": "aa-evt-curse-manifestation",
+      "type": "manifestation",
+      "name": "The Wu family curse manifests",
+      "description": "A reversed record triggers the appearance of the curse's demonic manifestation.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "aa-alice",
+        "aa-curse-demon"
+      ],
+      "follows": [
+        "aa-evt-studio-trial"
+      ]
+    },
+    {
+      "id": "aa-evt-lorna-protection",
+      "type": "discovery",
+      "name": "Alice learns the purpose of Lorna's version of the Ballad",
+      "description": "The coven recognises that the song is a protection spell intended to help Alice.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-alice",
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-curse-manifestation"
+      ]
+    },
+    {
+      "id": "aa-evt-protection-performance",
+      "type": "performance",
+      "name": "The coven performs Lorna's protective song",
+      "description": "The group performs together to resist the curse.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-lorna-protection"
+      ]
+    },
+    {
+      "id": "aa-evt-curse-defeat",
+      "type": "combat",
+      "name": "Alice defeats the curse demon",
+      "description": "Alice overcomes the manifestation afflicting her family.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-alice",
+        "aa-curse-demon"
+      ],
+      "follows": [
+        "aa-evt-protection-performance"
+      ]
+    },
+    {
+      "id": "aa-evt-billy-injury",
+      "type": "injury",
+      "name": "Billy is seriously injured in the trial",
+      "description": "The coven discovers the teenager's wound as it leaves the recording studio.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-curse-manifestation"
+      ]
+    },
+    {
+      "id": "aa-evt-jen-healing",
+      "type": "treatment",
+      "name": "Jennifer heals Billy",
+      "description": "Jennifer treats Billy's wound after the trial and saves him.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-jennifer",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-billy-injury",
+        "aa-evt-curse-defeat"
+      ]
+    },
+    {
+      "id": "aa-evt-rio-disclosure",
+      "type": "conversation",
+      "name": "Rio tells Agatha that Billy is not Nicholas",
+      "description": "Rio rejects Agatha's suggestion of intimacy and clarifies that the teenager is not her son.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-rio",
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-jen-healing"
+      ]
+    }
+  ]
+}

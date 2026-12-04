@@ -1,0 +1,198 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-seven-pursuit",
+      "type": "pursuit",
+      "name": "The Salem Seven pursue the coven along the Road",
+      "description": "The pursuers enter the magical environment and force the group to flee.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-salem-seven",
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-road-entry",
+        "aa-evt-seven-arrival"
+      ]
+    },
+    {
+      "id": "aa-evt-broom-flight",
+      "type": "escape",
+      "name": "The coven uses flying broomsticks to evade pursuit",
+      "description": "The group briefly flies before being pulled back toward the next trial.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-seven-pursuit"
+      ]
+    },
+    {
+      "id": "aa-evt-spirit-trial",
+      "type": "arrival",
+      "name": "The coven enters a cabin trial",
+      "description": "The group finds a spirit board and attempts to communicate with the dead.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-broom-flight"
+      ]
+    },
+    {
+      "id": "aa-evt-evanora-encounter",
+      "type": "experience",
+      "name": "The coven encounters Evanora's apparent spirit",
+      "description": "The entity identifies herself as Agatha's mother and demands that the others leave Agatha behind; no separate ghost identity or resurrection is asserted.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "aa-rio",
+        "wv-evanora"
+      ],
+      "follows": [
+        "aa-evt-spirit-trial",
+        "wv-evanora-death"
+      ]
+    },
+    {
+      "id": "aa-evt-agatha-possession",
+      "type": "magic",
+      "name": "Agatha is subjected to possession",
+      "description": "The apparent spirit attacks the group through Agatha.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-evanora"
+      ],
+      "follows": [
+        "aa-evt-evanora-encounter"
+      ]
+    },
+    {
+      "id": "aa-evt-alice-intervention",
+      "type": "rescue",
+      "name": "Alice intervenes to save Agatha",
+      "description": "Alice uses her protection magic against the possessing entity.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-alice",
+        "wv-agatha",
+        "wv-evanora"
+      ],
+      "follows": [
+        "aa-evt-agatha-possession"
+      ]
+    },
+    {
+      "id": "aa-evt-alice-drain",
+      "type": "magic",
+      "name": "Agatha absorbs Alice's magic",
+      "description": "Agatha drains Alice's power during the attempted rescue.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-alice"
+      ],
+      "follows": [
+        "aa-evt-alice-intervention"
+      ]
+    },
+    {
+      "id": "aa-evt-nicholas-voice",
+      "type": "experience",
+      "name": "Billy hears an apparent voice of Nicholas",
+      "description": "Billy invokes Nicholas's name and Agatha stops draining Alice. The voice's precise nature remains unresolved.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-alice-drain"
+      ]
+    },
+    {
+      "id": "aa-evt-alice-death",
+      "type": "death",
+      "name": "Alice dies after Agatha drains her power",
+      "description": "The coven discovers that Alice has not survived the absorption.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-alice",
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-alice-drain"
+      ]
+    },
+    {
+      "id": "aa-evt-billy-outburst",
+      "type": "magic",
+      "name": "Billy throws Agatha, Lilia and Jennifer into the mud",
+      "description": "Angered by Alice's death and the others' response, Billy uses his magic against them and manifests a crown-like appearance.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-agatha",
+        "aa-lilia",
+        "aa-jennifer"
+      ],
+      "follows": [
+        "aa-evt-alice-death"
+      ]
+    }
+  ]
+}

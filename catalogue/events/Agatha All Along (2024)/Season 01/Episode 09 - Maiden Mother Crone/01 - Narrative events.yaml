@@ -1,0 +1,231 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-nicholas-birth",
+      "type": "birth",
+      "name": "Agatha gives birth to Nicholas",
+      "description": "Agatha delivers her son in 1750 and encounters Death.",
+      "universe": "sacred",
+      "time": "1750",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-nicholas",
+        "aa-rio"
+      ]
+    },
+    {
+      "id": "aa-evt-nicholas-reprieve",
+      "type": "agreement",
+      "name": "Death grants Agatha more time with Nicholas",
+      "description": "Agatha pleads for her son's life and Death grants a reprieve of unspecified duration.",
+      "universe": "sacred",
+      "time": "1750",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-rio",
+        "aa-nicholas"
+      ],
+      "follows": [
+        "aa-evt-nicholas-birth"
+      ]
+    },
+    {
+      "id": "aa-evt-nicholas-childhood",
+      "type": "activity",
+      "name": "Agatha raises Nicholas while stealing witches' magic",
+      "description": "Over the following years Agatha and Nicholas travel; Agatha continues to drain witches' power.",
+      "universe": "sacred",
+      "time": {
+        "start": "1750",
+        "end": "1756"
+      },
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-nicholas"
+      ],
+      "follows": [
+        "aa-evt-nicholas-birth"
+      ]
+    },
+    {
+      "id": "aa-evt-ballad-origin",
+      "type": "creation",
+      "name": "Agatha and Nicholas develop the Ballad",
+      "description": "Mother and son compose a song during their journeys that later becomes associated with the Road.",
+      "universe": "sacred",
+      "time": {
+        "start": "1750",
+        "end": "1756"
+      },
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-nicholas"
+      ],
+      "follows": [
+        "aa-evt-nicholas-birth"
+      ]
+    },
+    {
+      "id": "aa-evt-nicholas-death",
+      "type": "death",
+      "name": "Nicholas dies",
+      "description": "Death takes Nicholas after his years with Agatha; the precise circumstances and duration of his illness remain to be verified.",
+      "universe": "sacred",
+      "time": "1756",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "aa-nicholas",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-nicholas-reprieve"
+      ]
+    },
+    {
+      "id": "aa-evt-road-con",
+      "type": "deception",
+      "name": "Agatha begins exploiting the legend of the Witches' Road",
+      "description": "After Nicholas's death Agatha uses the song and promised rewards to lure witches into confrontations where she can take their magic.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-nicholas-death",
+        "aa-evt-ballad-origin"
+      ]
+    },
+    {
+      "id": "aa-evt-agatha-ghost",
+      "type": "manifestation",
+      "name": "Agatha appears to Billy as a ghost",
+      "description": "Agatha appears after her death and converses with Billy; her identity continues without asserting a resurrection.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-agatha-death",
+        "aa-evt-billy-bedroom"
+      ]
+    },
+    {
+      "id": "aa-evt-road-revelation",
+      "type": "disclosure",
+      "name": "Agatha reveals that Billy manifested the Witches' Road",
+      "description": "Agatha explains that the historical Road was a deception and that Billy's magic unexpectedly made it real when the coven performed the ritual.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-agatha-ghost",
+        "aa-evt-road-opening"
+      ]
+    },
+    {
+      "id": "aa-evt-billy-guilt",
+      "type": "conversation",
+      "name": "Billy confronts his responsibility for the deaths on the Road",
+      "description": "Billy expresses guilt and Agatha explains her original intention to drain the coven and that Jennifer survived.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-road-revelation"
+      ]
+    },
+    {
+      "id": "aa-evt-banishment-attempt",
+      "type": "magic",
+      "name": "Billy attempts to banish Agatha's ghost",
+      "description": "Billy returns to the basement and attempts to remove Agatha, who resists because she fears facing Nicholas.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-billy-guilt"
+      ]
+    },
+    {
+      "id": "aa-evt-partnership",
+      "type": "agreement",
+      "name": "Billy agrees to let Agatha guide him",
+      "description": "Billy relents and accepts Agatha's assistance in searching for Tommy.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-banishment-attempt"
+      ]
+    },
+    {
+      "id": "aa-evt-road-sealing",
+      "type": "magic",
+      "name": "Billy seals the Road's entrance",
+      "description": "Billy closes the entrance and records the names of Sharon, Alice and Lilia in remembrance. The Road's continued existence is not established.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-partnership"
+      ]
+    },
+    {
+      "id": "aa-evt-tommy-search-departure",
+      "type": "journey",
+      "name": "Billy and Agatha depart to find Tommy",
+      "description": "The pair sets out together to locate Billy's brother.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-road-sealing"
+      ]
+    }
+  ]
+}

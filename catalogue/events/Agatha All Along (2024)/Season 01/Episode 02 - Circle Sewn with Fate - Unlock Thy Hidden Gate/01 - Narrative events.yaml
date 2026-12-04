@@ -1,0 +1,216 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-road-request",
+      "type": "conversation",
+      "name": "Billy asks Agatha to take him to the Witches' Road",
+      "description": "The teenager explains his desire to walk the legendary path; Agatha considers the possibility of regaining power.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-agatha-awakening"
+      ]
+    },
+    {
+      "id": "aa-evt-identity-obscured",
+      "type": "observation",
+      "name": "Agatha discovers that Billy's identity is magically concealed",
+      "description": "Agatha is unable to hear identifying information when the teenager attempts to disclose it.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-road-request"
+      ]
+    },
+    {
+      "id": "aa-evt-lilia-recruitment",
+      "type": "agreement",
+      "name": "Agatha recruits Lilia",
+      "description": "Agatha and Billy seek the divination witch's cooperation in assembling a coven.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia"
+      ],
+      "follows": [
+        "aa-evt-road-request"
+      ]
+    },
+    {
+      "id": "aa-evt-jen-recruitment",
+      "type": "agreement",
+      "name": "Agatha recruits Jennifer",
+      "description": "Jennifer joins in the hope of recovering her bound magic.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-jennifer"
+      ],
+      "follows": [
+        "aa-evt-road-request"
+      ]
+    },
+    {
+      "id": "aa-evt-alice-recruitment",
+      "type": "agreement",
+      "name": "Agatha recruits Alice",
+      "description": "Alice agrees to join the coven in connection with her family's history and curse.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-alice"
+      ],
+      "follows": [
+        "aa-evt-road-request"
+      ]
+    },
+    {
+      "id": "aa-evt-sharon-recruitment",
+      "type": "agreement",
+      "name": "Agatha invites Sharon to join the ritual",
+      "description": "Agatha recruits her nonmagical neighbour as a substitute for a green witch.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-sharon"
+      ],
+      "follows": [
+        "aa-evt-road-request"
+      ]
+    },
+    {
+      "id": "aa-evt-coven-assembly",
+      "type": "gathering",
+      "name": "The coven assembles in Agatha's basement",
+      "description": "The recruited witches and Sharon gather to perform the ritual, with Billy nearby.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon",
+        "aa-coven"
+      ],
+      "follows": [
+        "aa-evt-lilia-recruitment",
+        "aa-evt-jen-recruitment",
+        "aa-evt-alice-recruitment",
+        "aa-evt-sharon-recruitment"
+      ]
+    },
+    {
+      "id": "aa-evt-ballad-performance",
+      "type": "performance",
+      "name": "The coven sings the Ballad",
+      "description": "The group performs the song associated with opening the Road.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon",
+        "aa-coven"
+      ],
+      "follows": [
+        "aa-evt-coven-assembly"
+      ]
+    },
+    {
+      "id": "aa-evt-road-opening",
+      "type": "manifestation",
+      "name": "A door to the Witches' Road appears",
+      "description": "A gateway unexpectedly manifests during the ritual; Billy's role is established in the finale.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon"
+      ],
+      "follows": [
+        "aa-evt-ballad-performance"
+      ]
+    },
+    {
+      "id": "aa-evt-seven-arrival",
+      "type": "pursuit",
+      "name": "The Salem Seven arrive at Agatha's home",
+      "description": "The pursuing witches approach as Billy and the coven prepare to escape.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "aa-salem-seven",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-coven-assembly"
+      ]
+    },
+    {
+      "id": "aa-evt-road-entry",
+      "type": "journey",
+      "name": "The coven enters the manifested Road",
+      "description": "Billy and the five others enter the gateway before their pursuers can seize them.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon",
+        "aa-coven"
+      ],
+      "follows": [
+        "aa-evt-road-opening",
+        "aa-evt-seven-arrival"
+      ]
+    }
+  ]
+}

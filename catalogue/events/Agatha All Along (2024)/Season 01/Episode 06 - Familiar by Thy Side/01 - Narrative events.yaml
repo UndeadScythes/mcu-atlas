@@ -1,0 +1,223 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-bar-mitzvah",
+      "type": "celebration",
+      "name": "William Kaplan celebrates his bar mitzvah",
+      "description": "William attends the celebration with his family and encounters Lilia.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "aa-william-kaplan",
+        "aa-lilia",
+        "aa-rebecca",
+        "aa-jeff"
+      ]
+    },
+    {
+      "id": "aa-evt-palm-reading",
+      "type": "divination",
+      "name": "Lilia reads William's palm",
+      "description": "Lilia perceives something concerning William's future but does not disclose her vision.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "aa-william-kaplan"
+      ],
+      "follows": [
+        "aa-evt-bar-mitzvah"
+      ]
+    },
+    {
+      "id": "aa-evt-sigil-casting",
+      "type": "magic",
+      "name": "Lilia places a concealment sigil on William",
+      "description": "Lilia conceals William's identity from witches, including herself.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "aa-william-kaplan",
+        "aa-sigil"
+      ],
+      "follows": [
+        "aa-evt-palm-reading"
+      ]
+    },
+    {
+      "id": "aa-evt-kaplan-accident",
+      "type": "accident",
+      "name": "The Kaplan family is involved in a road accident",
+      "description": "Their journey home intersects with the collapse of the Westview Hex.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "aa-william-kaplan",
+        "aa-rebecca",
+        "aa-jeff"
+      ]
+    },
+    {
+      "id": "aa-evt-william-death",
+      "type": "death",
+      "name": "William Kaplan dies in the accident",
+      "description": "The series depicts William's death in the vehicle; no permanent identity boundary is inferred from v0 death.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "aa-william-kaplan"
+      ],
+      "follows": [
+        "aa-evt-kaplan-accident"
+      ]
+    },
+    {
+      "id": "aa-evt-post-crash-awakening",
+      "type": "awakening",
+      "name": "The teenager awakens after William's death",
+      "description": "The teenager calls for Tommy following the accident; the series reveals a link with Billy's disappearance from the Hex. The exact soul/body transition is deferred for editorial review.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "aa-william-kaplan"
+      ],
+      "follows": [
+        "aa-evt-william-death",
+        "wv-billy-disappearance"
+      ]
+    },
+    {
+      "id": "aa-evt-hospital-adjustment",
+      "type": "experience",
+      "name": "The teenager experiences memory loss and telepathy",
+      "description": "After the accident the teenager struggles with missing memories and hears the thoughts of the Kaplans.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "aa-rebecca",
+        "aa-jeff"
+      ],
+      "follows": [
+        "aa-evt-post-crash-awakening"
+      ]
+    },
+    {
+      "id": "aa-evt-ralph-meeting",
+      "type": "meeting",
+      "name": "Billy and Eddie meet Ralph Bohner",
+      "description": "Ralph explains his experience of the Hex and identifies Wanda's twin sons.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "aa-eddie",
+        "wv-ralph"
+      ],
+      "follows": [
+        "aa-evt-hospital-adjustment"
+      ]
+    },
+    {
+      "id": "aa-evt-billy-realisation",
+      "type": "discovery",
+      "name": "Billy recognises his connection to the Maximoff twins",
+      "description": "The teenager identifies himself as Billy and resolves to find Tommy; no new identity semantics are introduced.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-ralph-meeting"
+      ]
+    },
+    {
+      "id": "aa-evt-billy-agatha-search",
+      "type": "planning",
+      "name": "Billy decides to seek Agatha's help",
+      "description": "Billy researches Agatha and the Road and travels to Westview.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-billy-realisation"
+      ]
+    },
+    {
+      "id": "aa-evt-agatha-mud-escape",
+      "type": "escape",
+      "name": "Agatha escapes the mud trap",
+      "description": "Agatha emerges and approaches Billy after his magical outburst.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-billy-outburst"
+      ]
+    },
+    {
+      "id": "aa-evt-sigil-loss",
+      "type": "discovery",
+      "name": "Agatha recognises Billy's identity after the sigil ends",
+      "description": "Agatha can identify Billy and deduces that he seeks Tommy.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-agatha-mud-escape"
+      ]
+    },
+    {
+      "id": "aa-evt-journey-resumption",
+      "type": "agreement",
+      "name": "Agatha and Billy agree to continue",
+      "description": "Agatha tells Billy that they must continue together in order to reach the end of the Road.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-sigil-loss"
+      ]
+    }
+  ]
+}

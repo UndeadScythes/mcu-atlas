@@ -1,0 +1,171 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-lilia-training",
+      "type": "training",
+      "name": "Young Lilia receives lessons from her maestra",
+      "description": "The teacher helps Lilia understand her unusual perception of time. Historical date and exact placement remain unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "aa-maestra"
+      ]
+    },
+    {
+      "id": "aa-evt-lilia-time-experience",
+      "type": "experience",
+      "name": "Lilia experiences moments of her life out of order",
+      "description": "Lilia's subjective experience moves among previously depicted and later moments; no new timelines or duplicate historical events are inferred.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia"
+      ]
+    },
+    {
+      "id": "aa-evt-lilia-jen-survival",
+      "type": "escape",
+      "name": "Lilia and Jennifer survive the mud trap",
+      "description": "The two awaken below the Road and find a route through the tunnels.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "aa-jennifer"
+      ],
+      "follows": [
+        "aa-evt-billy-outburst"
+      ]
+    },
+    {
+      "id": "aa-evt-death-revelation",
+      "type": "discovery",
+      "name": "Lilia recognises Rio as Death",
+      "description": "Lilia encounters Rio and recognises her nature as Death.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-billy-outburst"
+      ]
+    },
+    {
+      "id": "aa-evt-tarot-trial",
+      "type": "arrival",
+      "name": "Agatha and Billy enter the tarot trial",
+      "description": "The pair encounters a castle room with tarot cards and a dangerous time limit.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-journey-resumption"
+      ]
+    },
+    {
+      "id": "aa-evt-coven-reunion",
+      "type": "meeting",
+      "name": "Lilia and Jennifer rejoin Agatha and Billy",
+      "description": "The four reunite in the trial after the tunnel escape.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "aa-jennifer",
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-tarot-trial",
+        "aa-evt-lilia-jen-survival"
+      ]
+    },
+    {
+      "id": "aa-evt-tarot-completion",
+      "type": "magic",
+      "name": "Lilia completes the tarot reading",
+      "description": "Lilia recognises the trial as her own and correctly arranges the cards, opening the exit.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "wv-agatha",
+        "wv-billy",
+        "aa-jennifer"
+      ],
+      "follows": [
+        "aa-evt-coven-reunion"
+      ]
+    },
+    {
+      "id": "aa-evt-lilia-sacrifice",
+      "type": "decision",
+      "name": "Lilia remains behind to confront the Salem Seven",
+      "description": "Lilia sends the others through the exit and remains in the trial room.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "aa-salem-seven"
+      ],
+      "follows": [
+        "aa-evt-tarot-completion"
+      ]
+    },
+    {
+      "id": "aa-evt-room-inversion",
+      "type": "magic",
+      "name": "Lilia inverts the tarot trial room",
+      "description": "Lilia turns a card, causing the room to invert and the attackers to fall toward the swords.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia",
+        "aa-salem-seven"
+      ],
+      "follows": [
+        "aa-evt-lilia-sacrifice"
+      ]
+    },
+    {
+      "id": "aa-evt-lilia-death",
+      "type": "death",
+      "name": "Lilia dies during the final tarot intervention",
+      "description": "Lilia falls onto the swords; the subsequent childhood scene is not treated as resurrection.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-lilia"
+      ],
+      "follows": [
+        "aa-evt-room-inversion"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-alice-spirit",
+      "type": "experience",
+      "name": "Rio encounters Alice after her death",
+      "description": "Rio guides Alice's apparent spirit onward; the destination and precise nature of the experience remain unclassified.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-rio",
+        "aa-alice"
+      ],
+      "follows": [
+        "aa-evt-alice-death"
+      ]
+    },
+    {
+      "id": "aa-evt-rio-bargain",
+      "type": "agreement",
+      "name": "Agatha negotiates with Death over Billy",
+      "description": "Rio regards Billy's second life as a disruption and agrees to leave Agatha alone in exchange for him.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-lilia-death"
+      ]
+    },
+    {
+      "id": "aa-evt-road-loop",
+      "type": "discovery",
+      "name": "The remaining coven discovers that the Road loops",
+      "description": "Agatha, Billy and Jennifer reach what appears to be the beginning again.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-jennifer"
+      ],
+      "follows": [
+        "aa-evt-tarot-completion"
+      ]
+    },
+    {
+      "id": "aa-evt-basement-trial",
+      "type": "transport",
+      "name": "The remaining witches enter the final trial",
+      "description": "Billy replaces his shoes and the three are transported to a reconstruction of Agatha's basement.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-jennifer"
+      ],
+      "follows": [
+        "aa-evt-road-loop"
+      ]
+    },
+    {
+      "id": "aa-evt-jen-binding-reveal",
+      "type": "disclosure",
+      "name": "Jennifer discovers Agatha bound her powers",
+      "description": "Agatha's responsibility for Jennifer's binding is revealed.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-jennifer"
+      ],
+      "follows": [
+        "aa-evt-basement-trial"
+      ]
+    },
+    {
+      "id": "aa-evt-jen-unbinding",
+      "type": "magic",
+      "name": "Jennifer unbinds her own magic",
+      "description": "Jennifer uses a ritual to restore her powers.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-jennifer",
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-jen-binding-reveal"
+      ]
+    },
+    {
+      "id": "aa-evt-jen-exit",
+      "type": "escape",
+      "name": "Jennifer leaves the Road",
+      "description": "Jennifer vanishes from the trial after regaining her powers and emerges in Westview.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "aa-jennifer"
+      ],
+      "follows": [
+        "aa-evt-jen-unbinding"
+      ]
+    },
+    {
+      "id": "aa-evt-tommy-search",
+      "type": "magic",
+      "name": "Agatha helps Billy locate Tommy",
+      "description": "Agatha guides Billy's search for his brother; Billy experiences a drowning boy and attempts to bring Tommy into that situation. Precise identity and transition semantics remain deferred.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "aa-evt-basement-trial",
+        "wv-tommy-disappearance"
+      ]
+    },
+    {
+      "id": "aa-evt-billy-exit",
+      "type": "disappearance",
+      "name": "Billy disappears from the final trial",
+      "description": "After the experience concerning Tommy, Billy is no longer in the reconstructed basement.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-tommy-search"
+      ]
+    },
+    {
+      "id": "aa-evt-flower",
+      "type": "magic",
+      "name": "Agatha grows a flower in the final trial",
+      "description": "Agatha uses a seed from her locket to produce a plant and complete the challenge.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-billy-exit"
+      ]
+    },
+    {
+      "id": "aa-evt-agatha-exit",
+      "type": "escape",
+      "name": "Agatha leaves the Road",
+      "description": "Agatha emerges at her home and encounters Rio.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-flower"
+      ]
+    },
+    {
+      "id": "aa-evt-death-fight",
+      "type": "combat",
+      "name": "Death confronts Agatha",
+      "description": "Rio attacks Agatha after her return to Westview.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-agatha-exit",
+        "aa-evt-rio-bargain"
+      ]
+    },
+    {
+      "id": "aa-evt-billy-power-gift",
+      "type": "transfer",
+      "name": "Billy gives Agatha some of his power",
+      "description": "Billy returns to intervene and allows Agatha to draw on his magical power.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-rio"
+      ],
+      "follows": [
+        "aa-evt-death-fight"
+      ]
+    },
+    {
+      "id": "aa-evt-agatha-death",
+      "type": "death",
+      "name": "Agatha dies after kissing Rio",
+      "description": "Agatha chooses to sacrifice herself rather than surrender Billy, and dies following contact with Rio.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-rio",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-billy-power-gift"
+      ]
+    },
+    {
+      "id": "aa-evt-billy-bedroom",
+      "type": "discovery",
+      "name": "Billy recognises objects from the Road in his bedroom",
+      "description": "After returning home, Billy realises his possessions resemble elements of the Road and hears Agatha's voice.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-eastview",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-agatha-death"
+      ]
+    }
+  ]
+}

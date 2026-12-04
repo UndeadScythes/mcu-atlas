@@ -1,0 +1,105 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-detective-experience",
+      "type": "experience",
+      "name": "Agatha experiences a detective investigation",
+      "description": "Still under Wanda's enchantment, Agatha perceives herself as a detective investigating an unidentified woman's death. The imagined investigation is not a separate historical murder.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-agnes-imposition"
+      ]
+    },
+    {
+      "id": "aa-evt-intruder",
+      "type": "intrusion",
+      "name": "A teenager enters Agatha's home",
+      "description": "The teenager seeks access to the Witches' Road and is apprehended by Agatha while she is still enchanted.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-detective-experience"
+      ]
+    },
+    {
+      "id": "aa-evt-spell-intervention",
+      "type": "magic",
+      "name": "Billy attempts to free Agatha from Wanda's spell",
+      "description": "Billy performs an intervention whose purpose is later revealed.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-intruder"
+      ]
+    },
+    {
+      "id": "aa-evt-rio-visit",
+      "type": "encounter",
+      "name": "Rio visits Agatha",
+      "description": "Rio enters Agatha's perceived detective investigation and challenges her understanding of her circumstances.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "aa-rio",
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-intruder"
+      ]
+    },
+    {
+      "id": "aa-evt-agatha-awakening",
+      "type": "recovery",
+      "name": "Agatha breaks free of the Agnes enchantment",
+      "description": "Agatha regains awareness of her identity and finds her former magical power absent.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-spell-intervention",
+        "aa-evt-rio-visit"
+      ]
+    },
+    {
+      "id": "aa-evt-rio-confrontation",
+      "type": "combat",
+      "name": "Rio confronts Agatha",
+      "description": "Rio attacks Agatha, who negotiates a temporary reprieve and learns of the Salem Seven's pursuit.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "aa-rio",
+        "wv-agatha"
+      ],
+      "follows": [
+        "aa-evt-agatha-awakening"
+      ]
+    }
+  ]
+}

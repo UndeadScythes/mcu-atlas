@@ -1,0 +1,182 @@
+{
+  "events": [
+    {
+      "id": "aa-evt-trial-house",
+      "type": "arrival",
+      "name": "The coven enters the first trial",
+      "description": "The group arrives at a coastal house and undergoes changes of appearance within the magical environment.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon"
+      ],
+      "follows": [
+        "aa-evt-road-entry"
+      ]
+    },
+    {
+      "id": "aa-evt-wine-drinking",
+      "type": "ingestion",
+      "name": "The five women drink poisoned wine",
+      "description": "Everyone except Billy drinks from the supplied wine; the trial imposes a time limit.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon"
+      ],
+      "follows": [
+        "aa-evt-trial-house"
+      ]
+    },
+    {
+      "id": "aa-evt-jen-warning",
+      "type": "conversation",
+      "name": "Jennifer warns Billy about Agatha",
+      "description": "Jennifer recounts a rumour concerning Agatha's son and the Darkhold, without establishing its truth.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-jennifer",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-trial-house"
+      ]
+    },
+    {
+      "id": "aa-evt-poison-discovery",
+      "type": "discovery",
+      "name": "Jennifer recognises the poisoning",
+      "description": "Jennifer identifies the danger after Sharon collapses and directs the search for ingredients.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-jennifer",
+        "wv-agatha",
+        "aa-lilia",
+        "aa-alice",
+        "wv-sharon",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-wine-drinking"
+      ]
+    },
+    {
+      "id": "aa-evt-hallucinations",
+      "type": "experience",
+      "name": "The poisoned witches experience hallucinations",
+      "description": "The women confront disturbing images of their histories and fears; these are not independently established historical events.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon"
+      ],
+      "follows": [
+        "aa-evt-wine-drinking"
+      ]
+    },
+    {
+      "id": "aa-evt-antidote",
+      "type": "creation",
+      "name": "The coven prepares an antidote",
+      "description": "Jennifer leads the preparation as the house becomes submerged.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "aa-jennifer",
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-alice"
+      ],
+      "follows": [
+        "aa-evt-poison-discovery"
+      ]
+    },
+    {
+      "id": "aa-evt-antidote-administered",
+      "type": "treatment",
+      "name": "The coven administers the antidote",
+      "description": "The group consumes the antidote and attempts to treat Sharon.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon"
+      ],
+      "follows": [
+        "aa-evt-antidote"
+      ]
+    },
+    {
+      "id": "aa-evt-first-trial-escape",
+      "type": "escape",
+      "name": "The coven escapes the flooding house",
+      "description": "An exit opens and the survivors carry Sharon out of the trial.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-billy",
+        "aa-lilia",
+        "aa-jennifer",
+        "aa-alice",
+        "wv-sharon"
+      ],
+      "follows": [
+        "aa-evt-antidote-administered"
+      ]
+    },
+    {
+      "id": "aa-evt-sharon-death",
+      "type": "death",
+      "name": "Sharon Davis dies during the first trial",
+      "description": "Billy discovers that Sharon did not survive despite the attempted treatment.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "aa-road",
+      "evidence": "observed",
+      "participants": [
+        "wv-sharon",
+        "wv-billy"
+      ],
+      "follows": [
+        "aa-evt-first-trial-escape"
+      ]
+    }
+  ]
+}

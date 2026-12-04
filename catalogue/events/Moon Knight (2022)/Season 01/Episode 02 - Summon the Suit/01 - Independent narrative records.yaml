@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "id": "mk-museum-damage",
+      "type": "investigation",
+      "name": "Museum staff review the damage",
+      "description": "Security footage is examined after the overnight incident; the creature is not apparent on the recording.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-museum",
+      "evidence": "observed",
+      "participants": [
+        "mk-jb",
+        "mk-donna"
+      ]
+    },
+    {
+      "id": "mk-layla-arrival",
+      "type": "journey",
+      "name": "Layla arrives in London",
+      "description": "Layla searches for her estranged husband and confronts the unexpected circumstances she encounters.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-harrow-community",
+      "type": "activity",
+      "name": "Harrow presents his community",
+      "description": "Harrow describes his followers' practices and his previous service to Khonshu.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-harrow-followers",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-ammit-account",
+      "type": "account",
+      "name": "Harrow explains Ammit's judgement",
+      "description": "Harrow argues that Ammit can prevent future wrongdoing by judging people before they act.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-ammit"
+      ]
+    },
+    {
+      "id": "mk-layla-scarab",
+      "type": "activity",
+      "name": "Layla brings the scarab to the confrontation",
+      "description": "Layla reveals possession of the compass and attempts to leave with it.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-scarab"
+      ]
+    },
+    {
+      "id": "mk-second-jackal",
+      "type": "magic",
+      "name": "Harrow summons a pursuing creature",
+      "description": "Harrow calls forth another supernatural creature during the escape.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-harrow-cane"
+      ]
+    },
+    {
+      "id": "mk-scarab-recovery",
+      "type": "activity",
+      "name": "Harrow recovers the scarab",
+      "description": "Harrow obtains the compass following the confrontation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-scarab"
+      ]
+    }
+  ]
+}

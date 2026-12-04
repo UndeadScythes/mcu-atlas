@@ -1,0 +1,116 @@
+{
+  "events": [
+    {
+      "id": "mk-taweret-explanation",
+      "type": "account",
+      "name": "Taweret explains the afterlife passage",
+      "description": "Taweret describes the Duat and the process of weighing hearts against the feather of truth.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "mk-taweret",
+        "mk-taweret-boat"
+      ]
+    },
+    {
+      "id": "mk-boat-crossing",
+      "type": "journey",
+      "name": "Taweret guides her vessel through the Duat",
+      "description": "The boat travels through the afterlife while its passengers undergo judgement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "mk-taweret",
+        "mk-taweret-boat"
+      ]
+    },
+    {
+      "id": "mk-randall-drowning",
+      "type": "death",
+      "name": "Randall Spector drowns",
+      "description": "Childhood memories depict Randall drowning in a flooded cave.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-randall"
+      ]
+    },
+    {
+      "id": "mk-family-grief",
+      "type": "activity",
+      "name": "The Spector family mourns Randall",
+      "description": "The depicted memories show the family's grief and Wendy's blame directed at her surviving son.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-wendy",
+        "mk-elias",
+        "mk-randall"
+      ]
+    },
+    {
+      "id": "mk-expedition-killings",
+      "type": "account",
+      "name": "Bushman's attack on the expedition is recalled",
+      "description": "Marc's account identifies Bushman as responsible for killing Layla's father and other expedition members.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-bushman",
+        "mk-abdallah"
+      ]
+    },
+    {
+      "id": "mk-wendy-funeral",
+      "type": "activity",
+      "name": "The Spector family holds Wendy's funeral",
+      "description": "The remembered sequence depicts Elias and other mourners gathering after Wendy's death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-wendy",
+        "mk-elias"
+      ]
+    },
+    {
+      "id": "mk-premature-souls",
+      "type": "observation",
+      "name": "Taweret observes souls falling into the Duat",
+      "description": "Taweret notices arrivals that indicate judgement is occurring before the normal course of death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "mk-taweret"
+      ]
+    },
+    {
+      "id": "mk-osiris-gates",
+      "type": "decision",
+      "name": "Taweret attempts to reach the gates of Osiris",
+      "description": "Taweret agrees to assist an attempt to return to the living world.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "mk-taweret",
+        "mk-osiris",
+        "mk-taweret-boat"
+      ]
+    }
+  ]
+}

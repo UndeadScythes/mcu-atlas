@@ -1,0 +1,220 @@
+{
+  "events": [
+    {
+      "id": "mk-harrow-recovery",
+      "type": "activity",
+      "name": "Harrow recovers Ammit's figurine",
+      "description": "Harrow leaves the tomb with the imprisoned deity's ushabti.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-ammit-ushabti"
+      ]
+    },
+    {
+      "id": "mk-checkpoint",
+      "type": "magic",
+      "name": "Harrow judges checkpoint personnel",
+      "description": "Harrow channels Ammit's power against people at a checkpoint on the way to the pyramid.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-harrow-cane"
+      ]
+    },
+    {
+      "id": "mk-layla-guidance",
+      "type": "communication",
+      "name": "Taweret contacts Layla through the dead",
+      "description": "Taweret uses deceased individuals to communicate the need to free Khonshu.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-taweret",
+        "mk-layla",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-council-attack",
+      "type": "combat",
+      "name": "Harrow attacks the Ennead's avatars",
+      "description": "Harrow overcomes the assembled representatives inside the pyramid.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-ennead",
+        "mk-selim"
+      ]
+    },
+    {
+      "id": "mk-ammit-release",
+      "type": "magic",
+      "name": "Harrow releases Ammit",
+      "description": "Harrow breaks the confinement represented by the figurine and Ammit manifests.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-ammit",
+        "mk-ammit-ushabti"
+      ]
+    },
+    {
+      "id": "mk-harrow-avatar",
+      "type": "agreement",
+      "name": "Ammit accepts Harrow as her avatar",
+      "description": "Despite judging his scales unfavourably, Ammit accepts Harrow's service.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-ammit",
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-khonshu-release",
+      "type": "magic",
+      "name": "Layla releases Khonshu",
+      "description": "Layla breaks the figurine containing Khonshu.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-khonshu",
+        "mk-khonshu-ushabti"
+      ]
+    },
+    {
+      "id": "mk-layla-refusal",
+      "type": "decision",
+      "name": "Layla declines Khonshu's offer",
+      "description": "Layla refuses to become Khonshu's avatar.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-gods-fight",
+      "type": "combat",
+      "name": "Khonshu confronts Ammit",
+      "description": "The two deities fight as Harrow and his followers administer judgement.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "mk-khonshu",
+        "mk-ammit",
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-layla-avatar",
+      "type": "agreement",
+      "name": "Layla becomes Taweret's avatar",
+      "description": "Layla agrees to serve Taweret temporarily in order to oppose Ammit.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-taweret"
+      ]
+    },
+    {
+      "id": "mk-layla-rescue",
+      "type": "rescue",
+      "name": "Layla protects civilians",
+      "description": "Layla uses her avatar abilities to protect people during the confrontation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-taweret"
+      ]
+    },
+    {
+      "id": "mk-mass-judgement",
+      "type": "magic",
+      "name": "Ammit's followers judge Cairo residents",
+      "description": "Harrow's followers channel judgement and Ammit receives souls from the condemned.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "mk-ammit",
+        "mk-harrow",
+        "mk-harrow-followers"
+      ]
+    },
+    {
+      "id": "mk-binding",
+      "type": "magic",
+      "name": "Ammit is bound inside Harrow",
+      "description": "Layla assists in a ritual confining Ammit within Harrow's body.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-ammit",
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-harrow-hospital",
+      "type": "activity",
+      "name": "Harrow is held in a medical institution",
+      "description": "The credits scene shows Harrow in institutional care before he is taken outside.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-harrow-limousine",
+      "type": "encounter",
+      "name": "Harrow encounters Khonshu in a limousine",
+      "description": "Khonshu reveals that his service arrangement has not ended as Harrow believed.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-khonshu"
+      ]
+    }
+  ]
+}

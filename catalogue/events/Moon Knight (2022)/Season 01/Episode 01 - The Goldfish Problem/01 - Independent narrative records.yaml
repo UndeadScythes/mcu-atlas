@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "id": "mk-cane-ritual",
+      "type": "activity",
+      "name": "Harrow prepares his shoes",
+      "description": "Harrow breaks glass and places fragments inside his shoes as part of his routine.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-village-judgement",
+      "type": "magic",
+      "name": "Harrow judges villagers",
+      "description": "Harrow uses his cane to assess individuals according to Ammit's judgement.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-village",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-harrow-cane",
+        "mk-harrow-followers"
+      ]
+    },
+    {
+      "id": "mk-village-death",
+      "type": "death",
+      "name": "A villager dies following judgement",
+      "description": "An elderly woman dies after Harrow's scales indicate an unfavourable judgement.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-village",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-harrow-cane"
+      ]
+    },
+    {
+      "id": "mk-scarab-demand",
+      "type": "request",
+      "name": "Harrow demands the scarab",
+      "description": "Harrow confronts its bearer and instructs his followers to recover the compass.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-village",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-scarab",
+        "mk-harrow-followers"
+      ]
+    },
+    {
+      "id": "mk-village-pursuit",
+      "type": "combat",
+      "name": "Harrow's followers pursue the scarab",
+      "description": "The followers attempt to recover the compass during the ensuing pursuit.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-village",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow-followers",
+        "mk-scarab"
+      ]
+    },
+    {
+      "id": "mk-museum-visit",
+      "type": "encounter",
+      "name": "Harrow visits the museum",
+      "description": "Harrow confronts the scarab's bearer in the museum and attempts judgement.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-museum",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-harrow-cane"
+      ]
+    },
+    {
+      "id": "mk-museum-jackal",
+      "type": "magic",
+      "name": "A jackal-like creature attacks the museum",
+      "description": "A supernatural creature pursues its target through the closed museum.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-museum",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow"
+      ]
+    }
+  ]
+}

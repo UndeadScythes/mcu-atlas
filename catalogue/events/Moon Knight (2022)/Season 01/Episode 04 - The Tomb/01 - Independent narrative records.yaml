@@ -1,0 +1,88 @@
+{
+  "events": [
+    {
+      "id": "mk-camp-attack",
+      "type": "combat",
+      "name": "Layla evades Harrow's pursuers",
+      "description": "Layla confronts attackers while attempting to reach the tomb.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-harrow-followers"
+      ]
+    },
+    {
+      "id": "mk-excavation-arrival",
+      "type": "journey",
+      "name": "Layla reaches the excavation",
+      "description": "Layla enters the abandoned camp and burial complex.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-ammit-tomb"
+      ]
+    },
+    {
+      "id": "mk-tomb-creatures",
+      "type": "combat",
+      "name": "Layla encounters tomb guardians",
+      "description": "Layla fights a creature inside the burial complex.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-harrow-accusation",
+      "type": "account",
+      "name": "Harrow tells Layla about her father's death",
+      "description": "Harrow claims that her husband was involved in the expedition on which her father died.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-layla",
+        "mk-abdallah"
+      ]
+    },
+    {
+      "id": "mk-alexander-tomb",
+      "type": "discovery",
+      "name": "Alexander's burial is identified",
+      "description": "The exploration reveals the burial of Alexander the Great and the location of Ammit's figurine.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "mk-alexander",
+        "mk-ammit-ushabti"
+      ]
+    },
+    {
+      "id": "mk-harrow-confrontation",
+      "type": "combat",
+      "name": "Harrow shoots his opponent in the tomb",
+      "description": "Harrow shoots the person resisting his acquisition of the figurine; the subsequent subjective experiences are deferred for identity review.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-ammit-ushabti"
+      ]
+    }
+  ]
+}

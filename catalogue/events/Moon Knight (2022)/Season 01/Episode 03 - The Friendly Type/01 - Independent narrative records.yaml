@@ -1,0 +1,203 @@
+{
+  "events": [
+    {
+      "id": "mk-desert-search",
+      "type": "activity",
+      "name": "Harrow locates Ammit's burial site",
+      "description": "Harrow and his followers use the scarab to locate the excavation site in Egypt.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-scarab",
+        "mk-harrow-followers",
+        "mk-ammit-tomb"
+      ]
+    },
+    {
+      "id": "mk-eclipse",
+      "type": "magic",
+      "name": "Khonshu causes a celestial disturbance",
+      "description": "Khonshu manipulates the visible sun to call the attention of the other gods.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-council",
+      "type": "meeting",
+      "name": "The Ennead convenes through avatars",
+      "description": "The gods' representatives gather to hear Khonshu's accusations against Harrow.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-ennead",
+        "mk-khonshu",
+        "mk-hathor",
+        "mk-osiris",
+        "mk-horus",
+        "mk-isis",
+        "mk-tefnut",
+        "mk-selim",
+        "mk-yatzil",
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-harrow-defence",
+      "type": "account",
+      "name": "Harrow denies the accusations",
+      "description": "Harrow defends himself and redirects the council's attention towards Khonshu and his avatar.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-khonshu",
+        "mk-ennead"
+      ]
+    },
+    {
+      "id": "mk-council-dismissal",
+      "type": "decision",
+      "name": "The council dismisses Khonshu's accusation",
+      "description": "The council declines to intervene against Harrow on the evidence presented.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-ennead",
+        "mk-harrow",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-senfu-lead",
+      "type": "communication",
+      "name": "Yatzil supplies a lead to Senfu",
+      "description": "Yatzil provides information about the sarcophagus that may reveal the tomb's location.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-yatzil",
+        "mk-hathor",
+        "mk-senfu-sarcophagus"
+      ]
+    },
+    {
+      "id": "mk-mogart-meeting",
+      "type": "meeting",
+      "name": "Layla approaches Mogart",
+      "description": "Layla seeks access to Senfu's sarcophagus through her acquaintance with the collector.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-mogart-estate",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-mogart",
+        "mk-senfu-sarcophagus"
+      ]
+    },
+    {
+      "id": "mk-harrow-estate",
+      "type": "encounter",
+      "name": "Harrow intervenes at Mogart's estate",
+      "description": "Harrow arrives and undermines the attempt to inspect the antiquity.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-mogart-estate",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-mogart",
+        "mk-layla",
+        "mk-senfu-sarcophagus"
+      ]
+    },
+    {
+      "id": "mk-sarcophagus-damage",
+      "type": "destruction",
+      "name": "Harrow damages Senfu's sarcophagus",
+      "description": "Harrow uses his power against the sarcophagus before the confrontation escalates.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-mogart-estate",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-senfu-sarcophagus"
+      ]
+    },
+    {
+      "id": "mk-night-sky",
+      "type": "magic",
+      "name": "Khonshu recreates an earlier night sky",
+      "description": "Khonshu manipulates the visible stars to permit interpretation of the ancient coordinates.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-khonshu",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-coordinates",
+      "type": "discovery",
+      "name": "Layla determines the tomb coordinates",
+      "description": "Layla uses the reconstructed sky and recovered clues to identify the location.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mk-layla",
+        "mk-ammit-tomb"
+      ]
+    },
+    {
+      "id": "mk-khonshu-imprisonment",
+      "type": "magic",
+      "name": "The Ennead imprisons Khonshu",
+      "description": "The gods act against Khonshu following his celestial manipulation and confine him in an ushabti.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-ennead",
+        "mk-khonshu",
+        "mk-khonshu-ushabti"
+      ]
+    },
+    {
+      "id": "mk-harrow-prisoner",
+      "type": "encounter",
+      "name": "Harrow addresses the imprisoned Khonshu",
+      "description": "Harrow speaks to the figurine containing his former patron.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "mk-harrow",
+        "mk-khonshu",
+        "mk-khonshu-ushabti"
+      ]
+    }
+  ]
+}

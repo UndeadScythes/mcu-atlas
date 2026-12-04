@@ -1,0 +1,246 @@
+{
+  "events": [
+    {
+      "id": "tb-void-spread",
+      "type": "manifestation",
+      "name": "The Void engulfs parts of New York in darkness",
+      "description": "People disappear into shadows as Bob's powers spread across the city.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-void-emergence"
+      ]
+    },
+    {
+      "id": "tb-civilian-rescue",
+      "type": "rescue",
+      "name": "The operatives protect people from the destruction",
+      "description": "The group acts together to protect civilians while the darkness spreads.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-void-spread"
+      ]
+    },
+    {
+      "id": "tb-yelena-entry",
+      "type": "journey",
+      "name": "Yelena enters the darkness to reach Bob",
+      "description": "Yelena deliberately enters the affected environment, seeking a way to help him.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova"
+      ],
+      "follows": [
+        "tb-civilian-rescue"
+      ]
+    },
+    {
+      "id": "tb-yelena-shame",
+      "type": "experience",
+      "name": "Yelena confronts traumatic recollections",
+      "description": "Yelena experiences scenes drawn from her past inside the interconnected memory environment.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova"
+      ],
+      "follows": [
+        "tb-yelena-entry"
+      ]
+    },
+    {
+      "id": "tb-bob-childhood-room",
+      "type": "meeting",
+      "name": "Yelena finds Bob in a recreation of his childhood room",
+      "description": "Yelena locates Bob within a reconstruction of the place associated with his childhood experiences.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-yelena-shame"
+      ]
+    },
+    {
+      "id": "tb-others-enter",
+      "type": "journey",
+      "name": "The other operatives enter the darkness",
+      "description": "Alexei, Ava, Walker and Barnes follow Yelena into the affected environment.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "alexei-shostakov",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tb-yelena-entry"
+      ]
+    },
+    {
+      "id": "tb-memory-reunion",
+      "type": "meeting",
+      "name": "The group reunites with Bob and Yelena",
+      "description": "The others join them in the memory environment and attempt to help Bob confront his fears.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-bob-childhood-room",
+        "tb-others-enter"
+      ]
+    },
+    {
+      "id": "tb-lab-memory",
+      "type": "experience",
+      "name": "The group reaches a recreation of Bob's experiment",
+      "description": "They encounter imagery of the Sentry laboratory and Bob's past; this is not a second historical experiment.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-memory-reunion"
+      ]
+    },
+    {
+      "id": "tb-void-confrontation",
+      "type": "combat",
+      "name": "The group confronts the Void manifestation",
+      "description": "The manifestation overwhelms the group when they try to oppose it.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-lab-memory"
+      ]
+    },
+    {
+      "id": "tb-bob-struggle",
+      "type": "experience",
+      "name": "Bob struggles against the Void",
+      "description": "Bob attempts to fight his destructive manifestation, but his response threatens to worsen his condition.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-void-confrontation"
+      ]
+    },
+    {
+      "id": "tb-group-support",
+      "type": "intervention",
+      "name": "The operatives embrace and reassure Bob",
+      "description": "The group supports Bob rather than continuing the fight, enabling him to regain control.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-shame-room-environment",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-bob-struggle"
+      ]
+    },
+    {
+      "id": "tb-void-recession",
+      "type": "restoration",
+      "name": "The darkness recedes from New York",
+      "description": "Bob regains control and the people affected by the darkness return. No individual death or resurrection is inferred from the shadow effect.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-group-support"
+      ]
+    },
+    {
+      "id": "tb-group-return",
+      "type": "journey",
+      "name": "The operatives return from the memory environment",
+      "description": "The group reappears in New York following the cessation of the darkness.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-void-recession"
+      ]
+    }
+  ]
+}

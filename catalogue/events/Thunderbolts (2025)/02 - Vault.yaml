@@ -10,7 +10,14 @@
         "john-walker",
         "antonia-dreykov"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "The operatives confront one another in the vault",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "follows": [
+        "tb-vault-assignments"
+      ]
     },
     {
       "id": "tb-taskmaster-death",
@@ -20,7 +27,32 @@
         "ava-starr",
         "antonia-dreykov"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "Ava kills Antonia",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "follows": [
+        "tb-vault-confrontation"
+      ]
+    },
+    {
+      "id": "tb-pod-opening",
+      "type": "release",
+      "name": "Bob emerges from the suspension pod",
+      "description": "The pod opens during the vault confrontation and Bob is released.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "tb-bob-pod"
+      ],
+      "follows": [
+        "tb-vault-confrontation",
+        "tb-bob-suspension"
+      ]
     },
     {
       "id": "tb-bob-discovery",
@@ -32,7 +64,33 @@
         "john-walker",
         "robert-reynolds"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "The surviving operatives encounter Bob",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "follows": [
+        "tb-pod-opening"
+      ]
+    },
+    {
+      "id": "tb-trap-discovery",
+      "type": "discovery",
+      "name": "The operatives discover the vault is a trap",
+      "description": "The survivors realise that their assignments were intended to eliminate them and that the facility is about to be destroyed.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-bob-discovery"
+      ]
     },
     {
       "id": "tb-vault-escape-cooperation",
@@ -44,7 +102,155 @@
         "john-walker",
         "robert-reynolds"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "The survivors cooperate to escape the vault",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "follows": [
+        "tb-trap-discovery",
+        "tb-bob-discovery"
+      ]
+    },
+    {
+      "id": "tb-yelena-memory",
+      "type": "experience",
+      "name": "Yelena experiences a disturbing memory through contact with Bob",
+      "description": "Contact with Bob triggers a vision of her past; no additional occurrence in that past is inferred solely from the vision.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-bob-discovery"
+      ]
+    },
+    {
+      "id": "tb-walker-memory",
+      "type": "experience",
+      "name": "Walker experiences a painful memory through contact with Bob",
+      "description": "Contact with Bob brings an experience concerning Walker's family life; the exact historical scene remains subject to verification.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-bob-discovery"
+      ]
+    },
+    {
+      "id": "tb-incinerator-escape",
+      "type": "escape",
+      "name": "The survivors escape the vault's incineration",
+      "description": "The group cooperates to find a way out before the facility is destroyed.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-vault-escape-cooperation"
+      ]
+    },
+    {
+      "id": "tb-mel-alert",
+      "type": "communication",
+      "name": "Mel alerts Valentina to the survivors",
+      "description": "Mel identifies the operatives' survival from surveillance and informs Valentina.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mel",
+        "valentina-allegra-de-fontaine"
+      ],
+      "follows": [
+        "tb-vault-escape-cooperation"
+      ]
+    },
+    {
+      "id": "tb-valentina-arrival",
+      "type": "journey",
+      "name": "Valentina arrives at the vault",
+      "description": "Valentina brings security personnel to recover Bob and intercept the surviving operatives.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "valentina-allegra-de-fontaine",
+        "tb-oxe-security"
+      ],
+      "follows": [
+        "tb-mel-alert"
+      ]
+    },
+    {
+      "id": "tb-bob-diversion",
+      "type": "intervention",
+      "name": "Bob distracts the security personnel",
+      "description": "Bob draws the personnel's attention away from the other survivors so they can escape.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "tb-oxe-security"
+      ],
+      "follows": [
+        "tb-valentina-arrival",
+        "tb-incinerator-escape"
+      ]
+    },
+    {
+      "id": "tb-bob-flight",
+      "type": "experience",
+      "name": "Bob displays unexpected invulnerability and flight",
+      "description": "Bob withstands gunfire and ascends uncontrollably before returning to the ground.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "tb-oxe-security"
+      ],
+      "follows": [
+        "tb-bob-diversion"
+      ]
+    },
+    {
+      "id": "tb-bob-recapture",
+      "type": "capture",
+      "name": "Valentina's personnel recover Bob",
+      "description": "Bob is recovered after crashing back at the facility.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-vault",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "valentina-allegra-de-fontaine",
+        "tb-oxe-security"
+      ],
+      "follows": [
+        "tb-bob-flight"
+      ]
     }
   ]
 }

@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "id": "tb-tower-sale",
+      "type": "transfer",
+      "name": "Valentina acquires Avengers Tower",
+      "description": "The production establishes Valentina as the buyer of the former Avengers headquarters. The precise transaction date is not verified.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "stark-tower",
+      "evidence": "reported",
+      "participants": [
+        "valentina-allegra-de-fontaine"
+      ]
+    },
+    {
+      "id": "tb-tower-renaming",
+      "type": "renaming",
+      "name": "The former Avengers Tower becomes the Watchtower",
+      "description": "The building is known as the Watchtower under Valentina's ownership.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "stark-tower",
+      "evidence": "inferred",
+      "participants": [
+        "valentina-allegra-de-fontaine"
+      ],
+      "follows": [
+        "tb-tower-sale"
+      ]
+    },
+    {
+      "id": "tb-sentry-persuasion",
+      "type": "conversation",
+      "name": "Valentina persuades Bob to become Sentry",
+      "description": "Valentina promises Bob a new purpose as a publicly celebrated protector.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "valentina-allegra-de-fontaine",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-bob-transport"
+      ]
+    },
+    {
+      "id": "tb-sentry-presentation",
+      "type": "portrayal",
+      "name": "Bob adopts the Sentry identity",
+      "description": "Bob appears in his superhero costume under the name Sentry; no separate personal identity is established.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "valentina-allegra-de-fontaine"
+      ],
+      "follows": [
+        "tb-sentry-persuasion"
+      ]
+    },
+    {
+      "id": "tb-watchtower-confrontation",
+      "type": "meeting",
+      "name": "The operatives confront Valentina and Bob",
+      "description": "The group enters the tower and discovers Valentina's plans for Bob.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "alexei-shostakov",
+        "valentina-allegra-de-fontaine",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-watchtower-journey",
+        "tb-sentry-presentation"
+      ]
+    },
+    {
+      "id": "tb-sentry-fight",
+      "type": "combat",
+      "name": "Sentry overpowers the operatives",
+      "description": "Bob uses his enhanced abilities against the group and defeats them.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "bucky-barnes",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-watchtower-confrontation"
+      ]
+    },
+    {
+      "id": "tb-sentry-refusal",
+      "type": "decision",
+      "name": "Bob refuses Valentina's order to kill the group",
+      "description": "Bob allows the defeated operatives to leave rather than obey Valentina.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "valentina-allegra-de-fontaine",
+        "bucky-barnes",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-sentry-fight"
+      ]
+    },
+    {
+      "id": "tb-sentry-defiance",
+      "type": "conversation",
+      "name": "Bob turns against Valentina",
+      "description": "Bob rejects Valentina's control and threatens her.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds",
+        "valentina-allegra-de-fontaine",
+        "mel"
+      ],
+      "follows": [
+        "tb-sentry-refusal"
+      ]
+    },
+    {
+      "id": "tb-failsafe-activation",
+      "type": "intervention",
+      "name": "Mel activates the Sentry failsafe",
+      "description": "Mel incapacitates Bob using the failsafe after he turns on Valentina.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "mel",
+        "robert-reynolds",
+        "valentina-allegra-de-fontaine",
+        "tb-sentry-failsafe"
+      ],
+      "follows": [
+        "tb-sentry-defiance"
+      ]
+    },
+    {
+      "id": "tb-void-emergence",
+      "type": "transformation",
+      "name": "The Void manifests through Bob",
+      "description": "Bob's destructive alter ego emerges after the failsafe is activated. The precise identity relationship between Bob and the manifestation remains unresolved.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-failsafe-activation"
+      ]
+    }
+  ]
+}

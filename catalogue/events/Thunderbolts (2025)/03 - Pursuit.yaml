@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "id": "tb-alexei-rescue",
+      "type": "rescue",
+      "name": "Alexei rescues Yelena, Ava and Walker",
+      "description": "Having learned of the threat while working as a chauffeur, Alexei retrieves the escaped operatives.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "alexei-shostakov",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker"
+      ],
+      "follows": [
+        "tb-bob-diversion"
+      ]
+    },
+    {
       "id": "tb-holt-pursuit",
       "type": "pursuit",
       "description": "Holt participates in the pursuit of the escaped operatives.",
@@ -10,7 +29,147 @@
         "ava-starr",
         "john-walker"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "Holt pursues the escaped operatives",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "follows": [
+        "tb-alexei-rescue"
+      ]
+    },
+    {
+      "id": "tb-thunderbolts-name",
+      "type": "conversation",
+      "name": "The group adopts the Thunderbolts nickname",
+      "description": "The operatives discuss a name inspired by Yelena's childhood sports team.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-alexei-rescue"
+      ]
+    },
+    {
+      "id": "tb-mel-bucky-tip",
+      "type": "communication",
+      "name": "Mel informs Barnes of Valentina's operation",
+      "description": "Mel shares information that allows Barnes to pursue the witnesses.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mel",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tb-bob-recapture"
+      ]
+    },
+    {
+      "id": "tb-bucky-intervention",
+      "type": "intervention",
+      "name": "Barnes intercepts the pursuit",
+      "description": "Barnes intervenes against Valentina's security personnel during the pursuit of the operatives.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "alexei-shostakov",
+        "holt",
+        "tb-oxe-security"
+      ],
+      "follows": [
+        "tb-holt-pursuit",
+        "tb-mel-bucky-tip"
+      ]
+    },
+    {
+      "id": "tb-bucky-capture",
+      "type": "capture",
+      "name": "Barnes takes the operatives into custody",
+      "description": "Barnes plans to bring them forward as witnesses concerning Valentina's activities.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-bucky-intervention"
+      ]
+    },
+    {
+      "id": "tb-bob-transport",
+      "type": "journey",
+      "name": "Bob is taken to the Watchtower",
+      "description": "Valentina's operation transports Bob to the former Avengers headquarters in New York.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-bob-recapture"
+      ]
+    },
+    {
+      "id": "tb-mel-warning",
+      "type": "communication",
+      "name": "Mel warns Barnes about Bob",
+      "description": "Concerned by Valentina's intentions, Mel provides information that changes Barnes's plan.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mel",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tb-bob-transport",
+        "tb-bucky-capture"
+      ]
+    },
+    {
+      "id": "tb-watchtower-journey",
+      "type": "journey",
+      "name": "Barnes and the operatives travel to New York",
+      "description": "The group decides to confront Valentina and investigate Bob's situation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-mel-warning"
+      ]
     }
   ]
 }

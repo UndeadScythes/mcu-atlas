@@ -1,0 +1,163 @@
+{
+  "events": [
+    {
+      "id": "tb-valentina-confrontation",
+      "type": "intervention",
+      "name": "The group seeks to confront Valentina",
+      "description": "The operatives approach Valentina after Bob regains control.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov",
+        "valentina-allegra-de-fontaine"
+      ],
+      "follows": [
+        "tb-group-return"
+      ]
+    },
+    {
+      "id": "tb-press-announcement",
+      "type": "announcement",
+      "name": "Valentina introduces the New Avengers",
+      "description": "Valentina stages a public announcement presenting the group as a new superhero team and taking credit for its actions.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "valentina-allegra-de-fontaine",
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov",
+        "tb-new-avengers"
+      ],
+      "follows": [
+        "tb-valentina-confrontation"
+      ]
+    },
+    {
+      "id": "tb-team-formation",
+      "type": "formation",
+      "name": "The New Avengers emerge as a team",
+      "description": "The surviving group accepts the public designation and operates together; exact formal membership boundaries remain unresolved.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov",
+        "tb-new-avengers"
+      ],
+      "follows": [
+        "tb-press-announcement"
+      ]
+    },
+    {
+      "id": "tb-yelena-warning",
+      "type": "conversation",
+      "name": "Yelena warns Valentina that the group now has leverage",
+      "description": "Yelena quietly asserts the group's leverage over Valentina during the announcement.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "valentina-allegra-de-fontaine"
+      ],
+      "follows": [
+        "tb-press-announcement"
+      ]
+    },
+    {
+      "id": "tb-alexei-publicity",
+      "type": "activity",
+      "name": "Alexei promotes the team's public image",
+      "description": "In the credits scene Alexei attempts to publicise his association with the New Avengers at a shop.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "alexei-shostakov"
+      ]
+    },
+    {
+      "id": "tb-later-headquarters",
+      "type": "activity",
+      "name": "The New Avengers operate from the Watchtower",
+      "description": "Fourteen months after the announcement, the group is based at the Watchtower. Bob is present but is avoiding use of his powers.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov",
+        "robert-reynolds",
+        "tb-new-avengers"
+      ],
+      "follows": [
+        "tb-team-formation"
+      ],
+      "notes": "Explicit relative interval: fourteen months after the principal narrative; no exact calendar date inferred."
+    },
+    {
+      "id": "tb-name-dispute",
+      "type": "conversation",
+      "name": "The New Avengers discuss Wilson's challenge to their name",
+      "description": "The group discusses the reported dispute with Sam Wilson concerning use of the Avengers name.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-later-headquarters"
+      ]
+    },
+    {
+      "id": "tb-space-anomaly",
+      "type": "discovery",
+      "name": "The Watchtower detects an approaching spacecraft",
+      "description": "The group observes an unidentified craft carrying a large numeral 4 emblem. No occupant identities or subsequent encounter are established by this scene.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "ava-starr",
+        "john-walker",
+        "bucky-barnes",
+        "alexei-shostakov",
+        "robert-reynolds"
+      ],
+      "follows": [
+        "tb-name-dispute"
+      ]
+    }
+  ]
+}

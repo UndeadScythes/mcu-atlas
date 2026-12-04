@@ -1,6 +1,54 @@
 {
   "events": [
     {
+      "id": "tb-sentry-recruitment",
+      "type": "agreement",
+      "name": "Bob volunteers for Project Sentry",
+      "description": "Bob recalls entering the experimental programme in Kuala Lumpur during a difficult period of his life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "tb-kuala-lumpur-lab",
+      "evidence": "reported",
+      "participants": [
+        "robert-reynolds",
+        "tb-project-sentry"
+      ]
+    },
+    {
+      "id": "tb-sentry-enhancement",
+      "type": "transformation",
+      "name": "Bob undergoes the Sentry procedure",
+      "description": "The experiment confers extraordinary abilities on Bob; he is later presumed dead by those running the programme.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "tb-kuala-lumpur-lab",
+      "evidence": "reported",
+      "participants": [
+        "robert-reynolds",
+        "tb-project-sentry"
+      ],
+      "follows": [
+        "tb-sentry-recruitment"
+      ]
+    },
+    {
+      "id": "tb-bob-suspension",
+      "type": "captivity",
+      "name": "Bob is confined in the vault pod",
+      "description": "Bob is held in suspension at the facility before the operatives discover him. The precise transport and confinement circumstances remain unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "tb-vault",
+      "evidence": "inferred",
+      "participants": [
+        "robert-reynolds",
+        "tb-bob-pod"
+      ],
+      "follows": [
+        "tb-sentry-enhancement"
+      ]
+    },
+    {
       "id": "tb-laboratory-encounter",
       "type": "encounter",
       "description": "During her mission to destroy evidence of Project Sentry, Yelena encounters a laboratory worker who attempts to disclose information about the project.",
@@ -8,7 +56,27 @@
         "yelena-belova",
         "oxe-laboratory-worker"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "Yelena encounters the O.X.E. laboratory worker",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-kuala-lumpur-lab"
+    },
+    {
+      "id": "tb-lab-destruction",
+      "type": "destruction",
+      "name": "Yelena destroys the Kuala Lumpur laboratory",
+      "description": "Yelena carries out Valentina's assignment to destroy evidence of the project.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tb-kuala-lumpur-lab",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova"
+      ],
+      "follows": [
+        "tb-laboratory-encounter"
+      ]
     },
     {
       "id": "tb-congressional-hearing",
@@ -18,7 +86,14 @@
         "valentina-allegra-de-fontaine",
         "congressman-gary"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "Valentina faces congressional scrutiny",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "washington-dc",
+      "follows": [
+        "bnw-evt-red-hulk-transformation"
+      ]
     },
     {
       "id": "tb-mel-assistance",
@@ -28,7 +103,58 @@
         "mel",
         "valentina-allegra-de-fontaine"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "Mel assists Valentina at the hearing",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "washington-dc"
+    },
+    {
+      "id": "tb-bucky-congress",
+      "type": "appointment",
+      "name": "Barnes serves in Congress",
+      "description": "Barnes is shown as a congressman; his precise election and assumption of office have not been established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "washington-dc",
+      "evidence": "inferred",
+      "participants": [
+        "bucky-barnes"
+      ]
+    },
+    {
+      "id": "tb-yelena-alexei-visit",
+      "type": "meeting",
+      "name": "Yelena visits Alexei",
+      "description": "Yelena speaks with Alexei about her dissatisfaction and their lives since the earlier events.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "alexei-shostakov"
+      ],
+      "follows": [
+        "tb-lab-destruction"
+      ]
+    },
+    {
+      "id": "tb-vault-assignments",
+      "type": "assignment",
+      "name": "Valentina sends four operatives to the vault",
+      "description": "Valentina gives conflicting assignments intended to eliminate the operatives and remaining evidence.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "valentina-allegra-de-fontaine"
+      ],
+      "follows": [
+        "tb-lab-destruction",
+        "tb-congressional-hearing"
+      ]
     }
   ]
 }

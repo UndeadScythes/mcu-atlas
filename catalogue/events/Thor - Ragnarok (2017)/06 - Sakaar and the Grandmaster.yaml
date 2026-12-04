@@ -1,0 +1,286 @@
+{
+  "events": [
+    {
+      "id": "rag-loki-arrival",
+      "type": "arrival",
+      "description": "Loki reaches Sakaar before Thor and gains the Grandmaster's favour.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "loki"
+      ],
+      "follows": [
+        "rag-loki-ejection"
+      ]
+    },
+    {
+      "id": "rag-thor-arrival",
+      "type": "arrival",
+      "description": "Thor lands among discarded material.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-junkyard",
+      "participants": [
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-thor-ejection"
+      ]
+    },
+    {
+      "id": "rag-scavenger-attack",
+      "type": "attack",
+      "description": "Scavengers attack Thor.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-junkyard",
+      "participants": [
+        "thor-odinson",
+        "rag-scavengers"
+      ],
+      "follows": [
+        "rag-thor-arrival"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-intervention",
+      "type": "combat",
+      "description": "Valkyrie defeats the scavengers.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-junkyard",
+      "participants": [
+        "valkyrie",
+        "thor-odinson",
+        "rag-scavengers"
+      ],
+      "follows": [
+        "rag-scavenger-attack"
+      ]
+    },
+    {
+      "id": "rag-thor-disc-attachment",
+      "type": "combination",
+      "description": "Valkyrie attaches a controlling disc to Thor.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-junkyard",
+      "participants": [
+        "valkyrie",
+        "thor-odinson",
+        "rag-thor-disc"
+      ],
+      "follows": [
+        "rag-valkyrie-intervention"
+      ],
+      "version": 1,
+      "parent": "thor-odinson",
+      "child": "rag-thor-disc"
+    },
+    {
+      "id": "rag-thor-transport",
+      "type": "journey",
+      "description": "Valkyrie delivers Thor to the Grandmaster.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tower",
+      "participants": [
+        "valkyrie",
+        "thor-odinson",
+        "rag-valkyrie-ship"
+      ],
+      "follows": [
+        "rag-thor-disc-attachment"
+      ]
+    },
+    {
+      "id": "rag-sakaar-introduction",
+      "type": "communication",
+      "description": "Thor receives an introduction to Sakaar and its contest.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tower",
+      "participants": [
+        "thor-odinson",
+        "grandmaster"
+      ],
+      "follows": [
+        "rag-thor-transport"
+      ]
+    },
+    {
+      "id": "rag-carlo-death",
+      "type": "death",
+      "description": "The Grandmaster kills Carlo as punishment.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tower",
+      "participants": [
+        "grandmaster",
+        "rag-carlo",
+        "rag-melt-stick"
+      ],
+      "follows": [
+        "rag-sakaar-introduction"
+      ]
+    },
+    {
+      "id": "rag-thor-sale",
+      "type": "transfer",
+      "description": "Valkyrie receives payment for bringing Thor.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tower",
+      "participants": [
+        "valkyrie",
+        "grandmaster",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-thor-transport"
+      ]
+    },
+    {
+      "id": "rag-loki-reunion",
+      "type": "meeting",
+      "description": "Thor discovers Loki already at court.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tower",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "grandmaster"
+      ],
+      "follows": [
+        "rag-thor-sale",
+        "rag-loki-arrival"
+      ]
+    },
+    {
+      "id": "rag-time-discrepancy",
+      "type": "account",
+      "description": "Loki reports arriving weeks earlier; Thor reports having only just arrived.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tower",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "grandmaster"
+      ],
+      "follows": [
+        "rag-loki-reunion"
+      ],
+      "notes": "Reported elapsed times, not a clock conversion."
+    },
+    {
+      "id": "rag-contest-assignment",
+      "type": "appointment",
+      "description": "The Grandmaster requires Thor to face his champion.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tower",
+      "participants": [
+        "grandmaster",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-loki-reunion"
+      ]
+    },
+    {
+      "id": "rag-gladiator-confinement",
+      "type": "imprisonment",
+      "description": "Thor meets other captive gladiators.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cells",
+      "participants": [
+        "thor-odinson",
+        "korg",
+        "miek",
+        "rag-gladiators"
+      ],
+      "follows": [
+        "rag-contest-assignment"
+      ]
+    },
+    {
+      "id": "rag-korg-revolution-account",
+      "type": "account",
+      "description": "Korg recounts his earlier failed revolt.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cells",
+      "participants": [
+        "korg",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-gladiator-confinement"
+      ]
+    },
+    {
+      "id": "rag-loki-visit",
+      "type": "meeting",
+      "description": "Loki approaches Thor through an illusion and offers help.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cells",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-gladiator-confinement"
+      ]
+    },
+    {
+      "id": "rag-thor-refusal",
+      "type": "decision",
+      "description": "Thor rejects Loki's offer.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cells",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-loki-visit"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-recognition",
+      "type": "recognition",
+      "description": "Thor recognises Valkyrie's affiliation and seeks her help.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cells",
+      "participants": [
+        "thor-odinson",
+        "valkyrie"
+      ],
+      "follows": [
+        "rag-gladiator-confinement"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-refusal",
+      "type": "decision",
+      "description": "Valkyrie rejects Thor's request.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cells",
+      "participants": [
+        "valkyrie",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-valkyrie-recognition"
+      ]
+    }
+  ]
+}

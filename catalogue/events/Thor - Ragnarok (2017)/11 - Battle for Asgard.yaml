@@ -1,0 +1,341 @@
+{
+  "events": [
+    {
+      "id": "rag-asgard-return",
+      "type": "arrival",
+      "description": "Thor's group arrives on Asgard.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "thor-odinson",
+        "valkyrie",
+        "bruce-banner",
+        "rag-commodore"
+      ],
+      "follows": [
+        "rag-wormhole-entry"
+      ]
+    },
+    {
+      "id": "rag-refuge-attack",
+      "type": "attack",
+      "description": "Hela's forces threaten the hidden refugees.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "rag-undead-army",
+        "rag-asgard-refugees",
+        "heimdall"
+      ],
+      "follows": [
+        "rag-refuge-disclosure"
+      ]
+    },
+    {
+      "id": "rag-refugee-escape",
+      "type": "journey",
+      "description": "Heimdall leads civilians toward the Bifrost.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "rag-asgard-refugees",
+        "heimdall"
+      ],
+      "follows": [
+        "rag-refuge-attack"
+      ]
+    },
+    {
+      "id": "rag-thor-challenge",
+      "type": "confrontation",
+      "description": "Thor summons Hela to the palace.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard-royal-palace",
+      "participants": [
+        "thor-odinson",
+        "hela"
+      ],
+      "follows": [
+        "rag-asgard-return"
+      ]
+    },
+    {
+      "id": "rag-palace-combat",
+      "type": "combat",
+      "description": "Thor fights Hela.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard-royal-palace",
+      "participants": [
+        "thor-odinson",
+        "hela"
+      ],
+      "follows": [
+        "rag-thor-challenge"
+      ]
+    },
+    {
+      "id": "rag-thor-eye-loss",
+      "type": "injury",
+      "description": "Hela destroys one of Thor's eyes.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard-royal-palace",
+      "participants": [
+        "thor-odinson",
+        "hela"
+      ],
+      "follows": [
+        "rag-palace-combat"
+      ]
+    },
+    {
+      "id": "rag-bridge-battle",
+      "type": "battle",
+      "description": "Defenders protect the civilians on the bridge.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "heimdall",
+        "rag-asgard-refugees",
+        "rag-undead-army",
+        "rag-fenris",
+        "valkyrie",
+        "bruce-banner"
+      ],
+      "follows": [
+        "rag-refugee-escape"
+      ]
+    },
+    {
+      "id": "rag-fenris-attack",
+      "type": "attack",
+      "description": "Fenris obstructs the refugees.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "rag-fenris",
+        "heimdall",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "rag-bridge-battle"
+      ],
+      "partOf": [
+        "rag-bridge-battle"
+      ]
+    },
+    {
+      "id": "rag-banner-transformation",
+      "type": "transformation",
+      "description": "Banner transforms into Hulk after jumping from the ship.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "bruce-banner"
+      ],
+      "follows": [
+        "rag-fenris-attack"
+      ],
+      "partOf": [
+        "rag-bridge-battle"
+      ]
+    },
+    {
+      "id": "rag-fenris-combat",
+      "type": "combat",
+      "description": "Hulk fights Fenris in the water.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "bruce-banner",
+        "rag-fenris"
+      ],
+      "follows": [
+        "rag-banner-transformation"
+      ],
+      "partOf": [
+        "rag-bridge-battle"
+      ]
+    },
+    {
+      "id": "rag-fenris-fall",
+      "type": "fall",
+      "description": "Hulk forces Fenris over the edge of Asgard.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "bruce-banner",
+        "rag-fenris"
+      ],
+      "follows": [
+        "rag-fenris-combat"
+      ],
+      "partOf": [
+        "rag-bridge-battle"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-combat",
+      "type": "combat",
+      "description": "Valkyrie fights the reanimated soldiers.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "valkyrie",
+        "rag-undead-army",
+        "rag-dragonfang"
+      ],
+      "follows": [
+        "rag-bridge-battle"
+      ],
+      "partOf": [
+        "rag-bridge-battle"
+      ]
+    },
+    {
+      "id": "rag-odin-final-vision",
+      "type": "experience",
+      "description": "Thor experiences a vision of Odin and gains insight into his power.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "unknown",
+      "participants": [
+        "thor-odinson",
+        "odin"
+      ],
+      "follows": [
+        "rag-thor-eye-loss"
+      ],
+      "notes": "Subjective experience; no physical return or afterlife journey asserted."
+    },
+    {
+      "id": "rag-thor-lightning",
+      "type": "manifestation",
+      "description": "Thor unleashes lightning without his hammer.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard-royal-palace",
+      "participants": [
+        "thor-odinson",
+        "hela"
+      ],
+      "follows": [
+        "rag-odin-final-vision"
+      ]
+    },
+    {
+      "id": "rag-thor-bridge-return",
+      "type": "arrival",
+      "description": "Thor reaches the bridge to help the defenders.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "valkyrie",
+        "rag-undead-army"
+      ],
+      "follows": [
+        "rag-thor-lightning"
+      ]
+    },
+    {
+      "id": "rag-statesman-arrival",
+      "type": "arrival",
+      "description": "Loki and the gladiators arrive with a refugee transport.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "loki",
+        "korg",
+        "miek",
+        "rag-statesman"
+      ],
+      "follows": [
+        "rag-statesman-departure"
+      ]
+    },
+    {
+      "id": "rag-refugee-boarding",
+      "type": "embarkation",
+      "description": "Refugees board the Statesman.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "rag-asgard-refugees",
+        "rag-statesman",
+        "heimdall",
+        "korg"
+      ],
+      "follows": [
+        "rag-statesman-arrival"
+      ]
+    },
+    {
+      "id": "rag-skurge-escape-attempt",
+      "type": "escape",
+      "description": "Skurge initially disguises himself among fleeing civilians.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "skurge",
+        "rag-asgard-refugees",
+        "rag-statesman"
+      ],
+      "follows": [
+        "rag-refugee-boarding"
+      ]
+    },
+    {
+      "id": "rag-skurge-sacrifice",
+      "type": "intervention",
+      "description": "Skurge turns against Hela and protects refugees.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "skurge",
+        "rag-undead-army",
+        "rag-asgard-refugees",
+        "rag-rifles"
+      ],
+      "follows": [
+        "rag-skurge-escape-attempt"
+      ],
+      "partOf": [
+        "rag-bridge-battle"
+      ]
+    },
+    {
+      "id": "rag-skurge-death",
+      "type": "death",
+      "description": "Hela kills Skurge during his defence of the refugees.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-bridge",
+      "participants": [
+        "hela",
+        "skurge"
+      ],
+      "follows": [
+        "rag-skurge-sacrifice"
+      ]
+    }
+  ]
+}

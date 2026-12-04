@@ -1,0 +1,166 @@
+{
+  "events": [
+    {
+      "id": "rag-heimdall-account",
+      "type": "account",
+      "description": "Skurge reports Heimdall's fugitive status and his own replacement of Heimdall.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "skurge",
+        "heimdall"
+      ],
+      "follows": [
+        "rag-thor-return"
+      ]
+    },
+    {
+      "id": "rag-rifle-acquisition",
+      "type": "acquisition",
+      "description": "Skurge recounts acquiring rifles on Earth.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "earth",
+      "participants": [
+        "skurge",
+        "rag-rifles"
+      ]
+    },
+    {
+      "id": "rag-crown-delivery",
+      "type": "transfer",
+      "description": "Thor orders the crown stored in the vault.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "thor-odinson",
+        "rag-crown",
+        "skurge"
+      ],
+      "follows": [
+        "rag-thor-return"
+      ]
+    },
+    {
+      "id": "rag-crown-storage",
+      "type": "placement",
+      "description": "The crown is subsequently stored in Odin's vault.",
+      "evidence": "inferred",
+      "time": "2017",
+      "location": "rag-vault",
+      "participants": [
+        "rag-crown"
+      ],
+      "follows": [
+        "rag-crown-delivery"
+      ]
+    },
+    {
+      "id": "rag-statue-discovery",
+      "type": "discovery",
+      "description": "Thor discovers a statue commemorating Loki.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "rag-loki-statue"
+      ],
+      "follows": [
+        "rag-thor-return"
+      ]
+    },
+    {
+      "id": "rag-play",
+      "type": "performance",
+      "description": "Actors perform an idealised version of Loki's apparent sacrifice.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-theatre",
+      "participants": [
+        "rag-loki-actor",
+        "rag-thor-actor",
+        "rag-odin-actor",
+        "loki"
+      ]
+    },
+    {
+      "id": "rag-play-interruption",
+      "type": "intervention",
+      "description": "Thor interrupts the performance and confronts the apparent Odin.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-theatre",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-play"
+      ]
+    },
+    {
+      "id": "rag-loki-exposure",
+      "type": "disclosure",
+      "description": "Thor forces Loki to reveal his impersonation of Odin.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "odin",
+        "mjolnir"
+      ],
+      "follows": [
+        "rag-play-interruption"
+      ]
+    },
+    {
+      "id": "rag-odin-exile-account",
+      "type": "disclosure",
+      "description": "Loki reveals that Odin was left on Earth.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "odin"
+      ],
+      "follows": [
+        "rag-loki-exposure"
+      ]
+    },
+    {
+      "id": "rag-odin-displacement",
+      "type": "exile",
+      "description": "Loki previously displaced Odin from Asgard.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "earth",
+      "participants": [
+        "loki",
+        "odin"
+      ]
+    },
+    {
+      "id": "rag-odin-search",
+      "type": "journey",
+      "description": "Thor takes Loki to Earth to find Odin.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-city",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-odin-exile-account"
+      ]
+    }
+  ]
+}

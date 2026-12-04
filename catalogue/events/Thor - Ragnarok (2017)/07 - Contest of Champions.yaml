@@ -1,0 +1,174 @@
+{
+  "events": [
+    {
+      "id": "rag-thor-haircut",
+      "type": "preparation",
+      "description": "Thor's hair is cut for the contest.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "thor-odinson",
+        "rag-barber"
+      ],
+      "follows": [
+        "rag-gladiator-confinement"
+      ]
+    },
+    {
+      "id": "rag-thor-equipment",
+      "type": "preparation",
+      "description": "Thor receives gladiatorial equipment.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "thor-odinson",
+        "rag-gladiator-armour"
+      ],
+      "follows": [
+        "rag-thor-haircut"
+      ]
+    },
+    {
+      "id": "rag-champion-revelation",
+      "type": "discovery",
+      "description": "Thor discovers the champion is Hulk.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner",
+        "grandmaster"
+      ],
+      "follows": [
+        "rag-thor-equipment"
+      ]
+    },
+    {
+      "id": "rag-arena-combat",
+      "type": "combat",
+      "description": "Thor and Hulk fight.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner"
+      ],
+      "follows": [
+        "rag-champion-revelation"
+      ]
+    },
+    {
+      "id": "rag-thor-appeal",
+      "type": "communication",
+      "description": "Thor tries to calm Hulk using familiar words.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner",
+        "natasha-romanoff"
+      ],
+      "follows": [
+        "rag-arena-combat"
+      ],
+      "partOf": [
+        "rag-arena-combat"
+      ]
+    },
+    {
+      "id": "rag-hulk-counterattack",
+      "type": "combat",
+      "description": "Hulk continues fighting.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner"
+      ],
+      "follows": [
+        "rag-thor-appeal"
+      ],
+      "partOf": [
+        "rag-arena-combat"
+      ]
+    },
+    {
+      "id": "rag-odin-vision",
+      "type": "experience",
+      "description": "Thor experiences a vision of Odin during the contest.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "thor-odinson",
+        "odin"
+      ],
+      "follows": [
+        "rag-arena-combat"
+      ],
+      "partOf": [
+        "rag-arena-combat"
+      ],
+      "notes": "Subjective experience; no physical return or afterlife journey asserted."
+    },
+    {
+      "id": "rag-lightning-manifestation",
+      "type": "manifestation",
+      "description": "Thor summons lightning without Mjolnir.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner"
+      ],
+      "follows": [
+        "rag-odin-vision"
+      ],
+      "partOf": [
+        "rag-arena-combat"
+      ]
+    },
+    {
+      "id": "rag-grandmaster-interference",
+      "type": "intervention",
+      "description": "The Grandmaster incapacitates Thor using the disc.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "grandmaster",
+        "thor-odinson",
+        "rag-thor-disc"
+      ],
+      "follows": [
+        "rag-lightning-manifestation"
+      ],
+      "partOf": [
+        "rag-arena-combat"
+      ]
+    },
+    {
+      "id": "rag-champion-victory",
+      "type": "victory",
+      "description": "Hulk wins after the Grandmaster intervenes.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-arena",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson",
+        "grandmaster"
+      ],
+      "follows": [
+        "rag-grandmaster-interference"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "id": "rag-disc-release",
+      "type": "decoupling",
+      "description": "Thor removes the controlling disc after obtaining Valkyrie's controller.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "rag-thor-disc"
+      ],
+      "follows": [
+        "rag-valkyrie-visit"
+      ],
+      "version": 1,
+      "parent": "thor-odinson",
+      "child": "rag-thor-disc",
+      "notes": "Review exact removal sequence against footage."
+    },
+    {
+      "id": "rag-quinjet-access",
+      "type": "entry",
+      "description": "Thor reaches the Quinjet and attempts to leave.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "aou-avengers-quinjet"
+      ],
+      "follows": [
+        "rag-disc-release"
+      ]
+    },
+    {
+      "id": "rag-hulk-pursuit",
+      "type": "pursuit",
+      "description": "Hulk follows Thor to the Quinjet.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson",
+        "aou-avengers-quinjet"
+      ],
+      "follows": [
+        "rag-quinjet-access"
+      ]
+    },
+    {
+      "id": "rag-romanoff-playback",
+      "type": "playback",
+      "description": "A recording of Romanoff plays in the Quinjet.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson",
+        "natasha-romanoff",
+        "rag-romanoff-recording",
+        "aou-avengers-quinjet"
+      ],
+      "follows": [
+        "rag-hulk-pursuit"
+      ]
+    },
+    {
+      "id": "rag-banner-restoration",
+      "type": "transformation",
+      "description": "Hulk transforms back into Banner after seeing the recording.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "bruce-banner"
+      ],
+      "follows": [
+        "rag-romanoff-playback"
+      ],
+      "notes": "Retain shared Banner/Hulk character identity; no identity migration."
+    },
+    {
+      "id": "rag-banner-time-account",
+      "type": "account",
+      "description": "Thor tells Banner about the approximate two years since Sokovia; Banner recalls no intervening experience.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-banner-restoration"
+      ]
+    },
+    {
+      "id": "rag-banner-concern",
+      "type": "discussion",
+      "description": "Banner fears that another transformation may be irreversible.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-banner-time-account"
+      ]
+    },
+    {
+      "id": "rag-grandmaster-search-order",
+      "type": "order",
+      "description": "The Grandmaster orders Valkyrie and Loki to find the missing champion.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "grandmaster",
+        "valkyrie",
+        "loki"
+      ],
+      "follows": [
+        "rag-hulk-pursuit"
+      ]
+    },
+    {
+      "id": "rag-loki-valkyrie-fight",
+      "type": "combat",
+      "description": "Valkyrie and Loki fight.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "valkyrie",
+        "loki"
+      ],
+      "follows": [
+        "rag-grandmaster-search-order"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-memory",
+      "type": "experience",
+      "description": "Loki triggers Valkyrie's memory of fighting Hela.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "valkyrie",
+        "loki",
+        "hela",
+        "rag-valkyries"
+      ],
+      "follows": [
+        "rag-loki-valkyrie-fight"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-battle",
+      "type": "combat",
+      "description": "The Valkyries previously fought Hela.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "hela",
+        "valkyrie",
+        "rag-valkyries"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-loss",
+      "type": "death",
+      "description": "Valkyrie's fellow warriors die, including one who shields her.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "valkyrie",
+        "hela",
+        "rag-valkyries"
+      ],
+      "follows": [
+        "rag-valkyrie-battle"
+      ],
+      "notes": "Individual identities and exact number unresolved."
+    },
+    {
+      "id": "rag-valkyrie-exile",
+      "type": "journey",
+      "description": "Valkyrie eventually ends up on Sakaar.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "sakaar",
+      "participants": [
+        "valkyrie"
+      ]
+    },
+    {
+      "id": "rag-loki-capture",
+      "type": "capture",
+      "description": "Valkyrie captures Loki.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "valkyrie",
+        "loki"
+      ],
+      "follows": [
+        "rag-valkyrie-memory"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-alliance",
+      "type": "agreement",
+      "description": "Valkyrie agrees to help Thor and Banner and brings Loki to them.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "valkyrie",
+        "thor-odinson",
+        "bruce-banner",
+        "loki"
+      ],
+      "follows": [
+        "rag-banner-restoration",
+        "rag-loki-capture"
+      ]
+    },
+    {
+      "id": "rag-revengers-formation",
+      "type": "formation",
+      "description": "Thor proposes the temporary alliance for the return to Asgard.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner",
+        "valkyrie",
+        "loki",
+        "rag-revengers"
+      ],
+      "follows": [
+        "rag-valkyrie-alliance"
+      ]
+    }
+  ]
+}

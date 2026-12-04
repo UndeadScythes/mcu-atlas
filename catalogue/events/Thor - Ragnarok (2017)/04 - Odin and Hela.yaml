@@ -1,0 +1,225 @@
+{
+  "events": [
+    {
+      "id": "rag-odin-reunion",
+      "type": "meeting",
+      "description": "The brothers reunite with Odin.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "odin"
+      ],
+      "follows": [
+        "rag-norway-portal"
+      ]
+    },
+    {
+      "id": "rag-spell-account",
+      "type": "account",
+      "description": "Odin says he overcame Loki's spell after some time.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "odin",
+        "loki"
+      ],
+      "follows": [
+        "rag-odin-reunion"
+      ]
+    },
+    {
+      "id": "rag-hela-disclosure",
+      "type": "disclosure",
+      "description": "Odin reveals that Hela is his firstborn child.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki",
+        "hela"
+      ],
+      "follows": [
+        "rag-odin-reunion"
+      ]
+    },
+    {
+      "id": "rag-imprisonment-account",
+      "type": "account",
+      "description": "Odin explains his imprisonment of Hela and his role in maintaining it.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "odin",
+        "hela",
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-hela-disclosure"
+      ]
+    },
+    {
+      "id": "rag-hela-imprisonment",
+      "type": "imprisonment",
+      "description": "Odin previously imprisoned Hela after her ambition exceeded his control.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "odin",
+        "hela"
+      ]
+    },
+    {
+      "id": "rag-odin-farewell",
+      "type": "communication",
+      "description": "Odin says farewell and urges his sons to remember the place.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-hela-disclosure"
+      ]
+    },
+    {
+      "id": "rag-odin-death",
+      "type": "death",
+      "description": "Odin dies and his body dissolves into light.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "odin",
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-odin-farewell"
+      ]
+    },
+    {
+      "id": "rag-hela-release",
+      "type": "release",
+      "description": "Hela emerges following Odin's death.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "hela",
+        "odin"
+      ],
+      "follows": [
+        "rag-odin-death"
+      ],
+      "causedBy": [
+        "rag-odin-death"
+      ]
+    },
+    {
+      "id": "rag-hela-confrontation",
+      "type": "confrontation",
+      "description": "Hela demands submission to her rule.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "hela",
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-hela-release"
+      ]
+    },
+    {
+      "id": "rag-mjolnir-destruction",
+      "type": "destruction",
+      "description": "Hela catches and shatters Mjolnir.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "hela",
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "follows": [
+        "rag-hela-confrontation"
+      ]
+    },
+    {
+      "id": "rag-bifrost-flight",
+      "type": "journey",
+      "description": "Loki calls for the Bifrost and Hela enters the passage.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "unknown",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "hela",
+        "bifrost"
+      ],
+      "follows": [
+        "rag-mjolnir-destruction"
+      ]
+    },
+    {
+      "id": "rag-loki-ejection",
+      "type": "fall",
+      "description": "Hela knocks Loki out of the passage.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "unknown",
+      "participants": [
+        "loki",
+        "hela"
+      ],
+      "follows": [
+        "rag-bifrost-flight"
+      ]
+    },
+    {
+      "id": "rag-thor-ejection",
+      "type": "fall",
+      "description": "Hela knocks Thor out of the passage.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "unknown",
+      "participants": [
+        "thor-odinson",
+        "hela"
+      ],
+      "follows": [
+        "rag-loki-ejection"
+      ]
+    },
+    {
+      "id": "rag-hela-arrival",
+      "type": "arrival",
+      "description": "Hela reaches Asgard.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "bifrost"
+      ],
+      "follows": [
+        "rag-bifrost-flight"
+      ]
+    }
+  ]
+}

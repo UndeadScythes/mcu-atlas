@@ -1,0 +1,195 @@
+{
+  "events": [
+    {
+      "id": "rag-stone-search",
+      "type": "search",
+      "description": "Thor recounts his unsuccessful search for Infinity Stones.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "rag-thor-capture",
+      "type": "capture",
+      "description": "Thor is held captive in Surtur's lair.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-lair",
+      "participants": [
+        "thor-odinson",
+        "surtur"
+      ]
+    },
+    {
+      "id": "rag-prophecy",
+      "type": "account",
+      "description": "Surtur describes the foretold destruction of Asgard and the role of the Eternal Flame.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-lair",
+      "participants": [
+        "thor-odinson",
+        "surtur",
+        "rag-crown",
+        "eternal-flame"
+      ],
+      "follows": [
+        "rag-thor-capture"
+      ]
+    },
+    {
+      "id": "rag-odin-absence",
+      "type": "disclosure",
+      "description": "Surtur reveals Odin is absent from Asgard.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-lair",
+      "participants": [
+        "surtur",
+        "thor-odinson",
+        "odin"
+      ],
+      "follows": [
+        "rag-prophecy"
+      ]
+    },
+    {
+      "id": "rag-ancient-surtur-defeat",
+      "type": "defeat",
+      "description": "Thor recalls Odin's earlier defeat of Surtur.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "odin",
+        "surtur"
+      ]
+    },
+    {
+      "id": "rag-thor-release",
+      "type": "escape",
+      "description": "Thor frees himself using Mjolnir.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-lair",
+      "participants": [
+        "thor-odinson",
+        "mjolnir"
+      ],
+      "follows": [
+        "rag-odin-absence"
+      ]
+    },
+    {
+      "id": "rag-surtur-combat",
+      "type": "combat",
+      "description": "Thor fights Surtur and his forces.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-lair",
+      "participants": [
+        "thor-odinson",
+        "surtur",
+        "mjolnir"
+      ],
+      "follows": [
+        "rag-thor-release"
+      ]
+    },
+    {
+      "id": "rag-crown-separation",
+      "type": "separation",
+      "description": "Thor strikes Surtur down and takes his crown.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-lair",
+      "participants": [
+        "thor-odinson",
+        "surtur",
+        "rag-crown",
+        "mjolnir"
+      ],
+      "follows": [
+        "rag-surtur-combat"
+      ],
+      "notes": "Crown/body identity continuity and Surtur's status after the strike remain unresolved."
+    },
+    {
+      "id": "rag-dragon-pursuit",
+      "type": "pursuit",
+      "description": "A fire dragon pursues Thor.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "muspelheim",
+      "participants": [
+        "thor-odinson",
+        "rag-fire-dragon"
+      ],
+      "follows": [
+        "rag-crown-separation"
+      ]
+    },
+    {
+      "id": "rag-bifrost-request",
+      "type": "request",
+      "description": "Thor calls for transport back to Asgard.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "muspelheim",
+      "participants": [
+        "thor-odinson",
+        "bifrost"
+      ],
+      "follows": [
+        "rag-dragon-pursuit"
+      ]
+    },
+    {
+      "id": "rag-skurge-delay",
+      "type": "delay",
+      "description": "Skurge delays responding while entertaining visitors.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "skurge",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "rag-thor-return",
+      "type": "journey",
+      "description": "Skurge opens the Bifrost to retrieve Thor.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "thor-odinson",
+        "skurge",
+        "rag-crown",
+        "bifrost"
+      ],
+      "follows": [
+        "rag-bifrost-request",
+        "rag-skurge-delay"
+      ]
+    },
+    {
+      "id": "rag-dragon-decapitation",
+      "type": "injury",
+      "description": "The dragon's head is severed as the gateway closes.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "rag-fire-dragon"
+      ],
+      "follows": [
+        "rag-thor-return"
+      ]
+    }
+  ]
+}

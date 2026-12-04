@@ -1,0 +1,244 @@
+{
+  "events": [
+    {
+      "id": "rag-ship-plan",
+      "type": "planning",
+      "description": "The allies plan to obtain a ship capable of traversing the wormhole.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "valkyrie",
+        "bruce-banner",
+        "loki",
+        "rag-commodore"
+      ],
+      "follows": [
+        "rag-revengers-formation"
+      ]
+    },
+    {
+      "id": "rag-gladiator-liberation",
+      "type": "release",
+      "description": "Valkyrie helps free the gladiators as a diversion.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "valkyrie",
+        "korg",
+        "miek",
+        "rag-gladiators"
+      ],
+      "follows": [
+        "rag-ship-plan"
+      ]
+    },
+    {
+      "id": "rag-rebellion",
+      "type": "rebellion",
+      "description": "The gladiators begin a revolt.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "korg",
+        "miek",
+        "rag-rebels",
+        "rag-gladiators"
+      ],
+      "follows": [
+        "rag-gladiator-liberation"
+      ]
+    },
+    {
+      "id": "rag-hangar-infiltration",
+      "type": "infiltration",
+      "description": "Thor and Loki infiltrate the hangar.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "rag-commodore"
+      ],
+      "follows": [
+        "rag-ship-plan"
+      ]
+    },
+    {
+      "id": "rag-loki-betrayal",
+      "type": "attempt",
+      "description": "Loki attempts to betray Thor.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "loki",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-hangar-infiltration"
+      ]
+    },
+    {
+      "id": "rag-loki-disc-attachment",
+      "type": "combination",
+      "description": "Thor has attached a controlling disc to Loki.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "rag-loki-disc"
+      ],
+      "follows": [
+        "rag-hangar-infiltration"
+      ],
+      "version": 1,
+      "parent": "loki",
+      "child": "rag-loki-disc"
+    },
+    {
+      "id": "rag-loki-incapacitation",
+      "type": "intervention",
+      "description": "Thor incapacitates Loki and leaves him behind.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "rag-loki-disc"
+      ],
+      "follows": [
+        "rag-loki-betrayal",
+        "rag-loki-disc-attachment"
+      ]
+    },
+    {
+      "id": "rag-commodore-acquisition",
+      "type": "acquisition",
+      "description": "The allies obtain the Commodore.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner",
+        "valkyrie",
+        "rag-commodore"
+      ],
+      "follows": [
+        "rag-hangar-infiltration"
+      ]
+    },
+    {
+      "id": "rag-escape-pursuit",
+      "type": "pursuit",
+      "description": "The Grandmaster's forces pursue the stolen ship.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "thor-odinson",
+        "valkyrie",
+        "bruce-banner",
+        "rag-commodore",
+        "grandmaster",
+        "rag-topaz"
+      ],
+      "follows": [
+        "rag-commodore-acquisition"
+      ]
+    },
+    {
+      "id": "rag-topaz-crash",
+      "type": "accident",
+      "description": "Topaz's pursuing craft crashes.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "rag-topaz"
+      ],
+      "follows": [
+        "rag-escape-pursuit"
+      ]
+    },
+    {
+      "id": "rag-wormhole-entry",
+      "type": "journey",
+      "description": "Thor's group enters the wormhole.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-wormhole",
+      "participants": [
+        "thor-odinson",
+        "valkyrie",
+        "bruce-banner",
+        "rag-commodore"
+      ],
+      "follows": [
+        "rag-escape-pursuit"
+      ]
+    },
+    {
+      "id": "rag-loki-discovery",
+      "type": "discovery",
+      "description": "The escapees find the incapacitated Loki.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "korg",
+        "loki",
+        "miek",
+        "rag-rebels"
+      ],
+      "follows": [
+        "rag-rebellion",
+        "rag-loki-incapacitation"
+      ]
+    },
+    {
+      "id": "rag-statesman-acquisition",
+      "type": "acquisition",
+      "description": "The escapees obtain a large vessel.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "korg",
+        "loki",
+        "miek",
+        "rag-statesman",
+        "rag-gladiators"
+      ],
+      "follows": [
+        "rag-loki-discovery"
+      ]
+    },
+    {
+      "id": "rag-statesman-departure",
+      "type": "journey",
+      "description": "Loki and the gladiators leave Sakaar.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "sakaar",
+      "participants": [
+        "loki",
+        "korg",
+        "miek",
+        "rag-statesman",
+        "rag-gladiators"
+      ],
+      "follows": [
+        "rag-statesman-acquisition"
+      ]
+    }
+  ]
+}

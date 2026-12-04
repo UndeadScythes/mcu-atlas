@@ -1,0 +1,128 @@
+{
+  "events": [
+    {
+      "id": "rag-care-home-discovery",
+      "type": "discovery",
+      "description": "The brothers find Odin's former care facility demolished.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-care-home",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "odin"
+      ],
+      "follows": [
+        "rag-odin-search"
+      ]
+    },
+    {
+      "id": "rag-jane-account",
+      "type": "account",
+      "description": "Thor says he and Jane are no longer together.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-city",
+      "participants": [
+        "thor-odinson",
+        "jane-foster"
+      ],
+      "follows": [
+        "rag-care-home-discovery"
+      ]
+    },
+    {
+      "id": "rag-loki-trap",
+      "type": "journey",
+      "description": "Strange removes Loki through a magical portal.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-city",
+      "participants": [
+        "loki",
+        "stephen-strange"
+      ],
+      "follows": [
+        "rag-care-home-discovery"
+      ]
+    },
+    {
+      "id": "rag-sanctum-note",
+      "type": "discovery",
+      "description": "Thor finds a note directing him to the Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-city",
+      "participants": [
+        "thor-odinson",
+        "stephen-strange"
+      ],
+      "follows": [
+        "rag-loki-trap"
+      ]
+    },
+    {
+      "id": "rag-sanctum-arrival",
+      "type": "arrival",
+      "description": "Thor enters the Sanctum.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "thor-odinson",
+        "stephen-strange"
+      ],
+      "follows": [
+        "rag-sanctum-note"
+      ]
+    },
+    {
+      "id": "rag-odin-location-disclosure",
+      "type": "disclosure",
+      "description": "Strange reveals Odin is in Norway.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "thor-odinson",
+        "stephen-strange",
+        "odin"
+      ],
+      "follows": [
+        "ds-odin-search-offer"
+      ]
+    },
+    {
+      "id": "rag-loki-release",
+      "type": "release",
+      "description": "Strange releases Loki from his prolonged fall.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "new-york-sanctum",
+      "participants": [
+        "loki",
+        "thor-odinson",
+        "stephen-strange"
+      ],
+      "follows": [
+        "rag-odin-location-disclosure"
+      ]
+    },
+    {
+      "id": "rag-norway-portal",
+      "type": "journey",
+      "description": "Strange sends the brothers through a portal to Norway.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-cliff",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "stephen-strange"
+      ],
+      "follows": [
+        "rag-loki-release"
+      ]
+    }
+  ]
+}

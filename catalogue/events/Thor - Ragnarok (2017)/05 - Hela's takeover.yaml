@@ -1,0 +1,292 @@
+{
+  "events": [
+    {
+      "id": "rag-guard-confrontation",
+      "type": "confrontation",
+      "description": "Hela confronts the bridge guards.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "volstagg",
+        "fandral",
+        "skurge"
+      ],
+      "follows": [
+        "rag-hela-arrival"
+      ]
+    },
+    {
+      "id": "rag-volstagg-death",
+      "type": "death",
+      "description": "Hela kills Volstagg.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "volstagg"
+      ],
+      "follows": [
+        "rag-guard-confrontation"
+      ]
+    },
+    {
+      "id": "rag-fandral-death",
+      "type": "death",
+      "description": "Hela kills Fandral.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "fandral"
+      ],
+      "follows": [
+        "rag-guard-confrontation"
+      ]
+    },
+    {
+      "id": "rag-skurge-submission",
+      "type": "agreement",
+      "description": "Skurge submits to Hela.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "skurge",
+        "hela"
+      ],
+      "follows": [
+        "rag-guard-confrontation"
+      ]
+    },
+    {
+      "id": "rag-army-confrontation",
+      "type": "confrontation",
+      "description": "Hogun and Asgard's soldiers oppose Hela.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "hogun"
+      ],
+      "follows": [
+        "rag-skurge-submission"
+      ]
+    },
+    {
+      "id": "rag-conquest-claim",
+      "type": "declaration",
+      "description": "Hela announces her claim to the throne and expansionist intentions.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "hogun"
+      ],
+      "follows": [
+        "rag-army-confrontation"
+      ]
+    },
+    {
+      "id": "rag-army-defeat",
+      "type": "combat",
+      "description": "Hela defeats the opposing soldiers.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "hogun"
+      ],
+      "follows": [
+        "rag-conquest-claim"
+      ]
+    },
+    {
+      "id": "rag-hogun-death",
+      "type": "death",
+      "description": "Hela kills Hogun.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "hogun"
+      ],
+      "follows": [
+        "rag-army-defeat"
+      ]
+    },
+    {
+      "id": "rag-palace-occupation",
+      "type": "occupation",
+      "description": "Hela occupies the palace.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard-royal-palace",
+      "participants": [
+        "hela",
+        "skurge"
+      ],
+      "follows": [
+        "rag-army-defeat"
+      ]
+    },
+    {
+      "id": "rag-mural-revelation",
+      "type": "discovery",
+      "description": "Hela reveals older artwork depicting Asgard's conquests.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard-royal-palace",
+      "participants": [
+        "hela",
+        "skurge",
+        "odin"
+      ],
+      "follows": [
+        "rag-palace-occupation"
+      ]
+    },
+    {
+      "id": "rag-ancient-conquests",
+      "type": "conquest",
+      "description": "Hela recounts conquering realms alongside Odin.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "hela",
+        "odin"
+      ]
+    },
+    {
+      "id": "rag-skurge-appointment",
+      "type": "appointment",
+      "description": "Hela appoints Skurge as executioner.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "skurge"
+      ],
+      "follows": [
+        "rag-palace-occupation"
+      ]
+    },
+    {
+      "id": "rag-vault-inspection",
+      "type": "inspection",
+      "description": "Hela examines Odin's treasures, including the Tesseract and Eternal Flame.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-vault",
+      "participants": [
+        "hela",
+        "skurge",
+        "tesseract",
+        "eternal-flame"
+      ],
+      "follows": [
+        "rag-mural-revelation"
+      ]
+    },
+    {
+      "id": "rag-flame-taking",
+      "type": "acquisition",
+      "description": "Hela takes flame from the vault.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-vault",
+      "participants": [
+        "hela",
+        "eternal-flame"
+      ],
+      "follows": [
+        "rag-vault-inspection"
+      ]
+    },
+    {
+      "id": "rag-tomb-entry",
+      "type": "entry",
+      "description": "Hela enters the burial chamber beneath the palace.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tomb",
+      "participants": [
+        "hela",
+        "skurge",
+        "rag-fenris",
+        "rag-undead-army"
+      ],
+      "follows": [
+        "rag-flame-taking"
+      ]
+    },
+    {
+      "id": "rag-fenris-reanimation",
+      "type": "reanimation",
+      "description": "Hela reanimates Fenris.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tomb",
+      "participants": [
+        "hela",
+        "rag-fenris",
+        "eternal-flame"
+      ],
+      "follows": [
+        "rag-tomb-entry"
+      ]
+    },
+    {
+      "id": "rag-army-reanimation",
+      "type": "reanimation",
+      "description": "Hela reanimates the buried warriors.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-tomb",
+      "participants": [
+        "hela",
+        "rag-undead-army",
+        "eternal-flame"
+      ],
+      "follows": [
+        "rag-tomb-entry"
+      ]
+    },
+    {
+      "id": "rag-heimdall-sword-recovery",
+      "type": "acquisition",
+      "description": "Heimdall removes the sword used to operate the Bifrost.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "heimdall",
+        "bifrost"
+      ]
+    },
+    {
+      "id": "rag-refugee-sheltering",
+      "type": "rescue",
+      "description": "Heimdall shelters civilians in a mountain refuge.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-refuge",
+      "participants": [
+        "heimdall",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "rag-army-defeat"
+      ]
+    }
+  ]
+}

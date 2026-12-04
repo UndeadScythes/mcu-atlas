@@ -5,7 +5,7 @@
       "type": "meeting",
       "description": "Thor visits Strange during his search for Odin.",
       "evidence": "observed",
-      "time": "unknown",
+      "time": "2017",
       "location": "new-york-sanctum",
       "participants": [
         "stephen-strange",
@@ -14,16 +14,17 @@
         "odin"
       ],
       "follows": [
-        "ds-strange-sanctum-role"
+        "ds-strange-sanctum-role",
+        "rag-sanctum-arrival"
       ],
-      "notes": "This encounter overlaps footage from Thor: Ragnarok; reuse this occurrence when cataloguing that production."
+      "notes": "This encounter overlaps footage from Thor: Ragnarok; reuse this occurrence when cataloguing that production. Also depicted in Thor: Ragnarok (2017); shared occurrence."
     },
     {
       "id": "ds-threat-assessment",
       "type": "discussion",
       "description": "Strange explains his concern about Loki's presence on Earth.",
       "evidence": "observed",
-      "time": "unknown",
+      "time": "2017",
       "location": "new-york-sanctum",
       "participants": [
         "stephen-strange",
@@ -32,14 +33,15 @@
       ],
       "follows": [
         "ds-thor-visit"
-      ]
+      ],
+      "notes": "Also depicted in Thor: Ragnarok (2017); shared occurrence."
     },
     {
       "id": "ds-odin-search-offer",
       "type": "agreement",
       "description": "Strange agrees to assist Thor in locating Odin.",
       "evidence": "observed",
-      "time": "unknown",
+      "time": "2017",
       "location": "new-york-sanctum",
       "participants": [
         "stephen-strange",
@@ -49,7 +51,8 @@
       ],
       "follows": [
         "ds-threat-assessment"
-      ]
+      ],
+      "notes": "Also depicted in Thor: Ragnarok (2017); shared occurrence."
     },
     {
       "id": "ds-pangborn-confrontation",

@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "rag-thor-accession",
+      "type": "accession",
+      "description": "The survivors recognise Thor as king aboard the ship.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "rag-statesman",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "rag-statesman-escape"
+      ]
+    },
+    {
+      "id": "rag-loki-reconciliation",
+      "type": "discussion",
+      "description": "The brothers reconcile.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "rag-statesman",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-statesman-escape"
+      ]
+    },
+    {
+      "id": "rag-miek-apparent-death",
+      "type": "account",
+      "description": "Korg reports believing Miek died after being accidentally stepped on.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "rag-statesman",
+      "participants": [
+        "korg",
+        "miek"
+      ],
+      "follows": [
+        "rag-statesman-escape"
+      ]
+    },
+    {
+      "id": "rag-miek-recovery",
+      "type": "discovery",
+      "description": "Miek moves and is revealed alive.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "rag-statesman",
+      "participants": [
+        "korg",
+        "miek"
+      ],
+      "follows": [
+        "rag-miek-apparent-death"
+      ]
+    },
+    {
+      "id": "rag-earth-destination",
+      "type": "decision",
+      "description": "Thor chooses Earth as the destination.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "rag-statesman",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "rag-asgard-refugees",
+        "rag-statesman"
+      ],
+      "follows": [
+        "rag-thor-accession"
+      ]
+    },
+    {
+      "id": "rag-loki-earth-concern",
+      "type": "discussion",
+      "description": "Loki voices concern about returning to Earth.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "rag-statesman",
+      "participants": [
+        "thor-odinson",
+        "loki"
+      ],
+      "follows": [
+        "rag-earth-destination"
+      ]
+    },
+    {
+      "id": "rag-ship-encounter",
+      "type": "encounter",
+      "description": "A huge spacecraft appears before the refugee ship.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "rag-statesman",
+        "thor-odinson",
+        "loki",
+        "rag-approaching-ship"
+      ],
+      "follows": [
+        "rag-loki-earth-concern"
+      ],
+      "notes": "Identity and occupants deferred to the overlapping subsequent production."
+    },
+    {
+      "id": "rag-grandmaster-crash",
+      "type": "accident",
+      "description": "The Grandmaster emerges from a damaged craft on Sakaar.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "sakaar",
+      "participants": [
+        "grandmaster"
+      ],
+      "follows": [
+        "rag-rebellion"
+      ]
+    },
+    {
+      "id": "rag-grandmaster-revolution-response",
+      "type": "confrontation",
+      "description": "The Grandmaster addresses the revolutionaries and attempts to claim credit.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "sakaar",
+      "participants": [
+        "grandmaster",
+        "rag-rebels"
+      ],
+      "follows": [
+        "rag-grandmaster-crash"
+      ]
+    }
+  ]
+}

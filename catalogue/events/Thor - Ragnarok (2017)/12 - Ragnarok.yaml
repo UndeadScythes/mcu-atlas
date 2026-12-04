@@ -1,0 +1,218 @@
+{
+  "events": [
+    {
+      "id": "rag-ragnarok-decision",
+      "type": "decision",
+      "description": "Thor decides to bring about Ragnarok to stop Hela.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "valkyrie",
+        "hela",
+        "surtur",
+        "rag-crown",
+        "eternal-flame"
+      ],
+      "follows": [
+        "rag-thor-bridge-return",
+        "rag-refugee-boarding"
+      ]
+    },
+    {
+      "id": "rag-loki-vault-entry",
+      "type": "entry",
+      "description": "Loki enters the vault and notices the Tesseract.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-vault",
+      "participants": [
+        "loki",
+        "rag-crown",
+        "eternal-flame",
+        "tesseract"
+      ],
+      "follows": [
+        "rag-ragnarok-decision"
+      ],
+      "notes": "The film shows Loki noticing the Tesseract, not the act of taking it."
+    },
+    {
+      "id": "rag-crown-flame-contact",
+      "type": "ritual",
+      "description": "Loki places Surtur's crown in the Eternal Flame.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-vault",
+      "participants": [
+        "loki",
+        "rag-crown",
+        "eternal-flame",
+        "surtur"
+      ],
+      "follows": [
+        "rag-loki-vault-entry"
+      ]
+    },
+    {
+      "id": "rag-surtur-restoration",
+      "type": "restoration",
+      "description": "Surtur returns at enormous size and power.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "surtur",
+        "rag-crown",
+        "eternal-flame"
+      ],
+      "follows": [
+        "rag-crown-flame-contact"
+      ],
+      "causedBy": [
+        "rag-crown-flame-contact"
+      ]
+    },
+    {
+      "id": "rag-hela-distraction",
+      "type": "combat",
+      "description": "Thor and Valkyrie occupy Hela.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "thor-odinson",
+        "valkyrie",
+        "hela"
+      ],
+      "follows": [
+        "rag-ragnarok-decision"
+      ]
+    },
+    {
+      "id": "rag-surtur-attack",
+      "type": "attack",
+      "description": "Surtur begins destroying Asgard; Hela confronts him.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "surtur",
+        "hela",
+        "asgard"
+      ],
+      "follows": [
+        "rag-surtur-restoration"
+      ]
+    },
+    {
+      "id": "rag-hulk-surtur-attack",
+      "type": "attack",
+      "description": "Hulk attacks Surtur.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "bruce-banner",
+        "surtur"
+      ],
+      "follows": [
+        "rag-surtur-attack"
+      ]
+    },
+    {
+      "id": "rag-hulk-withdrawal",
+      "type": "withdrawal",
+      "description": "Thor and Valkyrie persuade Hulk to evacuate.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson",
+        "valkyrie"
+      ],
+      "follows": [
+        "rag-hulk-surtur-attack"
+      ]
+    },
+    {
+      "id": "rag-defenders-evacuation",
+      "type": "journey",
+      "description": "The remaining allies reach the evacuation ship.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "thor-odinson",
+        "loki",
+        "valkyrie",
+        "bruce-banner",
+        "rag-statesman"
+      ],
+      "follows": [
+        "rag-hulk-withdrawal"
+      ]
+    },
+    {
+      "id": "rag-asgard-destruction",
+      "type": "destruction",
+      "description": "Surtur destroys Asgard as the refugees escape.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "surtur",
+        "hela",
+        "asgard"
+      ],
+      "follows": [
+        "rag-surtur-attack",
+        "rag-defenders-evacuation"
+      ]
+    },
+    {
+      "id": "rag-hela-final-outcome",
+      "type": "defeat",
+      "description": "Hela is engulfed in the destruction.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "surtur"
+      ],
+      "follows": [
+        "rag-asgard-destruction"
+      ],
+      "causedBy": [
+        "rag-asgard-destruction"
+      ],
+      "notes": "No terminal lifecycle reference asserted pending evidence review."
+    },
+    {
+      "id": "rag-statesman-escape",
+      "type": "journey",
+      "description": "The refugee ship carries survivors away from Asgard.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "unknown",
+      "participants": [
+        "rag-statesman",
+        "thor-odinson",
+        "loki",
+        "valkyrie",
+        "bruce-banner",
+        "heimdall",
+        "rag-asgard-refugees",
+        "korg",
+        "miek"
+      ],
+      "follows": [
+        "rag-asgard-destruction"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "events": [
+    {
+      "id": "rag-thor-awakening",
+      "type": "awakening",
+      "description": "Thor awakens in Hulk's quarters.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-hulk-quarters",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner"
+      ],
+      "follows": [
+        "rag-champion-victory"
+      ]
+    },
+    {
+      "id": "rag-hulk-arrival-account",
+      "type": "account",
+      "description": "Hulk explains he arrived in a Quinjet.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-hulk-quarters",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson",
+        "aou-avengers-quinjet"
+      ],
+      "follows": [
+        "rag-thor-awakening"
+      ]
+    },
+    {
+      "id": "rag-quinjet-journey",
+      "type": "journey",
+      "description": "After leaving Earth, Hulk reached Sakaar in the Quinjet.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "sakaar",
+      "participants": [
+        "bruce-banner",
+        "aou-avengers-quinjet"
+      ],
+      "follows": [
+        "aou-hulk-quinjet-departure"
+      ]
+    },
+    {
+      "id": "rag-hulk-stay",
+      "type": "decision",
+      "description": "Hulk resists returning to Earth.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-hulk-quarters",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-hulk-arrival-account"
+      ]
+    },
+    {
+      "id": "rag-valkyrie-visit",
+      "type": "meeting",
+      "description": "Valkyrie visits Hulk and Thor.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-hulk-quarters",
+      "participants": [
+        "valkyrie",
+        "bruce-banner",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-thor-awakening"
+      ]
+    },
+    {
+      "id": "rag-heimdall-contact",
+      "type": "communication",
+      "description": "Thor contacts Heimdall using his extraordinary perception.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-hulk-quarters",
+      "participants": [
+        "thor-odinson",
+        "heimdall"
+      ],
+      "follows": [
+        "rag-thor-awakening"
+      ]
+    },
+    {
+      "id": "rag-refugee-vision",
+      "type": "experience",
+      "description": "Heimdall shows Thor the endangered refugees.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-hulk-quarters",
+      "participants": [
+        "thor-odinson",
+        "heimdall",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "rag-heimdall-contact"
+      ]
+    },
+    {
+      "id": "rag-wormhole-lead",
+      "type": "disclosure",
+      "description": "Heimdall identifies a potential route back through a large wormhole.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "rag-hulk-quarters",
+      "participants": [
+        "heimdall",
+        "thor-odinson"
+      ],
+      "follows": [
+        "rag-refugee-vision"
+      ]
+    },
+    {
+      "id": "rag-hela-bridge-discovery",
+      "type": "discovery",
+      "description": "Hela learns that the sword required for the Bifrost is missing.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "skurge",
+        "bifrost"
+      ]
+    },
+    {
+      "id": "rag-hela-search-order",
+      "type": "order",
+      "description": "Hela orders the civilians and sword found.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "skurge",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "rag-hela-bridge-discovery"
+      ]
+    },
+    {
+      "id": "rag-execution-threat",
+      "type": "threat",
+      "description": "Hela threatens civilians to obtain the refugees' location.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "skurge",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "rag-hela-search-order"
+      ]
+    },
+    {
+      "id": "rag-refuge-disclosure",
+      "type": "disclosure",
+      "description": "The refugees' location is disclosed under pressure.",
+      "evidence": "observed",
+      "time": "2017",
+      "location": "asgard",
+      "participants": [
+        "hela",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "rag-execution-threat"
+      ]
+    }
+  ]
+}

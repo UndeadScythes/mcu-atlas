@@ -1,0 +1,152 @@
+{
+  "events": [
+    {
+      "id": "sc-first-duel",
+      "type": "combat",
+      "name": "Shang-Chi confronts Wenwu",
+      "description": "Shang-Chi tries to stop his father from breaking the seal but Wenwu overpowers him using the rings.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-battle-begins"
+      ]
+    },
+    {
+      "id": "sc-shang-lake-fall",
+      "type": "injury",
+      "name": "Wenwu knocks Shang-Chi into the lake",
+      "description": "Shang-Chi falls into the water after being defeated by Wenwu.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-first-duel"
+      ]
+    },
+    {
+      "id": "sc-gate-assault",
+      "type": "attack",
+      "name": "Wenwu strikes the Dark Gate with the rings",
+      "description": "Wenwu attempts to break the seal while believing Li is imprisoned beyond it.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-rings",
+        "sc-dark-gate"
+      ],
+      "follows": [
+        "sc-first-duel"
+      ]
+    },
+    {
+      "id": "sc-gate-cracks",
+      "type": "damage",
+      "name": "The Dark Gate begins to break",
+      "description": "Wenwu's attacks damage the seal and allow smaller creatures to emerge.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-rings",
+        "sc-dark-gate",
+        "sc-soul-eaters"
+      ],
+      "follows": [
+        "sc-gate-assault"
+      ]
+    },
+    {
+      "id": "sc-soul-eater-release",
+      "type": "escape",
+      "name": "Soul eaters escape through the damaged gate",
+      "description": "The creatures reach the battlefield and begin attacking both forces.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-soul-eaters",
+        "sc-dark-gate"
+      ],
+      "follows": [
+        "sc-gate-cracks"
+      ],
+      "causedBy": [
+        "sc-gate-cracks"
+      ]
+    },
+    {
+      "id": "sc-death-dealer-death",
+      "type": "death",
+      "name": "A soul eater kills Death Dealer",
+      "description": "Death Dealer is overcome by a released creature, demonstrating that the invaders threaten Wenwu's army too.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-death-dealer",
+        "sc-soul-eaters"
+      ],
+      "follows": [
+        "sc-soul-eater-release"
+      ]
+    },
+    {
+      "id": "sc-alliance",
+      "type": "agreement",
+      "name": "The Ten Rings and Ta Lo defenders cooperate",
+      "description": "Razor Fist and surviving soldiers recognise the common danger and fight alongside the village defenders.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-razor-fist",
+        "ten-rings",
+        "sc-ta-lo-guardians",
+        "sc-nan",
+        "sc-guang-bo"
+      ],
+      "follows": [
+        "sc-death-dealer-death"
+      ]
+    },
+    {
+      "id": "sc-guang-bo-death",
+      "type": "death",
+      "name": "Guang Bo dies defending Ta Lo",
+      "description": "Guang Bo is overwhelmed by the creatures during the battle.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-guang-bo",
+        "sc-soul-eaters",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-soul-eater-release"
+      ]
+    }
+  ]
+}

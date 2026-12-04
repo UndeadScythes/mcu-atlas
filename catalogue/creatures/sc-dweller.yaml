@@ -1,0 +1,8 @@
+{
+  "id": "sc-dweller",
+  "type": "creature",
+  "name": "Dweller-in-Darkness",
+  "description": "Soul-consuming creature imprisoned behind the Dark Gate that manipulates Wenwu into freeing it.",
+  "universe": "sacred",
+  "death": "sc-dweller-defeat"
+}

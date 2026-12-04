@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "id": "sc-shang-underwater",
+      "type": "experience",
+      "name": "Shang-Chi sinks beneath the lake",
+      "description": "Shang-Chi experiences memories of his mother's teachings while submerged after the duel.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-li"
+      ],
+      "follows": [
+        "sc-shang-lake-fall"
+      ]
+    },
+    {
+      "id": "sc-protector-awakening",
+      "type": "encounter",
+      "name": "Shang-Chi encounters the Great Protector",
+      "description": "The dragon approaches Shang-Chi beneath the water and helps him return to the battle.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-protector"
+      ],
+      "follows": [
+        "sc-shang-underwater"
+      ]
+    },
+    {
+      "id": "sc-protector-emergence",
+      "type": "arrival",
+      "name": "The Great Protector emerges from the lake",
+      "description": "The dragon carries Shang-Chi back into the conflict against the released creatures.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-protector",
+        "sc-soul-eaters"
+      ],
+      "follows": [
+        "sc-protector-awakening"
+      ]
+    },
+    {
+      "id": "sc-xialing-dragon-combat",
+      "type": "combat",
+      "name": "Xialing fights alongside the Great Protector",
+      "description": "Xialing uses her weapon while fighting the released creatures from the dragon's back.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-xialing",
+        "sc-protector",
+        "sc-xialing-dart",
+        "sc-soul-eaters"
+      ],
+      "follows": [
+        "sc-protector-emergence"
+      ]
+    }
+  ]
+}

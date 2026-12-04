@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "sc-dweller-invasion",
+      "type": "attack",
+      "name": "The Dweller attacks Ta Lo",
+      "description": "Nan recounts an ancient attack in which the Dweller and its army consume souls and devastate cities.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-ta-lo",
+      "evidence": "reported",
+      "participants": [
+        "sc-dweller",
+        "sc-soul-eaters"
+      ],
+      "notes": "Ancient history narrated by Ying Nan. Her statement that the guardians have been there for over four thousand years is not a precise date for the attack."
+    },
+    {
+      "id": "sc-guardians-deployment",
+      "type": "mobilisation",
+      "name": "Ta Lo sends warriors to protect the passage",
+      "description": "Nan says the realm's leaders send defenders to prevent the creatures reaching Earth.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-ta-lo",
+      "evidence": "reported",
+      "participants": [
+        "sc-ta-lo-guardians",
+        "sc-dweller",
+        "sc-soul-eaters"
+      ],
+      "follows": [
+        "sc-dweller-invasion"
+      ]
+    },
+    {
+      "id": "sc-protector-intervention",
+      "type": "combat",
+      "name": "The Great Protector turns the tide",
+      "description": "The dragon joins the ancestral defenders and enables them to defeat the invading creatures.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-ta-lo",
+      "evidence": "reported",
+      "participants": [
+        "sc-protector",
+        "sc-ta-lo-guardians",
+        "sc-dweller",
+        "sc-soul-eaters"
+      ],
+      "follows": [
+        "sc-guardians-deployment"
+      ]
+    },
+    {
+      "id": "sc-dweller-imprisonment",
+      "type": "imprisonment",
+      "name": "Ta Lo seals the Dweller behind the Dark Gate",
+      "description": "The defenders and the dragon confine the Dweller and its army behind the seal.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-ta-lo",
+      "evidence": "reported",
+      "participants": [
+        "sc-protector",
+        "sc-ta-lo-guardians",
+        "sc-dweller",
+        "sc-soul-eaters",
+        "sc-dark-gate"
+      ],
+      "follows": [
+        "sc-protector-intervention"
+      ]
+    },
+    {
+      "id": "sc-gate-guarding",
+      "type": "activity",
+      "name": "The guardians maintain the seal",
+      "description": "Nan recounts generations of defence of the gate, using dragon-scale equipment and resisting attempts to open it.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-ta-lo",
+      "evidence": "reported",
+      "participants": [
+        "sc-ta-lo-guardians",
+        "sc-dark-gate",
+        "sc-protector"
+      ],
+      "follows": [
+        "sc-dweller-imprisonment"
+      ]
+    },
+    {
+      "id": "sc-earlier-lures",
+      "type": "episode",
+      "name": "Previous visitors are lured to the Dark Gate",
+      "description": "Nan says other people over the centuries have attempted to open the gate after hearing promises from beyond it.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-ta-lo",
+      "evidence": "reported",
+      "participants": [
+        "sc-dweller",
+        "sc-soul-eaters",
+        "sc-dark-gate",
+        "sc-ta-lo-guardians"
+      ],
+      "follows": [
+        "sc-dweller-imprisonment"
+      ]
+    }
+  ]
+}

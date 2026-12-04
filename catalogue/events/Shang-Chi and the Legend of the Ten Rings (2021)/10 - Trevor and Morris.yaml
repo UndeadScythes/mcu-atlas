@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "sc-trevor-encounter",
+      "type": "meeting",
+      "name": "The prisoners meet Trevor Slattery",
+      "description": "The group discovers the actor who portrayed the fabricated Mandarin and whom Wenwu has retained as an entertainer.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "mandarin-fabricated-persona",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-family-imprisonment",
+        "sc-trevor-abduction"
+      ]
+    },
+    {
+      "id": "sc-morris-encounter",
+      "type": "meeting",
+      "name": "The group meets Morris",
+      "description": "Trevor introduces the dijiang he communicates with; the others can see the creature.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "sc-morris",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-trevor-encounter",
+        "sc-morris-capture"
+      ]
+    },
+    {
+      "id": "sc-morris-route-plan",
+      "type": "planning",
+      "name": "Morris offers a route to Ta Lo",
+      "description": "Trevor interprets Morris's knowledge of the moving forest, giving the prisoners a way to reach Ta Lo ahead of Wenwu.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-morris",
+        "trevor-slattery",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-morris-encounter"
+      ]
+    },
+    {
+      "id": "sc-xialing-escape-route",
+      "type": "escape",
+      "name": "Xialing leads the prisoners out",
+      "description": "Xialing uses her knowledge of the compound to help the group escape their confinement.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-xialing",
+        "sc-shang-chi",
+        "sc-katy",
+        "trevor-slattery",
+        "sc-morris"
+      ],
+      "follows": [
+        "sc-morris-route-plan"
+      ]
+    },
+    {
+      "id": "sc-car-taking",
+      "type": "acquisition",
+      "name": "The escapees take Razor Fist's car",
+      "description": "The group commandeers a vehicle and flees the compound before Wenwu's forces can stop them.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-katy",
+        "sc-shang-chi",
+        "sc-xialing",
+        "trevor-slattery",
+        "sc-morris",
+        "sc-razor-car",
+        "sc-razor-fist"
+      ],
+      "follows": [
+        "sc-xialing-escape-route"
+      ]
+    },
+    {
+      "id": "sc-compound-escape",
+      "type": "escape",
+      "name": "The group escapes the Ten Rings compound",
+      "description": "The escapees depart for the bamboo maze using Morris's guidance.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-katy",
+        "sc-shang-chi",
+        "sc-xialing",
+        "trevor-slattery",
+        "sc-morris",
+        "sc-razor-car"
+      ],
+      "follows": [
+        "sc-car-taking"
+      ]
+    }
+  ]
+}

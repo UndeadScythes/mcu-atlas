@@ -1,0 +1,83 @@
+{
+  "events": [
+    {
+      "id": "sc-memorial",
+      "type": "ceremony",
+      "name": "Ta Lo honours those who died",
+      "description": "The survivors release lanterns in remembrance of the dead, including Wenwu.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "sc-nan",
+        "sc-ta-lo-guardians",
+        "ten-rings",
+        "sc-wenwu",
+        "sc-guang-bo"
+      ],
+      "follows": [
+        "sc-dweller-defeat"
+      ]
+    },
+    {
+      "id": "sc-shang-katy-return",
+      "type": "journey",
+      "name": "Shang-Chi and Katy return to San Francisco",
+      "description": "The pair resumes life in America after the battle, with the rings remaining in Shang-Chi's possession.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "inferred",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-memorial"
+      ]
+    },
+    {
+      "id": "sc-friends-retelling",
+      "type": "account",
+      "name": "Shang-Chi and Katy recount their adventure",
+      "description": "They tell Soo and John what happened in Macau and Ta Lo, but their friends initially doubt the story.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-soo",
+        "sc-john"
+      ],
+      "follows": [
+        "sc-shang-katy-return"
+      ]
+    },
+    {
+      "id": "sc-wong-recruitment",
+      "type": "meeting",
+      "name": "Wong summons Shang-Chi and Katy",
+      "description": "Wong opens a portal and asks the pair to accompany him with the rings, corroborating their account to their friends.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-friends-retelling"
+      ]
+    }
+  ]
+}

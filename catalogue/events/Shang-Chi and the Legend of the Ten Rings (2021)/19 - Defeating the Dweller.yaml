@@ -1,0 +1,122 @@
+{
+  "events": [
+    {
+      "id": "sc-dweller-protector-fight",
+      "type": "combat",
+      "name": "The Dweller attacks the Great Protector",
+      "description": "The creatures fight while the Dweller seeks to consume the dragon's soul.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-dweller",
+        "sc-protector",
+        "sc-soul-eaters",
+        "sc-shang-chi",
+        "sc-xialing"
+      ],
+      "follows": [
+        "sc-dweller-escape"
+      ]
+    },
+    {
+      "id": "sc-soul-consumption",
+      "type": "manifestation",
+      "name": "The Dweller absorbs souls from its army",
+      "description": "The lesser creatures deliver energy to the Dweller, strengthening it during the battle.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-dweller",
+        "sc-soul-eaters"
+      ],
+      "follows": [
+        "sc-dweller-escape"
+      ]
+    },
+    {
+      "id": "sc-katy-shot",
+      "type": "attack",
+      "name": "Katy shoots the Dweller",
+      "description": "Katy strikes the creature with a dragon-scale arrow as it threatens the Great Protector.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-katy",
+        "sc-katy-bow",
+        "sc-katy-arrow",
+        "sc-dweller",
+        "sc-protector"
+      ],
+      "follows": [
+        "sc-dweller-protector-fight"
+      ]
+    },
+    {
+      "id": "sc-protector-rescue",
+      "type": "rescue",
+      "name": "The Great Protector escapes the Dweller's grasp",
+      "description": "The interruption gives the dragon and its allies an opportunity to resist the creature.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-protector",
+        "sc-dweller",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-katy-shot"
+      ]
+    },
+    {
+      "id": "sc-shang-ring-strike",
+      "type": "attack",
+      "name": "Shang-Chi directs the rings into the Dweller",
+      "description": "Shang-Chi uses the rings to deliver a decisive attack against the creature.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-rings",
+        "sc-dweller",
+        "sc-protector",
+        "sc-xialing"
+      ],
+      "follows": [
+        "sc-protector-rescue",
+        "sc-shang-ring-attachment"
+      ]
+    },
+    {
+      "id": "sc-dweller-defeat",
+      "type": "death",
+      "name": "The Dweller is destroyed",
+      "description": "Shang-Chi's attack destroys the creature, ending its immediate assault; the metaphysical fate of consumed souls is not established.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-lake",
+      "evidence": "observed",
+      "participants": [
+        "sc-dweller",
+        "sc-shang-chi",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-shang-ring-strike"
+      ],
+      "notes": "Depicted physical destruction, no formal soul or existence-state semantics.",
+      "causedBy": [
+        "sc-shang-ring-strike"
+      ]
+    }
+  ]
+}

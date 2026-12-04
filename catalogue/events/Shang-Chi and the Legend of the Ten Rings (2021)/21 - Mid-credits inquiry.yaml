@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "id": "sc-rings-examination",
+      "type": "investigation",
+      "name": "Wong and the Avengers examine the rings",
+      "description": "Wong consults Bruce Banner and Carol Danvers about the rings, whose composition and origin they cannot identify.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "bruce-banner",
+        "carol-danvers",
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-wong-recruitment"
+      ]
+    },
+    {
+      "id": "sc-rings-beacon",
+      "type": "discovery",
+      "name": "The investigators detect a signal from the rings",
+      "description": "They identify a beacon-like signal associated with Shang-Chi's use of the rings; its destination and origin remain unknown.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "bruce-banner",
+        "carol-danvers",
+        "sc-shang-chi",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-rings-examination"
+      ],
+      "notes": "Signal detected; no sender, recipient, manufacture date or cause beyond the investigators' observations inferred."
+    },
+    {
+      "id": "sc-wong-karaoke",
+      "type": "activity",
+      "name": "Wong joins Shang-Chi and Katy for karaoke",
+      "description": "Following the inquiry the three spend time singing together.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "sc-shang-chi",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-rings-examination"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "sc-li-departure",
+      "type": "departure",
+      "name": "Li leaves Ta Lo",
+      "description": "Li chooses to live with Wenwu outside the realm, relinquishing access to her former guardian powers according to later dialogue.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "reported",
+      "participants": [
+        "sc-li",
+        "sc-wenwu"
+      ],
+      "follows": [
+        "sc-wenwu-li-bond"
+      ]
+    },
+    {
+      "id": "sc-wenwu-rings-removal",
+      "type": "decoupling",
+      "name": "Wenwu puts away his rings",
+      "description": "Wenwu chooses to live without the rings while building a family with Li.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-wenwu-li-bond"
+      ],
+      "version": 1,
+      "parent": "sc-wenwu",
+      "child": "sc-rings",
+      "notes": "Depicted putting away of the rings; earlier installation boundary not established. The aggregate collection is used only when all ten are treated together."
+    },
+    {
+      "id": "sc-wenwu-family-life",
+      "type": "activity",
+      "name": "Wenwu and Li build a family",
+      "description": "They raise their children together during the period when Wenwu has set aside his former life of conquest.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-li",
+        "sc-shang-chi",
+        "sc-xialing"
+      ],
+      "follows": [
+        "sc-wenwu-rings-removal"
+      ]
+    },
+    {
+      "id": "sc-li-shang-pendant",
+      "type": "transfer",
+      "name": "Li gives Shang-Chi a pendant",
+      "description": "Li gives her son a jade pendant connected to her family's homeland.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-li",
+        "sc-shang-chi",
+        "sc-shang-pendant"
+      ]
+    },
+    {
+      "id": "sc-li-xialing-pendant",
+      "type": "transfer",
+      "name": "Li gives Xialing a matching pendant",
+      "description": "The matching gift later forms the other part of the route-map mechanism.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "reported",
+      "participants": [
+        "sc-li",
+        "sc-xialing",
+        "sc-xialing-pendant"
+      ]
+    }
+  ]
+}

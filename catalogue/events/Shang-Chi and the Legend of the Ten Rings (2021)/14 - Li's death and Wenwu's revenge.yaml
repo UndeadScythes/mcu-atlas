@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "sc-iron-gang-arrival",
+      "type": "encounter",
+      "name": "The Iron Gang confronts Ying Li",
+      "description": "Wenwu's old rivals arrive while he is absent, demanding retribution for his earlier actions.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-family-courtyard",
+      "evidence": "observed",
+      "participants": [
+        "sc-li",
+        "sc-iron-leader",
+        "sc-iron-gang",
+        "sc-shang-chi",
+        "sc-xialing"
+      ],
+      "follows": [
+        "sc-wenwu-iron-gang-conflict"
+      ]
+    },
+    {
+      "id": "sc-li-protects-children",
+      "type": "intervention",
+      "name": "Li sends the children inside",
+      "description": "Li asks her children to leave the confrontation and faces the attackers without her former guardian powers.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-family-courtyard",
+      "evidence": "observed",
+      "participants": [
+        "sc-li",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-iron-gang"
+      ],
+      "follows": [
+        "sc-iron-gang-arrival"
+      ]
+    },
+    {
+      "id": "sc-li-fight",
+      "type": "combat",
+      "name": "Li fights the Iron Gang",
+      "description": "Li confronts the attackers to protect her children.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-family-courtyard",
+      "evidence": "observed",
+      "participants": [
+        "sc-li",
+        "sc-iron-gang"
+      ],
+      "follows": [
+        "sc-li-protects-children"
+      ]
+    },
+    {
+      "id": "sc-li-death",
+      "type": "death",
+      "name": "Ying Li is killed",
+      "description": "Li dies during the attack and her children discover her body; Wenwu returns to find his family grieving.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-family-courtyard",
+      "evidence": "observed",
+      "participants": [
+        "sc-li",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-iron-gang"
+      ],
+      "follows": [
+        "sc-li-fight"
+      ],
+      "causedBy": [
+        "sc-li-fight"
+      ]
+    },
+    {
+      "id": "sc-wenwu-rings-reattachment",
+      "type": "combination",
+      "name": "Wenwu takes up the Ten Rings again",
+      "description": "Wenwu resolves to return to his former methods and wears the rings again after Li's death.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-family-courtyard",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-li-death",
+        "sc-wenwu-rings-removal"
+      ],
+      "version": 1,
+      "parent": "sc-wenwu",
+      "child": "sc-rings",
+      "notes": "Whole set resumes being worn; dynamic individual-ring trajectories and detachment during combat are not asserted by the aggregate dependency. Review projection limitations.",
+      "causedBy": [
+        "sc-li-death"
+      ]
+    },
+    {
+      "id": "sc-wenwu-revenge",
+      "type": "attack",
+      "name": "Wenwu takes revenge on the Iron Gang",
+      "description": "Wenwu brings Shang-Chi to confront the gang and attacks its members, exposing his son to the brutality of revenge.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-rings",
+        "sc-iron-gang"
+      ],
+      "follows": [
+        "sc-wenwu-rings-reattachment"
+      ]
+    },
+    {
+      "id": "sc-shang-assassination",
+      "type": "killing",
+      "name": "Shang-Chi kills the Iron Gang leader",
+      "description": "Shang-Chi later confesses he carried out the assassination assigned by Wenwu before abandoning his father's organisation.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "sc-shang-chi",
+        "sc-iron-leader"
+      ],
+      "follows": [
+        "sc-assassin-assignment"
+      ]
+    }
+  ]
+}

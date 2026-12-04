@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "id": "sc-ta-lo-search",
+      "type": "journey",
+      "name": "Wenwu searches for Ta Lo",
+      "description": "Seeking the legendary village's power, Wenwu enters the forest concealing its entrance.",
+      "time": "1996",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-rings"
+      ]
+    },
+    {
+      "id": "sc-forest-obstruction",
+      "type": "obstruction",
+      "name": "The bamboo maze obstructs Wenwu",
+      "description": "The moving forest prevents easy access to Ta Lo, forcing Wenwu to continue through its changing path.",
+      "time": "1996",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu"
+      ]
+    },
+    {
+      "id": "sc-li-encounter",
+      "type": "meeting",
+      "name": "Wenwu encounters Ying Li",
+      "description": "Li guards the approach and refuses Wenwu's demand to enter the village.",
+      "time": "1996",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-li",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-ta-lo-search"
+      ]
+    },
+    {
+      "id": "sc-wenwu-li-duel",
+      "type": "combat",
+      "name": "Li defeats Wenwu",
+      "description": "Li redirects Wenwu's attacks and controls the movement of his rings, overcoming his strength.",
+      "time": "1996",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-li",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-li-encounter"
+      ]
+    },
+    {
+      "id": "sc-wenwu-li-bond",
+      "type": "meeting",
+      "name": "Wenwu and Li form a connection",
+      "description": "Their confrontation gives way to mutual affection, beginning the relationship that changes Wenwu's life.",
+      "time": "1996",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-li"
+      ],
+      "follows": [
+        "sc-wenwu-li-duel"
+      ]
+    }
+  ]
+}

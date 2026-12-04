@@ -1,0 +1,145 @@
+{
+  "events": [
+    {
+      "id": "sc-shang-confession",
+      "type": "disclosure",
+      "name": "Shang-Chi confesses to Katy that he killed his target",
+      "description": "Shang-Chi admits that he fulfilled his father's assassination order, having previously concealed that part of his history.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-iron-leader"
+      ],
+      "follows": [
+        "sc-shang-nan-training",
+        "sc-shang-assassination"
+      ],
+      "notes": "The confession is observed; underlying assassination is a distinct reported event."
+    },
+    {
+      "id": "sc-shang-revenge-intention",
+      "type": "declaration",
+      "name": "Shang-Chi resolves to confront Wenwu",
+      "description": "Shang-Chi says he intends to kill his father, believing this is necessary to prevent the attack.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-wenwu"
+      ],
+      "follows": [
+        "sc-shang-confession"
+      ]
+    },
+    {
+      "id": "sc-guardian-preparations",
+      "type": "mobilisation",
+      "name": "Ta Lo prepares to defend the gate",
+      "description": "The guardians assemble and prepare their dragon-scale equipment for Wenwu's arrival.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-ta-lo-guardians",
+        "sc-nan",
+        "sc-guang-bo",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-wenwu-warning"
+      ]
+    },
+    {
+      "id": "sc-wenwu-passage",
+      "type": "journey",
+      "name": "Wenwu's forces enter the open passage",
+      "description": "Wenwu travels with his army toward Ta Lo during the annual opening.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-razor-fist",
+        "sc-death-dealer",
+        "ten-rings",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-wenwu-mobilisation"
+      ]
+    },
+    {
+      "id": "sc-wenwu-arrival",
+      "type": "arrival",
+      "name": "Wenwu arrives at Ta Lo",
+      "description": "His army reaches the village and demands access to Li, whom he believes is held there.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-razor-fist",
+        "sc-death-dealer",
+        "ten-rings",
+        "sc-nan",
+        "sc-ta-lo-guardians"
+      ],
+      "follows": [
+        "sc-wenwu-passage"
+      ]
+    },
+    {
+      "id": "sc-nan-refusal",
+      "type": "refusal",
+      "name": "Nan refuses Wenwu access to the gate",
+      "description": "Nan explains that Li is dead and refuses to permit Wenwu to break the seal.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-nan",
+        "sc-wenwu",
+        "sc-li",
+        "sc-dark-gate"
+      ],
+      "follows": [
+        "sc-wenwu-arrival"
+      ]
+    },
+    {
+      "id": "sc-battle-begins",
+      "type": "combat",
+      "name": "The Ten Rings attack Ta Lo's defenders",
+      "description": "Wenwu's forces fight the guardians while he attempts to reach the gate.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "ten-rings",
+        "sc-ta-lo-guardians",
+        "sc-nan",
+        "sc-guang-bo",
+        "sc-shang-chi",
+        "sc-xialing"
+      ],
+      "follows": [
+        "sc-nan-refusal"
+      ]
+    }
+  ]
+}

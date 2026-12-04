@@ -1,0 +1,142 @@
+{
+  "events": [
+    {
+      "id": "sc-shang-training",
+      "type": "training",
+      "name": "Wenwu trains Shang-Chi as a fighter",
+      "description": "Following Li's death, Wenwu subjects his son to intensive martial training with Death Dealer.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-death-dealer"
+      ],
+      "follows": [
+        "sc-li-death"
+      ]
+    },
+    {
+      "id": "sc-xialing-exclusion",
+      "type": "restriction",
+      "name": "Wenwu excludes Xialing from formal training",
+      "description": "Xialing is denied the opportunities given to her brother and observes the training herself.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-xialing",
+        "sc-shang-chi"
+      ],
+      "follows": [
+        "sc-li-death"
+      ]
+    },
+    {
+      "id": "sc-xialing-self-training",
+      "type": "training",
+      "name": "Xialing trains herself",
+      "description": "She develops her own fighting abilities despite being excluded from her father's formal instruction.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-xialing"
+      ],
+      "follows": [
+        "sc-xialing-exclusion"
+      ]
+    },
+    {
+      "id": "sc-assassin-assignment",
+      "type": "assignment",
+      "name": "Wenwu assigns Shang-Chi to kill the Iron Gang leader",
+      "description": "Wenwu sends his fourteen-year-old son to take revenge for Li's death.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-iron-leader"
+      ],
+      "follows": [
+        "sc-shang-training"
+      ]
+    },
+    {
+      "id": "sc-shang-america-departure",
+      "type": "departure",
+      "name": "Shang-Chi leaves Wenwu's compound",
+      "description": "Shang-Chi leaves for the mission and does not return to the family home as promised.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-wenwu"
+      ],
+      "follows": [
+        "sc-assassin-assignment",
+        "sc-shang-assassination"
+      ]
+    },
+    {
+      "id": "sc-shang-american-life",
+      "type": "activity",
+      "name": "Shang-Chi adopts the name Shaun in America",
+      "description": "He builds a new life away from the Ten Rings, concealing his previous training and family history.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "reported",
+      "participants": [
+        "sc-shang-chi"
+      ],
+      "follows": [
+        "sc-shang-america-departure"
+      ]
+    },
+    {
+      "id": "sc-xialing-escape",
+      "type": "departure",
+      "name": "Xialing leaves her father's compound",
+      "description": "After waiting for her brother to return, Xialing leaves at sixteen to establish her own life.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "reported",
+      "participants": [
+        "sc-xialing"
+      ],
+      "follows": [
+        "sc-shang-america-departure"
+      ]
+    },
+    {
+      "id": "sc-xialing-club-founding",
+      "type": "formation",
+      "name": "Xialing establishes her fight club",
+      "description": "Xialing builds an underground fighting operation in Macau independently of Wenwu.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-macau",
+      "evidence": "reported",
+      "participants": [
+        "sc-xialing",
+        "sc-golden-daggers"
+      ],
+      "follows": [
+        "sc-xialing-escape"
+      ]
+    }
+  ]
+}

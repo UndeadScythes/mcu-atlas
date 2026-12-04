@@ -1,0 +1,152 @@
+{
+  "events": [
+    {
+      "id": "sc-nan-history",
+      "type": "account",
+      "name": "Nan explains the Dark Gate and the ancient conflict",
+      "description": "Nan explains that the village guards the imprisoned creatures and identifies the threat posed by Wenwu's rings.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-nan",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "sc-dark-gate",
+        "sc-dweller",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-wenwu-warning"
+      ]
+    },
+    {
+      "id": "sc-nan-lure-hypothesis",
+      "type": "hypothesis",
+      "name": "Nan suspects the creatures are impersonating Li",
+      "description": "Nan connects Wenwu's voices to earlier attempts to lure people into opening the gate and warns that the rings may break it.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-nan",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-wenwu",
+        "sc-dweller"
+      ],
+      "follows": [
+        "sc-nan-history"
+      ]
+    },
+    {
+      "id": "sc-katy-archery",
+      "type": "training",
+      "name": "Katy begins learning archery",
+      "description": "Katy helps the defenders and is allowed to practise with their weapons under Guang Bo's supervision.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-katy",
+        "sc-guang-bo",
+        "sc-katy-bow"
+      ],
+      "follows": [
+        "sc-nan-history"
+      ]
+    },
+    {
+      "id": "sc-family-armour",
+      "type": "transfer",
+      "name": "Nan presents the siblings with their armour",
+      "description": "Nan gives the siblings the protective equipment prepared at Li's request, welcoming them as family.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-nan",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-shang-armour",
+        "sc-xialing-armour"
+      ],
+      "follows": [
+        "sc-nan-history"
+      ]
+    },
+    {
+      "id": "sc-xialing-guardian-training",
+      "type": "training",
+      "name": "Xialing trains alongside Ta Lo's defenders",
+      "description": "Nan encourages Xialing to train as an equal rather than accept her father's restrictions.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-xialing",
+        "sc-nan",
+        "sc-ta-lo-guardians"
+      ],
+      "follows": [
+        "sc-family-armour"
+      ]
+    },
+    {
+      "id": "sc-shang-nan-training",
+      "type": "training",
+      "name": "Nan teaches Shang-Chi Li's fighting style",
+      "description": "Nan teaches her nephew to redirect force and accept both sides of his family's history.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-nan",
+        "sc-shang-chi"
+      ],
+      "follows": [
+        "sc-family-armour"
+      ]
+    },
+    {
+      "id": "sc-wenwu-voice-experience",
+      "type": "perception",
+      "name": "Wenwu hears a voice resembling Li",
+      "description": "At the compound Wenwu experiences a voice promising reunion; the precise source is inferred from the gate's later breach.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-li",
+        "sc-dweller"
+      ]
+    },
+    {
+      "id": "sc-wenwu-mobilisation",
+      "type": "mobilisation",
+      "name": "Wenwu prepares to invade Ta Lo",
+      "description": "Razor Fist reports that the force is ready and the passage will open at dawn.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-razor-fist",
+        "ten-rings"
+      ],
+      "follows": [
+        "sc-wenwu-voice-experience"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "events": [
+    {
+      "id": "sc-rings-acquisition",
+      "type": "acquisition",
+      "name": "Wenwu acquires the Ten Rings",
+      "description": "Li recounts that Wenwu found the rings about a thousand years before the family story, with competing accounts of a crater or tomb. The exact origin is unknown.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "notes": "Conflicting origin stories preserved; no creator, alien identity or exact year invented."
+    },
+    {
+      "id": "sc-ten-rings-formation",
+      "type": "formation",
+      "name": "Wenwu establishes the Ten Rings army",
+      "description": "Wenwu uses the rings' powers to establish the organisation that bears their name.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "sc-wenwu",
+        "ten-rings",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-rings-acquisition"
+      ]
+    },
+    {
+      "id": "sc-wenwu-conquests",
+      "type": "campaign",
+      "name": "Wenwu wages campaigns over centuries",
+      "description": "The opening account depicts Wenwu using the rings and his forces to acquire power and wealth across a long period.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "ten-rings",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-ten-rings-formation"
+      ]
+    },
+    {
+      "id": "sc-wenwu-longevity",
+      "type": "manifestation",
+      "name": "Wenwu lives for centuries while wielding the rings",
+      "description": "The opening account attributes his extraordinary longevity and strength to the rings; the biological mechanism is not established.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-rings-acquisition"
+      ],
+      "notes": "Reported effect; no versioned ageing or life-extension semantics."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "id": "sc-xialing-disband-claim",
+      "type": "account",
+      "name": "Xialing tells Shang-Chi she will dismantle the Ten Rings",
+      "description": "Shang-Chi reports that his sister is dealing with the organisation; the later scene shows a different outcome.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "reported",
+      "participants": [
+        "sc-xialing",
+        "sc-shang-chi",
+        "ten-rings"
+      ]
+    },
+    {
+      "id": "sc-xialing-leadership",
+      "type": "appointment",
+      "name": "Xialing assumes leadership of the Ten Rings",
+      "description": "Xialing takes control of her father's organisation instead of disbanding it.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-xialing",
+        "ten-rings",
+        "sc-razor-fist",
+        "sc-jon-jon"
+      ],
+      "follows": [
+        "sc-xialing-disband-claim"
+      ]
+    },
+    {
+      "id": "sc-xialing-reform",
+      "type": "reform",
+      "name": "Xialing changes the Ten Rings' training practices",
+      "description": "The organisation trains women alongside men under its new leadership, contrasting with Wenwu's exclusion of her.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-xialing",
+        "ten-rings",
+        "sc-razor-fist",
+        "sc-jon-jon"
+      ],
+      "follows": [
+        "sc-xialing-leadership"
+      ]
+    }
+  ]
+}

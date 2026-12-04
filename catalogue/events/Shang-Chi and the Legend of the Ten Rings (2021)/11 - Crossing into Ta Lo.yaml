@@ -1,0 +1,148 @@
+{
+  "events": [
+    {
+      "id": "sc-forest-arrival",
+      "type": "arrival",
+      "name": "The escapees reach the bamboo maze",
+      "description": "The travellers reach the moving forest before the regular passage opens.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "trevor-slattery",
+        "sc-morris",
+        "sc-razor-car"
+      ],
+      "follows": [
+        "sc-compound-escape"
+      ]
+    },
+    {
+      "id": "sc-maze-navigation",
+      "type": "journey",
+      "name": "Morris guides Katy through the moving forest",
+      "description": "Trevor relays Morris's directions as Katy drives through the shifting path.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "trevor-slattery",
+        "sc-morris",
+        "sc-razor-car"
+      ],
+      "follows": [
+        "sc-forest-arrival"
+      ]
+    },
+    {
+      "id": "sc-waterfall-crossing",
+      "type": "journey",
+      "name": "The group crosses the waterfall into Ta Lo",
+      "description": "The car passes through the concealed entrance and emerges in the unfamiliar realm.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-bamboo-maze",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "trevor-slattery",
+        "sc-morris",
+        "sc-razor-car"
+      ],
+      "follows": [
+        "sc-maze-navigation"
+      ],
+      "notes": "Ta Lo represented as location within Sacred Timeline by existing dimension convention, not a branched universe; portal mechanics and cosmological hierarchy deferred."
+    },
+    {
+      "id": "sc-ta-lo-wildlife",
+      "type": "observation",
+      "name": "The travellers encounter Ta Lo's wildlife",
+      "description": "They see unfamiliar creatures and Morris reunites with others of his kind.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "trevor-slattery",
+        "sc-morris"
+      ],
+      "follows": [
+        "sc-waterfall-crossing"
+      ]
+    },
+    {
+      "id": "sc-guardians-intercept",
+      "type": "encounter",
+      "name": "Ta Lo guardians intercept the travellers",
+      "description": "Guang Bo and the defenders challenge the visitors near the village.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-guang-bo",
+        "sc-ta-lo-guardians",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-ta-lo-wildlife"
+      ]
+    },
+    {
+      "id": "sc-nan-reunion",
+      "type": "meeting",
+      "name": "Ying Nan welcomes her niece and nephew",
+      "description": "Nan identifies herself as Li's sister and welcomes the visitors to Ta Lo.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-nan",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "trevor-slattery",
+        "sc-morris"
+      ],
+      "follows": [
+        "sc-guardians-intercept"
+      ]
+    },
+    {
+      "id": "sc-wenwu-warning",
+      "type": "warning",
+      "name": "The visitors warn Ta Lo of Wenwu's plan",
+      "description": "Shang-Chi and Xialing explain that their father believes Li is imprisoned behind the gate.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-nan",
+        "sc-wenwu"
+      ],
+      "follows": [
+        "sc-nan-reunion"
+      ]
+    }
+  ]
+}

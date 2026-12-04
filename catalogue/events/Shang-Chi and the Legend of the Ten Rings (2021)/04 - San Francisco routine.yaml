@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": "sc-valet-work",
+      "type": "activity",
+      "name": "Shang-Chi and Katy work as valets",
+      "description": "The friends work at a hotel under Shang-Chi's adopted name Shaun.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-sf-hotel",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy"
+      ]
+    },
+    {
+      "id": "sc-valet-car-trip",
+      "type": "activity",
+      "name": "The friends take a customer's car for a drive",
+      "description": "Their impulsive behaviour illustrates their dissatisfaction with ordinary work.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-sf-hotel",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-valet-work"
+      ]
+    },
+    {
+      "id": "sc-friends-dinner",
+      "type": "meeting",
+      "name": "Soo and John question their career choices",
+      "description": "The friends discuss their unrealised potential and Shang-Chi and Katy resist expectations of greater responsibility.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-john",
+        "sc-soo"
+      ],
+      "follows": [
+        "sc-valet-work"
+      ]
+    },
+    {
+      "id": "sc-karaoke",
+      "type": "activity",
+      "name": "Shang-Chi and Katy go to karaoke",
+      "description": "The friends spend the evening singing rather than following their friends' advice.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-friends-dinner"
+      ]
+    },
+    {
+      "id": "sc-katy-family-visit",
+      "type": "meeting",
+      "name": "Shang-Chi visits Katy's family",
+      "description": "Katy's grandmother discusses family and the coming Qingming observance.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-katy-home",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-katy-grandmother"
+      ],
+      "follows": [
+        "sc-karaoke"
+      ]
+    }
+  ]
+}

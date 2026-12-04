@@ -1,0 +1,127 @@
+{
+  "events": [
+    {
+      "id": "sc-macau-arrival",
+      "type": "arrival",
+      "name": "Shang-Chi and Katy reach Macau",
+      "description": "The pair follows the postcard lead to the underground fighting operation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-wenwu-letter"
+      ],
+      "follows": [
+        "sc-katy-joins"
+      ]
+    },
+    {
+      "id": "sc-jon-jon-welcome",
+      "type": "meeting",
+      "name": "Jon Jon admits the visitors to the fight club",
+      "description": "Jon Jon recognises Shang-Chi from recordings of the bus encounter and draws him into the fighting operation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "sc-jon-jon",
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-golden-daggers"
+      ],
+      "follows": [
+        "sc-macau-arrival"
+      ]
+    },
+    {
+      "id": "sc-wong-blonsky-fight",
+      "type": "combat",
+      "name": "Wong fights Emil Blonsky",
+      "description": "Wong uses portal magic in an exhibition fight against Blonsky, who is in his Abomination form.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "emil-blonsky"
+      ]
+    },
+    {
+      "id": "sc-wong-blonsky-advice",
+      "type": "discussion",
+      "name": "Wong advises Blonsky after the bout",
+      "description": "The two discuss Blonsky's fighting technique, suggesting an agreed training arrangement.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "emil-blonsky"
+      ],
+      "follows": [
+        "sc-wong-blonsky-fight"
+      ]
+    },
+    {
+      "id": "sc-wong-blonsky-exit",
+      "type": "departure",
+      "name": "Wong and Blonsky leave through a portal",
+      "description": "Wong opens a portal and the two depart toward a secure-looking facility whose identity is not established here.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "emil-blonsky"
+      ],
+      "follows": [
+        "sc-wong-blonsky-advice"
+      ],
+      "notes": "Do not identify the secure facility or reconcile with later productions until reviewed."
+    },
+    {
+      "id": "sc-siblings-fight",
+      "type": "combat",
+      "name": "Shang-Chi fights Xialing",
+      "description": "The siblings are reunited in the arena, where Xialing defeats her brother in front of the crowd.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing"
+      ],
+      "follows": [
+        "sc-jon-jon-welcome"
+      ]
+    },
+    {
+      "id": "sc-siblings-reunion",
+      "type": "discussion",
+      "name": "Xialing confronts Shang-Chi about abandoning her",
+      "description": "Shang-Chi warns of the threat to her pendant; Xialing challenges his account and denies sending the postcard.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "sc-wenwu-letter",
+        "sc-xialing-pendant"
+      ],
+      "follows": [
+        "sc-siblings-fight"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "sc-bus-demand",
+      "type": "encounter",
+      "name": "Ten Rings operatives confront Shang-Chi",
+      "description": "Razor Fist and other agents demand the pendant Li gave Shang-Chi.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-razor-fist",
+        "ten-rings",
+        "sc-shang-pendant"
+      ]
+    },
+    {
+      "id": "sc-bus-fight",
+      "type": "combat",
+      "name": "Shang-Chi fights the operatives",
+      "description": "Shang-Chi reveals his martial training while defending himself and the other passengers.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-razor-fist",
+        "ten-rings"
+      ],
+      "follows": [
+        "sc-bus-demand"
+      ]
+    },
+    {
+      "id": "sc-bus-loss-control",
+      "type": "accident",
+      "name": "The bus loses control",
+      "description": "The confrontation damages the bus and incapacitates its driver; Katy takes control to help avert disaster.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "sc-razor-fist"
+      ],
+      "follows": [
+        "sc-bus-fight"
+      ]
+    },
+    {
+      "id": "sc-pendant-theft",
+      "type": "transfer",
+      "name": "Razor Fist takes Shang-Chi's pendant",
+      "description": "The operatives obtain the jade pendant despite Shang-Chi's resistance.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-razor-fist",
+        "sc-shang-chi",
+        "sc-shang-pendant"
+      ],
+      "follows": [
+        "sc-bus-fight"
+      ]
+    },
+    {
+      "id": "sc-bus-rescue",
+      "type": "rescue",
+      "name": "Shang-Chi and Katy help the passengers survive",
+      "description": "The friends manage the runaway bus emergency and emerge alive, though the attackers have taken the pendant.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-bus-loss-control"
+      ]
+    },
+    {
+      "id": "sc-macau-lead",
+      "type": "decision",
+      "name": "Shang-Chi decides to find Xialing",
+      "description": "Recognising the attack as connected to his family, he decides to travel to Macau using the postcard lead.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-wenwu-letter",
+        "sc-shang-pendant"
+      ],
+      "follows": [
+        "sc-pendant-theft"
+      ]
+    },
+    {
+      "id": "sc-katy-joins",
+      "type": "agreement",
+      "name": "Katy insists on accompanying Shang-Chi",
+      "description": "Shang-Chi begins explaining his concealed past and Katy decides not to let him travel alone.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-macau-lead"
+      ]
+    }
+  ]
+}

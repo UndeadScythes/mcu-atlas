@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "id": "sc-family-dinner",
+      "type": "meeting",
+      "name": "Wenwu dines with his children and Katy",
+      "description": "Wenwu describes his long history and discusses the fabricated Mandarin used by an American terrorist.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "mandarin-fabricated-persona"
+      ],
+      "follows": [
+        "sc-compound-return"
+      ]
+    },
+    {
+      "id": "sc-li-voice-account",
+      "type": "account",
+      "name": "Wenwu tells his children he hears Li",
+      "description": "Wenwu claims Li is alive and calling to him from imprisonment in Ta Lo.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-li"
+      ],
+      "follows": [
+        "sc-family-dinner",
+        "sc-dweller-lures-wenwu"
+      ]
+    },
+    {
+      "id": "sc-map-activation",
+      "type": "activation",
+      "name": "Wenwu activates the route-map mechanism",
+      "description": "Wenwu places both pendants in the mechanism and a water display reveals the passage through the forest.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-pendant",
+        "sc-xialing-pendant",
+        "sc-map-mechanism"
+      ],
+      "follows": [
+        "sc-li-voice-account"
+      ]
+    },
+    {
+      "id": "sc-map-display",
+      "type": "discovery",
+      "name": "The map reveals the route to Ta Lo",
+      "description": "Wenwu explains that a direct path opens for Qingming and plans to use it to reach Li.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "sc-map-mechanism"
+      ],
+      "follows": [
+        "sc-map-activation"
+      ]
+    },
+    {
+      "id": "sc-wenwu-threat",
+      "type": "threat",
+      "name": "Wenwu threatens to destroy Ta Lo if resisted",
+      "description": "He demands his children's help in freeing Li and threatens the village if it refuses.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-map-display"
+      ]
+    },
+    {
+      "id": "sc-family-imprisonment",
+      "type": "imprisonment",
+      "name": "Wenwu imprisons the dissenting visitors",
+      "description": "His children and Katy refuse to help, so Wenwu orders them confined beneath the compound.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-wenwu-threat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "events": [
+    {
+      "id": "sc-trevor-abduction",
+      "type": "abduction",
+      "name": "The Ten Rings bring Trevor Slattery to Wenwu",
+      "description": "Trevor recounts being taken from prison because of his portrayal of the fabricated Mandarin and surviving by entertaining Wenwu.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "reported",
+      "participants": [
+        "trevor-slattery",
+        "sc-wenwu",
+        "ten-rings",
+        "mandarin-fabricated-persona"
+      ],
+      "notes": "Report of abduction from prison; no duplication of the Iron Man 3 arrest or invention of All Hail the King events."
+    },
+    {
+      "id": "sc-morris-capture",
+      "type": "capture",
+      "name": "Morris is brought to Wenwu's compound",
+      "description": "Trevor describes Morris as having been taken from the forest; the precise circumstances are unknown.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "reported",
+      "participants": [
+        "sc-morris",
+        "ten-rings"
+      ]
+    },
+    {
+      "id": "sc-wenwu-iron-gang-conflict",
+      "type": "conflict",
+      "name": "Wenwu previously attacks the Iron Gang",
+      "description": "The gang leader describes earlier actions by Wenwu that motivate the attack against his family.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "sc-wenwu",
+        "sc-iron-gang"
+      ]
+    },
+    {
+      "id": "sc-dweller-lures-wenwu",
+      "type": "deception",
+      "name": "A voice from beyond the gate lures Wenwu",
+      "description": "Nan's explanation and the released creature's attack support the inference that the voice imitated Li to induce Wenwu to break the gate.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "sc-wenwu",
+        "sc-dweller",
+        "sc-li",
+        "sc-rings"
+      ]
+    }
+  ]
+}

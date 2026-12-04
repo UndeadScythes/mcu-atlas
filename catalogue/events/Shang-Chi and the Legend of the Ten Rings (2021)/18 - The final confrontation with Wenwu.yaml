@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "id": "sc-second-duel",
+      "type": "combat",
+      "name": "Shang-Chi confronts Wenwu again",
+      "description": "Using his mother's techniques, Shang-Chi redirects his father's attacks and challenges Wenwu's determination to open the gate.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-protector-emergence",
+        "sc-gate-assault"
+      ]
+    },
+    {
+      "id": "sc-rings-contest",
+      "type": "combat",
+      "name": "Shang-Chi gains control of the rings during the duel",
+      "description": "Control of the individual rings shifts between father and son as Shang-Chi redirects Wenwu's power.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-second-duel"
+      ],
+      "notes": "Dynamic movement of individual rings; aggregate collection identity retained without separately inventing ring identifiers or continuous attachment."
+    },
+    {
+      "id": "sc-shang-spares-wenwu",
+      "type": "decision",
+      "name": "Shang-Chi chooses not to kill Wenwu",
+      "description": "Shang-Chi defeats his father but refuses to complete the cycle of revenge, appealing to their family's need for him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-rings-contest"
+      ]
+    },
+    {
+      "id": "sc-dweller-escape",
+      "type": "escape",
+      "name": "The Dweller breaks free of the Dark Gate",
+      "description": "The damaged seal fails and the larger creature emerges, exposing the deception that lured Wenwu.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-dweller",
+        "sc-dark-gate",
+        "sc-soul-eaters"
+      ],
+      "follows": [
+        "sc-gate-cracks"
+      ],
+      "causedBy": [
+        "sc-gate-assault"
+      ]
+    },
+    {
+      "id": "sc-wenwu-sacrifice",
+      "type": "rescue",
+      "name": "Wenwu protects Shang-Chi from the Dweller",
+      "description": "Wenwu intervenes when the creature attacks his son and is himself seized.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-dweller"
+      ],
+      "follows": [
+        "sc-dweller-escape",
+        "sc-shang-spares-wenwu"
+      ]
+    },
+    {
+      "id": "sc-wenwu-rings-release",
+      "type": "decoupling",
+      "name": "Wenwu relinquishes the Ten Rings",
+      "description": "While being overcome by the Dweller, Wenwu transfers control of the rings to Shang-Chi.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-wenwu-sacrifice"
+      ],
+      "notes": "Final relinquishment of the full set; individual ring trajectories during combat remain unmodelled. This terminates the earlier aggregate dependency, not a new identity.",
+      "version": 1,
+      "parent": "sc-wenwu",
+      "child": "sc-rings"
+    },
+    {
+      "id": "sc-shang-ring-attachment",
+      "type": "transfer",
+      "name": "Shang-Chi receives the Ten Rings",
+      "description": "The rings move to Shang-Chi, who gains the ability to wield the entire set.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-wenwu",
+        "sc-rings"
+      ],
+      "follows": [
+        "sc-wenwu-rings-release"
+      ]
+    },
+    {
+      "id": "sc-wenwu-death",
+      "type": "death",
+      "name": "The Dweller kills Wenwu",
+      "description": "Wenwu is overcome by the Dweller after protecting his son and passing on the rings.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-dark-gate",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-dweller",
+        "sc-shang-chi"
+      ],
+      "follows": [
+        "sc-wenwu-rings-release"
+      ],
+      "causedBy": [
+        "sc-wenwu-sacrifice"
+      ]
+    }
+  ]
+}

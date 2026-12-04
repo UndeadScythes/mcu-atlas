@@ -1,0 +1,135 @@
+{
+  "events": [
+    {
+      "id": "sc-club-attack",
+      "type": "attack",
+      "name": "Ten Rings forces attack the fight club",
+      "description": "The attackers seek Xialing's matching pendant and force the visitors to flee.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "ten-rings",
+        "sc-razor-fist",
+        "sc-death-dealer",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-siblings-reunion"
+      ]
+    },
+    {
+      "id": "sc-scaffold-escape",
+      "type": "escape",
+      "name": "Shang-Chi and Katy flee onto scaffolding",
+      "description": "The pair attempts to escape along the outside of the building while fighting pursuing operatives.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-katy",
+        "ten-rings"
+      ],
+      "follows": [
+        "sc-club-attack"
+      ]
+    },
+    {
+      "id": "sc-xialing-rescue",
+      "type": "rescue",
+      "name": "Xialing saves Katy",
+      "description": "Xialing intervenes during the escape and helps Katy survive the fall danger.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "sc-xialing",
+        "sc-katy"
+      ],
+      "follows": [
+        "sc-scaffold-escape"
+      ]
+    },
+    {
+      "id": "sc-death-dealer-duel",
+      "type": "combat",
+      "name": "Shang-Chi confronts Death Dealer",
+      "description": "Shang-Chi fights his former trainer and is interrupted before killing him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "sc-shang-chi",
+        "sc-death-dealer",
+        "sc-wenwu"
+      ],
+      "follows": [
+        "sc-scaffold-escape"
+      ]
+    },
+    {
+      "id": "sc-wenwu-intervention",
+      "type": "intervention",
+      "name": "Wenwu intervenes in the fight",
+      "description": "Wenwu stops the confrontation and reveals that his organisation brought Shang-Chi to Macau.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-death-dealer"
+      ],
+      "follows": [
+        "sc-death-dealer-duel"
+      ]
+    },
+    {
+      "id": "sc-xialing-pendant-taking",
+      "type": "transfer",
+      "name": "Wenwu obtains Xialing's pendant",
+      "description": "The second pendant is taken, giving Wenwu the matching pair needed to reveal the route.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-fight-club",
+      "evidence": "inferred",
+      "participants": [
+        "sc-wenwu",
+        "sc-xialing",
+        "sc-xialing-pendant"
+      ],
+      "follows": [
+        "sc-club-attack"
+      ]
+    },
+    {
+      "id": "sc-compound-return",
+      "type": "journey",
+      "name": "Wenwu brings the group to his compound",
+      "description": "Wenwu returns his children and Katy to his headquarters with the recovered pendants.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "sc-wenwu-compound",
+      "evidence": "observed",
+      "participants": [
+        "sc-wenwu",
+        "sc-shang-chi",
+        "sc-xialing",
+        "sc-katy",
+        "sc-shang-pendant",
+        "sc-xialing-pendant"
+      ],
+      "follows": [
+        "sc-wenwu-intervention"
+      ]
+    }
+  ]
+}

@@ -11,7 +11,7 @@
       "evidence": "observed",
       "participants": [
         "wv-hex-vision",
-        "wv-white-vision"
+        "vision"
       ],
       "follows": [
         "wv-vision-intervention"
@@ -28,13 +28,12 @@
       "evidence": "observed",
       "participants": [
         "wv-hex-vision",
-        "wv-white-vision",
         "vision"
       ],
       "follows": [
         "wv-vision-library-fight"
       ],
-      "notes": "The agreement concerns the philosophical puzzle, not a conclusive ruling that either android is numerically identical to the original. Distinguish physical continuity, independent creation, stored memory access and self-identification.",
+      "notes": "The agreement concerns the philosophical puzzle, not a conclusive ruling that either android is numerically identical to the original. Distinguish physical continuity, independent creation, stored memory access and self-identification. The catalogue's subsequent editorial decision retains the original Vision's identity through reconstruction; this is not attributed to the dialogue as an explicit conclusion.",
       "metadata": {
         "editorialNotes": [
           "Dialogue paraphrased from WandaVision S01E09, The Series Finale, library confrontation: https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e09&tv-show=wandavision-2021 . Transcript checked; footage not independently reviewed."
@@ -52,7 +51,6 @@
       "evidence": "observed",
       "participants": [
         "wv-hex-vision",
-        "wv-white-vision",
         "vision"
       ],
       "follows": [
@@ -70,9 +68,8 @@
       "location": "wv-library",
       "evidence": "observed",
       "participants": [
-        "wv-white-vision",
-        "wv-hex-vision",
-        "vision"
+        "vision",
+        "wv-hex-vision"
       ],
       "follows": [
         "wv-vision-memory-unlock"
@@ -89,7 +86,7 @@
       "location": "wv-library",
       "evidence": "observed",
       "participants": [
-        "wv-white-vision"
+        "vision"
       ],
       "follows": [
         "wv-white-self-identification"

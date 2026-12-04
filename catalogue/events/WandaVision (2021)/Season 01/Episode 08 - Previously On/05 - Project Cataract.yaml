@@ -11,26 +11,25 @@
       "evidence": "inferred",
       "participants": [
         "vision",
-        "wv-white-vision",
         "wv-hayward",
         "wv-sword"
       ],
       "follows": [
-        "wv-wanda-leaves-remains"
+        "wv-wanda-leaves-remains",
+        "iw-vision-death"
       ],
-      "notes": "Physical remains of vision; white-vision is a provisional referent for the activated agent. No branch identity or formal continuity decision."
+      "notes": "Editorial identity decision: the reconstructed body belongs to the original Vision, not a separately created entity. The precise reconstruction interval remains unknown."
     },
     {
       "id": "wv-white-activation",
       "type": "activation",
-      "name": "Hayward activates White Vision",
-      "description": "S.W.O.R.D. uses energy from the damaged drone to activate its reassembled weapon.",
+      "name": "S.W.O.R.D. reactivates Vision as White Vision",
+      "description": "S.W.O.R.D. uses residual energy from the damaged drone to reactivate Vision's reconstructed body. His memories remain inaccessible and his initial behaviour is constrained by Hayward's programming.",
       "time": "2023",
       "universe": "sacred",
       "location": "wv-sword-base",
       "evidence": "observed",
       "participants": [
-        "wv-white-vision",
         "vision",
         "wv-hayward",
         "wv-attack-drone"
@@ -38,7 +37,8 @@
       "follows": [
         "wv-vision-reassembly",
         "wv-wanda-drone-exit"
-      ]
+      ],
+      "notes": "Reactivation of the existing entity vision, not a second creation. Identity is independent of memory access."
     },
     {
       "id": "wv-white-mission",
@@ -50,7 +50,7 @@
       "location": "wv-sword-base",
       "evidence": "inferred",
       "participants": [
-        "wv-white-vision",
+        "vision",
         "wv-hayward",
         "wanda-maximoff",
         "wv-hex-vision"

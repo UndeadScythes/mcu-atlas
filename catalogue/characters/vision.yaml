@@ -4,5 +4,14 @@
   "name": "Vision",
   "universe": "sacred",
   "creation": "aou-vision-awakening",
-  "death": "iw-vision-death"
+  "death": "iw-vision-death",
+  "description": "Synthezoid awakened in 2015 and killed by Thanos in 2018; his physical remains are reconstructed and reactivated by S.W.O.R.D. in 2023 as White Vision. The independently manifested Hex Vision is a distinct individual.",
+  "aliases": [
+    "White Vision"
+  ],
+  "metadata": {
+    "editorialNotes": [
+      "Approved identity continuity: wv-white-vision merged into vision. Death in 2018 remains a historical occurrence, not a permanent end of referential identity; wv-white-activation records reactivation. Current worldline renderer assumes a single terminal death boundary; non-contiguous active intervals remain a projection limitation."
+    ]
+  }
 }

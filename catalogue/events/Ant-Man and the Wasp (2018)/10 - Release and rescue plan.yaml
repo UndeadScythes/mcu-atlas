@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "id": "amw-pym-detention",
+      "type": "imprisonment",
+      "description": "Hank and Hope are held by the FBI.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-fbi-office",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "smh-fbi"
+      ],
+      "follows": [
+        "amw-pym-arrest"
+      ]
+    },
+    {
+      "id": "amw-cassie-encouragement",
+      "type": "discussion",
+      "description": "Cassie encourages Scott to help Hope.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "cassie-lang",
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-woo-home-inspection"
+      ]
+    },
+    {
+      "id": "amw-scott-rescue-mission",
+      "type": "journey",
+      "description": "Scott travels to help the detained pair.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-fbi-office",
+      "participants": [
+        "scott-lang",
+        "amw-scott-suit"
+      ],
+      "follows": [
+        "amw-cassie-encouragement"
+      ]
+    },
+    {
+      "id": "amw-pym-escape",
+      "type": "escape",
+      "description": "Scott helps Hank and Hope escape custody.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-fbi-office",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-pym-detention",
+        "amw-scott-rescue-mission"
+      ]
+    },
+    {
+      "id": "amw-lab-tracking",
+      "type": "investigation",
+      "description": "The team locates the stolen laboratory using Hank's tracker.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "pym-portable-laboratory",
+        "amw-lab-tracker"
+      ],
+      "follows": [
+        "amw-pym-escape",
+        "amw-lab-tracker-installation"
+      ]
+    },
+    {
+      "id": "amw-rescue-plan",
+      "type": "planning",
+      "description": "They plan to distract Ava while Hank enters the Quantum Realm.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "janet-van-dyne",
+        "ava-starr",
+        "amw-quantum-pod"
+      ],
+      "follows": [
+        "amw-lab-tracking"
+      ]
+    },
+    {
+      "id": "amw-lab-infiltration",
+      "type": "entry",
+      "description": "The trio approaches and enters the laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-rescue-plan"
+      ]
+    },
+    {
+      "id": "amw-ava-diversion",
+      "type": "combat",
+      "description": "Hope and Scott confront Ava.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-lab-infiltration"
+      ]
+    },
+    {
+      "id": "amw-pod-preparation",
+      "type": "preparation",
+      "description": "Hank prepares the pod.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "amw-quantum-pod",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-lab-infiltration"
+      ]
+    },
+    {
+      "id": "amw-hank-quantum-entry",
+      "type": "journey",
+      "description": "Hank enters the Quantum Realm in the pod.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "hank-pym",
+        "amw-quantum-pod",
+        "quantum-realm",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-pod-preparation"
+      ]
+    }
+  ]
+}

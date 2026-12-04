@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "id": "amw-home-adventure",
+      "type": "play",
+      "description": "Scott and Cassie play an imaginary heist in the house.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "scott-lang",
+        "cassie-lang"
+      ]
+    },
+    {
+      "id": "amw-monitor-alarm",
+      "type": "activation",
+      "description": "Scott's ankle monitor triggers an alarm when he crosses the permitted boundary.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "scott-lang",
+        "amw-ankle-monitor"
+      ],
+      "follows": [
+        "amw-home-adventure"
+      ]
+    },
+    {
+      "id": "amw-woo-inspection",
+      "type": "inspection",
+      "description": "Woo and other agents inspect Scott's house.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "amw-jimmy-woo",
+        "scott-lang",
+        "cassie-lang",
+        "smh-fbi"
+      ],
+      "follows": [
+        "amw-monitor-alarm"
+      ]
+    },
+    {
+      "id": "amw-house-arrest-warning",
+      "type": "warning",
+      "description": "Woo explains the restrictions and consequences of a violation.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "amw-jimmy-woo",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "follows": [
+        "amw-woo-inspection"
+      ]
+    },
+    {
+      "id": "amw-cassie-departure",
+      "type": "departure",
+      "description": "Cassie leaves with her family.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "cassie-lang",
+        "maggie-lang",
+        "jim-paxton",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-woo-inspection"
+      ]
+    },
+    {
+      "id": "amw-business-work",
+      "type": "work",
+      "description": "Scott and Luis work on a security proposal.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "scott-lang",
+        "luis",
+        "amw-x-con"
+      ]
+    },
+    {
+      "id": "amw-tunnel-test",
+      "type": "experiment",
+      "description": "Hank and Hope briefly open their tunnel before it overloads.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "pym-portable-laboratory",
+        "amw-quantum-tunnel"
+      ]
+    },
+    {
+      "id": "amw-janet-message",
+      "type": "experience",
+      "description": "Scott experiences a dream-like memory of Janet playing hide-and-seek with young Hope.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "scott-lang",
+        "janet-van-dyne",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-tunnel-test"
+      ]
+    },
+    {
+      "id": "amw-scott-call",
+      "type": "communication",
+      "description": "Scott contacts Hank about the experience.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "amw-janet-message"
+      ]
+    },
+    {
+      "id": "amw-hope-intervention",
+      "type": "intervention",
+      "description": "Hope removes Scott from his house to discuss the message.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-scott-call"
+      ]
+    },
+    {
+      "id": "amw-monitor-removal",
+      "type": "decoupling",
+      "description": "Hope removes Scott's ankle monitor.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-ankle-monitor"
+      ],
+      "follows": [
+        "amw-hope-intervention"
+      ],
+      "version": 1,
+      "parent": "scott-lang",
+      "child": "amw-ankle-monitor"
+    },
+    {
+      "id": "amw-ant-monitor-attachment",
+      "type": "combination",
+      "description": "Hope fits the monitor to a large ant as a decoy.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "hope-van-dyne",
+        "amw-decoy-ant",
+        "amw-ankle-monitor"
+      ],
+      "follows": [
+        "amw-monitor-removal"
+      ],
+      "version": 1,
+      "parent": "amw-decoy-ant",
+      "child": "amw-ankle-monitor"
+    },
+    {
+      "id": "amw-ant-decoy",
+      "type": "deception",
+      "description": "The ant imitates Scott's home routine.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "amw-decoy-ant",
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-ant-monitor-attachment"
+      ]
+    },
+    {
+      "id": "amw-scott-awakening",
+      "type": "awakening",
+      "description": "Scott wakes in a vehicle with Hope.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-hope-intervention"
+      ]
+    },
+    {
+      "id": "amw-hope-grievance",
+      "type": "discussion",
+      "description": "Hope explains the consequences of Scott's actions.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-scott-awakening"
+      ]
+    },
+    {
+      "id": "amw-laboratory-arrival",
+      "type": "arrival",
+      "description": "Hope takes Scott to the portable laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "hank-pym",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-hope-grievance"
+      ]
+    }
+  ]
+}

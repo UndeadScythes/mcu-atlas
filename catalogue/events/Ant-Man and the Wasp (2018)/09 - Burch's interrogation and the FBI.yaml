@@ -1,0 +1,225 @@
+{
+  "events": [
+    {
+      "id": "amw-burch-office-arrival",
+      "type": "arrival",
+      "description": "Burch and his associates confront Scott's business partners.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-x-con-office",
+      "participants": [
+        "amw-sonny-burch",
+        "amw-burch-crew",
+        "luis",
+        "dave",
+        "kurt"
+      ]
+    },
+    {
+      "id": "amw-serum-administration",
+      "type": "intervention",
+      "description": "Burch's crew administers a substance intended to compel truthful answers.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-x-con-office",
+      "participants": [
+        "amw-uzman",
+        "luis"
+      ],
+      "follows": [
+        "amw-burch-office-arrival"
+      ]
+    },
+    {
+      "id": "amw-luis-account",
+      "type": "account",
+      "description": "Luis recounts Scott's recent history during the interrogation.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-x-con-office",
+      "participants": [
+        "luis",
+        "amw-sonny-burch",
+        "amw-burch-crew",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-serum-administration"
+      ]
+    },
+    {
+      "id": "amw-lab-location-disclosure",
+      "type": "disclosure",
+      "description": "Burch obtains information enabling him to locate the laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-x-con-office",
+      "participants": [
+        "luis",
+        "amw-sonny-burch",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-luis-account"
+      ]
+    },
+    {
+      "id": "amw-fbi-tip",
+      "type": "communication",
+      "description": "Burch contacts his FBI connection with information about the fugitives.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-x-con-office",
+      "participants": [
+        "amw-sonny-burch",
+        "amw-stoltz",
+        "smh-fbi"
+      ],
+      "follows": [
+        "amw-lab-location-disclosure"
+      ]
+    },
+    {
+      "id": "amw-luis-warning",
+      "type": "communication",
+      "description": "Luis warns Scott about the danger to his house-arrest cover.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-x-con-office",
+      "participants": [
+        "luis",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-fbi-tip"
+      ]
+    },
+    {
+      "id": "amw-ava-cassie-threat",
+      "type": "proposal",
+      "description": "Ava suggests using Cassie as leverage.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "ava-starr",
+        "amw-bill-foster",
+        "cassie-lang",
+        "scott-lang"
+      ]
+    },
+    {
+      "id": "amw-foster-objection",
+      "type": "decision",
+      "description": "Foster refuses to permit harm to Cassie.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "amw-bill-foster",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-ava-cassie-threat"
+      ]
+    },
+    {
+      "id": "amw-scott-home-return",
+      "type": "journey",
+      "description": "Scott rushes home to preserve his cover.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-luis-warning"
+      ]
+    },
+    {
+      "id": "amw-ant-monitor-removal",
+      "type": "decoupling",
+      "description": "The monitor is removed from the decoy ant.",
+      "evidence": "inferred",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "amw-decoy-ant",
+        "amw-ankle-monitor",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-scott-home-return"
+      ],
+      "version": 1,
+      "parent": "amw-decoy-ant",
+      "child": "amw-ankle-monitor"
+    },
+    {
+      "id": "amw-monitor-restoration",
+      "type": "combination",
+      "description": "Scott restores the monitor to his ankle.",
+      "evidence": "inferred",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "scott-lang",
+        "amw-ankle-monitor"
+      ],
+      "follows": [
+        "amw-ant-monitor-removal"
+      ],
+      "version": 1,
+      "parent": "scott-lang",
+      "child": "amw-ankle-monitor"
+    },
+    {
+      "id": "amw-woo-home-inspection",
+      "type": "inspection",
+      "description": "Woo checks Scott's presence at home.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "amw-jimmy-woo",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-monitor-restoration"
+      ]
+    },
+    {
+      "id": "amw-pym-arrest",
+      "type": "arrest",
+      "description": "Agents arrest Hank and Hope at the laboratory site.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-lab-site",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "smh-fbi",
+        "amw-jimmy-woo"
+      ],
+      "follows": [
+        "amw-fbi-tip"
+      ]
+    },
+    {
+      "id": "amw-second-lab-theft",
+      "type": "theft",
+      "description": "Ava takes the laboratory after the agents intervene.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-lab-site",
+      "participants": [
+        "ava-starr",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-pym-arrest"
+      ]
+    }
+  ]
+}

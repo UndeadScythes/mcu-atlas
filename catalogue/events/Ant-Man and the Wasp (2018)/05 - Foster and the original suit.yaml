@@ -1,0 +1,232 @@
+{
+  "events": [
+    {
+      "id": "amw-foster-visit",
+      "type": "meeting",
+      "description": "The trio seeks help from Hank's former colleague Bill Foster.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-foster-university",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-bill-foster"
+      ],
+      "follows": [
+        "amw-lab-loss-realisation"
+      ]
+    },
+    {
+      "id": "amw-goliath-account",
+      "type": "account",
+      "description": "Foster and Hank discuss earlier enlargement research and Foster's experience.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-foster-university",
+      "participants": [
+        "amw-bill-foster",
+        "hank-pym",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-foster-visit"
+      ]
+    },
+    {
+      "id": "amw-goliath-research",
+      "type": "research",
+      "description": "Foster and Hank participated in research into human enlargement.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "amw-bill-foster",
+        "hank-pym",
+        "shield"
+      ]
+    },
+    {
+      "id": "amw-tracking-method",
+      "type": "disclosure",
+      "description": "Foster suggests using the original suit's regulator to find the laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-foster-university",
+      "participants": [
+        "amw-bill-foster",
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-foster-visit"
+      ]
+    },
+    {
+      "id": "amw-woo-university-arrival",
+      "type": "arrival",
+      "description": "Woo and his agents arrive at the university.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-foster-university",
+      "participants": [
+        "amw-jimmy-woo",
+        "smh-fbi"
+      ],
+      "follows": [
+        "amw-foster-visit"
+      ]
+    },
+    {
+      "id": "amw-foster-cover",
+      "type": "deception",
+      "description": "Foster avoids revealing Hank's presence.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-foster-university",
+      "participants": [
+        "amw-bill-foster",
+        "amw-jimmy-woo",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-woo-university-arrival"
+      ]
+    },
+    {
+      "id": "amw-original-suit-disclosure",
+      "type": "disclosure",
+      "description": "Scott admits the earlier suit was not destroyed and reveals where it is hidden.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-foster-university",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "ant-man-suit"
+      ],
+      "follows": [
+        "amw-tracking-method"
+      ],
+      "notes": "Continuity with the suit used in Germany requires review."
+    },
+    {
+      "id": "amw-school-journey",
+      "type": "journey",
+      "description": "The trio travels to Cassie's school.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-elementary-school",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-original-suit-disclosure"
+      ]
+    },
+    {
+      "id": "amw-suit-malfunction",
+      "type": "failure",
+      "description": "Scott's new suit fails to regulate his size normally.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-elementary-school",
+      "participants": [
+        "scott-lang",
+        "amw-scott-suit"
+      ],
+      "follows": [
+        "amw-school-journey"
+      ]
+    },
+    {
+      "id": "amw-trophy-recovery",
+      "type": "recovery",
+      "description": "Scott retrieves the trophy containing his hidden suit.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-elementary-school",
+      "participants": [
+        "scott-lang",
+        "ant-man-suit",
+        "amw-school-trophy"
+      ],
+      "follows": [
+        "amw-suit-malfunction"
+      ]
+    },
+    {
+      "id": "amw-regulator-tracking",
+      "type": "investigation",
+      "description": "They locate the missing laboratory using the recovered equipment.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "ant-man-suit",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-trophy-recovery"
+      ]
+    },
+    {
+      "id": "amw-ghost-hideout-arrival",
+      "type": "arrival",
+      "description": "The trio reaches Ava's hideout.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-regulator-tracking"
+      ]
+    },
+    {
+      "id": "amw-ghost-capture",
+      "type": "capture",
+      "description": "Ava incapacitates and restrains the intruders.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "ava-starr",
+        "scott-lang",
+        "hope-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-ghost-hideout-arrival"
+      ]
+    },
+    {
+      "id": "amw-ava-identity-disclosure",
+      "type": "disclosure",
+      "description": "Ava reveals her identity and Foster's involvement.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "ava-starr",
+        "amw-bill-foster",
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-ghost-capture"
+      ]
+    }
+  ]
+}

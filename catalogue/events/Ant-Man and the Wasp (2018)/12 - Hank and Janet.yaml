@@ -1,0 +1,211 @@
+{
+  "events": [
+    {
+      "id": "amw-hank-descent",
+      "type": "journey",
+      "description": "Hank travels deeper into the Quantum Realm.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "hank-pym",
+        "amw-quantum-pod",
+        "quantum-realm"
+      ],
+      "follows": [
+        "amw-hank-quantum-entry"
+      ]
+    },
+    {
+      "id": "amw-quantum-hazard",
+      "type": "encounter",
+      "description": "Hank encounters unfamiliar organisms and environmental hazards.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "hank-pym",
+        "amw-quantum-pod"
+      ],
+      "follows": [
+        "amw-hank-descent"
+      ]
+    },
+    {
+      "id": "amw-wasteland-arrival",
+      "type": "arrival",
+      "description": "Hank reaches the region indicated by Janet.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-quantum-wasteland",
+      "participants": [
+        "hank-pym",
+        "amw-quantum-pod",
+        "amw-janet-coordinates"
+      ],
+      "follows": [
+        "amw-hank-descent"
+      ]
+    },
+    {
+      "id": "amw-hank-perceptual-distress",
+      "type": "experience",
+      "description": "Hank suffers disorientation during the expedition.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-quantum-wasteland",
+      "participants": [
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-wasteland-arrival"
+      ]
+    },
+    {
+      "id": "amw-janet-assistance",
+      "type": "intervention",
+      "description": "Janet finds Hank and helps him regain awareness.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-quantum-wasteland",
+      "participants": [
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-hank-perceptual-distress"
+      ]
+    },
+    {
+      "id": "amw-pym-reunion",
+      "type": "meeting",
+      "description": "Hank and Janet reunite.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-quantum-wasteland",
+      "participants": [
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-janet-assistance"
+      ]
+    },
+    {
+      "id": "amw-janet-change-account",
+      "type": "account",
+      "description": "Janet explains that surviving in the realm changed her.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-pym-reunion"
+      ]
+    },
+    {
+      "id": "amw-return-preparation",
+      "type": "preparation",
+      "description": "The pair prepare to return in the pod.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne",
+        "amw-quantum-pod"
+      ],
+      "follows": [
+        "amw-pym-reunion"
+      ]
+    },
+    {
+      "id": "amw-energy-extraction",
+      "type": "intervention",
+      "description": "Ava attempts to draw energy from Janet through the tunnel.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "ava-starr",
+        "janet-van-dyne",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-lab-enlargement-final"
+      ]
+    },
+    {
+      "id": "amw-janet-distress",
+      "type": "injury",
+      "description": "Janet experiences distress during the extraction.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "janet-van-dyne",
+        "ava-starr",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-energy-extraction"
+      ],
+      "causedBy": [
+        "amw-energy-extraction"
+      ]
+    },
+    {
+      "id": "amw-extraction-interruption",
+      "type": "intervention",
+      "description": "Hope and Scott intervene to stop Ava.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-energy-extraction"
+      ]
+    },
+    {
+      "id": "amw-quantum-return",
+      "type": "journey",
+      "description": "Hank and Janet return to ordinary scale.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne",
+        "amw-quantum-pod",
+        "quantum-realm"
+      ],
+      "follows": [
+        "amw-return-preparation",
+        "amw-extraction-interruption"
+      ]
+    },
+    {
+      "id": "amw-hope-janet-reunion",
+      "type": "meeting",
+      "description": "Hope reunites with her mother.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-quantum-return"
+      ]
+    }
+  ]
+}

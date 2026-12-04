@@ -1,0 +1,220 @@
+{
+  "events": [
+    {
+      "id": "amw-burch-restraint",
+      "type": "capture",
+      "description": "Scott's associates incapacitate Burch and his men.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "luis",
+        "dave",
+        "kurt",
+        "amw-sonny-burch",
+        "amw-burch-crew"
+      ],
+      "follows": [
+        "amw-vehicle-pursuit"
+      ]
+    },
+    {
+      "id": "amw-serum-reversal",
+      "type": "intervention",
+      "description": "Burch's crew are given their own interrogation substance.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "luis",
+        "dave",
+        "kurt",
+        "amw-sonny-burch",
+        "amw-burch-crew"
+      ],
+      "follows": [
+        "amw-burch-restraint"
+      ]
+    },
+    {
+      "id": "amw-burch-confession",
+      "type": "confession",
+      "description": "Burch and his associates admit criminal activity.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "amw-sonny-burch",
+        "amw-burch-crew",
+        "smh-fbi"
+      ],
+      "follows": [
+        "amw-serum-reversal"
+      ]
+    },
+    {
+      "id": "amw-burch-arrest",
+      "type": "arrest",
+      "description": "Burch and his associates are taken into custody.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "amw-sonny-burch",
+        "amw-burch-crew",
+        "smh-fbi"
+      ],
+      "follows": [
+        "amw-burch-confession"
+      ]
+    },
+    {
+      "id": "amw-janet-ava-contact",
+      "type": "intervention",
+      "description": "Janet voluntarily transfers energy to Ava through physical contact.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "janet-van-dyne",
+        "ava-starr",
+        "amw-bill-foster"
+      ],
+      "follows": [
+        "amw-hope-janet-reunion"
+      ]
+    },
+    {
+      "id": "amw-ava-stabilisation",
+      "type": "recovery",
+      "description": "Ava's immediate phasing and pain subside.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "ava-starr",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "amw-janet-ava-contact"
+      ],
+      "causedBy": [
+        "amw-janet-ava-contact"
+      ],
+      "notes": "Temporary improvement, not definitive cure."
+    },
+    {
+      "id": "amw-ava-flight",
+      "type": "departure",
+      "description": "Ava and Foster leave to avoid arrest.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "ava-starr",
+        "amw-bill-foster"
+      ],
+      "follows": [
+        "amw-ava-stabilisation"
+      ]
+    },
+    {
+      "id": "amw-scott-final-return",
+      "type": "journey",
+      "description": "Scott returns home before his house arrest ends.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-ava-stabilisation"
+      ]
+    },
+    {
+      "id": "amw-house-arrest-end",
+      "type": "release",
+      "description": "Woo confirms the house-arrest period has ended.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "amw-jimmy-woo",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-scott-final-return"
+      ]
+    },
+    {
+      "id": "amw-monitor-final-removal",
+      "type": "decoupling",
+      "description": "The ankle monitor is removed at the end of the sentence.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "participants": [
+        "amw-jimmy-woo",
+        "scott-lang",
+        "amw-ankle-monitor"
+      ],
+      "follows": [
+        "amw-house-arrest-end"
+      ],
+      "version": 1,
+      "parent": "scott-lang",
+      "child": "amw-ankle-monitor",
+      "notes": "Intervening monitor removal and restoration boundaries require footage review."
+    },
+    {
+      "id": "amw-x-con-success",
+      "type": "agreement",
+      "description": "The business secures a significant client.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-x-con-office",
+      "participants": [
+        "luis",
+        "dave",
+        "kurt",
+        "scott-lang",
+        "amw-x-con"
+      ],
+      "follows": [
+        "amw-burch-arrest"
+      ]
+    },
+    {
+      "id": "amw-pym-beach-house",
+      "type": "placement",
+      "description": "Hank and Janet enlarge a house at the beach.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-beach",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "amw-hope-janet-reunion"
+      ]
+    },
+    {
+      "id": "amw-family-drive-in",
+      "type": "leisure",
+      "description": "Scott, Hope and Cassie watch a film together at miniature scale.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-drive-in",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "cassie-lang"
+      ],
+      "follows": [
+        "amw-house-arrest-end"
+      ]
+    }
+  ]
+}

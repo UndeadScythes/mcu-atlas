@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "id": "amw-burch-intervention",
+      "type": "interception",
+      "description": "Burch intervenes to seize the laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "amw-sonny-burch",
+        "amw-burch-crew",
+        "hope-van-dyne",
+        "scott-lang",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-ava-diversion"
+      ]
+    },
+    {
+      "id": "amw-lab-miniaturisation-chase",
+      "type": "transformation",
+      "description": "The laboratory is reduced to portable size during the struggle.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "pym-portable-laboratory",
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-sonny-burch"
+      ],
+      "follows": [
+        "amw-burch-intervention"
+      ]
+    },
+    {
+      "id": "amw-vehicle-pursuit",
+      "type": "pursuit",
+      "description": "The parties pursue the laboratory across San Francisco using size-changing vehicles.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-sonny-burch",
+        "amw-burch-crew",
+        "pym-portable-laboratory",
+        "amw-vehicle-case"
+      ],
+      "follows": [
+        "amw-lab-miniaturisation-chase"
+      ]
+    },
+    {
+      "id": "amw-vehicle-resizing",
+      "type": "transformation",
+      "description": "Hope enlarges and shrinks vehicles during the pursuit.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "hope-van-dyne",
+        "amw-vehicle-case"
+      ],
+      "follows": [
+        "amw-vehicle-pursuit"
+      ]
+    },
+    {
+      "id": "amw-luis-assistance",
+      "type": "intervention",
+      "description": "Luis assists Scott and Hope in the chase.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "luis",
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-van"
+      ],
+      "follows": [
+        "amw-vehicle-pursuit"
+      ]
+    },
+    {
+      "id": "amw-luis-vehicle-resizing",
+      "type": "transformation",
+      "description": "Luis drives a vehicle as its size changes.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "luis",
+        "amw-van"
+      ],
+      "follows": [
+        "amw-luis-assistance"
+      ]
+    },
+    {
+      "id": "amw-ava-pursuit",
+      "type": "pursuit",
+      "description": "Ava pursues the laboratory using her phasing ability.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "ava-starr",
+        "pym-portable-laboratory",
+        "amw-ghost-suit"
+      ],
+      "follows": [
+        "amw-vehicle-pursuit"
+      ]
+    },
+    {
+      "id": "amw-scott-enlargement",
+      "type": "transformation",
+      "description": "Scott enlarges himself to intercept the fleeing laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "scott-lang",
+        "amw-scott-suit"
+      ],
+      "follows": [
+        "amw-vehicle-pursuit"
+      ]
+    },
+    {
+      "id": "amw-burch-lab-seizure",
+      "type": "theft",
+      "description": "Burch obtains the portable laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "amw-sonny-burch",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-vehicle-pursuit"
+      ]
+    },
+    {
+      "id": "amw-burch-ferry-escape",
+      "type": "escape",
+      "description": "Burch attempts to escape by boat.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-pier",
+      "participants": [
+        "amw-sonny-burch",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-burch-lab-seizure"
+      ]
+    },
+    {
+      "id": "amw-giant-scott-interception",
+      "type": "interception",
+      "description": "Scott enlarges to intercept Burch and recover the lab at the waterfront.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-pier",
+      "participants": [
+        "scott-lang",
+        "amw-sonny-burch",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-burch-ferry-escape"
+      ]
+    },
+    {
+      "id": "amw-giant-scott-exhaustion",
+      "type": "injury",
+      "description": "Scott loses consciousness after sustained enlargement.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-pier",
+      "participants": [
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-giant-scott-interception"
+      ]
+    },
+    {
+      "id": "amw-hope-water-rescue",
+      "type": "rescue",
+      "description": "Hope rescues Scott from the water.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-pier",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-giant-scott-exhaustion"
+      ]
+    },
+    {
+      "id": "amw-scott-reduction",
+      "type": "transformation",
+      "description": "Scott returns to ordinary size.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-pier",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "amw-scott-suit"
+      ],
+      "follows": [
+        "amw-hope-water-rescue"
+      ]
+    },
+    {
+      "id": "amw-ava-lab-recovery",
+      "type": "recovery",
+      "description": "Ava regains the laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "ava-starr",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-giant-scott-interception"
+      ]
+    },
+    {
+      "id": "amw-lab-enlargement-final",
+      "type": "transformation",
+      "description": "The laboratory is enlarged again to access the tunnel.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "participants": [
+        "ava-starr",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-ava-lab-recovery"
+      ]
+    }
+  ]
+}

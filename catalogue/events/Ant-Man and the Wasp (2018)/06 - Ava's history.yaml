@@ -1,0 +1,289 @@
+{
+  "events": [
+    {
+      "id": "amw-starr-research",
+      "type": "research",
+      "description": "Elihas Starr worked with Pym and Foster on quantum research at SHIELD.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "amw-elihas-starr",
+        "hank-pym",
+        "amw-bill-foster",
+        "shield"
+      ]
+    },
+    {
+      "id": "amw-starr-dismissal",
+      "type": "dismissal",
+      "description": "Ava recounts Pym's role in her father's dismissal.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "amw-elihas-starr",
+        "hank-pym",
+        "shield"
+      ],
+      "follows": [
+        "amw-starr-research"
+      ]
+    },
+    {
+      "id": "amw-starr-private-experiment",
+      "type": "experiment",
+      "description": "Elihas continues his research independently.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "amw-starr-lab",
+      "participants": [
+        "amw-elihas-starr"
+      ],
+      "follows": [
+        "amw-starr-dismissal"
+      ]
+    },
+    {
+      "id": "amw-starr-instability",
+      "type": "failure",
+      "description": "Elihas's apparatus becomes unstable.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "amw-starr-lab",
+      "participants": [
+        "amw-elihas-starr"
+      ],
+      "follows": [
+        "amw-starr-private-experiment"
+      ]
+    },
+    {
+      "id": "amw-starr-evacuation",
+      "type": "attempt",
+      "description": "Elihas urges his family to flee while Ava returns to him.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "amw-starr-lab",
+      "participants": [
+        "amw-elihas-starr",
+        "amw-catherine-starr",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-starr-instability"
+      ]
+    },
+    {
+      "id": "amw-starr-explosion",
+      "type": "explosion",
+      "description": "The experiment explodes with the family nearby.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "amw-starr-lab",
+      "participants": [
+        "ava-starr",
+        "amw-elihas-starr",
+        "amw-catherine-starr"
+      ],
+      "follows": [
+        "amw-starr-evacuation"
+      ]
+    },
+    {
+      "id": "amw-elihas-death",
+      "type": "death",
+      "description": "Elihas dies in the accident.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "amw-starr-lab",
+      "participants": [
+        "amw-elihas-starr"
+      ],
+      "follows": [
+        "amw-starr-explosion"
+      ],
+      "causedBy": [
+        "amw-starr-explosion"
+      ]
+    },
+    {
+      "id": "amw-catherine-death",
+      "type": "death",
+      "description": "Catherine dies in the accident.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "amw-starr-lab",
+      "participants": [
+        "amw-catherine-starr"
+      ],
+      "follows": [
+        "amw-starr-explosion"
+      ],
+      "causedBy": [
+        "amw-starr-explosion"
+      ]
+    },
+    {
+      "id": "amw-ava-disequilibrium",
+      "type": "injury",
+      "description": "Ava survives but develops molecular instability and involuntary phasing.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "amw-starr-lab",
+      "participants": [
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-starr-explosion"
+      ],
+      "causedBy": [
+        "amw-starr-explosion"
+      ]
+    },
+    {
+      "id": "amw-foster-anomaly-response",
+      "type": "investigation",
+      "description": "Foster responds to a report of the accident in Argentina.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "amw-bill-foster",
+        "ava-starr",
+        "shield"
+      ],
+      "follows": [
+        "amw-starr-explosion"
+      ]
+    },
+    {
+      "id": "amw-foster-ava-meeting",
+      "type": "meeting",
+      "description": "Foster introduces himself to the young Ava.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "amw-bill-foster",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-foster-anomaly-response"
+      ]
+    },
+    {
+      "id": "amw-ava-training",
+      "type": "training",
+      "description": "SHIELD trains Ava for covert operations.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "ava-starr",
+        "shield",
+        "amw-bill-foster"
+      ],
+      "follows": [
+        "amw-foster-ava-meeting"
+      ]
+    },
+    {
+      "id": "amw-ghost-suit-development",
+      "type": "development",
+      "description": "SHIELD develops a containment suit to help Ava control phasing.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "shield",
+        "ava-starr",
+        "amw-ghost-suit"
+      ],
+      "follows": [
+        "amw-ava-disequilibrium"
+      ]
+    },
+    {
+      "id": "amw-ghost-service",
+      "type": "service",
+      "description": "Ava performs covert operations in exchange for promised treatment.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "ava-starr",
+        "shield",
+        "amw-ghost-suit"
+      ],
+      "follows": [
+        "amw-ava-training",
+        "amw-ghost-suit-development"
+      ]
+    },
+    {
+      "id": "amw-foster-guardianship",
+      "type": "care",
+      "description": "Foster takes Ava in after SHIELD collapses.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "amw-bill-foster",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-ghost-service"
+      ]
+    },
+    {
+      "id": "amw-stabilisation-chamber-development",
+      "type": "development",
+      "description": "Foster develops a chamber intended to slow Ava's deterioration.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "amw-bill-foster",
+        "ava-starr",
+        "amw-ghost-chamber"
+      ],
+      "follows": [
+        "amw-foster-guardianship"
+      ]
+    },
+    {
+      "id": "amw-ava-pym-surveillance",
+      "type": "surveillance",
+      "description": "Ava monitors Pym's work after Foster discourages revenge.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "ava-starr",
+        "amw-bill-foster",
+        "hank-pym",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-foster-guardianship"
+      ]
+    },
+    {
+      "id": "amw-tunnel-discovery",
+      "type": "discovery",
+      "description": "Ava discovers the tunnel project and informs Foster.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "ava-starr",
+        "amw-bill-foster",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-ava-pym-surveillance"
+      ]
+    }
+  ]
+}

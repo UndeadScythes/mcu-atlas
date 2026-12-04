@@ -1,0 +1,180 @@
+{
+  "events": [
+    {
+      "id": "amw-tunnel-preparation",
+      "type": "preparation",
+      "description": "The team prepares the improved tunnel.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "amw-quantum-tunnel",
+        "amw-tunnel-component"
+      ],
+      "follows": [
+        "amw-lab-restoration",
+        "amw-component-recovery"
+      ]
+    },
+    {
+      "id": "amw-stable-tunnel-test",
+      "type": "experiment",
+      "description": "They attempt to activate the tunnel.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-tunnel-preparation"
+      ]
+    },
+    {
+      "id": "amw-janet-mediated-contact",
+      "type": "communication",
+      "description": "Janet communicates through Scott using his voice and body.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "janet-van-dyne",
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-stable-tunnel-test"
+      ],
+      "notes": "Mechanism uncertain: communication through Scott is depicted; no confirmed consciousness displacement or bodily journey."
+    },
+    {
+      "id": "amw-janet-recognition",
+      "type": "recognition",
+      "description": "Hank and Hope recognise Janet through her knowledge and mannerisms.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-janet-mediated-contact"
+      ]
+    },
+    {
+      "id": "amw-tunnel-correction",
+      "type": "intervention",
+      "description": "Janet guides correction of the tunnel's settings.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "janet-van-dyne",
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-janet-mediated-contact"
+      ]
+    },
+    {
+      "id": "amw-signal-triangulation",
+      "type": "investigation",
+      "description": "They locate Janet by tracing her signal.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "janet-van-dyne",
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "amw-janet-coordinates"
+      ],
+      "follows": [
+        "amw-tunnel-correction"
+      ]
+    },
+    {
+      "id": "amw-coordinates-disclosure",
+      "type": "disclosure",
+      "description": "Janet specifies where she can be found.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "janet-van-dyne",
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-janet-coordinates"
+      ],
+      "follows": [
+        "amw-signal-triangulation"
+      ]
+    },
+    {
+      "id": "amw-alignment-warning",
+      "type": "warning",
+      "description": "Janet describes a two-hour opportunity before a lengthy period of unfavourable conditions.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "janet-van-dyne",
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "quantum-realm"
+      ],
+      "follows": [
+        "amw-coordinates-disclosure"
+      ],
+      "notes": "Reported local conditions; no calendar conversion asserted."
+    },
+    {
+      "id": "amw-scott-awareness-return",
+      "type": "experience",
+      "description": "Scott resumes ordinary interaction after Janet's communication ends.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "scott-lang",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "amw-alignment-warning"
+      ]
+    },
+    {
+      "id": "amw-rescue-preparation",
+      "type": "preparation",
+      "description": "The team prepares the expedition.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-quantum-pod",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-scott-awareness-return"
+      ]
+    }
+  ]
+}

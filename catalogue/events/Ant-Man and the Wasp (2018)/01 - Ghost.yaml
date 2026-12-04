@@ -6,9 +6,16 @@
       "description": "Ava confronts Hope during the encounter involving Sonny Burch and his associates.",
       "participants": [
         "ava-starr",
-        "hope-van-dyne"
+        "hope-van-dyne",
+        "wasp-prototype-suit",
+        "amw-ghost-suit"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "follows": [
+        "amw-wasp-combat"
+      ]
     },
     {
       "id": "amw-laboratory-theft",
@@ -16,9 +23,17 @@
       "description": "Ava takes the miniaturised laboratory.",
       "participants": [
         "ava-starr",
-        "pym-portable-laboratory"
+        "pym-portable-laboratory",
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "time": "2018",
+      "location": "san-francisco",
+      "follows": [
+        "amw-lab-miniaturisation"
+      ]
     }
   ]
 }

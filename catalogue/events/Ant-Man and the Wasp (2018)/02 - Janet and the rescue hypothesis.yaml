@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "id": "amw-janet-childhood-farewell",
+      "type": "farewell",
+      "description": "Janet and Hank leave young Hope before the mission on which Janet disappears.",
+      "evidence": "observed",
+      "time": "1987",
+      "location": "ant-man-pym-house",
+      "participants": [
+        "janet-van-dyne",
+        "hank-pym",
+        "hope-van-dyne"
+      ]
+    },
+    {
+      "id": "amw-hope-loss-disclosure",
+      "type": "communication",
+      "description": "Hank tells Hope Janet is not coming home.",
+      "evidence": "observed",
+      "time": "1987",
+      "location": "ant-man-pym-house",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "am-pym-janet-loss"
+      ]
+    },
+    {
+      "id": "amw-rescue-hypothesis",
+      "type": "discussion",
+      "description": "Hank explains how Scott's return revived hope of recovering Janet.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "scott-lang"
+      ],
+      "follows": [
+        "am-pym-janet-survival-possibility"
+      ]
+    },
+    {
+      "id": "amw-old-plan-revival",
+      "type": "planning",
+      "description": "Hank revisits plans to access the Quantum Realm.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-rescue-hypothesis"
+      ]
+    },
+    {
+      "id": "amw-house-arrest-agreement",
+      "type": "agreement",
+      "description": "Scott agrees to house arrest and subsequent probation after Civil War.",
+      "evidence": "reported",
+      "time": "2016",
+      "location": "unknown",
+      "participants": [
+        "scott-lang"
+      ],
+      "follows": [
+        "cw-raft-rescue"
+      ]
+    },
+    {
+      "id": "amw-pym-fugitives",
+      "type": "flight",
+      "description": "Hank and Hope go into hiding after Scott's use of their technology.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne"
+      ]
+    },
+    {
+      "id": "amw-wasp-suit-completion",
+      "type": "development",
+      "description": "The advanced Wasp suit is completed for Hope.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "wasp-prototype-suit"
+      ],
+      "follows": [
+        "am-wasp-prototype-completion-plan"
+      ],
+      "notes": "Continuity with earlier prototype provisional."
+    },
+    {
+      "id": "amw-x-con-establishment",
+      "type": "formation",
+      "description": "Scott and his associates establish a security business.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "san-francisco",
+      "participants": [
+        "scott-lang",
+        "luis",
+        "dave",
+        "kurt",
+        "amw-x-con"
+      ]
+    }
+  ]
+}

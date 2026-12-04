@@ -1,0 +1,192 @@
+{
+  "events": [
+    {
+      "id": "amw-ava-history-account",
+      "type": "account",
+      "description": "Ava and Foster recount her history and the progression of her condition.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "ava-starr",
+        "amw-bill-foster",
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-elihas-starr"
+      ],
+      "follows": [
+        "amw-ava-identity-disclosure"
+      ]
+    },
+    {
+      "id": "amw-cassie-call",
+      "type": "communication",
+      "description": "Cassie contacts Scott about missing sports equipment.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "cassie-lang",
+        "scott-lang"
+      ],
+      "follows": [
+        "amw-ava-history-account"
+      ]
+    },
+    {
+      "id": "amw-energy-extraction-proposal",
+      "type": "proposal",
+      "description": "Foster proposes using Janet's quantum energy to treat Ava.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "ava-starr",
+        "amw-bill-foster",
+        "hank-pym",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "amw-quantum-tunnel"
+      ],
+      "follows": [
+        "amw-ava-history-account"
+      ]
+    },
+    {
+      "id": "amw-hank-refusal",
+      "type": "decision",
+      "description": "Hank rejects the proposal because he believes it would kill Janet.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "hank-pym",
+        "amw-bill-foster",
+        "janet-van-dyne",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-energy-extraction-proposal"
+      ]
+    },
+    {
+      "id": "amw-foster-threat",
+      "type": "threat",
+      "description": "Foster threatens to expose Scott's violation unless they cooperate.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "amw-bill-foster",
+        "scott-lang",
+        "hank-pym",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-hank-refusal"
+      ]
+    },
+    {
+      "id": "amw-hank-feigned-illness",
+      "type": "deception",
+      "description": "Hank pretends to suffer a medical emergency.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "amw-bill-foster"
+      ],
+      "follows": [
+        "amw-foster-threat"
+      ]
+    },
+    {
+      "id": "amw-tin-opening",
+      "type": "intervention",
+      "description": "Foster opens a tin containing Pym's ants.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "amw-bill-foster",
+        "hank-pym",
+        "amw-tin",
+        "amw-lab-ants"
+      ],
+      "follows": [
+        "amw-hank-feigned-illness"
+      ]
+    },
+    {
+      "id": "amw-ant-enlargement",
+      "type": "transformation",
+      "description": "The ants enlarge and help free the captives.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "amw-lab-ants",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-tin-opening"
+      ]
+    },
+    {
+      "id": "amw-lab-recovery",
+      "type": "recovery",
+      "description": "The trio escapes with the portable laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-ghost-hideout",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-ant-enlargement"
+      ]
+    },
+    {
+      "id": "amw-lab-tracker-installation",
+      "type": "combination",
+      "description": "Hank places a tracker on the laboratory after recovering it.",
+      "evidence": "inferred",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "hank-pym",
+        "pym-portable-laboratory",
+        "amw-lab-tracker"
+      ],
+      "follows": [
+        "amw-lab-recovery"
+      ],
+      "version": 1,
+      "parent": "pym-portable-laboratory",
+      "child": "amw-lab-tracker",
+      "notes": "Exact installation point inferred from Hank's account."
+    },
+    {
+      "id": "amw-lab-restoration",
+      "type": "transformation",
+      "description": "Hank and Hope enlarge the recovered laboratory at a temporary site.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-lab-site",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-lab-recovery"
+      ]
+    }
+  ]
+}

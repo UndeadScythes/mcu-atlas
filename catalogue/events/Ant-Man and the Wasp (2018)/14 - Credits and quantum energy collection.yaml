@@ -1,0 +1,185 @@
+{
+  "events": [
+    {
+      "id": "amw-collection-plan",
+      "type": "planning",
+      "description": "The team plans to collect energy to continue supporting Ava.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-rooftop",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne",
+        "hope-van-dyne",
+        "scott-lang",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-ava-stabilisation"
+      ]
+    },
+    {
+      "id": "amw-portable-tunnel-setup",
+      "type": "preparation",
+      "description": "The team prepares a smaller quantum tunnel in a van.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-rooftop",
+      "participants": [
+        "hank-pym",
+        "janet-van-dyne",
+        "hope-van-dyne",
+        "scott-lang",
+        "amw-mini-tunnel"
+      ],
+      "follows": [
+        "amw-collection-plan"
+      ]
+    },
+    {
+      "id": "amw-janet-safety-warning",
+      "type": "warning",
+      "description": "Janet warns Scott about dangers in the Quantum Realm.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-rooftop",
+      "participants": [
+        "janet-van-dyne",
+        "scott-lang",
+        "quantum-realm"
+      ],
+      "follows": [
+        "amw-portable-tunnel-setup"
+      ]
+    },
+    {
+      "id": "amw-scott-second-entry",
+      "type": "journey",
+      "description": "Scott enters the Quantum Realm to collect energy.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "scott-lang",
+        "quantum-realm",
+        "amw-mini-tunnel",
+        "amw-quantum-container"
+      ],
+      "follows": [
+        "amw-janet-safety-warning"
+      ]
+    },
+    {
+      "id": "amw-energy-collection",
+      "type": "collection",
+      "description": "Scott collects quantum energy in a container.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "scott-lang",
+        "amw-quantum-container"
+      ],
+      "follows": [
+        "amw-scott-second-entry"
+      ]
+    },
+    {
+      "id": "amw-retrieval-request",
+      "type": "communication",
+      "description": "Scott requests retrieval after collecting the energy.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "janet-van-dyne",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-energy-collection"
+      ]
+    },
+    {
+      "id": "amw-pym-disintegration",
+      "type": "disappearance",
+      "description": "Hank turns to dust while Scott is in the Quantum Realm.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-rooftop",
+      "participants": [
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-scott-second-entry"
+      ],
+      "notes": "Cause and lifecycle status deferred to overlapping production."
+    },
+    {
+      "id": "amw-hope-disintegration",
+      "type": "disappearance",
+      "description": "Hope turns to dust while Scott is in the Quantum Realm.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-rooftop",
+      "participants": [
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "amw-scott-second-entry"
+      ],
+      "notes": "Cause and lifecycle status deferred to overlapping production."
+    },
+    {
+      "id": "amw-janet-disintegration",
+      "type": "disappearance",
+      "description": "Janet turns to dust while Scott is in the Quantum Realm.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-rooftop",
+      "participants": [
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "amw-scott-second-entry"
+      ],
+      "notes": "Cause and lifecycle status deferred to overlapping production."
+    },
+    {
+      "id": "amw-scott-stranding",
+      "type": "imprisonment",
+      "description": "Scott remains in the Quantum Realm when the retrieval team ceases responding.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "quantum-realm",
+      "participants": [
+        "scott-lang",
+        "quantum-realm"
+      ],
+      "follows": [
+        "amw-retrieval-request",
+        "amw-pym-disintegration",
+        "amw-hope-disintegration",
+        "amw-janet-disintegration"
+      ]
+    },
+    {
+      "id": "amw-emergency-broadcast",
+      "type": "communication",
+      "description": "An emergency broadcast plays in Scott's apparently empty home.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home"
+    },
+    {
+      "id": "amw-ant-drumming",
+      "type": "activity",
+      "description": "An enlarged ant continues playing the drums in Scott's home.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-scott-home",
+      "notes": "Identity relative to the decoy and previously enlarged ant unconfirmed."
+    }
+  ]
+}

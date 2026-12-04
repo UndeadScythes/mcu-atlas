@@ -1,0 +1,236 @@
+{
+  "events": [
+    {
+      "id": "amw-tunnel-demonstration",
+      "type": "demonstration",
+      "description": "Hank and Hope show Scott the tunnel and pod.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "pym-portable-laboratory",
+        "amw-quantum-tunnel",
+        "amw-quantum-pod"
+      ],
+      "follows": [
+        "amw-laboratory-arrival"
+      ]
+    },
+    {
+      "id": "amw-entanglement-hypothesis",
+      "type": "discussion",
+      "description": "They hypothesise Scott became entangled with Janet during his previous journey.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "amw-tunnel-demonstration"
+      ],
+      "notes": "Character explanation, not an engine invariant."
+    },
+    {
+      "id": "amw-suit-destruction-claim",
+      "type": "account",
+      "description": "Scott claims he destroyed the suit used in Germany.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "scott-lang",
+        "hank-pym",
+        "ant-man-suit"
+      ],
+      "follows": [
+        "amw-entanglement-hypothesis"
+      ]
+    },
+    {
+      "id": "amw-component-need",
+      "type": "planning",
+      "description": "The team needs a component to operate the tunnel reliably.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "pym-portable-laboratory",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "amw-quantum-tunnel",
+        "amw-tunnel-component"
+      ],
+      "follows": [
+        "amw-tunnel-demonstration"
+      ]
+    },
+    {
+      "id": "amw-burch-meeting",
+      "type": "meeting",
+      "description": "Hope meets Burch to obtain the component.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "hope-van-dyne",
+        "amw-sonny-burch",
+        "amw-tunnel-component"
+      ],
+      "follows": [
+        "amw-component-need"
+      ]
+    },
+    {
+      "id": "amw-burch-research-discovery",
+      "type": "disclosure",
+      "description": "Burch reveals that he knows about Pym's research.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "amw-sonny-burch",
+        "hope-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "amw-burch-meeting"
+      ]
+    },
+    {
+      "id": "amw-burch-proposal",
+      "type": "offer",
+      "description": "Burch attempts to involve himself in the quantum technology business.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "amw-sonny-burch",
+        "hope-van-dyne",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-burch-research-discovery"
+      ]
+    },
+    {
+      "id": "amw-hope-refusal",
+      "type": "decision",
+      "description": "Hope rejects the offer.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "hope-van-dyne",
+        "amw-sonny-burch"
+      ],
+      "follows": [
+        "amw-burch-proposal"
+      ]
+    },
+    {
+      "id": "amw-burch-double-cross",
+      "type": "deception",
+      "description": "Burch attempts to retain the payment and component.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "amw-sonny-burch",
+        "hope-van-dyne",
+        "amw-burch-crew",
+        "amw-tunnel-component"
+      ],
+      "follows": [
+        "amw-hope-refusal"
+      ]
+    },
+    {
+      "id": "amw-wasp-combat",
+      "type": "combat",
+      "description": "Hope fights Burch's associates using the Wasp suit.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "hope-van-dyne",
+        "wasp-prototype-suit",
+        "amw-sonny-burch",
+        "amw-burch-crew"
+      ],
+      "follows": [
+        "amw-burch-double-cross"
+      ]
+    },
+    {
+      "id": "amw-component-recovery",
+      "type": "recovery",
+      "description": "Hope recovers the component.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "hope-van-dyne",
+        "amw-tunnel-component"
+      ],
+      "follows": [
+        "amw-wasp-combat"
+      ]
+    },
+    {
+      "id": "amw-scott-combat-assistance",
+      "type": "intervention",
+      "description": "Scott assists Hope against the phased opponent.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "ava-starr",
+        "amw-scott-suit"
+      ],
+      "follows": [
+        "amw-ghost-confrontation"
+      ]
+    },
+    {
+      "id": "amw-lab-miniaturisation",
+      "type": "transformation",
+      "description": "Hank reduces the laboratory to portable size.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "hank-pym",
+        "pym-portable-laboratory"
+      ],
+      "follows": [
+        "amw-ghost-confrontation"
+      ]
+    },
+    {
+      "id": "amw-lab-loss-realisation",
+      "type": "discovery",
+      "description": "The team realises the attacker has taken the laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "amw-burch-restaurant",
+      "participants": [
+        "hank-pym",
+        "hope-van-dyne",
+        "scott-lang",
+        "pym-portable-laboratory",
+        "ava-starr"
+      ],
+      "follows": [
+        "amw-laboratory-theft"
+      ]
+    }
+  ]
+}

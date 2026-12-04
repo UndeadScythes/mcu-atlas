@@ -1,0 +1,153 @@
+{
+  "events": [
+    {
+      "id": "tfatws-helicopter-pursuit",
+      "type": "pursuit",
+      "name": "Wilson pursues the abducted delegates' helicopter",
+      "description": "Sam uses his new wings to intercept the aircraft and coordinate with a passenger who can help him regain control.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-captain-suit",
+        "tfatws-grc",
+        "tfatws-flag-smashers"
+      ],
+      "follows": [
+        "tfatws-delegate-abduction"
+      ]
+    },
+    {
+      "id": "tfatws-helicopter-rescue",
+      "type": "rescue",
+      "name": "Wilson saves the delegates in the helicopter",
+      "description": "Sam neutralises the immediate threat and ensures the passengers survive.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-grc",
+        "tfatws-captain-suit"
+      ],
+      "follows": [
+        "tfatws-helicopter-pursuit"
+      ]
+    },
+    {
+      "id": "tfatws-barnes-vehicle-rescue",
+      "type": "rescue",
+      "name": "Barnes helps free delegates from a burning vehicle",
+      "description": "Barnes intervenes when the captives' lives are threatened, enabling them to escape.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-grc",
+        "tfatws-flag-smashers"
+      ],
+      "follows": [
+        "tfatws-delegate-abduction"
+      ]
+    },
+    {
+      "id": "tfatws-walker-arrival",
+      "type": "arrival",
+      "name": "Walker returns with his homemade shield",
+      "description": "Walker arrives seeking Karli and joins the conflict after losing his official mantle.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-walker-shield",
+        "tfatws-karli"
+      ],
+      "follows": [
+        "tfatws-walker-shield-construction",
+        "tfatws-delegate-abduction"
+      ]
+    },
+    {
+      "id": "tfatws-walker-karli-fight",
+      "type": "combat",
+      "name": "Walker confronts Karli's group",
+      "description": "Walker engages Karli and the enhanced Flag Smashers while Barnes attempts to protect the delegates.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-karli",
+        "tfatws-flag-enhanced",
+        "bucky-barnes",
+        "tfatws-walker-shield"
+      ],
+      "follows": [
+        "tfatws-walker-arrival"
+      ]
+    },
+    {
+      "id": "tfatws-truck-danger",
+      "type": "accident",
+      "name": "A vehicle carrying delegates threatens to fall",
+      "description": "The attackers endanger the captives by leaving their vehicle precariously suspended.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-grc",
+        "tfatws-flag-smashers"
+      ],
+      "follows": [
+        "tfatws-walker-karli-fight"
+      ]
+    },
+    {
+      "id": "tfatws-walker-rescue-choice",
+      "type": "decision",
+      "name": "Walker abandons pursuit to save the captives",
+      "description": "Walker chooses to attempt to pull the endangered vehicle to safety rather than pursue Karli for revenge.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-grc",
+        "tfatws-karli"
+      ],
+      "follows": [
+        "tfatws-truck-danger"
+      ]
+    },
+    {
+      "id": "tfatws-sam-truck-rescue",
+      "type": "rescue",
+      "name": "Wilson saves the falling vehicle",
+      "description": "Sam uses his flight equipment to prevent the vehicle falling and saves the delegates.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-captain-suit",
+        "tfatws-grc",
+        "john-walker"
+      ],
+      "follows": [
+        "tfatws-walker-rescue-choice"
+      ]
+    }
+  ]
+}

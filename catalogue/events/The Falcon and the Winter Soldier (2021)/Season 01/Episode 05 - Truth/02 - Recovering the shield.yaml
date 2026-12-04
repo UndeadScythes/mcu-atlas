@@ -1,0 +1,117 @@
+{
+  "events": [
+    {
+      "id": "tfatws-shield-demand",
+      "type": "demand",
+      "name": "Wilson and Barnes demand the shield from Walker",
+      "description": "The pair confronts Walker after Nico's killing and attempts to convince him to relinquish the shield.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "john-walker",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-nico-death"
+      ]
+    },
+    {
+      "id": "tfatws-walker-shield-fight",
+      "type": "combat",
+      "name": "Walker fights Wilson and Barnes",
+      "description": "Walker refuses to surrender the shield and fights the pair using his enhanced strength.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "sam-wilson",
+        "bucky-barnes",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-shield-demand"
+      ]
+    },
+    {
+      "id": "tfatws-falcon-wings-damage",
+      "type": "damage",
+      "name": "Walker breaks Wilson's wingsuit",
+      "description": "Walker damages Sam's flight equipment during the struggle, leaving it unusable for the mission.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "sam-wilson",
+        "tfatws-falcon-wings"
+      ],
+      "follows": [
+        "tfatws-walker-shield-fight"
+      ],
+      "notes": "Distinct provisional 2024 equipment identity; continuity with Civil War/Endgame wingpack unresolved. Torres keeps the damaged item."
+    },
+    {
+      "id": "tfatws-walker-arm-fracture",
+      "type": "injury",
+      "name": "Wilson and Barnes break Walker's arm",
+      "description": "The pair overpowers Walker and forces him to release the shield.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "john-walker",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-walker-shield-fight"
+      ]
+    },
+    {
+      "id": "tfatws-shield-recovery",
+      "type": "transfer",
+      "name": "Wilson recovers the shield from Walker",
+      "description": "Sam and Barnes take the intact shield from Walker following the fight.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "john-walker",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-walker-arm-fracture"
+      ]
+    },
+    {
+      "id": "tfatws-torres-wing-transfer",
+      "type": "transfer",
+      "name": "Wilson leaves his damaged wings with Torres",
+      "description": "Sam departs with the shield and tells Torres to keep the damaged equipment.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "tfatws-falcon-wings"
+      ],
+      "follows": [
+        "tfatws-shield-recovery"
+      ]
+    }
+  ]
+}

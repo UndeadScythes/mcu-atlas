@@ -1,0 +1,41 @@
+{
+  "events": [
+    {
+      "id": "tfatws-shield-donation",
+      "type": "transfer",
+      "name": "Sam Wilson surrenders Rogers's shield",
+      "description": "Sam gives the intact shield received from Steve to the US government for a museum exhibit, declining to assume the mantle himself.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "smithsonian-captain-america-exhibit",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "eg-returned-shield",
+        "united-states-government"
+      ],
+      "follows": [
+        "eg-shield-succession"
+      ],
+      "notes": "Reuse eg-returned-shield from Endgame. Neither its provenance nor equivalence to the shield broken by Thanos is established here."
+    },
+    {
+      "id": "tfatws-rhodes-discussion",
+      "type": "discussion",
+      "name": "Rhodes questions Wilson's decision",
+      "description": "Rhodes discusses the burden of the shield with Sam and asks why he has given it up.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "smithsonian-captain-america-exhibit",
+      "evidence": "observed",
+      "participants": [
+        "james-rhodes",
+        "sam-wilson",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-shield-donation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "events": [
+    {
+      "id": "tfatws-nagel-hydra-research",
+      "type": "research",
+      "name": "Nagel works on HYDRA's enhancement programme",
+      "description": "Nagel says he was recruited after the failed Siberian test subjects and continued their research.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-nagel",
+        "hydra"
+      ]
+    },
+    {
+      "id": "tfatws-nagel-cia-research",
+      "type": "research",
+      "name": "Nagel continues serum research for the CIA",
+      "description": "After HYDRA's collapse, Nagel says he works with blood from an American test subject and isolates the relevant compounds.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-nagel",
+        "tfatws-isaiah",
+        "tfatws-nagel-serum"
+      ],
+      "follows": [
+        "tfatws-nagel-hydra-research"
+      ],
+      "notes": "Nagel describes an unnamed American test subject; Isaiah's identity is inferred from the surrounding story, not directly identified in the laboratory dialogue."
+    },
+    {
+      "id": "tfatws-nagel-disappearance",
+      "type": "disappearance",
+      "name": "Nagel disappears in the Snap",
+      "description": "Nagel reports being turned to dust before finishing his CIA research.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-nagel"
+      ],
+      "follows": [
+        "tfatws-nagel-cia-research"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "tfatws-nagel-restoration",
+      "type": "restoration",
+      "name": "Nagel returns after the Blip",
+      "description": "Nagel reports that he returns five years later to find the programme discontinued.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-nagel"
+      ],
+      "follows": [
+        "tfatws-nagel-disappearance",
+        "eg-restoration-snap"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "tfatws-power-broker-funding",
+      "type": "agreement",
+      "name": "The Power Broker funds Nagel's research",
+      "description": "Sharon's operation funds the recreation of Nagel's work following his return; the sponsor's identity is revealed later.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "reported",
+      "participants": [
+        "sharon-carter",
+        "tfatws-nagel",
+        "tfatws-nagel-serum"
+      ],
+      "follows": [
+        "tfatws-nagel-restoration"
+      ]
+    },
+    {
+      "id": "tfatws-nagel-batch-production",
+      "type": "creation",
+      "name": "Nagel produces twenty serum vials",
+      "description": "Nagel states that he makes twenty doses of his improved formulation in Madripoor.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-nagel",
+        "tfatws-nagel-serum",
+        "tfatws-nagel-batch"
+      ],
+      "follows": [
+        "tfatws-power-broker-funding"
+      ]
+    },
+    {
+      "id": "tfatws-karli-batch-theft",
+      "type": "theft",
+      "name": "Karli steals Nagel's serum batch",
+      "description": "Nagel reports losing the twenty doses to Morgenthau before the investigation.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-nagel",
+        "tfatws-nagel-batch"
+      ],
+      "follows": [
+        "tfatws-nagel-batch-production"
+      ]
+    },
+    {
+      "id": "tfatws-flag-enhancement",
+      "type": "treatment",
+      "name": "Karli's followers receive enhancement",
+      "description": "Multiple members of the group demonstrate abilities consistent with taking Nagel's serum; the individual administration occurrences are not depicted.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-enhanced",
+        "tfatws-nagel-serum",
+        "tfatws-nagel-batch"
+      ],
+      "follows": [
+        "tfatws-karli-batch-theft"
+      ],
+      "notes": "Aggregate inferred occurrence; individual dosing order and exact distribution are not asserted."
+    },
+    {
+      "id": "tfatws-nagel-interrogation",
+      "type": "interrogation",
+      "name": "The investigators question Nagel",
+      "description": "Nagel describes his research, disappearance, return and the stolen batch, and names Donya as a lead to Karli.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-nagel",
+        "sam-wilson",
+        "bucky-barnes",
+        "helmut-zemo",
+        "tfatws-donya"
+      ],
+      "follows": [
+        "tfatws-nagel-location",
+        "tfatws-karli-batch-theft"
+      ]
+    },
+    {
+      "id": "tfatws-sharon-dock-fight",
+      "type": "combat",
+      "name": "Sharon fights pursuing bounty hunters",
+      "description": "While the others question Nagel, Sharon attempts to hold off the attackers converging on the laboratory.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter"
+      ],
+      "follows": [
+        "tfatws-nagel-location"
+      ]
+    },
+    {
+      "id": "tfatws-nagel-death",
+      "type": "killing",
+      "name": "Zemo kills Nagel",
+      "description": "Zemo shoots the scientist to prevent further serum production, interrupting the questioning.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "observed",
+      "participants": [
+        "helmut-zemo",
+        "tfatws-nagel"
+      ],
+      "follows": [
+        "tfatws-nagel-interrogation"
+      ]
+    },
+    {
+      "id": "tfatws-lab-explosion",
+      "type": "destruction",
+      "name": "The laboratory is destroyed during the attack",
+      "description": "The attackers damage the lab and the investigators are forced to flee.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "helmut-zemo",
+        "sharon-carter",
+        "tfatws-nagel"
+      ],
+      "follows": [
+        "tfatws-nagel-death",
+        "tfatws-sharon-dock-fight"
+      ]
+    },
+    {
+      "id": "tfatws-madripoor-escape",
+      "type": "escape",
+      "name": "The group escapes the bounty hunters",
+      "description": "Zemo assists their escape with a vehicle; Sharon remains in Madripoor and Sam renews his promise to secure her pardon.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "helmut-zemo",
+        "sharon-carter"
+      ],
+      "follows": [
+        "tfatws-lab-explosion"
+      ]
+    }
+  ]
+}

@@ -3,11 +3,21 @@
     {
       "id": "tfatws101-walker-introduction",
       "type": "announcement",
-      "description": "The United States government publicly presents John Walker as the new Captain America.",
+      "description": "The government unveils Walker as its appointed Captain America, carrying the intact shield Wilson donated for display. Sam and Sarah see the announcement on television.",
       "participants": [
-        "john-walker"
+        "john-walker",
+        "eg-returned-shield",
+        "united-states-government",
+        "tfatws-walker-uniform"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "The government presents John Walker as Captain America",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "follows": [
+        "tfatws-walker-shield-issue"
+      ]
     }
   ]
 }

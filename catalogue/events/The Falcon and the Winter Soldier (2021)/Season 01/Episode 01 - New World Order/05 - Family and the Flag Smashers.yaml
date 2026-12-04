@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "tfatws-sam-family-return",
+      "type": "arrival",
+      "name": "Wilson returns to his family in Louisiana",
+      "description": "Sam visits Sarah and her sons and seeks to help with the struggling family business.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-delacroix",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-sarah",
+        "tfatws-aj",
+        "tfatws-cass",
+        "tfatws-wilson-boat"
+      ]
+    },
+    {
+      "id": "tfatws-boat-sale-plan",
+      "type": "discussion",
+      "name": "Sarah considers selling the family boat",
+      "description": "Sarah explains the financial pressure and Sam proposes keeping the boat by obtaining a loan.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-sarah",
+        "sam-wilson",
+        "tfatws-wilson-boat"
+      ],
+      "follows": [
+        "tfatws-sam-family-return"
+      ]
+    },
+    {
+      "id": "tfatws-bank-loan-refusal",
+      "type": "refusal",
+      "name": "The bank refuses the Wilsons a loan",
+      "description": "Sam and Sarah cannot obtain financing despite his public reputation, leaving the boat's future uncertain.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-sarah"
+      ],
+      "follows": [
+        "tfatws-boat-sale-plan"
+      ]
+    },
+    {
+      "id": "tfatws-swiss-operation",
+      "type": "robbery",
+      "name": "The Flag Smashers raid a Swiss bank",
+      "description": "Torres observes the coordinated operation as members escape amid masked supporters.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-swiss-bank",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-flag-smashers",
+        "tfatws-torres"
+      ],
+      "follows": [
+        "tfatws-torres-flag-lead"
+      ]
+    },
+    {
+      "id": "tfatws-torres-injury",
+      "type": "injury",
+      "name": "Torres is injured by an enhanced Flag Smasher",
+      "description": "Torres attempts to intervene and is overpowered by an unusually strong opponent.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-swiss-bank",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-torres",
+        "tfatws-flag-enhanced"
+      ],
+      "follows": [
+        "tfatws-swiss-operation"
+      ],
+      "causedBy": [
+        "tfatws-swiss-operation"
+      ]
+    },
+    {
+      "id": "tfatws-torres-report",
+      "type": "communication",
+      "name": "Torres reports the enhanced attacker to Wilson",
+      "description": "His evidence gives Sam reason to suspect super-soldier involvement.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-delacroix",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-torres",
+        "sam-wilson",
+        "tfatws-flag-enhanced"
+      ],
+      "follows": [
+        "tfatws-torres-injury"
+      ]
+    },
+    {
+      "id": "tfatws-walker-shield-issue",
+      "type": "transfer",
+      "name": "The government issues the donated shield to Walker",
+      "description": "The intact shield is subsequently seen in Walker's possession when he is publicly introduced as Captain America.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "john-walker",
+        "eg-returned-shield",
+        "united-states-government"
+      ],
+      "follows": [
+        "tfatws-shield-donation"
+      ],
+      "notes": "The issue is inferred from museum donation and Walker's subsequent use; physical transfer is not depicted."
+    },
+    {
+      "id": "tfatws-sam-walker-announcement",
+      "type": "observation",
+      "name": "Sam sees the announcement of a new Captain America",
+      "description": "The government's choice of Walker surprises Wilson, who had intended the shield for museum display.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-home",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-sarah",
+        "john-walker",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws101-walker-introduction"
+      ]
+    }
+  ]
+}

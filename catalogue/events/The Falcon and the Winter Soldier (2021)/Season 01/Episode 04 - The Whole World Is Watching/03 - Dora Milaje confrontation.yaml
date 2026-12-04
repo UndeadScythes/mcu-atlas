@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "tfatws-dora-arrival",
+      "type": "arrival",
+      "name": "The Dora Milaje come to reclaim Zemo",
+      "description": "Ayo and her fellow warriors demand the fugitive after the agreed interval.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-ayo",
+        "tfatws-nomble",
+        "tfatws-yama",
+        "bp-dora",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-ayo-deadline"
+      ]
+    },
+    {
+      "id": "tfatws-walker-dora-refusal",
+      "type": "refusal",
+      "name": "Walker refuses to relinquish Zemo",
+      "description": "Walker challenges the warriors' authority and provokes a confrontation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-ayo",
+        "bp-dora",
+        "tfatws-hoskins",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-dora-arrival"
+      ]
+    },
+    {
+      "id": "tfatws-dora-fight",
+      "type": "combat",
+      "name": "The Dora Milaje overpower Walker and his allies",
+      "description": "The warriors defeat Walker despite his shield; Barnes intervenes to prevent the conflict escalating.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-ayo",
+        "tfatws-nomble",
+        "tfatws-yama",
+        "john-walker",
+        "tfatws-hoskins",
+        "bucky-barnes",
+        "sam-wilson",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-walker-dora-refusal"
+      ]
+    },
+    {
+      "id": "tfatws-bucky-arm-removal",
+      "type": "decoupling",
+      "name": "Ayo disengages Barnes's prosthetic arm",
+      "description": "Ayo uses the arm's release mechanism, surprising Barnes and temporarily disabling his intervention.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-ayo",
+        "bucky-barnes",
+        "iw-barnes-arm"
+      ],
+      "follows": [
+        "tfatws-dora-fight"
+      ],
+      "version": 1,
+      "parent": "bucky-barnes",
+      "child": "iw-barnes-arm"
+    },
+    {
+      "id": "tfatws-bucky-arm-reattachment",
+      "type": "combination",
+      "name": "Barnes reattaches his arm",
+      "description": "Barnes restores the prosthesis following the confrontation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "iw-barnes-arm"
+      ],
+      "follows": [
+        "tfatws-bucky-arm-removal"
+      ],
+      "version": 1,
+      "parent": "bucky-barnes",
+      "child": "iw-barnes-arm"
+    },
+    {
+      "id": "tfatws-zemo-second-escape",
+      "type": "escape",
+      "name": "Zemo escapes the safehouse",
+      "description": "Zemo slips away while the others are distracted by the fight.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-dora-fight"
+      ]
+    },
+    {
+      "id": "tfatws-walker-humiliation",
+      "type": "reaction",
+      "name": "Walker reflects on losing the confrontation",
+      "description": "Walker is distressed that the unenhanced Dora Milaje defeated him, highlighting his insecurity about the mantle.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-hoskins"
+      ],
+      "follows": [
+        "tfatws-dora-fight"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "tfatws-flag-capture",
+      "type": "arrest",
+      "name": "Barnes and Walker capture remaining enhanced Flag Smashers",
+      "description": "The two cooperate in locating and apprehending the surviving members of Karli's group.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "john-walker",
+        "tfatws-flag-enhanced"
+      ],
+      "follows": [
+        "tfatws-walker-karli-fight"
+      ]
+    },
+    {
+      "id": "tfatws-sam-grc-address",
+      "type": "discussion",
+      "name": "Captain America challenges the GRC's policy",
+      "description": "Wilson urges the delegates to recognise the suffering of displaced people and use their power to help rather than simply relocate them.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-grc",
+        "tfatws-karli"
+      ],
+      "follows": [
+        "tfatws-sam-karli-recovery",
+        "tfatws-sam-truck-rescue"
+      ]
+    },
+    {
+      "id": "tfatws-grc-policy-delay",
+      "type": "decision",
+      "name": "The GRC backs away from the relocation vote",
+      "description": "The conference's immediate forced-relocation plan is halted after Wilson's appeal, according to the later account.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-grc",
+        "sam-wilson"
+      ],
+      "follows": [
+        "tfatws-sam-grc-address"
+      ],
+      "notes": "Scope of final policy and subsequent implementation not independently established."
+    },
+    {
+      "id": "tfatws-flag-transport",
+      "type": "journey",
+      "name": "Captured Flag Smashers are prepared for transfer to the Raft",
+      "description": "The detainees are placed in transport for secure detention.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-flag-enhanced"
+      ],
+      "follows": [
+        "tfatws-flag-capture"
+      ]
+    },
+    {
+      "id": "tfatws-flag-transport-destruction",
+      "type": "attack",
+      "name": "A vehicle carrying Flag Smasher prisoners explodes",
+      "description": "The transport is destroyed before its passengers reach the Raft; Oeznik is shown nearby and Zemo later hears the news.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-flag-enhanced",
+        "tfatws-oeznik",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-flag-transport"
+      ],
+      "notes": "No invented individual prisoners or independently verified terminal lifecycle references."
+    },
+    {
+      "id": "tfatws-zemo-raft-custody",
+      "type": "imprisonment",
+      "name": "Zemo is held at the Raft",
+      "description": "Zemo is shown incarcerated and receives news of the prisoners' deaths.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "the-raft",
+      "evidence": "observed",
+      "participants": [
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-zemo-capture"
+      ],
+      "notes": "Separate from the Dora Milaje capture and intended transfer; route not shown."
+    },
+    {
+      "id": "tfatws-oeznik-involvement",
+      "type": "inference",
+      "name": "Oeznik is implicated in the prisoners' deaths",
+      "description": "The proximity of Zemo's butler and Zemo's reaction suggest coordination, though the precise instructions are not shown.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "inferred",
+      "participants": [
+        "tfatws-oeznik",
+        "helmut-zemo",
+        "tfatws-flag-enhanced"
+      ],
+      "follows": [
+        "tfatws-flag-transport-destruction"
+      ]
+    }
+  ]
+}

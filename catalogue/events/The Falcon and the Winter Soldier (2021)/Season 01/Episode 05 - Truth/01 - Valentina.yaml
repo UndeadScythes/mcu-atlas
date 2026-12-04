@@ -3,12 +3,20 @@
     {
       "id": "tfatws105-valentina-approach",
       "type": "encounter",
-      "description": "Valentina introduces herself to John Walker, expresses approval of his decision to take the super-soldier serum and tells him to answer when she calls.",
+      "description": "After Walker loses his government title, Valentina introduces herself, approves of his serum use and tells him to answer when she calls.",
       "participants": [
         "valentina-allegra-de-fontaine",
-        "john-walker"
+        "john-walker",
+        "tfatws-olivia"
       ],
-      "evidence": "observed"
+      "evidence": "observed",
+      "name": "Valentina approaches John Walker",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-walker-hearing",
+      "follows": [
+        "tfatws-walker-title-revocation"
+      ]
     }
   ]
 }

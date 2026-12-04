@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "id": "tfatws-walker-preparation",
+      "type": "discussion",
+      "name": "Walker discusses the pressure of his new role",
+      "description": "Walker prepares for his public appearance with Olivia and Hoskins, expressing anxiety about succeeding Rogers.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-olivia",
+        "tfatws-hoskins"
+      ]
+    },
+    {
+      "id": "tfatws-walker-interview",
+      "type": "interview",
+      "name": "Walker discusses his appointment publicly",
+      "description": "Walker describes his military career and aspiration to fulfil the mantle during a stadium interview.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-walker-uniform",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-walker-preparation",
+        "tfatws101-walker-introduction"
+      ]
+    },
+    {
+      "id": "tfatws-barnes-shield-objection",
+      "type": "discussion",
+      "name": "Barnes challenges Wilson over the shield",
+      "description": "Barnes confronts Sam about giving up Steve's gift and accompanies him on the Flag Smasher investigation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "sam-wilson",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws101-walker-introduction"
+      ]
+    },
+    {
+      "id": "tfatws-munich-arrival",
+      "type": "arrival",
+      "name": "Wilson and Barnes reach Munich",
+      "description": "The two travel to intercept the Flag Smashers, investigating a suspected supply operation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-munich",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "tfatws-torres"
+      ],
+      "follows": [
+        "tfatws-barnes-shield-objection"
+      ]
+    }
+  ]
+}

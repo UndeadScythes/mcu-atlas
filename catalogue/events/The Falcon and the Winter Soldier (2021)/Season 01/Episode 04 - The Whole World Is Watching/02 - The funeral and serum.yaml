@@ -1,0 +1,157 @@
+{
+  "events": [
+    {
+      "id": "tfatws-funeral-lead",
+      "type": "investigation",
+      "name": "Zemo obtains Donya's funeral location",
+      "description": "Zemo gains information from local children after Wilson and Barnes struggle to locate Karli.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-donya-funeral",
+      "evidence": "observed",
+      "participants": [
+        "helmut-zemo",
+        "sam-wilson",
+        "bucky-barnes",
+        "tfatws-donya"
+      ],
+      "follows": [
+        "tfatws-riga-arrival"
+      ]
+    },
+    {
+      "id": "tfatws-walker-funeral-interception",
+      "type": "encounter",
+      "name": "Walker and Hoskins intercept the trio",
+      "description": "Walker discovers they released Zemo and insists on intervening in the hunt.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-donya-funeral",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-hoskins",
+        "helmut-zemo",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-funeral-lead"
+      ]
+    },
+    {
+      "id": "tfatws-sam-karli-dialogue",
+      "type": "discussion",
+      "name": "Wilson attempts to persuade Karli to abandon violence",
+      "description": "Sam listens to Karli's account of displaced people's suffering and seeks a peaceful resolution during the mourning gathering.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-donya-funeral",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-karli",
+        "tfatws-donya"
+      ],
+      "follows": [
+        "tfatws-walker-funeral-interception",
+        "tfatws-donya-death"
+      ]
+    },
+    {
+      "id": "tfatws-walker-interruption",
+      "type": "intervention",
+      "name": "Walker interrupts Wilson's conversation",
+      "description": "Walker refuses to wait for the conversation to conclude and attempts to apprehend Karli.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-donya-funeral",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "sam-wilson",
+        "tfatws-karli",
+        "tfatws-hoskins"
+      ],
+      "follows": [
+        "tfatws-sam-karli-dialogue"
+      ]
+    },
+    {
+      "id": "tfatws-karli-flight",
+      "type": "escape",
+      "name": "Karli flees the interrupted meeting",
+      "description": "The ensuing confrontation forces Karli to escape and exposes her remaining serum vials.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-donya-funeral",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "john-walker",
+        "sam-wilson",
+        "helmut-zemo",
+        "tfatws-nagel-batch"
+      ],
+      "follows": [
+        "tfatws-walker-interruption"
+      ]
+    },
+    {
+      "id": "tfatws-zemo-serum-destruction",
+      "type": "destruction",
+      "name": "Zemo destroys Karli's remaining serum vials",
+      "description": "Zemo shoots Karli and destroys the dropped vials before Walker stops him; one vial remains intact.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-donya-funeral",
+      "evidence": "observed",
+      "participants": [
+        "helmut-zemo",
+        "tfatws-karli",
+        "tfatws-nagel-batch"
+      ],
+      "follows": [
+        "tfatws-karli-flight"
+      ],
+      "notes": "Partial destruction of remaining vials, not destruction of the whole original batch or formulation. Exact number of crushed vials not asserted."
+    },
+    {
+      "id": "tfatws-walker-vial-taking",
+      "type": "acquisition",
+      "name": "Walker secretly takes the surviving vial",
+      "description": "Walker retrieves the intact dose rather than destroying it or reporting it.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-donya-funeral",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-walker-dose",
+        "tfatws-nagel-serum"
+      ],
+      "follows": [
+        "tfatws-zemo-serum-destruction"
+      ]
+    },
+    {
+      "id": "tfatws-walker-serum-administration",
+      "type": "treatment",
+      "name": "Walker takes Nagel's serum",
+      "description": "Walker subsequently displays enhanced strength; his administration of the vial occurs offscreen.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "john-walker",
+        "tfatws-walker-dose",
+        "tfatws-nagel-serum"
+      ],
+      "follows": [
+        "tfatws-walker-vial-taking"
+      ],
+      "notes": "Administration not directly shown; Walker's enhanced strength and subsequent admission support inference. No generic enhancement semantic contract."
+    }
+  ]
+}

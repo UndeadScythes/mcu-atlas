@@ -1,0 +1,217 @@
+{
+  "events": [
+    {
+      "id": "tfatws-isaiah-second-visit",
+      "type": "meeting",
+      "name": "Wilson brings the shield to Isaiah",
+      "description": "Sam returns to ask Isaiah about the erased history of his service and what the shield means to him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-bradley-home",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-isaiah",
+        "tfatws-eli",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-shield-recovery"
+      ]
+    },
+    {
+      "id": "tfatws-isaiah-serum-trials",
+      "type": "experiment",
+      "name": "Bradley and fellow soldiers receive undisclosed experimental sera",
+      "description": "Bradley reports that the soldiers were told the injections were routine medicine, rather than experimental enhancement.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah",
+        "tfatws-bradley-test-group",
+        "tfatws-bradley-serum"
+      ],
+      "notes": "Bradley reports different formulations across his cohort. Do not conflate with Erskine's formula or Nagel's modified serum."
+    },
+    {
+      "id": "tfatws-bradley-cohort-missions",
+      "type": "operation",
+      "name": "The experimental soldiers are deployed",
+      "description": "Bradley says the soldiers are sent on missions despite instability among the other subjects.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah",
+        "tfatws-bradley-test-group"
+      ],
+      "follows": [
+        "tfatws-isaiah-serum-trials"
+      ]
+    },
+    {
+      "id": "tfatws-bradley-capture",
+      "type": "capture",
+      "name": "Members of Bradley's cohort are captured",
+      "description": "Bradley recalls fellow soldiers becoming prisoners during a mission.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-bradley-test-group"
+      ],
+      "follows": [
+        "tfatws-bradley-cohort-missions"
+      ]
+    },
+    {
+      "id": "tfatws-bradley-rescue",
+      "type": "rescue",
+      "name": "Isaiah rescues his captured comrades",
+      "description": "Bradley reports that he disobeys a plan to eliminate the prisoners as evidence and brings them back.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah",
+        "tfatws-bradley-test-group"
+      ],
+      "follows": [
+        "tfatws-bradley-capture"
+      ]
+    },
+    {
+      "id": "tfatws-bradley-imprisonment",
+      "type": "imprisonment",
+      "name": "Isaiah is imprisoned after his rescue",
+      "description": "Bradley recounts that the authorities imprison him despite his service and conceal his history.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah"
+      ],
+      "follows": [
+        "tfatws-bradley-rescue"
+      ]
+    },
+    {
+      "id": "tfatws-bradley-experiments",
+      "type": "experiment",
+      "name": "Isaiah is subjected to prolonged experimentation",
+      "description": "Bradley reports that he is used as a test subject for thirty years while confined.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah",
+        "tfatws-bradley-serum"
+      ],
+      "follows": [
+        "tfatws-bradley-imprisonment"
+      ],
+      "notes": "Thirty-year duration is reported; exact start and end dates are not established."
+    },
+    {
+      "id": "tfatws-isaiah-letters-withheld",
+      "type": "concealment",
+      "name": "Authorities withhold Isaiah's wife's letters",
+      "description": "Bradley recounts that his wife was told he was dead and her letters were withheld during imprisonment.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah",
+        "tfatws-isaiah-wife",
+        "tfatws-isaiah-letters"
+      ],
+      "follows": [
+        "tfatws-bradley-imprisonment"
+      ]
+    },
+    {
+      "id": "tfatws-isaiah-wife-death",
+      "type": "death",
+      "name": "Isaiah's wife dies during his imprisonment",
+      "description": "Bradley recalls losing his wife before he could reunite with her.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah-wife",
+        "tfatws-isaiah"
+      ],
+      "follows": [
+        "tfatws-isaiah-letters-withheld"
+      ]
+    },
+    {
+      "id": "tfatws-isaiah-false-death",
+      "type": "deception",
+      "name": "A nurse has Isaiah falsely declared dead",
+      "description": "A sympathetic nurse falsifies records to help Bradley escape and gives him the withheld letters.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah",
+        "tfatws-isaiah-nurse",
+        "tfatws-isaiah-letters"
+      ],
+      "follows": [
+        "tfatws-bradley-experiments"
+      ],
+      "notes": "False official declaration, not an actual death event. No death lifecycle reference for Isaiah."
+    },
+    {
+      "id": "tfatws-isaiah-escape",
+      "type": "escape",
+      "name": "Isaiah escapes confinement",
+      "description": "Bradley survives in obscurity after the nurse helps conceal his continued existence.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah",
+        "tfatws-isaiah-nurse"
+      ],
+      "follows": [
+        "tfatws-isaiah-false-death"
+      ],
+      "causedBy": [
+        "tfatws-isaiah-false-death"
+      ]
+    },
+    {
+      "id": "tfatws-isaiah-full-account",
+      "type": "account",
+      "name": "Isaiah explains the suppression of his history",
+      "description": "Isaiah describes nonconsensual trials, imprisonment, the loss of his wife and his belief that a Black man should not carry the shield.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-bradley-home",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-isaiah",
+        "sam-wilson",
+        "tfatws-isaiah-letters",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-isaiah-second-visit",
+        "tfatws-isaiah-escape"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "events": [
+    {
+      "id": "tfatws-karli-sarah-call",
+      "type": "threat",
+      "name": "Karli contacts Sarah Wilson",
+      "description": "Karli threatens Sam's family to compel a private meeting with him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-sarah",
+        "sam-wilson"
+      ],
+      "follows": [
+        "tfatws-karli-flight"
+      ]
+    },
+    {
+      "id": "tfatws-sam-karli-second-meeting",
+      "type": "discussion",
+      "name": "Sam and Barnes meet Karli again",
+      "description": "Karli seeks to persuade Sam to join or stand aside, while he continues to oppose her methods.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-karli-sarah-call"
+      ]
+    },
+    {
+      "id": "tfatws-walker-flag-confrontation",
+      "type": "combat",
+      "name": "Walker and Hoskins engage the Flag Smashers",
+      "description": "The encounter escalates and Walker's enhanced strength becomes evident.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-hoskins",
+        "tfatws-karli",
+        "tfatws-flag-enhanced"
+      ],
+      "follows": [
+        "tfatws-walker-serum-administration"
+      ]
+    },
+    {
+      "id": "tfatws-hoskins-death",
+      "type": "death",
+      "name": "Karli kills Lemar Hoskins",
+      "description": "Karli strikes Hoskins during the confrontation, causing his death and Walker's subsequent fury.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-hoskins",
+        "john-walker"
+      ],
+      "follows": [
+        "tfatws-walker-flag-confrontation"
+      ]
+    },
+    {
+      "id": "tfatws-nico-pursuit",
+      "type": "pursuit",
+      "name": "Walker pursues Nico",
+      "description": "Enraged by Hoskins's death, Walker pursues a Flag Smasher who was involved in the fight.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-nico",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-hoskins-death"
+      ]
+    },
+    {
+      "id": "tfatws-nico-death",
+      "type": "killing",
+      "name": "Walker kills Nico with the shield",
+      "description": "Walker kills the fleeing opponent in public, discrediting his use of the Captain America mantle.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-nico",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-nico-pursuit"
+      ],
+      "causedBy": [
+        "tfatws-nico-pursuit"
+      ]
+    },
+    {
+      "id": "tfatws-public-recording",
+      "type": "recording",
+      "name": "Bystanders record Walker's killing of Nico",
+      "description": "Witnesses film the killing, exposing Walker's actions beyond the immediate confrontation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-nico",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-nico-death"
+      ]
+    }
+  ]
+}

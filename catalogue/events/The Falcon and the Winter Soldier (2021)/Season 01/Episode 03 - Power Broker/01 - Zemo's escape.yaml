@@ -1,0 +1,95 @@
+{
+  "events": [
+    {
+      "id": "tfatws-zemo-prison-meeting",
+      "type": "meeting",
+      "name": "Barnes visits the imprisoned Zemo",
+      "description": "Zemo tests Barnes's old trigger phrases and offers information about super soldiers.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "berlin",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-zemo-plan",
+        "cw-zemo-detention"
+      ]
+    },
+    {
+      "id": "tfatws-zemo-escape",
+      "type": "escape",
+      "name": "Barnes facilitates Zemo's escape",
+      "description": "Barnes arranges a distraction that enables Zemo to leave prison, against Wilson's initial objections.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "berlin",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "helmut-zemo",
+        "sam-wilson"
+      ],
+      "follows": [
+        "tfatws-zemo-prison-meeting"
+      ]
+    },
+    {
+      "id": "tfatws-zemo-alliance",
+      "type": "agreement",
+      "name": "Wilson and Barnes accept Zemo's help",
+      "description": "Zemo explains his hatred of enhanced soldiers and offers to use his contacts to locate the serum.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "berlin",
+      "evidence": "observed",
+      "participants": [
+        "helmut-zemo",
+        "bucky-barnes",
+        "sam-wilson"
+      ],
+      "follows": [
+        "tfatws-zemo-escape"
+      ]
+    },
+    {
+      "id": "tfatws-zemo-resources",
+      "type": "disclosure",
+      "name": "Zemo reveals his family's resources",
+      "description": "The group uses Zemo's stored possessions and private transport, including assistance from Oeznik.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "berlin",
+      "evidence": "observed",
+      "participants": [
+        "helmut-zemo",
+        "tfatws-oeznik",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-zemo-alliance"
+      ]
+    },
+    {
+      "id": "tfatws-madripoor-journey",
+      "type": "journey",
+      "name": "The trio travels to Madripoor",
+      "description": "Zemo leads Wilson and Barnes to his criminal contacts, where they hope to trace the serum.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-madripoor",
+      "evidence": "observed",
+      "participants": [
+        "helmut-zemo",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-zemo-resources"
+      ]
+    }
+  ]
+}

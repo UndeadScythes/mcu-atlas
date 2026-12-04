@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "id": "tfatws-ayo-conditioning-test",
+      "type": "experiment",
+      "name": "Ayo tests Barnes's HYDRA conditioning",
+      "description": "During his rehabilitation in Wakanda, Ayo recites the former activation phrases and Barnes remains in control, recognising that the conditioning no longer commands him.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-ayo",
+        "bucky-barnes",
+        "hydra"
+      ],
+      "notes": "Flashback labelled six years earlier. Year inferred relative to main story; distinguish from the broader rehabilitation already recorded as bp-barnes-rehabilitation.",
+      "partOf": [
+        "bp-barnes-rehabilitation"
+      ]
+    },
+    {
+      "id": "tfatws-ayo-deadline",
+      "type": "agreement",
+      "name": "Ayo gives Barnes time to use Zemo",
+      "description": "Ayo grants Barnes eight hours before the Dora Milaje will reclaim the fugitive responsible for T'Chaka's death.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-ayo",
+        "bucky-barnes",
+        "helmut-zemo",
+        "tchaka"
+      ],
+      "follows": [
+        "tfatws-ayo-encounter"
+      ]
+    }
+  ]
+}

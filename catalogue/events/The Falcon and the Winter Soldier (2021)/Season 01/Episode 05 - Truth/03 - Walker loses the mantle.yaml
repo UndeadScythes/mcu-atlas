@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "id": "tfatws-walker-hearing-event",
+      "type": "hearing",
+      "name": "Walker faces a disciplinary hearing",
+      "description": "The government holds Walker accountable for his actions in Riga, and Walker argues that he acted as he was trained to act.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-walker-hearing",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "united-states-government"
+      ],
+      "follows": [
+        "tfatws-nico-death"
+      ]
+    },
+    {
+      "id": "tfatws-walker-title-revocation",
+      "type": "dismissal",
+      "name": "Walker is stripped of the Captain America title",
+      "description": "The hearing removes Walker's official authority and military standing, ending his government appointment.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-walker-hearing",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "united-states-government"
+      ],
+      "follows": [
+        "tfatws-walker-hearing-event"
+      ],
+      "causedBy": [
+        "tfatws-walker-hearing-event"
+      ]
+    },
+    {
+      "id": "tfatws-walker-hoskins-family-visit",
+      "type": "meeting",
+      "name": "Walker visits Hoskins's family",
+      "description": "Walker tells the family that he avenged Hoskins, falsely identifying Nico as the person responsible for his death.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-hoskins"
+      ],
+      "follows": [
+        "tfatws105-valentina-approach"
+      ]
+    },
+    {
+      "id": "tfatws-walker-shield-construction",
+      "type": "construction",
+      "name": "Walker builds a replacement shield",
+      "description": "Walker fashions his own shield after losing the vibranium shield and his appointment.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-walker-workshop",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-walker-shield"
+      ],
+      "follows": [
+        "tfatws-walker-title-revocation"
+      ]
+    }
+  ]
+}

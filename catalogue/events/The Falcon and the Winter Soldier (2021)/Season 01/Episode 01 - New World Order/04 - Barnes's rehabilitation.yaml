@@ -1,0 +1,140 @@
+{
+  "events": [
+    {
+      "id": "tfatws-rj-death",
+      "type": "killing",
+      "name": "The Winter Soldier kills R. J. Nakajima",
+      "description": "During an earlier mission Barnes kills a witness, whose father later becomes his friend.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-rj"
+      ],
+      "notes": "Earlier Winter Soldier mission depicted in a nightmare; date and location unknown."
+    },
+    {
+      "id": "tfatws-barnes-pardon",
+      "type": "pardon",
+      "name": "Barnes receives a conditional pardon",
+      "description": "Barnes is required to attend therapy as part of the arrangement that allows him to live outside custody.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-raynor"
+      ]
+    },
+    {
+      "id": "tfatws-barnes-nightmare",
+      "type": "experience",
+      "name": "Barnes relives a past assassination",
+      "description": "Barnes dreams about his actions as the Winter Soldier, including the killing of Nakajima.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-rj"
+      ],
+      "follows": [
+        "tfatws-rj-death"
+      ],
+      "notes": "Present experience of the earlier assassination, not duplicate historical killing."
+    },
+    {
+      "id": "tfatws-atwood-exposure",
+      "type": "investigation",
+      "name": "Barnes exposes Atwood's corruption",
+      "description": "As part of his amends, Barnes confronts the former HYDRA associate and leaves evidence of her wrongdoing for authorities.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-atwood",
+        "tfatws-bucky-notebook"
+      ],
+      "follows": [
+        "tfatws-barnes-pardon"
+      ]
+    },
+    {
+      "id": "tfatws-raynor-session",
+      "type": "discussion",
+      "name": "Raynor challenges Barnes's rehabilitation approach",
+      "description": "The therapist questions his isolation and adherence to the conditions of his pardon.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-raynor",
+        "tfatws-bucky-notebook"
+      ],
+      "follows": [
+        "tfatws-atwood-exposure"
+      ]
+    },
+    {
+      "id": "tfatws-yori-friendship",
+      "type": "meeting",
+      "name": "Barnes spends time with Yori",
+      "description": "Barnes befriends the father of his former victim without revealing his responsibility for the death.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-nakajima-restaurant",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-yori",
+        "tfatws-rj"
+      ],
+      "follows": [
+        "tfatws-raynor-session"
+      ]
+    },
+    {
+      "id": "tfatws-leah-date",
+      "type": "meeting",
+      "name": "Barnes goes on a date with Leah",
+      "description": "The date raises questions about his age, past and grief, causing Barnes to leave abruptly.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-nakajima-restaurant",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-leah"
+      ],
+      "follows": [
+        "tfatws-yori-friendship"
+      ]
+    },
+    {
+      "id": "tfatws-yori-son-memorial",
+      "type": "observation",
+      "name": "Barnes sees Yori's memorial to his son",
+      "description": "Barnes visits Yori and sees evidence of his continuing grief but cannot confess his role in the killing.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-yori",
+        "tfatws-rj"
+      ],
+      "follows": [
+        "tfatws-leah-date"
+      ]
+    }
+  ]
+}

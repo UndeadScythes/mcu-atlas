@@ -1,0 +1,187 @@
+{
+  "events": [
+    {
+      "id": "tfatws-sam-home-return",
+      "type": "arrival",
+      "name": "Sam returns to Louisiana",
+      "description": "After his discussion with Isaiah, Sam helps Sarah and their sons with the family boat.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-sarah",
+        "tfatws-aj",
+        "tfatws-cass",
+        "tfatws-wilson-boat"
+      ],
+      "follows": [
+        "tfatws-isaiah-full-account"
+      ]
+    },
+    {
+      "id": "tfatws-community-help",
+      "type": "mobilisation",
+      "name": "Neighbours volunteer to repair the Wilson boat",
+      "description": "Sam calls on the local community and receives assistance repairing the family's livelihood.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-sarah",
+        "tfatws-wilson-boat"
+      ],
+      "follows": [
+        "tfatws-sam-home-return"
+      ]
+    },
+    {
+      "id": "tfatws-bucky-case-delivery",
+      "type": "transfer",
+      "name": "Barnes delivers a Wakandan case to Sam",
+      "description": "Barnes arrives in Louisiana with equipment arranged through Wakanda and joins the repairs.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "sam-wilson",
+        "tfatws-captain-suit"
+      ],
+      "follows": [
+        "tfatws-bucky-wakanda-favour",
+        "tfatws-sam-home-return"
+      ]
+    },
+    {
+      "id": "tfatws-boat-repair",
+      "type": "repair",
+      "name": "The Wilsons and Barnes repair the boat",
+      "description": "Community assistance and Barnes's help enable the family to work on restoring the boat.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-sarah",
+        "bucky-barnes",
+        "tfatws-wilson-boat"
+      ],
+      "follows": [
+        "tfatws-community-help",
+        "tfatws-bucky-case-delivery"
+      ]
+    },
+    {
+      "id": "tfatws-shield-training",
+      "type": "training",
+      "name": "Wilson and Barnes practise with the shield",
+      "description": "Sam develops techniques using the shield while the two discuss their respective responsibilities.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-boat-repair"
+      ]
+    },
+    {
+      "id": "tfatws-bucky-apology",
+      "type": "discussion",
+      "name": "Barnes apologises for not understanding Sam's burden",
+      "description": "Barnes acknowledges that neither he nor Steve fully understood what the shield would mean to a Black man in America.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "sam-wilson",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-shield-training"
+      ]
+    },
+    {
+      "id": "tfatws-sam-amends-advice",
+      "type": "discussion",
+      "name": "Wilson advises Barnes on making amends",
+      "description": "Sam urges Barnes to help those affected by his past rather than seek personal relief through punishment.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "tfatws-bucky-notebook"
+      ],
+      "follows": [
+        "tfatws-bucky-apology"
+      ]
+    },
+    {
+      "id": "tfatws-sam-shield-practice",
+      "type": "training",
+      "name": "Wilson trains independently with the shield",
+      "description": "Sam works to master the shield without taking a super-soldier serum.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-shield-training"
+      ]
+    },
+    {
+      "id": "tfatws-sam-sarah-decision",
+      "type": "discussion",
+      "name": "Wilson discusses accepting responsibility with Sarah",
+      "description": "Sam decides not to let others dictate his choice and prepares to use the equipment from Wakanda.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-sarah",
+        "tfatws-captain-suit"
+      ],
+      "follows": [
+        "tfatws-sam-shield-practice"
+      ]
+    },
+    {
+      "id": "tfatws-sam-case-opening",
+      "type": "discovery",
+      "name": "Wilson opens the Wakandan case",
+      "description": "Sam opens the case containing his new Captain America equipment as he prepares for the next mission.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-wilson-dock",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-captain-suit"
+      ],
+      "follows": [
+        "tfatws-sam-sarah-decision"
+      ]
+    }
+  ]
+}

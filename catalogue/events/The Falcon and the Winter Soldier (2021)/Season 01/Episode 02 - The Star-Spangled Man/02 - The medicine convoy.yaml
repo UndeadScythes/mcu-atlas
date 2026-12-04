@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "id": "tfatws-medicine-theft",
+      "type": "operation",
+      "name": "Flag Smashers take medical supplies",
+      "description": "Karli's group transports supplies while Sam and Barnes investigate the convoy.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-munich",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers",
+        "tfatws-flag-enhanced"
+      ]
+    },
+    {
+      "id": "tfatws-convoy-interception",
+      "type": "combat",
+      "name": "Wilson and Barnes confront the Flag Smashers",
+      "description": "They discover the suspected hostages are enhanced members of the group and are overpowered in the moving convoy.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-munich",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "tfatws-karli",
+        "tfatws-flag-enhanced"
+      ],
+      "follows": [
+        "tfatws-medicine-theft",
+        "tfatws-munich-arrival",
+        "tfatws-flag-enhancement"
+      ]
+    },
+    {
+      "id": "tfatws-redwing-destruction",
+      "type": "destruction",
+      "name": "Karli destroys Redwing",
+      "description": "The drone is destroyed during the confrontation, depriving Sam of its assistance.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-munich",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-redwing",
+        "sam-wilson"
+      ],
+      "follows": [
+        "tfatws-convoy-interception"
+      ],
+      "notes": "Distinct provisional 2024 Redwing identity; continuity with cw-redwing unresolved.",
+      "causedBy": [
+        "tfatws-convoy-interception"
+      ]
+    },
+    {
+      "id": "tfatws-walker-convoy-intervention",
+      "type": "combat",
+      "name": "Walker and Hoskins intervene",
+      "description": "The newly appointed Captain America and Battlestar join the fight, but the enhanced opponents escape.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-munich",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-hoskins",
+        "sam-wilson",
+        "bucky-barnes",
+        "eg-returned-shield",
+        "tfatws-flag-enhanced"
+      ],
+      "follows": [
+        "tfatws-convoy-interception"
+      ]
+    },
+    {
+      "id": "tfatws-convoy-escape",
+      "type": "escape",
+      "name": "The Flag Smashers escape",
+      "description": "Karli and her companions evade the combined team with their supplies.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-munich",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers"
+      ],
+      "follows": [
+        "tfatws-walker-convoy-intervention"
+      ]
+    },
+    {
+      "id": "tfatws-walker-team-offer",
+      "type": "proposal",
+      "name": "Walker offers to work with Wilson and Barnes",
+      "description": "The pair rejects his offer and chooses to investigate independently.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-munich",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-hoskins",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-convoy-escape"
+      ]
+    },
+    {
+      "id": "tfatws-flag-refuge",
+      "type": "arrival",
+      "name": "The Flag Smashers receive support from sympathisers",
+      "description": "Supporters provide shelter and the group plans its next movement of supplies.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers",
+        "tfatws-rudy"
+      ],
+      "follows": [
+        "tfatws-convoy-escape"
+      ]
+    },
+    {
+      "id": "tfatws-flag-flight-escape",
+      "type": "escape",
+      "name": "The Flag Smashers flee pursuing agents",
+      "description": "Rudy helps the others escape by air and is killed while holding off the pursuers.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers",
+        "tfatws-rudy"
+      ],
+      "follows": [
+        "tfatws-flag-refuge"
+      ]
+    }
+  ]
+}

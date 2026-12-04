@@ -1,0 +1,171 @@
+{
+  "events": [
+    {
+      "id": "tfatws-valentina-us-agent",
+      "type": "appointment",
+      "name": "Valentina introduces Walker as U.S. Agent",
+      "description": "Valentina gives Walker a new identity and uniform, asking him to stand ready for future work.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "valentina-allegra-de-fontaine",
+        "john-walker",
+        "tfatws-olivia",
+        "tfatws-us-agent-uniform"
+      ],
+      "follows": [
+        "tfatws-walker-rescue-choice",
+        "tfatws105-valentina-approach"
+      ]
+    },
+    {
+      "id": "tfatws-barnes-yori-confession",
+      "type": "disclosure",
+      "name": "Barnes confesses to Yori",
+      "description": "Barnes tells Yori he killed his son while controlled as the Winter Soldier, finally confronting the harm directly.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-yori",
+        "tfatws-rj"
+      ],
+      "follows": [
+        "tfatws-sam-amends-advice"
+      ]
+    },
+    {
+      "id": "tfatws-barnes-amends-completion",
+      "type": "activity",
+      "name": "Barnes completes his amends list",
+      "description": "Barnes leaves Raynor the completed notebook, signalling a change in his approach to his past.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-raynor",
+        "tfatws-bucky-notebook"
+      ],
+      "follows": [
+        "tfatws-barnes-yori-confession"
+      ]
+    },
+    {
+      "id": "tfatws-isaiah-sam-reunion",
+      "type": "meeting",
+      "name": "Wilson visits Isaiah after his public debut",
+      "description": "Isaiah acknowledges Sam's choice to become Captain America despite his earlier reservations.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-bradley-home",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-isaiah",
+        "tfatws-eli"
+      ],
+      "follows": [
+        "tfatws-sam-grc-address"
+      ]
+    },
+    {
+      "id": "tfatws-memorial-installation",
+      "type": "creation",
+      "name": "Wilson arranges an exhibit honouring Isaiah Bradley",
+      "description": "An exhibit is added to the Smithsonian's Captain America display to commemorate Bradley's previously concealed service.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "smithsonian-captain-america-exhibit",
+      "evidence": "inferred",
+      "participants": [
+        "sam-wilson",
+        "tfatws-isaiah",
+        "tfatws-isaiah-memorial"
+      ],
+      "follows": [
+        "tfatws-isaiah-full-account",
+        "tfatws-sam-grc-address"
+      ]
+    },
+    {
+      "id": "tfatws-isaiah-memorial-visit",
+      "type": "meeting",
+      "name": "Wilson shows Isaiah his museum memorial",
+      "description": "Isaiah and Eli visit the display, which publicly acknowledges his history and service.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "smithsonian-captain-america-exhibit",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-isaiah",
+        "tfatws-eli",
+        "tfatws-isaiah-memorial"
+      ],
+      "follows": [
+        "tfatws-memorial-installation",
+        "tfatws-isaiah-sam-reunion"
+      ]
+    },
+    {
+      "id": "tfatws-delacroix-celebration",
+      "type": "activity",
+      "name": "Wilson and Barnes celebrate with the community",
+      "description": "Sam and Barnes spend time with Sarah's family and neighbours in Louisiana following the crisis.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-delacroix",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "tfatws-sarah",
+        "tfatws-aj",
+        "tfatws-cass"
+      ],
+      "follows": [
+        "tfatws-isaiah-memorial-visit"
+      ]
+    },
+    {
+      "id": "tfatws-sharon-pardon",
+      "type": "pardon",
+      "name": "Sharon Carter receives a full pardon",
+      "description": "The government restores Sharon's standing and offers her access to government work following Wilson's promise.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "united-states-government"
+      ],
+      "follows": [
+        "tfatws-sharon-pardon-promise",
+        "tfatws-karli-death"
+      ]
+    },
+    {
+      "id": "tfatws-sharon-secret-call",
+      "type": "communication",
+      "name": "Sharon announces access to government resources",
+      "description": "After the pardon Sharon tells an unnamed contact she intends to exploit her renewed access to secrets and resources.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter"
+      ],
+      "follows": [
+        "tfatws-sharon-pardon"
+      ]
+    }
+  ]
+}

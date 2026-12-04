@@ -1,0 +1,88 @@
+{
+  "events": [
+    {
+      "id": "tfatws-donya-death",
+      "type": "death",
+      "name": "Donya Madani dies",
+      "description": "Karli mourns the death of her adoptive mother, whose illness Nagel subsequently describes.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-donya",
+        "tfatws-karli"
+      ]
+    },
+    {
+      "id": "tfatws-depot-raid",
+      "type": "robbery",
+      "name": "The Flag Smashers raid a GRC depot",
+      "description": "Karli's group obtains stockpiled supplies intended for displaced people.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-depot",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers",
+        "tfatws-grc"
+      ]
+    },
+    {
+      "id": "tfatws-depot-destruction",
+      "type": "attack",
+      "name": "Karli destroys the occupied depot",
+      "description": "Karli escalates the campaign by destroying the facility despite an accomplice's objection, creating a new danger to the investigators and the GRC.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-depot",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers",
+        "tfatws-grc"
+      ],
+      "follows": [
+        "tfatws-depot-raid"
+      ]
+    },
+    {
+      "id": "tfatws-riga-arrival",
+      "type": "arrival",
+      "name": "Wilson, Barnes and Zemo reach Riga",
+      "description": "The trio follows the Donya lead and uses a property belonging to Zemo.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-madripoor-escape"
+      ]
+    },
+    {
+      "id": "tfatws-ayo-encounter",
+      "type": "encounter",
+      "name": "Ayo confronts Barnes in Riga",
+      "description": "Barnes follows Wakandan tracking devices and meets Ayo, who demands the return of Zemo.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-riga",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-ayo",
+        "bucky-barnes",
+        "helmut-zemo",
+        "bp-dora"
+      ],
+      "follows": [
+        "tfatws-riga-arrival"
+      ]
+    }
+  ]
+}

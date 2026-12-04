@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "id": "tfatws-barnes-zemo-meeting",
+      "type": "meeting",
+      "name": "Barnes confronts Zemo at the Sokovia memorial",
+      "description": "Barnes finds Zemo remembering the destruction of his homeland and rejects his demand to kill Karli.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-zemo-memorial",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-zemo-second-escape"
+      ]
+    },
+    {
+      "id": "tfatws-zemo-spared",
+      "type": "decision",
+      "name": "Barnes chooses not to kill Zemo",
+      "description": "Barnes reveals he will not act as the assassin Zemo expects and allows the Dora Milaje to take custody.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-zemo-memorial",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "helmut-zemo",
+        "tfatws-ayo"
+      ],
+      "follows": [
+        "tfatws-barnes-zemo-meeting"
+      ]
+    },
+    {
+      "id": "tfatws-zemo-capture",
+      "type": "arrest",
+      "name": "The Dora Milaje take Zemo into custody",
+      "description": "Ayo and her companions reclaim Zemo and announce their intention to take him to the Raft.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-zemo-memorial",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-ayo",
+        "tfatws-nomble",
+        "tfatws-yama",
+        "helmut-zemo",
+        "bp-dora"
+      ],
+      "follows": [
+        "tfatws-zemo-spared"
+      ]
+    },
+    {
+      "id": "tfatws-bucky-wakanda-favour",
+      "type": "request",
+      "name": "Barnes asks Ayo for another favour",
+      "description": "Before departing Barnes asks for help, later fulfilled through the delivery of Wilson's new equipment.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-zemo-memorial",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-ayo",
+        "tfatws-captain-suit"
+      ],
+      "follows": [
+        "tfatws-zemo-capture"
+      ]
+    }
+  ]
+}

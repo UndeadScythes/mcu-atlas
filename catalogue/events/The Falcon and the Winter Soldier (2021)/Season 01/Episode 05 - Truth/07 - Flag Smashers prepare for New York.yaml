@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "id": "tfatws-sharon-batroc-hire",
+      "type": "agreement",
+      "name": "Sharon hires Batroc",
+      "description": "Sharon arranges for Batroc to assist the Flag Smashers while seeking information about their operation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "georges-batroc",
+        "tfatws-flag-smashers"
+      ],
+      "follows": [
+        "tfatws-madripoor-escape"
+      ]
+    },
+    {
+      "id": "tfatws-batroc-flag-meeting",
+      "type": "meeting",
+      "name": "Batroc joins Karli's group",
+      "description": "Batroc supplies assistance for the planned operation against the GRC conference.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "georges-batroc",
+        "tfatws-karli",
+        "tfatws-flag-smashers"
+      ],
+      "follows": [
+        "tfatws-sharon-batroc-hire"
+      ]
+    },
+    {
+      "id": "tfatws-grc-attack-plan",
+      "type": "planning",
+      "name": "Karli prepares an attack on the GRC conference",
+      "description": "The group plans to prevent the vote on the relocation programme in New York.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers",
+        "tfatws-grc",
+        "georges-batroc"
+      ],
+      "follows": [
+        "tfatws-batroc-flag-meeting"
+      ]
+    },
+    {
+      "id": "tfatws-conference-alert",
+      "type": "communication",
+      "name": "Torres identifies the Flag Smashers' target",
+      "description": "Wilson receives a lead indicating that the GRC conference is in danger.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-torres",
+        "sam-wilson",
+        "tfatws-grc"
+      ],
+      "follows": [
+        "tfatws-grc-attack-plan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "tfatws-grc-vote",
+      "type": "meeting",
+      "name": "GRC representatives convene to vote",
+      "description": "Delegates meet to consider the relocation of displaced people, creating a target for Karli's campaign.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-conference",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-grc"
+      ]
+    },
+    {
+      "id": "tfatws-grc-infiltration",
+      "type": "attack",
+      "name": "Flag Smashers infiltrate the conference",
+      "description": "Karli's group disrupts the meeting and attempts to take control of the delegates.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-conference",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers",
+        "tfatws-grc"
+      ],
+      "follows": [
+        "tfatws-grc-vote",
+        "tfatws-grc-attack-plan"
+      ]
+    },
+    {
+      "id": "tfatws-sam-captain-arrival",
+      "type": "arrival",
+      "name": "Wilson arrives as Captain America",
+      "description": "Sam appears in the new Wakandan suit with the shield and publicly adopts the mantle while responding to the attack.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-conference",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-captain-suit",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "tfatws-sam-case-opening",
+        "tfatws-grc-infiltration"
+      ],
+      "notes": "Public self-adoption and action as Captain America, not an official government appointment. Same character ID as Falcon.",
+      "causedBy": [
+        "tfatws-grc-infiltration"
+      ]
+    },
+    {
+      "id": "tfatws-barnes-sharon-reunion",
+      "type": "meeting",
+      "name": "Barnes coordinates with Sharon",
+      "description": "Sharon joins the effort in disguise, helping Barnes approach the threatened delegates.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-conference",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "sharon-carter"
+      ],
+      "follows": [
+        "tfatws-grc-infiltration"
+      ]
+    },
+    {
+      "id": "tfatws-batroc-sam-fight",
+      "type": "combat",
+      "name": "Batroc confronts Wilson",
+      "description": "Batroc delays Sam while Flag Smashers continue the operation against the delegates.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-conference",
+      "evidence": "observed",
+      "participants": [
+        "georges-batroc",
+        "sam-wilson",
+        "tfatws-captain-suit"
+      ],
+      "follows": [
+        "tfatws-sam-captain-arrival"
+      ]
+    },
+    {
+      "id": "tfatws-karli-barnes-call",
+      "type": "discussion",
+      "name": "Karli distracts Barnes with a telephone call",
+      "description": "Karli speaks to Barnes while her group moves the delegates, delaying his intervention.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-conference",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-barnes-sharon-reunion"
+      ]
+    },
+    {
+      "id": "tfatws-delegate-abduction",
+      "type": "abduction",
+      "name": "The Flag Smashers seize departing delegates",
+      "description": "The attackers divert the delegates from the conference in vehicles and a helicopter.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-grc-conference",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-karli",
+        "tfatws-flag-smashers",
+        "tfatws-grc"
+      ],
+      "follows": [
+        "tfatws-grc-infiltration"
+      ]
+    }
+  ]
+}

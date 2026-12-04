@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "id": "tfatws-isaiah-introduction",
+      "type": "meeting",
+      "name": "Barnes introduces Wilson to Isaiah Bradley",
+      "description": "Barnes takes Sam to a surviving enhanced veteran, hoping he can explain the new serum.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-bradley-home",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "sam-wilson",
+        "tfatws-isaiah",
+        "tfatws-eli"
+      ]
+    },
+    {
+      "id": "tfatws-isaiah-history-account",
+      "type": "account",
+      "name": "Isaiah tells Sam about his history",
+      "description": "Bradley recounts his Korean War encounter with Barnes and his subsequent imprisonment and experimentation, refusing to help further.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-bradley-home",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-isaiah",
+        "bucky-barnes",
+        "sam-wilson"
+      ],
+      "follows": [
+        "tfatws-isaiah-introduction",
+        "tfatws-isaiah-barnes-fight"
+      ]
+    },
+    {
+      "id": "tfatws-isaiah-barnes-fight",
+      "type": "combat",
+      "name": "Isaiah Bradley fights the Winter Soldier in Korea",
+      "description": "Bradley and Barnes recall a confrontation in 1951 when Bradley defeated Barnes and damaged his arm.",
+      "time": "1951",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "tfatws-isaiah",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-isaiah-serum-trials"
+      ],
+      "notes": "1951 explicitly reported; Barnes's earlier arm is not assumed identical to his Wakandan prosthesis."
+    },
+    {
+      "id": "tfatws-police-encounter",
+      "type": "encounter",
+      "name": "Police confront Sam and Barnes in Baltimore",
+      "description": "Officers initially challenge Sam during the pair's argument before recognising him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-baltimore",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-isaiah-history-account"
+      ]
+    },
+    {
+      "id": "tfatws-barnes-arrest",
+      "type": "arrest",
+      "name": "Barnes is arrested for missing therapy",
+      "description": "Police detain Barnes on an outstanding warrant connected with his pardon conditions.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-baltimore",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "tfatws-raynor"
+      ],
+      "follows": [
+        "tfatws-police-encounter"
+      ]
+    },
+    {
+      "id": "tfatws-walker-release",
+      "type": "release",
+      "name": "Walker arranges Barnes's release",
+      "description": "Walker intervenes to release Barnes, hoping to secure his cooperation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-baltimore",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "bucky-barnes",
+        "tfatws-raynor"
+      ],
+      "follows": [
+        "tfatws-barnes-arrest"
+      ]
+    },
+    {
+      "id": "tfatws-joint-therapy",
+      "type": "discussion",
+      "name": "Raynor makes Wilson and Barnes discuss their conflict",
+      "description": "Barnes explains his fear that Steve's trust in Sam may have been misplaced; Sam resists being defined by that decision.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-baltimore",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-raynor",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-walker-release"
+      ]
+    },
+    {
+      "id": "tfatws-walker-warning",
+      "type": "warning",
+      "name": "Walker warns the pair to stay out of his way",
+      "description": "After they reject another offer of cooperation, Walker warns them not to interfere.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-baltimore",
+      "evidence": "observed",
+      "participants": [
+        "john-walker",
+        "tfatws-hoskins",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "tfatws-joint-therapy"
+      ]
+    },
+    {
+      "id": "tfatws-zemo-plan",
+      "type": "decision",
+      "name": "Barnes proposes seeking Zemo's help",
+      "description": "The two decide to consult Zemo because of his knowledge of HYDRA's super-soldier programme.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-bradley-home",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "sam-wilson",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-walker-warning"
+      ]
+    }
+  ]
+}

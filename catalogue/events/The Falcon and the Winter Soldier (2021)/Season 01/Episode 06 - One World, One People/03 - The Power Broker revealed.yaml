@@ -1,0 +1,127 @@
+{
+  "events": [
+    {
+      "id": "tfatws-sharon-karli-confrontation",
+      "type": "encounter",
+      "name": "Sharon confronts Karli",
+      "description": "Sharon seeks to regain control over Karli, who challenges her motives and loss of enhanced followers.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "tfatws-karli",
+        "tfatws-flag-enhanced"
+      ]
+    },
+    {
+      "id": "tfatws-power-broker-reveal",
+      "type": "disclosure",
+      "name": "Sharon is exposed as the Power Broker",
+      "description": "Batroc realises Sharon's identity during her conversation with Karli and tries to use it for leverage.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "georges-batroc",
+        "tfatws-karli"
+      ],
+      "follows": [
+        "tfatws-sharon-karli-confrontation"
+      ],
+      "notes": "Alias of Sharon Carter, not a separate persona or a distinct individual."
+    },
+    {
+      "id": "tfatws-batroc-death",
+      "type": "killing",
+      "name": "Sharon kills Batroc",
+      "description": "Sharon kills Batroc after he attempts to blackmail her over the revealed identity.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "georges-batroc"
+      ],
+      "follows": [
+        "tfatws-power-broker-reveal"
+      ]
+    },
+    {
+      "id": "tfatws-sharon-injury",
+      "type": "injury",
+      "name": "Sharon is injured during the confrontation",
+      "description": "Karli shoots Sharon after the encounter escalates.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "tfatws-karli"
+      ],
+      "follows": [
+        "tfatws-batroc-death"
+      ]
+    },
+    {
+      "id": "tfatws-sam-karli-final-appeal",
+      "type": "discussion",
+      "name": "Wilson attempts to reason with Karli",
+      "description": "Sam refuses to fight Karli and tries to persuade her to stop the escalating violence.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-karli"
+      ],
+      "follows": [
+        "tfatws-sharon-injury"
+      ]
+    },
+    {
+      "id": "tfatws-karli-death",
+      "type": "killing",
+      "name": "Sharon kills Karli",
+      "description": "Sharon shoots Karli as she threatens Sam; Karli dies with Sam beside her.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "tfatws-karli",
+        "sam-wilson"
+      ],
+      "follows": [
+        "tfatws-sam-karli-final-appeal"
+      ],
+      "causedBy": [
+        "tfatws-sam-karli-final-appeal"
+      ]
+    },
+    {
+      "id": "tfatws-sam-karli-recovery",
+      "type": "recovery",
+      "name": "Wilson carries Karli's body to medical personnel",
+      "description": "Sam brings her body out of the confrontation and presents the human cost of the conflict to those watching.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-karli"
+      ],
+      "follows": [
+        "tfatws-karli-death"
+      ]
+    }
+  ]
+}

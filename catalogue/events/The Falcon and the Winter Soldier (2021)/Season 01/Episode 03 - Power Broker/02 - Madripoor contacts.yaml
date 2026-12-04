@@ -1,0 +1,153 @@
+{
+  "events": [
+    {
+      "id": "tfatws-cover-identity",
+      "type": "impersonation",
+      "name": "Wilson impersonates the Smiling Tiger",
+      "description": "Wilson uses the identity of an existing criminal while Barnes pretends to be under Zemo's control.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-low-town",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-madripoor-journey"
+      ],
+      "notes": "Smiling Tiger is a real criminal identity as described by Zemo, not a fabricated persona or variant of Sam. The actual individual's identity remains unexpanded."
+    },
+    {
+      "id": "tfatws-winter-soldier-performance",
+      "type": "portrayal",
+      "name": "Barnes pretends to obey Zemo",
+      "description": "Barnes performs the role of the conditioned Winter Soldier to gain credibility among the criminals; no renewed conditioning is established.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-low-town",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-cover-identity"
+      ]
+    },
+    {
+      "id": "tfatws-selby-negotiation",
+      "type": "meeting",
+      "name": "Zemo negotiates with Selby",
+      "description": "Selby identifies Nagel as the scientist responsible for the serum and describes the Power Broker's connection to his work.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-low-town",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-selby",
+        "helmut-zemo",
+        "sam-wilson",
+        "bucky-barnes",
+        "tfatws-nagel"
+      ],
+      "follows": [
+        "tfatws-winter-soldier-performance"
+      ]
+    },
+    {
+      "id": "tfatws-cover-exposure",
+      "type": "discovery",
+      "name": "Sarah's telephone call exposes Wilson",
+      "description": "An unexpected call disrupts the disguise and Selby recognises that the visitors have deceived her.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-low-town",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-sarah",
+        "sam-wilson",
+        "tfatws-selby"
+      ],
+      "follows": [
+        "tfatws-selby-negotiation"
+      ]
+    },
+    {
+      "id": "tfatws-selby-death",
+      "type": "killing",
+      "name": "Selby is shot",
+      "description": "Selby is killed and the visitors flee; a reward is offered for their deaths.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-low-town",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-selby",
+        "sam-wilson",
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-cover-exposure"
+      ]
+    },
+    {
+      "id": "tfatws-sharon-rescue",
+      "type": "rescue",
+      "name": "Sharon helps the fugitives escape",
+      "description": "Sharon Carter intervenes and shelters the group at her residence.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-low-town",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "sam-wilson",
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-selby-death"
+      ]
+    },
+    {
+      "id": "tfatws-sharon-pardon-promise",
+      "type": "agreement",
+      "name": "Wilson promises to seek Sharon's pardon",
+      "description": "Sharon describes her life as a fugitive and agrees to help locate Nagel in return for Sam's assistance.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-sharon-residence",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "sam-wilson"
+      ],
+      "follows": [
+        "tfatws-sharon-rescue"
+      ]
+    },
+    {
+      "id": "tfatws-nagel-location",
+      "type": "discovery",
+      "name": "Sharon locates Nagel's laboratory",
+      "description": "Sharon identifies a hidden laboratory at the docks and offers to guard the approach while the trio questions the scientist.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "tfatws-nagel-lab",
+      "evidence": "observed",
+      "participants": [
+        "sharon-carter",
+        "tfatws-nagel",
+        "sam-wilson",
+        "bucky-barnes",
+        "helmut-zemo"
+      ],
+      "follows": [
+        "tfatws-sharon-pardon-promise"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "id": "tfatws-batroc-hijacking",
+      "type": "attack",
+      "name": "Batroc's group hijacks a military aircraft",
+      "description": "Batroc and LAF seize Captain Vassant during a flight, prompting the Air Force to arrange a rescue.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "georges-batroc",
+        "tfatws-laf",
+        "tfatws-vassant"
+      ]
+    },
+    {
+      "id": "tfatws-wilson-rescue-mission",
+      "type": "assignment",
+      "name": "Wilson undertakes the hostage rescue",
+      "description": "Torres provides ground support while Sam uses his flight equipment to reach the endangered officer.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "tfatws-falcon-wings",
+        "tfatws-redwing",
+        "united-states-air-force"
+      ],
+      "follows": [
+        "tfatws-batroc-hijacking"
+      ]
+    },
+    {
+      "id": "tfatws-aerial-rescue",
+      "type": "combat",
+      "name": "Wilson intercepts Batroc's group",
+      "description": "Sam fights the kidnappers in the air while attempting to extract Vassant before crossing the border.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "georges-batroc",
+        "tfatws-vassant",
+        "tfatws-falcon-wings",
+        "tfatws-redwing"
+      ],
+      "follows": [
+        "tfatws-wilson-rescue-mission"
+      ]
+    },
+    {
+      "id": "tfatws-vassant-rescue",
+      "type": "rescue",
+      "name": "Wilson recovers Captain Vassant",
+      "description": "Sam saves the hostage from the fleeing kidnappers and completes the rescue.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-vassant",
+        "tfatws-torres"
+      ],
+      "follows": [
+        "tfatws-aerial-rescue"
+      ],
+      "causedBy": [
+        "tfatws-aerial-rescue"
+      ]
+    },
+    {
+      "id": "tfatws-torres-flag-lead",
+      "type": "discussion",
+      "name": "Torres explains the Flag Smashers to Wilson",
+      "description": "Torres describes an emerging movement whose members oppose the restored borders and promises to investigate.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-torres",
+        "sam-wilson",
+        "tfatws-flag-smashers"
+      ],
+      "follows": [
+        "tfatws-vassant-rescue"
+      ]
+    }
+  ]
+}

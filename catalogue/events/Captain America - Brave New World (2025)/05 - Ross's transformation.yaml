@@ -1,0 +1,156 @@
+{
+  "events": [
+    {
+      "id": "bnw-evt-medication-discovery",
+      "type": "discovery",
+      "name": "Dunphy discovers the gamma exposure",
+      "description": "Dunphy identifies the link between Sterns's treatment and the gamma radiation accumulating in Ross.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bnw-dunphy",
+        "bnw-ross-medication"
+      ],
+      "follows": [
+        "bnw-evt-dunphy-meeting",
+        "bnw-evt-sterns-medication"
+      ]
+    },
+    {
+      "id": "bnw-evt-dunphy-death",
+      "type": "death",
+      "name": "Sterns kills Dunphy",
+      "description": "Sterns kills the officer after his discovery.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "samuel-sterns",
+        "bnw-dunphy"
+      ],
+      "follows": [
+        "bnw-evt-medication-discovery"
+      ]
+    },
+    {
+      "id": "bnw-evt-sterns-surrender",
+      "type": "surrender",
+      "name": "Sterns surrenders to Wilson",
+      "description": "Sterns allows Wilson to take him into custody as his plan reaches its final stage.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "samuel-sterns",
+        "sam-wilson"
+      ],
+      "follows": [
+        "bnw-evt-dunphy-death"
+      ]
+    },
+    {
+      "id": "bnw-evt-public-exposure",
+      "type": "disclosure",
+      "name": "Sterns's connection to Ross becomes public",
+      "description": "News of the conspiracy and Ross's involvement emerges during a presidential press appearance.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-sterns-surrender"
+      ]
+    },
+    {
+      "id": "bnw-evt-red-hulk-transformation",
+      "type": "transformation",
+      "name": "Ross transforms into Red Hulk",
+      "description": "Ross loses control and undergoes a gamma-related physical transformation in public.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-public-exposure",
+        "bnw-evt-medication-discovery"
+      ]
+    },
+    {
+      "id": "bnw-evt-white-house-damage",
+      "type": "damage",
+      "name": "The transformed Ross damages the White House",
+      "description": "Ross's uncontrolled actions damage the presidential residence.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-red-hulk-transformation"
+      ]
+    },
+    {
+      "id": "bnw-evt-sam-ross-fight",
+      "type": "combat",
+      "name": "Wilson confronts Red Hulk",
+      "description": "Wilson attempts to stop Ross and prevent further harm.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "washington-dc",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-red-hulk-transformation"
+      ]
+    },
+    {
+      "id": "bnw-evt-ross-deescalation",
+      "type": "intervention",
+      "name": "Wilson reaches Ross through memories of Betty",
+      "description": "Wilson appeals to Ross's relationship with his daughter, helping him regain control.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "washington-dc",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-sam-ross-fight"
+      ]
+    },
+    {
+      "id": "bnw-evt-ross-reversion",
+      "type": "transformation",
+      "name": "Ross returns to his human appearance",
+      "description": "Ross calms and reverses the transformation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "washington-dc",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross",
+        "sam-wilson"
+      ],
+      "follows": [
+        "bnw-evt-ross-deescalation"
+      ]
+    }
+  ]
+}

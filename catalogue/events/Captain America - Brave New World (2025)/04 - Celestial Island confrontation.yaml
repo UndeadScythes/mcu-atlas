@@ -1,0 +1,175 @@
+{
+  "events": [
+    {
+      "id": "bnw-evt-island-confrontation",
+      "type": "conflict",
+      "name": "American and Japanese forces converge on Celestial Island",
+      "description": "The dispute over ownership of adamantium brings the countries into confrontation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross",
+        "bnw-ozaki"
+      ],
+      "follows": [
+        "bnw-evt-japan-dispute"
+      ]
+    },
+    {
+      "id": "bnw-evt-investigators-arrive",
+      "type": "journey",
+      "name": "Wilson, Torres and Bat-Seraph reach the island confrontation",
+      "description": "The investigators seek to prevent escalation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "bnw-ruth"
+      ],
+      "follows": [
+        "bnw-evt-revenge-deduction",
+        "bnw-evt-island-confrontation"
+      ]
+    },
+    {
+      "id": "bnw-evt-ross-confession",
+      "type": "disclosure",
+      "name": "Ross tells Wilson about Sterns and his medication",
+      "description": "Ross admits the history of his dependence on Sterns and the broken promise of release.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross",
+        "sam-wilson"
+      ],
+      "follows": [
+        "bnw-evt-investigators-arrive",
+        "bnw-evt-release-denial"
+      ]
+    },
+    {
+      "id": "bnw-evt-pilot-control",
+      "type": "influence",
+      "name": "Sterns manipulates two American pilots",
+      "description": "The pilots are compelled to act against the Japanese fleet.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "bnw-compromised-pilots"
+      ],
+      "follows": [
+        "bnw-evt-island-confrontation"
+      ]
+    },
+    {
+      "id": "bnw-evt-fleet-attack",
+      "type": "combat",
+      "name": "Controlled pilots attack the Japanese fleet",
+      "description": "The attack threatens to provoke an international conflict.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "bnw-compromised-pilots"
+      ],
+      "follows": [
+        "bnw-evt-pilot-control"
+      ]
+    },
+    {
+      "id": "bnw-evt-interception",
+      "type": "combat",
+      "name": "Wilson and Torres intervene against the controlled pilots",
+      "description": "The two act to stop the attack and prevent escalation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "bnw-compromised-pilots"
+      ],
+      "follows": [
+        "bnw-evt-fleet-attack"
+      ]
+    },
+    {
+      "id": "bnw-evt-torres-injury",
+      "type": "injury",
+      "name": "Torres is severely injured during the intervention",
+      "description": "Torres suffers serious injuries and requires medical care.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-torres",
+        "sam-wilson"
+      ],
+      "follows": [
+        "bnw-evt-interception"
+      ]
+    },
+    {
+      "id": "bnw-evt-fleet-standdown",
+      "type": "agreement",
+      "name": "The Japanese forces stand down",
+      "description": "Wilson helps avert further fighting by demonstrating that the attack was manipulated.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bnw-ozaki"
+      ],
+      "follows": [
+        "bnw-evt-interception"
+      ]
+    },
+    {
+      "id": "bnw-evt-torres-treatment",
+      "type": "treatment",
+      "name": "Torres receives medical care",
+      "description": "Torres is hospitalised after the confrontation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-torres"
+      ],
+      "follows": [
+        "bnw-evt-torres-injury"
+      ]
+    },
+    {
+      "id": "bnw-evt-bucky-support",
+      "type": "conversation",
+      "name": "Barnes reassures Wilson",
+      "description": "Bucky visits Wilson and encourages him to recognise the significance of his own choices as Captain America.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bucky-barnes",
+        "sam-wilson"
+      ],
+      "follows": [
+        "bnw-evt-torres-treatment"
+      ]
+    }
+  ]
+}

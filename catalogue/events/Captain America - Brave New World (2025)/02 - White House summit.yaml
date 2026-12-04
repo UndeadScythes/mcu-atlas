@@ -1,0 +1,148 @@
+{
+  "events": [
+    {
+      "id": "bnw-evt-summit-invitation",
+      "type": "communication",
+      "name": "Ross invites Wilson to the White House summit",
+      "description": "Wilson agrees to attend on condition that Bradley is invited as well.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross",
+        "sam-wilson"
+      ],
+      "follows": [
+        "bnw-evt-samples-recovery"
+      ]
+    },
+    {
+      "id": "bnw-evt-avengers-proposal",
+      "type": "proposal",
+      "name": "Ross asks Wilson to reform the Avengers",
+      "description": "Ross proposes that Wilson assemble a new team; the proposal itself does not establish that a team has been formed.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross",
+        "sam-wilson"
+      ],
+      "follows": [
+        "bnw-evt-summit-invitation"
+      ]
+    },
+    {
+      "id": "bnw-evt-treaty-proposal",
+      "type": "announcement",
+      "name": "Ross presents the adamantium treaty proposal",
+      "description": "Ross explains the significance of the new metal and calls for international cooperation on its exploitation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross",
+        "sam-wilson",
+        "tfatws-torres",
+        "tfatws-isaiah",
+        "bnw-ozaki",
+        "bnw-adamantium-treaty"
+      ],
+      "follows": [
+        "bnw-evt-summit-invitation"
+      ]
+    },
+    {
+      "id": "bnw-evt-summit-control",
+      "type": "influence",
+      "name": "Sterns influences Bradley and other attendees",
+      "description": "The attendees' actions are manipulated without their consent; Sterns's responsibility is revealed later.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-isaiah"
+      ],
+      "follows": [
+        "bnw-evt-treaty-proposal"
+      ]
+    },
+    {
+      "id": "bnw-evt-summit-attack",
+      "type": "attack",
+      "name": "Bradley and other controlled attendees attack the summit",
+      "description": "The involuntary attack interrupts Ross's diplomatic initiative.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-isaiah",
+        "thaddeus-ross",
+        "sam-wilson",
+        "tfatws-torres",
+        "bnw-ruth",
+        "bnw-leila"
+      ],
+      "follows": [
+        "bnw-evt-summit-control"
+      ]
+    },
+    {
+      "id": "bnw-evt-bradley-arrest",
+      "type": "arrest",
+      "name": "Bradley and the other attackers are detained",
+      "description": "Bradley is taken into custody and denies knowingly participating in the attack.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-isaiah",
+        "bnw-ruth"
+      ],
+      "follows": [
+        "bnw-evt-summit-attack"
+      ]
+    },
+    {
+      "id": "bnw-evt-wilson-bradley",
+      "type": "meeting",
+      "name": "Wilson speaks to the detained Bradley",
+      "description": "Wilson seeks to establish what happened and believes Bradley's account of lost awareness.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-isaiah"
+      ],
+      "follows": [
+        "bnw-evt-bradley-arrest"
+      ]
+    },
+    {
+      "id": "bnw-evt-japan-dispute",
+      "type": "conflict",
+      "name": "Japan challenges Ross over the theft and attack",
+      "description": "The summit's failure damages negotiations over the samples and the island.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross",
+        "bnw-ozaki"
+      ],
+      "follows": [
+        "bnw-evt-summit-attack",
+        "bnw-evt-sample-theft"
+      ]
+    }
+  ]
+}

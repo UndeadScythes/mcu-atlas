@@ -1,0 +1,159 @@
+{
+  "events": [
+    {
+      "id": "bnw-evt-ross-election",
+      "type": "election",
+      "name": "Thaddeus Ross is elected president",
+      "description": "Ross wins the election and addresses supporters with a promise of a new era.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross"
+      ]
+    },
+    {
+      "id": "bnw-evt-adamantium-discovery",
+      "type": "discovery",
+      "name": "Adamantium is identified at Celestial Island",
+      "description": "The metal is discovered in the Celestial remains before the international negotiations.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "bnw-celestial-island",
+      "evidence": "reported",
+      "participants": [
+        "adamantium"
+      ]
+    },
+    {
+      "id": "bnw-evt-sample-refining",
+      "type": "production",
+      "name": "Adamantium samples are refined",
+      "description": "The first refined samples are produced by Japanese mining operations; exact timing and method remain unverified.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "bnw-celestial-island",
+      "evidence": "reported",
+      "participants": [
+        "adamantium",
+        "bnw-adamantium-samples"
+      ],
+      "follows": [
+        "bnw-evt-adamantium-discovery"
+      ]
+    },
+    {
+      "id": "bnw-evt-sample-theft",
+      "type": "theft",
+      "name": "Serpent steals the refined samples",
+      "description": "The samples are taken from the Japanese operation before the attempted sale.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "bnw-celestial-island",
+      "evidence": "reported",
+      "participants": [
+        "bnw-serpent",
+        "bnw-adamantium-samples"
+      ],
+      "follows": [
+        "bnw-evt-sample-refining"
+      ]
+    },
+    {
+      "id": "bnw-evt-oaxaca-mission",
+      "type": "mission",
+      "name": "Wilson and Torres intervene in Oaxaca",
+      "description": "Ross sends the two to recover the stolen material from Serpent.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-oaxaca",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "bnw-serpent",
+        "bnw-adamantium-samples"
+      ],
+      "follows": [
+        "bnw-evt-ross-election",
+        "bnw-evt-sample-theft"
+      ]
+    },
+    {
+      "id": "bnw-evt-hostage-rescue",
+      "type": "rescue",
+      "name": "Wilson and Torres rescue hostages",
+      "description": "The pair intervenes against the mercenaries and rescues the captives.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-oaxaca",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "bnw-serpent"
+      ],
+      "follows": [
+        "bnw-evt-oaxaca-mission"
+      ]
+    },
+    {
+      "id": "bnw-evt-serpent-combat",
+      "type": "combat",
+      "name": "Wilson confronts Serpent's mercenaries",
+      "description": "Wilson and Torres oppose Sidewinder's group, including Copperhead.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-oaxaca",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "bnw-sidewinder",
+        "bnw-copperhead",
+        "bnw-serpent"
+      ],
+      "follows": [
+        "bnw-evt-oaxaca-mission"
+      ]
+    },
+    {
+      "id": "bnw-evt-samples-recovery",
+      "type": "acquisition",
+      "name": "Wilson and Torres recover the stolen samples",
+      "description": "The pair secures the classified material while Sidewinder escapes.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-oaxaca",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "bnw-adamantium-samples",
+        "bnw-sidewinder"
+      ],
+      "follows": [
+        "bnw-evt-serpent-combat"
+      ]
+    },
+    {
+      "id": "bnw-evt-bradley-training",
+      "type": "training",
+      "name": "Wilson and Torres train with Isaiah Bradley",
+      "description": "Bradley helps the two prepare for their superhero duties.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "tfatws-baltimore",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "tfatws-isaiah"
+      ],
+      "follows": [
+        "bnw-evt-samples-recovery"
+      ]
+    }
+  ]
+}

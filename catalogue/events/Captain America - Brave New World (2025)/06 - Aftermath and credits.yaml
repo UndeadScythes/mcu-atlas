@@ -1,0 +1,139 @@
+{
+  "events": [
+    {
+      "id": "bnw-evt-bradley-exoneration",
+      "type": "exoneration",
+      "name": "Bradley is cleared of the attack",
+      "description": "The evidence of Sterns's manipulation leads to Bradley's release and vindication.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-isaiah"
+      ],
+      "follows": [
+        "bnw-evt-sterns-surrender",
+        "bnw-evt-summit-control"
+      ]
+    },
+    {
+      "id": "bnw-evt-treaty-ratification",
+      "type": "agreement",
+      "name": "The adamantium treaty is ratified",
+      "description": "The diplomatic initiative succeeds following the exposure of Sterns's plot.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bnw-adamantium-treaty"
+      ],
+      "follows": [
+        "bnw-evt-fleet-standdown",
+        "bnw-evt-sterns-surrender"
+      ]
+    },
+    {
+      "id": "bnw-evt-ross-resignation",
+      "type": "resignation",
+      "name": "Ross resigns the presidency",
+      "description": "Ross gives up his office and accepts responsibility for his actions.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-ross-reversion"
+      ]
+    },
+    {
+      "id": "bnw-evt-ross-imprisonment",
+      "type": "captivity",
+      "name": "Ross is incarcerated at the Raft",
+      "description": "Ross accepts imprisonment at the facility.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "the-raft",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-ross-resignation"
+      ]
+    },
+    {
+      "id": "bnw-evt-torres-invitation",
+      "type": "proposal",
+      "name": "Wilson invites Torres to join the Avengers",
+      "description": "Wilson asks the recovering Torres to be part of the team he intends to assemble.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres"
+      ],
+      "follows": [
+        "bnw-evt-torres-treatment",
+        "bnw-evt-avengers-proposal"
+      ]
+    },
+    {
+      "id": "bnw-evt-ross-visit",
+      "type": "meeting",
+      "name": "Wilson visits Ross at the Raft",
+      "description": "Wilson speaks with the imprisoned former president.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "the-raft",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-ross-imprisonment"
+      ]
+    },
+    {
+      "id": "bnw-evt-betty-reunion",
+      "type": "meeting",
+      "name": "Betty reunites with her father",
+      "description": "Betty arrives at the Raft and reconnects with Ross.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "the-raft",
+      "evidence": "observed",
+      "participants": [
+        "betty-ross",
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-ross-visit"
+      ]
+    },
+    {
+      "id": "bnw-evt-sterns-warning",
+      "type": "conversation",
+      "name": "Sterns warns Wilson about other worlds",
+      "description": "The imprisoned Sterns predicts a coming conflict involving other worlds. His prediction is not treated as a confirmed future event.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "the-raft",
+      "evidence": "observed",
+      "participants": [
+        "samuel-sterns",
+        "sam-wilson"
+      ],
+      "follows": [
+        "bnw-evt-sterns-surrender"
+      ]
+    }
+  ]
+}

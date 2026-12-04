@@ -1,0 +1,308 @@
+{
+  "events": [
+    {
+      "id": "bnw-evt-sterns-capture",
+      "type": "capture",
+      "name": "Ross has Sterns imprisoned",
+      "description": "Sterns is held at Camp Echo One after the Harlem incident; the exact arrest date and procedure are unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "bnw-camp-echo-one",
+      "evidence": "reported",
+      "participants": [
+        "samuel-sterns"
+      ],
+      "follows": [
+        "hulk-sterns-cranial-transformation"
+      ]
+    },
+    {
+      "id": "bnw-evt-sterns-intelligence",
+      "type": "transformation",
+      "name": "Sterns develops enhanced intelligence",
+      "description": "His later account connects his enhanced cognitive abilities with Banner-derived blood exposure.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "samuel-sterns"
+      ],
+      "follows": [
+        "hulk-sterns-blood-exposure"
+      ]
+    },
+    {
+      "id": "bnw-evt-ross-heart-condition",
+      "type": "medical-crisis",
+      "name": "Ross develops a serious heart condition",
+      "description": "Ross explains that heart failure threatened his life before the events at Celestial Island.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "thaddeus-ross"
+      ]
+    },
+    {
+      "id": "bnw-evt-sterns-medication",
+      "type": "creation",
+      "name": "Sterns develops treatment for Ross",
+      "description": "Sterns produces medication that prolongs Ross's life and later proves to have exposed him to gamma radiation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "bnw-camp-echo-one",
+      "evidence": "reported",
+      "participants": [
+        "samuel-sterns",
+        "bnw-ross-medication"
+      ],
+      "follows": [
+        "bnw-evt-ross-heart-condition",
+        "bnw-evt-sterns-capture"
+      ]
+    },
+    {
+      "id": "bnw-evt-release-bargain",
+      "type": "agreement",
+      "name": "Ross promises Sterns his freedom",
+      "description": "Ross promises release in return for Sterns's assistance, including with his political advancement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "thaddeus-ross",
+        "samuel-sterns"
+      ],
+      "follows": [
+        "bnw-evt-sterns-capture"
+      ]
+    },
+    {
+      "id": "bnw-evt-release-denial",
+      "type": "decision",
+      "name": "Ross keeps Sterns imprisoned despite their bargain",
+      "description": "Ross fails to release Sterns because he depends on the treatment; the exact decision date is unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "thaddeus-ross",
+        "samuel-sterns"
+      ],
+      "follows": [
+        "bnw-evt-release-bargain",
+        "bnw-evt-sterns-medication"
+      ]
+    },
+    {
+      "id": "bnw-evt-sterns-serpent-deal",
+      "type": "agreement",
+      "name": "Sterns commissions the adamantium theft",
+      "description": "The later investigation identifies Sterns as the buyer who arranged the operation, seeking to undermine Ross.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "samuel-sterns",
+        "bnw-sidewinder"
+      ]
+    },
+    {
+      "id": "bnw-evt-sidewinder-ambush",
+      "type": "combat",
+      "name": "Sidewinder attacks Wilson during the investigation",
+      "description": "Wilson survives the confrontation and apprehends Sidewinder.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bnw-sidewinder"
+      ],
+      "follows": [
+        "bnw-evt-wilson-bradley"
+      ]
+    },
+    {
+      "id": "bnw-evt-sidewinder-custody",
+      "type": "capture",
+      "name": "Sidewinder is taken into custody",
+      "description": "Wilson secures the mercenary for questioning.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bnw-sidewinder"
+      ],
+      "follows": [
+        "bnw-evt-sidewinder-ambush"
+      ]
+    },
+    {
+      "id": "bnw-evt-echo-trace",
+      "type": "investigation",
+      "name": "Torres identifies Camp Echo One as a lead",
+      "description": "Torres traces communications connected to Sidewinder to the covert facility.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "tfatws-torres"
+      ],
+      "follows": [
+        "bnw-evt-sidewinder-custody"
+      ]
+    },
+    {
+      "id": "bnw-evt-ross-recognition",
+      "type": "discovery",
+      "name": "Ross identifies Sterns as the conspirator",
+      "description": "Ross recognises the connection between the events and his former captive.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-white-house",
+      "evidence": "observed",
+      "participants": [
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "bnw-evt-summit-attack"
+      ]
+    },
+    {
+      "id": "bnw-evt-echo-entry",
+      "type": "intrusion",
+      "name": "Wilson and Torres enter Camp Echo One",
+      "description": "The pair investigates the facility and discovers Sterns's operation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-camp-echo-one",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "samuel-sterns"
+      ],
+      "follows": [
+        "bnw-evt-echo-trace"
+      ]
+    },
+    {
+      "id": "bnw-evt-sterns-encounter",
+      "type": "meeting",
+      "name": "Wilson and Torres confront Sterns",
+      "description": "They discover that Sterns is responsible for the mind-control conspiracy.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-camp-echo-one",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres",
+        "samuel-sterns"
+      ],
+      "follows": [
+        "bnw-evt-echo-entry",
+        "bnw-evt-summit-control"
+      ]
+    },
+    {
+      "id": "bnw-evt-echo-fight",
+      "type": "combat",
+      "name": "Controlled personnel confront Wilson and Torres",
+      "description": "Sterns's influence causes personnel at the facility to oppose the investigators.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-camp-echo-one",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "tfatws-torres"
+      ],
+      "follows": [
+        "bnw-evt-sterns-encounter"
+      ]
+    },
+    {
+      "id": "bnw-evt-sterns-escape",
+      "type": "escape",
+      "name": "Sterns leaves Camp Echo One",
+      "description": "Sterns escapes during the confrontation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-camp-echo-one",
+      "evidence": "observed",
+      "participants": [
+        "samuel-sterns"
+      ],
+      "follows": [
+        "bnw-evt-echo-fight"
+      ]
+    },
+    {
+      "id": "bnw-evt-ruth-alliance",
+      "type": "agreement",
+      "name": "Bat-Seraph joins Wilson and Torres",
+      "description": "Ross sends her to the facility, where she helps the investigators.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "bnw-camp-echo-one",
+      "evidence": "observed",
+      "participants": [
+        "bnw-ruth",
+        "sam-wilson",
+        "tfatws-torres"
+      ],
+      "follows": [
+        "bnw-evt-echo-fight"
+      ]
+    },
+    {
+      "id": "bnw-evt-dunphy-meeting",
+      "type": "meeting",
+      "name": "The investigators meet Dunphy",
+      "description": "Dunphy assists the investigation while Sidewinder is in military custody.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bnw-dunphy",
+        "sam-wilson",
+        "tfatws-torres",
+        "bnw-ruth",
+        "bnw-sidewinder"
+      ],
+      "follows": [
+        "bnw-evt-ruth-alliance",
+        "bnw-evt-sidewinder-custody"
+      ]
+    },
+    {
+      "id": "bnw-evt-revenge-deduction",
+      "type": "discovery",
+      "name": "Wilson deduces Sterns's objective",
+      "description": "Questioning Sidewinder helps Wilson establish that Sterns intends to ruin Ross's reputation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "bnw-sidewinder"
+      ],
+      "follows": [
+        "bnw-evt-dunphy-meeting"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "events": [
+    {
+      "id": "sh-e2-media-name",
+      "type": "publication",
+      "name": "Jennifer becomes publicly known as She-Hulk",
+      "description": "Media coverage of the courtroom incident assigns Jennifer her new public name.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e2-mistrial",
+      "type": "decision",
+      "name": "Jennifer's case is declared a mistrial",
+      "description": "Opposing counsel successfully argues that the courtroom intervention prejudiced the jury.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e2-dismissal",
+      "type": "activity",
+      "name": "Jennifer loses her job at the district attorney's office",
+      "description": "Jennifer is dismissed after the mistrial and struggles to find other employment.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e2-family-dinner",
+      "type": "meeting",
+      "name": "Jennifer attends a family dinner",
+      "description": "Her relatives discuss her employment and new public status.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-morris",
+        "sh-elaine",
+        "sh-ched"
+      ]
+    },
+    {
+      "id": "sh-e2-job-offer",
+      "type": "agreement",
+      "name": "Holliway hires Jennifer",
+      "description": "Holliway offers Jennifer a position at GLK&H; she accepts with Nikki as her paralegal.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-holliway",
+        "sh-nikki",
+        "sh-glkh"
+      ]
+    },
+    {
+      "id": "sh-e2-division",
+      "type": "assignment",
+      "name": "Jennifer heads the superhuman law division",
+      "description": "Holliway informs Jennifer she is expected to work in her transformed form.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-holliway",
+        "sh-glkh"
+      ]
+    },
+    {
+      "id": "sh-e2-blonsky-assignment",
+      "type": "assignment",
+      "name": "Jennifer is assigned Emil Blonsky's parole case",
+      "description": "Jennifer initially hesitates because of Blonsky's earlier confrontation with Bruce.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-holliway",
+        "emil-blonsky"
+      ]
+    },
+    {
+      "id": "sh-e2-prison-interview",
+      "type": "meeting",
+      "name": "Jennifer interviews Blonsky",
+      "description": "Blonsky claims to have changed and describes his plans following release.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-prison",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky"
+      ]
+    },
+    {
+      "id": "sh-e2-bruce-consult",
+      "type": "conversation",
+      "name": "Jennifer consults Bruce about representing Blonsky",
+      "description": "Bruce says he has moved on from their conflict and supports Jennifer's decision.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "bruce-banner",
+        "emil-blonsky"
+      ]
+    },
+    {
+      "id": "sh-e2-bruce-departure",
+      "type": "journey",
+      "name": "Bruce travels aboard a Sakaaran spacecraft",
+      "description": "Bruce continues his conversation with Jennifer from the spacecraft before leaving for Sakaar.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "sh-sakaar-ship"
+      ]
+    },
+    {
+      "id": "sh-e2-fight-footage",
+      "type": "discovery",
+      "name": "Jennifer learns of Blonsky's Macau fight",
+      "description": "Holliway alerts Jennifer to news footage of the existing Shang-Chi fight-club occurrence.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky",
+        "sh-holliway"
+      ],
+      "follows": [
+        "sc-wong-blonsky-fight"
+      ]
+    },
+    {
+      "id": "sh-e2-household-help",
+      "type": "activity",
+      "name": "Jennifer helps her father with household work",
+      "description": "Jennifer uses her strength to assist Morris with heavy chores.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-morris",
+        "sh-ched"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "sh-e5-titania-brand",
+      "type": "activity",
+      "name": "Titania markets products under the She-Hulk name",
+      "description": "Titania uses the trademark to sell beauty products.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-titania"
+      ]
+    },
+    {
+      "id": "sh-e5-mallory-case",
+      "type": "agreement",
+      "name": "Mallory represents Jennifer in the trademark dispute",
+      "description": "Mallory takes Jennifer's case and advises her on establishing prior use of the name.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-mallory",
+        "sh-titania"
+      ]
+    },
+    {
+      "id": "sh-e5-designer-search",
+      "type": "activity",
+      "name": "Nikki and Pug find Luke Jacobson",
+      "description": "They locate the designer through a network of contacts and arrange a fitting.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-nikki",
+        "sh-pug",
+        "sh-luke"
+      ]
+    },
+    {
+      "id": "sh-e5-fitting",
+      "type": "meeting",
+      "name": "Jennifer meets Luke Jacobson",
+      "description": "Luke agrees to create clothing accommodating Jennifer's different forms.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-luke-studio",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-luke"
+      ]
+    },
+    {
+      "id": "sh-e5-dating-evidence",
+      "type": "decision",
+      "name": "Jennifer prevails in the trademark case",
+      "description": "Evidence from Jennifer's dating profile and dates supports her use of the name before Titania's registration.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-mallory",
+        "sh-titania"
+      ]
+    },
+    {
+      "id": "sh-e5-clothing",
+      "type": "transfer",
+      "name": "Jennifer receives bespoke clothing",
+      "description": "Luke provides clothing and a separate costume designed for her abilities.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-luke-studio",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-luke",
+        "sh-jen-suit"
+      ]
+    }
+  ]
+}

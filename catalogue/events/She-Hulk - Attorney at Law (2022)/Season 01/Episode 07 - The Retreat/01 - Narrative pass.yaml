@@ -1,0 +1,126 @@
+{
+  "events": [
+    {
+      "id": "sh-e7-josh-dates",
+      "type": "activity",
+      "name": "Jennifer dates Josh",
+      "description": "Jennifer develops a relationship with Josh, who later stops responding to her messages.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-josh"
+      ]
+    },
+    {
+      "id": "sh-e7-parole-alert",
+      "type": "communication",
+      "name": "Jennifer is contacted about Blonsky's inhibitor",
+      "description": "A parole officer asks Jennifer to accompany him to inspect the device.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky",
+        "sh-blonsky-inhibitor"
+      ]
+    },
+    {
+      "id": "sh-e7-retreat-inspection",
+      "type": "activity",
+      "name": "Jennifer visits Blonsky's retreat",
+      "description": "The officer checks Blonsky's inhibitor and departs after the issue is addressed.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky",
+        "sh-blonsky-inhibitor"
+      ]
+    },
+    {
+      "id": "sh-e7-car-damage",
+      "type": "accident",
+      "name": "Man-Bull and El Águila damage Jennifer's car",
+      "description": "The confrontation between retreat participants leaves Jennifer unable to depart immediately.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-man-bull",
+        "sh-aguila"
+      ]
+    },
+    {
+      "id": "sh-e7-therapy",
+      "type": "meeting",
+      "name": "Jennifer joins the retreat group",
+      "description": "Jennifer speaks with Blonsky and the other participants, including Wrecker, about her insecurities.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky",
+        "sh-wrecker",
+        "sh-man-bull",
+        "sh-aguila",
+        "sh-porcupine",
+        "sh-saracen"
+      ]
+    },
+    {
+      "id": "sh-e7-self-acceptance",
+      "type": "decision",
+      "name": "Jennifer lets go of her pursuit of Josh",
+      "description": "The group encourages Jennifer to accept herself and delete Josh's contact details.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky"
+      ]
+    },
+    {
+      "id": "sh-e7-retreat-departure",
+      "type": "journey",
+      "name": "Jennifer leaves the retreat",
+      "description": "Jennifer departs when her vehicle is ready to be transported.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky"
+      ]
+    },
+    {
+      "id": "sh-e7-josh-deception",
+      "type": "activity",
+      "name": "Josh secretly accesses Jennifer's personal information",
+      "description": "A flashback depicts Josh accessing her phone and communicating with HulkKing after their date; whether the blood plot survives the finale's revision is deferred.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-josh",
+        "jennifer-walters",
+        "sh-todd",
+        "sh-intelligencia"
+      ]
+    }
+  ]
+}

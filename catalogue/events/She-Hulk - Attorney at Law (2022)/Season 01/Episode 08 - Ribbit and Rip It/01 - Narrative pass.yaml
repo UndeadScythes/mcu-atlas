@@ -1,0 +1,198 @@
+{
+  "events": [
+    {
+      "id": "sh-e8-leapfrog-accident",
+      "type": "accident",
+      "name": "Leap-Frog's suit malfunctions",
+      "description": "Eugene is injured during an attempted crime-fighting activity and blames the suit.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-leapfrog",
+        "sh-leapfrog-suit"
+      ]
+    },
+    {
+      "id": "sh-e8-leapfrog-case",
+      "type": "meeting",
+      "name": "Jennifer represents Eugene against Luke",
+      "description": "Jennifer takes the product-liability case despite her existing relationship with the designer.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-leapfrog",
+        "sh-luke"
+      ]
+    },
+    {
+      "id": "sh-e8-matt-court",
+      "type": "meeting",
+      "name": "Matt Murdock represents Luke Jacobson",
+      "description": "Matt exposes Eugene's improper use of the suit's fuel, undermining the claim.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "sh-luke",
+        "sh-leapfrog",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e8-bar-meeting",
+      "type": "meeting",
+      "name": "Jennifer and Matt talk after court",
+      "description": "The two lawyers meet socially and Matt encourages Jennifer to use both sides of her life.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "sh-e8-todd-meeting",
+      "type": "meeting",
+      "name": "Todd discusses a Wakandan artefact with Jennifer",
+      "description": "Todd claims ownership of a Wakandan spear and asks about the associated legal dispute.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-todd",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e8-leapfrog-call",
+      "type": "communication",
+      "name": "Eugene asks Jennifer for help",
+      "description": "Eugene reports being pursued by an attacker and Jennifer intervenes.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-leapfrog",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e8-daredevil-fight",
+      "type": "combat",
+      "name": "Jennifer confronts Daredevil",
+      "description": "Jennifer fights the masked vigilante before identifying him as Matt.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "nwh-matt-murdock",
+        "sh-matt-suit"
+      ]
+    },
+    {
+      "id": "sh-e8-abduction-discovery",
+      "type": "discovery",
+      "name": "Jennifer learns Eugene has abducted Luke",
+      "description": "Matt explains why he is pursuing Eugene and the two agree to help the designer.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "nwh-matt-murdock",
+        "sh-luke",
+        "sh-leapfrog"
+      ]
+    },
+    {
+      "id": "sh-e8-designer-rescue",
+      "type": "rescue",
+      "name": "She-Hulk and Daredevil rescue Luke",
+      "description": "The pair defeat Eugene's associates and release the captive designer.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "nwh-matt-murdock",
+        "sh-luke",
+        "sh-leapfrog",
+        "sh-jen-suit",
+        "sh-matt-suit"
+      ]
+    },
+    {
+      "id": "sh-e8-matt-romance",
+      "type": "encounter",
+      "name": "Jennifer and Matt spend the night together",
+      "description": "Following the rescue the pair develop a romantic connection.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "sh-e8-gala",
+      "type": "meeting",
+      "name": "Jennifer attends the law awards gala",
+      "description": "Jennifer receives recognition alongside other female attorneys.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-mallory",
+        "sh-nikki"
+      ]
+    },
+    {
+      "id": "sh-e8-gala-harassment",
+      "type": "publication",
+      "name": "Intelligencia broadcasts Jennifer's private information",
+      "description": "The group interrupts the awards with a humiliating video and stolen personal information.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-intelligencia",
+        "sh-josh"
+      ]
+    },
+    {
+      "id": "sh-e8-gala-response",
+      "type": "combat",
+      "name": "Jennifer reacts to the Intelligencia broadcast",
+      "description": "Jennifer damages the display and confronts a fleeing participant before Damage Control intervenes.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "damage-control"
+      ]
+    }
+  ]
+}

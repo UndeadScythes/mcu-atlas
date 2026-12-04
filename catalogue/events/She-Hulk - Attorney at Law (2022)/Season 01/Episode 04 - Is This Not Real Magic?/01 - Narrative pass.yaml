@@ -1,0 +1,159 @@
+{
+  "events": [
+    {
+      "id": "sh-e4-magic-show",
+      "type": "magic",
+      "name": "Donny sends Madisynn through a portal",
+      "description": "During a stage performance Donny sends Madisynn into an unfamiliar realm.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-theatre",
+      "evidence": "observed",
+      "participants": [
+        "sh-donny",
+        "sh-madisynn"
+      ]
+    },
+    {
+      "id": "sh-e4-madisynn-arrival",
+      "type": "journey",
+      "name": "Madisynn arrives at Kamar-Taj",
+      "description": "Madisynn appears near Wong and describes her unusual journey.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "sh-madisynn",
+        "wong"
+      ]
+    },
+    {
+      "id": "sh-e4-wong-case",
+      "type": "meeting",
+      "name": "Wong hires Jennifer to stop Donny's misuse of magic",
+      "description": "Wong seeks legal intervention against Donny's unauthorised use of mystic arts.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "jennifer-walters",
+        "sh-donny"
+      ]
+    },
+    {
+      "id": "sh-e4-dating-profile",
+      "type": "activity",
+      "name": "Jennifer creates a dating profile",
+      "description": "Jennifer changes her dating profile to feature She-Hulk after limited initial success.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e4-magic-hearing",
+      "type": "meeting",
+      "name": "Jennifer seeks an injunction against Donny",
+      "description": "The court hears Wong's complaint and Madisynn's account of the portal incident.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "wong",
+        "sh-donny",
+        "sh-madisynn"
+      ]
+    },
+    {
+      "id": "sh-e4-date",
+      "type": "meeting",
+      "name": "Jennifer meets a date as She-Hulk",
+      "description": "Jennifer spends time with a man who is attracted to her transformed appearance.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e4-creatures",
+      "type": "magic",
+      "name": "Donny releases hostile creatures at a performance",
+      "description": "Donny's use of a portal brings creatures into the theatre.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-theatre",
+      "evidence": "observed",
+      "participants": [
+        "sh-donny",
+        "sh-cornelius"
+      ]
+    },
+    {
+      "id": "sh-e4-theatre-rescue",
+      "type": "combat",
+      "name": "Jennifer and Wong contain the creatures",
+      "description": "The pair intervene and return the creatures before securing Donny's cooperation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-theatre",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "wong",
+        "sh-donny"
+      ]
+    },
+    {
+      "id": "sh-e4-date-departure",
+      "type": "encounter",
+      "name": "Jennifer's date leaves after seeing her human form",
+      "description": "The man reacts differently to Jennifer's ordinary appearance and leaves.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e4-trademark-notice",
+      "type": "disclosure",
+      "name": "Jennifer receives Titania's legal notice",
+      "description": "Titania has registered the She-Hulk name and challenges Jennifer's use of it.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-titania"
+      ]
+    },
+    {
+      "id": "sh-e4-wong-friendship",
+      "type": "activity",
+      "name": "Wong and Madisynn spend time together",
+      "description": "The pair watch television and discuss drinks at Kamar-Taj.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "sh-madisynn"
+      ]
+    }
+  ]
+}

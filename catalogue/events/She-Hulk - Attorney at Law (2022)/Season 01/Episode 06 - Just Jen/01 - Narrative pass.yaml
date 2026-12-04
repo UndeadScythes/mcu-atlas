@@ -1,0 +1,122 @@
+{
+  "events": [
+    {
+      "id": "sh-e6-wedding-arrival",
+      "type": "meeting",
+      "name": "Jennifer attends Lulu's wedding",
+      "description": "Jennifer arrives transformed but Lulu asks her to attend in ordinary form.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-lulu"
+      ]
+    },
+    {
+      "id": "sh-e6-wedding-chores",
+      "type": "activity",
+      "name": "Jennifer assists with wedding duties",
+      "description": "Jennifer is given several tasks and discovers Titania is also a guest.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-lulu",
+        "sh-titania"
+      ]
+    },
+    {
+      "id": "sh-e6-immortal-case",
+      "type": "meeting",
+      "name": "Mallory and Nikki meet Mr. Immortal",
+      "description": "Hollis is accused of repeatedly abandoning partners by staging or undergoing apparent deaths.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-mallory",
+        "sh-nikki",
+        "sh-immortal"
+      ]
+    },
+    {
+      "id": "sh-e6-immortal-recovery",
+      "type": "experience",
+      "name": "Mr. Immortal falls and recovers",
+      "description": "Hollis demonstrates his ability to recover after apparently fatal injury when confronted by the attorneys.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-immortal",
+        "sh-mallory",
+        "sh-nikki"
+      ]
+    },
+    {
+      "id": "sh-e6-settlement",
+      "type": "agreement",
+      "name": "Mr. Immortal's former partners reach a settlement",
+      "description": "Mallory and Nikki negotiate terms addressing the claims of his former partners.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-mallory",
+        "sh-nikki",
+        "sh-immortal"
+      ]
+    },
+    {
+      "id": "sh-e6-josh-meeting",
+      "type": "meeting",
+      "name": "Jennifer meets Josh at the wedding",
+      "description": "Jennifer and Josh become acquainted during the celebration.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-josh"
+      ]
+    },
+    {
+      "id": "sh-e6-wedding-fight",
+      "type": "combat",
+      "name": "Titania attacks Jennifer at the wedding",
+      "description": "Jennifer transforms and confronts Titania, who leaves after the fight.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-titania"
+      ]
+    },
+    {
+      "id": "sh-e6-site-discovery",
+      "type": "discovery",
+      "name": "Nikki and Mallory discover Intelligencia's hostility",
+      "description": "The attorneys encounter threatening posts targeting Jennifer.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-nikki",
+        "sh-mallory",
+        "sh-intelligencia",
+        "jennifer-walters"
+      ]
+    }
+  ]
+}

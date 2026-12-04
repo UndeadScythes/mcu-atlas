@@ -1,0 +1,182 @@
+{
+  "events": [
+    {
+      "id": "sh-e3-blonsky-account",
+      "type": "account",
+      "name": "Blonsky explains his absence from prison",
+      "description": "Blonsky says Wong removed him and that he returned voluntarily after the Macau fight.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-prison",
+      "evidence": "observed",
+      "participants": [
+        "emil-blonsky",
+        "wong",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e3-wong-consult",
+      "type": "meeting",
+      "name": "Wong meets Jennifer about Blonsky's case",
+      "description": "Wong confirms his role and agrees to provide testimony.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e3-fraud-case",
+      "type": "meeting",
+      "name": "Dennis brings a fraud complaint to GLK&H",
+      "description": "Dennis claims Runa deceived him by impersonating a famous musician and obtaining money.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-dennis",
+        "sh-runa",
+        "sh-pug",
+        "sh-glkh",
+        "sh-megan"
+      ]
+    },
+    {
+      "id": "sh-e3-runa-impersonation",
+      "type": "activity",
+      "name": "Runa impersonates Dennis and Pug",
+      "description": "Runa uses her shapeshifting to interfere with the legal proceedings and intimidate the attorney.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-runa",
+        "sh-dennis",
+        "sh-pug"
+      ]
+    },
+    {
+      "id": "sh-e3-hearing",
+      "type": "meeting",
+      "name": "Blonsky attends his parole hearing",
+      "description": "Jennifer presents the case for release with support from Blonsky's associates.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-prison",
+      "evidence": "observed",
+      "participants": [
+        "emil-blonsky",
+        "jennifer-walters",
+        "sh-soulmates"
+      ]
+    },
+    {
+      "id": "sh-e3-wong-testimony",
+      "type": "account",
+      "name": "Wong testifies at the parole hearing",
+      "description": "Wong confirms his involvement in Blonsky's removal from prison and departs when questioned about legal responsibility.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-prison",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "emil-blonsky",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e3-blonsky-control",
+      "type": "transformation",
+      "name": "Blonsky demonstrates controlled transformation",
+      "description": "Blonsky changes into Abomination before the board and demonstrates his ability to remain calm.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-prison",
+      "evidence": "observed",
+      "participants": [
+        "emil-blonsky",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e3-parole",
+      "type": "decision",
+      "name": "Blonsky is granted parole",
+      "description": "The board releases him subject to monitoring and a prohibition on transforming.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-prison",
+      "evidence": "observed",
+      "participants": [
+        "emil-blonsky",
+        "sh-blonsky-inhibitor"
+      ]
+    },
+    {
+      "id": "sh-e3-fraud-judgement",
+      "type": "decision",
+      "name": "Dennis wins his fraud case",
+      "description": "Jennifer's testimony helps Pug establish that Dennis believed Runa's impersonation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-dennis",
+        "sh-runa",
+        "sh-pug",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e3-interview",
+      "type": "activity",
+      "name": "Jennifer gives a television interview",
+      "description": "Jennifer discusses her work and public identity amid controversy about her client.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e3-wrecking-attack",
+      "type": "combat",
+      "name": "The Wrecking Crew attacks Jennifer",
+      "description": "The attackers attempt to obtain a blood sample but fail to penetrate her transformed skin.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-wrecking",
+        "sh-wrecker",
+        "sh-thunderball"
+      ]
+    },
+    {
+      "id": "sh-e3-megan-client",
+      "type": "meeting",
+      "name": "Jennifer represents Megan Thee Stallion",
+      "description": "The musician becomes Jennifer's client and the pair celebrate together.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-megan"
+      ]
+    }
+  ]
+}

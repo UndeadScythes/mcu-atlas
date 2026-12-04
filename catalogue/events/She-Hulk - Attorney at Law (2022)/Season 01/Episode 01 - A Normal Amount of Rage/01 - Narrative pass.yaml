@@ -1,0 +1,216 @@
+{
+  "events": [
+    {
+      "id": "sh-e1-opening",
+      "type": "activity",
+      "name": "Jennifer prepares a closing argument",
+      "description": "Jennifer rehearses her argument with colleagues before explaining how she acquired her powers.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-nikki",
+        "sh-dennis"
+      ]
+    },
+    {
+      "id": "sh-e1-ship-encounter",
+      "type": "encounter",
+      "name": "A Sakaaran ship interrupts Bruce and Jennifer's drive",
+      "description": "The sudden appearance of a spacecraft causes their vehicle to leave the road.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "jennifer-walters",
+        "sh-sakaar-ship"
+      ]
+    },
+    {
+      "id": "sh-e1-crash",
+      "type": "accident",
+      "name": "Bruce and Jennifer are injured in a car crash",
+      "description": "Jennifer attempts to help Bruce after his regulator is damaged.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "jennifer-walters",
+        "sh-bruce-inhibitor"
+      ]
+    },
+    {
+      "id": "sh-e1-blood-exposure",
+      "type": "activity",
+      "name": "Jennifer is exposed to Bruce's blood",
+      "description": "Blood from Bruce's injuries enters Jennifer's wound and she begins transforming.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "bruce-banner"
+      ]
+    },
+    {
+      "id": "sh-e1-initial-transform",
+      "type": "transformation",
+      "name": "Jennifer undergoes her first Hulk transformation",
+      "description": "Jennifer transforms and flees before later regaining her ordinary appearance.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e1-bar-encounter",
+      "type": "encounter",
+      "name": "Jennifer seeks help at a roadside bar",
+      "description": "Jennifer is assisted by strangers and later threatened by men outside the bar before Bruce intervenes.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "bruce-banner"
+      ]
+    },
+    {
+      "id": "sh-e1-mexico-recovery",
+      "type": "activity",
+      "name": "Jennifer awakens at Bruce's retreat",
+      "description": "Bruce explains the changes to her body and begins helping her assess her abilities.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "sh-mexico-lab",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "bruce-banner"
+      ]
+    },
+    {
+      "id": "sh-e1-blood-research",
+      "type": "investigation",
+      "name": "Bruce examines Jennifer's altered blood",
+      "description": "Bruce explains that her blood has helped heal his injured arm and destroys a retained sample.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "sh-mexico-lab",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e1-control-discovery",
+      "type": "observation",
+      "name": "Jennifer demonstrates control of her transformed form",
+      "description": "Bruce discovers that Jennifer retains her ordinary identity and can change form without his previous struggles.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "sh-mexico-lab",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e1-training",
+      "type": "activity",
+      "name": "Bruce trains Jennifer at the retreat",
+      "description": "They compare physical abilities and discuss managing anger and the responsibilities of being a Hulk.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "sh-mexico-lab",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e1-return-dispute",
+      "type": "combat",
+      "name": "Jennifer and Bruce dispute her return to work",
+      "description": "Bruce attempts to prevent Jennifer leaving, leading to a confrontation before he accepts her decision.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "sh-mexico-lab",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e1-return-law",
+      "type": "journey",
+      "name": "Jennifer returns to her legal career",
+      "description": "Jennifer leaves Bruce's retreat and resumes her ordinary work.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e1-court-attack",
+      "type": "combat",
+      "name": "Titania interrupts Jennifer's trial",
+      "description": "Titania breaks into the courtroom; Jennifer transforms to protect those present.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-titania",
+        "sh-nikki"
+      ]
+    },
+    {
+      "id": "sh-e1-court-resume",
+      "type": "activity",
+      "name": "Jennifer resumes her closing argument",
+      "description": "After subduing Titania, Jennifer returns to human form and continues her work.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e1-rogers-account",
+      "type": "account",
+      "name": "Bruce discusses Steve Rogers' private life",
+      "description": "Bruce responds to Jennifer's speculation with a reported account of Rogers' past; no separate historical occurrence is asserted here.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "sh-mexico-lab",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "jennifer-walters",
+        "steve-rogers"
+      ]
+    }
+  ]
+}

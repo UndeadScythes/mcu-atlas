@@ -72,7 +72,7 @@
       "id": "sc-wong-blonsky-exit",
       "type": "departure",
       "name": "Wong and Blonsky leave through a portal",
-      "description": "Wong opens a portal and the two depart toward a secure-looking facility whose identity is not established here.",
+      "description": "Wong opens a portal and the two depart toward a secure-looking facility. In She-Hulk, Blonsky reports voluntarily returning to prison and Wong corroborates his removal from custody.",
       "time": "2024",
       "universe": "sacred",
       "location": "sc-fight-club",
@@ -84,7 +84,7 @@
       "follows": [
         "sc-wong-blonsky-advice"
       ],
-      "notes": "Do not identify the secure facility or reconcile with later productions until reviewed."
+      "notes": "Later testimony provides context for the depicted departure; the exact facility identity and arrival are not independently asserted from this scene."
     },
     {
       "id": "sc-siblings-fight",

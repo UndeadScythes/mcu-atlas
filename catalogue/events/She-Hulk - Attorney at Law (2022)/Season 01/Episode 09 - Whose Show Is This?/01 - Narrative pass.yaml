@@ -1,0 +1,242 @@
+{
+  "events": [
+    {
+      "id": "sh-e9-detention",
+      "type": "activity",
+      "name": "Jennifer is detained after the gala",
+      "description": "Jennifer meets her legal team while held by Damage Control.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-prison",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-mallory",
+        "sh-nikki",
+        "sh-pug",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "sh-e9-plea-deal",
+      "type": "agreement",
+      "name": "Jennifer agrees to transformation restrictions",
+      "description": "Jennifer accepts a deal imposing an inhibitor and restricting her ability to transform.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-jen-inhibitor",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "sh-e9-job-loss",
+      "type": "activity",
+      "name": "Jennifer loses her position and moves home",
+      "description": "Jennifer leaves GLK&H and stays with her parents following her release.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-family-home",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-glkh",
+        "sh-morris",
+        "sh-elaine"
+      ]
+    },
+    {
+      "id": "sh-e9-investigation",
+      "type": "investigation",
+      "name": "Jennifer and Nikki investigate Intelligencia",
+      "description": "They collect information to identify the organisers and pursue legal action.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-nikki",
+        "sh-intelligencia"
+      ]
+    },
+    {
+      "id": "sh-e9-infiltration-plan",
+      "type": "activity",
+      "name": "Nikki secures access to an Intelligencia gathering",
+      "description": "Nikki gains an invitation and recruits Pug to attend in her place.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "sh-nikki",
+        "sh-pug",
+        "sh-intelligencia"
+      ]
+    },
+    {
+      "id": "sh-e9-retreat-return",
+      "type": "journey",
+      "name": "Jennifer returns to Blonsky's retreat",
+      "description": "Jennifer seeks respite at the retreat while her investigation continues.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky"
+      ]
+    },
+    {
+      "id": "sh-e9-todd-discovery",
+      "type": "discovery",
+      "name": "Pug discovers Todd leads Intelligencia",
+      "description": "Pug recognises Todd at the gathering and learns his role as HulkKing.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "sh-pug",
+        "sh-todd",
+        "sh-intelligencia"
+      ]
+    },
+    {
+      "id": "sh-e9-blonsky-appearance",
+      "type": "activity",
+      "name": "Blonsky appears as Abomination at the gathering",
+      "description": "Blonsky transforms in violation of his parole while appearing as a paid speaker.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "emil-blonsky",
+        "sh-intelligencia"
+      ]
+    },
+    {
+      "id": "sh-e9-final-confrontation",
+      "type": "encounter",
+      "name": "Jennifer confronts Todd",
+      "description": "In the final presented resolution Jennifer confronts Todd and chooses to pursue legal accountability.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-todd",
+        "sh-intelligencia"
+      ]
+    },
+    {
+      "id": "sh-e9-todd-custody",
+      "type": "arrest",
+      "name": "Todd is taken into custody",
+      "description": "Authorities detain Todd in the revised resolution of the gathering.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "sh-todd",
+        "sh-intelligencia"
+      ]
+    },
+    {
+      "id": "sh-e9-matt-return",
+      "type": "meeting",
+      "name": "Matt arrives after the confrontation",
+      "description": "Matt arrives to help Jennifer after the immediate conflict has been resolved.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-retreat",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "sh-e9-blonsky-return",
+      "type": "agreement",
+      "name": "Blonsky accepts imprisonment for violating parole",
+      "description": "Jennifer advises him on the consequences of the agreement and he accepts responsibility.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "emil-blonsky"
+      ]
+    },
+    {
+      "id": "sh-e9-family-gathering",
+      "type": "meeting",
+      "name": "Matt joins Jennifer's family gathering",
+      "description": "Matt meets Jennifer's relatives while visiting Los Angeles.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-family-home",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "nwh-matt-murdock",
+        "sh-morris",
+        "sh-elaine"
+      ]
+    },
+    {
+      "id": "sh-e9-skaar-introduction",
+      "type": "meeting",
+      "name": "Bruce introduces his son Skaar",
+      "description": "Bruce returns from Sakaar and introduces Skaar to the family; his prior history is not established here.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "sh-family-home",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "sh-skaar",
+        "jennifer-walters"
+      ]
+    },
+    {
+      "id": "sh-e9-cleared",
+      "type": "decision",
+      "name": "Jennifer is cleared following the conspiracy investigation",
+      "description": "Jennifer returns to legal practice and states her intention to pursue Todd and Intelligencia.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-todd",
+        "sh-intelligencia"
+      ]
+    },
+    {
+      "id": "sh-e9-wong-extraction",
+      "type": "journey",
+      "name": "Wong removes Blonsky from prison",
+      "description": "In the credits Wong opens a portal and Blonsky leaves the prison with him for Kamar-Taj.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "sh-prison",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "emil-blonsky"
+      ]
+    }
+  ]
+}

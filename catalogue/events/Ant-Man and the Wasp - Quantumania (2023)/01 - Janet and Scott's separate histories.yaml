@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "quant-evt-janet-attack",
+      "type": "combat",
+      "name": "Janet is attacked in the Quantum Realm",
+      "description": "During her earlier confinement, local creatures threaten Janet.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne"
+      ]
+    },
+    {
+      "id": "quant-evt-kang-rescue",
+      "type": "rescue",
+      "name": "Kang intervenes to save Janet",
+      "description": "The stranded traveller intervenes against the creatures and meets Janet.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "quant-evt-janet-attack"
+      ]
+    },
+    {
+      "id": "quant-evt-memoir",
+      "type": "publication",
+      "name": "Scott publishes his memoir",
+      "description": "Scott's account of his superhero career has been published by the time of his public reading.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "san-francisco",
+      "evidence": "inferred",
+      "participants": [
+        "scott-lang",
+        "quant-scott-memoir"
+      ]
+    },
+    {
+      "id": "quant-evt-celebrity",
+      "type": "activity",
+      "name": "Scott enjoys his public recognition",
+      "description": "After the Avengers' victory, Scott experiences the benefits of his public profile and reads from his memoir.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "quant-scott-memoir"
+      ],
+      "follows": [
+        "quant-evt-memoir"
+      ]
+    },
+    {
+      "id": "quant-evt-hope-work",
+      "type": "activity",
+      "name": "Hope uses Pym technology for humanitarian projects",
+      "description": "Scott describes Hope's work applying technology to problems including housing and agriculture.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "hope-van-dyne"
+      ]
+    },
+    {
+      "id": "quant-evt-cassie-arrest",
+      "type": "arrest",
+      "name": "Cassie is arrested during a protest",
+      "description": "Cassie is detained after opposing the displacement of people who need housing.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "reported",
+      "participants": [
+        "cassie-lang"
+      ]
+    },
+    {
+      "id": "quant-evt-cassie-release",
+      "type": "release",
+      "name": "Scott and Hope collect Cassie from custody",
+      "description": "Scott learns that Cassie was using shrinking technology during the protest.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-cassie-arrest"
+      ]
+    },
+    {
+      "id": "quant-evt-family-dinner",
+      "type": "conversation",
+      "name": "Scott and Cassie disagree about helping others",
+      "description": "The family discusses Cassie's activism and Scott's priorities.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-cassie-release"
+      ]
+    }
+  ]
+}

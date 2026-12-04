@@ -1,0 +1,223 @@
+{
+  "events": [
+    {
+      "id": "quant-evt-core-descent",
+      "type": "journey",
+      "name": "Scott enters the enlarged core's vicinity",
+      "description": "Cross directs Scott to shrink toward the inaccessible power source.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-probability-storm",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "darren-cross",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-kang-bargain"
+      ]
+    },
+    {
+      "id": "quant-evt-possibilities",
+      "type": "experience",
+      "name": "Scott encounters numerous possible versions of himself",
+      "description": "As Scott moves through the storm, counterparts appear and interact. Cross describes them as concurrent possibilities; their underlying identity and persistence are not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-probability-storm",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-core-descent"
+      ]
+    },
+    {
+      "id": "quant-evt-cassie-call",
+      "type": "communication",
+      "name": "Cassie calls to Scott during the storm",
+      "description": "Cassie urges Scott not to give up as the multiplying possibilities overwhelm him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-probability-storm",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "scott-lang"
+      ],
+      "follows": [
+        "quant-evt-possibilities"
+      ]
+    },
+    {
+      "id": "quant-evt-scotts-cooperate",
+      "type": "cooperation",
+      "name": "Scott's possible selves cooperate to reach the core",
+      "description": "The manifested possibilities assist one another toward their shared goal of rescuing Cassie.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-probability-storm",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-cassie-call"
+      ]
+    },
+    {
+      "id": "quant-evt-hope-storm",
+      "type": "journey",
+      "name": "Hope enters the probability storm",
+      "description": "Hope reaches Scott while encountering possible versions of herself.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-probability-storm",
+      "evidence": "observed",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang"
+      ],
+      "follows": [
+        "quant-evt-janet-account",
+        "quant-evt-possibilities"
+      ]
+    },
+    {
+      "id": "quant-evt-core-reduction",
+      "type": "transformation",
+      "name": "Scott and Hope reduce the power core",
+      "description": "The two cooperate to return the core to a usable scale; the multiplicity of possible selves subsides.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-probability-storm",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-scotts-cooperate",
+        "quant-evt-hope-storm"
+      ]
+    },
+    {
+      "id": "quant-evt-core-seizure",
+      "type": "transfer",
+      "name": "Kang obtains the restored power core",
+      "description": "Kang takes the core despite Scott's demand for Cassie's release.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "scott-lang",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-core-reduction"
+      ]
+    },
+    {
+      "id": "quant-evt-janet-capture",
+      "type": "capture",
+      "name": "Kang takes Janet captive",
+      "description": "Kang leaves Scott and Hope behind and takes Janet back to his stronghold.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "janet-van-dyne",
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "quant-evt-core-seizure"
+      ]
+    },
+    {
+      "id": "quant-evt-hank-attack",
+      "type": "attack",
+      "name": "Cross attacks Hank and his transport",
+      "description": "Cross confronts his former mentor and damages the vehicle.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "darren-cross",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-core-seizure"
+      ]
+    },
+    {
+      "id": "quant-evt-ants-development",
+      "type": "development",
+      "name": "Hank's ants develop an advanced society",
+      "description": "Hank explains that the ants experienced a greatly extended period of development after passing through a temporal phenomenon; no exact conversion is asserted.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "quant-hank-ants",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-ants-separated"
+      ]
+    },
+    {
+      "id": "quant-evt-ants-reunion",
+      "type": "meeting",
+      "name": "Hank reunites with his ants",
+      "description": "The technologically advanced ants assist Hank and offer a means of opposing Kang.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "hank-pym",
+        "quant-hank-ants"
+      ],
+      "follows": [
+        "quant-evt-hank-attack",
+        "quant-evt-ants-development"
+      ]
+    },
+    {
+      "id": "quant-evt-rescue-planning",
+      "type": "planning",
+      "name": "Hank, Scott and Hope prepare to oppose Kang",
+      "description": "The family regroups and recruits the ants to assist in stopping the launch and recovering Cassie and Janet.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "hank-pym",
+        "scott-lang",
+        "hope-van-dyne",
+        "quant-hank-ants",
+        "cassie-lang",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "quant-evt-ants-reunion",
+        "quant-evt-janet-capture"
+      ]
+    }
+  ]
+}

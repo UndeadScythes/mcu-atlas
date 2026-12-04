@@ -1,0 +1,266 @@
+{
+  "events": [
+    {
+      "id": "quant-evt-kang-counterattack",
+      "type": "combat",
+      "name": "Kang overwhelms the advancing heroes",
+      "description": "Kang uses his technology to resist the uprising and confront Scott and his allies.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "scott-lang",
+        "hope-van-dyne",
+        "cassie-lang",
+        "quant-freedom-fighters"
+      ],
+      "follows": [
+        "quant-evt-father-daughter-reunion",
+        "quant-evt-resistance-arrival"
+      ]
+    },
+    {
+      "id": "quant-evt-ants-assault",
+      "type": "combat",
+      "name": "Hank's ants assault Kang",
+      "description": "The ants arrive in large numbers and help overcome Kang's defences.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "hank-pym",
+        "quant-hank-ants",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-kang-counterattack",
+        "quant-evt-rescue-planning"
+      ]
+    },
+    {
+      "id": "quant-evt-cross-defection",
+      "type": "combat",
+      "name": "Cross turns against Kang",
+      "description": "Cross intervenes against his former master during the fight, sustaining severe injuries.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "darren-cross",
+        "quant-kang",
+        "quant-hank-ants"
+      ],
+      "follows": [
+        "quant-evt-cassie-cross-appeal",
+        "quant-evt-kang-counterattack"
+      ]
+    },
+    {
+      "id": "quant-evt-cross-death",
+      "type": "death",
+      "name": "Darren Cross dies after opposing Kang",
+      "description": "Cross speaks to the family before apparently expiring. His claim of dying an Avenger is not treated as formal membership.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "darren-cross",
+        "scott-lang",
+        "cassie-lang",
+        "hope-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-cross-defection"
+      ]
+    },
+    {
+      "id": "quant-evt-return-portal",
+      "type": "activation",
+      "name": "Janet opens a route home",
+      "description": "Janet uses the available technology to open a portal back to Earth.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-ants-assault"
+      ]
+    },
+    {
+      "id": "quant-evt-resistance-farewell",
+      "type": "conversation",
+      "name": "The family leaves the resistance to finish the uprising",
+      "description": "Jentorra urges the travellers to take the opportunity to return home.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "quant-jentorra",
+        "quant-freedom-fighters",
+        "scott-lang",
+        "cassie-lang",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-return-portal"
+      ]
+    },
+    {
+      "id": "quant-evt-first-return",
+      "type": "journey",
+      "name": "Cassie, Hank and Janet return to Earth",
+      "description": "The three leave through the portal while Scott remains behind.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "hank-pym",
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "quant-evt-return-portal"
+      ]
+    },
+    {
+      "id": "quant-evt-kang-final-fight",
+      "type": "combat",
+      "name": "Kang fights Scott at the portal",
+      "description": "Kang returns and tries to escape; Scott resists even at the risk of being trapped himself.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "scott-lang",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-first-return"
+      ]
+    },
+    {
+      "id": "quant-evt-hope-return",
+      "type": "journey",
+      "name": "Hope returns to aid Scott",
+      "description": "Hope re-enters the Quantum Realm to intervene in the struggle.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "hope-van-dyne",
+        "scott-lang",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-kang-final-fight"
+      ]
+    },
+    {
+      "id": "quant-evt-kang-disappearance",
+      "type": "disappearance",
+      "name": "Kang is drawn into the collapsing core",
+      "description": "Scott and Hope force Kang into the destabilised technology; his subsequent fate is not directly established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "scott-lang",
+        "hope-van-dyne",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-hope-return"
+      ]
+    },
+    {
+      "id": "quant-evt-core-collapse",
+      "type": "destruction",
+      "name": "Kang's core collapses",
+      "description": "The power source and associated portal fail during the final confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "quant-multiversal-core",
+        "quant-kang",
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "quant-evt-kang-final-fight"
+      ]
+    },
+    {
+      "id": "quant-evt-scott-hope-stranded",
+      "type": "captivity",
+      "name": "Scott and Hope are left in the Quantum Realm",
+      "description": "With the first portal closed, the pair face the possibility of remaining behind.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "quant-evt-core-collapse"
+      ]
+    },
+    {
+      "id": "quant-evt-cassie-portal",
+      "type": "activation",
+      "name": "Cassie reopens a route to the Quantum Realm",
+      "description": "Cassie establishes another portal from Earth to retrieve Scott and Hope.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "quant-signal-device"
+      ],
+      "follows": [
+        "quant-evt-scott-hope-stranded"
+      ]
+    },
+    {
+      "id": "quant-evt-final-return",
+      "type": "journey",
+      "name": "Scott and Hope return to Earth",
+      "description": "The remaining two family members escape through the renewed portal.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-cassie-portal"
+      ]
+    }
+  ]
+}

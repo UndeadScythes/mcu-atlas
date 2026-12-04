@@ -1,0 +1,256 @@
+{
+  "events": [
+    {
+      "id": "quant-evt-scott-cassie-capture",
+      "type": "capture",
+      "name": "Resistance fighters seize Scott and Cassie",
+      "description": "The inhabitants initially suspect the newcomers of working for the Conqueror.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-resistance-camp",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "quant-freedom-fighters",
+        "quant-jentorra",
+        "quant-quaz",
+        "quant-veb",
+        "quant-xolum"
+      ],
+      "follows": [
+        "quant-evt-family-separated"
+      ]
+    },
+    {
+      "id": "quant-evt-translation",
+      "type": "interaction",
+      "name": "Veb enables communication",
+      "description": "Scott drinks the fluid provided by Veb and can understand the local inhabitants.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-resistance-camp",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "quant-veb",
+        "quant-freedom-fighters"
+      ],
+      "follows": [
+        "quant-evt-scott-cassie-capture"
+      ]
+    },
+    {
+      "id": "quant-evt-quaz-reading",
+      "type": "discovery",
+      "name": "Quaz reads Scott's thoughts",
+      "description": "Quaz establishes that the strangers do not knowingly serve the Conqueror.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-resistance-camp",
+      "evidence": "observed",
+      "participants": [
+        "quant-quaz",
+        "scott-lang",
+        "cassie-lang",
+        "quant-freedom-fighters"
+      ],
+      "follows": [
+        "quant-evt-translation"
+      ]
+    },
+    {
+      "id": "quant-evt-resistance-history",
+      "type": "account",
+      "name": "Jentorra describes Kang's occupation",
+      "description": "Jentorra describes the destruction and displacement suffered under the Conqueror's regime.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-resistance-camp",
+      "evidence": "observed",
+      "participants": [
+        "quant-jentorra",
+        "quant-freedom-fighters",
+        "quant-kang",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-translation"
+      ]
+    },
+    {
+      "id": "quant-evt-janet-guide",
+      "type": "journey",
+      "name": "Janet leads Hope and Hank through the realm",
+      "description": "Janet draws on knowledge from her previous confinement to find help and transport.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne",
+        "hope-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-family-separated"
+      ]
+    },
+    {
+      "id": "quant-evt-mount",
+      "type": "journey",
+      "name": "Janet's group rides a local creature",
+      "description": "The three travel through the unfamiliar landscape using local transport.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne",
+        "hope-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-janet-guide"
+      ]
+    },
+    {
+      "id": "quant-evt-krylar-meeting",
+      "type": "meeting",
+      "name": "Janet seeks Krylar's help",
+      "description": "Janet reunites with an old associate and seeks information about the Conqueror.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne",
+        "hope-van-dyne",
+        "hank-pym",
+        "quant-krylar",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-janet-guide"
+      ]
+    },
+    {
+      "id": "quant-evt-krylar-betrayal",
+      "type": "betrayal",
+      "name": "Krylar reveals his alignment with Kang",
+      "description": "Krylar reveals the danger posed by Kang's search for Janet and turns against the group.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "quant-krylar",
+        "janet-van-dyne",
+        "hope-van-dyne",
+        "hank-pym",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-krylar-meeting"
+      ]
+    },
+    {
+      "id": "quant-evt-krylar-escape",
+      "type": "escape",
+      "name": "Janet, Hope and Hank escape Krylar",
+      "description": "The group fights its way out and takes transport to continue searching for Scott and Cassie.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne",
+        "hope-van-dyne",
+        "hank-pym",
+        "quant-krylar"
+      ],
+      "follows": [
+        "quant-evt-krylar-betrayal"
+      ]
+    },
+    {
+      "id": "quant-evt-camp-attack",
+      "type": "combat",
+      "name": "Kang's troops attack the resistance camp",
+      "description": "The troops seek the newly arrived travellers and attack the settlement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-resistance-camp",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang-forces",
+        "quant-freedom-fighters",
+        "quant-jentorra",
+        "scott-lang",
+        "cassie-lang",
+        "darren-cross"
+      ],
+      "follows": [
+        "quant-evt-scott-cassie-capture"
+      ]
+    },
+    {
+      "id": "quant-evt-cassie-suit",
+      "type": "transformation",
+      "name": "Cassie uses her size-changing suit in battle",
+      "description": "Cassie reveals her suit to Scott while fighting the attackers.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-resistance-camp",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "scott-lang",
+        "quant-cassie-suit"
+      ],
+      "follows": [
+        "quant-evt-camp-attack"
+      ]
+    },
+    {
+      "id": "quant-evt-cross-reveal",
+      "type": "disclosure",
+      "name": "Scott recognises M.O.D.O.K. as Darren Cross",
+      "description": "The attacker reveals himself as Cross, who survived his uncontrolled shrinking in 2015.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-resistance-camp",
+      "evidence": "observed",
+      "participants": [
+        "darren-cross",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-camp-attack",
+        "am-cross-disappearance"
+      ]
+    },
+    {
+      "id": "quant-evt-scott-cassie-prison",
+      "type": "capture",
+      "name": "Cross takes Scott and Cassie prisoner",
+      "description": "They are brought into Kang's custody following the attack.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "darren-cross",
+        "scott-lang",
+        "cassie-lang",
+        "quant-kang-forces"
+      ],
+      "follows": [
+        "quant-evt-cross-reveal"
+      ]
+    }
+  ]
+}

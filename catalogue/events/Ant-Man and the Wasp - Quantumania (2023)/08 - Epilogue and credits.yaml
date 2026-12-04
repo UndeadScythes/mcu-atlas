@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "id": "quant-evt-scott-doubts",
+      "type": "reflection",
+      "name": "Scott worries about Kang's warnings",
+      "description": "Back home, Scott questions whether defeating Kang has avoided or precipitated the danger Kang described.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-final-return"
+      ]
+    },
+    {
+      "id": "quant-evt-cassie-celebration",
+      "type": "celebration",
+      "name": "Scott celebrates Cassie's unbirthday",
+      "description": "Scott shares a family celebration intended to compensate for lost time together.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-final-return"
+      ]
+    },
+    {
+      "id": "quant-evt-council-discussion",
+      "type": "conversation",
+      "name": "Three Kang counterparts discuss the exile's reported death",
+      "description": "The counterparts discuss the defeat of the exiled Kang and express concern that others are interacting with the multiverse.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "quant-council-venue",
+      "evidence": "observed",
+      "participants": [
+        "quant-immortus",
+        "quant-rama-tut",
+        "quant-centurion",
+        "quant-kang",
+        "quant-council-kangs"
+      ]
+    },
+    {
+      "id": "quant-evt-council-summons",
+      "type": "gathering",
+      "name": "The Council of Kangs assembles",
+      "description": "A large number of distinct-looking counterparts arrive for a gathering. Their specific origins and individual identities are not enumerated.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "quant-council-venue",
+      "evidence": "observed",
+      "participants": [
+        "quant-council-kangs",
+        "quant-immortus",
+        "quant-rama-tut",
+        "quant-centurion"
+      ],
+      "follows": [
+        "quant-evt-council-discussion"
+      ]
+    }
+  ]
+}

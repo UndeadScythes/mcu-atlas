@@ -1,0 +1,150 @@
+{
+  "events": [
+    {
+      "id": "quant-evt-signal-build",
+      "type": "creation",
+      "name": "Cassie develops a Quantum Realm signal device",
+      "description": "Cassie develops a system to communicate with and map the Quantum Realm, with support from Hank and Hope.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "san-francisco",
+      "evidence": "reported",
+      "participants": [
+        "cassie-lang",
+        "hank-pym",
+        "hope-van-dyne",
+        "quant-signal-device"
+      ]
+    },
+    {
+      "id": "quant-evt-ant-research",
+      "type": "activity",
+      "name": "Hank studies advanced ants",
+      "description": "Hank shows the family his ants and their technological developments.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "hank-pym",
+        "quant-hank-ants"
+      ]
+    },
+    {
+      "id": "quant-evt-signal-demo",
+      "type": "demonstration",
+      "name": "Cassie demonstrates her signal device",
+      "description": "Cassie explains the experiment and its ability to send information into the Quantum Realm.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "quant-signal-device",
+        "scott-lang",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-signal-build"
+      ]
+    },
+    {
+      "id": "quant-evt-janet-stop",
+      "type": "intervention",
+      "name": "Janet shuts down the experiment",
+      "description": "Janet reacts urgently upon learning that a signal has been sent and tries to stop the device.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne",
+        "quant-signal-device",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-signal-demo"
+      ]
+    },
+    {
+      "id": "quant-evt-signal-detected",
+      "type": "discovery",
+      "name": "Cross detects Cassie's signal",
+      "description": "Cross later claims that the signal allowed him to bring the family into the Quantum Realm.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "darren-cross",
+        "cassie-lang",
+        "quant-signal-device"
+      ],
+      "follows": [
+        "quant-evt-signal-demo"
+      ]
+    },
+    {
+      "id": "quant-evt-portal",
+      "type": "transport",
+      "name": "A portal draws the family into the Quantum Realm",
+      "description": "The five family members and Hank's ants are swept away by the portal despite Janet's intervention.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "san-francisco",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "hank-pym",
+        "quant-hank-ants",
+        "quant-signal-device"
+      ],
+      "follows": [
+        "quant-evt-janet-stop"
+      ]
+    },
+    {
+      "id": "quant-evt-family-separated",
+      "type": "separation",
+      "name": "The family becomes separated on arrival",
+      "description": "Scott and Cassie land apart from Janet, Hope and Hank.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang",
+        "hope-van-dyne",
+        "janet-van-dyne",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-portal"
+      ]
+    },
+    {
+      "id": "quant-evt-ants-separated",
+      "type": "separation",
+      "name": "Hank's ants arrive separately",
+      "description": "The ants are displaced into a different region or temporal experience from the family; precise mechanism unestablished.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "quant-hank-ants",
+        "hank-pym"
+      ],
+      "follows": [
+        "quant-evt-portal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "events": [
+    {
+      "id": "quant-evt-cross-arrival",
+      "type": "journey",
+      "name": "Cross reaches the Quantum Realm after his disappearance",
+      "description": "Cross's account establishes that he survived the earlier shrinking incident and reached the realm.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "darren-cross"
+      ],
+      "follows": [
+        "am-cross-disappearance"
+      ]
+    },
+    {
+      "id": "quant-evt-cross-reconstruction",
+      "type": "transformation",
+      "name": "Kang reconstructs Cross as M.O.D.O.K.",
+      "description": "Cross describes Kang finding him and turning him into a mechanised weapon.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "darren-cross",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-cross-arrival"
+      ]
+    },
+    {
+      "id": "quant-evt-cross-explanation",
+      "type": "account",
+      "name": "Cross explains his reconstruction and the signal",
+      "description": "He recounts his history and responsibility for bringing Scott and Cassie into Kang's reach.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "darren-cross",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-scott-cassie-prison",
+        "quant-evt-cross-reconstruction",
+        "quant-evt-signal-detected"
+      ]
+    },
+    {
+      "id": "quant-evt-kang-exile",
+      "type": "exile",
+      "name": "Kang is exiled by his counterparts",
+      "description": "Kang says that other versions of himself banished him; exact process, timing and responsible individuals remain unspecified.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "quant-kang"
+      ]
+    },
+    {
+      "id": "quant-evt-ship-stranded",
+      "type": "damage",
+      "name": "Kang's ship becomes stranded",
+      "description": "Janet describes Kang's incapacitated multiversal vehicle, which cannot take him home.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "quant-kang",
+        "quant-kang-ship",
+        "quant-multiversal-core"
+      ]
+    },
+    {
+      "id": "quant-evt-repair-alliance",
+      "type": "agreement",
+      "name": "Janet and Kang agree to repair his ship",
+      "description": "While trapped together, Janet helps the traveller in the hope that both can return to their families.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "janet-van-dyne",
+        "quant-kang",
+        "quant-kang-ship",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-kang-rescue",
+        "quant-evt-ship-stranded"
+      ]
+    },
+    {
+      "id": "quant-evt-core-repair",
+      "type": "repair",
+      "name": "Janet and Kang restore the power core",
+      "description": "Their work restores the core's operation and makes departure possible.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "janet-van-dyne",
+        "quant-kang",
+        "quant-multiversal-core",
+        "quant-kang-ship"
+      ],
+      "follows": [
+        "quant-evt-repair-alliance"
+      ]
+    },
+    {
+      "id": "quant-evt-janet-visions",
+      "type": "experience",
+      "name": "Janet experiences visions of Kang's conquests",
+      "description": "Contact with the ship reveals images Janet interprets as Kang destroying worlds; these are not catalogued as separate verified historical events.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "janet-van-dyne",
+        "quant-kang",
+        "quant-kang-ship"
+      ],
+      "follows": [
+        "quant-evt-core-repair"
+      ]
+    },
+    {
+      "id": "quant-evt-janet-confronts",
+      "type": "conversation",
+      "name": "Janet confronts Kang about the visions",
+      "description": "Janet challenges Kang's explanation of his actions and refuses to let him leave.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "janet-van-dyne",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-janet-visions"
+      ]
+    },
+    {
+      "id": "quant-evt-core-enlarge",
+      "type": "transformation",
+      "name": "Janet enlarges Kang's power core",
+      "description": "Janet uses Pym technology to render the core inaccessible, preventing Kang from using it to depart.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "janet-van-dyne",
+        "quant-kang",
+        "quant-multiversal-core",
+        "pym-particles"
+      ],
+      "follows": [
+        "quant-evt-janet-confronts"
+      ]
+    },
+    {
+      "id": "quant-evt-kang-regime",
+      "type": "conquest",
+      "name": "Kang establishes rule in the Quantum Realm",
+      "description": "Janet recounts that Kang rebuilt his power and conquered inhabitants after losing access to the core.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "reported",
+      "participants": [
+        "quant-kang",
+        "quant-kang-forces",
+        "quant-freedom-fighters"
+      ],
+      "follows": [
+        "quant-evt-core-enlarge"
+      ]
+    },
+    {
+      "id": "quant-evt-janet-account",
+      "type": "account",
+      "name": "Janet explains her history with Kang",
+      "description": "Janet finally tells Hope and Hank why she fears the Conqueror and why she tried to prevent communication.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quantum-realm",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne",
+        "hope-van-dyne",
+        "hank-pym",
+        "quant-kang",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-krylar-escape",
+        "quant-evt-kang-regime"
+      ]
+    },
+    {
+      "id": "quant-evt-kang-meets-scott",
+      "type": "meeting",
+      "name": "Kang confronts Scott and Cassie",
+      "description": "Kang visits the imprisoned pair and claims familiarity with killing Avengers in other histories.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-scott-cassie-prison"
+      ]
+    },
+    {
+      "id": "quant-evt-kang-bargain",
+      "type": "coercion",
+      "name": "Kang coerces Scott into retrieving the core",
+      "description": "Kang threatens Cassie unless Scott restores access to the enlarged power source.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "scott-lang",
+        "cassie-lang",
+        "quant-multiversal-core"
+      ],
+      "follows": [
+        "quant-evt-kang-meets-scott"
+      ]
+    }
+  ]
+}

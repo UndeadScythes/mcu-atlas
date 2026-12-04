@@ -1,0 +1,236 @@
+{
+  "events": [
+    {
+      "id": "quant-evt-cassie-breakout",
+      "type": "escape",
+      "name": "Cassie escapes her cell",
+      "description": "Cassie uses her abilities to get free from Kang's confinement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "quant-cassie-suit"
+      ],
+      "follows": [
+        "quant-evt-scott-cassie-prison"
+      ]
+    },
+    {
+      "id": "quant-evt-jentorra-release",
+      "type": "rescue",
+      "name": "Cassie frees Jentorra",
+      "description": "Cassie releases the resistance leader and enlists her help.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "quant-jentorra"
+      ],
+      "follows": [
+        "quant-evt-cassie-breakout"
+      ]
+    },
+    {
+      "id": "quant-evt-rebellion-call",
+      "type": "communication",
+      "name": "Cassie broadcasts a call for resistance",
+      "description": "Cassie appeals to the inhabitants to rise against Kang and directs them to the tower.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "quant-jentorra",
+        "quant-freedom-fighters",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-jentorra-release"
+      ]
+    },
+    {
+      "id": "quant-evt-launch-preparation",
+      "type": "preparation",
+      "name": "Kang prepares to leave the Quantum Realm",
+      "description": "With the restored core, Kang prepares his forces and transport technology for departure.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "quant-kang",
+        "quant-multiversal-core",
+        "quant-kang-forces"
+      ],
+      "follows": [
+        "quant-evt-core-seizure"
+      ]
+    },
+    {
+      "id": "quant-evt-janet-argument",
+      "type": "conversation",
+      "name": "Janet rejects Kang's justification for conquest",
+      "description": "Kang explains his intention to eliminate threats to his existence; Janet rejects his reasoning.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-kang-citadel",
+      "evidence": "observed",
+      "participants": [
+        "janet-van-dyne",
+        "quant-kang"
+      ],
+      "follows": [
+        "quant-evt-janet-capture"
+      ]
+    },
+    {
+      "id": "quant-evt-giant-scott",
+      "type": "transformation",
+      "name": "Scott enlarges himself during the attack",
+      "description": "Scott grows to giant size as he challenges Kang and disrupts his preparations.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "quant-kang",
+        "quant-kang-forces"
+      ],
+      "follows": [
+        "quant-evt-rescue-planning",
+        "quant-evt-launch-preparation"
+      ]
+    },
+    {
+      "id": "quant-evt-hope-support",
+      "type": "combat",
+      "name": "Hope supports Scott's attack",
+      "description": "Hope intervenes against Kang's forces while Scott advances.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "quant-kang-forces"
+      ],
+      "follows": [
+        "quant-evt-giant-scott"
+      ]
+    },
+    {
+      "id": "quant-evt-resistance-arrival",
+      "type": "combat",
+      "name": "The resistance answers Cassie's broadcast",
+      "description": "Jentorra and the other fighters attack Kang's troops and attempt to reclaim the city.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "quant-freedom-fighters",
+        "quant-jentorra",
+        "quant-quaz",
+        "quant-veb",
+        "quant-xolum",
+        "quant-kang-forces"
+      ],
+      "follows": [
+        "quant-evt-rebellion-call"
+      ]
+    },
+    {
+      "id": "quant-evt-veb-injury",
+      "type": "combat",
+      "name": "Veb fights after being struck by enemy fire",
+      "description": "Veb continues fighting after projectiles pierce his body.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "quant-veb",
+        "quant-kang-forces"
+      ],
+      "follows": [
+        "quant-evt-resistance-arrival"
+      ]
+    },
+    {
+      "id": "quant-evt-cross-pursuit",
+      "type": "combat",
+      "name": "Cross pursues Cassie",
+      "description": "Cross attempts to stop Cassie as the uprising spreads.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "darren-cross",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-rebellion-call"
+      ]
+    },
+    {
+      "id": "quant-evt-cassie-cross-appeal",
+      "type": "conversation",
+      "name": "Cassie urges Cross to change his behaviour",
+      "description": "After defeating Cross, Cassie tells him he can still choose to act differently.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "darren-cross"
+      ],
+      "follows": [
+        "quant-evt-cross-pursuit"
+      ]
+    },
+    {
+      "id": "quant-evt-giant-cassie",
+      "type": "transformation",
+      "name": "Cassie enlarges herself",
+      "description": "Cassie discovers she can also grow to giant size during the fighting.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "cassie-lang",
+        "quant-cassie-suit"
+      ],
+      "follows": [
+        "quant-evt-cross-pursuit"
+      ]
+    },
+    {
+      "id": "quant-evt-father-daughter-reunion",
+      "type": "meeting",
+      "name": "Scott and Cassie reunite during the battle",
+      "description": "Father and daughter embrace while both are enlarged.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "quant-axia",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "follows": [
+        "quant-evt-giant-scott",
+        "quant-evt-giant-cassie"
+      ]
+    }
+  ]
+}

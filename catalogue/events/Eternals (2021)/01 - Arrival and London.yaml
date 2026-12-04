@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "et-evt-mission-arrival",
+      "type": "journey",
+      "name": "The Eternals arrive on Earth",
+      "description": "Ten Eternals travel aboard the Domo to Earth and intervene against Deviants threatening humans.",
+      "universe": "sacred",
+      "time": "-004999",
+      "location": "et-mesopotamia",
+      "evidence": "observed",
+      "participants": [
+        "et-earth-eternals",
+        "et-ajak",
+        "et-sersi",
+        "et-ikaris",
+        "et-kingo",
+        "et-sprite",
+        "et-phastos",
+        "et-makkari",
+        "et-druig",
+        "et-gilgamesh",
+        "et-thena",
+        "et-domo"
+      ],
+      "notes": "5000 BCE on-screen title; astronomical Gregorian year numbering provisionally used."
+    },
+    {
+      "id": "et-evt-mesopotamia-rescue",
+      "type": "rescue",
+      "name": "The Eternals protect the coastal settlement",
+      "description": "The team fights Deviants and protects local inhabitants.",
+      "universe": "sacred",
+      "time": "-004999",
+      "location": "et-mesopotamia",
+      "evidence": "observed",
+      "participants": [
+        "et-earth-eternals",
+        "et-earth-deviants"
+      ],
+      "follows": [
+        "et-evt-mission-arrival"
+      ]
+    },
+    {
+      "id": "et-evt-london-life",
+      "type": "activity",
+      "name": "Sersi teaches in London",
+      "description": "Sersi lives among humans and works at a museum while maintaining a relationship with Dane.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-dane"
+      ]
+    },
+    {
+      "id": "et-evt-earthquake",
+      "type": "disturbance",
+      "name": "A global earthquake occurs",
+      "description": "An earthquake affects London and is subsequently reported across the world.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "earth"
+      ]
+    },
+    {
+      "id": "et-evt-dane-party",
+      "type": "celebration",
+      "name": "Sersi and Sprite attend Dane's celebration",
+      "description": "Dane discusses his relationship with Sersi before they encounter a Deviant.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-sprite",
+        "et-dane"
+      ]
+    },
+    {
+      "id": "et-evt-london-deviant",
+      "type": "combat",
+      "name": "A Deviant attacks Sersi and Sprite",
+      "description": "The Deviant attacks the Eternals rather than the humans nearby.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-sprite",
+        "et-dane",
+        "et-kro"
+      ],
+      "follows": [
+        "et-evt-dane-party"
+      ]
+    },
+    {
+      "id": "et-evt-ikaris-intervention",
+      "type": "rescue",
+      "name": "Ikaris intervenes against the Deviant",
+      "description": "Ikaris arrives and helps drive off the creature, which displays unexpected regenerative abilities.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris",
+        "et-sersi",
+        "et-sprite",
+        "et-kro"
+      ],
+      "follows": [
+        "et-evt-london-deviant"
+      ]
+    },
+    {
+      "id": "et-evt-dane-disclosure",
+      "type": "disclosure",
+      "name": "Sersi tells Dane about the Eternals",
+      "description": "Sersi explains the team's history and their belief that they were sent from Olympia to eliminate Deviants.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-dane"
+      ],
+      "follows": [
+        "et-evt-ikaris-intervention"
+      ]
+    },
+    {
+      "id": "et-evt-reunion-plan",
+      "type": "decision",
+      "name": "The three decide to find Ajak",
+      "description": "Sersi, Sprite and Ikaris agree to seek the other Eternals after the attack.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-sprite",
+        "et-ikaris"
+      ],
+      "follows": [
+        "et-evt-ikaris-intervention",
+        "et-evt-earthquake"
+      ]
+    }
+  ]
+}

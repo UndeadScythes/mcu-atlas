@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "et-evt-druig-reunion",
+      "type": "meeting",
+      "name": "The group reunites with Druig",
+      "description": "The Eternals reach Druig's community and explain the impending Emergence.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-druig-settlement",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-ikaris",
+        "et-kingo",
+        "et-sprite",
+        "et-gilgamesh",
+        "et-thena",
+        "et-druig",
+        "et-karun"
+      ],
+      "follows": [
+        "et-evt-emergence-plan"
+      ]
+    },
+    {
+      "id": "et-evt-druig-refusal",
+      "type": "decision",
+      "name": "Druig initially declines to assist",
+      "description": "Druig reacts to the revelations about his existence and resists the plan.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-druig-settlement",
+      "evidence": "observed",
+      "participants": [
+        "et-druig",
+        "et-sersi",
+        "et-ikaris",
+        "et-kingo"
+      ],
+      "follows": [
+        "et-evt-druig-reunion"
+      ]
+    },
+    {
+      "id": "et-evt-settlement-attack",
+      "type": "combat",
+      "name": "Deviants attack Druig's settlement",
+      "description": "The Eternals intervene to protect the inhabitants.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-druig-settlement",
+      "evidence": "observed",
+      "participants": [
+        "et-earth-eternals",
+        "et-earth-deviants",
+        "et-kro"
+      ],
+      "follows": [
+        "et-evt-druig-reunion"
+      ]
+    },
+    {
+      "id": "et-evt-sersi-transmutation",
+      "type": "transformation",
+      "name": "Sersi transforms a Deviant into a tree",
+      "description": "Sersi discovers that her ability can affect a living Deviant under unusual circumstances.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-druig-settlement",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi"
+      ],
+      "follows": [
+        "et-evt-settlement-attack"
+      ]
+    },
+    {
+      "id": "et-evt-gilgamesh-death",
+      "type": "death",
+      "name": "Kro kills Gilgamesh",
+      "description": "Kro absorbs Gilgamesh's power during the attack.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-druig-settlement",
+      "evidence": "observed",
+      "participants": [
+        "et-kro",
+        "et-gilgamesh",
+        "et-thena"
+      ],
+      "follows": [
+        "et-evt-settlement-attack"
+      ]
+    },
+    {
+      "id": "et-evt-kro-disclosure",
+      "type": "communication",
+      "name": "Kro speaks to the Eternals",
+      "description": "Kro expresses his awareness of the Eternals' mission and hostility toward them.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-druig-settlement",
+      "evidence": "observed",
+      "participants": [
+        "et-kro",
+        "et-thena"
+      ],
+      "follows": [
+        "et-evt-gilgamesh-death"
+      ]
+    },
+    {
+      "id": "et-evt-gilgamesh-funeral",
+      "type": "funeral",
+      "name": "The Eternals cremate Gilgamesh",
+      "description": "The survivors mourn Gilgamesh and prepare to proceed.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-druig-settlement",
+      "evidence": "observed",
+      "participants": [
+        "et-earth-eternals",
+        "et-gilgamesh"
+      ],
+      "follows": [
+        "et-evt-gilgamesh-death"
+      ]
+    },
+    {
+      "id": "et-evt-druig-agreement",
+      "type": "agreement",
+      "name": "Druig agrees to help prevent the Emergence",
+      "description": "Following the attack Druig joins the attempt to save Earth.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-druig-settlement",
+      "evidence": "observed",
+      "participants": [
+        "et-druig",
+        "et-sersi"
+      ],
+      "follows": [
+        "et-evt-gilgamesh-funeral"
+      ]
+    }
+  ]
+}

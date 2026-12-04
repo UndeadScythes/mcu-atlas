@@ -1,0 +1,173 @@
+{
+  "events": [
+    {
+      "id": "et-evt-babylon-defence",
+      "type": "combat",
+      "name": "The Eternals defend Babylon",
+      "description": "The team protects the city from Deviants.",
+      "universe": "sacred",
+      "time": "-000574",
+      "location": "et-babylon",
+      "evidence": "observed",
+      "participants": [
+        "et-earth-eternals",
+        "et-earth-deviants"
+      ],
+      "notes": "575 BCE, depicted title; astronomical year numbering."
+    },
+    {
+      "id": "et-evt-ajak-report",
+      "type": "communication",
+      "name": "Ajak reports to Arishem",
+      "description": "Ajak describes the team's progress and expresses concern about the cost of the mission.",
+      "universe": "sacred",
+      "time": "-000574",
+      "location": "et-babylon",
+      "evidence": "observed",
+      "participants": [
+        "et-ajak",
+        "et-communication-sphere"
+      ],
+      "follows": [
+        "et-evt-babylon-defence"
+      ]
+    },
+    {
+      "id": "et-evt-engine-proposal",
+      "type": "demonstration",
+      "name": "Phastos demonstrates a steam engine",
+      "description": "Phastos proposes a technological advance; Ajak considers it premature.",
+      "universe": "sacred",
+      "time": "-000574",
+      "location": "et-babylon",
+      "evidence": "observed",
+      "participants": [
+        "et-phastos",
+        "et-ajak",
+        "et-sersi",
+        "et-druig"
+      ],
+      "follows": [
+        "et-evt-babylon-defence"
+      ]
+    },
+    {
+      "id": "et-evt-plough",
+      "type": "demonstration",
+      "name": "Phastos proposes a simpler agricultural implement",
+      "description": "Phastos presents a plough instead.",
+      "universe": "sacred",
+      "time": "-000574",
+      "location": "et-babylon",
+      "evidence": "observed",
+      "participants": [
+        "et-phastos",
+        "et-ajak",
+        "et-sersi"
+      ],
+      "follows": [
+        "et-evt-engine-proposal"
+      ]
+    },
+    {
+      "id": "et-evt-sprite-legends",
+      "type": "performance",
+      "name": "Sprite tells stories to Babylon's inhabitants",
+      "description": "Sprite uses illusions to tell stories inspired by the Eternals.",
+      "universe": "sacred",
+      "time": "-000574",
+      "location": "et-babylon",
+      "evidence": "observed",
+      "participants": [
+        "et-sprite"
+      ]
+    },
+    {
+      "id": "et-evt-ikaris-love",
+      "type": "conversation",
+      "name": "Ikaris expresses his love for Sersi",
+      "description": "The pair's relationship develops during their early years on Earth.",
+      "universe": "sacred",
+      "time": "-000574",
+      "location": "et-babylon",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris",
+        "et-sersi"
+      ]
+    },
+    {
+      "id": "et-evt-ajak-discovery",
+      "type": "discovery",
+      "name": "Sersi, Ikaris and Sprite find Ajak dead",
+      "description": "The three arrive at Ajak's ranch and discover her body.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ajak-ranch",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-ikaris",
+        "et-sprite",
+        "et-ajak"
+      ],
+      "follows": [
+        "et-evt-reunion-plan"
+      ]
+    },
+    {
+      "id": "et-evt-sphere-transfer",
+      "type": "transfer",
+      "name": "Ajak's communication sphere passes to Sersi",
+      "description": "The sphere leaves Ajak and enters Sersi, establishing a connection to Arishem.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ajak-ranch",
+      "evidence": "observed",
+      "participants": [
+        "et-ajak",
+        "et-sersi",
+        "et-communication-sphere"
+      ],
+      "follows": [
+        "et-evt-ajak-discovery"
+      ]
+    },
+    {
+      "id": "et-evt-first-contact",
+      "type": "experience",
+      "name": "Sersi experiences contact with Arishem",
+      "description": "Sersi encounters Arishem through the sphere but has not yet learned the full purpose of the mission.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ajak-ranch",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-communication-sphere"
+      ],
+      "follows": [
+        "et-evt-sphere-transfer"
+      ]
+    },
+    {
+      "id": "et-evt-ajak-mourning",
+      "type": "activity",
+      "name": "The Eternals mourn Ajak",
+      "description": "The three mourn their leader and suspect a Deviant absorbed her healing abilities.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ajak-ranch",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-ikaris",
+        "et-sprite",
+        "et-ajak"
+      ],
+      "follows": [
+        "et-evt-ajak-discovery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "events": [
+    {
+      "id": "et-evt-ajak-ikaris-disclosure",
+      "type": "disclosure",
+      "name": "Ajak tells Ikaris about the true mission",
+      "description": "Ikaris's recollection establishes that Ajak disclosed the Emergence long before the present crisis.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "et-ajak",
+        "et-ikaris"
+      ]
+    },
+    {
+      "id": "et-evt-ajak-change",
+      "type": "conversation",
+      "name": "Ajak tells Ikaris she wants to save Earth",
+      "description": "Ajak explains her change of mind after humanity restores the vanished population.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ajak-ranch",
+      "evidence": "observed",
+      "participants": [
+        "et-ajak",
+        "et-ikaris"
+      ],
+      "follows": [
+        "et-evt-ajak-ikaris-disclosure"
+      ]
+    },
+    {
+      "id": "et-evt-ice-journey",
+      "type": "journey",
+      "name": "Ikaris takes Ajak to the frozen Deviants",
+      "description": "Ikaris leads Ajak to the site where Deviants have survived.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ice-site",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris",
+        "et-ajak",
+        "et-earth-deviants"
+      ],
+      "follows": [
+        "et-evt-ajak-change"
+      ]
+    },
+    {
+      "id": "et-evt-ajak-betrayal",
+      "type": "combat",
+      "name": "Ikaris betrays Ajak",
+      "description": "Ikaris exposes Ajak to the Deviants to prevent her stopping the Emergence.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ice-site",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris",
+        "et-ajak"
+      ],
+      "follows": [
+        "et-evt-ice-journey"
+      ]
+    },
+    {
+      "id": "et-evt-ajak-death",
+      "type": "death",
+      "name": "A Deviant kills Ajak",
+      "description": "A Deviant kills Ajak and absorbs her healing abilities.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ice-site",
+      "evidence": "observed",
+      "participants": [
+        "et-ajak",
+        "et-kro"
+      ],
+      "follows": [
+        "et-evt-ajak-betrayal"
+      ]
+    },
+    {
+      "id": "et-evt-ajak-body-return",
+      "type": "transfer",
+      "name": "Ikaris returns Ajak's body to her ranch",
+      "description": "Ikaris places the body at her home to conceal his responsibility.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-ajak-ranch",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris",
+        "et-ajak"
+      ],
+      "follows": [
+        "et-evt-ajak-death"
+      ]
+    },
+    {
+      "id": "et-evt-ikaris-revelation",
+      "type": "disclosure",
+      "name": "Ikaris reveals his opposition to stopping the Emergence",
+      "description": "The remaining Eternals learn that Ikaris will protect Arishem's mission and was responsible for Ajak's death.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris",
+        "et-sersi",
+        "et-kingo",
+        "et-sprite",
+        "et-phastos",
+        "et-makkari",
+        "et-druig",
+        "et-thena"
+      ],
+      "follows": [
+        "et-evt-unimind-proposal",
+        "et-evt-ajak-body-return"
+      ]
+    },
+    {
+      "id": "et-evt-sprite-departure",
+      "type": "decision",
+      "name": "Sprite chooses to leave with Ikaris",
+      "description": "Sprite sides with Ikaris because of her feelings for him.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-sprite",
+        "et-ikaris"
+      ],
+      "follows": [
+        "et-evt-ikaris-revelation"
+      ]
+    },
+    {
+      "id": "et-evt-kingo-withdrawal",
+      "type": "decision",
+      "name": "Kingo withdraws from the confrontation",
+      "description": "Kingo refuses to fight his fellow Eternals and leaves with Karun.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-kingo",
+        "et-karun"
+      ],
+      "follows": [
+        "et-evt-ikaris-revelation"
+      ]
+    },
+    {
+      "id": "et-evt-sersi-leadership",
+      "type": "decision",
+      "name": "Sersi accepts responsibility for the remaining team",
+      "description": "Thena encourages Sersi to lead the attempt to stop the Emergence.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-thena",
+        "et-phastos",
+        "et-druig",
+        "et-makkari"
+      ],
+      "follows": [
+        "et-evt-ikaris-revelation"
+      ]
+    }
+  ]
+}

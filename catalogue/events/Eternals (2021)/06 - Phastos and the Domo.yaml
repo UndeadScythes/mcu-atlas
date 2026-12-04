@@ -1,0 +1,122 @@
+{
+  "events": [
+    {
+      "id": "et-evt-hiroshima-grief",
+      "type": "experience",
+      "name": "Phastos mourns the consequences of human technology",
+      "description": "Phastos stands amid the aftermath in Hiroshima and expresses regret about his role in humanity's technological development.",
+      "universe": "sacred",
+      "time": "1945",
+      "location": "et-hiroshima",
+      "evidence": "observed",
+      "participants": [
+        "et-phastos",
+        "et-ajak"
+      ]
+    },
+    {
+      "id": "et-evt-phastos-reunion",
+      "type": "meeting",
+      "name": "Sersi and Ikaris visit Phastos",
+      "description": "The pair seeks the inventor's assistance and meets his family.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-phastos-home",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-ikaris",
+        "et-phastos",
+        "et-ben",
+        "et-jack"
+      ],
+      "follows": [
+        "et-evt-druig-agreement"
+      ]
+    },
+    {
+      "id": "et-evt-phastos-agreement",
+      "type": "agreement",
+      "name": "Phastos agrees to help save Earth",
+      "description": "Phastos chooses to help because of his family and the people he loves.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-phastos-home",
+      "evidence": "observed",
+      "participants": [
+        "et-phastos",
+        "et-ben",
+        "et-sersi",
+        "et-ikaris"
+      ],
+      "follows": [
+        "et-evt-phastos-reunion"
+      ]
+    },
+    {
+      "id": "et-evt-domo-discovery",
+      "type": "discovery",
+      "name": "The Eternals locate the buried Domo",
+      "description": "The group reaches their original spacecraft and reunites with Makkari.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-ikaris",
+        "et-kingo",
+        "et-sprite",
+        "et-phastos",
+        "et-makkari",
+        "et-druig",
+        "et-thena",
+        "et-karun"
+      ],
+      "follows": [
+        "et-evt-phastos-agreement"
+      ]
+    },
+    {
+      "id": "et-evt-unimind-proposal",
+      "type": "proposal",
+      "name": "Phastos proposes the Uni-Mind",
+      "description": "Phastos develops a plan to pool the Eternals' energy to amplify Druig's ability.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-phastos",
+        "et-sersi",
+        "et-druig",
+        "et-makkari",
+        "et-thena",
+        "et-ikaris",
+        "et-kingo",
+        "et-sprite"
+      ],
+      "follows": [
+        "et-evt-domo-discovery"
+      ]
+    },
+    {
+      "id": "et-evt-unimind-devices",
+      "type": "creation",
+      "name": "Phastos constructs the Uni-Mind devices",
+      "description": "Phastos develops devices using the communication sphere's connection mechanism.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-phastos",
+        "et-communication-sphere",
+        "et-unimind-devices"
+      ],
+      "follows": [
+        "et-evt-unimind-proposal"
+      ]
+    }
+  ]
+}

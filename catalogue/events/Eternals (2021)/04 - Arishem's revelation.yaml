@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "et-evt-celestial-seeding",
+      "type": "intervention",
+      "name": "Arishem places Tiamut within Earth",
+      "description": "Arishem reports that Earth was selected as Tiamut's host and that the developing Celestial requires energy from intelligent life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "earth",
+      "evidence": "reported",
+      "participants": [
+        "et-arishem",
+        "et-tiamut"
+      ]
+    },
+    {
+      "id": "et-evt-deviant-creation",
+      "type": "creation",
+      "name": "Arishem creates the Deviants",
+      "description": "Arishem says he created Deviants to remove predators threatening intelligent life on host planets.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "et-arishem",
+        "et-deviants"
+      ]
+    },
+    {
+      "id": "et-evt-deviant-evolution",
+      "type": "transformation",
+      "name": "Deviants evolve beyond Arishem's control",
+      "description": "Arishem reports that the Deviants became predators themselves.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "et-deviants"
+      ],
+      "follows": [
+        "et-evt-deviant-creation"
+      ]
+    },
+    {
+      "id": "et-evt-eternal-creation",
+      "type": "creation",
+      "name": "Arishem creates the Eternals",
+      "description": "Arishem reports building synthetic agents to address the Deviant problem.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "et-world-forge",
+      "evidence": "reported",
+      "participants": [
+        "et-arishem",
+        "et-eternals"
+      ],
+      "follows": [
+        "et-evt-deviant-evolution"
+      ]
+    },
+    {
+      "id": "et-evt-prior-missions",
+      "type": "activity",
+      "name": "Eternals serve on previous host planets",
+      "description": "Arishem says the Earth team previously served on other worlds and had memories removed after Emergences. Individual missions and their dates remain unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "et-earth-eternals"
+      ],
+      "follows": [
+        "et-evt-eternal-creation"
+      ]
+    },
+    {
+      "id": "et-evt-arishem-disclosure",
+      "type": "disclosure",
+      "name": "Arishem reveals the purpose of the Eternals' mission",
+      "description": "Through the communication sphere Sersi learns about Tiamut, the World Forge, the Deviants and the memory resets. The account is not independent confirmation of every cosmological claim.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-australian-home",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-communication-sphere"
+      ],
+      "follows": [
+        "et-evt-australia-reunion",
+        "et-evt-sphere-transfer"
+      ]
+    },
+    {
+      "id": "et-evt-sersi-report",
+      "type": "account",
+      "name": "Sersi explains Arishem's revelation to the others",
+      "description": "Sersi relates the anticipated destruction of Earth and challenges the team's prior understanding of its mission.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-australian-home",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-ikaris",
+        "et-kingo",
+        "et-sprite",
+        "et-gilgamesh",
+        "et-thena",
+        "et-karun"
+      ],
+      "follows": [
+        "et-evt-arishem-disclosure"
+      ]
+    },
+    {
+      "id": "et-evt-thena-memory-hypothesis",
+      "type": "discussion",
+      "name": "The group interprets Thena's memory episodes",
+      "description": "The Eternals suggest that memories from prior missions survived a reset; this is their explanation rather than a verified mechanism.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-australian-home",
+      "evidence": "observed",
+      "participants": [
+        "et-thena",
+        "et-gilgamesh",
+        "et-sersi",
+        "et-sprite"
+      ],
+      "follows": [
+        "et-evt-sersi-report"
+      ]
+    },
+    {
+      "id": "et-evt-emergence-plan",
+      "type": "planning",
+      "name": "The group proposes delaying the Emergence",
+      "description": "Sersi proposes using Druig's abilities to put Tiamut to sleep.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-australian-home",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-ikaris",
+        "et-kingo",
+        "et-sprite",
+        "et-gilgamesh",
+        "et-thena",
+        "et-karun"
+      ],
+      "follows": [
+        "et-evt-sersi-report"
+      ]
+    }
+  ]
+}

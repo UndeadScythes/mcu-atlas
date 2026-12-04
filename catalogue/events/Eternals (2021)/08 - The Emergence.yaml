@@ -1,0 +1,275 @@
+{
+  "events": [
+    {
+      "id": "et-evt-tiamut-emergence",
+      "type": "manifestation",
+      "name": "Tiamut begins emerging from Earth",
+      "description": "Tiamut's body starts breaking through the surface at the oceanic Emergence site.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-tiamut"
+      ],
+      "follows": [
+        "et-evt-earthquake"
+      ]
+    },
+    {
+      "id": "et-evt-island-arrival",
+      "type": "journey",
+      "name": "The remaining Eternals reach the Emergence site",
+      "description": "The team travels to the site to implement its plan.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-phastos",
+        "et-makkari",
+        "et-druig",
+        "et-thena"
+      ],
+      "follows": [
+        "et-evt-sersi-leadership",
+        "et-evt-unimind-devices"
+      ]
+    },
+    {
+      "id": "et-evt-ikaris-attack",
+      "type": "combat",
+      "name": "Ikaris attacks the Eternals at the Emergence site",
+      "description": "Ikaris prevents Druig from carrying out the initial plan and opposes the other Eternals.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris",
+        "et-druig",
+        "et-phastos",
+        "et-makkari",
+        "et-sersi",
+        "et-thena"
+      ],
+      "follows": [
+        "et-evt-island-arrival"
+      ]
+    },
+    {
+      "id": "et-evt-makkari-fight",
+      "type": "combat",
+      "name": "Makkari confronts Ikaris",
+      "description": "Makkari fights Ikaris after his attack on Druig.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-makkari",
+        "et-ikaris"
+      ],
+      "follows": [
+        "et-evt-ikaris-attack"
+      ]
+    },
+    {
+      "id": "et-evt-phastos-restraint",
+      "type": "intervention",
+      "name": "Phastos restrains Ikaris",
+      "description": "Phastos uses his constructs to impede Ikaris while Sersi attempts to reach Tiamut.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-phastos",
+        "et-ikaris"
+      ],
+      "follows": [
+        "et-evt-ikaris-attack"
+      ]
+    },
+    {
+      "id": "et-evt-kro-arrival",
+      "type": "combat",
+      "name": "Kro confronts the Eternals at the Emergence site",
+      "description": "Kro attacks during the conflict, drawing Thena into a separate confrontation.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-kro",
+        "et-thena"
+      ],
+      "follows": [
+        "et-evt-island-arrival"
+      ]
+    },
+    {
+      "id": "et-evt-kro-death",
+      "type": "death",
+      "name": "Thena kills Kro",
+      "description": "Thena defeats the Deviant after confronting the memories associated with Gilgamesh.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-thena",
+        "et-kro"
+      ],
+      "follows": [
+        "et-evt-kro-arrival"
+      ]
+    },
+    {
+      "id": "et-evt-sprite-attack",
+      "type": "combat",
+      "name": "Sprite injures Sersi",
+      "description": "Sprite uses an illusion to approach Sersi and stabs her, attempting to stop her intervention.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-sprite",
+        "et-sersi"
+      ],
+      "follows": [
+        "et-evt-island-arrival"
+      ]
+    },
+    {
+      "id": "et-evt-druig-intervention-sprite",
+      "type": "intervention",
+      "name": "Druig stops Sprite's attack",
+      "description": "Druig intervenes to protect Sersi and allows her to continue.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-druig",
+        "et-sprite",
+        "et-sersi"
+      ],
+      "follows": [
+        "et-evt-sprite-attack"
+      ]
+    },
+    {
+      "id": "et-evt-unimind-activation",
+      "type": "combination",
+      "name": "The Uni-Mind connects the Eternals' energy",
+      "description": "The Eternals become connected in an energy-sharing process that also involves Tiamut; no v1 spatial dependency asserted.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-phastos",
+        "et-makkari",
+        "et-druig",
+        "et-thena",
+        "et-ikaris",
+        "et-sprite",
+        "et-tiamut",
+        "et-unimind-devices"
+      ],
+      "follows": [
+        "et-evt-tiamut-emergence",
+        "et-evt-unimind-devices"
+      ]
+    },
+    {
+      "id": "et-evt-ikaris-relents",
+      "type": "decision",
+      "name": "Ikaris chooses not to stop Sersi",
+      "description": "Ikaris confronts Sersi but cannot bring himself to prevent her intervention.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris",
+        "et-sersi"
+      ],
+      "follows": [
+        "et-evt-phastos-restraint"
+      ]
+    },
+    {
+      "id": "et-evt-tiamut-transmutation",
+      "type": "transformation",
+      "name": "Sersi transmutes Tiamut",
+      "description": "Using the connected energy, Sersi changes Tiamut's material state and halts the Emergence. A separate death event is deferred pending evidence review.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-tiamut"
+      ],
+      "follows": [
+        "et-evt-unimind-activation",
+        "et-evt-ikaris-relents"
+      ]
+    },
+    {
+      "id": "et-evt-island-formation",
+      "type": "formation",
+      "name": "Tiamut's exposed remains form Celestial Island",
+      "description": "The halted Emergence leaves a giant solid landform projecting above the ocean; the site is the location later called Celestial Island.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "inferred",
+      "participants": [
+        "et-tiamut",
+        "bnw-celestial-island"
+      ],
+      "follows": [
+        "et-evt-tiamut-transmutation"
+      ]
+    },
+    {
+      "id": "et-evt-ikaris-flight",
+      "type": "journey",
+      "name": "Ikaris flies into the Sun",
+      "description": "Overcome by his actions, Ikaris leaves Earth and flies into the Sun; the depicted journey is recorded without a separate unverified death boundary.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "et-ikaris"
+      ],
+      "follows": [
+        "et-evt-tiamut-transmutation"
+      ]
+    },
+    {
+      "id": "et-evt-sprite-human",
+      "type": "transformation",
+      "name": "Sersi transforms Sprite into a human",
+      "description": "Sersi uses the remaining energy to fulfil Sprite's wish to live a human life.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "bnw-celestial-island",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-sprite"
+      ],
+      "follows": [
+        "et-evt-tiamut-transmutation"
+      ]
+    }
+  ]
+}

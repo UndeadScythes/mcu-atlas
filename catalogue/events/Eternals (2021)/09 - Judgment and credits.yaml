@@ -1,0 +1,169 @@
+{
+  "events": [
+    {
+      "id": "et-evt-domo-departure",
+      "type": "journey",
+      "name": "Thena, Makkari and Druig leave Earth",
+      "description": "The three depart aboard the Domo seeking other Eternals and hoping to reveal what they learned.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-thena",
+        "et-makkari",
+        "et-druig",
+        "et-domo"
+      ],
+      "follows": [
+        "et-evt-tiamut-transmutation"
+      ]
+    },
+    {
+      "id": "et-evt-london-return",
+      "type": "meeting",
+      "name": "Sersi reunites with Dane in London",
+      "description": "Sersi and Dane discuss their relationship and Dane begins to reveal his family history.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-dane"
+      ],
+      "follows": [
+        "et-evt-tiamut-transmutation"
+      ]
+    },
+    {
+      "id": "et-evt-arishem-arrival",
+      "type": "encounter",
+      "name": "Arishem appears above Earth",
+      "description": "Arishem intervenes following the failed Emergence.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "et-arishem"
+      ],
+      "follows": [
+        "et-evt-tiamut-transmutation"
+      ]
+    },
+    {
+      "id": "et-evt-eternals-abduction",
+      "type": "transport",
+      "name": "Arishem takes Sersi, Phastos and Kingo",
+      "description": "Arishem removes the three Eternals from Earth and confronts them.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "et-arishem",
+        "et-sersi",
+        "et-phastos",
+        "et-kingo"
+      ],
+      "follows": [
+        "et-evt-arishem-arrival"
+      ]
+    },
+    {
+      "id": "et-evt-judgment-promise",
+      "type": "announcement",
+      "name": "Arishem announces his intention to judge humanity",
+      "description": "Arishem says he will examine the Eternals' memories to determine whether Earth deserved preservation.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "et-arishem",
+        "et-sersi",
+        "et-phastos",
+        "et-kingo"
+      ],
+      "follows": [
+        "et-evt-eternals-abduction"
+      ]
+    },
+    {
+      "id": "et-evt-eros-arrival",
+      "type": "arrival",
+      "name": "Eros and Pip appear aboard the Domo",
+      "description": "The two travellers arrive and introduce themselves to the three Eternals.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-eros",
+        "et-pip",
+        "et-thena",
+        "et-makkari",
+        "et-druig"
+      ],
+      "follows": [
+        "et-evt-domo-departure"
+      ]
+    },
+    {
+      "id": "et-evt-eros-offer",
+      "type": "proposal",
+      "name": "Eros offers to help find the missing Eternals",
+      "description": "Eros tells the group he knows where their companions are and offers assistance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "et-domo",
+      "evidence": "observed",
+      "participants": [
+        "et-eros",
+        "et-pip",
+        "et-thena",
+        "et-makkari",
+        "et-druig"
+      ],
+      "follows": [
+        "et-evt-eros-arrival",
+        "et-evt-eternals-abduction"
+      ]
+    },
+    {
+      "id": "et-evt-blade-examination",
+      "type": "discovery",
+      "name": "Dane examines the Ebony Blade",
+      "description": "Dane opens a container holding the family sword and considers touching it.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-dane",
+        "et-ebony-blade"
+      ],
+      "follows": [
+        "et-evt-london-return"
+      ]
+    },
+    {
+      "id": "et-evt-unseen-warning",
+      "type": "communication",
+      "name": "An unseen speaker questions Dane",
+      "description": "A voice asks Dane whether he is ready to handle the sword. Speaker identity left unresolved pending direct production evidence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "et-dane",
+        "et-ebony-blade"
+      ],
+      "follows": [
+        "et-evt-blade-examination"
+      ]
+    }
+  ]
+}

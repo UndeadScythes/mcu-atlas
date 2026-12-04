@@ -1,0 +1,198 @@
+{
+  "events": [
+    {
+      "id": "et-evt-sersi-marriage",
+      "type": "marriage",
+      "name": "Sersi and Ikaris marry",
+      "description": "The pair celebrate their union during the period depicted in the Gupta Empire.",
+      "universe": "sacred",
+      "time": "0400",
+      "location": "et-gupta-empire",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-ikaris",
+        "et-earth-eternals"
+      ]
+    },
+    {
+      "id": "et-evt-tenochtitlan-battle",
+      "type": "combat",
+      "name": "The Eternals defeat the known remaining Deviants",
+      "description": "The team believes its original Deviant-hunting mission is complete.",
+      "universe": "sacred",
+      "time": "1521",
+      "location": "et-tenochtitlan",
+      "evidence": "observed",
+      "participants": [
+        "et-earth-eternals",
+        "et-earth-deviants"
+      ]
+    },
+    {
+      "id": "et-evt-thena-episode",
+      "type": "experience",
+      "name": "Thena attacks her companions during a memory episode",
+      "description": "Thena experiences troubling recollections and loses control of her actions.",
+      "universe": "sacred",
+      "time": "1521",
+      "location": "et-tenochtitlan",
+      "evidence": "observed",
+      "participants": [
+        "et-thena",
+        "et-gilgamesh",
+        "et-ajak",
+        "et-sersi"
+      ],
+      "follows": [
+        "et-evt-tenochtitlan-battle"
+      ]
+    },
+    {
+      "id": "et-evt-memory-reset-proposal",
+      "type": "proposal",
+      "name": "Ajak proposes resetting Thena's memories",
+      "description": "Ajak suggests a memory reset to protect Thena and the others.",
+      "universe": "sacred",
+      "time": "1521",
+      "location": "et-tenochtitlan",
+      "evidence": "observed",
+      "participants": [
+        "et-ajak",
+        "et-thena",
+        "et-gilgamesh",
+        "et-druig"
+      ],
+      "follows": [
+        "et-evt-thena-episode"
+      ]
+    },
+    {
+      "id": "et-evt-gilgamesh-promise",
+      "type": "agreement",
+      "name": "Gilgamesh promises to care for Thena",
+      "description": "Gilgamesh undertakes to remain with Thena and protect her rather than erase her memories.",
+      "universe": "sacred",
+      "time": "1521",
+      "location": "et-tenochtitlan",
+      "evidence": "observed",
+      "participants": [
+        "et-gilgamesh",
+        "et-thena",
+        "et-ajak"
+      ],
+      "follows": [
+        "et-evt-memory-reset-proposal"
+      ]
+    },
+    {
+      "id": "et-evt-druig-intervention",
+      "type": "intervention",
+      "name": "Druig intervenes in the human conflict",
+      "description": "Druig disobeys the team's prohibition on intervening in human conflicts and leads people away.",
+      "universe": "sacred",
+      "time": "1521",
+      "location": "et-tenochtitlan",
+      "evidence": "observed",
+      "participants": [
+        "et-druig",
+        "et-earth-eternals"
+      ],
+      "follows": [
+        "et-evt-tenochtitlan-battle"
+      ]
+    },
+    {
+      "id": "et-evt-team-separation",
+      "type": "separation",
+      "name": "The Eternals separate",
+      "description": "Ajak releases the team to pursue independent lives after their disagreement.",
+      "universe": "sacred",
+      "time": "1521",
+      "location": "et-tenochtitlan",
+      "evidence": "observed",
+      "participants": [
+        "et-earth-eternals"
+      ],
+      "follows": [
+        "et-evt-gilgamesh-promise",
+        "et-evt-druig-intervention"
+      ]
+    },
+    {
+      "id": "et-evt-kingo-career",
+      "type": "activity",
+      "name": "Kingo maintains a film career",
+      "description": "Kingo works in film, presenting his successive public appearances as members of an acting family.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "et-kingo"
+      ],
+      "follows": [
+        "et-evt-team-separation"
+      ]
+    },
+    {
+      "id": "et-evt-kingo-recruitment",
+      "type": "meeting",
+      "name": "The Eternals recruit Kingo",
+      "description": "Sersi, Sprite and Ikaris visit Kingo during a film production, and he agrees to help.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-sprite",
+        "et-ikaris",
+        "et-kingo",
+        "et-karun"
+      ],
+      "follows": [
+        "et-evt-ajak-mourning"
+      ]
+    },
+    {
+      "id": "et-evt-karun-joins",
+      "type": "decision",
+      "name": "Karun accompanies Kingo",
+      "description": "Kingo's valet accompanies the Eternals and records parts of their journey.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "et-kingo",
+        "et-karun"
+      ],
+      "follows": [
+        "et-evt-kingo-recruitment"
+      ]
+    },
+    {
+      "id": "et-evt-australia-reunion",
+      "type": "meeting",
+      "name": "The group reunites with Gilgamesh and Thena",
+      "description": "The travellers reach the pair's remote home and explain Ajak's death.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "et-australian-home",
+      "evidence": "observed",
+      "participants": [
+        "et-sersi",
+        "et-sprite",
+        "et-ikaris",
+        "et-kingo",
+        "et-karun",
+        "et-gilgamesh",
+        "et-thena"
+      ],
+      "follows": [
+        "et-evt-kingo-recruitment"
+      ]
+    }
+  ]
+}

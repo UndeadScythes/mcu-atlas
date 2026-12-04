@@ -9,8 +9,8 @@ Scope: production-level approval through Wonder Man in MCU viewing order, includ
 | Production | Dedicated event-file status |
 |---|---|
 | Eyes of Wakanda | Absent; four episodes — coarse pass added in this audit batch |
-| Agent Carter One-Shot | Absent |
-| Agent Carter season 2 | Absent; ten episodes |
+| Agent Carter One-Shot | Absent at baseline; initial pass now added |
+| Agent Carter season 2 | Absent at baseline; 10/10 episodes now added |
 | A Funny Thing Happened on the Way to Thor's Hammer | Absent |
 | The Consultant | Absent |
 | Item 47 | Absent |
@@ -33,7 +33,7 @@ All other production directories contain multi-scene film passes or episode file
 
 ## Next cursor
 
-Eyes of Wakanda is earliest in the selected viewing-order baseline; its coarse four-episode pass is part of this batch. Next: Agent Carter One-Shot and Agent Carter S2; resolve overlap/continuity without imposing a precise ordering between conflicting accounts. Then remaining One-Shots and Defenders seasons in viewing order. Revisit What If and other alternate-reality productions at their editorial viewing positions; ordering does not establish fictional synchronisation.
+Eyes of Wakanda is earliest in the selected viewing-order baseline; its coarse four-episode pass is part of this batch. Agent Carter One-Shot and S2 have now received initial passes. Next: A Funny Thing Happened on the Way to Thor's Hammer and The Consultant, followed by Item 47 and All Hail the King; reconcile shared occurrences. Then Defenders seasons in viewing order. Revisit What If and other alternate-reality productions at their editorial viewing positions; ordering does not establish fictional synchronisation.
 
 ## Scope decisions still needed
 
@@ -46,3 +46,7 @@ Coarse narrative pass: 49 events across four episodes, 25 new entities. Sources:
 Reuse bp-war-dogs, bp-dora, wakanda and bp-axe; the concluding museum scene reprises bp-erik-museum-visit / bp-axe-identification and is not a separate theft. Verify exact scene overlap and attach additional provenance when supported; no duplicate event created. B'Kai and Memnon share identity; Jorani's Iron Fist is an alias/mantle, not a fabricated persona. K'un-Lun's universe is unknown. Future Black Panther is a provisional character with unknown originating universe, encountered in 1896; her account and displayed future are not verified events in a known branch. No nexus, destroyed-future universe, fixed date, time-travel mechanism, or causal overwrite semantics asserted. Escalate the future history/lineage question before cataloguing it as independent history. Review Nkati's fate, Achilles' fate, individual artefact provenance, War Dogs' history, Watcher cameo, the future queen's precise identity and episode ordering against footage. Legacy participants and v0 remain in force; no ontology/engine changes.
 
 Validation: pre-commit structural/reference checks against authored IDs and known reused IDs; repository CI remains authoritative.
+
+## Agent Carter coverage update
+
+Commit batch: One-Shot (8 events), season two (114 events, ten episode files), 34 new entities. Eyes of Wakanda validation passed before this batch. See CONTRIBUTING for retrospective. Next cursor: early remaining One-Shots.

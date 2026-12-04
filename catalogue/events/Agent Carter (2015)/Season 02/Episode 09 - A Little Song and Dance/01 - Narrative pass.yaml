@@ -1,0 +1,160 @@
+{
+  "events": [
+    {
+      "id": "ac2e09-dream",
+      "type": "experience",
+      "name": "Carter experiences a musical dream",
+      "description": "While unconscious she imagines encounters with people in her life, reflecting her uncertainties; this is a subjective experience, not a physical gathering.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter"
+      ]
+    },
+    {
+      "id": "ac2e09-escape",
+      "type": "escape",
+      "name": "Carter frees herself and Jarvis",
+      "description": "They escape their restraints and get out of the moving transport.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e09-argument",
+      "type": "conversation",
+      "name": "Carter and Jarvis confront the cost of their actions",
+      "description": "Jarvis tells Peggy about Ana's prognosis; the pair acknowledge the dangers of their work.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e09-truck",
+      "type": "theft",
+      "name": "Carter and Jarvis seize a vehicle",
+      "description": "They overcome pursuing men and obtain transportation.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e09-lab",
+      "type": "experiment",
+      "name": "Frost resumes studying Wilkes",
+      "description": "Manfredi supplies a facility where Frost attempts to extract the substance from Wilkes.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-frost-lab",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-wilkes",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e09-deal",
+      "type": "agreement",
+      "name": "Thompson persuades Masters to turn on Frost",
+      "description": "He proposes using the gamma cannon against her.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-ssr-la",
+      "evidence": "observed",
+      "participants": [
+        "jack-thompson",
+        "ac2-masters"
+      ]
+    },
+    {
+      "id": "ac2e09-double",
+      "type": "deception",
+      "name": "Thompson approaches Frost with a competing offer",
+      "description": "He presents Masters as a traitor while pursuing his own plan to eliminate the threat.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jack-thompson",
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e09-jam",
+      "type": "intervention",
+      "name": "The SSR jams the cannon's remote signal",
+      "description": "Samberly and his allies prevent Thompson from firing while Wilkes remains in danger.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "daniel-sousa",
+        "ac2-samberly",
+        "jack-thompson",
+        "ac2-gamma-cannon"
+      ]
+    },
+    {
+      "id": "ac2e09-rescue",
+      "type": "attempt",
+      "name": "Carter tries to convince Wilkes to leave",
+      "description": "Wilkes refuses to accompany her because of his dangerous condition.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-frost-lab",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e09-masters",
+      "type": "attack",
+      "name": "Frost turns her power against Masters",
+      "description": "Frost begins absorbing Masters during the confrontation.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-frost-lab",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-masters"
+      ]
+    },
+    {
+      "id": "ac2e09-release",
+      "type": "release",
+      "name": "Wilkes releases his Zero Matter",
+      "description": "Wilkes enters the confrontation and expels the material accumulated within him.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-frost-lab",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes",
+        "zero-matter"
+      ]
+    }
+  ]
+}

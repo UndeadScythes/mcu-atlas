@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "ac2e02-council",
+      "type": "decision",
+      "name": "The Council withdraws support for the experiment",
+      "description": "Chadwick is instructed to abandon the Zero Matter programme and concentrate on his election campaign.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "ac2-chadwick",
+        "ac2-council"
+      ]
+    },
+    {
+      "id": "ac2e02-frost",
+      "type": "conversation",
+      "name": "Chadwick tells Frost about the decision",
+      "description": "Frost objects to the termination of the work she has helped direct.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-chadwick",
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e02-film",
+      "type": "activity",
+      "name": "Frost faces pressure over her film role",
+      "description": "The actress contends with studio expectations about her appearance.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e02-meeting",
+      "type": "conversation",
+      "name": "Wilkes confides in Carter",
+      "description": "He explains why employment at Isodyne matters to him and shares information about its research.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e02-first-test",
+      "type": "experiment",
+      "name": "Isodyne's earlier experiment opens a rift",
+      "description": "Recorded experimental footage shows a destructive phenomenon and the discovery of Zero Matter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "ac2-test-site",
+      "evidence": "observed",
+      "participants": [
+        "zero-matter"
+      ],
+      "notes": "Depicted via recording; exact date and mechanism unverified."
+    },
+    {
+      "id": "ac2e02-plan",
+      "type": "agreement",
+      "name": "Carter and Wilkes agree to recover Zero Matter",
+      "description": "They intend to secure the material as evidence before it disappears.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e02-purge",
+      "type": "destruction",
+      "name": "Evidence is destroyed at Isodyne",
+      "description": "Agents remove or destroy research material as Carter and Wilkes attempt to enter.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-isodyne-lab",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e02-struggle",
+      "type": "combat",
+      "name": "Frost confronts Wilkes over the sample",
+      "description": "Both attempt to secure the remaining material.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-isodyne-lab",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes",
+        "ac2-frost",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e02-exposure",
+      "type": "accident",
+      "name": "Wilkes and Frost are exposed to Zero Matter",
+      "description": "The confrontation ends with a destructive release; Wilkes is missing and Frost survives with an altered condition.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-isodyne-lab",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes",
+        "ac2-frost",
+        "zero-matter"
+      ]
+    }
+  ]
+}

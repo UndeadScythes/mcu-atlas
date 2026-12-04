@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "ac2e01-bank",
+      "type": "combat",
+      "name": "Carter intercepts Underwood",
+      "description": "Underwood's attempted theft at a bank ends in a confrontation with Carter.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "dottie-underhill"
+      ]
+    },
+    {
+      "id": "ac2e01-arrest",
+      "type": "capture",
+      "name": "The SSR captures Underwood",
+      "description": "Thompson and Carter secure the Soviet operative.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "jack-thompson",
+        "dottie-underhill"
+      ]
+    },
+    {
+      "id": "ac2e01-lake",
+      "type": "discovery",
+      "name": "A frozen body is found in Los Angeles",
+      "description": "Henry brings Sousa to a lake frozen despite the summer heat.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "daniel-sousa",
+        "ac2-henry",
+        "ac2-scott"
+      ]
+    },
+    {
+      "id": "ac2e01-request",
+      "type": "communication",
+      "name": "Sousa requests experienced assistance",
+      "description": "Sousa asks Thompson to send support for the unusual death investigation.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "daniel-sousa",
+        "jack-thompson"
+      ]
+    },
+    {
+      "id": "ac2e01-arrival",
+      "type": "arrival",
+      "name": "Carter arrives in Los Angeles",
+      "description": "Carter joins the West Coast investigation and reunites with Jarvis.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e01-autopsy",
+      "type": "investigation",
+      "name": "The victim's body exhibits unusual properties",
+      "description": "Examination reveals luminous tissue, prompting inquiries into Isodyne.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-ssr-la",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "ac2-scott"
+      ]
+    },
+    {
+      "id": "ac2e01-wilkes",
+      "type": "encounter",
+      "name": "Carter consults Wilkes",
+      "description": "The scientist helps identify Scott and her connection to Chadwick.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-isodyne-lab",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e01-fbi",
+      "type": "transfer",
+      "name": "Underwood is transferred out of SSR custody",
+      "description": "Masters intervenes and warns Thompson about the limits of his authority.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dottie-underhill",
+        "jack-thompson",
+        "ac2-masters"
+      ]
+    },
+    {
+      "id": "ac2e01-henry",
+      "type": "attack",
+      "name": "Henry attempts to eliminate Wilkes",
+      "description": "A police officer kills Henry during the confrontation with Wilkes.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-henry",
+        "ac2-wilkes",
+        "peggy-carter"
+      ]
+    },
+    {
+      "id": "ac2e01-cover",
+      "type": "conversation",
+      "name": "Chadwick and Frost discuss the cover-up",
+      "description": "Their involvement in concealing the circumstances of Scott's death becomes apparent.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-chadwick",
+        "ac2-frost"
+      ]
+    }
+  ]
+}

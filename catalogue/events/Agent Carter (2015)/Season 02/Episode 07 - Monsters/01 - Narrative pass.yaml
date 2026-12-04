@@ -1,0 +1,190 @@
+{
+  "events": [
+    {
+      "id": "ac2e07-press",
+      "type": "deception",
+      "name": "Frost announces a false account of Chadwick's death",
+      "description": "She presents the disappearance of her husband and his associates as a maritime accident.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e07-manfredi",
+      "type": "appointment",
+      "name": "Frost elevates Manfredi",
+      "description": "He becomes a close collaborator in her operations.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-manfredi"
+      ]
+    },
+    {
+      "id": "ac2e07-restore",
+      "type": "experiment",
+      "name": "Wilkes regains physical form in the chamber",
+      "description": "Ana assists the experiment using the sample obtained from Frost.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes",
+        "ana-jarvis",
+        "ac2-chamber",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e07-dottie",
+      "type": "interrogation",
+      "name": "Frost interrogates Underwood",
+      "description": "Frost learns why Carter wanted the sample and identifies Wilkes as a target.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "dottie-underhill"
+      ]
+    },
+    {
+      "id": "ac2e07-rescue",
+      "type": "journey",
+      "name": "Carter and Jarvis pursue a signal from Underwood",
+      "description": "They head to Chadwick's ranch, aware the signal may be a trap.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e07-capture",
+      "type": "capture",
+      "name": "Carter and Jarvis are taken prisoner",
+      "description": "Their rescue attempt initially fails.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "dottie-underhill"
+      ]
+    },
+    {
+      "id": "ac2e07-jitterbug",
+      "type": "escape",
+      "name": "The Jitterbug enables an escape",
+      "description": "Its delayed activation allows the three captives to get free.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "dottie-underhill",
+        "ac2-jitterbug"
+      ]
+    },
+    {
+      "id": "ac2e07-wilkes",
+      "type": "abduction",
+      "name": "Frost and Manfredi seize Wilkes",
+      "description": "Frost infiltrates Stark's estate and attempts to recruit Wilkes before he is taken by force.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-manfredi",
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e07-ana",
+      "type": "attack",
+      "name": "Frost shoots Ana Jarvis",
+      "description": "Ana attempts to intervene and is seriously wounded during the abduction.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ana-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e07-hospital",
+      "type": "treatment",
+      "name": "Ana is taken into surgery",
+      "description": "Carter and Jarvis bring Ana to hospital for emergency treatment.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ana-jarvis",
+        "edwin-jarvis",
+        "peggy-carter"
+      ]
+    },
+    {
+      "id": "ac2e07-escape",
+      "type": "escape",
+      "name": "Underwood escapes again",
+      "description": "Carter discovers that Underwood has fled and left her tracking necklace behind.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "dottie-underhill"
+      ]
+    },
+    {
+      "id": "ac2e07-sousa",
+      "type": "attack",
+      "name": "Sousa is assaulted at home",
+      "description": "Men attack Sousa after his refusal to cooperate with Masters.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "daniel-sousa"
+      ]
+    },
+    {
+      "id": "ac2e07-masters",
+      "type": "appointment",
+      "name": "Masters takes control of the Los Angeles SSR office",
+      "description": "Sousa is forced to stand aside following the assault.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-ssr-la",
+      "evidence": "observed",
+      "participants": [
+        "ac2-masters",
+        "daniel-sousa"
+      ]
+    }
+  ]
+}

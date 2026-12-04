@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "ac-one-desk",
+      "type": "activity",
+      "name": "Carter is assigned office work",
+      "description": "Flynn confines Carter to analysis rather than field assignments.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "john-flynn"
+      ]
+    },
+    {
+      "id": "ac-one-tip",
+      "type": "communication",
+      "name": "Carter receives the Zodiac lead",
+      "description": "With her colleagues away, Carter answers a call identifying the target and recommending a larger team.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter"
+      ],
+      "follows": [
+        "ac-one-desk"
+      ]
+    },
+    {
+      "id": "ac-one-mission",
+      "type": "journey",
+      "name": "Carter undertakes the Zodiac mission alone",
+      "description": "She leaves the office to investigate rather than waiting for her colleagues.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter"
+      ],
+      "follows": [
+        "ac-one-tip"
+      ]
+    },
+    {
+      "id": "ac-one-combat",
+      "type": "combat",
+      "name": "Carter overcomes the guards",
+      "description": "Carter fights her way to the target.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter"
+      ],
+      "follows": [
+        "ac-one-mission"
+      ]
+    },
+    {
+      "id": "ac-one-retrieval",
+      "type": "retrieval",
+      "name": "Carter secures the Zodiac",
+      "description": "She obtains the container sought by the SSR.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac-zodiac"
+      ],
+      "follows": [
+        "ac-one-combat"
+      ]
+    },
+    {
+      "id": "ac-one-reprimand",
+      "type": "conversation",
+      "name": "Flynn reprimands Carter",
+      "description": "Flynn challenges her unauthorised field operation despite its success.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "john-flynn"
+      ],
+      "follows": [
+        "ac-one-retrieval"
+      ]
+    },
+    {
+      "id": "ac-one-call",
+      "type": "communication",
+      "name": "Stark announces Carter's new role",
+      "description": "Stark tells Flynn that Carter is to co-lead S.H.I.E.L.D. and instructs him to help with her departure. This is an announcement, not a second formation event.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "howard-stark",
+        "john-flynn"
+      ],
+      "follows": [
+        "ac-one-reprimand"
+      ]
+    },
+    {
+      "id": "ac-one-pool",
+      "type": "conversation",
+      "name": "Stark and Dugan discuss bikinis",
+      "description": "The two men watch women wearing the new swimwear in the credits scene.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "howard-stark",
+        "dum-dum-dugan"
+      ]
+    }
+  ]
+}

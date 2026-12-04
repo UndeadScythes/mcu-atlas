@@ -1,0 +1,188 @@
+{
+  "events": [
+    {
+      "id": "ac2e05-sample",
+      "type": "absorption",
+      "name": "Wilkes draws Zero Matter from Scott's tissue",
+      "description": "Contact with the sample temporarily restores his ability to interact physically.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e05-body",
+      "type": "investigation",
+      "name": "Carter and Jarvis locate Scott's remains",
+      "description": "Their attempt to recover material for Wilkes is interrupted by Frost.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "ac2-scott",
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e05-absorb",
+      "type": "absorption",
+      "name": "Frost takes the remaining Zero Matter",
+      "description": "She obtains the material from Scott's remains before Carter can intervene.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-scott",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e05-manfredi",
+      "type": "agreement",
+      "name": "Frost obtains Manfredi's assistance",
+      "description": "Manfredi agrees to supply support for an operation involving the Council's weapons.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-chadwick",
+        "ac2-manfredi"
+      ]
+    },
+    {
+      "id": "ac2e05-engage",
+      "type": "agreement",
+      "name": "Sousa proposes to Violet",
+      "description": "Sousa and Violet become engaged.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "daniel-sousa",
+        "ac2-violet"
+      ]
+    },
+    {
+      "id": "ac2e05-key",
+      "type": "theft",
+      "name": "Carter obtains Jones's access key",
+      "description": "She employs a disguise and the memory inhibitor to secure access to the Roxxon facility.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "hugh-jones",
+        "ac2-memory-inhibitor"
+      ]
+    },
+    {
+      "id": "ac2e05-team",
+      "type": "formation",
+      "name": "Carter assembles the recovery team",
+      "description": "Rose and Samberly join Sousa and Jarvis for the operation.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-ssr-la",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "daniel-sousa",
+        "ac2-rose",
+        "ac2-samberly"
+      ]
+    },
+    {
+      "id": "ac2e05-entry",
+      "type": "infiltration",
+      "name": "The team enters the weapons facility",
+      "description": "Rose distracts the defenders while the others reach the atomic material.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-roxxon-site",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "daniel-sousa",
+        "ac2-rose",
+        "ac2-samberly"
+      ]
+    },
+    {
+      "id": "ac2e05-uranium",
+      "type": "retrieval",
+      "name": "Jarvis removes the uranium rods",
+      "description": "With help from his allies, he renders the weapons unusable for Frost's immediate purpose and obtains the rods.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-roxxon-site",
+      "evidence": "observed",
+      "participants": [
+        "edwin-jarvis",
+        "daniel-sousa",
+        "ac2-rose",
+        "ac2-samberly",
+        "ac2-uranium"
+      ]
+    },
+    {
+      "id": "ac2e05-injury",
+      "type": "injury",
+      "name": "Carter is injured during the confrontation",
+      "description": "Carter falls onto a protruding metal bar while trying to stop Frost.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-roxxon-site",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e05-care",
+      "type": "treatment",
+      "name": "Violet treats Carter",
+      "description": "Sousa and Jarvis bring the injured agent to Violet rather than a hospital.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-violet",
+        "daniel-sousa",
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e05-fade",
+      "type": "transformation",
+      "name": "Wilkes loses corporeal stability again",
+      "description": "His temporary recovery fails while he is with the recuperating Carter.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes",
+        "peggy-carter"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "ac2e03-frame",
+      "type": "deception",
+      "name": "Wilkes is blamed for the Isodyne incident",
+      "description": "Chadwick advances a story that attributes the destruction to espionage by Wilkes.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-chadwick",
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e03-thompson",
+      "type": "arrival",
+      "name": "Thompson arrives to oversee the case",
+      "description": "Masters brings Thompson into the Los Angeles investigation.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "jack-thompson",
+        "ac2-masters"
+      ]
+    },
+    {
+      "id": "ac2e03-stark",
+      "type": "meeting",
+      "name": "Carter seeks Stark's assistance",
+      "description": "They investigate the connection between the pin and the Arena Club.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "howard-stark"
+      ]
+    },
+    {
+      "id": "ac2e03-club",
+      "type": "investigation",
+      "name": "Carter investigates the Arena Club",
+      "description": "She finds indications that political rivals are being pressured, but cannot secure the evidence she seeks.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "howard-stark"
+      ]
+    },
+    {
+      "id": "ac2e03-flight",
+      "type": "activity",
+      "name": "Carter avoids being sent home",
+      "description": "She remains in Los Angeles despite Thompson's instruction to return east.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter"
+      ]
+    },
+    {
+      "id": "ac2e03-hunt",
+      "type": "attack",
+      "name": "Hunt attacks Carter",
+      "description": "Carter survives an attempt on her life.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-hunt"
+      ]
+    },
+    {
+      "id": "ac2e03-anomaly",
+      "type": "discovery",
+      "name": "Stark detects Wilkes's presence",
+      "description": "An anomaly leads Stark to reveal Wilkes, who remains alive but cannot maintain ordinary physical interaction.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "howard-stark",
+        "ac2-wilkes",
+        "peggy-carter"
+      ]
+    },
+    {
+      "id": "ac2e03-help",
+      "type": "journey",
+      "name": "Stark seeks specialist assistance",
+      "description": "He leaves to consult a former mentor about Wilkes's condition.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "howard-stark"
+      ]
+    },
+    {
+      "id": "ac2e03-director",
+      "type": "attack",
+      "name": "Frost absorbs her director",
+      "description": "Her altered abilities consume the man during an encounter.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e03-masters",
+      "type": "meeting",
+      "name": "Masters introduces Thompson to Chadwick",
+      "description": "The meeting reinforces Carter's suspicions about the political arrangement.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-masters",
+        "jack-thompson",
+        "ac2-chadwick"
+      ]
+    }
+  ]
+}

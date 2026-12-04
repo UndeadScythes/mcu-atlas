@@ -1,0 +1,197 @@
+{
+  "events": [
+    {
+      "id": "ac2e10-absorb",
+      "type": "absorption",
+      "name": "Frost absorbs Wilkes's expelled Zero Matter",
+      "description": "The material released in the laboratory is taken into Frost.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-frost-lab",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e10-rescue",
+      "type": "rescue",
+      "name": "Carter and Stark retrieve Wilkes",
+      "description": "The group escapes the damaged laboratory with Wilkes.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-frost-lab",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "howard-stark",
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e10-files",
+      "type": "discovery",
+      "name": "Thompson obtains the dossier and Council key",
+      "description": "He discovers the two items among Masters's possessions.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jack-thompson",
+        "ac2-council-key",
+        "ac2-file"
+      ]
+    },
+    {
+      "id": "ac2e10-manfredi",
+      "type": "agreement",
+      "name": "Manfredi offers assistance against Frost",
+      "description": "Concerned by her escalating obsession, he approaches Stark and the others.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "ac2-manfredi",
+        "howard-stark"
+      ]
+    },
+    {
+      "id": "ac2e10-plans",
+      "type": "retrieval",
+      "name": "Carter and Sousa copy Frost's machine design",
+      "description": "Manfredi distracts Frost while they photograph her plans.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "ac2-frost",
+        "ac2-manfredi"
+      ]
+    },
+    {
+      "id": "ac2e10-construction",
+      "type": "creation",
+      "name": "Stark and Wilkes construct the rift machine",
+      "description": "They use the copied design to prepare a controlled opening.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "howard-stark",
+        "ac2-wilkes",
+        "ac2-rift-machine"
+      ]
+    },
+    {
+      "id": "ac2e10-rift",
+      "type": "experiment",
+      "name": "The team opens another rift",
+      "description": "Frost is drawn towards the opening created using the new apparatus.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-rift-machine",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e10-expulsion",
+      "type": "intervention",
+      "name": "The cannon expels Zero Matter from Frost",
+      "description": "The team directs the substance back into the opening, separating it from Frost.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "zero-matter",
+        "ac2-gamma-cannon"
+      ]
+    },
+    {
+      "id": "ac2e10-closure",
+      "type": "intervention",
+      "name": "The team closes the final rift",
+      "description": "The group rescues Sousa when he is endangered by the opening and shuts down the apparatus.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "edwin-jarvis",
+        "howard-stark",
+        "ac2-wilkes",
+        "ac2-rift-machine"
+      ]
+    },
+    {
+      "id": "ac2e10-asylum",
+      "type": "detention",
+      "name": "Frost is placed in psychiatric care",
+      "description": "She remains alive and experiences distress after the loss of her powers.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e10-key",
+      "type": "transfer",
+      "name": "Thompson gives Carter the Council key",
+      "description": "He leaves the recovered object in Carter's possession.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jack-thompson",
+        "peggy-carter",
+        "ac2-council-key"
+      ]
+    },
+    {
+      "id": "ac2e10-relationship",
+      "type": "agreement",
+      "name": "Carter decides to remain in Los Angeles",
+      "description": "She and Sousa acknowledge their feelings and kiss.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-ssr-la",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa"
+      ]
+    },
+    {
+      "id": "ac2e10-shooting",
+      "type": "attack",
+      "name": "Thompson is shot in his hotel room",
+      "description": "An unidentified attacker shoots Thompson and removes the dossier. His ultimate fate is not established.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "jack-thompson",
+        "ac2-file"
+      ]
+    }
+  ]
+}

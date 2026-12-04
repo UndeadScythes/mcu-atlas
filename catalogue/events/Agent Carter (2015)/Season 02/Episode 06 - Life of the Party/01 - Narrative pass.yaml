@@ -1,0 +1,176 @@
+{
+  "events": [
+    {
+      "id": "ac2e06-chamber",
+      "type": "design",
+      "name": "Wilkes designs his containment chamber",
+      "description": "He needs an additional supply of Zero Matter to stabilise his condition.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-stark-estate",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e06-deal",
+      "type": "agreement",
+      "name": "Carter recruits Underwood for an operation",
+      "description": "Carter arranges her release to obtain a sample from Frost.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "dottie-underhill"
+      ]
+    },
+    {
+      "id": "ac2e06-escape",
+      "type": "escape",
+      "name": "Underwood leaves custody",
+      "description": "Underwood initially attempts to evade the arranged rendezvous, but is recaptured by Carter's team.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dottie-underhill",
+        "peggy-carter",
+        "daniel-sousa"
+      ]
+    },
+    {
+      "id": "ac2e06-party",
+      "type": "infiltration",
+      "name": "Underwood and Jarvis enter the fundraiser",
+      "description": "They operate undercover to approach Frost while Carter and Sousa monitor from outside.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "dottie-underhill",
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e06-sample",
+      "type": "retrieval",
+      "name": "Underwood collects a Zero Matter sample",
+      "description": "She obtains material from Frost during the event.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "dottie-underhill",
+        "ac2-frost",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e06-council",
+      "type": "meeting",
+      "name": "Chadwick presents Frost to the Council",
+      "description": "Frost demonstrates her power but Chadwick signals the men to restrain her.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-chadwick",
+        "ac2-council"
+      ]
+    },
+    {
+      "id": "ac2e06-purge",
+      "type": "attack",
+      "name": "Frost kills Chadwick and several councillors",
+      "description": "She uses Zero Matter against her captors and the members who oppose her.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-chadwick",
+        "ac2-council",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e06-takeover",
+      "type": "appointment",
+      "name": "Frost takes control of the Council",
+      "description": "Surviving members submit to her authority.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-council"
+      ]
+    },
+    {
+      "id": "ac2e06-violet",
+      "type": "conversation",
+      "name": "Sousa tells Carter his engagement has ended",
+      "description": "Violet's concerns over Sousa's feelings for Carter have led her to end the relationship.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "daniel-sousa",
+        "peggy-carter"
+      ]
+    },
+    {
+      "id": "ac2e06-dottie",
+      "type": "capture",
+      "name": "Thompson apprehends Underwood",
+      "description": "Underwood is intercepted while attempting to leave the event.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "jack-thompson",
+        "dottie-underhill"
+      ]
+    },
+    {
+      "id": "ac2e06-sample-return",
+      "type": "retrieval",
+      "name": "Jarvis recovers the sample",
+      "description": "He retrieves the material dropped during Underwood's capture.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-arena",
+      "evidence": "observed",
+      "participants": [
+        "edwin-jarvis",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e06-custody",
+      "type": "detention",
+      "name": "Frost takes custody of Underwood",
+      "description": "The captured operative becomes a prisoner of Frost.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dottie-underhill",
+        "ac2-frost"
+      ]
+    }
+  ]
+}

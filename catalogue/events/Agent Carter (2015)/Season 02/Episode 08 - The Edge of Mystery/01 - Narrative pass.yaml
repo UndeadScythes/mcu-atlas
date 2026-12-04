@@ -1,0 +1,182 @@
+{
+  "events": [
+    {
+      "id": "ac2e08-flashback",
+      "type": "conversation",
+      "name": "Ana questions Jarvis's assurances about Carter",
+      "description": "Ana cautions her husband against promising that his work with Carter will not disrupt their lives.",
+      "universe": "sacred",
+      "time": "1946",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ana-jarvis",
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e08-hospital",
+      "type": "activity",
+      "name": "Jarvis waits for Ana to recover",
+      "description": "He remains at her bedside and struggles with the consequences of the attack.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "edwin-jarvis",
+        "ana-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e08-experiments",
+      "type": "experiment",
+      "name": "Frost studies Wilkes's condition",
+      "description": "She measures his changing corporeality and encourages him to embrace the substance.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-wilkes",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e08-trade",
+      "type": "exchange",
+      "name": "Carter trades false uranium for Wilkes",
+      "description": "Carter and Sousa attempt to recover the scientist without giving Frost the actual rods.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "ac2-frost",
+        "ac2-wilkes"
+      ]
+    },
+    {
+      "id": "ac2e08-betrayal",
+      "type": "coercion",
+      "name": "Wilkes forces Sousa to disclose the uranium's location",
+      "description": "Wilkes threatens Carter using his newly controlled abilities.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes",
+        "daniel-sousa",
+        "peggy-carter"
+      ]
+    },
+    {
+      "id": "ac2e08-diagnosis",
+      "type": "disclosure",
+      "name": "Jarvis learns the consequences of Ana's injuries",
+      "description": "Ana survives surgery but the doctor tells Jarvis she cannot have children.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "edwin-jarvis"
+      ]
+    },
+    {
+      "id": "ac2e08-thompson",
+      "type": "attack",
+      "name": "Masters incapacitates Thompson",
+      "description": "Thompson discovers Masters's involvement in supplying the uranium.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-ssr-la",
+      "evidence": "observed",
+      "participants": [
+        "ac2-masters",
+        "jack-thompson"
+      ]
+    },
+    {
+      "id": "ac2e08-cannon",
+      "type": "arrival",
+      "name": "The team brings Stark's gamma cannon to the test site",
+      "description": "Carter and her allies intend to stop the renewed experiment.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-test-site",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "jack-thompson",
+        "edwin-jarvis",
+        "ac2-samberly",
+        "ac2-gamma-cannon"
+      ]
+    },
+    {
+      "id": "ac2e08-rift",
+      "type": "experiment",
+      "name": "Frost's experiment opens a rift",
+      "description": "The atomic experiment creates an opening into which Wilkes is pulled.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-test-site",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-wilkes",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e08-closure",
+      "type": "intervention",
+      "name": "The gamma cannon closes the rift",
+      "description": "The team's intervention returns Wilkes with a greatly increased quantity of Zero Matter.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-test-site",
+      "evidence": "observed",
+      "participants": [
+        "ac2-wilkes",
+        "ac2-gamma-cannon",
+        "zero-matter"
+      ]
+    },
+    {
+      "id": "ac2e08-revenge",
+      "type": "attack",
+      "name": "Jarvis shoots Frost",
+      "description": "Seeking revenge for Ana, Jarvis attacks Frost, who survives.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-test-site",
+      "evidence": "observed",
+      "participants": [
+        "edwin-jarvis",
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e08-capture",
+      "type": "capture",
+      "name": "Manfredi's men seize Carter and Jarvis",
+      "description": "The two are taken captive following the confrontation.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-test-site",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "ac2-manfredi"
+      ]
+    }
+  ]
+}

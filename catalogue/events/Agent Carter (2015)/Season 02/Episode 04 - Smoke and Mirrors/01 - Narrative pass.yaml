@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "id": "ac2e04-radio",
+      "type": "activity",
+      "name": "Agnes repairs a radio as a child",
+      "description": "Her early technical skill contrasts with the expectations placed on her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e04-rejection",
+      "type": "rejection",
+      "name": "Agnes is denied a scientific opportunity",
+      "description": "Her academic ambitions are frustrated by discrimination.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e04-hollywood",
+      "type": "encounter",
+      "name": "Agnes encounters a talent agent",
+      "description": "The meeting offers a route into the film industry.",
+      "universe": "sacred",
+      "time": "1934",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost"
+      ]
+    },
+    {
+      "id": "ac2e04-soe",
+      "type": "offer",
+      "name": "Carter is offered wartime field work",
+      "description": "Her codebreaking service leads to an invitation to join the SOE.",
+      "universe": "sacred",
+      "time": "1940",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter"
+      ]
+    },
+    {
+      "id": "ac2e04-brother",
+      "type": "conversation",
+      "name": "Michael encourages Peggy to accept",
+      "description": "He challenges her decision to prioritise her engagement and reveals his recommendation.",
+      "universe": "sacred",
+      "time": "1940",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-michael"
+      ]
+    },
+    {
+      "id": "ac2e04-michael-death",
+      "type": "death",
+      "name": "Michael Carter dies during the war",
+      "description": "Peggy learns of her brother's death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "ac2-michael"
+      ]
+    },
+    {
+      "id": "ac2e04-engagement",
+      "type": "separation",
+      "name": "Peggy breaks off her engagement",
+      "description": "Following Michael's death she abandons her planned marriage to Fred.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "ac2-fred"
+      ]
+    },
+    {
+      "id": "ac2e04-hunt-capture",
+      "type": "capture",
+      "name": "Carter and Jarvis capture Hunt",
+      "description": "They seek information about the Council's operations.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "ac2-hunt"
+      ]
+    },
+    {
+      "id": "ac2e04-interrogation",
+      "type": "interrogation",
+      "name": "Hunt discloses Council details",
+      "description": "Carter obtains leads about the organisation and its meeting records.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "edwin-jarvis",
+        "ac2-hunt"
+      ]
+    },
+    {
+      "id": "ac2e04-intervention",
+      "type": "intervention",
+      "name": "Masters prevents the SSR operation",
+      "description": "He obstructs Carter and Sousa's proposed investigation.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "ac2-ssr-la",
+      "evidence": "observed",
+      "participants": [
+        "ac2-masters",
+        "peggy-carter",
+        "daniel-sousa"
+      ]
+    },
+    {
+      "id": "ac2e04-bug",
+      "type": "deception",
+      "name": "Hunt is allowed to escape under surveillance",
+      "description": "Carter's allies monitor him as he seeks protection from Chadwick.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter",
+        "daniel-sousa",
+        "ac2-hunt"
+      ]
+    },
+    {
+      "id": "ac2e04-hunt-absorb",
+      "type": "attack",
+      "name": "Frost absorbs Hunt",
+      "description": "Frost disposes of Hunt in front of Chadwick, revealing her ability.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "ac2-frost",
+        "ac2-hunt",
+        "ac2-chadwick"
+      ]
+    }
+  ]
+}

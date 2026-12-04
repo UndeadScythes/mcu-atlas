@@ -118,7 +118,8 @@
         "soul-stone"
       ],
       "follows": [
-        "eg-stones-absence"
+        "eg-stones-absence",
+        "eg-original-stones-destruction"
       ],
       "notes": "Thanos's account does not establish whether the Stones cease to exist at a metaphysical level, nor the exact date or physical mechanism."
     },
@@ -138,6 +139,30 @@
       "follows": [
         "eg-stone-destruction-account"
       ]
+    },
+    {
+      "id": "eg-original-stones-destruction",
+      "type": "destruction",
+      "name": "Thanos destroys the original Infinity Stones",
+      "description": "Thanos reports using the Stones to reduce the original six Stones to atoms. The later empty gauntlet and detected energy burst support his account, but the precise physical process and metaphysical status are unresolved.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "iw-thanos-retreat",
+      "evidence": "reported",
+      "participants": [
+        "thanos",
+        "space-stone",
+        "mind-stone",
+        "reality-stone",
+        "time-stone",
+        "power-stone",
+        "soul-stone",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "notes": "Reported historical occurrence, distinct from his later disclosure; no terminal artefact lifecycle references asserted."
     }
   ]
 }

@@ -102,12 +102,13 @@
       "participants": [
         "eg-2014-thanos",
         "eg-2014-nebula",
-        "nebula"
+        "nebula",
+        "eg-2014-iw-ebony-maw",
+        "eg-2014-gamora"
       ],
       "follows": [
         "eg-nebula-link"
-      ],
-      "notes": " Unresolved participant reference omitted: eg-2014-ebony-maw."
+      ]
     },
     {
       "id": "eg-rhodes-departure",

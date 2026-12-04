@@ -25,7 +25,7 @@
       "time": "2018",
       "universe": "sacred",
       "location": "aou-barton-farm",
-      "evidence": "observed",
+      "evidence": "inferred",
       "participants": [
         "aou-lila-barton",
         "clint-barton"
@@ -36,7 +36,8 @@
       "causedBy": [
         "iw-snap"
       ],
-      "relationshipEvidence": "inferred"
+      "relationshipEvidence": "inferred",
+      "notes": "The disappearance is established by the character's sudden absence during Clint's search; the precise disintegration is not depicted."
     },
     {
       "id": "eg-laura-disappearance",
@@ -46,7 +47,7 @@
       "time": "2018",
       "universe": "sacred",
       "location": "aou-barton-farm",
-      "evidence": "observed",
+      "evidence": "inferred",
       "participants": [
         "aou-laura-barton",
         "clint-barton"
@@ -58,7 +59,7 @@
         "iw-snap"
       ],
       "relationshipEvidence": "inferred",
-      "notes": "Absence established by Clint's search; precise moment not shown."
+      "notes": "The disappearance is established by the character's sudden absence during Clint's search; the precise disintegration is not depicted."
     },
     {
       "id": "eg-cooper-disappearance",
@@ -68,7 +69,7 @@
       "time": "2018",
       "universe": "sacred",
       "location": "aou-barton-farm",
-      "evidence": "observed",
+      "evidence": "inferred",
       "participants": [
         "aou-cooper-barton",
         "clint-barton"
@@ -80,7 +81,7 @@
         "iw-snap"
       ],
       "relationshipEvidence": "inferred",
-      "notes": "Absence established by Clint's search; precise moment not shown."
+      "notes": "The disappearance is established by the character's sudden absence during Clint's search; the precise disintegration is not depicted."
     },
     {
       "id": "eg-nathaniel-disappearance",
@@ -90,7 +91,7 @@
       "time": "2018",
       "universe": "sacred",
       "location": "aou-barton-farm",
-      "evidence": "observed",
+      "evidence": "inferred",
       "participants": [
         "aou-nathaniel-barton",
         "clint-barton"
@@ -102,7 +103,7 @@
         "iw-snap"
       ],
       "relationshipEvidence": "inferred",
-      "notes": "Absence established by Clint's search; precise moment not shown."
+      "notes": "The disappearance is established by the character's sudden absence during Clint's search; the precise disintegration is not depicted."
     },
     {
       "id": "eg-benatar-stranding",

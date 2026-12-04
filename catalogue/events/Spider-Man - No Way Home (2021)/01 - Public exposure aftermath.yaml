@@ -1,0 +1,107 @@
+{
+  "events": [
+    {
+      "id": "nwh-escape",
+      "type": "journey",
+      "name": "Peter and MJ escape the crowd",
+      "description": "Peter carries MJ away from the public gathering after his identity is disclosed.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones"
+      ],
+      "follows": [
+        "ffh-peter-public-identity"
+      ]
+    },
+    {
+      "id": "nwh-apartment",
+      "type": "meeting",
+      "name": "Peter and MJ return to May's apartment",
+      "description": "Peter and MJ return as May and Happy become aware of the public exposure.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "may-parker",
+        "happy-hogan"
+      ],
+      "follows": [
+        "nwh-escape"
+      ]
+    },
+    {
+      "id": "nwh-questioning",
+      "type": "investigation",
+      "name": "Damage Control questions Peter and his associates",
+      "description": "Authorities investigate the London incident and question Peter, May, MJ and Ned separately.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "damage-control",
+        "peter-parker",
+        "may-parker",
+        "michelle-jones",
+        "ned-leeds"
+      ],
+      "follows": [
+        "nwh-apartment"
+      ]
+    },
+    {
+      "id": "nwh-legal-advice",
+      "type": "meeting",
+      "name": "Peter receives legal advice",
+      "description": "Matt Murdock explains that the criminal charges against Peter will not stick, while Happy faces separate legal concerns.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "happy-hogan",
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "nwh-questioning"
+      ]
+    },
+    {
+      "id": "nwh-brick",
+      "type": "rescue",
+      "name": "Murdock catches a brick",
+      "description": "Murdock catches a brick thrown through the apartment window during the consultation.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "peter-parker"
+      ],
+      "follows": [
+        "nwh-legal-advice"
+      ]
+    },
+    {
+      "id": "nwh-relocation",
+      "type": "journey",
+      "name": "Peter and May relocate to Happy's home",
+      "description": "Happy provides accommodation away from the crowds surrounding Peter's former home.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "may-parker",
+        "happy-hogan"
+      ],
+      "follows": [
+        "nwh-brick"
+      ]
+    }
+  ]
+}

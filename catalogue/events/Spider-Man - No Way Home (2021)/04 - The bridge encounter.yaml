@@ -1,0 +1,136 @@
+{
+  "events": [
+    {
+      "id": "nwh-flash-contact",
+      "type": "conversation",
+      "name": "Peter asks Flash for the MIT official's whereabouts",
+      "description": "Peter obtains information about the official's route in order to plead for his friends.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "flash-thompson"
+      ],
+      "follows": [
+        "nwh-appeal-advice"
+      ]
+    },
+    {
+      "id": "nwh-mit-appeal",
+      "type": "request",
+      "name": "Peter approaches the MIT official",
+      "description": "Peter asks the official to reconsider Ned and MJ's applications.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-mit-official"
+      ],
+      "follows": [
+        "nwh-flash-contact"
+      ]
+    },
+    {
+      "id": "nwh-otto-attack",
+      "type": "combat",
+      "name": "Octavius attacks Peter on the bridge",
+      "description": "A visiting Octavius confronts Peter, initially mistaking him for the Spider-Man he knows.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-otto"
+      ],
+      "follows": [
+        "nwh-mit-appeal"
+      ]
+    },
+    {
+      "id": "nwh-nanotech",
+      "type": "activity",
+      "name": "Peter gains control of Octavius's arms",
+      "description": "Nanotechnology from Peter's armour interfaces with the mechanical arms, allowing Peter to restrain them.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-otto",
+        "smh-iron-spider-suit",
+        "nwh-otto-arms"
+      ],
+      "follows": [
+        "nwh-otto-attack"
+      ]
+    },
+    {
+      "id": "nwh-official-rescue",
+      "type": "rescue",
+      "name": "Peter saves the MIT official",
+      "description": "Peter prevents the official's car from falling; she promises to reconsider the applications.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-mit-official"
+      ],
+      "follows": [
+        "nwh-nanotech"
+      ]
+    },
+    {
+      "id": "nwh-goblin-bridge",
+      "type": "encounter",
+      "name": "The Green Goblin appears on the bridge",
+      "description": "Osborn appears as the bridge encounter concludes.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-norman"
+      ],
+      "follows": [
+        "nwh-official-rescue"
+      ]
+    },
+    {
+      "id": "nwh-sanctum-return",
+      "type": "journey",
+      "name": "Strange brings Peter and Octavius to the Sanctum",
+      "description": "Strange relocates Peter and confines Octavius, where Connors is already held.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange",
+        "nwh-otto",
+        "nwh-connors"
+      ],
+      "follows": [
+        "nwh-goblin-bridge"
+      ]
+    },
+    {
+      "id": "nwh-spell-explanation",
+      "type": "account",
+      "name": "Strange explains the visitors' arrival",
+      "description": "Strange attributes the arrivals to the disrupted spell drawing people from other universes who know Spider-Man's identity.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "peter-parker"
+      ],
+      "follows": [
+        "nwh-sanctum-return"
+      ]
+    }
+  ]
+}

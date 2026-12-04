@@ -1,0 +1,88 @@
+{
+  "events": [
+    {
+      "id": "nwh-school-return",
+      "type": "activity",
+      "name": "Peter returns to Midtown",
+      "description": "Peter encounters intense attention from students and the media after his identity becomes public.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "smh-midtown-school"
+      ],
+      "follows": [
+        "nwh-relocation"
+      ]
+    },
+    {
+      "id": "nwh-applications",
+      "type": "application",
+      "name": "Peter, MJ and Ned apply to university",
+      "description": "The friends seek admission to MIT so they can continue their education together.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ned-leeds"
+      ],
+      "follows": [
+        "nwh-school-return"
+      ]
+    },
+    {
+      "id": "nwh-rejections",
+      "type": "decision",
+      "name": "MIT rejects the three friends",
+      "description": "Their applications are unsuccessful amid the controversy surrounding Spider-Man.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ned-leeds"
+      ],
+      "follows": [
+        "nwh-applications"
+      ]
+    },
+    {
+      "id": "nwh-strange-request",
+      "type": "request",
+      "name": "Peter asks Strange for magical help",
+      "description": "Peter approaches Strange at the Sanctum seeking to reverse the consequences of his public exposure.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange",
+        "wong"
+      ],
+      "follows": [
+        "nwh-rejections"
+      ]
+    },
+    {
+      "id": "nwh-wong-warning",
+      "type": "warning",
+      "name": "Wong warns Strange about the spell",
+      "description": "Wong cautions against using the proposed forgetting spell before leaving.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "stephen-strange",
+        "peter-parker"
+      ],
+      "follows": [
+        "nwh-strange-request"
+      ]
+    }
+  ]
+}

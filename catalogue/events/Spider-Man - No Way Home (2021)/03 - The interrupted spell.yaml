@@ -1,0 +1,68 @@
+{
+  "events": [
+    {
+      "id": "nwh-first-spell",
+      "type": "magic",
+      "name": "Strange begins the forgetting spell",
+      "description": "Strange attempts to make people forget the connection between Peter Parker and Spider-Man.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "peter-parker"
+      ],
+      "follows": [
+        "nwh-wong-warning"
+      ]
+    },
+    {
+      "id": "nwh-spell-changes",
+      "type": "activity",
+      "name": "Peter requests exceptions during casting",
+      "description": "Peter repeatedly asks Strange to preserve particular people's knowledge, destabilising the ongoing spell.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange"
+      ],
+      "follows": [
+        "nwh-first-spell"
+      ]
+    },
+    {
+      "id": "nwh-spell-contained",
+      "type": "magic",
+      "name": "Strange contains the unstable spell",
+      "description": "Strange confines the disturbed magic instead of completing the intended memory alteration.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "nwh-spell-box"
+      ],
+      "follows": [
+        "nwh-spell-changes"
+      ]
+    },
+    {
+      "id": "nwh-appeal-advice",
+      "type": "conversation",
+      "name": "Strange discovers Peter has not appealed",
+      "description": "Strange learns Peter sought magic before approaching MIT about reconsideration and sends him away.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "peter-parker"
+      ],
+      "follows": [
+        "nwh-spell-contained"
+      ]
+    }
+  ]
+}

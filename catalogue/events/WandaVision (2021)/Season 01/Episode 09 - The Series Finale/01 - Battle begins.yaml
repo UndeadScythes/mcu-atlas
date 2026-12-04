@@ -1,0 +1,92 @@
+{
+  "events": [
+    {
+      "id": "wv-twins-release",
+      "type": "release",
+      "name": "Wanda frees the twins",
+      "description": "Wanda releases Billy and Tommy from Agatha's restraints and directs them away from danger.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-agatha",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-scarlet-witch-disclosure"
+      ]
+    },
+    {
+      "id": "wv-agatha-absorption",
+      "type": "manifestation",
+      "name": "Agatha absorbs Wanda's attacks",
+      "description": "Agatha takes power from Wanda's magic and explains her intention to acquire it.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-twins-release"
+      ]
+    },
+    {
+      "id": "wv-white-arrival",
+      "type": "arrival",
+      "name": "White Vision enters Westview",
+      "description": "Wanda initially responds to the reactivated android's familiar appearance.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-white-vision",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-white-mission"
+      ]
+    },
+    {
+      "id": "wv-white-attack",
+      "type": "attack",
+      "name": "White Vision attacks Wanda",
+      "description": "The android follows his mission until Hex Vision intervenes.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-white-vision",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-white-arrival"
+      ]
+    },
+    {
+      "id": "wv-vision-intervention",
+      "type": "combat",
+      "name": "Hex Vision defends Wanda",
+      "description": "The manifested Vision intervenes and fights the reassembled android.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-white-vision",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-white-attack"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "events": [
+    {
+      "id": "wv-family-home-return",
+      "type": "arrival",
+      "name": "Wanda and her family return home",
+      "description": "Following the confrontation the couple brings the twins home and prepares for the end of the imposed reality.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-agnes-imposition"
+      ]
+    },
+    {
+      "id": "wv-twins-farewell",
+      "type": "meeting",
+      "name": "Wanda and Vision say goodnight to the twins",
+      "description": "The parents put the children to bed and Wanda thanks them for being her sons.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-family-home-return"
+      ]
+    },
+    {
+      "id": "wv-vision-farewell",
+      "type": "discussion",
+      "name": "Wanda and Hex Vision say goodbye",
+      "description": "They discuss the manifestation's nature and accept the impending separation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-twins-farewell"
+      ]
+    },
+    {
+      "id": "wv-hex-collapse",
+      "type": "destruction",
+      "name": "Wanda collapses the Hex",
+      "description": "Wanda permits the boundary to contract, ending the town-wide imposed reality.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex",
+        "wv-westview",
+        "wv-residents"
+      ],
+      "follows": [
+        "wv-vision-farewell"
+      ]
+    },
+    {
+      "id": "wv-tommy-disappearance",
+      "type": "disappearance",
+      "name": "Tommy disappears",
+      "description": "Tommy is no longer physically present after the Hex ends; his ultimate fate remains unknown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "inferred",
+      "participants": [
+        "wv-tommy",
+        "wanda-maximoff",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-collapse"
+      ],
+      "causedBy": [
+        "wv-hex-collapse"
+      ]
+    },
+    {
+      "id": "wv-billy-disappearance",
+      "type": "disappearance",
+      "name": "Billy disappears",
+      "description": "Billy is no longer physically present after the Hex ends; his ultimate fate remains unknown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "inferred",
+      "participants": [
+        "wv-billy",
+        "wanda-maximoff",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-collapse"
+      ],
+      "causedBy": [
+        "wv-hex-collapse"
+      ]
+    },
+    {
+      "id": "wv-hex-vision-disappearance",
+      "type": "disappearance",
+      "name": "Hex Vision disappears",
+      "description": "The manifested Vision vanishes as the boundary reaches the house.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wanda-maximoff",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-collapse"
+      ],
+      "causedBy": [
+        "wv-hex-collapse"
+      ]
+    },
+    {
+      "id": "wv-home-disappearance",
+      "type": "disappearance",
+      "name": "The manifested house vanishes",
+      "description": "Wanda is left standing on the original empty property.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-maximoff-home",
+        "wv-vision-lot",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-hex-collapse"
+      ]
+    },
+    {
+      "id": "wv-resident-final-release",
+      "type": "release",
+      "name": "Westview residents regain their freedom",
+      "description": "The inhabitants are no longer compelled to perform the imposed sitcom roles.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-residents",
+        "wanda-maximoff",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-collapse"
+      ],
+      "causedBy": [
+        "wv-hex-collapse"
+      ],
+      "notes": "Does not establish that Agatha's separately imposed persona is released."
+    },
+    {
+      "id": "wv-wanda-monica-farewell",
+      "type": "meeting",
+      "name": "Wanda speaks with Monica",
+      "description": "The two discuss the aftermath and the cost of Wanda's decision before separating.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "monica-rambeau"
+      ],
+      "follows": [
+        "wv-resident-final-release"
+      ]
+    },
+    {
+      "id": "wv-wanda-westview-departure",
+      "type": "departure",
+      "name": "Wanda leaves Westview",
+      "description": "Wanda departs the town after ending the Hex.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-wanda-monica-farewell"
+      ]
+    }
+  ]
+}

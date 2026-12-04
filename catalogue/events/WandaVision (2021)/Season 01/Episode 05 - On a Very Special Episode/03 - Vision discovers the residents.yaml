@@ -1,0 +1,56 @@
+{
+  "events": [
+    {
+      "id": "wv-sword-email",
+      "type": "communication",
+      "name": "Vision receives an external message",
+      "description": "An email from S.W.O.R.D. appears at the office and the workers recite it together.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-workplace",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-abilash",
+        "wv-norm",
+        "wv-sword"
+      ]
+    },
+    {
+      "id": "wv-norm-release",
+      "type": "release",
+      "name": "Vision temporarily releases Abilash",
+      "description": "Vision touches Abilash and discovers his distress and worries about his real family.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-workplace",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-abilash",
+        "wv-norm"
+      ],
+      "follows": [
+        "wv-sword-email"
+      ]
+    },
+    {
+      "id": "wv-norm-restoration",
+      "type": "enchantment",
+      "name": "Vision returns Abilash to the Norm role",
+      "description": "Vision restores the sitcom behaviour after learning about the resident's suffering.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-workplace",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-abilash",
+        "wv-norm"
+      ],
+      "follows": [
+        "wv-norm-release"
+      ]
+    }
+  ]
+}

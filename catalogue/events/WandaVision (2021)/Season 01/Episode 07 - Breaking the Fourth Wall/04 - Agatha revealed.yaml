@@ -1,0 +1,93 @@
+{
+  "events": [
+    {
+      "id": "wv-wanda-twins-search",
+      "type": "investigation",
+      "name": "Wanda searches for the twins",
+      "description": "Wanda discovers her children are absent and follows Agnes's direction to the basement.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-billy",
+        "wv-tommy",
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-agatha-interruption",
+        "wv-agnes-babysitting"
+      ]
+    },
+    {
+      "id": "wv-darkhold-discovery",
+      "type": "discovery",
+      "name": "Wanda discovers Agatha's lair",
+      "description": "Wanda encounters magical runes and a mysterious book.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-darkhold",
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-wanda-twins-search"
+      ]
+    },
+    {
+      "id": "wv-agatha-reveal",
+      "type": "disclosure",
+      "name": "Agatha reveals her true identity",
+      "description": "Agatha admits she has interfered with Wanda's reality, including arranging the false Pietro.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-agnes",
+        "wanda-maximoff",
+        "wv-ralph"
+      ],
+      "follows": [
+        "wv-darkhold-discovery"
+      ]
+    },
+    {
+      "id": "wv-sparky-killing",
+      "type": "killing",
+      "name": "Agatha kills Sparky",
+      "description": "Agatha later reveals responsibility for the death that appeared accidental.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wv-agatha",
+        "wv-sparky"
+      ]
+    },
+    {
+      "id": "wv-ralph-interception",
+      "type": "encounter",
+      "name": "Ralph intercepts Monica",
+      "description": "Monica investigates the house and detects strange energy before Ralph confronts her.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-ralph",
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-agatha-interruption"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "events": [
+    {
+      "id": "wv-doctor-examination",
+      "type": "examination",
+      "name": "Dr. Nielson examines Wanda",
+      "description": "The physician finds that the pregnancy has progressed several months unusually quickly.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-doctor-resident",
+        "wv-nielson"
+      ],
+      "follows": [
+        "wv-pregnancy-manifestation"
+      ]
+    },
+    {
+      "id": "wv-herb-wall",
+      "type": "activity",
+      "name": "Herb cuts through a wall",
+      "description": "Vision observes the neighbour's strange behaviour as the physician leaves.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-john",
+        "wv-herb"
+      ],
+      "follows": [
+        "wv-doctor-examination"
+      ]
+    },
+    {
+      "id": "wv-nursery-preparation",
+      "type": "preparation",
+      "name": "Wanda and Vision prepare the nursery",
+      "description": "They discuss names as the pregnancy accelerates further.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-doctor-examination"
+      ]
+    },
+    {
+      "id": "wv-pregnancy-surges",
+      "type": "manifestation",
+      "name": "Wanda's contractions disturb the town",
+      "description": "Magic alters household objects and interrupts the town's power supply.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-nursery-preparation"
+      ]
+    },
+    {
+      "id": "wv-vision-doctor-search",
+      "type": "departure",
+      "name": "Vision searches for the doctor",
+      "description": "Vision leaves to find medical assistance as the birth approaches.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-doctor-resident"
+      ],
+      "follows": [
+        "wv-pregnancy-surges"
+      ]
+    },
+    {
+      "id": "wv-geraldine-visit",
+      "type": "arrival",
+      "name": "Geraldine visits Wanda",
+      "description": "Monica assists Wanda when labour becomes imminent.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-geraldine",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-vision-doctor-search",
+        "wv-monica-geraldine"
+      ]
+    },
+    {
+      "id": "wv-tommy-birth",
+      "type": "birth",
+      "name": "Tommy is born",
+      "description": "Monica helps deliver the first of Wanda's manifested children.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "monica-rambeau",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-geraldine-visit"
+      ]
+    },
+    {
+      "id": "wv-billy-birth",
+      "type": "birth",
+      "name": "Billy is born",
+      "description": "The second child is delivered after Vision returns.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "monica-rambeau",
+        "wv-billy"
+      ],
+      "follows": [
+        "wv-tommy-birth"
+      ]
+    },
+    {
+      "id": "wv-herb-agnes-warning",
+      "type": "discussion",
+      "name": "Herb and Agnes question Geraldine's presence",
+      "description": "Vision hears the neighbours discussing the visitor's lack of a history in Westview.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-agatha",
+        "wv-agnes",
+        "wv-john",
+        "wv-herb",
+        "monica-rambeau"
+      ],
+      "follows": [
+        "wv-billy-birth"
+      ]
+    },
+    {
+      "id": "wv-pietro-memory",
+      "type": "discussion",
+      "name": "Monica mentions Pietro's death",
+      "description": "Monica's knowledge of Ultron's killing of Pietro prompts Wanda to question her identity.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "monica-rambeau",
+        "pietro-maximoff"
+      ],
+      "follows": [
+        "wv-billy-birth"
+      ]
+    },
+    {
+      "id": "wv-pendant-discovery",
+      "type": "discovery",
+      "name": "Wanda notices Monica's pendant",
+      "description": "The S.W.O.R.D. emblem reinforces her suspicion that the visitor is an outsider.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "monica-rambeau",
+        "wv-pendant"
+      ],
+      "follows": [
+        "wv-pietro-memory"
+      ]
+    },
+    {
+      "id": "wv-monica-expulsion",
+      "type": "expulsion",
+      "name": "Wanda expels Monica from Westview",
+      "description": "Wanda forces Monica through the walls of the house and the Hex boundary.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "monica-rambeau",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-pendant-discovery"
+      ]
+    },
+    {
+      "id": "wv-vision-return-question",
+      "type": "discussion",
+      "name": "Vision asks what happened to Geraldine",
+      "description": "Wanda conceals the expulsion and says the visitor has left.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-monica-expulsion",
+        "wv-herb-agnes-warning"
+      ]
+    }
+  ]
+}

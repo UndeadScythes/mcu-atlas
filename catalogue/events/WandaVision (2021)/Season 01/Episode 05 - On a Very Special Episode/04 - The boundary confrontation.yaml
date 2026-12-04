@@ -1,0 +1,99 @@
+{
+  "events": [
+    {
+      "id": "wv-attack-drone-entry",
+      "type": "journey",
+      "name": "S.W.O.R.D. sends the period drone inside",
+      "description": "Monica attempts to contact Wanda through the drone.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-attack-drone",
+        "monica-rambeau",
+        "wanda-maximoff",
+        "wv-billy",
+        "wv-tommy",
+        "wv-sparky"
+      ],
+      "follows": [
+        "wv-period-drone-plan"
+      ]
+    },
+    {
+      "id": "wv-hayward-drone-order",
+      "type": "attack",
+      "name": "Hayward orders an attack on Wanda",
+      "description": "The director attempts to eliminate Wanda against Monica's wishes.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "wanda-maximoff",
+        "wv-attack-drone"
+      ],
+      "follows": [
+        "wv-attack-drone-entry"
+      ]
+    },
+    {
+      "id": "wv-wanda-drone-exit",
+      "type": "departure",
+      "name": "Wanda emerges carrying the damaged drone",
+      "description": "Wanda confronts the response team outside the barrier.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hayward",
+        "wv-attack-drone",
+        "wv-hex",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-hayward-drone-order"
+      ]
+    },
+    {
+      "id": "wv-wanda-warning",
+      "type": "warning",
+      "name": "Wanda warns Hayward to stay away",
+      "description": "Wanda temporarily turns the agents' weapons against their director and demands they leave her alone.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hayward",
+        "monica-rambeau",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-wanda-drone-exit"
+      ]
+    },
+    {
+      "id": "wv-boundary-reinforcement",
+      "type": "transformation",
+      "name": "Wanda reinforces the Hex",
+      "description": "The barrier visibly changes when Wanda re-enters the town.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-wanda-warning"
+      ]
+    }
+  ]
+}

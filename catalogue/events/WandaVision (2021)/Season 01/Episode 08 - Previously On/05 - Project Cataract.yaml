@@ -1,0 +1,63 @@
+{
+  "events": [
+    {
+      "id": "wv-vision-reassembly",
+      "type": "reconstruction",
+      "name": "S.W.O.R.D. reassembles Vision's remains",
+      "description": "The project reconstructs the original body into a white android; the precise rebuilding interval is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "inferred",
+      "participants": [
+        "vision",
+        "wv-white-vision",
+        "wv-hayward",
+        "wv-sword"
+      ],
+      "follows": [
+        "wv-wanda-leaves-remains"
+      ],
+      "notes": "Physical remains of vision; white-vision is a provisional referent for the activated agent. No branch identity or formal continuity decision."
+    },
+    {
+      "id": "wv-white-activation",
+      "type": "activation",
+      "name": "Hayward activates White Vision",
+      "description": "S.W.O.R.D. uses energy from the damaged drone to activate its reassembled weapon.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-white-vision",
+        "vision",
+        "wv-hayward",
+        "wv-attack-drone"
+      ],
+      "follows": [
+        "wv-vision-reassembly",
+        "wv-wanda-drone-exit"
+      ]
+    },
+    {
+      "id": "wv-white-mission",
+      "type": "assignment",
+      "name": "White Vision is deployed against Wanda and Hex Vision",
+      "description": "The weapon is assigned to eliminate the targets, as established by its subsequent actions.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "inferred",
+      "participants": [
+        "wv-white-vision",
+        "wv-hayward",
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-white-activation"
+      ]
+    }
+  ]
+}

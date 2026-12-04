@@ -1,0 +1,53 @@
+{
+  "events": [
+    {
+      "id": "wv-family-tv-evening",
+      "type": "activity",
+      "name": "The Maximoff family watches sitcoms",
+      "description": "Wanda's family shares a television evening before the bombing, establishing the earlier source of her comfort.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "wv-childhood-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "aou-maximoff-parents"
+      ]
+    },
+    {
+      "id": "wv-wanda-stone-encounter",
+      "type": "experiment",
+      "name": "Wanda encounters the Mind Stone",
+      "description": "During the existing HYDRA experiments Wanda experiences the Stone's energy and sees a silhouette of uncertain identity.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "winter-soldier-hydra-lab",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mind-stone",
+        "loki-sceptre"
+      ],
+      "partOf": [
+        "aou-maximoff-experimentation"
+      ],
+      "notes": "Constituent of existing HYDRA programme, no independent origin of powers asserted."
+    },
+    {
+      "id": "wv-vision-comfort",
+      "type": "discussion",
+      "name": "Vision comforts Wanda after Pietro's death",
+      "description": "At the compound the original Vision discusses grief with Wanda as their relationship develops.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "vision",
+        "wanda-maximoff",
+        "pietro-maximoff"
+      ]
+    }
+  ]
+}

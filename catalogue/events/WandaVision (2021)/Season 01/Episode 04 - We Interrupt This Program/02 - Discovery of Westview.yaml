@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": "wv-woo-monica-meeting",
+      "type": "meeting",
+      "name": "Monica meets Woo outside Westview",
+      "description": "Woo describes a missing witness and the inexplicable lack of recognition of the town.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "amw-jimmy-woo"
+      ],
+      "follows": [
+        "wv-monica-assignment"
+      ]
+    },
+    {
+      "id": "wv-drone-entry",
+      "type": "journey",
+      "name": "Monica sends a drone into Westview",
+      "description": "The drone vanishes across the invisible boundary and later appears in transformed form.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "amw-jimmy-woo",
+        "wv-first-drone",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-woo-monica-meeting"
+      ]
+    },
+    {
+      "id": "wv-monica-entry",
+      "type": "entry",
+      "name": "Monica is drawn into the Hex",
+      "description": "Touching the barrier draws Monica into Westview and exposes her to its transformations.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "amw-jimmy-woo",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-drone-entry"
+      ]
+    },
+    {
+      "id": "wv-monica-geraldine",
+      "type": "portrayal",
+      "name": "Monica is cast as Geraldine",
+      "description": "Monica takes on an imposed role within the sitcom; the precise onset is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "inferred",
+      "participants": [
+        "monica-rambeau",
+        "wv-geraldine",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-monica-entry"
+      ]
+    },
+    {
+      "id": "wv-base-setup",
+      "type": "formation",
+      "name": "S.W.O.R.D. establishes a field base",
+      "description": "A team is assembled outside Westview to investigate the anomaly and recover Monica.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-sword",
+        "wv-response-team",
+        "wv-hayward"
+      ],
+      "follows": [
+        "wv-monica-entry"
+      ]
+    }
+  ]
+}

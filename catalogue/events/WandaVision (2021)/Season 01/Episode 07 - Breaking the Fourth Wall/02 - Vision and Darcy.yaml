@@ -1,0 +1,92 @@
+{
+  "events": [
+    {
+      "id": "wv-vision-circus",
+      "type": "awakening",
+      "name": "Vision awakens in the transformed base",
+      "description": "Vision discovers the circus resulting from the Hex's expansion.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "darcy-lewis",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-base-transformation"
+      ]
+    },
+    {
+      "id": "wv-darcy-release",
+      "type": "release",
+      "name": "Vision restores Darcy's awareness",
+      "description": "Vision removes Darcy's imposed circus behaviour so she can explain the investigation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "darcy-lewis"
+      ],
+      "follows": [
+        "wv-vision-circus"
+      ]
+    },
+    {
+      "id": "wv-darcy-history",
+      "type": "discussion",
+      "name": "Darcy tells Hex Vision about the original Vision",
+      "description": "Darcy explains his counterpart's earlier death and Wanda's loss, providing information rather than original memories.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "darcy-lewis",
+        "vision",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-darcy-release"
+      ]
+    },
+    {
+      "id": "wv-road-delays",
+      "type": "obstruction",
+      "name": "Vision and Darcy encounter repeated delays",
+      "description": "Traffic and sitcom obstacles impede their journey toward Wanda.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "darcy-lewis"
+      ],
+      "follows": [
+        "wv-darcy-history"
+      ]
+    },
+    {
+      "id": "wv-vision-flight",
+      "type": "departure",
+      "name": "Vision flies toward home",
+      "description": "Vision leaves Darcy and the vehicle to reach Wanda more quickly.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "darcy-lewis"
+      ],
+      "follows": [
+        "wv-road-delays"
+      ]
+    }
+  ]
+}

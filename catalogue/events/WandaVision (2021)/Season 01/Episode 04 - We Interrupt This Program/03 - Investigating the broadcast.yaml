@@ -1,0 +1,177 @@
+{
+  "events": [
+    {
+      "id": "wv-darcy-arrival",
+      "type": "arrival",
+      "name": "Darcy Lewis joins the investigation",
+      "description": "Specialists are brought to the base to investigate the anomaly.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-base-setup"
+      ]
+    },
+    {
+      "id": "wv-radiation-detection",
+      "type": "detection",
+      "name": "Darcy identifies unusual radiation",
+      "description": "Darcy detects a signal within the radiation and requests suitable equipment.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "wv-hex",
+        "wv-broadcast"
+      ],
+      "follows": [
+        "wv-darcy-arrival"
+      ]
+    },
+    {
+      "id": "wv-broadcast-discovery",
+      "type": "discovery",
+      "name": "Darcy discovers the sitcom broadcast",
+      "description": "Darcy tunes a television to the signal and identifies Wanda and a manifested Vision.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "wv-broadcast",
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-radiation-detection"
+      ]
+    },
+    {
+      "id": "wv-resident-identification",
+      "type": "investigation",
+      "name": "Investigators identify the people behind the roles",
+      "description": "Records of Westview residents establish that actual people are performing fictional identities.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "amw-jimmy-woo",
+        "darcy-lewis",
+        "wv-residents",
+        "wv-todd",
+        "wv-sharon",
+        "wv-abilash",
+        "wv-harold",
+        "wv-john",
+        "wv-isabel",
+        "wv-broadcast"
+      ],
+      "follows": [
+        "wv-broadcast-discovery"
+      ]
+    },
+    {
+      "id": "wv-geraldine-identification",
+      "type": "recognition",
+      "name": "Darcy recognises Monica in the programme",
+      "description": "Investigators discover Monica is alive and playing Geraldine.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "amw-jimmy-woo",
+        "monica-rambeau",
+        "wv-geraldine",
+        "wv-broadcast"
+      ],
+      "follows": [
+        "wv-broadcast-discovery"
+      ]
+    },
+    {
+      "id": "wv-franklin-entry",
+      "type": "journey",
+      "name": "Franklin enters through the sewer",
+      "description": "The agent's protective equipment is transformed into beekeeper clothing on crossing the boundary.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-franklin",
+        "wv-hex",
+        "wv-sword"
+      ],
+      "follows": [
+        "wv-base-setup"
+      ]
+    },
+    {
+      "id": "wv-radio-plan",
+      "type": "planning",
+      "name": "Darcy and Woo prepare radio contact",
+      "description": "The investigators select a radio seen in the sitcom to attempt contact.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "amw-jimmy-woo",
+        "wv-radio"
+      ],
+      "follows": [
+        "wv-broadcast-discovery"
+      ]
+    },
+    {
+      "id": "wv-broadcast-omission",
+      "type": "discovery",
+      "name": "Darcy notices missing broadcast footage",
+      "description": "The programme omits Monica's expulsion, proving it is not a complete record of events.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "amw-jimmy-woo",
+        "wv-broadcast",
+        "monica-rambeau"
+      ],
+      "follows": [
+        "wv-monica-expulsion"
+      ]
+    },
+    {
+      "id": "wv-monica-recovery",
+      "type": "rescue",
+      "name": "S.W.O.R.D. recovers Monica outside the Hex",
+      "description": "Monica identifies Wanda as responsible for the anomaly after her expulsion.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-response-team",
+        "amw-jimmy-woo",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-monica-expulsion"
+      ]
+    }
+  ]
+}

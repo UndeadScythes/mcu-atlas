@@ -1,0 +1,166 @@
+{
+  "events": [
+    {
+      "id": "wv-arthur-hart-portrayal",
+      "type": "portrayal",
+      "name": "Todd Davis portrays Arthur Hart",
+      "description": "Vision's fictional employer. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-todd",
+        "wv-arthur-hart",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    },
+    {
+      "id": "wv-mrs-hart-portrayal",
+      "type": "portrayal",
+      "name": "Sharon Davis portrays Mrs. Hart",
+      "description": "Arthur Hart's fictional wife. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-sharon",
+        "wv-mrs-hart",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    },
+    {
+      "id": "wv-norm-portrayal",
+      "type": "portrayal",
+      "name": "Abilash Tandon portrays Norm",
+      "description": "Vision's fictional coworker. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-abilash",
+        "wv-norm",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    },
+    {
+      "id": "wv-phil-portrayal",
+      "type": "portrayal",
+      "name": "Harold Proctor portrays Phil Jones",
+      "description": "Fictional coworker and neighbour. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-harold",
+        "wv-phil",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    },
+    {
+      "id": "wv-dottie-portrayal",
+      "type": "portrayal",
+      "name": "Sarah Proctor portrays Dottie Jones",
+      "description": "Fictional neighbourhood committee leader. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-sarah",
+        "wv-dottie",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    },
+    {
+      "id": "wv-herb-portrayal",
+      "type": "portrayal",
+      "name": "John Collins portrays Herb",
+      "description": "Fictional neighbour. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-john",
+        "wv-herb",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    },
+    {
+      "id": "wv-beverly-portrayal",
+      "type": "portrayal",
+      "name": "Isabel Matsueda portrays Beverly",
+      "description": "Fictional neighbour. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-isabel",
+        "wv-beverly",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    },
+    {
+      "id": "wv-dennis-portrayal",
+      "type": "portrayal",
+      "name": "an unnamed delivery worker portrays Dennis",
+      "description": "Fictional mailman. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-dennis-resident",
+        "wv-dennis",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    },
+    {
+      "id": "wv-nielson-portrayal",
+      "type": "portrayal",
+      "name": "an unnamed resident portrays Dr. Stan Nielson",
+      "description": "Fictional physician. The real resident is compelled to perform the role inside the Hex; exact onset and ending of the individual portrayal are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-doctor-resident",
+        "wv-nielson",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-formation"
+      ]
+    }
+  ]
+}

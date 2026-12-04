@@ -3,7 +3,7 @@
     {
       "id": "aou-maximoff-home-bombing",
       "type": "attack",
-      "description": "The Maximoffs' childhood home is struck during a conflict; the twins attribute the weapons to Stark Industries.",
+      "description": "The family apartment in Sokovia is struck during a conflict, killing the parents and trapping the twins; the weapons are attributed to Stark Industries. WandaVision depicts the incident within a magical memory.",
       "participants": [
         "wanda-maximoff",
         "pietro-maximoff",
@@ -12,38 +12,41 @@
         "tony-stark"
       ],
       "evidence": "reported",
-      "location": "unknown"
+      "location": "wv-childhood-home",
+      "name": "The Maximoff home is bombed"
     },
     {
       "id": "aou-maximoff-parents-death",
       "type": "death",
-      "description": "The twins' parents die in the bombing.",
+      "description": "The bombing kills the twins' parents. Their deaths were reported in Age of Ultron and the attack is revisited in WandaVision.",
       "participants": [
         "wanda-maximoff",
         "pietro-maximoff",
         "aou-maximoff-parents"
       ],
       "evidence": "reported",
-      "location": "unknown",
+      "location": "wv-childhood-home",
       "follows": [
         "aou-maximoff-home-bombing"
-      ]
+      ],
+      "name": "Wanda and Pietro's parents die"
     },
     {
       "id": "aou-maximoff-unexploded-munition-ordeal",
       "type": "episode",
-      "description": "The twins remain trapped near an unexploded munition for two days, fearing it will detonate.",
+      "description": "The twins remain trapped for two days according to Pietro's account; Agatha later suggests Wanda's latent magic may have prevented detonation. The exact mechanism remains unresolved.",
       "participants": [
         "wanda-maximoff",
         "pietro-maximoff",
         "aou-stark-unexploded-munition"
       ],
       "evidence": "reported",
-      "location": "unknown",
+      "location": "wv-childhood-home",
       "follows": [
         "aou-maximoff-home-bombing"
       ],
-      "notes": "Pietro states the twins were ten; a Gregorian date is not established in this production."
+      "notes": "Pietro states the twins were ten; a Gregorian date is not established in this production.",
+      "name": "The twins are trapped beside an unexploded munition"
     },
     {
       "id": "aou-maximoff-hydra-volunteering",
@@ -61,7 +64,7 @@
     {
       "id": "aou-maximoff-experimentation",
       "type": "experiment",
-      "description": "HYDRA experiments on the twins using the sceptre.",
+      "description": "HYDRA conducts experiments using Loki's sceptre. WandaVision depicts Wanda's individual encounter with the Mind Stone as a constituent occurrence; the programme's full mechanism and Pietro's individual procedure remain unresolved.",
       "participants": [
         "wanda-maximoff",
         "pietro-maximoff",
@@ -74,7 +77,8 @@
       "follows": [
         "aou-maximoff-hydra-volunteering"
       ],
-      "notes": "Precedes the twins' already-catalogued confinement and demonstrations in The Winter Soldier; no exclusive origin of their powers asserted."
+      "notes": "Precedes the twins' already-catalogued confinement and demonstrations in The Winter Soldier; no exclusive origin of their powers asserted.",
+      "name": "HYDRA experiments on the Maximoff twins"
     },
     {
       "id": "aou-romanoff-graduation-sterilisation",

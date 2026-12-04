@@ -1,0 +1,110 @@
+{
+  "events": [
+    {
+      "id": "wv-monica-restoration",
+      "type": "restoration",
+      "name": "Monica rematerialises in hospital",
+      "description": "Monica returns after Banner restores the disappeared, finding the hospital overwhelmed.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-hospital",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau"
+      ],
+      "follows": [
+        "eg-restoration-snap"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "wv-maria-death-disclosure",
+      "type": "disclosure",
+      "name": "Monica learns of Maria's death",
+      "description": "A doctor explains that Maria died of recurrent cancer during Monica's absence.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-hospital",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "maria-rambeau"
+      ],
+      "follows": [
+        "wv-monica-restoration"
+      ],
+      "notes": "Doctor's observed report; death itself separately reported."
+    },
+    {
+      "id": "wv-maria-death",
+      "type": "death",
+      "name": "Maria Rambeau dies",
+      "description": "Maria dies of cancer approximately three years before Monica's return, according to the doctor's account.",
+      "time": "2020",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "maria-rambeau"
+      ],
+      "notes": "Year inferred from relative interval reported in the episode."
+    },
+    {
+      "id": "wv-monica-return-duty",
+      "type": "arrival",
+      "name": "Monica returns to S.W.O.R.D.",
+      "description": "Three weeks after returning, Monica reports for duty and learns the agency's priorities have changed.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-hq",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-sword",
+        "wv-hayward"
+      ],
+      "follows": [
+        "wv-monica-restoration"
+      ]
+    },
+    {
+      "id": "wv-hayward-policy",
+      "type": "discussion",
+      "name": "Hayward explains changed S.W.O.R.D. policy",
+      "description": "Hayward says returned astronauts are grounded and the agency has turned toward robotics and weapons.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-hq",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "monica-rambeau",
+        "wv-sword"
+      ],
+      "follows": [
+        "wv-monica-return-duty"
+      ]
+    },
+    {
+      "id": "wv-monica-assignment",
+      "type": "assignment",
+      "name": "Hayward assigns Monica to Westview",
+      "description": "Monica is tasked with supporting the FBI's missing-person investigation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-hq",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "monica-rambeau",
+        "amw-jimmy-woo",
+        "wv-first-drone"
+      ],
+      "follows": [
+        "wv-hayward-policy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "events": [
+    {
+      "id": "wv-rune-explanation",
+      "type": "disclosure",
+      "name": "Agatha explains the runes",
+      "description": "Agatha explains that only the witch who casts runes within a space can use magic there.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-agatha-reveal"
+      ]
+    },
+    {
+      "id": "wv-magic-inquiry",
+      "type": "interrogation",
+      "name": "Agatha investigates Wanda's power",
+      "description": "Agatha forces Wanda to revisit significant memories to determine the source of the Hex.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-rune-explanation"
+      ]
+    },
+    {
+      "id": "wv-childhood-memory",
+      "type": "experience",
+      "name": "Wanda revisits her childhood bombing",
+      "description": "The pair observes the family evening and bombing within a magical memory, distinct from the original event.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "pietro-maximoff",
+        "aou-maximoff-parents"
+      ],
+      "follows": [
+        "wv-magic-inquiry"
+      ],
+      "notes": "Magical replay is an experience in 2023, not another historical bombing. References aou-maximoff-home-bombing and the associated parental deaths and ordeal; no duplication."
+    },
+    {
+      "id": "wv-probability-spell-account",
+      "type": "account",
+      "name": "Agatha interprets Wanda's survival as latent magic",
+      "description": "Agatha proposes that a probability hex prevented the unexploded munition from detonating; Wanda had not known this.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "aou-stark-unexploded-munition"
+      ],
+      "follows": [
+        "wv-childhood-memory"
+      ]
+    },
+    {
+      "id": "wv-hydra-memory",
+      "type": "experience",
+      "name": "Wanda revisits the HYDRA experiment",
+      "description": "The memory shows Wanda encountering the Mind Stone and seeing a mysterious silhouette.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "mind-stone",
+        "loki-sceptre"
+      ],
+      "follows": [
+        "wv-childhood-memory"
+      ]
+    },
+    {
+      "id": "wv-mind-stone-account",
+      "type": "account",
+      "name": "Agatha interprets the Stone as an amplifier",
+      "description": "Agatha suggests that the Stone amplified Wanda's existing magical potential rather than creating it.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "mind-stone"
+      ],
+      "follows": [
+        "wv-hydra-memory"
+      ]
+    },
+    {
+      "id": "wv-compound-memory",
+      "type": "experience",
+      "name": "Wanda revisits Vision's consolation",
+      "description": "They observe the original Vision comforting Wanda about her loss of Pietro.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "wv-hydra-memory"
+      ]
+    },
+    {
+      "id": "wv-sword-memory",
+      "type": "experience",
+      "name": "Wanda revisits her visit to S.W.O.R.D.",
+      "description": "The memory shows that Wanda left without taking Vision's body, contradicting Hayward.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "vision",
+        "wv-hayward"
+      ],
+      "follows": [
+        "wv-compound-memory"
+      ]
+    },
+    {
+      "id": "wv-westview-memory",
+      "type": "experience",
+      "name": "Wanda revisits the Hex's creation",
+      "description": "Agatha witnesses the manifestation of the home, Vision and the anomaly through Wanda's grief.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-agatha-basement",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "wv-hex",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-sword-memory"
+      ]
+    },
+    {
+      "id": "wv-scarlet-witch-disclosure",
+      "type": "disclosure",
+      "name": "Agatha identifies Wanda as the Scarlet Witch",
+      "description": "Agatha identifies chaos magic and holds the twins captive while confronting Wanda.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-westview-memory"
+      ]
+    }
+  ]
+}

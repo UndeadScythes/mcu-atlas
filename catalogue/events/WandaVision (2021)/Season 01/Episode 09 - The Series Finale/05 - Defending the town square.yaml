@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": "wv-twins-intervention",
+      "type": "combat",
+      "name": "The twins disable S.W.O.R.D. personnel",
+      "description": "Billy and Tommy use their abilities to protect their family.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-tommy",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-sword-incursion"
+      ]
+    },
+    {
+      "id": "wv-hayward-attack",
+      "type": "attack",
+      "name": "Hayward shoots at the twins",
+      "description": "Hayward fires at the children as Monica arrives to protect them.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "wv-billy",
+        "wv-tommy",
+        "monica-rambeau"
+      ],
+      "follows": [
+        "wv-twins-intervention"
+      ]
+    },
+    {
+      "id": "wv-monica-bullet-interception",
+      "type": "rescue",
+      "name": "Monica intercepts Hayward's shots",
+      "description": "Monica's altered body allows her to intercept the shots without ordinary injury.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-billy",
+        "wv-tommy",
+        "wv-hayward"
+      ],
+      "follows": [
+        "wv-hayward-attack"
+      ]
+    },
+    {
+      "id": "wv-billy-bullet-stop",
+      "type": "manifestation",
+      "name": "Billy stops a remaining bullet",
+      "description": "Billy uses his magic to stop a projectile that passes Monica.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "monica-rambeau"
+      ],
+      "follows": [
+        "wv-monica-bullet-interception"
+      ]
+    },
+    {
+      "id": "wv-darcy-hayward-interception",
+      "type": "intervention",
+      "name": "Darcy stops Hayward's vehicle",
+      "description": "Darcy prevents Hayward's escape by intercepting his vehicle.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "wv-hayward"
+      ],
+      "follows": [
+        "wv-hayward-attack"
+      ]
+    }
+  ]
+}

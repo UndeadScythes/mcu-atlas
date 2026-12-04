@@ -1,0 +1,90 @@
+{
+  "events": [
+    {
+      "id": "wv-agatha-trial",
+      "type": "trial",
+      "name": "Agatha is tried by her coven",
+      "description": "Evanora and the witches accuse Agatha of forbidden magic and prepare to execute her.",
+      "time": "1693",
+      "universe": "sacred",
+      "location": "wv-salem",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-evanora",
+        "wv-coven"
+      ]
+    },
+    {
+      "id": "wv-coven-attack",
+      "type": "attack",
+      "name": "The coven attacks Agatha",
+      "description": "The witches direct their magic at Agatha as she pleads for mercy.",
+      "time": "1693",
+      "universe": "sacred",
+      "location": "wv-salem",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-evanora",
+        "wv-coven"
+      ],
+      "follows": [
+        "wv-agatha-trial"
+      ]
+    },
+    {
+      "id": "wv-agatha-drain",
+      "type": "manifestation",
+      "name": "Agatha drains the coven's magic",
+      "description": "Agatha absorbs the attacking witches' power, killing them.",
+      "time": "1693",
+      "universe": "sacred",
+      "location": "wv-salem",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-evanora",
+        "wv-coven"
+      ],
+      "follows": [
+        "wv-coven-attack"
+      ]
+    },
+    {
+      "id": "wv-evanora-death",
+      "type": "death",
+      "name": "Evanora dies",
+      "description": "Agatha drains her mother's power after Evanora attacks her.",
+      "time": "1693",
+      "universe": "sacred",
+      "location": "wv-salem",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-evanora"
+      ],
+      "follows": [
+        "wv-agatha-drain"
+      ]
+    },
+    {
+      "id": "wv-brooch-taking",
+      "type": "acquisition",
+      "name": "Agatha takes Evanora's brooch",
+      "description": "Agatha removes the brooch from her mother's clothing after her death.",
+      "time": "1693",
+      "universe": "sacred",
+      "location": "wv-salem",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-evanora",
+        "wv-brooch"
+      ],
+      "follows": [
+        "wv-evanora-death"
+      ]
+    }
+  ]
+}

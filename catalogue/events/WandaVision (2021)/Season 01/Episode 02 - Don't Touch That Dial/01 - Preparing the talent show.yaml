@@ -1,0 +1,270 @@
+{
+  "events": [
+    {
+      "id": "wv-night-noise",
+      "type": "detection",
+      "name": "Wanda and Vision hear strange noises",
+      "description": "The couple investigates sounds outside their home before resuming their ordinary sitcom activities.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ]
+    },
+    {
+      "id": "wv-toy-helicopter",
+      "type": "discovery",
+      "name": "Wanda finds a coloured toy helicopter",
+      "description": "The anomalously coloured object is the transformed reconnaissance drone.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-first-drone"
+      ],
+      "follows": [
+        "wv-drone-entry"
+      ]
+    },
+    {
+      "id": "wv-talent-preparation",
+      "type": "preparation",
+      "name": "The couple rehearses a magic act",
+      "description": "They plan to disguise their real abilities as stage illusion.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-night-noise"
+      ]
+    },
+    {
+      "id": "wv-committee",
+      "type": "meeting",
+      "name": "Wanda attends Dottie's committee",
+      "description": "Agnes introduces Wanda to the neighbourhood group and Wanda befriends Geraldine.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-agatha",
+        "wv-agnes",
+        "wv-sarah",
+        "wv-dottie",
+        "monica-rambeau",
+        "wv-geraldine",
+        "wv-isabel",
+        "wv-beverly"
+      ],
+      "follows": [
+        "wv-talent-preparation"
+      ]
+    },
+    {
+      "id": "wv-radio-contact",
+      "type": "communication",
+      "name": "Woo tries to reach Wanda by radio",
+      "description": "The outside voice interrupts Wanda's conversation with Dottie, who breaks a glass.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "amw-jimmy-woo",
+        "wv-sarah",
+        "wv-dottie",
+        "wv-radio"
+      ],
+      "follows": [
+        "wv-committee",
+        "wv-radio-plan"
+      ]
+    },
+    {
+      "id": "wv-watch-meeting",
+      "type": "meeting",
+      "name": "Vision attends the neighbourhood watch",
+      "description": "Vision attempts to socialise with the other men and accidentally swallows gum.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-abilash",
+        "wv-norm",
+        "wv-john",
+        "wv-herb",
+        "wv-gum"
+      ],
+      "follows": [
+        "wv-talent-preparation"
+      ]
+    },
+    {
+      "id": "wv-gum-obstruction",
+      "type": "combination",
+      "name": "Gum obstructs Vision's mechanisms",
+      "description": "The gum lodges in Vision, impairing his behaviour.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-gum"
+      ],
+      "follows": [
+        "wv-watch-meeting"
+      ],
+      "version": 1,
+      "parent": "wv-hex-vision",
+      "child": "wv-gum"
+    },
+    {
+      "id": "wv-talent-show",
+      "type": "portrayal",
+      "name": "Wanda conceals Vision's powers at the talent show",
+      "description": "Vision behaves erratically and Wanda uses magic to present his abilities as stage tricks.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-sarah",
+        "wv-dottie"
+      ],
+      "follows": [
+        "wv-gum-obstruction"
+      ]
+    },
+    {
+      "id": "wv-gum-removal",
+      "type": "decoupling",
+      "name": "Wanda removes the gum",
+      "description": "Removing the obstruction restores Vision's ordinary behaviour.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-gum"
+      ],
+      "follows": [
+        "wv-talent-show"
+      ],
+      "version": 1,
+      "parent": "wv-hex-vision",
+      "child": "wv-gum"
+    },
+    {
+      "id": "wv-talent-award",
+      "type": "activity",
+      "name": "The couple receives a talent award",
+      "description": "Dottie presents an award after their unexpected comedic performance.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-sarah"
+      ],
+      "follows": [
+        "wv-gum-removal"
+      ]
+    },
+    {
+      "id": "wv-pregnancy-manifestation",
+      "type": "manifestation",
+      "name": "Wanda suddenly appears pregnant",
+      "description": "The couple discovers a pregnancy without an ordinary gestation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-talent-award"
+      ]
+    },
+    {
+      "id": "wv-beekeeper-encounter",
+      "type": "encounter",
+      "name": "A beekeeper emerges from a manhole",
+      "description": "The agent Franklin's arrival disturbs the couple's idealised surroundings.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-franklin"
+      ],
+      "follows": [
+        "wv-pregnancy-manifestation",
+        "wv-franklin-entry"
+      ]
+    },
+    {
+      "id": "wv-beekeeper-reversal",
+      "type": "reversal",
+      "name": "Wanda reverses the beekeeper encounter",
+      "description": "The scene returns to an earlier moment after Wanda rejects the intrusion; Franklin's fate remains unresolved.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-franklin"
+      ],
+      "follows": [
+        "wv-beekeeper-encounter"
+      ],
+      "notes": "Observed scene reversal; whether this rewrites local time or experience is unresolved. No branch or death inferred."
+    },
+    {
+      "id": "wv-colour-transition",
+      "type": "transformation",
+      "name": "The Hex shifts to colour",
+      "description": "The surroundings take on a new sitcom era, rather than changing their Gregorian date.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-hex",
+        "wv-broadcast"
+      ],
+      "follows": [
+        "wv-beekeeper-reversal"
+      ]
+    }
+  ]
+}

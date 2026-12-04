@@ -1,0 +1,81 @@
+{
+  "events": [
+    {
+      "id": "wv-ralph-captivity",
+      "type": "imprisonment",
+      "name": "Ralph confines Monica",
+      "description": "The enchanted impersonator prevents Monica leaving the house.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-ralph",
+        "monica-rambeau"
+      ],
+      "follows": [
+        "wv-ralph-interception"
+      ]
+    },
+    {
+      "id": "wv-ralph-identity",
+      "type": "discovery",
+      "name": "Monica discovers Ralph's identity",
+      "description": "Documents identify the supposed Pietro as Ralph Bohner.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-ralph",
+        "pietro-maximoff"
+      ],
+      "follows": [
+        "wv-ralph-captivity"
+      ]
+    },
+    {
+      "id": "wv-necklace-removal",
+      "type": "decoupling",
+      "name": "Monica removes Ralph's necklace",
+      "description": "Monica identifies and removes the enchanted object controlling him.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-ralph",
+        "wv-necklace"
+      ],
+      "follows": [
+        "wv-ralph-identity"
+      ],
+      "version": 1,
+      "parent": "wv-ralph",
+      "child": "wv-necklace"
+    },
+    {
+      "id": "wv-ralph-release",
+      "type": "release",
+      "name": "Ralph is released from Agatha's control",
+      "description": "The impersonator regains his ordinary behaviour after Monica removes the necklace.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-ralph-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-ralph",
+        "monica-rambeau",
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-necklace-removal"
+      ],
+      "causedBy": [
+        "wv-necklace-removal"
+      ]
+    }
+  ]
+}

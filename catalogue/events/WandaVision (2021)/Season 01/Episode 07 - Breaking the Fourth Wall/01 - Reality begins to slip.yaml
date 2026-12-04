@@ -1,0 +1,59 @@
+{
+  "events": [
+    {
+      "id": "wv-wanda-withdrawal",
+      "type": "activity",
+      "name": "Wanda withdraws for a day",
+      "description": "Exhausted by the expansion, Wanda seeks time alone.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-hex-expansion"
+      ]
+    },
+    {
+      "id": "wv-home-glitches",
+      "type": "manifestation",
+      "name": "Wanda's furnishings change uncontrollably",
+      "description": "The house shifts between television eras despite Wanda's attempts at control.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-wanda-withdrawal"
+      ]
+    },
+    {
+      "id": "wv-agnes-babysitting",
+      "type": "arrangement",
+      "name": "Agnes takes the twins to her house",
+      "description": "Agatha offers to look after the children while Wanda rests.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-agnes",
+        "wv-billy",
+        "wv-tommy",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-wanda-withdrawal"
+      ]
+    }
+  ]
+}

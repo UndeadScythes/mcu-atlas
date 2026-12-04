@@ -1,0 +1,93 @@
+{
+  "events": [
+    {
+      "id": "wv-vision-library-fight",
+      "type": "combat",
+      "name": "The two Visions reach the library",
+      "description": "Hex Vision proposes resolving their confrontation through reasoning.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-library",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-white-vision"
+      ],
+      "follows": [
+        "wv-vision-intervention"
+      ]
+    },
+    {
+      "id": "wv-ship-of-theseus",
+      "type": "discussion",
+      "name": "The Visions discuss identity",
+      "description": "The two consider whether a reconstructed body or a magical manifestation constitutes the original Vision.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-library",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-white-vision",
+        "vision"
+      ],
+      "follows": [
+        "wv-vision-library-fight"
+      ]
+    },
+    {
+      "id": "wv-vision-memory-unlock",
+      "type": "restoration",
+      "name": "Hex Vision unlocks White Vision's memories",
+      "description": "The manifestation enables access to stored memories of the original embodiment, rather than transferring his own experiences.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-library",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-white-vision",
+        "vision"
+      ],
+      "follows": [
+        "wv-ship-of-theseus"
+      ],
+      "notes": "Access restored to stored memories; not evidence of transfer of Hex Vision's consciousness."
+    },
+    {
+      "id": "wv-white-self-identification",
+      "type": "disclosure",
+      "name": "White Vision identifies himself as Vision",
+      "description": "After accessing the memories the android declares his identity and abandons the confrontation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-library",
+      "evidence": "observed",
+      "participants": [
+        "wv-white-vision",
+        "wv-hex-vision",
+        "vision"
+      ],
+      "follows": [
+        "wv-vision-memory-unlock"
+      ],
+      "notes": "Observed self-identification, not adjudication of identity."
+    },
+    {
+      "id": "wv-white-departure",
+      "type": "departure",
+      "name": "White Vision leaves Westview",
+      "description": "The android flies away without disclosing a destination.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-library",
+      "evidence": "observed",
+      "participants": [
+        "wv-white-vision"
+      ],
+      "follows": [
+        "wv-white-self-identification"
+      ]
+    }
+  ]
+}

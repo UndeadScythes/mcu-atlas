@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "wv-halloween-family",
+      "type": "activity",
+      "name": "The family prepares for Halloween",
+      "description": "Vision claims he will patrol with the neighbourhood watch while Ralph joins the twins.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-billy",
+        "wv-tommy",
+        "wv-ralph"
+      ],
+      "follows": [
+        "wv-ralph-arrival"
+      ]
+    },
+    {
+      "id": "wv-ralph-mischief",
+      "type": "activity",
+      "name": "Ralph takes the twins trick-or-treating",
+      "description": "The impersonator encourages mischief and displays superhuman speed.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-ralph",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-halloween-family"
+      ]
+    },
+    {
+      "id": "wv-tommy-speed",
+      "type": "manifestation",
+      "name": "Tommy displays superhuman speed",
+      "description": "Tommy reveals an ability resembling Pietro's during the outing.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-tommy",
+        "wv-billy",
+        "wv-ralph"
+      ],
+      "follows": [
+        "wv-ralph-mischief"
+      ]
+    },
+    {
+      "id": "wv-wanda-ralph-questions",
+      "type": "discussion",
+      "name": "Wanda questions Ralph's memories",
+      "description": "Wanda tests the visitor's identity and discusses her uncertainty about the origin of the Hex.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-ralph",
+        "pietro-maximoff"
+      ],
+      "follows": [
+        "wv-ralph-mischief"
+      ]
+    },
+    {
+      "id": "wv-frozen-residents",
+      "type": "observation",
+      "name": "Vision discovers immobilised residents",
+      "description": "At the outskirts Vision finds inhabitants repeating limited movements or remaining motionless.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-residents"
+      ],
+      "follows": [
+        "wv-halloween-family"
+      ]
+    },
+    {
+      "id": "wv-agnes-car",
+      "type": "encounter",
+      "name": "Vision encounters Agnes near the boundary",
+      "description": "Agatha feigns confusion; Vision attempts to release her from supposed mind control.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-agatha",
+        "wv-agnes"
+      ],
+      "follows": [
+        "wv-frozen-residents"
+      ]
+    },
+    {
+      "id": "wv-agnes-death-disclosure",
+      "type": "disclosure",
+      "name": "Agatha tells Vision he is dead",
+      "description": "Agatha pretends to be a confused resident and informs the manifestation about the original Vision's death.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-agatha",
+        "vision"
+      ],
+      "follows": [
+        "wv-agnes-car"
+      ]
+    },
+    {
+      "id": "wv-vision-boundary-exit",
+      "type": "journey",
+      "name": "Vision attempts to leave the Hex",
+      "description": "Vision begins to disintegrate on crossing the boundary and asks S.W.O.R.D. to help the residents.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-hex",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-agnes-death-disclosure"
+      ]
+    }
+  ]
+}

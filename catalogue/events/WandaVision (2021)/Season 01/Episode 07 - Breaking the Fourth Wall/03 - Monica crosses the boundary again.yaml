@@ -1,0 +1,109 @@
+{
+  "events": [
+    {
+      "id": "wv-rover-delivery",
+      "type": "transfer",
+      "name": "Monica receives a prepared rover",
+      "description": "Allied personnel provide a vehicle intended to withstand the barrier.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "amw-jimmy-woo",
+        "wv-rover"
+      ],
+      "follows": [
+        "wv-monica-woo-departure"
+      ]
+    },
+    {
+      "id": "wv-rover-failure",
+      "type": "failure",
+      "name": "The rover fails to cross the Hex",
+      "description": "The barrier partly transforms and rejects the vehicle.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-rover",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-rover-delivery"
+      ]
+    },
+    {
+      "id": "wv-monica-third-crossing",
+      "type": "entry",
+      "name": "Monica crosses on foot",
+      "description": "Monica forces her way through the barrier despite the risk of further physical alteration.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-rover-failure"
+      ]
+    },
+    {
+      "id": "wv-monica-powers",
+      "type": "manifestation",
+      "name": "Monica manifests altered abilities",
+      "description": "Monica perceives unusual energy and subsequently withstands Wanda's attack.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau"
+      ],
+      "follows": [
+        "wv-monica-third-crossing"
+      ]
+    },
+    {
+      "id": "wv-monica-appeal",
+      "type": "discussion",
+      "name": "Monica appeals to Wanda",
+      "description": "Monica warns Wanda about Hayward and tries to reach her through their shared experience of grief.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-monica-powers"
+      ]
+    },
+    {
+      "id": "wv-agatha-interruption",
+      "type": "intervention",
+      "name": "Agatha interrupts the conversation",
+      "description": "Agatha intervenes as Agnes and escorts Wanda away.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-agnes",
+        "monica-rambeau",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-monica-appeal"
+      ]
+    }
+  ]
+}

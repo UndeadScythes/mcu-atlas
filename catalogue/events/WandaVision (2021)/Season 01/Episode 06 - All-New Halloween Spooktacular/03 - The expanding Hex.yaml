@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "id": "wv-billy-warning",
+      "type": "manifestation",
+      "name": "Billy senses Vision's danger",
+      "description": "Billy informs Wanda of his father's distress beyond the boundary.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-vision-boundary-exit"
+      ]
+    },
+    {
+      "id": "wv-ralph-remark",
+      "type": "discussion",
+      "name": "Ralph dismisses Vision's danger",
+      "description": "His remark about Vision's death prompts Wanda to strike him away.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-ralph",
+        "wanda-maximoff",
+        "wv-billy"
+      ],
+      "follows": [
+        "wv-billy-warning"
+      ]
+    },
+    {
+      "id": "wv-hex-expansion",
+      "type": "transformation",
+      "name": "Wanda expands the Hex",
+      "description": "Wanda enlarges the barrier to save Vision, engulfing the nearby response team.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex",
+        "wv-hex-vision",
+        "darcy-lewis",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-billy-warning",
+        "wv-darcy-restraint"
+      ]
+    },
+    {
+      "id": "wv-base-transformation",
+      "type": "transformation",
+      "name": "The field base becomes a circus",
+      "description": "The engulfed personnel and equipment are transformed to fit the sitcom.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-response-team",
+        "darcy-lewis",
+        "wv-sword-base",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-expansion"
+      ]
+    },
+    {
+      "id": "wv-hayward-escape",
+      "type": "escape",
+      "name": "Hayward escapes the expansion",
+      "description": "Hayward and remaining personnel flee the moving boundary.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-hex-expansion"
+      ]
+    }
+  ]
+}

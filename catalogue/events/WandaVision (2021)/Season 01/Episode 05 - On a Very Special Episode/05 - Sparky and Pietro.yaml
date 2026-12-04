@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "id": "wv-sparky-search",
+      "type": "investigation",
+      "name": "The children search for Sparky",
+      "description": "The family seeks the dog after the drone incident.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-tommy",
+        "wanda-maximoff",
+        "wv-sparky"
+      ],
+      "follows": [
+        "wv-attack-drone-entry"
+      ]
+    },
+    {
+      "id": "wv-sparky-discovery",
+      "type": "discovery",
+      "name": "Agnes presents Sparky dead",
+      "description": "Agatha claims the dog ate poisonous leaves; her later confession contradicts the apparent accident.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-sparky",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-sparky-search",
+        "wv-sparky-killing"
+      ]
+    },
+    {
+      "id": "wv-wanda-grief-lesson",
+      "type": "discussion",
+      "name": "Wanda discourages reversing Sparky's death",
+      "description": "The children request his return but Wanda tells them they cannot use their abilities to escape grief.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-billy",
+        "wv-tommy",
+        "wv-sparky"
+      ],
+      "follows": [
+        "wv-sparky-discovery"
+      ]
+    },
+    {
+      "id": "wv-vision-confrontation",
+      "type": "discussion",
+      "name": "Vision confronts Wanda about Westview",
+      "description": "Vision challenges Wanda about the imposed reality and the residents' missing freedom.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wanda-maximoff",
+        "wv-abilash"
+      ],
+      "follows": [
+        "wv-norm-restoration",
+        "wv-wanda-grief-lesson"
+      ]
+    },
+    {
+      "id": "wv-ralph-arrival",
+      "type": "arrival",
+      "name": "A man claiming to be Pietro arrives",
+      "description": "Ralph interrupts the confrontation while impersonating Wanda's deceased brother under Agatha's control.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-ralph",
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "pietro-maximoff"
+      ],
+      "follows": [
+        "wv-vision-confrontation"
+      ]
+    },
+    {
+      "id": "wv-darcy-recast",
+      "type": "observation",
+      "name": "Darcy sees an unfamiliar Pietro",
+      "description": "The external viewers observe that the programme has cast another man in Pietro's role.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "wv-ralph",
+        "pietro-maximoff",
+        "wv-broadcast"
+      ],
+      "follows": [
+        "wv-ralph-arrival"
+      ]
+    }
+  ]
+}

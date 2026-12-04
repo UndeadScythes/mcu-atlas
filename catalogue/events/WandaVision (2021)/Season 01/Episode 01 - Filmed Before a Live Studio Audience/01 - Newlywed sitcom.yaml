@@ -1,0 +1,207 @@
+{
+  "events": [
+    {
+      "id": "wv-newlywed-arrival",
+      "type": "portrayal",
+      "name": "Wanda and Hex Vision appear as newlyweds",
+      "description": "The couple are presented as recently arrived neighbours in a black-and-white sitcom, concealing their abilities.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-broadcast"
+      ],
+      "follows": [
+        "wv-hex-formation",
+        "wv-hex-vision-creation"
+      ],
+      "notes": "No independently established marriage event; fictional sitcom premise, not a Gregorian 1950s date."
+    },
+    {
+      "id": "wv-calendar-heart",
+      "type": "discovery",
+      "name": "The couple notices a calendar heart",
+      "description": "Neither remembers the significance of the marked date.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-newlywed-arrival"
+      ]
+    },
+    {
+      "id": "wv-agnes-introduction",
+      "type": "meeting",
+      "name": "Agnes introduces herself",
+      "description": "Agatha poses as a helpful neighbour and offers advice about Wanda's supposed anniversary.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-agatha",
+        "wv-agnes"
+      ],
+      "follows": [
+        "wv-calendar-heart"
+      ]
+    },
+    {
+      "id": "wv-vision-work",
+      "type": "activity",
+      "name": "Vision impresses his coworkers",
+      "description": "Vision completes paperwork rapidly but cannot establish what his employer does.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-workplace",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-abilash",
+        "wv-norm",
+        "wv-harold",
+        "wv-phil"
+      ]
+    },
+    {
+      "id": "wv-hart-reminder",
+      "type": "communication",
+      "name": "Mr. Hart reminds Vision of the dinner",
+      "description": "Vision discovers the calendar mark concerns an invitation to his employer and his wife.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-workplace",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-todd",
+        "wv-arthur-hart"
+      ],
+      "follows": [
+        "wv-vision-work"
+      ]
+    },
+    {
+      "id": "wv-hart-arrival",
+      "type": "arrival",
+      "name": "The Harts arrive for dinner",
+      "description": "Todd and Sharon arrive in their imposed roles before Wanda has prepared the expected meal.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-todd",
+        "wv-sharon",
+        "wv-arthur-hart",
+        "wv-mrs-hart"
+      ],
+      "follows": [
+        "wv-hart-reminder"
+      ]
+    },
+    {
+      "id": "wv-dinner-preparation",
+      "type": "activity",
+      "name": "Wanda improvises dinner with magic",
+      "description": "Wanda tries to prepare the meal while Vision distracts their guests.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-agatha",
+        "wv-todd",
+        "wv-sharon"
+      ],
+      "follows": [
+        "wv-hart-arrival"
+      ]
+    },
+    {
+      "id": "wv-hart-questions",
+      "type": "discussion",
+      "name": "Mr. Hart questions their history",
+      "description": "The couple cannot give consistent answers about their marriage or origins.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-todd",
+        "wv-arthur-hart",
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-dinner-preparation"
+      ]
+    },
+    {
+      "id": "wv-hart-choking",
+      "type": "injury",
+      "name": "Todd begins choking",
+      "description": "Todd chokes as Sharon repeatedly urges him to stop and the sitcom atmosphere becomes disturbing.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-todd",
+        "wv-sharon",
+        "wv-mrs-hart"
+      ],
+      "follows": [
+        "wv-hart-questions"
+      ]
+    },
+    {
+      "id": "wv-hart-rescue",
+      "type": "rescue",
+      "name": "Vision saves Todd",
+      "description": "At Wanda's instruction Vision removes the obstruction using his phasing ability.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-todd",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-hart-choking"
+      ]
+    },
+    {
+      "id": "wv-dinner-conclusion",
+      "type": "activity",
+      "name": "The couple concludes the evening",
+      "description": "The visitors depart and Wanda and Vision conjure wedding rings as the sitcom returns to its cheerful tone.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-hart-rescue"
+      ]
+    }
+  ]
+}

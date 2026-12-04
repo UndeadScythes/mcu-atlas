@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "id": "wv-monica-tests",
+      "type": "examination",
+      "name": "Monica undergoes medical examination",
+      "description": "Medical staff obtain abnormal results and Monica seeks to return to the investigation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau"
+      ],
+      "follows": [
+        "wv-monica-recovery"
+      ]
+    },
+    {
+      "id": "wv-hayward-briefing",
+      "type": "meeting",
+      "name": "Hayward claims Wanda stole Vision's body",
+      "description": "Hayward shows selective footage of Wanda's visit, presenting her as the threat; later evidence contradicts his claim.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "monica-rambeau",
+        "amw-jimmy-woo",
+        "darcy-lewis",
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "wv-monica-tests"
+      ]
+    },
+    {
+      "id": "wv-material-test",
+      "type": "experiment",
+      "name": "Monica tests her transformed clothing",
+      "description": "The clothing retains its protective material despite its altered appearance, supporting matter transformation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "darcy-lewis",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hayward-briefing"
+      ]
+    },
+    {
+      "id": "wv-period-drone-plan",
+      "type": "planning",
+      "name": "Monica proposes a period-appropriate drone",
+      "description": "The team selects technology compatible with the apparent sitcom era.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "darcy-lewis",
+        "wv-attack-drone"
+      ],
+      "follows": [
+        "wv-material-test"
+      ]
+    }
+  ]
+}

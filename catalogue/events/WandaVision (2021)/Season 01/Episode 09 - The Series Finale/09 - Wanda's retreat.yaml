@@ -1,0 +1,56 @@
+{
+  "events": [
+    {
+      "id": "wv-wanda-retreat-stay",
+      "type": "activity",
+      "name": "Wanda stays in a secluded cabin",
+      "description": "Wanda is shown living in a remote dwelling after Westview; the elapsed time and location are unspecified.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "wv-retreat-cabin",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-wanda-westview-departure"
+      ]
+    },
+    {
+      "id": "wv-darkhold-study",
+      "type": "activity",
+      "name": "Wanda studies the Darkhold in astral form",
+      "description": "An astral manifestation studies the book while Wanda's physical form remains active; no independent consciousness identity is established.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "wv-retreat-cabin",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-darkhold"
+      ],
+      "follows": [
+        "wv-wanda-retreat-stay"
+      ]
+    },
+    {
+      "id": "wv-twins-voices",
+      "type": "perception",
+      "name": "Wanda hears voices resembling her sons",
+      "description": "Wanda hears cries for help while studying; the source, survival and location of the voices are not established.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "wv-retreat-cabin",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-darkhold-study"
+      ],
+      "notes": "Perceived voices do not establish survival or identity."
+    }
+  ]
+}

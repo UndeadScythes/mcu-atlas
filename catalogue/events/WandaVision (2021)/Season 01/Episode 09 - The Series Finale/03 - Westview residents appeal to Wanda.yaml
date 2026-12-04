@@ -1,0 +1,159 @@
+{
+  "events": [
+    {
+      "id": "wv-darkhold-prophecy",
+      "type": "account",
+      "name": "Agatha describes the Scarlet Witch prophecy",
+      "description": "Agatha claims the Darkhold predicts Wanda's destructive destiny and describes her power.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "wv-darkhold"
+      ],
+      "follows": [
+        "wv-agatha-absorption"
+      ]
+    },
+    {
+      "id": "wv-resident-release",
+      "type": "release",
+      "name": "Agatha temporarily frees the residents",
+      "description": "Nearby inhabitants regain control over their behaviour and approach Wanda.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "wv-residents",
+        "wv-sarah",
+        "wv-john",
+        "wv-abilash",
+        "wv-sharon"
+      ],
+      "follows": [
+        "wv-darkhold-prophecy"
+      ]
+    },
+    {
+      "id": "wv-resident-appeal",
+      "type": "discussion",
+      "name": "The inhabitants plead for freedom",
+      "description": "Residents describe the suffering caused by Wanda's grief and nightmares and ask her to release them.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wv-residents",
+        "wanda-maximoff",
+        "wv-sarah",
+        "wv-john",
+        "wv-abilash",
+        "wv-sharon"
+      ],
+      "follows": [
+        "wv-resident-release"
+      ]
+    },
+    {
+      "id": "wv-wanda-strangling",
+      "type": "manifestation",
+      "name": "Wanda briefly constricts the residents",
+      "description": "Overwhelmed by their appeals, Wanda inadvertently restricts their breathing, then releases them.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-residents"
+      ],
+      "follows": [
+        "wv-resident-appeal"
+      ]
+    },
+    {
+      "id": "wv-hex-opening",
+      "type": "transformation",
+      "name": "Wanda opens the Hex",
+      "description": "Wanda tries to release the inhabitants by opening the perimeter.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex",
+        "wv-residents"
+      ],
+      "follows": [
+        "wv-wanda-strangling"
+      ]
+    },
+    {
+      "id": "wv-family-disintegration",
+      "type": "disappearance",
+      "name": "Hex Vision and the twins begin disintegrating",
+      "description": "Removing the barrier threatens the continued physical existence of the manifested family.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wv-hex-vision",
+        "wv-billy",
+        "wv-tommy",
+        "wv-hex",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-hex-opening"
+      ],
+      "notes": "Partial and reversed; no lifecycle endpoint."
+    },
+    {
+      "id": "wv-hex-reclosure",
+      "type": "transformation",
+      "name": "Wanda closes the Hex again",
+      "description": "Wanda restores the barrier to prevent her family disappearing.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex",
+        "wv-hex-vision",
+        "wv-billy",
+        "wv-tommy"
+      ],
+      "follows": [
+        "wv-family-disintegration"
+      ]
+    },
+    {
+      "id": "wv-sword-incursion",
+      "type": "entry",
+      "name": "Hayward's forces enter Westview",
+      "description": "The response team crosses the opened boundary before Wanda closes it.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-square",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "wv-response-team",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-hex-opening"
+      ]
+    }
+  ]
+}

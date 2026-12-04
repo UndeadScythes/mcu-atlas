@@ -1,0 +1,100 @@
+{
+  "events": [
+    {
+      "id": "wv-twins-crying",
+      "type": "activity",
+      "name": "Wanda and Vision struggle to soothe the twins",
+      "description": "Agnes offers help when their usual methods fail.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-billy",
+        "wv-tommy",
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-billy-birth"
+      ]
+    },
+    {
+      "id": "wv-agnes-break-character",
+      "type": "disclosure",
+      "name": "Agnes asks to repeat a scene",
+      "description": "Agatha briefly breaks her neighbour performance, disturbing Vision.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wv-agnes",
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-twins-crying"
+      ]
+    },
+    {
+      "id": "wv-twins-first-aging",
+      "type": "transformation",
+      "name": "The twins age to about five",
+      "description": "Billy and Tommy abruptly bypass ordinary infant development.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-tommy",
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-twins-crying"
+      ]
+    },
+    {
+      "id": "wv-sparky-arrival",
+      "type": "arrival",
+      "name": "The boys bring home Sparky",
+      "description": "The children ask to keep a dog whom Agnes names Sparky.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-tommy",
+        "wv-sparky",
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-twins-first-aging"
+      ]
+    },
+    {
+      "id": "wv-twins-second-aging",
+      "type": "transformation",
+      "name": "The twins age to about ten",
+      "description": "The boys age again when told they are too young to care for a dog.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wv-billy",
+        "wv-tommy",
+        "wanda-maximoff",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-sparky-arrival"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "wv-hayward-dismissal",
+      "type": "dismissal",
+      "name": "Hayward expels Monica, Woo and Darcy",
+      "description": "The director orders the dissenting investigators removed.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "monica-rambeau",
+        "amw-jimmy-woo",
+        "darcy-lewis"
+      ],
+      "follows": [
+        "wv-wanda-warning"
+      ]
+    },
+    {
+      "id": "wv-escort-escape",
+      "type": "escape",
+      "name": "The investigators evade their escort",
+      "description": "Monica and Woo overpower guards and secretly investigate Hayward's activities with Darcy.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "amw-jimmy-woo",
+        "darcy-lewis"
+      ],
+      "follows": [
+        "wv-hayward-dismissal"
+      ]
+    },
+    {
+      "id": "wv-vision-tracking",
+      "type": "investigation",
+      "name": "Darcy discovers Hayward is tracking Vision",
+      "description": "Restricted files reveal that S.W.O.R.D. follows the vibranium signature inside Westview.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "wv-hayward",
+        "wv-hex-vision"
+      ],
+      "follows": [
+        "wv-escort-escape"
+      ]
+    },
+    {
+      "id": "wv-monica-cell-change",
+      "type": "discovery",
+      "name": "Darcy warns Monica about cellular changes",
+      "description": "Evidence indicates that Monica's boundary crossings have altered her at a cellular level.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "monica-rambeau",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-vision-tracking"
+      ]
+    },
+    {
+      "id": "wv-monica-woo-departure",
+      "type": "departure",
+      "name": "Monica and Woo leave to meet allies",
+      "description": "Monica seeks equipment to traverse the Hex while Darcy remains to investigate.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "amw-jimmy-woo",
+        "darcy-lewis"
+      ],
+      "follows": [
+        "wv-monica-cell-change"
+      ]
+    },
+    {
+      "id": "wv-darcy-restraint",
+      "type": "imprisonment",
+      "name": "Darcy is restrained while trying to help Vision",
+      "description": "Hayward's personnel prevent Darcy reaching Vision and leave her attached to a vehicle.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-base",
+      "evidence": "observed",
+      "participants": [
+        "darcy-lewis",
+        "wv-hex-vision",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-vision-boundary-exit"
+      ]
+    }
+  ]
+}

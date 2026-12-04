@@ -1,0 +1,112 @@
+{
+  "events": [
+    {
+      "id": "wv-wanda-agatha-duel",
+      "type": "combat",
+      "name": "Wanda fights Agatha",
+      "description": "Wanda confronts Agatha and attempts to resist her absorption of magical power.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-hex-reclosure",
+        "wv-agatha-absorption"
+      ]
+    },
+    {
+      "id": "wv-salem-illusion",
+      "type": "illusion",
+      "name": "Wanda shows Agatha an illusion of the coven",
+      "description": "The magical reconstruction of Agatha's past turns against Wanda rather than subduing Agatha.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-agatha",
+        "wv-coven",
+        "wv-evanora"
+      ],
+      "follows": [
+        "wv-wanda-agatha-duel"
+      ]
+    },
+    {
+      "id": "wv-rune-casting",
+      "type": "manifestation",
+      "name": "Wanda casts runes on the boundary",
+      "description": "Wanda secretly establishes protective runes while appearing to miss Agatha with her attacks.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-agatha",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-wanda-agatha-duel"
+      ]
+    },
+    {
+      "id": "wv-agatha-magic-block",
+      "type": "failure",
+      "name": "Agatha is unable to cast magic",
+      "description": "The runes prevent Agatha from using magic within Wanda's boundary.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-agatha",
+        "wanda-maximoff",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-rune-casting"
+      ]
+    },
+    {
+      "id": "wv-wanda-power-recovery",
+      "type": "restoration",
+      "name": "Wanda reclaims her magical power",
+      "description": "Wanda recovers the absorbed energy and manifests the Scarlet Witch appearance.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-agatha"
+      ],
+      "follows": [
+        "wv-agatha-magic-block"
+      ]
+    },
+    {
+      "id": "wv-agnes-imposition",
+      "type": "enchantment",
+      "name": "Wanda traps Agatha in the Agnes persona",
+      "description": "Wanda imposes Agatha's fictional neighbour identity on her as punishment.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-agatha",
+        "wv-agnes"
+      ],
+      "follows": [
+        "wv-wanda-power-recovery"
+      ]
+    }
+  ]
+}

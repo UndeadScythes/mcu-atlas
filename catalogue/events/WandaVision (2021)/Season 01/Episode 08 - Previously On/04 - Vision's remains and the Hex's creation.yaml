@@ -1,0 +1,190 @@
+{
+  "events": [
+    {
+      "id": "wv-wanda-sword-arrival",
+      "type": "arrival",
+      "name": "Wanda visits S.W.O.R.D. for Vision's remains",
+      "description": "Following her restoration Wanda asks to bury her loved one.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-hq",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "vision",
+        "wv-sword"
+      ],
+      "follows": [
+        "eg-wanda-return"
+      ]
+    },
+    {
+      "id": "wv-hayward-body-reveal",
+      "type": "disclosure",
+      "name": "Hayward shows Vision's disassembled remains",
+      "description": "Hayward refuses to release the body and explains its value to the organisation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-hq",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "vision",
+        "wv-hayward"
+      ],
+      "follows": [
+        "wv-wanda-sword-arrival"
+      ]
+    },
+    {
+      "id": "wv-wanda-body-contact",
+      "type": "activity",
+      "name": "Wanda approaches the original remains",
+      "description": "Wanda tries to sense Vision but finds no sign of the person she knew.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-hq",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "wv-hayward-body-reveal"
+      ]
+    },
+    {
+      "id": "wv-wanda-leaves-remains",
+      "type": "departure",
+      "name": "Wanda leaves without Vision's body",
+      "description": "Wanda departs without the remains, contrary to Hayward's subsequent allegation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-sword-hq",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "wv-wanda-body-contact"
+      ]
+    },
+    {
+      "id": "wv-wanda-westview-arrival",
+      "type": "arrival",
+      "name": "Wanda arrives in Westview",
+      "description": "Wanda drives through the town and sees residents who will later be affected by the Hex.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-residents"
+      ],
+      "follows": [
+        "wv-wanda-leaves-remains"
+      ]
+    },
+    {
+      "id": "wv-wanda-property-discovery",
+      "type": "discovery",
+      "name": "Wanda visits the intended home site",
+      "description": "Wanda reads the deed and Vision's message about their future together.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-vision-lot",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "vision",
+        "wv-deed"
+      ],
+      "follows": [
+        "wv-wanda-westview-arrival"
+      ]
+    },
+    {
+      "id": "wv-wanda-grief-release",
+      "type": "manifestation",
+      "name": "Wanda releases a surge of chaos magic",
+      "description": "Grief overwhelms Wanda and magic transforms her surroundings without a demonstrated prior plan.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-vision-lot",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "wv-wanda-property-discovery"
+      ]
+    },
+    {
+      "id": "wv-home-manifestation",
+      "type": "creation",
+      "name": "Wanda manifests a house",
+      "description": "The empty property becomes a furnished house styled like an early sitcom.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-vision-lot",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-maximoff-home",
+        "wv-vision-lot"
+      ],
+      "follows": [
+        "wv-wanda-grief-release"
+      ],
+      "causedBy": [
+        "wv-wanda-grief-release"
+      ]
+    },
+    {
+      "id": "wv-hex-formation",
+      "type": "creation",
+      "name": "Wanda creates the Westview Hex",
+      "description": "Magic spreads across the town and transforms the inhabitants' reality.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex",
+        "wv-residents",
+        "wv-westview"
+      ],
+      "follows": [
+        "wv-wanda-grief-release"
+      ],
+      "causedBy": [
+        "wv-wanda-grief-release"
+      ]
+    },
+    {
+      "id": "wv-hex-vision-creation",
+      "type": "creation",
+      "name": "Wanda manifests Hex Vision",
+      "description": "The magic creates an autonomous counterpart within the manifested house.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-maximoff-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wv-hex-vision",
+        "wv-hex"
+      ],
+      "follows": [
+        "wv-home-manifestation",
+        "wv-wanda-grief-release"
+      ],
+      "causedBy": [
+        "wv-wanda-grief-release"
+      ]
+    }
+  ]
+}

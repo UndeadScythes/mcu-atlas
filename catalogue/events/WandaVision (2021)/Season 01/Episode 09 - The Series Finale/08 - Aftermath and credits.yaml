@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "id": "wv-hayward-arrest",
+      "type": "arrest",
+      "name": "Hayward is arrested",
+      "description": "Authorities take the director into custody following the failed operation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "wv-hayward",
+        "amw-jimmy-woo",
+        "smh-fbi"
+      ],
+      "follows": [
+        "wv-darcy-hayward-interception",
+        "wv-resident-final-release"
+      ]
+    },
+    {
+      "id": "wv-woo-response",
+      "type": "activity",
+      "name": "Woo coordinates the emergency response",
+      "description": "Woo oversees recovery after the end of the Hex.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-westview",
+      "evidence": "observed",
+      "participants": [
+        "amw-jimmy-woo",
+        "wv-response-team"
+      ],
+      "follows": [
+        "wv-resident-final-release"
+      ]
+    },
+    {
+      "id": "wv-monica-theatre-invitation",
+      "type": "meeting",
+      "name": "Monica is invited into the theatre",
+      "description": "An apparent agent approaches Monica with a private message.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-theatre",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-skrull-messenger"
+      ],
+      "follows": [
+        "wv-resident-final-release"
+      ]
+    },
+    {
+      "id": "wv-skrull-reveal",
+      "type": "disclosure",
+      "name": "The messenger reveals her Skrull identity",
+      "description": "She says a friend of Monica's mother wants to meet her and indicates an off-world destination.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wv-theatre",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "wv-skrull-messenger",
+        "maria-rambeau"
+      ],
+      "follows": [
+        "wv-monica-theatre-invitation"
+      ]
+    }
+  ]
+}

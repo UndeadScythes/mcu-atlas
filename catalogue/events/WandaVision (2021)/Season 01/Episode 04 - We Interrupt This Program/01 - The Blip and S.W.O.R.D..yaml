@@ -13,7 +13,8 @@
         "monica-rambeau"
       ],
       "follows": [
-        "eg-restoration-snap"
+        "eg-restoration-snap",
+        "wv-monica-disappearance"
       ],
       "causedBy": [
         "eg-restoration-snap"
@@ -49,7 +50,10 @@
       "participants": [
         "maria-rambeau"
       ],
-      "notes": "Year inferred from relative interval reported in the episode."
+      "notes": "Year inferred from relative interval reported in the episode.",
+      "follows": [
+        "wv-monica-disappearance"
+      ]
     },
     {
       "id": "wv-monica-return-duty",
@@ -104,6 +108,39 @@
       ],
       "follows": [
         "wv-hayward-policy"
+      ]
+    },
+    {
+      "id": "wv-monica-disappearance",
+      "type": "disappearance",
+      "name": "Monica Rambeau disappears in the Snap",
+      "description": "Monica disappears while attending her mother's hospital stay in 2018. The doctor confirms her absence during the subsequent five years, and her return is depicted in the same hospital.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "wv-hospital",
+      "evidence": "reported",
+      "participants": [
+        "monica-rambeau",
+        "maria-rambeau"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ],
+      "relationshipEvidence": "inferred",
+      "notes": "Disappearance reported, not directly depicted; hospital location inferred from Monica's account and observed return."
+    },
+    {
+      "id": "wv-sword-founding",
+      "type": "formation",
+      "name": "Maria Rambeau founds S.W.O.R.D.",
+      "description": "Maria establishes S.W.O.R.D. before the Snap, as described by Hayward when Monica returns to service. Its precise founding date is not given.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "maria-rambeau",
+        "wv-sword"
       ]
     }
   ]

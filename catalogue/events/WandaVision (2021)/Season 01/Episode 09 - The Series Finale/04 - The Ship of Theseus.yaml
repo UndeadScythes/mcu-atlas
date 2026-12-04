@@ -20,8 +20,8 @@
     {
       "id": "wv-ship-of-theseus",
       "type": "discussion",
-      "name": "The Visions discuss identity",
-      "description": "The two consider whether a reconstructed body or a magical manifestation constitutes the original Vision.",
+      "name": "The Visions debate the Ship of Theseus",
+      "description": "Hex Vision disputes being the original and challenges the target of White Vision's programming. They agree that the gradually repaired ship and the ship rebuilt from discarded original planks can both be regarded as authentic or neither can. White Vision lacks the Mind Stone; Hex Vision contains none of the original material. They consider whether the ships' histories matter more than their components. White Vision initially accepts Hex Vision's apparent self-belief as grounds for his identity, but Hex Vision says their encounter has changed that belief.",
       "time": "2023",
       "universe": "sacred",
       "location": "wv-library",
@@ -33,13 +33,19 @@
       ],
       "follows": [
         "wv-vision-library-fight"
-      ]
+      ],
+      "notes": "The agreement concerns the philosophical puzzle, not a conclusive ruling that either android is numerically identical to the original. Distinguish physical continuity, independent creation, stored memory access and self-identification.",
+      "metadata": {
+        "editorialNotes": [
+          "Dialogue paraphrased from WandaVision S01E09, The Series Finale, library confrontation: https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e09&tv-show=wandavision-2021 . Transcript checked; footage not independently reviewed."
+        ]
+      }
     },
     {
       "id": "wv-vision-memory-unlock",
       "type": "restoration",
       "name": "Hex Vision unlocks White Vision's memories",
-      "description": "The manifestation enables access to stored memories of the original embodiment, rather than transferring his own experiences.",
+      "description": "Hex Vision argues that the original memory data remains in the reconstructed android but has been made inaccessible to facilitate control. With permission, he touches White Vision's forehead and enables access to those memories.",
       "time": "2023",
       "universe": "sacred",
       "location": "wv-library",
@@ -52,13 +58,13 @@
       "follows": [
         "wv-ship-of-theseus"
       ],
-      "notes": "Access restored to stored memories; not evidence of transfer of Hex Vision's consciousness."
+      "notes": "The explanation of why access was restricted is Hex Vision's inference. The displayed memories support restoration of access; no transfer of Hex Vision's own memories or identity is asserted."
     },
     {
       "id": "wv-white-self-identification",
       "type": "disclosure",
       "name": "White Vision identifies himself as Vision",
-      "description": "After accessing the memories the android declares his identity and abandons the confrontation.",
+      "description": "White Vision recognises himself as Vision after the memory access is restored, abandons his assigned confrontation and subsequently departs.",
       "time": "2023",
       "universe": "sacred",
       "location": "wv-library",
@@ -71,7 +77,7 @@
       "follows": [
         "wv-vision-memory-unlock"
       ],
-      "notes": "Observed self-identification, not adjudication of identity."
+      "notes": "Observed self-identification, not proof that the moment of recognition is the beginning of Vision's personal identity."
     },
     {
       "id": "wv-white-departure",

@@ -56,6 +56,42 @@
       ]
     },
     {
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "id": "ffh-may-disappearance",
+      "type": "disappearance",
+      "name": "May Parker disappears in the Snap",
+      "description": "May's account of returning to her apartment establishes that she was among the people who disappeared in 2018; her disappearance location is not independently shown.",
+      "time": "2018",
+      "participants": [
+        "may-parker"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "id": "ffh-may-restoration",
+      "type": "restoration",
+      "name": "May Parker returns to her occupied apartment",
+      "description": "May recounts rematerialising in her former apartment to the surprise of the family now living there, illustrating the housing consequences of the Blip.",
+      "time": "2023",
+      "participants": [
+        "may-parker"
+      ],
+      "follows": [
+        "ffh-may-disappearance",
+        "eg-restoration-snap"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
       "id": "ffh-charity-event",
       "type": "activity",
       "name": "Spider-Man supports May's fundraiser",
@@ -69,7 +105,8 @@
         "may-parker"
       ],
       "follows": [
-        "ffh-school-return"
+        "ffh-school-return",
+        "ffh-may-restoration"
       ]
     },
     {

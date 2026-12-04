@@ -56,6 +56,23 @@
       ]
     },
     {
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "id": "ffh-morocco-attack",
+      "type": "attack",
+      "name": "An apparent Elemental attack occurs in Morocco",
+      "description": "Talos reports a village was attacked in Morocco three days after the Mexico incident. The later revelation makes staging by Beck's team a plausible explanation; the actual operation is not shown.",
+      "time": "2024",
+      "participants": [
+        "ffh-elemental-fiction"
+      ],
+      "follows": [
+        "ffh-earth-attack"
+      ],
+      "notes": "Talos reports the incident; the team attribution and specific projection identity are not independently depicted. No actual elemental creature or unverified exact village created."
+    },
+    {
       "id": "ffh-beck-false-account",
       "type": "deception",
       "name": "Beck presents a fabricated multiverse history",
@@ -74,7 +91,8 @@
         "peter-parker"
       ],
       "follows": [
-        "ffh-hideout-arrival"
+        "ffh-hideout-arrival",
+        "ffh-morocco-attack"
       ],
       "notes": "Fabricated Earth-833 origin and family history; no real universe or family entities created. The reference to Earth-616 is spoken within a deception and not independent evidence of cosmological numbering."
     },

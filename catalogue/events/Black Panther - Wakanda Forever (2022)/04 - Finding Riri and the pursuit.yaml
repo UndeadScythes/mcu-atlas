@@ -1,0 +1,173 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-ross-meeting",
+      "type": "meeting",
+      "name": "Shuri and Okoye seek Ross's assistance",
+      "description": "Ross identifies the scientist as a student and warns the Americans also want her.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "everett-ross",
+        "shuri",
+        "okoye"
+      ]
+    },
+    {
+      "id": "wf-evt-riri-assignment",
+      "type": "activity",
+      "name": "Riri negotiates payment for coursework assistance",
+      "description": "Riri is shown receiving payment for academic work at MIT.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mit",
+      "evidence": "observed",
+      "participants": [
+        "riri-williams",
+        "mit"
+      ]
+    },
+    {
+      "id": "wf-evt-riri-meeting",
+      "type": "meeting",
+      "name": "Shuri meets Riri at MIT",
+      "description": "Shuri explains the danger created by the detector, which Riri says was a class project.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mit",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "riri-williams",
+        "mit",
+        "wf-detector"
+      ]
+    },
+    {
+      "id": "wf-evt-okoye-intervention",
+      "type": "encounter",
+      "name": "Okoye joins the meeting",
+      "description": "Okoye presses Riri to leave with them for safety.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mit",
+      "evidence": "observed",
+      "participants": [
+        "okoye",
+        "shuri",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-workshop",
+      "type": "activity",
+      "name": "Riri retrieves equipment from her workshop",
+      "description": "Riri leads the Wakandans to the location of her armour.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-workshop",
+      "evidence": "observed",
+      "participants": [
+        "riri-williams",
+        "shuri",
+        "okoye",
+        "wf-riri-first-armour"
+      ]
+    },
+    {
+      "id": "wf-evt-police-arrival",
+      "type": "encounter",
+      "name": "Authorities surround the workshop",
+      "description": "The group attempts to escape approaching law enforcement.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-workshop",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "okoye",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-armour-flight",
+      "type": "journey",
+      "name": "Riri escapes using her armour",
+      "description": "Riri flies while the Wakandans escape by road.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "riri-williams",
+        "wf-riri-first-armour",
+        "shuri",
+        "okoye"
+      ]
+    },
+    {
+      "id": "wf-evt-bridge",
+      "type": "combat",
+      "name": "Talokanil intercept the fugitives",
+      "description": "The pursuit ends at a bridge where Talokan warriors attack.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wf-attuma",
+        "wf-namora",
+        "wf-talokanil",
+        "okoye",
+        "shuri",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-okoye-attuma",
+      "type": "combat",
+      "name": "Okoye fights Attuma",
+      "description": "Okoye attempts to protect Shuri and Riri but is overwhelmed.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "okoye",
+        "wf-attuma"
+      ]
+    },
+    {
+      "id": "wf-evt-shuri-surrender",
+      "type": "decision",
+      "name": "Shuri demands an audience with Namor",
+      "description": "Shuri offers herself to protect Riri from being killed.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "riri-williams",
+        "wf-namora"
+      ]
+    },
+    {
+      "id": "wf-evt-abduction",
+      "type": "journey",
+      "name": "Shuri and Riri are taken to Talokan",
+      "description": "The warriors leave with both women.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-cavern",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "riri-williams",
+        "wf-talokanil"
+      ]
+    }
+  ]
+}

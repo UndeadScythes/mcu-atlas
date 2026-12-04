@@ -1,0 +1,101 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-un-hearing",
+      "type": "meeting",
+      "name": "Ramonda addresses the United Nations",
+      "description": "Ramonda rejects pressure to share vibranium and challenges accusations against Wakanda.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ramonda"
+      ]
+    },
+    {
+      "id": "wf-evt-mali-raid",
+      "type": "combat",
+      "name": "Mercenaries raid a Wakandan outreach facility",
+      "description": "A foreign force attempts to seize Wakandan resources in Mali.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-outreach",
+      "evidence": "observed",
+      "participants": [
+        "bp-dora",
+        "okoye"
+      ]
+    },
+    {
+      "id": "wf-evt-mali-capture",
+      "type": "activity",
+      "name": "Dora Milaje capture the raiders",
+      "description": "The Wakandan defenders take the raiders prisoner.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-outreach",
+      "evidence": "observed",
+      "participants": [
+        "okoye",
+        "bp-dora"
+      ]
+    },
+    {
+      "id": "wf-evt-un-prisoners",
+      "type": "disclosure",
+      "name": "Ramonda presents the captives",
+      "description": "The captives are brought before UN delegates as evidence of aggression.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "okoye",
+        "bp-dora"
+      ]
+    },
+    {
+      "id": "wf-evt-survey",
+      "type": "activity",
+      "name": "An American team discovers offshore vibranium",
+      "description": "The team detects a deposit beneath the Atlantic.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-platform",
+      "evidence": "observed",
+      "participants": [
+        "wf-detector"
+      ]
+    },
+    {
+      "id": "wf-evt-talokan-attack",
+      "type": "combat",
+      "name": "Talokanil attack the survey operation",
+      "description": "The underwater force disables the operation and uses a song that draws personnel into the water.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-platform",
+      "evidence": "observed",
+      "participants": [
+        "wf-talokanil",
+        "wf-namor",
+        "wf-detector"
+      ]
+    },
+    {
+      "id": "wf-evt-helicopter-loss",
+      "type": "destruction",
+      "name": "The survey helicopter is brought down",
+      "description": "The evacuation fails when the escaping helicopter is attacked.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-platform",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-lab-work",
+      "type": "activity",
+      "name": "Shuri develops defensive technology",
+      "description": "Shuri focuses on new technology rather than restoring the Black Panther tradition.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-griot"
+      ]
+    },
+    {
+      "id": "wf-evt-anniversary",
+      "type": "activity",
+      "name": "Ramonda takes Shuri to mourn T'Challa",
+      "description": "On the anniversary of his death Ramonda proposes a mourning ritual.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "shuri",
+        "tchalla"
+      ]
+    },
+    {
+      "id": "wf-evt-ritual-refusal",
+      "type": "decision",
+      "name": "Shuri refuses the mourning ritual",
+      "description": "Shuri expresses unresolved grief and anger rather than burning her funeral garments.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "ramonda"
+      ]
+    },
+    {
+      "id": "wf-evt-namor-arrival",
+      "type": "encounter",
+      "name": "Namor approaches Ramonda and Shuri",
+      "description": "Namor enters Wakanda undetected and reveals another vibranium-bearing civilisation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "ramonda",
+        "shuri"
+      ]
+    },
+    {
+      "id": "wf-evt-namor-demand",
+      "type": "request",
+      "name": "Namor demands the detector's designer",
+      "description": "Namor asks Wakanda to find the scientist and conceal his people's existence.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "shuri",
+        "ramonda",
+        "wf-detector"
+      ]
+    },
+    {
+      "id": "wf-evt-council",
+      "type": "meeting",
+      "name": "The Wakandan council considers the threat",
+      "description": "The leaders debate how to respond to an adversary possessing vibranium.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "bp-council",
+        "ramonda",
+        "mbaku",
+        "okoye",
+        "shuri"
+      ]
+    },
+    {
+      "id": "wf-evt-detector-analysis",
+      "type": "investigation",
+      "name": "Shuri examines the detector",
+      "description": "Shuri considers the implications of another vibranium deposit.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-detector"
+      ]
+    },
+    {
+      "id": "wf-evt-mission",
+      "type": "decision",
+      "name": "Ramonda authorises the search",
+      "description": "Okoye obtains permission to take Shuri to America.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "okoye",
+        "shuri"
+      ]
+    }
+  ]
+}

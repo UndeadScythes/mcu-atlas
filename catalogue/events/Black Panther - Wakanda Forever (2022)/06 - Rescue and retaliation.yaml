@@ -1,0 +1,212 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-ramonda-meeting",
+      "type": "meeting",
+      "name": "Ramonda demands Shuri's release",
+      "description": "Ramonda meets Namor while Nakia searches for the captives.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "wf-namor"
+      ]
+    },
+    {
+      "id": "wf-evt-infiltration",
+      "type": "activity",
+      "name": "Nakia infiltrates the cavern",
+      "description": "Nakia locates Shuri and Riri and intervenes against their guards.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-cavern",
+      "evidence": "observed",
+      "participants": [
+        "nakia",
+        "shuri",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-guard-wounding",
+      "type": "injury",
+      "name": "Nakia wounds Talokan guards",
+      "description": "Shuri attempts to assist a wounded guard before departing.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-cavern",
+      "evidence": "observed",
+      "participants": [
+        "nakia",
+        "shuri",
+        "wf-talokanil"
+      ]
+    },
+    {
+      "id": "wf-evt-rescue-return",
+      "type": "journey",
+      "name": "Nakia returns Shuri and Riri to Wakanda",
+      "description": "The three escape the cavern and return home.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "nakia",
+        "shuri",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-retaliation",
+      "type": "decision",
+      "name": "Namor resolves to retaliate",
+      "description": "Namor discovers the consequences of the extraction.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-cavern",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "wf-talokanil"
+      ]
+    },
+    {
+      "id": "wf-evt-city-attack",
+      "type": "combat",
+      "name": "Talokanil attack the Golden City",
+      "description": "The attackers breach the defences and flood parts of the capital.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-city",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "wf-talokanil",
+        "bp-dora",
+        "shuri",
+        "ramonda"
+      ]
+    },
+    {
+      "id": "wf-evt-mbaku-defence",
+      "type": "combat",
+      "name": "M'Baku confronts Namor",
+      "description": "M'Baku joins the defence but Namor overpowers him.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-city",
+      "evidence": "observed",
+      "participants": [
+        "mbaku",
+        "wf-namor"
+      ]
+    },
+    {
+      "id": "wf-evt-palace-flood",
+      "type": "combat",
+      "name": "Namor floods the throne room",
+      "description": "The room where Ramonda and Riri are present is inundated.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-throne",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "ramonda",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-ramonda-rescue",
+      "type": "rescue",
+      "name": "Ramonda saves Riri from drowning",
+      "description": "Ramonda retrieves Riri but is herself overcome.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-throne",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-ramonda-death",
+      "type": "death",
+      "name": "Queen Ramonda dies",
+      "description": "Attempts to revive Ramonda after the flooding fail.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-throne",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "shuri",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-ultimatum",
+      "type": "warning",
+      "name": "Namor warns Wakanda of his return",
+      "description": "Namor gives Wakanda a deadline before returning with his forces.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "shuri"
+      ]
+    },
+    {
+      "id": "wf-evt-ramonda-funeral",
+      "type": "activity",
+      "name": "Wakanda mourns Ramonda",
+      "description": "The nation holds a funeral for the queen.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "shuri",
+        "nakia",
+        "okoye",
+        "mbaku"
+      ]
+    },
+    {
+      "id": "wf-evt-jabari-refuge",
+      "type": "journey",
+      "name": "Wakandans shelter in Jabari territory",
+      "description": "Survivors relocate from the damaged capital.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-jabari-lands",
+      "evidence": "observed",
+      "participants": [
+        "mbaku",
+        "bp-jabari",
+        "shuri"
+      ]
+    },
+    {
+      "id": "wf-evt-mbaku-counsel",
+      "type": "conversation",
+      "name": "M'Baku counsels Shuri",
+      "description": "M'Baku offers support and challenges her desire for revenge.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-jabari-lands",
+      "evidence": "observed",
+      "participants": [
+        "mbaku",
+        "shuri"
+      ]
+    }
+  ]
+}

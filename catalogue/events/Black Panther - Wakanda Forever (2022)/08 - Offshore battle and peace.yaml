@@ -1,0 +1,218 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-deployment",
+      "type": "journey",
+      "name": "Wakanda deploys its sea combat force",
+      "description": "The Wakandans travel offshore to confront Talokan.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "mbaku",
+        "okoye",
+        "wf-aneka",
+        "riri-williams",
+        "wf-ship"
+      ]
+    },
+    {
+      "id": "wf-evt-lure",
+      "type": "activity",
+      "name": "Wakandans lure the Talokanil",
+      "description": "A vibranium-detection signal draws the opposing force into battle.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-ship",
+        "wf-talokanil"
+      ]
+    },
+    {
+      "id": "wf-evt-sea-battle",
+      "type": "combat",
+      "name": "Wakandan and Talokan forces clash",
+      "description": "The forces fight on and around the vessel.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bp-dora",
+        "bp-jabari",
+        "wf-talokanil",
+        "wf-ship"
+      ]
+    },
+    {
+      "id": "wf-evt-angels-battle",
+      "type": "combat",
+      "name": "Midnight Angels join the fighting",
+      "description": "Okoye and Aneka use their powered suits.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "okoye",
+        "wf-aneka",
+        "wf-okoye-angel",
+        "wf-aneka-angel",
+        "wf-talokanil"
+      ]
+    },
+    {
+      "id": "wf-evt-riri-battle",
+      "type": "combat",
+      "name": "Riri fights in her Wakandan armour",
+      "description": "Riri provides aerial support.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "riri-williams",
+        "wf-riri-wakandan-armour",
+        "wf-talokanil"
+      ]
+    },
+    {
+      "id": "wf-evt-namor-trap",
+      "type": "activity",
+      "name": "Shuri traps Namor inside the aircraft",
+      "description": "Shuri activates the modified aircraft's heating system.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-namor",
+        "wf-aircraft"
+      ]
+    },
+    {
+      "id": "wf-evt-crash",
+      "type": "accident",
+      "name": "The aircraft crashes on a beach",
+      "description": "Shuri and Namor are stranded on land following damage to the aircraft.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-namor",
+        "wf-aircraft"
+      ]
+    },
+    {
+      "id": "wf-evt-beach-duel",
+      "type": "combat",
+      "name": "Shuri confronts Namor on the beach",
+      "description": "Shuri fights the weakened Namor away from the sea.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-namor",
+        "wf-panther-suit"
+      ]
+    },
+    {
+      "id": "wf-evt-shuri-wounding",
+      "type": "injury",
+      "name": "Namor wounds Shuri",
+      "description": "Shuri suffers a penetrating injury during the confrontation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "shuri"
+      ]
+    },
+    {
+      "id": "wf-evt-namor-defeat",
+      "type": "combat",
+      "name": "Shuri overcomes Namor",
+      "description": "Shuri uses the aircraft's exhaust against Namor and gains the opportunity to kill him.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-namor",
+        "wf-aircraft"
+      ]
+    },
+    {
+      "id": "wf-evt-ramonda-experience",
+      "type": "experience",
+      "name": "Shuri experiences Ramonda's encouragement",
+      "description": "Shuri experiences or recalls her mother's words and reconsiders killing Namor.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "ramonda"
+      ]
+    },
+    {
+      "id": "wf-evt-peace-offer",
+      "type": "proposal",
+      "name": "Shuri offers Namor peace",
+      "description": "Shuri offers to protect Talokan's secrecy in exchange for ending hostilities.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-namor"
+      ]
+    },
+    {
+      "id": "wf-evt-namor-yields",
+      "type": "agreement",
+      "name": "Namor accepts Shuri's terms",
+      "description": "Namor yields rather than continue the confrontation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "shuri"
+      ]
+    },
+    {
+      "id": "wf-evt-battle-ceases",
+      "type": "activity",
+      "name": "The opposing forces cease fighting",
+      "description": "The two leaders return to the combatants and the battle ends.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-namor",
+        "wf-talokanil",
+        "bp-dora",
+        "wf-ship"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-namora-objection",
+      "type": "conversation",
+      "name": "Namora challenges Namor's surrender",
+      "description": "Namor argues that their arrangement with Wakanda may benefit Talokan later.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wf-talokan",
+      "evidence": "observed",
+      "participants": [
+        "wf-namora",
+        "wf-namor"
+      ]
+    },
+    {
+      "id": "wf-evt-planting",
+      "type": "activity",
+      "name": "Wakanda cultivates the restored herb",
+      "description": "New plants are cultivated after Shuri's successful reconstruction.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-herb-crop"
+      ]
+    },
+    {
+      "id": "wf-evt-riri-farewell",
+      "type": "conversation",
+      "name": "Shuri bids farewell to Riri",
+      "description": "Shuri arranges Riri's return and presents her restored family car; Riri cannot take the Wakandan armour.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "riri-williams",
+        "wf-riri-wakandan-armour"
+      ]
+    },
+    {
+      "id": "wf-evt-ross-arrest",
+      "type": "arrest",
+      "name": "Ross is arrested",
+      "description": "American authorities detain Ross for his assistance to Wakanda.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "everett-ross",
+        "valentina-allegra-de-fontaine"
+      ]
+    },
+    {
+      "id": "wf-evt-ross-rescue",
+      "type": "rescue",
+      "name": "Okoye frees Ross from custody",
+      "description": "Okoye intercepts the transport and releases Ross.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "okoye",
+        "everett-ross"
+      ]
+    },
+    {
+      "id": "wf-evt-challenge",
+      "type": "activity",
+      "name": "M'Baku appears at the royal challenge ceremony",
+      "description": "M'Baku announces his intention to challenge for the throne in Shuri's absence; the result is not depicted.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "bp-falls",
+      "evidence": "observed",
+      "participants": [
+        "mbaku",
+        "shuri"
+      ]
+    },
+    {
+      "id": "wf-evt-shuri-haiti",
+      "type": "journey",
+      "name": "Shuri visits Nakia in Haiti",
+      "description": "Shuri leaves Wakanda temporarily to visit Nakia.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wf-haiti",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "nakia"
+      ]
+    },
+    {
+      "id": "wf-evt-mourning",
+      "type": "activity",
+      "name": "Shuri burns her funeral garments",
+      "description": "Shuri completes the mourning ritual and reflects on T'Challa.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wf-haiti",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "tchalla"
+      ]
+    },
+    {
+      "id": "wf-evt-toussaint-introduction",
+      "type": "meeting",
+      "name": "Nakia introduces Toussaint to Shuri",
+      "description": "Nakia reveals that she and T'Challa had a son raised away from the throne.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wf-haiti",
+      "evidence": "observed",
+      "participants": [
+        "nakia",
+        "shuri",
+        "wf-toussaint",
+        "tchalla"
+      ]
+    },
+    {
+      "id": "wf-evt-toussaint-name",
+      "type": "disclosure",
+      "name": "Toussaint reveals his Wakandan name",
+      "description": "The boy introduces himself by the same name as his father.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wf-haiti",
+      "evidence": "observed",
+      "participants": [
+        "wf-toussaint",
+        "shuri"
+      ]
+    }
+  ]
+}

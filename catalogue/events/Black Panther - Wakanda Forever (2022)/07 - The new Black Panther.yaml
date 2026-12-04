@@ -1,0 +1,168 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-research",
+      "type": "investigation",
+      "name": "Shuri resumes herb research",
+      "description": "Shuri uses evidence from Namor's bracelet to improve her reconstruction.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-griot",
+        "wf-bracelet"
+      ]
+    },
+    {
+      "id": "wf-evt-synthesis",
+      "type": "creation",
+      "name": "Shuri produces a viable recreated herb",
+      "description": "The laboratory generates a synthetic dose.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-griot",
+        "wf-synthetic-herb"
+      ]
+    },
+    {
+      "id": "wf-evt-ingestion",
+      "type": "activity",
+      "name": "Shuri takes the recreated herb",
+      "description": "Nakia and Riri assist her during the ritual.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "nakia",
+        "riri-williams",
+        "wf-synthetic-herb"
+      ]
+    },
+    {
+      "id": "wf-evt-killmonger",
+      "type": "experience",
+      "name": "Shuri encounters Killmonger",
+      "description": "Shuri experiences a conversation in the ancestral plane in which Killmonger challenges her motives.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wf-ancestral-plane",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "erik-killmonger"
+      ]
+    },
+    {
+      "id": "wf-evt-awakening",
+      "type": "experience",
+      "name": "Shuri awakens from the ritual",
+      "description": "Shuri is distressed by the encounter and doubts the treatment.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "nakia",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-strength",
+      "type": "observation",
+      "name": "Shuri discovers her enhanced strength",
+      "description": "Shuri demonstrates increased strength after the treatment.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "nakia",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-mantle",
+      "type": "activity",
+      "name": "Shuri assumes the Black Panther mantle",
+      "description": "Shuri appears before Wakanda's leaders in her new armour.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-jabari-hall",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "wf-panther-suit"
+      ]
+    },
+    {
+      "id": "wf-evt-war-debate",
+      "type": "meeting",
+      "name": "Shuri proposes retaliation",
+      "description": "Shuri argues for attacking Namor; M'Baku warns that killing him could perpetuate conflict.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-jabari-hall",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "mbaku",
+        "bp-council"
+      ]
+    },
+    {
+      "id": "wf-evt-drying-strategy",
+      "type": "proposal",
+      "name": "Wakandans develop a strategy to weaken Namor",
+      "description": "Shuri and Riri plan to reduce his exposure to water.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "riri-williams",
+        "wf-aircraft"
+      ]
+    },
+    {
+      "id": "wf-evt-armour-build",
+      "type": "creation",
+      "name": "Riri builds Wakandan armour",
+      "description": "Riri develops a new suit for the upcoming conflict.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "riri-williams",
+        "wf-riri-wakandan-armour"
+      ]
+    },
+    {
+      "id": "wf-evt-angels-prep",
+      "type": "activity",
+      "name": "Okoye and Aneka prepare Midnight Angel armour",
+      "description": "The warriors prepare to use Shuri's powered suits.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "bp-lab",
+      "evidence": "observed",
+      "participants": [
+        "okoye",
+        "wf-aneka",
+        "wf-okoye-angel",
+        "wf-aneka-angel"
+      ]
+    }
+  ]
+}

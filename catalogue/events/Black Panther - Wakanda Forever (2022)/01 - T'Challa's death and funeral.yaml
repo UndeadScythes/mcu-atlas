@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-herb-attempt",
+      "type": "activity",
+      "name": "Shuri attempts to save T'Challa",
+      "description": "Shuri tries to reconstruct the herb while her brother is critically ill.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "tchalla"
+      ]
+    },
+    {
+      "id": "wf-evt-death-announcement",
+      "type": "disclosure",
+      "name": "Ramonda informs Shuri of T'Challa's death",
+      "description": "Ramonda tells Shuri her brother has died before the treatment succeeds.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "shuri",
+        "tchalla"
+      ]
+    },
+    {
+      "id": "wf-evt-tchalla-death",
+      "type": "death",
+      "name": "T'Challa dies from illness",
+      "description": "The king dies offscreen from an undisclosed illness during Shuri's research.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "wakanda",
+      "evidence": "reported",
+      "participants": [
+        "tchalla"
+      ]
+    },
+    {
+      "id": "wf-evt-funeral",
+      "type": "activity",
+      "name": "Wakanda mourns T'Challa",
+      "description": "The royal family and Wakandans participate in the funeral procession.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "tchalla",
+        "shuri",
+        "ramonda",
+        "bp-dora"
+      ]
+    },
+    {
+      "id": "wf-evt-coffin",
+      "type": "activity",
+      "name": "T'Challa's coffin is carried away",
+      "description": "The coffin is taken aboard a Wakandan aircraft.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "tchalla",
+        "shuri",
+        "ramonda"
+      ]
+    }
+  ]
+}

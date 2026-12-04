@@ -1,0 +1,193 @@
+{
+  "events": [
+    {
+      "id": "wf-evt-okoye-return",
+      "type": "journey",
+      "name": "Okoye returns without Shuri",
+      "description": "Okoye reports her failure to protect the princess.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "okoye",
+        "ramonda"
+      ]
+    },
+    {
+      "id": "wf-evt-okoye-dismissal",
+      "type": "decision",
+      "name": "Ramonda removes Okoye as general",
+      "description": "Ramonda strips Okoye of her position following the loss of Shuri.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "okoye",
+        "bp-dora"
+      ]
+    },
+    {
+      "id": "wf-evt-ross-investigation",
+      "type": "investigation",
+      "name": "Ross investigates the bridge aftermath",
+      "description": "Ross encounters evidence while attempting to conceal Wakandan involvement.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "everett-ross",
+        "valentina-allegra-de-fontaine"
+      ]
+    },
+    {
+      "id": "wf-evt-ramonda-haiti",
+      "type": "journey",
+      "name": "Ramonda travels to Haiti",
+      "description": "Ramonda seeks Nakia's assistance locating Shuri.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-school",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "nakia"
+      ]
+    },
+    {
+      "id": "wf-evt-nakia-recruitment",
+      "type": "request",
+      "name": "Ramonda asks Nakia to recover Shuri",
+      "description": "Nakia is asked to return to covert fieldwork.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-school",
+      "evidence": "observed",
+      "participants": [
+        "ramonda",
+        "nakia",
+        "shuri"
+      ]
+    },
+    {
+      "id": "wf-evt-captivity",
+      "type": "activity",
+      "name": "Shuri and Riri awaken in captivity",
+      "description": "The women assess their circumstances in the cavern.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-cavern",
+      "evidence": "observed",
+      "participants": [
+        "shuri",
+        "riri-williams"
+      ]
+    },
+    {
+      "id": "wf-evt-history-account",
+      "type": "account",
+      "name": "Namor recounts his people's origins",
+      "description": "Namor describes his mother's community, its transformation and his unusual birth.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "shuri",
+        "wf-namor-mother",
+        "wf-talokanil"
+      ]
+    },
+    {
+      "id": "wf-evt-transformation",
+      "type": "transformation",
+      "name": "Namor's ancestral community undergoes transformation",
+      "description": "Namor's narrated history depicts the community consuming a plant and entering the sea.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wf-namor-mother",
+        "wf-talokanil"
+      ]
+    },
+    {
+      "id": "wf-evt-namor-birth",
+      "type": "birth",
+      "name": "Namor is born",
+      "description": "Namor recounts being born after his mother's transformation with distinct physical traits.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wf-namor",
+        "wf-namor-mother"
+      ]
+    },
+    {
+      "id": "wf-evt-mother-burial",
+      "type": "activity",
+      "name": "Namor returns to land to bury his mother",
+      "description": "His account describes her burial and his encounter with colonial violence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wf-namor",
+        "wf-namor-mother"
+      ]
+    },
+    {
+      "id": "wf-evt-tour",
+      "type": "journey",
+      "name": "Namor shows Shuri Talokan",
+      "description": "Shuri witnesses his people's underwater civilisation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-talokan",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "shuri",
+        "wf-talokan"
+      ]
+    },
+    {
+      "id": "wf-evt-gift",
+      "type": "transfer",
+      "name": "Namor gives Shuri his mother's bracelet",
+      "description": "The gift connects Shuri to evidence about the Talokan plant.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-cavern",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "shuri",
+        "wf-bracelet"
+      ]
+    },
+    {
+      "id": "wf-evt-alliance",
+      "type": "proposal",
+      "name": "Namor proposes an alliance against the surface",
+      "description": "Namor seeks Wakanda's cooperation against surface nations.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "wf-cavern",
+      "evidence": "observed",
+      "participants": [
+        "wf-namor",
+        "shuri",
+        "riri-williams"
+      ]
+    }
+  ]
+}

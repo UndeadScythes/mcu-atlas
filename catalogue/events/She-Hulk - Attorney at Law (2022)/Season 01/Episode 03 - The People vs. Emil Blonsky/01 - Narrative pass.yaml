@@ -152,7 +152,7 @@
       "id": "sh-e3-wrecking-attack",
       "type": "combat",
       "name": "The Wrecking Crew attacks Jennifer",
-      "description": "The attackers attempt to obtain a blood sample but fail to penetrate her transformed skin.",
+      "description": "The Wrecking Crew attacks Jennifer and fails to penetrate her transformed skin. The initially presented blood-acquisition motive is not independently established after the narrative revision.",
       "universe": "sacred",
       "time": "2025",
       "location": "unknown",
@@ -162,7 +162,12 @@
         "sh-wrecking",
         "sh-wrecker",
         "sh-thunderball"
-      ]
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Retain the observed attack; do not assert the superseded blood plot as canonical motivation."
+        ]
+      }
     },
     {
       "id": "sh-e3-megan-client",

@@ -21,3 +21,7 @@ Water generally is distinct from its chemical formula H₂O, a method such as hy
 - An account of an occurrence is not the occurrence itself.
 
 Distinguish an occurrence, information describing it, its carriers (physical or digital artefacts, or memories), and editorial assessments of accuracy. Multiple carriers may convey the same information; conflicting accounts may have distinct information identities. Do not infer truth from agreement or the number of carriers. Where useful, record editorial assessments in descriptions or `metadata.editorialNotes`, without assigning machine-interpreted truth semantics until a concrete use case requires them. Do not invent information identities or equivalences where the evidence is insufficient.
+
+## Superseded narrative accounts
+
+Preserve previous versions as information about the narrative, not as alternate fictional histories. An initially depicted occurrence may lose its status as a historical assertion when the narrative is explicitly revised. Keep unchanged or independently corroborated facts, distinguish inference from observation, and do not invent replacement antecedents. For example, Jennifer's encounter with K.E.V.I.N. and the agreement to revise the finale are occurrences in an extra-narrative universe; Todd's discarded Hulk transformation is only described in the superseded narrative information record. Real-world retcons can be documented by the same informational pattern without inventing a fictional journey or cause. No automatic revision or branching semantics are implied.

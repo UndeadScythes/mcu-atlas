@@ -125,7 +125,7 @@
       "id": "sh-e9-final-confrontation",
       "type": "encounter",
       "name": "Jennifer confronts Todd",
-      "description": "In the final presented resolution Jennifer confronts Todd and chooses to pursue legal accountability.",
+      "description": "In the revised narrative, Jennifer confronts Todd in daylight and chooses legal accountability rather than violence. This is the canonical resolution under the agreed editorial convention.",
       "universe": "sacred",
       "time": "2025",
       "location": "sh-retreat",
@@ -134,7 +134,12 @@
         "jennifer-walters",
         "sh-todd",
         "sh-intelligencia"
-      ]
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Revised narrative following sh-meta-evt-narrative-revision; no chronological follows or physical timeline branch asserted across the narrative boundary."
+        ]
+      }
     },
     {
       "id": "sh-e9-todd-custody",

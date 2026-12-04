@@ -1,0 +1,146 @@
+{
+  "events": [
+    {
+      "id": "sh-meta-evt-leave-narrative",
+      "type": "journey",
+      "name": "Jennifer leaves the MCU narrative",
+      "description": "Jennifer rejects the initially presented climax, exits the depicted episode through a streaming interface and enters the fictional production environment. This journey is not an ordinary inter-universe or time journey.",
+      "universe": "sh-extra-narrative-universe",
+      "time": "unknown",
+      "calendar": "unknown",
+      "location": "sh-meta-studio",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-superseded-ending"
+      ]
+    },
+    {
+      "id": "sh-meta-evt-writers",
+      "type": "meeting",
+      "name": "Jennifer confronts the fictional production staff",
+      "description": "Jennifer asks the writers to change her ending and insists on speaking to the person responsible for the decisions.",
+      "universe": "sh-extra-narrative-universe",
+      "time": "unknown",
+      "calendar": "unknown",
+      "location": "sh-meta-studio",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters"
+      ],
+      "follows": [
+        "sh-meta-evt-leave-narrative"
+      ]
+    },
+    {
+      "id": "sh-meta-evt-kevin-access",
+      "type": "activity",
+      "name": "Jennifer reaches K.E.V.I.N.'s chamber",
+      "description": "Jennifer overcomes security in the fictional studio and reaches the artificial intelligence directing the narrative.",
+      "universe": "sh-extra-narrative-universe",
+      "time": "unknown",
+      "calendar": "unknown",
+      "location": "sh-kevin-chamber",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-kevin"
+      ],
+      "follows": [
+        "sh-meta-evt-writers"
+      ]
+    },
+    {
+      "id": "sh-meta-evt-kevin-introduction",
+      "type": "meeting",
+      "name": "Jennifer meets K.E.V.I.N.",
+      "description": "K.E.V.I.N. introduces itself as the decision-making entertainment algorithm and asks Jennifer to return to human form.",
+      "universe": "sh-extra-narrative-universe",
+      "time": "unknown",
+      "calendar": "unknown",
+      "location": "sh-kevin-chamber",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-kevin"
+      ],
+      "follows": [
+        "sh-meta-evt-kevin-access"
+      ]
+    },
+    {
+      "id": "sh-meta-evt-ending-argument",
+      "type": "conversation",
+      "name": "Jennifer argues for a different ending",
+      "description": "Jennifer argues that the spectacle and blood plot distract from her story, requesting that Todd's transformation and Bruce's intervention be removed, that Blonsky accept responsibility, that the climax occur in daylight and that Daredevil return.",
+      "universe": "sh-extra-narrative-universe",
+      "time": "unknown",
+      "calendar": "unknown",
+      "location": "sh-kevin-chamber",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-kevin",
+        "sh-superseded-ending"
+      ],
+      "follows": [
+        "sh-meta-evt-kevin-introduction"
+      ]
+    },
+    {
+      "id": "sh-meta-evt-narrative-revision",
+      "type": "narrative-revision",
+      "name": "K.E.V.I.N. revises Jennifer's narrative",
+      "description": "K.E.V.I.N. agrees to the requested changes and the revised ending is subsequently presented. The superseded sequence is preserved as meta-information only, not as a separate universe or historical branch. No assertion is made that each changed antecedent has a known replacement.",
+      "universe": "sh-extra-narrative-universe",
+      "time": "unknown",
+      "calendar": "unknown",
+      "location": "sh-kevin-chamber",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-kevin",
+        "sh-superseded-ending"
+      ],
+      "follows": [
+        "sh-meta-evt-ending-argument"
+      ]
+    },
+    {
+      "id": "sh-meta-evt-access-closure",
+      "type": "account",
+      "name": "K.E.V.I.N. tells Jennifer that further access is unavailable",
+      "description": "K.E.V.I.N. reports that the platform error permitting Jennifer's visit has been fixed; the permanence and mechanism of this restriction are not independently established.",
+      "universe": "sh-extra-narrative-universe",
+      "time": "unknown",
+      "calendar": "unknown",
+      "location": "sh-kevin-chamber",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-kevin"
+      ],
+      "follows": [
+        "sh-meta-evt-narrative-revision"
+      ]
+    },
+    {
+      "id": "sh-meta-evt-return-narrative",
+      "type": "journey",
+      "name": "Jennifer returns to the revised narrative",
+      "description": "Jennifer returns to the episode, which now presents the confrontation in daylight without Todd's Hulk transformation or Bruce's intervention.",
+      "universe": "sh-extra-narrative-universe",
+      "time": "unknown",
+      "calendar": "unknown",
+      "location": "sh-kevin-chamber",
+      "evidence": "observed",
+      "participants": [
+        "jennifer-walters",
+        "sh-kevin"
+      ],
+      "follows": [
+        "sh-meta-evt-access-closure"
+      ]
+    }
+  ]
+}

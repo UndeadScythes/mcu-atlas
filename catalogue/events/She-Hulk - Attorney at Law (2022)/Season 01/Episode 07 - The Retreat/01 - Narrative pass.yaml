@@ -109,18 +109,23 @@
     {
       "id": "sh-e7-josh-deception",
       "type": "activity",
-      "name": "Josh secretly accesses Jennifer's personal information",
-      "description": "A flashback depicts Josh accessing her phone and communicating with HulkKing after their date; whether the blood plot survives the finale's revision is deferred.",
+      "name": "Josh apparently obtains Jennifer's private information",
+      "description": "The initial narrative depicts Josh accessing Jennifer's phone and communicating with HulkKing after their date. The revised ending retains the privacy breach and Intelligencia's harassment, so Josh's specific involvement is retained only as an inference pending corroboration; the blood acquisition is not asserted as canonical history.",
       "universe": "sacred",
       "time": "2025",
       "location": "unknown",
-      "evidence": "observed",
+      "evidence": "inferred",
       "participants": [
         "sh-josh",
         "jennifer-walters",
         "sh-todd",
         "sh-intelligencia"
-      ]
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "The original blood-related account is retained as sh-superseded-ending. The revision's precise scope is not established."
+        ]
+      }
     }
   ]
 }

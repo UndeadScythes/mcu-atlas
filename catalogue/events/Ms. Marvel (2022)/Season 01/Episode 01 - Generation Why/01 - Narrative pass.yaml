@@ -1,0 +1,178 @@
+{
+  "events": [
+    {
+      "id": "mm-e1-driving-test",
+      "type": "activity",
+      "name": "Kamala fails her driving test",
+      "description": "Kamala damages the car during the test and returns to her family disappointed.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-muneeba"
+      ]
+    },
+    {
+      "id": "mm-e1-school-counsel",
+      "type": "meeting",
+      "name": "Kamala meets her school counsellor",
+      "description": "Wilson encourages her to think about her future rather than only her favourite superheroes.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-wilson"
+      ]
+    },
+    {
+      "id": "mm-e1-cosplay",
+      "type": "activity",
+      "name": "Kamala and Bruno prepare her Captain Marvel costume",
+      "description": "The friends plan to attend AvengerCon and enter the costume competition.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno"
+      ]
+    },
+    {
+      "id": "mm-e1-parcel",
+      "type": "transfer",
+      "name": "Kamala receives Sana's parcel",
+      "description": "A family parcel contains the bangle, which Muneeba dismisses as unimportant.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-sana",
+        "mm-muneeba",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e1-permission",
+      "type": "conversation",
+      "name": "Kamala asks permission to attend AvengerCon",
+      "description": "Her parents offer conditions she rejects, and the family argues.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-yusuf",
+        "mm-muneeba"
+      ]
+    },
+    {
+      "id": "mm-e1-sneak-out",
+      "type": "journey",
+      "name": "Kamala and Bruno secretly attend AvengerCon",
+      "description": "Kamala leaves home against her parents' wishes and travels to the convention with Bruno.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-avengercon",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e1-bangle-worn",
+      "type": "activity",
+      "name": "Kamala puts on the bangle",
+      "description": "Kamala adds the heirloom to her costume before the competition.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-avengercon",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e1-manifestation",
+      "type": "experience",
+      "name": "Kamala manifests hard-light constructs",
+      "description": "Kamala experiences an unusual vision and projects energy constructs that disrupt the event.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-avengercon",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e1-zoe-rescue",
+      "type": "rescue",
+      "name": "Kamala saves Zoe",
+      "description": "Kamala uses her newly manifested ability to catch Zoe during the chaos.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-avengercon",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-zoe"
+      ]
+    },
+    {
+      "id": "mm-e1-home-return",
+      "type": "journey",
+      "name": "Bruno helps Kamala return home",
+      "description": "Bruno accompanies Kamala away from the convention after the incident.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno"
+      ]
+    },
+    {
+      "id": "mm-e1-mother-reprimand",
+      "type": "conversation",
+      "name": "Muneeba confronts Kamala",
+      "description": "Muneeba discovers Kamala's absence and urges her to focus on her own life.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-muneeba"
+      ]
+    },
+    {
+      "id": "mm-e1-footage-review",
+      "type": "investigation",
+      "name": "Damage Control reviews AvengerCon footage",
+      "description": "Cleary and Deever identify a person with unusual abilities and initiate a search.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary",
+        "mm-deever",
+        "damage-control",
+        "mm-cosmic-video"
+      ]
+    }
+  ]
+}

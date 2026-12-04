@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "id": "mm-e2-training",
+      "type": "activity",
+      "name": "Kamala trains with Bruno",
+      "description": "Bruno helps Kamala practise making hard-light constructs.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e2-power-assessment",
+      "type": "account",
+      "name": "Bruno proposes that Kamala's powers originate within her",
+      "description": "Bruno's examination suggests the bangle activated an existing ability rather than supplying all of it.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e2-party",
+      "type": "meeting",
+      "name": "Kamala meets Kamran at Zoe's party",
+      "description": "Kamala befriends Kamran and begins spending time with him.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno",
+        "mm-nakia",
+        "mm-zoe",
+        "mm-kamran"
+      ]
+    },
+    {
+      "id": "mm-e2-driving-lesson",
+      "type": "activity",
+      "name": "Kamran helps Kamala practise driving",
+      "description": "Kamala spends time with Kamran instead of training with Bruno.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kamran"
+      ]
+    },
+    {
+      "id": "mm-e2-najma-vision",
+      "type": "experience",
+      "name": "Kamala sees an unfamiliar woman",
+      "description": "Kamala experiences a vision of Najma and seeks information about Aisha.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-najma",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e2-family-questions",
+      "type": "conversation",
+      "name": "Kamala questions her family about Aisha",
+      "description": "Muneeba and Sana are reluctant to discuss the family history.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-muneeba",
+        "mm-sana",
+        "mm-aisha"
+      ]
+    },
+    {
+      "id": "mm-e2-stars-account",
+      "type": "account",
+      "name": "Yusuf recounts Sana's reunion with Hasan",
+      "description": "Yusuf tells Kamala that young Sana found her father during Partition with the help of a trail of stars.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "mm-yusuf",
+        "kamala-khan",
+        "mm-sana",
+        "mm-hasan"
+      ]
+    },
+    {
+      "id": "mm-e2-zoe-questioning",
+      "type": "meeting",
+      "name": "Damage Control questions Zoe",
+      "description": "Agents question Zoe about the person who rescued her and begin targeting local communities.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary",
+        "mm-deever",
+        "mm-zoe",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e2-eid",
+      "type": "activity",
+      "name": "Kamala attends Eid celebrations",
+      "description": "Kamala joins the mosque community during the festival.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-mosque",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-nakia",
+        "mm-abdullah"
+      ]
+    },
+    {
+      "id": "mm-e2-boy-rescue",
+      "type": "rescue",
+      "name": "Kamala rescues a boy at the mosque",
+      "description": "Kamala uses her constructs to catch a child who falls from a balcony, although he is injured.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-mosque",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan"
+      ]
+    },
+    {
+      "id": "mm-e2-pursuit",
+      "type": "combat",
+      "name": "Damage Control pursues Kamala",
+      "description": "Deever's agents chase Kamala after the rescue.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-deever",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e2-kamran-rescue",
+      "type": "rescue",
+      "name": "Kamran helps Kamala escape",
+      "description": "Kamran picks Kamala up and introduces her to Najma, the woman from her vision.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kamran",
+        "mm-najma"
+      ]
+    }
+  ]
+}

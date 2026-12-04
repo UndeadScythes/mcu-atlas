@@ -1,0 +1,197 @@
+{
+  "events": [
+    {
+      "id": "mm-e4-arrival",
+      "type": "journey",
+      "name": "Kamala and Muneeba arrive in Karachi",
+      "description": "The pair reunites with Sana and their relatives.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-muneeba",
+        "mm-sana"
+      ]
+    },
+    {
+      "id": "mm-e4-sana-account",
+      "type": "account",
+      "name": "Sana discusses the bangle and their ancestry",
+      "description": "Sana explains her understanding of the family's unusual heritage and the train vision.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-sana-home",
+      "evidence": "observed",
+      "participants": [
+        "mm-sana",
+        "kamala-khan",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e4-station-search",
+      "type": "investigation",
+      "name": "Kamala investigates the railway station",
+      "description": "Kamala visits the station seeking clues to the recurring vision.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan"
+      ]
+    },
+    {
+      "id": "mm-e4-kareem-fight",
+      "type": "combat",
+      "name": "Kamala encounters Kareem",
+      "description": "Kareem initially mistakes Kamala for an adversary and confronts her.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kareem"
+      ]
+    },
+    {
+      "id": "mm-e4-dagger-base",
+      "type": "journey",
+      "name": "Kareem brings Kamala to the Red Daggers",
+      "description": "Kamala meets Waleed and learns about the group.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-red-dagger-base",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kareem",
+        "mm-waleed",
+        "mm-red-daggers"
+      ]
+    },
+    {
+      "id": "mm-e4-veil-account",
+      "type": "account",
+      "name": "Waleed explains the danger of opening the Veil",
+      "description": "Waleed describes the Noor dimension and warns that breaking the boundary would endanger the world.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-red-dagger-base",
+      "evidence": "observed",
+      "participants": [
+        "mm-waleed",
+        "kamala-khan",
+        "mm-veil",
+        "mm-noor"
+      ]
+    },
+    {
+      "id": "mm-e4-prison-break",
+      "type": "escape",
+      "name": "The Clandestines escape detention",
+      "description": "Najma and her companions break out of Damage Control custody.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-clandestines",
+        "mm-najma",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e4-kamran-abandoned",
+      "type": "decision",
+      "name": "Najma leaves Kamran behind",
+      "description": "Najma refuses to help Kamran escape after his earlier opposition to her plan.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-najma",
+        "mm-kamran"
+      ]
+    },
+    {
+      "id": "mm-e4-dagger-training",
+      "type": "activity",
+      "name": "Kamala trains with the Red Daggers",
+      "description": "Kamala practises using her powers and receives assistance from the group.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-red-dagger-base",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kareem",
+        "mm-waleed"
+      ]
+    },
+    {
+      "id": "mm-e4-karachi-attack",
+      "type": "combat",
+      "name": "The Clandestines attack the Red Daggers",
+      "description": "Najma's group locates Kamala and pursues her through Karachi.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "mm-clandestines",
+        "mm-najma",
+        "kamala-khan",
+        "mm-waleed",
+        "mm-kareem"
+      ]
+    },
+    {
+      "id": "mm-e4-waleed-death",
+      "type": "death",
+      "name": "Najma kills Waleed",
+      "description": "Waleed is fatally wounded while protecting Kamala and Kareem.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "mm-waleed",
+        "mm-najma"
+      ]
+    },
+    {
+      "id": "mm-e4-bangle-strike",
+      "type": "activity",
+      "name": "Najma strikes Kamala's bangle",
+      "description": "Najma's weapon contacts the bangle and Kamala is displaced to the Partition evacuation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "mm-najma",
+        "kamala-khan",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e4-past-arrival",
+      "type": "journey",
+      "name": "Kamala arrives at the Partition railway station",
+      "description": "Kamala finds herself among people attempting to leave during Partition; subsequent interaction establishes more than a passive vision.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bangle"
+      ]
+    }
+  ]
+}

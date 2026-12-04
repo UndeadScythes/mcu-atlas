@@ -1,0 +1,235 @@
+{
+  "events": [
+    {
+      "id": "mm-e3-temple-search",
+      "type": "activity",
+      "name": "Aisha and the Clandestines search a temple",
+      "description": "The group discovers a bangle on a severed arm in British-occupied India.",
+      "universe": "sacred",
+      "time": "1942",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-aisha",
+        "mm-najma",
+        "mm-clandestines",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e3-temple-collapse",
+      "type": "accident",
+      "name": "The group separates during the temple collapse",
+      "description": "The building is struck and Aisha leaves with the bangle.",
+      "universe": "sacred",
+      "time": "1942",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-aisha",
+        "mm-najma",
+        "mm-clandestines",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e3-clandestine-account",
+      "type": "account",
+      "name": "Najma explains the Clandestines' origin",
+      "description": "Najma says the group was exiled from the Noor dimension and asks Kamala to use the bangle to return them.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-najma",
+        "mm-kamran",
+        "mm-clandestines",
+        "mm-aisha",
+        "mm-noor",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e3-help-agreement",
+      "type": "agreement",
+      "name": "Kamala agrees to consider helping Najma",
+      "description": "Kamala offers assistance but seeks to understand the risks first.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-najma",
+        "mm-kamran"
+      ]
+    },
+    {
+      "id": "mm-e3-research",
+      "type": "investigation",
+      "name": "Bruno investigates interdimensional travel",
+      "description": "Bruno cautions Kamala about the energy and risks involved in opening a passage.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno"
+      ]
+    },
+    {
+      "id": "mm-e3-delay-request",
+      "type": "communication",
+      "name": "Kamala asks Kamran for more time",
+      "description": "Kamala asks to postpone the attempt until they understand how to proceed safely.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kamran"
+      ]
+    },
+    {
+      "id": "mm-e3-najma-decision",
+      "type": "decision",
+      "name": "Najma resolves to force Kamala's cooperation",
+      "description": "Najma rejects further delay and sets out with the Clandestines.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-najma",
+        "mm-clandestines"
+      ]
+    },
+    {
+      "id": "mm-e3-wedding",
+      "type": "activity",
+      "name": "Aamir marries Tyesha",
+      "description": "The Khan family celebrates Aamir and Tyesha's wedding.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-aamir",
+        "mm-tyesha",
+        "mm-muneeba",
+        "mm-yusuf",
+        "kamala-khan"
+      ]
+    },
+    {
+      "id": "mm-e3-warning",
+      "type": "communication",
+      "name": "Kamran warns Kamala at the wedding",
+      "description": "Kamran arrives to alert Kamala that the Clandestines are coming.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kamran"
+      ]
+    },
+    {
+      "id": "mm-e3-evacuation",
+      "type": "rescue",
+      "name": "Kamala clears the wedding venue",
+      "description": "Kamala helps trigger an evacuation to protect guests from the approaching threat.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-aamir",
+        "mm-tyesha"
+      ]
+    },
+    {
+      "id": "mm-e3-wedding-fight",
+      "type": "combat",
+      "name": "The Clandestines attack Kamala",
+      "description": "Najma's group confronts Kamala and her allies during the wedding disruption.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno",
+        "mm-kamran",
+        "mm-najma",
+        "mm-clandestines"
+      ]
+    },
+    {
+      "id": "mm-e3-train-vision",
+      "type": "experience",
+      "name": "Kamala sees a train during the confrontation",
+      "description": "Contact with the bangle during Najma's attack triggers a vision of a train.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-najma",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e3-arrests",
+      "type": "arrest",
+      "name": "Damage Control arrests the Clandestines",
+      "description": "Agents detain Najma's group and Kamran while Kamala escapes.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-clandestines",
+        "mm-najma",
+        "mm-kamran",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e3-nakia-discovery",
+      "type": "discovery",
+      "name": "Nakia discovers Kamala's powers",
+      "description": "Nakia sees Kamala using her abilities and learns her friend has concealed them.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-nakia"
+      ]
+    },
+    {
+      "id": "mm-e3-sana-call",
+      "type": "communication",
+      "name": "Sana asks Kamala to visit Karachi",
+      "description": "Sana says she also saw the train and urges Kamala and Muneeba to visit her.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-sana",
+        "kamala-khan",
+        "mm-muneeba"
+      ]
+    }
+  ]
+}

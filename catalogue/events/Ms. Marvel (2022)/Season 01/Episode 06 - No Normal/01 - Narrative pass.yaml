@@ -1,0 +1,307 @@
+{
+  "events": [
+    {
+      "id": "mm-e6-flight",
+      "type": "escape",
+      "name": "Bruno and Kamran flee Damage Control",
+      "description": "The pair evades pursuing agents after the explosion.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-bruno",
+        "mm-kamran",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e6-lockdown",
+      "type": "decision",
+      "name": "Deever orders a search for the fugitives",
+      "description": "Deever escalates the operation to locate the two young men.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-deever",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e6-family-disclosure",
+      "type": "conversation",
+      "name": "Kamala reveals her powers to the family",
+      "description": "Kamala discusses her abilities and discovers that her mother has already informed the family.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-muneeba",
+        "mm-yusuf",
+        "mm-aamir"
+      ]
+    },
+    {
+      "id": "mm-e6-costume",
+      "type": "transfer",
+      "name": "Muneeba gives Kamala her costume",
+      "description": "Kamala receives a suit inspired by her abilities and heritage.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-muneeba",
+        "mm-suit"
+      ]
+    },
+    {
+      "id": "mm-e6-mosque-refuge",
+      "type": "activity",
+      "name": "Kamran and Bruno seek help at the mosque",
+      "description": "The pair receives guidance and protection from the local community.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-mosque",
+      "evidence": "observed",
+      "participants": [
+        "mm-bruno",
+        "mm-kamran",
+        "mm-abdullah"
+      ]
+    },
+    {
+      "id": "mm-e6-school-plan",
+      "type": "meeting",
+      "name": "Kamala reunites with her friends at school",
+      "description": "Kamala, Bruno, Kamran, Nakia, Zoe and Aamir plan to delay the agents and escape.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno",
+        "mm-kamran",
+        "mm-nakia",
+        "mm-zoe",
+        "mm-aamir"
+      ]
+    },
+    {
+      "id": "mm-e6-mask",
+      "type": "transfer",
+      "name": "Bruno gives Kamala her mask",
+      "description": "Kamala receives the mask that completes her disguise.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bruno",
+        "mm-mask"
+      ]
+    },
+    {
+      "id": "mm-e6-zoe-broadcast",
+      "type": "publication",
+      "name": "Zoe publicises the confrontation",
+      "description": "Zoe uses social media to draw attention to the operation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "mm-zoe",
+        "kamala-khan",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e6-withdrawal-order",
+      "type": "communication",
+      "name": "Cleary orders Deever to withdraw",
+      "description": "Cleary instructs Deever to end the operation; she disregards the instruction.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary",
+        "mm-deever",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e6-school-raid",
+      "type": "combat",
+      "name": "Damage Control raids the school",
+      "description": "The agents enter the school while the group attempts to hinder them and escape.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "damage-control",
+        "mm-deever",
+        "kamala-khan",
+        "mm-bruno",
+        "mm-kamran",
+        "mm-nakia",
+        "mm-zoe",
+        "mm-aamir"
+      ]
+    },
+    {
+      "id": "mm-e6-najma-news",
+      "type": "disclosure",
+      "name": "Kamala tells Kamran about Najma",
+      "description": "Kamala informs Kamran of his mother's death during the confrontation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kamran",
+        "mm-najma"
+      ]
+    },
+    {
+      "id": "mm-e6-kamran-outburst",
+      "type": "experience",
+      "name": "Kamran loses control of his abilities",
+      "description": "Kamran's distress leads to a dangerous energy manifestation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "mm-kamran",
+        "kamala-khan"
+      ]
+    },
+    {
+      "id": "mm-e6-embiggen",
+      "type": "magic",
+      "name": "Kamala forms enlarged hard-light constructs",
+      "description": "Kamala uses her powers to defend Kamran and protect people from the escalating confrontation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kamran",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e6-kamran-escape",
+      "type": "rescue",
+      "name": "Kamala helps Kamran escape",
+      "description": "Kamala creates a route for Kamran and directs him towards Kareem's assistance.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-kamran",
+        "mm-kareem"
+      ]
+    },
+    {
+      "id": "mm-e6-community-protection",
+      "type": "rescue",
+      "name": "Bystanders protect Kamala",
+      "description": "Members of the community gather around Kamala, preventing her immediate detention.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-school",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e6-deever-removal",
+      "type": "decision",
+      "name": "Cleary removes Deever from the operation",
+      "description": "Cleary responds to her refusal to withdraw and the public consequences of the raid.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary",
+        "mm-deever",
+        "damage-control"
+      ]
+    },
+    {
+      "id": "mm-e6-red-dagger-refuge",
+      "type": "meeting",
+      "name": "Kamran reaches Kareem in Karachi",
+      "description": "Kamran is shown meeting Kareem after his escape.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "mm-kamran",
+        "mm-kareem"
+      ]
+    },
+    {
+      "id": "mm-e6-hero-name",
+      "type": "conversation",
+      "name": "Yusuf explains the meaning of Kamala's name",
+      "description": "Yusuf's explanation inspires Kamala to adopt the name Ms. Marvel.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "mm-yusuf",
+        "kamala-khan"
+      ]
+    },
+    {
+      "id": "mm-e6-mutation-account",
+      "type": "account",
+      "name": "Bruno reports a genetic difference in Kamala",
+      "description": "Bruno describes a mutation he identified while comparing Kamala's genes with her relatives; no further genetic mechanism is established here.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-bruno",
+        "kamala-khan"
+      ]
+    },
+    {
+      "id": "mm-e6-credits-displacement",
+      "type": "experience",
+      "name": "Kamala vanishes and Carol appears in her room",
+      "description": "Kamala's bangle activates and she disappears; Carol Danvers appears in the bedroom and reacts to the surroundings. The mechanism and Kamala's destination are not established by this production.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "carol-danvers",
+        "mm-bangle"
+      ]
+    }
+  ]
+}

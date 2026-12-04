@@ -1,0 +1,327 @@
+{
+  "events": [
+    {
+      "id": "mm-e5-aisha-refuge",
+      "type": "journey",
+      "name": "Aisha seeks refuge in a village",
+      "description": "Aisha flees pursuit and encounters Hasan in British-occupied India.",
+      "universe": "sacred",
+      "time": "1942",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-aisha",
+        "mm-hasan"
+      ]
+    },
+    {
+      "id": "mm-e5-hasan-shelter",
+      "type": "rescue",
+      "name": "Hasan offers Aisha shelter",
+      "description": "Hasan provides food and a place to rest, beginning their relationship.",
+      "universe": "sacred",
+      "time": "1942",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-hasan",
+        "mm-aisha"
+      ]
+    },
+    {
+      "id": "mm-e5-family-formation",
+      "type": "activity",
+      "name": "Aisha and Hasan form a family",
+      "description": "Their relationship develops and they become Sana's parents.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-aisha",
+        "mm-hasan",
+        "mm-sana"
+      ]
+    },
+    {
+      "id": "mm-e5-sana-birth",
+      "type": "birth",
+      "name": "Sana is born",
+      "description": "Aisha and Hasan have a daughter during the years preceding Partition.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-sana",
+        "mm-aisha",
+        "mm-hasan"
+      ]
+    },
+    {
+      "id": "mm-e5-najma-finds-aisha",
+      "type": "encounter",
+      "name": "Najma locates Aisha again",
+      "description": "Najma demands that Aisha retrieve the bangle and rejoin the Clandestines.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-najma",
+        "mm-aisha",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e5-partition-flight",
+      "type": "journey",
+      "name": "Aisha and Hasan flee towards Pakistan",
+      "description": "The family attempts to leave amid the upheaval of Partition.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "mm-aisha",
+        "mm-hasan",
+        "mm-sana"
+      ]
+    },
+    {
+      "id": "mm-e5-bangle-transfer",
+      "type": "transfer",
+      "name": "Aisha entrusts the bangle to Sana",
+      "description": "Aisha places the bangle on her daughter before separating from the family.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "mm-aisha",
+        "mm-sana",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e5-aisha-stabbed",
+      "type": "injury",
+      "name": "Najma fatally wounds Aisha",
+      "description": "Najma attacks Aisha when she refuses to cooperate.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "mm-najma",
+        "mm-aisha"
+      ]
+    },
+    {
+      "id": "mm-e5-sana-separated",
+      "type": "activity",
+      "name": "Sana becomes separated from Hasan",
+      "description": "The evacuation crowd separates father and daughter.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "mm-sana",
+        "mm-hasan"
+      ]
+    },
+    {
+      "id": "mm-e5-aisha-meets-kamala",
+      "type": "meeting",
+      "name": "Kamala encounters her dying great-grandmother",
+      "description": "Aisha asks Kamala to help Sana and gives her the family photograph.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-aisha",
+        "mm-sana",
+        "mm-photo"
+      ]
+    },
+    {
+      "id": "mm-e5-aisha-death",
+      "type": "death",
+      "name": "Aisha dies at the station",
+      "description": "Aisha dies following Najma's attack.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "mm-aisha"
+      ]
+    },
+    {
+      "id": "mm-e5-trail-of-stars",
+      "type": "rescue",
+      "name": "Kamala creates the trail of stars for Sana",
+      "description": "Kamala uses hard-light constructs to guide Sana through the crowd towards Hasan, fulfilling the account previously related by Yusuf.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-sana",
+        "mm-hasan",
+        "mm-bangle"
+      ]
+    },
+    {
+      "id": "mm-e5-reunion",
+      "type": "meeting",
+      "name": "Sana reunites with Hasan",
+      "description": "Sana reaches her father with Kamala's assistance.",
+      "universe": "sacred",
+      "time": "1947",
+      "location": "mm-partition-station",
+      "evidence": "observed",
+      "participants": [
+        "mm-sana",
+        "mm-hasan",
+        "kamala-khan"
+      ]
+    },
+    {
+      "id": "mm-e5-return-present",
+      "type": "journey",
+      "name": "Kamala returns to contemporary Karachi",
+      "description": "Kamala returns from the historical encounter to the opened Veil.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bangle",
+        "mm-veil"
+      ]
+    },
+    {
+      "id": "mm-e5-veil-open",
+      "type": "magic",
+      "name": "The Veil of Noor opens",
+      "description": "The strike on the bangle has opened a dangerous passage that destroys a Clandestine attempting to enter.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "mm-veil",
+        "mm-bangle",
+        "mm-clandestines"
+      ]
+    },
+    {
+      "id": "mm-e5-najma-choice",
+      "type": "decision",
+      "name": "Kamala persuades Najma to reconsider",
+      "description": "Kamala appeals to Najma's concern for Kamran, urging her to close the opening.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-najma",
+        "mm-kamran"
+      ]
+    },
+    {
+      "id": "mm-e5-najma-sacrifice",
+      "type": "death",
+      "name": "Najma sacrifices herself to close the Veil",
+      "description": "Najma enters the opening and is destroyed as it closes.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "mm-najma",
+        "mm-veil"
+      ]
+    },
+    {
+      "id": "mm-e5-kamran-manifestation",
+      "type": "experience",
+      "name": "Kamran manifests new abilities",
+      "description": "Kamran develops energy-based abilities in a sequence associated with Najma's final action; the exact transmission mechanism is not established.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-jersey-city",
+      "evidence": "observed",
+      "participants": [
+        "mm-kamran",
+        "mm-najma"
+      ]
+    },
+    {
+      "id": "mm-e5-family-reunion",
+      "type": "meeting",
+      "name": "Muneeba and Sana find Kamala",
+      "description": "Muneeba accepts the reality of Kamala's powers and the family reconnects.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-muneeba",
+        "mm-sana"
+      ]
+    },
+    {
+      "id": "mm-e5-photo-gift",
+      "type": "transfer",
+      "name": "Kamala gives Sana the photograph",
+      "description": "Kamala returns the photograph from her historical encounter to Sana.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-karachi",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-sana",
+        "mm-photo"
+      ]
+    },
+    {
+      "id": "mm-e5-kamran-shelter",
+      "type": "meeting",
+      "name": "Kamran seeks refuge with Bruno",
+      "description": "Kamran approaches Bruno after escaping custody.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-circle-q",
+      "evidence": "observed",
+      "participants": [
+        "mm-kamran",
+        "mm-bruno"
+      ]
+    },
+    {
+      "id": "mm-e5-drone-attack",
+      "type": "combat",
+      "name": "Damage Control attacks Bruno's residence",
+      "description": "A drone targets the pair and an explosion destroys the shop after Kamran responds with his powers.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mm-circle-q",
+      "evidence": "observed",
+      "participants": [
+        "mm-kamran",
+        "mm-bruno",
+        "damage-control"
+      ]
+    }
+  ]
+}

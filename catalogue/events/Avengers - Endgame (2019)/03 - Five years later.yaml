@@ -1,0 +1,140 @@
+{
+  "events": [
+    {
+      "id": "eg-rogers-support-group",
+      "type": "meeting",
+      "name": "Rogers leads a support group",
+      "description": "Rogers encourages survivors to continue their lives while acknowledging the losses caused by the Snap.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers"
+      ]
+    },
+    {
+      "id": "eg-romanoff-coordination",
+      "type": "communication",
+      "name": "Romanoff coordinates surviving heroes",
+      "description": "Romanoff maintains contact with allies working across Earth and space and learns of Barton's activities.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "natasha-romanoff",
+        "carol-danvers",
+        "rocket",
+        "nebula",
+        "james-rhodes",
+        "rag-valkyrie"
+      ]
+    },
+    {
+      "id": "eg-van-activation",
+      "type": "activation",
+      "name": "Rat activates the quantum tunnel",
+      "description": "A rat moves across the stored van's controls, causing the tunnel to operate and enabling Scott's return.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-storage-facility",
+      "evidence": "observed",
+      "participants": [
+        "amw-van",
+        "amw-mini-tunnel"
+      ]
+    },
+    {
+      "id": "eg-lang-return",
+      "type": "arrival",
+      "name": "Scott Lang escapes the Quantum Realm",
+      "description": "Scott emerges from the van after experiencing only about five hours, despite five years having elapsed outside.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-storage-facility",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "amw-van",
+        "amw-mini-tunnel",
+        "quantum-realm"
+      ],
+      "follows": [
+        "eg-van-activation",
+        "amw-scott-stranding"
+      ]
+    },
+    {
+      "id": "eg-lang-memorial",
+      "type": "investigation",
+      "name": "Lang searches the memorial",
+      "description": "Scott finds his own name among the missing and urgently searches for Cassie.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-memorial",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "follows": [
+        "eg-lang-return"
+      ]
+    },
+    {
+      "id": "eg-cassie-reunion",
+      "type": "meeting",
+      "name": "Scott reunites with Cassie",
+      "description": "Scott discovers that his daughter survived and has grown older in his absence.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "cassie-lang"
+      ],
+      "follows": [
+        "eg-lang-memorial"
+      ]
+    },
+    {
+      "id": "eg-lang-compound-arrival",
+      "type": "arrival",
+      "name": "Lang reaches the Avengers Compound",
+      "description": "Scott surprises Rogers and Romanoff, who believed him missing.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "steve-rogers",
+        "natasha-romanoff"
+      ],
+      "follows": [
+        "eg-cassie-reunion"
+      ]
+    },
+    {
+      "id": "eg-time-heist-proposal",
+      "type": "proposal",
+      "name": "Lang proposes retrieving Stones from the past",
+      "description": "Scott describes the unequal elapsed times and suggests using the Quantum Realm to reach earlier Stone locations.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "steve-rogers",
+        "natasha-romanoff",
+        "quantum-realm"
+      ],
+      "follows": [
+        "eg-lang-compound-arrival"
+      ]
+    }
+  ]
+}

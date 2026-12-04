@@ -1,0 +1,360 @@
+{
+  "events": [
+    {
+      "id": "eg-heist-return",
+      "type": "arrival",
+      "name": "Time-heist teams return",
+      "description": "The travellers regroup with six borrowed Stones; Barton returns without Romanoff and the local Nebula arrives in place of her counterpart.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "bruce-banner",
+        "scott-lang",
+        "thor-odinson",
+        "rocket",
+        "clint-barton",
+        "james-rhodes",
+        "eg-2014-nebula",
+        "eg-2012-mind-stone",
+        "eg-2012-time-stone",
+        "eg-1970-space-stone",
+        "eg-2013-reality-stone",
+        "eg-2014-power-stone",
+        "eg-2014-soul-stone",
+        "eg-2013-mjolnir",
+        "eg-time-platform"
+      ],
+      "follows": [
+        "eg-heist-departure"
+      ],
+      "notes": "Arrival grouped in Sacred Timeline 2023; branch counterpart IDs retain their origins. No cross-universe follows ordering inferred."
+    },
+    {
+      "id": "eg-romanoff-loss",
+      "type": "reaction",
+      "name": "Avengers mourn Romanoff",
+      "description": "Barton explains the sacrifice and the team confronts Natasha's loss before proceeding with their mission.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "steve-rogers",
+        "bruce-banner",
+        "thor-odinson",
+        "tony-stark"
+      ],
+      "follows": [
+        "eg-heist-return"
+      ]
+    },
+    {
+      "id": "eg-gauntlet-manufacture",
+      "type": "creation",
+      "name": "Avengers build the Nano Gauntlet",
+      "description": "Stark, Banner and Rocket construct a device to wield the borrowed Stones.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "rocket",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-heist-return"
+      ]
+    },
+    {
+      "id": "eg-mind-unhousing",
+      "type": "decoupling",
+      "name": "Borrowed Mind Stone leaves its sceptre",
+      "description": "The local Stone must be removed from the sceptre before being mounted in the Nano Gauntlet; exact extraction not depicted.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-2012-loki-sceptre",
+        "eg-2012-mind-stone"
+      ],
+      "follows": [
+        "eg-heist-return"
+      ],
+      "version": 1,
+      "parent": "eg-2012-loki-sceptre",
+      "child": "eg-2012-mind-stone"
+    },
+    {
+      "id": "eg-space-unhousing",
+      "type": "decoupling",
+      "name": "Borrowed Space Stone leaves its cube",
+      "description": "The 1970 Stone is removed from its cube before installation; precise handling is not depicted.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-1970-tesseract",
+        "eg-1970-space-stone"
+      ],
+      "follows": [
+        "eg-heist-return"
+      ],
+      "version": 1,
+      "parent": "eg-1970-tesseract",
+      "child": "eg-1970-space-stone"
+    },
+    {
+      "id": "eg-power-unhousing",
+      "type": "decoupling",
+      "name": "Borrowed Power Stone leaves its Orb",
+      "description": "The Stone retrieved from Morag is removed from its Orb before installation; exact extraction not depicted.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-2014-power-stone-orb",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-heist-return"
+      ],
+      "version": 1,
+      "parent": "eg-2014-power-stone-orb",
+      "child": "eg-2014-power-stone"
+    },
+    {
+      "id": "eg-mind-mount",
+      "type": "combination",
+      "name": "Mind Stone mounted in Nano Gauntlet",
+      "description": "The borrowed Mind Stone is seated in the newly constructed gauntlet.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2012-mind-stone"
+      ],
+      "follows": [
+        "eg-gauntlet-manufacture",
+        "eg-mind-unhousing"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2012-mind-stone"
+    },
+    {
+      "id": "eg-space-mount",
+      "type": "combination",
+      "name": "Space Stone mounted in Nano Gauntlet",
+      "description": "The borrowed 1970 Space Stone is seated in the gauntlet.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-1970-space-stone"
+      ],
+      "follows": [
+        "eg-gauntlet-manufacture",
+        "eg-space-unhousing"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-1970-space-stone"
+    },
+    {
+      "id": "eg-power-mount",
+      "type": "combination",
+      "name": "Power Stone mounted in Nano Gauntlet",
+      "description": "The borrowed Power Stone is seated in the gauntlet.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-gauntlet-manufacture",
+        "eg-power-unhousing"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2014-power-stone"
+    },
+    {
+      "id": "eg-time-mount",
+      "type": "combination",
+      "name": "Time Stone mounted in Nano Gauntlet",
+      "description": "The Stone lent by the Ancient One is seated in the gauntlet.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2012-time-stone"
+      ],
+      "follows": [
+        "eg-gauntlet-manufacture"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2012-time-stone"
+    },
+    {
+      "id": "eg-reality-mount",
+      "type": "combination",
+      "name": "Reality Stone mounted in Nano Gauntlet",
+      "description": "The extracted Aether is present in solid Stone form in the gauntlet.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2013-reality-stone"
+      ],
+      "follows": [
+        "eg-gauntlet-manufacture"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2013-reality-stone"
+    },
+    {
+      "id": "eg-soul-mount",
+      "type": "combination",
+      "name": "Soul Stone mounted in Nano Gauntlet",
+      "description": "The Stone acquired after Romanoff's sacrifice is seated in the gauntlet.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-gauntlet-manufacture"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2014-soul-stone"
+    },
+    {
+      "id": "eg-banner-selection",
+      "type": "decision",
+      "name": "Banner volunteers to wield the Stones",
+      "description": "Banner argues that his resistance to gamma radiation gives him the best chance of surviving the activation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "thor-odinson",
+        "tony-stark",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-mind-mount",
+        "eg-space-mount",
+        "eg-power-mount",
+        "eg-time-mount",
+        "eg-reality-mount",
+        "eg-soul-mount"
+      ]
+    },
+    {
+      "id": "eg-restoration-snap",
+      "type": "activation",
+      "name": "Banner reverses the Snap's disappearances",
+      "description": "Banner activates the borrowed Stones intending to restore the missing people without undoing the intervening five years.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "eg-nano-gauntlet",
+        "eg-2012-mind-stone",
+        "eg-2012-time-stone",
+        "eg-1970-space-stone",
+        "eg-2013-reality-stone",
+        "eg-2014-power-stone",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-banner-selection"
+      ]
+    },
+    {
+      "id": "eg-banner-injury",
+      "type": "injury",
+      "name": "Banner is injured by the gauntlet",
+      "description": "The activation severely injures Banner's arm, but he survives and the gauntlet falls away.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-laura-return",
+      "type": "restoration",
+      "name": "Laura Barton returns",
+      "description": "Clint receives a telephone call from Laura after the activation, confirming that she has returned.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "aou-laura-barton"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "eg-laura-disappearance"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-wildlife-return",
+      "type": "observation",
+      "name": "Lang observes signs of returning wildlife",
+      "description": "Scott notices birds outside the compound, providing an early indication that the restoration succeeded.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang"
+      ],
+      "follows": [
+        "eg-restoration-snap"
+      ]
+    }
+  ]
+}

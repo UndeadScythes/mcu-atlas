@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "eg-stark-recrimination",
+      "type": "discussion",
+      "name": "Stark confronts Rogers",
+      "description": "The exhausted Stark expresses anger about the Avengers' earlier disagreements and collapse before receiving medical care.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers"
+      ],
+      "follows": [
+        "eg-benatar-earth-arrival"
+      ]
+    },
+    {
+      "id": "eg-thanos-location",
+      "type": "investigation",
+      "name": "Avengers locate Thanos",
+      "description": "Rocket identifies a second burst of Stone energy, and Nebula identifies Thanos's intended retirement destination.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "nebula",
+        "thanos"
+      ],
+      "follows": [
+        "eg-benatar-earth-arrival"
+      ]
+    },
+    {
+      "id": "eg-retreat-mission",
+      "type": "journey",
+      "name": "Avengers depart for Thanos's retreat",
+      "description": "The team hopes to recover the Stones and reverse the Snap.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "steve-rogers",
+        "natasha-romanoff",
+        "bruce-banner",
+        "thor-odinson",
+        "james-rhodes",
+        "rocket",
+        "nebula",
+        "iw-benatar"
+      ],
+      "follows": [
+        "eg-thanos-location"
+      ]
+    },
+    {
+      "id": "eg-retreat-assault",
+      "type": "combat",
+      "name": "Avengers capture Thanos",
+      "description": "The team surprises the weakened Thanos and Thor cuts off his gauntlet-bearing arm.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "iw-thanos-retreat",
+      "evidence": "observed",
+      "participants": [
+        "thanos",
+        "thor-odinson",
+        "carol-danvers",
+        "nebula",
+        "bruce-banner",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "eg-retreat-mission"
+      ]
+    },
+    {
+      "id": "eg-stones-absence",
+      "type": "discovery",
+      "name": "Avengers discover the Stones are absent",
+      "description": "The gauntlet is empty, thwarting the attempt to recover the original Stones.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "iw-thanos-retreat",
+      "evidence": "observed",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet",
+        "steve-rogers",
+        "rocket"
+      ],
+      "follows": [
+        "eg-retreat-assault"
+      ]
+    },
+    {
+      "id": "eg-stone-destruction-account",
+      "type": "account",
+      "name": "Thanos reports destroying the Stones",
+      "description": "Thanos says he used the Stones against themselves to prevent his action from being reversed, leaving him severely injured.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "iw-thanos-retreat",
+      "evidence": "observed",
+      "participants": [
+        "thanos",
+        "space-stone",
+        "mind-stone",
+        "reality-stone",
+        "time-stone",
+        "power-stone",
+        "soul-stone"
+      ],
+      "follows": [
+        "eg-stones-absence"
+      ],
+      "notes": "Thanos's account does not establish whether the Stones cease to exist at a metaphysical level, nor the exact date or physical mechanism."
+    },
+    {
+      "id": "eg-thanos-death",
+      "type": "death",
+      "name": "Thor kills Thanos",
+      "description": "Thor decapitates the defeated Thanos after learning that the original Stones cannot be recovered.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "iw-thanos-retreat",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "thanos"
+      ],
+      "follows": [
+        "eg-stone-destruction-account"
+      ]
+    }
+  ]
+}

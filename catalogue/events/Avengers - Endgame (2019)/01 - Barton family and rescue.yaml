@@ -1,0 +1,202 @@
+{
+  "events": [
+    {
+      "id": "eg-barton-archery",
+      "type": "activity",
+      "name": "Barton teaches Lila archery",
+      "description": "Clint spends time with his family shortly before the Snap's effects reach them.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "aou-lila-barton",
+        "aou-laura-barton",
+        "aou-cooper-barton",
+        "aou-nathaniel-barton"
+      ]
+    },
+    {
+      "id": "eg-lila-disappearance",
+      "type": "disappearance",
+      "name": "Lila disappears",
+      "description": "Lila vanishes while Clint is briefly distracted; he finds no trace of her.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "aou-lila-barton",
+        "clint-barton"
+      ],
+      "follows": [
+        "eg-barton-archery"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ],
+      "relationshipEvidence": "inferred"
+    },
+    {
+      "id": "eg-laura-disappearance",
+      "type": "disappearance",
+      "name": "Laura disappears",
+      "description": "Clint finds his wife missing with the rest of the family.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "aou-laura-barton",
+        "clint-barton"
+      ],
+      "follows": [
+        "eg-barton-archery"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ],
+      "relationshipEvidence": "inferred",
+      "notes": "Absence established by Clint's search; precise moment not shown."
+    },
+    {
+      "id": "eg-cooper-disappearance",
+      "type": "disappearance",
+      "name": "Cooper disappears",
+      "description": "Clint finds his son missing during the family's disappearance.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "aou-cooper-barton",
+        "clint-barton"
+      ],
+      "follows": [
+        "eg-barton-archery"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ],
+      "relationshipEvidence": "inferred",
+      "notes": "Absence established by Clint's search; precise moment not shown."
+    },
+    {
+      "id": "eg-nathaniel-disappearance",
+      "type": "disappearance",
+      "name": "Nathaniel disappears",
+      "description": "Clint finds his youngest son missing during the family's disappearance.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "aou-nathaniel-barton",
+        "clint-barton"
+      ],
+      "follows": [
+        "eg-barton-archery"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ],
+      "relationshipEvidence": "inferred",
+      "notes": "Absence established by Clint's search; precise moment not shown."
+    },
+    {
+      "id": "eg-benatar-stranding",
+      "type": "episode",
+      "name": "Stark and Nebula stranded in space",
+      "description": "The survivors from Titan are aboard the disabled Benatar with dwindling supplies.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "iw-benatar",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "nebula",
+        "iw-benatar"
+      ],
+      "follows": [
+        "iw-titan-aftermath"
+      ]
+    },
+    {
+      "id": "eg-stark-farewell",
+      "type": "recording",
+      "name": "Stark records a farewell to Pepper",
+      "description": "Expecting to die when supplies run out, Stark records a message on his helmet.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "iw-benatar",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "iw-nanotech-armour"
+      ],
+      "follows": [
+        "eg-benatar-stranding"
+      ]
+    },
+    {
+      "id": "eg-nebula-care",
+      "type": "assistance",
+      "name": "Nebula cares for Stark",
+      "description": "Nebula shares their remaining resources and helps Stark as his condition deteriorates.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "iw-benatar",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "tony-stark"
+      ],
+      "follows": [
+        "eg-benatar-stranding"
+      ]
+    },
+    {
+      "id": "eg-danvers-rescue",
+      "type": "rescue",
+      "name": "Danvers rescues the Benatar",
+      "description": "Carol finds the drifting ship and brings it to Earth after the survivors have spent weeks in space.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "tony-stark",
+        "nebula",
+        "iw-benatar"
+      ],
+      "follows": [
+        "eg-stark-farewell"
+      ]
+    },
+    {
+      "id": "eg-benatar-earth-arrival",
+      "type": "arrival",
+      "name": "Benatar arrives at the Avengers Compound",
+      "description": "Carol delivers the ship and the survivors reunite with their allies.",
+      "time": "2018",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "tony-stark",
+        "nebula",
+        "iw-benatar",
+        "steve-rogers",
+        "pepper-potts",
+        "rocket"
+      ],
+      "follows": [
+        "eg-danvers-rescue"
+      ]
+    }
+  ]
+}

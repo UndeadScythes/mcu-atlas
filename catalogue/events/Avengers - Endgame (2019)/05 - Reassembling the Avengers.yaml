@@ -1,0 +1,233 @@
+{
+  "events": [
+    {
+      "id": "eg-rocket-nebula-arrival",
+      "type": "arrival",
+      "name": "Rocket and Nebula return",
+      "description": "The two Guardians arrive to assist with the time heist.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "nebula",
+        "iw-benatar"
+      ],
+      "follows": [
+        "eg-stark-reconciliation"
+      ]
+    },
+    {
+      "id": "eg-thor-recruitment",
+      "type": "meeting",
+      "name": "Banner and Rocket recruit Thor",
+      "description": "The pair visit New Asgard and persuade the withdrawn Thor to join the mission despite his grief and fear of failure.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "bruce-banner",
+        "rocket",
+        "rag-valkyrie",
+        "korg",
+        "miek"
+      ],
+      "follows": [
+        "eg-rocket-nebula-arrival"
+      ]
+    },
+    {
+      "id": "eg-barton-vigilantism",
+      "type": "combat",
+      "name": "Barton attacks criminals in Tokyo",
+      "description": "Clint, operating as a vigilante after losing his family, defeats a group of criminals.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-tokyo",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton"
+      ]
+    },
+    {
+      "id": "eg-romanoff-barton-reunion",
+      "type": "meeting",
+      "name": "Romanoff recruits Barton",
+      "description": "Natasha finds Clint and offers a possible way to recover his family.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-tokyo",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "follows": [
+        "eg-barton-vigilantism",
+        "eg-time-heist-proposal"
+      ]
+    },
+    {
+      "id": "eg-platform-development",
+      "type": "development",
+      "name": "Avengers prepare the quantum platform",
+      "description": "The team develops the machinery and navigation equipment needed for controlled journeys.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "bruce-banner",
+        "rocket",
+        "eg-time-platform",
+        "eg-time-gps"
+      ],
+      "follows": [
+        "eg-stark-reconciliation"
+      ]
+    },
+    {
+      "id": "eg-particle-limits",
+      "type": "discussion",
+      "name": "Lang explains the limited particle supply",
+      "description": "Scott warns that their remaining Pym particles permit only restricted journeys and tests.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "pym-particles"
+      ],
+      "follows": [
+        "eg-platform-development"
+      ]
+    },
+    {
+      "id": "eg-time-travel-explanation",
+      "type": "account",
+      "name": "Banner explains his time-travel hypothesis",
+      "description": "Banner argues that changing a visited past cannot rewrite the travellers' original history.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "scott-lang",
+        "james-rhodes",
+        "nebula"
+      ],
+      "follows": [
+        "eg-particle-limits"
+      ]
+    },
+    {
+      "id": "eg-barton-test-departure",
+      "type": "departure",
+      "name": "Barton volunteers for the time-travel test",
+      "description": "Clint uses the platform and navigation equipment to visit his family home before the Snap.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "eg-time-platform",
+        "eg-time-gps"
+      ],
+      "follows": [
+        "eg-time-travel-explanation"
+      ]
+    },
+    {
+      "id": "eg-barton-test-return",
+      "type": "arrival",
+      "name": "Barton returns with a baseball glove",
+      "description": "The platform retrieves Clint with a physical object from the visited past, demonstrating successful travel.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "eg-test-glove",
+        "eg-time-platform"
+      ],
+      "follows": [
+        "eg-barton-test-departure"
+      ]
+    },
+    {
+      "id": "eg-stone-research",
+      "type": "investigation",
+      "name": "Avengers identify historical Stone locations",
+      "description": "The team compares earlier encounters and determines where all six Stones can be obtained across several destinations.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "nebula",
+        "tony-stark",
+        "natasha-romanoff",
+        "bruce-banner",
+        "steve-rogers",
+        "scott-lang"
+      ],
+      "follows": [
+        "eg-barton-test-return"
+      ]
+    },
+    {
+      "id": "eg-heist-plan",
+      "type": "planning",
+      "name": "Avengers assign the time-heist teams",
+      "description": "Three teams prepare to visit New York, Asgard and Morag, with Barton and Romanoff continuing to Vormir.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "avengers",
+        "eg-time-platform",
+        "eg-time-gps"
+      ],
+      "follows": [
+        "eg-stone-research"
+      ]
+    },
+    {
+      "id": "eg-heist-departure",
+      "type": "departure",
+      "name": "Time-heist teams depart",
+      "description": "The ten travellers leave 2023 using the platform and quantum equipment to retrieve historical counterparts of the Stones.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "bruce-banner",
+        "scott-lang",
+        "thor-odinson",
+        "rocket",
+        "clint-barton",
+        "natasha-romanoff",
+        "nebula",
+        "james-rhodes",
+        "eg-time-platform"
+      ],
+      "follows": [
+        "eg-heist-plan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "events": [
+    {
+      "id": "eg-stark-recording-playback",
+      "type": "communication",
+      "name": "Stark's family views his farewell recording",
+      "description": "Tony's pre-mission message is played to his family and friends after his death.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-stark-lakeside-home",
+      "evidence": "observed",
+      "participants": [
+        "eg-tony-recording",
+        "tony-stark",
+        "pepper-potts",
+        "eg-morgan-stark",
+        "steve-rogers"
+      ],
+      "follows": [
+        "eg-stark-death"
+      ]
+    },
+    {
+      "id": "eg-stark-memorial",
+      "type": "memorial",
+      "name": "Friends gather to remember Stark",
+      "description": "The surviving and restored allies attend a memorial at the Stark home, where Pepper places a tribute on the water.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-stark-lakeside-home",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "eg-morgan-stark",
+        "steve-rogers",
+        "bruce-banner",
+        "thor-odinson",
+        "clint-barton",
+        "james-rhodes",
+        "nick-fury",
+        "maria-hill",
+        "hank-pym",
+        "janet-van-dyne",
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "eg-stark-death"
+      ]
+    },
+    {
+      "id": "eg-barton-family-reunion",
+      "type": "meeting",
+      "name": "Barton reunites with his restored family",
+      "description": "Clint is reunited with Laura and their children after the restoration.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "aou-laura-barton",
+        "aou-lila-barton",
+        "aou-cooper-barton",
+        "aou-nathaniel-barton"
+      ],
+      "follows": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-parker-school-return",
+      "type": "meeting",
+      "name": "Peter reunites with Ned at school",
+      "description": "Peter returns to school after his restoration and embraces Ned.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ned-leeds"
+      ],
+      "follows": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-wakanda-reunion",
+      "type": "meeting",
+      "name": "T'Challa reunites with his family",
+      "description": "The restored T'Challa stands with his family in Wakanda after the battle.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "wakanda",
+      "evidence": "observed",
+      "participants": [
+        "tchalla",
+        "shuri"
+      ],
+      "follows": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-valkyrie-succession",
+      "type": "appointment",
+      "name": "Thor entrusts New Asgard to Valkyrie",
+      "description": "Thor chooses to leave the settlement and asks Valkyrie to lead its people.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "rag-valkyrie",
+        "eg-new-asgard"
+      ],
+      "follows": [
+        "eg-stark-death"
+      ]
+    },
+    {
+      "id": "eg-thor-guardians-departure",
+      "type": "departure",
+      "name": "Thor departs with the Guardians",
+      "description": "Thor joins the surviving Guardians aboard the Benatar as they prepare to travel again.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "iw-benatar",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "peter-quill",
+        "drax",
+        "mantis",
+        "gotg-potted-sapling",
+        "nebula",
+        "iw-benatar"
+      ],
+      "follows": [
+        "eg-valkyrie-succession"
+      ]
+    },
+    {
+      "id": "eg-quill-search",
+      "type": "investigation",
+      "name": "Quill searches for the alternate Gamora",
+      "description": "Quill looks at information concerning the missing Gamora while aboard the ship; her destination is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "iw-benatar",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "eg-2014-gamora",
+        "iw-benatar"
+      ],
+      "follows": [
+        "eg-stark-death"
+      ]
+    }
+  ]
+}

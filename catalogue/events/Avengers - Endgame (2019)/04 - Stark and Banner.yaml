@@ -1,0 +1,183 @@
+{
+  "events": [
+    {
+      "id": "eg-morgan-helmet",
+      "type": "activity",
+      "name": "Morgan plays with the Rescue helmet",
+      "description": "Tony finds Morgan wearing the helmet of armour he is preparing for Pepper.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-stark-lakeside-home",
+      "evidence": "observed",
+      "participants": [
+        "eg-morgan-stark",
+        "tony-stark",
+        "eg-rescue-armour"
+      ]
+    },
+    {
+      "id": "eg-stark-consultation",
+      "type": "meeting",
+      "name": "Avengers ask Stark for help",
+      "description": "Rogers, Romanoff and Lang explain their plan, but Stark initially refuses because of technical risks and his new family.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-stark-lakeside-home",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "scott-lang",
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "follows": [
+        "eg-time-heist-proposal"
+      ]
+    },
+    {
+      "id": "eg-banner-recruitment",
+      "type": "meeting",
+      "name": "Avengers recruit Banner",
+      "description": "The group meets Banner, who now combines his intellect with Hulk's physical form, and asks him to develop the time-travel process.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-diner",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "steve-rogers",
+        "natasha-romanoff",
+        "scott-lang"
+      ],
+      "follows": [
+        "eg-stark-consultation"
+      ]
+    },
+    {
+      "id": "eg-banner-integration-account",
+      "type": "account",
+      "name": "Banner explains his integrated form",
+      "description": "Banner reports working for eighteen months to reconcile his earlier identities and physical abilities.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-diner",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner"
+      ],
+      "follows": [
+        "eg-banner-recruitment"
+      ]
+    },
+    {
+      "id": "eg-stark-simulation",
+      "type": "development",
+      "name": "Stark solves time navigation",
+      "description": "Stark's modelling produces a workable navigation result, prompting him to reconsider the time heist.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-stark-lakeside-home",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "eg-time-gps"
+      ],
+      "follows": [
+        "eg-stark-consultation"
+      ]
+    },
+    {
+      "id": "eg-stark-potts-discussion",
+      "type": "discussion",
+      "name": "Stark discusses the discovery with Pepper",
+      "description": "The couple considers whether Tony could live with abandoning a possible rescue of the missing.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "eg-stark-lakeside-home",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ],
+      "follows": [
+        "eg-stark-simulation"
+      ]
+    },
+    {
+      "id": "eg-lang-age-test",
+      "type": "experiment",
+      "name": "Banner's first time-travel test alters Lang's age",
+      "description": "The prototype changes Scott's apparent physical age several times instead of transporting him to the intended date.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "scott-lang",
+        "steve-rogers",
+        "natasha-romanoff",
+        "eg-time-platform"
+      ],
+      "follows": [
+        "eg-banner-recruitment"
+      ]
+    },
+    {
+      "id": "eg-lang-age-restoration",
+      "type": "restoration",
+      "name": "Lang returns to his usual age",
+      "description": "The experimenters restore Scott's adult appearance without establishing a successful historical journey.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "bruce-banner",
+        "eg-time-platform"
+      ],
+      "follows": [
+        "eg-lang-age-test"
+      ]
+    },
+    {
+      "id": "eg-stark-reconciliation",
+      "type": "agreement",
+      "name": "Stark and Rogers reconcile",
+      "description": "Tony brings his navigation solution and agrees to join the mission if they preserve the lives built since the Snap.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "eg-time-gps"
+      ],
+      "follows": [
+        "eg-stark-potts-discussion",
+        "eg-lang-age-restoration"
+      ]
+    },
+    {
+      "id": "eg-shield-return",
+      "type": "transfer",
+      "name": "Stark returns Rogers's shield",
+      "description": "Tony provides Rogers with his vibranium shield as a gesture of reconciliation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "captain-america-vibranium-shield"
+      ],
+      "follows": [
+        "eg-stark-reconciliation"
+      ]
+    }
+  ]
+}

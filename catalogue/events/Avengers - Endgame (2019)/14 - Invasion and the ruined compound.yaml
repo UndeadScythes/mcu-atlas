@@ -1,0 +1,250 @@
+{
+  "events": [
+    {
+      "id": "eg-nebula-infiltration",
+      "type": "deception",
+      "name": "Alternate Nebula infiltrates the compound",
+      "description": "The local 2014 Nebula poses as her travelling counterpart and gains access to the quantum platform.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-nebula",
+        "eg-time-platform"
+      ],
+      "follows": [
+        "eg-heist-return"
+      ]
+    },
+    {
+      "id": "eg-platform-hijack",
+      "type": "activation",
+      "name": "Alternate Nebula activates the platform",
+      "description": "The infiltrator uses the machinery to bring Thanos's ship and forces into 2023.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-nebula",
+        "eg-2014-thanos",
+        "eg-2014-rag-approaching-ship",
+        "eg-time-platform"
+      ],
+      "follows": [
+        "eg-nebula-infiltration"
+      ]
+    },
+    {
+      "id": "eg-thanos-invasion-arrival",
+      "type": "arrival",
+      "name": "Alternate Thanos arrives in 2023",
+      "description": "Thanos's ship emerges from the time-travel process with the captive travelling Nebula, alternate Gamora and his army.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "eg-2014-gamora",
+        "nebula",
+        "eg-2014-rag-approaching-ship",
+        "eg-thanos-invasion-force"
+      ],
+      "follows": [
+        "eg-platform-hijack"
+      ]
+    },
+    {
+      "id": "eg-compound-destruction",
+      "type": "destruction",
+      "name": "Thanos destroys the Avengers Compound",
+      "description": "The invading ship bombards the facility, burying the Avengers and scattering the gauntlet from its previous position.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "eg-2014-rag-approaching-ship",
+        "avengers-compound",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-thanos-invasion-arrival",
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-compound-entrapment",
+      "type": "imprisonment",
+      "name": "Banner, Rhodes and Rocket are trapped",
+      "description": "The three become trapped in flooding debris beneath the destroyed compound.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "james-rhodes",
+        "rocket"
+      ],
+      "follows": [
+        "eg-compound-destruction"
+      ]
+    },
+    {
+      "id": "eg-barton-gauntlet-recovery",
+      "type": "recovery",
+      "name": "Barton recovers the gauntlet",
+      "description": "Clint finds the gauntlet underground and flees pursuing creatures.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-compound-destruction"
+      ]
+    },
+    {
+      "id": "eg-thanos-intention",
+      "type": "declaration",
+      "name": "Thanos announces his new objective",
+      "description": "The alternate Thanos decides to use the Stones to remake the universe rather than repeat the earlier population reduction.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "steve-rogers",
+        "tony-stark",
+        "thor-odinson"
+      ],
+      "follows": [
+        "eg-compound-destruction"
+      ]
+    },
+    {
+      "id": "eg-gamora-nebula-alliance",
+      "type": "agreement",
+      "name": "Gamora sides with the travelling Nebula",
+      "description": "The original Nebula persuades her alternate sister to oppose Thanos.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "eg-2014-gamora"
+      ],
+      "follows": [
+        "eg-thanos-invasion-arrival"
+      ]
+    },
+    {
+      "id": "eg-alternate-nebula-death",
+      "type": "death",
+      "name": "Nebula kills her alternate counterpart",
+      "description": "The travelling Nebula shoots the infiltrator to prevent her from killing Gamora; the traveller survives.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "eg-2014-nebula",
+        "eg-2014-gamora",
+        "clint-barton",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-gamora-nebula-alliance",
+        "eg-barton-gauntlet-recovery"
+      ]
+    },
+    {
+      "id": "eg-trio-combat",
+      "type": "combat",
+      "name": "Stark, Rogers and Thor confront Thanos",
+      "description": "The three fight to prevent Thanos from recovering the Stones, but are overwhelmed.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "thor-odinson",
+        "eg-2014-thanos",
+        "eg-2013-mjolnir",
+        "iw-stormbreaker"
+      ],
+      "follows": [
+        "eg-thanos-intention"
+      ]
+    },
+    {
+      "id": "eg-rogers-mjolnir",
+      "type": "demonstration",
+      "name": "Rogers wields the borrowed Mjolnir",
+      "description": "Steve summons and uses the 2013 hammer to defend Thor against Thanos.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "eg-2013-mjolnir",
+        "thor-odinson",
+        "eg-2014-thanos"
+      ],
+      "follows": [
+        "eg-trio-combat"
+      ]
+    },
+    {
+      "id": "eg-shield-break",
+      "type": "destruction",
+      "name": "Thanos breaks Rogers's shield",
+      "description": "Thanos's attacks shatter the shield Rogers carries, leaving him with its damaged remains.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "steve-rogers",
+        "captain-america-vibranium-shield"
+      ],
+      "follows": [
+        "eg-rogers-mjolnir"
+      ],
+      "notes": "Physical shield is broken; fragments persist. No terminal destruction lifecycle reference until identity continuity is resolved."
+    },
+    {
+      "id": "eg-lang-rescue",
+      "type": "rescue",
+      "name": "Lang rescues the trapped Avengers",
+      "description": "Scott enlarges and carries Banner, Rhodes and Rocket out of the collapsing facility.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "bruce-banner",
+        "james-rhodes",
+        "rocket"
+      ],
+      "follows": [
+        "eg-compound-entrapment"
+      ]
+    }
+  ]
+}

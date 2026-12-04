@@ -1,0 +1,203 @@
+{
+  "events": [
+    {
+      "id": "eg-morag-arrival",
+      "type": "arrival",
+      "name": "Morag team arrives in 2014",
+      "description": "Rhodes, Nebula, Barton and Romanoff arrive and split into the Morag and Vormir missions.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-morag",
+      "evidence": "observed",
+      "participants": [
+        "james-rhodes",
+        "nebula",
+        "clint-barton",
+        "natasha-romanoff",
+        "iw-benatar"
+      ]
+    },
+    {
+      "id": "eg-vormir-departure",
+      "type": "departure",
+      "name": "Barton and Romanoff leave for Vormir",
+      "description": "The two take the Benatar toward the Soul Stone's location.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-morag",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff",
+        "iw-benatar"
+      ],
+      "follows": [
+        "eg-morag-arrival"
+      ]
+    },
+    {
+      "id": "eg-quill-interception",
+      "type": "combat",
+      "name": "Rhodes intercepts the local Quill",
+      "description": "Rhodes incapacitates Quill before he enters the vault, allowing the travellers to take the Orb first.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-morag",
+      "evidence": "observed",
+      "participants": [
+        "james-rhodes",
+        "eg-2014-peter-quill",
+        "nebula"
+      ],
+      "follows": [
+        "eg-morag-arrival"
+      ]
+    },
+    {
+      "id": "eg-orb-retrieval",
+      "type": "acquisition",
+      "name": "Rhodes and Nebula retrieve the Orb",
+      "description": "The two obtain the Orb containing the local Power Stone from the temple.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-morag-orb-temple",
+      "evidence": "observed",
+      "participants": [
+        "james-rhodes",
+        "nebula",
+        "eg-2014-power-stone-orb",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-quill-interception"
+      ]
+    },
+    {
+      "id": "eg-nebula-link",
+      "type": "manifestation",
+      "name": "Nebula's counterparts become linked",
+      "description": "The local Nebula experiences shared signals or memories from the travelling Nebula, revealing information about the future.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "eg-2014-nebula"
+      ],
+      "follows": [
+        "eg-morag-arrival"
+      ],
+      "notes": "Observed shared memories across counterparts, mechanism unresolved; no new semantic contract."
+    },
+    {
+      "id": "eg-thanos-memory-discovery",
+      "type": "investigation",
+      "name": "Thanos discovers the Avengers' plan",
+      "description": "Thanos and Maw examine the memory signals, learning of his future success, death and the time heist.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-rag-approaching-ship",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "eg-2014-nebula",
+        "nebula"
+      ],
+      "follows": [
+        "eg-nebula-link"
+      ],
+      "notes": " Unresolved participant reference omitted: eg-2014-ebony-maw."
+    },
+    {
+      "id": "eg-rhodes-departure",
+      "type": "departure",
+      "name": "Rhodes returns with the Orb",
+      "description": "Rhodes activates his equipment and leaves with the recovered Orb; Nebula is unable to follow.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-morag",
+      "evidence": "observed",
+      "participants": [
+        "james-rhodes",
+        "eg-2014-power-stone-orb",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-orb-retrieval"
+      ]
+    },
+    {
+      "id": "eg-nebula-warning-attempt",
+      "type": "communication",
+      "name": "Nebula attempts to warn the Vormir team",
+      "description": "Nebula realises the mission is compromised and tries unsuccessfully to contact the others.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-morag",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "follows": [
+        "eg-nebula-link",
+        "eg-rhodes-departure"
+      ]
+    },
+    {
+      "id": "eg-nebula-capture",
+      "type": "imprisonment",
+      "name": "Thanos captures the travelling Nebula",
+      "description": "The alternate Thanos intercepts Nebula before she can return to 2023.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-morag",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "eg-2014-thanos",
+        "eg-2014-nebula"
+      ],
+      "follows": [
+        "eg-nebula-warning-attempt"
+      ]
+    },
+    {
+      "id": "eg-nebula-impersonation",
+      "type": "deception",
+      "name": "Alternate Nebula prepares to impersonate her counterpart",
+      "description": "The local Nebula takes the traveller's equipment and appearance markers so she can infiltrate the return mission.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-rag-approaching-ship",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "eg-2014-nebula",
+        "eg-time-gps"
+      ],
+      "follows": [
+        "eg-nebula-capture"
+      ]
+    },
+    {
+      "id": "eg-alternate-nebula-departure",
+      "type": "departure",
+      "name": "Alternate Nebula departs for 2023",
+      "description": "The infiltrator uses the stolen equipment to join the returning Avengers.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-nebula",
+        "eg-time-gps"
+      ],
+      "follows": [
+        "eg-nebula-impersonation"
+      ]
+    }
+  ]
+}

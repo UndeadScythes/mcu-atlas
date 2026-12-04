@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "eg-asgard-arrival",
+      "type": "arrival",
+      "name": "Thor and Rocket arrive in Asgard",
+      "description": "The pair arrive before the Dark Elf attack while Jane carries the Aether.",
+      "time": "2013",
+      "universe": "eg-2013-universe",
+      "location": "eg-2013-asgard-royal-palace",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "eg-2013-jane-foster"
+      ]
+    },
+    {
+      "id": "eg-thor-retreat",
+      "type": "reaction",
+      "name": "Thor struggles with his mother's impending death",
+      "description": "Thor abandons his immediate task after seeing Frigga, overwhelmed by the prospect of losing her again.",
+      "time": "2013",
+      "universe": "eg-2013-universe",
+      "location": "eg-2013-asgard-royal-palace",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "eg-2013-frigga",
+        "rocket"
+      ],
+      "follows": [
+        "eg-asgard-arrival"
+      ]
+    },
+    {
+      "id": "eg-frigga-reunion",
+      "type": "meeting",
+      "name": "Thor meets Frigga",
+      "description": "Frigga recognises that her son comes from the future and comforts him without asking him to change her fate.",
+      "time": "2013",
+      "universe": "eg-2013-universe",
+      "location": "eg-2013-asgard-royal-palace",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "eg-2013-frigga"
+      ],
+      "follows": [
+        "eg-thor-retreat"
+      ]
+    },
+    {
+      "id": "eg-aether-extraction",
+      "type": "decoupling",
+      "name": "Rocket extracts the Aether from Jane",
+      "description": "Rocket removes the local Reality Stone in its Aether form and flees the palace guards.",
+      "time": "2013",
+      "universe": "eg-2013-universe",
+      "location": "eg-2013-asgard-royal-palace",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "eg-2013-jane-foster",
+        "eg-2013-reality-stone"
+      ],
+      "follows": [
+        "eg-asgard-arrival"
+      ],
+      "notes": "Jane is the local counterpart; the Stone is not the Sacred Timeline Reality Stone.",
+      "version": 1,
+      "parent": "eg-2013-jane-foster",
+      "child": "eg-2013-reality-stone"
+    },
+    {
+      "id": "eg-mjolnir-retrieval",
+      "type": "acquisition",
+      "name": "Thor summons the local Mjolnir",
+      "description": "The hammer answers Thor's call, reassuring him that he remains worthy despite his earlier failure.",
+      "time": "2013",
+      "universe": "eg-2013-universe",
+      "location": "eg-2013-asgard-royal-palace",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "eg-2013-mjolnir"
+      ],
+      "follows": [
+        "eg-frigga-reunion"
+      ]
+    },
+    {
+      "id": "eg-asgard-departure",
+      "type": "departure",
+      "name": "Thor and Rocket depart with the borrowed artefacts",
+      "description": "The pair leave with the extracted Aether and Mjolnir for the 2023 mission.",
+      "time": "2013",
+      "universe": "eg-2013-universe",
+      "location": "eg-2013-asgard-royal-palace",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "eg-2013-reality-stone",
+        "eg-2013-mjolnir"
+      ],
+      "follows": [
+        "eg-aether-extraction",
+        "eg-mjolnir-retrieval"
+      ]
+    }
+  ]
+}

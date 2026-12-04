@@ -1,0 +1,344 @@
+{
+  "events": [
+    {
+      "id": "eg-barnes-return",
+      "type": "restoration",
+      "name": "Bucky Barnes returns",
+      "description": "Bucky Barnes is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "bucky-barnes"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-barnes-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-tchalla-return",
+      "type": "restoration",
+      "name": "T'Challa returns",
+      "description": "T'Challa is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "tchalla"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-tchalla-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-groot-return",
+      "type": "restoration",
+      "name": "Younger Groot returns",
+      "description": "Younger Groot is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "gotg-potted-sapling"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-groot-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-wanda-return",
+      "type": "restoration",
+      "name": "Wanda Maximoff returns",
+      "description": "Wanda Maximoff is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-wanda-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-mantis-return",
+      "type": "restoration",
+      "name": "Mantis returns",
+      "description": "Mantis is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "mantis"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-mantis-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-drax-return",
+      "type": "restoration",
+      "name": "Drax returns",
+      "description": "Drax is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "drax"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-drax-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-quill-return",
+      "type": "restoration",
+      "name": "Peter Quill returns",
+      "description": "Peter Quill is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "peter-quill"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-quill-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-strange-return",
+      "type": "restoration",
+      "name": "Stephen Strange returns",
+      "description": "Stephen Strange is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "stephen-strange"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-strange-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-parker-return",
+      "type": "restoration",
+      "name": "Peter Parker returns",
+      "description": "Peter Parker is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "peter-parker"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-parker-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-hill-return",
+      "type": "restoration",
+      "name": "Maria Hill returns",
+      "description": "Maria Hill is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "maria-hill"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-hill-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-fury-return",
+      "type": "restoration",
+      "name": "Nick Fury returns",
+      "description": "Nick Fury is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "nick-fury"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-fury-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-pym-return",
+      "type": "restoration",
+      "name": "Hank Pym returns",
+      "description": "Hank Pym is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "hank-pym"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "amw-pym-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-hope-return",
+      "type": "restoration",
+      "name": "Hope van Dyne returns",
+      "description": "Hope van Dyne is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "hope-van-dyne"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "amw-hope-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-janet-return",
+      "type": "restoration",
+      "name": "Janet van Dyne returns",
+      "description": "Janet van Dyne is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "janet-van-dyne"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "amw-janet-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-lila-return",
+      "type": "restoration",
+      "name": "Lila Barton returns",
+      "description": "Lila Barton is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "aou-lila-barton"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "eg-lila-disappearance"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-cooper-return",
+      "type": "restoration",
+      "name": "Cooper Barton returns",
+      "description": "Cooper Barton is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "aou-cooper-barton"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "eg-cooper-disappearance"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-nathaniel-return",
+      "type": "restoration",
+      "name": "Nathaniel Barton returns",
+      "description": "Nathaniel Barton is present again after Banner's activation, establishing restoration from the earlier disappearance. The exact return location and moment are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "aou-nathaniel-barton"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "eg-nathaniel-disappearance"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    }
+  ]
+}

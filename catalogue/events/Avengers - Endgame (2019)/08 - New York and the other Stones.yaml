@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "id": "eg-sceptre-custody",
+      "type": "transfer",
+      "name": "STRIKE escorts Loki's sceptre",
+      "description": "The local agents carry the sceptre away after Loki's defeat; the travellers use the transfer as an opportunity.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-jasper-sitwell",
+        "eg-2012-brock-rumlow",
+        "eg-2012-loki-sceptre",
+        "eg-2012-mind-stone"
+      ],
+      "follows": [
+        "eg-ny-arrival"
+      ]
+    },
+    {
+      "id": "eg-rogers-sceptre-deception",
+      "type": "deception",
+      "name": "Rogers persuades HYDRA agents to relinquish the sceptre",
+      "description": "Travelling Rogers implies he is an ally of HYDRA and obtains the sceptre without a fight in the elevator.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "eg-2012-jasper-sitwell",
+        "eg-2012-brock-rumlow",
+        "eg-2012-loki-sceptre",
+        "eg-2012-mind-stone"
+      ],
+      "follows": [
+        "eg-sceptre-custody"
+      ]
+    },
+    {
+      "id": "eg-rogers-self-fight",
+      "type": "combat",
+      "name": "Rogers fights his younger counterpart",
+      "description": "The local Rogers mistakes the traveller for Loki; the traveller uses knowledge of Barnes to distract him and escapes.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "eg-2012-steve-rogers",
+        "eg-2012-loki-sceptre"
+      ],
+      "follows": [
+        "eg-rogers-sceptre-deception"
+      ]
+    },
+    {
+      "id": "eg-pierce-custody-dispute",
+      "type": "discussion",
+      "name": "Pierce disputes custody of the Tesseract",
+      "description": "Pierce and his agents demand the cube and prisoner while the travellers prepare their diversion.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-alexander-pierce",
+        "eg-2012-tony-stark",
+        "eg-2012-thor-odinson",
+        "eg-2012-loki",
+        "eg-2012-tesseract"
+      ],
+      "follows": [
+        "eg-ny-arrival"
+      ]
+    },
+    {
+      "id": "eg-lang-stark-diversion",
+      "type": "intervention",
+      "name": "Lang disrupts the local Stark's arc reactor",
+      "description": "Scott causes a temporary medical emergency to distract the people guarding the Tesseract.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "eg-2012-tony-stark"
+      ],
+      "follows": [
+        "eg-pierce-custody-dispute"
+      ]
+    },
+    {
+      "id": "eg-hulk-interruption",
+      "type": "accident",
+      "name": "Local Hulk interrupts the retrieval",
+      "description": "Hulk knocks the travelling Stark aside, causing the Tesseract to escape his control.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-bruce-banner",
+        "tony-stark",
+        "eg-2012-tesseract"
+      ],
+      "follows": [
+        "eg-lang-stark-diversion"
+      ]
+    },
+    {
+      "id": "eg-loki-escape",
+      "type": "escape",
+      "name": "Loki escapes with the Tesseract",
+      "description": "The local Loki seizes the loose cube and disappears through a portal, defeating the planned Space Stone retrieval.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-stark-tower",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "eg-2012-tesseract",
+        "eg-2012-space-stone"
+      ],
+      "follows": [
+        "eg-hulk-interruption"
+      ]
+    },
+    {
+      "id": "eg-heist-replan",
+      "type": "decision",
+      "name": "Stark and Rogers choose Camp Lehigh",
+      "description": "The two identify a historical opportunity to obtain a different Tesseract and additional particles, while Lang returns with the recovered sceptre.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "scott-lang",
+        "eg-2012-loki-sceptre"
+      ],
+      "follows": [
+        "eg-loki-escape",
+        "eg-rogers-self-fight"
+      ]
+    },
+    {
+      "id": "eg-lehigh-departure",
+      "type": "departure",
+      "name": "Stark and Rogers depart for 1970",
+      "description": "The two use their remaining particles to attempt the unplanned journey to Camp Lehigh.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "eg-time-gps"
+      ],
+      "follows": [
+        "eg-heist-replan"
+      ]
+    }
+  ]
+}

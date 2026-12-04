@@ -1,0 +1,469 @@
+{
+  "events": [
+    {
+      "id": "eg-wilson-return",
+      "type": "restoration",
+      "name": "Sam Wilson returns",
+      "description": "Wilson contacts Rogers and arrives with the forces assembling through portals.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "sam-wilson",
+        "steve-rogers"
+      ],
+      "follows": [
+        "eg-restoration-snap",
+        "iw-wilson-disintegration"
+      ],
+      "causedBy": [
+        "eg-restoration-snap"
+      ]
+    },
+    {
+      "id": "eg-portal-arrivals",
+      "type": "arrival",
+      "name": "Allied forces arrive through portals",
+      "description": "Strange, Wong and their allies bring restored heroes and reinforcements to the ruined compound to confront Thanos.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "wong",
+        "tchalla",
+        "shuri",
+        "okoye",
+        "bucky-barnes",
+        "sam-wilson",
+        "wanda-maximoff",
+        "peter-parker",
+        "drax",
+        "mantis",
+        "peter-quill",
+        "gotg-potted-sapling",
+        "hope-van-dyne",
+        "eg-battle-allies"
+      ],
+      "follows": [
+        "eg-wilson-return"
+      ]
+    },
+    {
+      "id": "eg-allies-charge",
+      "type": "combat",
+      "name": "Avengers and allies engage Thanos's army",
+      "description": "Rogers leads the assembled coalition in an attempt to protect the gauntlet and defeat the invaders.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "eg-battle-allies",
+        "eg-thanos-invasion-force",
+        "eg-2014-thanos",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-portal-arrivals"
+      ]
+    },
+    {
+      "id": "eg-stark-parker-reunion",
+      "type": "meeting",
+      "name": "Stark reunites with Peter Parker",
+      "description": "The restored Peter approaches Stark, who embraces him after their separation on Titan.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "peter-parker"
+      ],
+      "follows": [
+        "eg-portal-arrivals"
+      ]
+    },
+    {
+      "id": "eg-quill-gamora-encounter",
+      "type": "meeting",
+      "name": "Quill encounters the alternate Gamora",
+      "description": "Quill mistakes the visitor for his deceased partner; she does not share their later relationship or memories.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "eg-2014-gamora",
+        "nebula"
+      ],
+      "follows": [
+        "eg-portal-arrivals"
+      ]
+    },
+    {
+      "id": "eg-gauntlet-relay",
+      "type": "transfer",
+      "name": "Allies relay the gauntlet",
+      "description": "Barton and other fighters pass the gauntlet between defenders to keep it away from Thanos.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "tchalla",
+        "peter-parker",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-allies-charge",
+        "eg-barton-gauntlet-recovery"
+      ]
+    },
+    {
+      "id": "eg-van-plan",
+      "type": "planning",
+      "name": "Avengers plan to send the Stones away",
+      "description": "Scott and Hope attempt to make the van's smaller quantum tunnel available after the main platform is destroyed.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "scott-lang",
+        "hope-van-dyne",
+        "amw-van",
+        "amw-mini-tunnel",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-gauntlet-relay"
+      ]
+    },
+    {
+      "id": "eg-wanda-thanos-combat",
+      "type": "combat",
+      "name": "Wanda confronts Thanos",
+      "description": "Wanda nearly defeats the alternate Thanos, who does not recognise her from his own history.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "eg-2014-thanos"
+      ],
+      "follows": [
+        "eg-allies-charge"
+      ]
+    },
+    {
+      "id": "eg-thanos-bombardment",
+      "type": "attack",
+      "name": "Thanos orders bombardment of the battlefield",
+      "description": "Thanos orders his ship to fire despite the danger to his own troops, breaking Wanda's hold.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "eg-2014-rag-approaching-ship",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "eg-wanda-thanos-combat"
+      ]
+    },
+    {
+      "id": "eg-danvers-ship-destruction",
+      "type": "destruction",
+      "name": "Danvers destroys the invading ship",
+      "description": "Carol arrives and destroys the spacecraft, ending its bombardment.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "eg-2014-rag-approaching-ship"
+      ],
+      "follows": [
+        "eg-thanos-bombardment"
+      ]
+    },
+    {
+      "id": "eg-danvers-gauntlet",
+      "type": "transfer",
+      "name": "Danvers takes the gauntlet",
+      "description": "Carol receives the gauntlet and attempts to reach the van with the help of other fighters.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "peter-parker",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-gauntlet-relay",
+        "eg-danvers-ship-destruction"
+      ]
+    },
+    {
+      "id": "eg-van-destruction",
+      "type": "destruction",
+      "name": "Thanos destroys the quantum tunnel van",
+      "description": "Thanos prevents the gauntlet from reaching the van by destroying it during the battle.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "amw-van",
+        "amw-mini-tunnel"
+      ],
+      "follows": [
+        "eg-danvers-gauntlet",
+        "eg-van-plan"
+      ]
+    },
+    {
+      "id": "eg-thanos-gauntlet-seizure",
+      "type": "acquisition",
+      "name": "Thanos obtains the Nano Gauntlet",
+      "description": "The alternate Thanos seizes the device and attempts to activate it against the universe.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-van-destruction"
+      ]
+    },
+    {
+      "id": "eg-danvers-restraint",
+      "type": "combat",
+      "name": "Danvers stops Thanos closing his hand",
+      "description": "Carol prevents the activation until Thanos temporarily removes the Power Stone to strike her away.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "eg-2014-thanos",
+        "eg-nano-gauntlet",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-thanos-gauntlet-seizure"
+      ]
+    },
+    {
+      "id": "eg-power-combat-removal",
+      "type": "decoupling",
+      "name": "Thanos removes the borrowed Power Stone",
+      "description": "Thanos takes the Stone out of the gauntlet and uses it against Carol.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "eg-nano-gauntlet",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-danvers-restraint"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2014-power-stone"
+    },
+    {
+      "id": "eg-power-combat-return",
+      "type": "combination",
+      "name": "Thanos replaces the Power Stone",
+      "description": "The borrowed Stone is returned to the gauntlet before Stark's final intervention.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "eg-nano-gauntlet",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-power-combat-removal"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2014-power-stone"
+    },
+    {
+      "id": "eg-strange-signal",
+      "type": "communication",
+      "name": "Strange signals the single successful outcome",
+      "description": "Strange silently indicates the significance of the moment to Stark during the final struggle.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "tony-stark"
+      ],
+      "follows": [
+        "eg-thanos-gauntlet-seizure"
+      ]
+    },
+    {
+      "id": "eg-stark-stone-transfer",
+      "type": "transfer",
+      "name": "Stark steals the six Stones",
+      "description": "Stark uses his armour's technology during a struggle to move the Stones from Thanos's gauntlet into his own armour.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "eg-2014-thanos",
+        "eg-nano-gauntlet",
+        "eg-stark-final-armour",
+        "eg-2012-mind-stone",
+        "eg-2012-time-stone",
+        "eg-1970-space-stone",
+        "eg-2013-reality-stone",
+        "eg-2014-power-stone",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-power-combat-return",
+        "eg-strange-signal"
+      ],
+      "notes": "All six Stones move into the armour. Mounting and removal are grouped below as distinct versioned boundaries."
+    },
+    {
+      "id": "eg-thanos-empty-snap",
+      "type": "failure",
+      "name": "Thanos attempts to snap with an empty gauntlet",
+      "description": "Thanos discovers that the Stones have been taken and his attempt produces no intended effect.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos",
+        "eg-nano-gauntlet"
+      ],
+      "follows": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-stark-snap",
+      "type": "activation",
+      "name": "Stark activates the Stones against Thanos's army",
+      "description": "Tony uses the six Stones to defeat the invading force, suffering fatal injury in the process.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "eg-stark-final-armour",
+        "eg-2012-mind-stone",
+        "eg-2012-time-stone",
+        "eg-1970-space-stone",
+        "eg-2013-reality-stone",
+        "eg-2014-power-stone",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-thanos-empty-snap",
+        "eg-mind-stark-mount",
+        "eg-space-stark-mount",
+        "eg-power-stark-mount",
+        "eg-time-stark-mount",
+        "eg-reality-stark-mount",
+        "eg-soul-stark-mount"
+      ],
+      "notes": "Different activation from Banner's restoration and the original Snap; disintegrations do not assert universal terminal lifecycle endpoints."
+    },
+    {
+      "id": "eg-army-disappearance",
+      "type": "disappearance",
+      "name": "Thanos's invading army disintegrates",
+      "description": "The invading combatants and surviving equipment vanish following Stark's activation; individual identities are not comprehensively enumerated.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-thanos-invasion-force"
+      ],
+      "follows": [
+        "eg-stark-snap"
+      ],
+      "causedBy": [
+        "eg-stark-snap"
+      ]
+    },
+    {
+      "id": "eg-alternate-thanos-disappearance",
+      "type": "disappearance",
+      "name": "Alternate Thanos disintegrates",
+      "description": "The Thanos from 2014 watches his forces vanish before disintegrating himself.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-thanos"
+      ],
+      "follows": [
+        "eg-stark-snap"
+      ],
+      "causedBy": [
+        "eg-stark-snap"
+      ]
+    },
+    {
+      "id": "eg-stark-death",
+      "type": "death",
+      "name": "Tony Stark dies",
+      "description": "Tony succumbs to the injuries caused by the activation while his friends and Pepper attend him.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "peter-parker",
+        "james-rhodes"
+      ],
+      "follows": [
+        "eg-stark-snap"
+      ],
+      "causedBy": [
+        "eg-stark-snap"
+      ]
+    }
+  ]
+}

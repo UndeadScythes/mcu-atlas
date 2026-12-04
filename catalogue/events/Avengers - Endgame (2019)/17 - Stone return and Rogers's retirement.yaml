@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "id": "eg-return-preparations",
+      "type": "preparation",
+      "name": "Avengers prepare to return the borrowed Stones",
+      "description": "Banner prepares the platform so Rogers can take the six Stones and Mjolnir back to the times from which they were taken.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "steve-rogers",
+        "sam-wilson",
+        "bucky-barnes",
+        "eg-2012-mind-stone",
+        "eg-2012-time-stone",
+        "eg-1970-space-stone",
+        "eg-2013-reality-stone",
+        "eg-2014-power-stone",
+        "eg-2014-soul-stone",
+        "eg-2013-mjolnir"
+      ],
+      "follows": [
+        "eg-stark-death"
+      ],
+      "notes": "Replacement return platform identity and exact location not established."
+    },
+    {
+      "id": "eg-rogers-return-departure",
+      "type": "departure",
+      "name": "Rogers departs with the borrowed artefacts",
+      "description": "Steve leaves on the return mission carrying the Stones and hammer; the individual deliveries are not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "eg-2012-mind-stone",
+        "eg-2012-time-stone",
+        "eg-1970-space-stone",
+        "eg-2013-reality-stone",
+        "eg-2014-power-stone",
+        "eg-2014-soul-stone",
+        "eg-2013-mjolnir"
+      ],
+      "follows": [
+        "eg-return-preparations"
+      ],
+      "notes": "The individual deliveries, recontainment, branch persistence and return route are not depicted; his later account is not direct observation of them."
+    },
+    {
+      "id": "eg-rogers-absence",
+      "type": "failure",
+      "name": "Rogers misses the planned rendezvous",
+      "description": "Banner cannot bring Steve back to the platform at the expected moment.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "steve-rogers",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "eg-rogers-return-departure"
+      ]
+    },
+    {
+      "id": "eg-elderly-rogers-meeting",
+      "type": "meeting",
+      "name": "Wilson meets elderly Rogers",
+      "description": "The group discovers an aged Steve nearby; he says he chose to live a life after returning the Stones.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "eg-rogers-absence"
+      ],
+      "notes": "Same travelling Rogers identity retained provisionally. The route and universe of his intervening life are unresolved."
+    },
+    {
+      "id": "eg-shield-succession",
+      "type": "transfer",
+      "name": "Rogers gives Wilson a shield",
+      "description": "The elderly Steve presents an intact shield to Sam, inviting him to take up the responsibility associated with it.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "sam-wilson",
+        "eg-returned-shield"
+      ],
+      "follows": [
+        "eg-elderly-rogers-meeting"
+      ]
+    }
+  ]
+}

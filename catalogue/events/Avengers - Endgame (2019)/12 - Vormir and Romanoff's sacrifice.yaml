@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "eg-vormir-arrival",
+      "type": "arrival",
+      "name": "Barton and Romanoff reach Vormir",
+      "description": "The two reach the site where they expect to recover the Soul Stone.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-iw-vormir",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff",
+        "iw-benatar"
+      ],
+      "follows": [
+        "eg-vormir-departure"
+      ]
+    },
+    {
+      "id": "eg-stonekeeper-meeting",
+      "type": "meeting",
+      "name": "Barton and Romanoff meet the Stonekeeper",
+      "description": "The guardian explains that acquiring the Stone requires sacrificing a loved one.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-iw-vormir",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff",
+        "eg-2014-johann-schmidt",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-vormir-arrival"
+      ]
+    },
+    {
+      "id": "eg-sacrifice-dispute",
+      "type": "combat",
+      "name": "Barton and Romanoff struggle over the sacrifice",
+      "description": "Each tries to prevent the other from dying, knowing that the Stone is required to restore the missing.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-iw-vormir",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "natasha-romanoff"
+      ],
+      "follows": [
+        "eg-stonekeeper-meeting"
+      ]
+    },
+    {
+      "id": "eg-romanoff-fall",
+      "type": "sacrifice",
+      "name": "Romanoff sacrifices herself",
+      "description": "Natasha releases her grip so Clint can survive and obtain the Soul Stone.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-iw-vormir",
+      "evidence": "observed",
+      "participants": [
+        "natasha-romanoff",
+        "clint-barton"
+      ],
+      "follows": [
+        "eg-sacrifice-dispute"
+      ]
+    },
+    {
+      "id": "eg-romanoff-death",
+      "type": "death",
+      "name": "Natasha Romanoff dies",
+      "description": "Natasha dies following the fall on Vormir; her original identity is retained despite dying in another universe.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-iw-vormir",
+      "evidence": "observed",
+      "participants": [
+        "natasha-romanoff"
+      ],
+      "follows": [
+        "eg-romanoff-fall"
+      ],
+      "causedBy": [
+        "eg-romanoff-fall"
+      ]
+    },
+    {
+      "id": "eg-soul-retrieval",
+      "type": "acquisition",
+      "name": "Barton obtains the Soul Stone",
+      "description": "Clint awakens holding the local Soul Stone after Natasha's sacrifice.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-iw-vormir",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-romanoff-death"
+      ],
+      "causedBy": [
+        "eg-romanoff-death"
+      ]
+    },
+    {
+      "id": "eg-barton-departure",
+      "type": "departure",
+      "name": "Barton departs Vormir alone",
+      "description": "Clint leaves with the Stone and without Natasha.",
+      "time": "2014",
+      "universe": "eg-2014-universe",
+      "location": "eg-2014-iw-vormir",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-soul-retrieval"
+      ]
+    }
+  ]
+}

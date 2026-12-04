@@ -1,0 +1,286 @@
+{
+  "events": [
+    {
+      "id": "eg-mind-stark-removal",
+      "type": "decoupling",
+      "name": "Mind Stone leaves Nano Gauntlet",
+      "description": "The Stone leaves the gauntlet in Stark's transfer; the precise sequence among the six is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2012-mind-stone"
+      ],
+      "follows": [
+        "eg-stark-stone-transfer",
+        "eg-mind-mount"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2012-mind-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-mind-stark-mount",
+      "type": "combination",
+      "name": "Mind Stone enters Stark's armour",
+      "description": "The borrowed Stone is present in Stark's armour following the transfer, allowing the final activation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-stark-final-armour",
+        "eg-2012-mind-stone"
+      ],
+      "follows": [
+        "eg-mind-stark-removal"
+      ],
+      "version": 1,
+      "parent": "eg-stark-final-armour",
+      "child": "eg-2012-mind-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-space-stark-removal",
+      "type": "decoupling",
+      "name": "Space Stone leaves Nano Gauntlet",
+      "description": "The Stone leaves the gauntlet in Stark's transfer; the precise sequence among the six is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-1970-space-stone"
+      ],
+      "follows": [
+        "eg-stark-stone-transfer",
+        "eg-space-mount"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-1970-space-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-space-stark-mount",
+      "type": "combination",
+      "name": "Space Stone enters Stark's armour",
+      "description": "The borrowed Stone is present in Stark's armour following the transfer, allowing the final activation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-stark-final-armour",
+        "eg-1970-space-stone"
+      ],
+      "follows": [
+        "eg-space-stark-removal"
+      ],
+      "version": 1,
+      "parent": "eg-stark-final-armour",
+      "child": "eg-1970-space-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-power-stark-removal",
+      "type": "decoupling",
+      "name": "Power Stone leaves Nano Gauntlet",
+      "description": "The Stone leaves the gauntlet in Stark's transfer; the precise sequence among the six is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-stark-stone-transfer",
+        "eg-power-combat-return"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2014-power-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-power-stark-mount",
+      "type": "combination",
+      "name": "Power Stone enters Stark's armour",
+      "description": "The borrowed Stone is present in Stark's armour following the transfer, allowing the final activation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-stark-final-armour",
+        "eg-2014-power-stone"
+      ],
+      "follows": [
+        "eg-power-stark-removal"
+      ],
+      "version": 1,
+      "parent": "eg-stark-final-armour",
+      "child": "eg-2014-power-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-time-stark-removal",
+      "type": "decoupling",
+      "name": "Time Stone leaves Nano Gauntlet",
+      "description": "The Stone leaves the gauntlet in Stark's transfer; the precise sequence among the six is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2012-time-stone"
+      ],
+      "follows": [
+        "eg-stark-stone-transfer",
+        "eg-time-mount"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2012-time-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-time-stark-mount",
+      "type": "combination",
+      "name": "Time Stone enters Stark's armour",
+      "description": "The borrowed Stone is present in Stark's armour following the transfer, allowing the final activation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-stark-final-armour",
+        "eg-2012-time-stone"
+      ],
+      "follows": [
+        "eg-time-stark-removal"
+      ],
+      "version": 1,
+      "parent": "eg-stark-final-armour",
+      "child": "eg-2012-time-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-reality-stark-removal",
+      "type": "decoupling",
+      "name": "Reality Stone leaves Nano Gauntlet",
+      "description": "The Stone leaves the gauntlet in Stark's transfer; the precise sequence among the six is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2013-reality-stone"
+      ],
+      "follows": [
+        "eg-stark-stone-transfer",
+        "eg-reality-mount"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2013-reality-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-reality-stark-mount",
+      "type": "combination",
+      "name": "Reality Stone enters Stark's armour",
+      "description": "The borrowed Stone is present in Stark's armour following the transfer, allowing the final activation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-stark-final-armour",
+        "eg-2013-reality-stone"
+      ],
+      "follows": [
+        "eg-reality-stark-removal"
+      ],
+      "version": 1,
+      "parent": "eg-stark-final-armour",
+      "child": "eg-2013-reality-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-soul-stark-removal",
+      "type": "decoupling",
+      "name": "Soul Stone leaves Nano Gauntlet",
+      "description": "The Stone leaves the gauntlet in Stark's transfer; the precise sequence among the six is not shown.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-nano-gauntlet",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-stark-stone-transfer",
+        "eg-soul-mount"
+      ],
+      "version": 1,
+      "parent": "eg-nano-gauntlet",
+      "child": "eg-2014-soul-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    },
+    {
+      "id": "eg-soul-stark-mount",
+      "type": "combination",
+      "name": "Soul Stone enters Stark's armour",
+      "description": "The borrowed Stone is present in Stark's armour following the transfer, allowing the final activation.",
+      "time": "2023",
+      "universe": "sacred",
+      "location": "avengers-compound",
+      "evidence": "inferred",
+      "participants": [
+        "eg-stark-final-armour",
+        "eg-2014-soul-stone"
+      ],
+      "follows": [
+        "eg-soul-stark-removal"
+      ],
+      "version": 1,
+      "parent": "eg-stark-final-armour",
+      "child": "eg-2014-soul-stone",
+      "partOf": [
+        "eg-stark-stone-transfer"
+      ]
+    }
+  ]
+}

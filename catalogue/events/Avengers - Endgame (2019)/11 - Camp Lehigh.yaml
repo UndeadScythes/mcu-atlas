@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "eg-lehigh-arrival",
+      "type": "arrival",
+      "name": "Stark and Rogers arrive at Camp Lehigh",
+      "description": "The travellers reach the earlier SHIELD installation and disguise themselves to access its laboratories and archives.",
+      "time": "1970",
+      "universe": "eg-1970-universe",
+      "location": "eg-1970-camp-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers"
+      ]
+    },
+    {
+      "id": "eg-tesseract-retrieval",
+      "type": "acquisition",
+      "name": "Stark retrieves the 1970 Tesseract",
+      "description": "Tony obtains the cube from the installation's secure archives, providing the Space Stone the New York team failed to recover.",
+      "time": "1970",
+      "universe": "eg-1970-universe",
+      "location": "eg-1970-camp-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "eg-1970-tesseract",
+        "eg-1970-space-stone"
+      ],
+      "follows": [
+        "eg-lehigh-arrival"
+      ]
+    },
+    {
+      "id": "eg-howard-encounter",
+      "type": "meeting",
+      "name": "Stark meets his father",
+      "description": "Tony encounters Howard before his own birth and discusses fatherhood while concealing his identity.",
+      "time": "1970",
+      "universe": "eg-1970-universe",
+      "location": "eg-1970-camp-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "eg-1970-howard-stark"
+      ],
+      "follows": [
+        "eg-tesseract-retrieval"
+      ]
+    },
+    {
+      "id": "eg-pym-distraction",
+      "type": "deception",
+      "name": "Rogers distracts Hank Pym",
+      "description": "Steve makes a misleading telephone call to draw Hank away from his laboratory.",
+      "time": "1970",
+      "universe": "eg-1970-universe",
+      "location": "eg-1970-camp-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "eg-1970-hank-pym"
+      ],
+      "follows": [
+        "eg-lehigh-arrival"
+      ]
+    },
+    {
+      "id": "eg-particle-retrieval",
+      "type": "acquisition",
+      "name": "Rogers retrieves Pym particle vials",
+      "description": "Steve takes the physical supply needed for the travellers' return journey.",
+      "time": "1970",
+      "universe": "eg-1970-universe",
+      "location": "eg-1970-camp-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "eg-particle-supply",
+        "pym-particles"
+      ],
+      "follows": [
+        "eg-pym-distraction"
+      ]
+    },
+    {
+      "id": "eg-peggy-sighting",
+      "type": "detection",
+      "name": "Rogers sees Peggy Carter",
+      "description": "Steve evades security and sees Peggy at work, but does not reveal his presence to her.",
+      "time": "1970",
+      "universe": "eg-1970-universe",
+      "location": "eg-1970-camp-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers",
+        "eg-1970-peggy-carter"
+      ],
+      "follows": [
+        "eg-particle-retrieval"
+      ]
+    },
+    {
+      "id": "eg-howard-farewell",
+      "type": "departure",
+      "name": "Stark bids Howard farewell",
+      "description": "Tony thanks Howard for their conversation before Howard leaves with Jarvis.",
+      "time": "1970",
+      "universe": "eg-1970-universe",
+      "location": "eg-1970-camp-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "eg-1970-howard-stark",
+        "eg-1970-edwin-jarvis"
+      ],
+      "follows": [
+        "eg-howard-encounter"
+      ]
+    },
+    {
+      "id": "eg-lehigh-return-departure",
+      "type": "departure",
+      "name": "Stark and Rogers leave Camp Lehigh",
+      "description": "They depart with the borrowed cube and particle supply for the 2023 rendezvous.",
+      "time": "1970",
+      "universe": "eg-1970-universe",
+      "location": "eg-1970-camp-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "eg-1970-tesseract",
+        "eg-1970-space-stone",
+        "eg-particle-supply"
+      ],
+      "follows": [
+        "eg-howard-farewell",
+        "eg-peggy-sighting"
+      ]
+    }
+  ]
+}

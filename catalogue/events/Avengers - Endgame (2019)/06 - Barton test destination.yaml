@@ -1,0 +1,18 @@
+{
+  "events": [
+    {
+      "id": "eg-barton-test-arrival",
+      "type": "arrival",
+      "name": "Barton arrives at the earlier family home",
+      "description": "Clint hears his family and retrieves a baseball glove before being recalled; the exact year and divergence point are not established.",
+      "time": "unknown",
+      "universe": "eg-test-universe",
+      "location": "eg-test-aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "eg-test-glove"
+      ]
+    }
+  ]
+}

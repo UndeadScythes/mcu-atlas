@@ -1,0 +1,107 @@
+{
+  "events": [
+    {
+      "id": "eg-ny-arrival",
+      "type": "arrival",
+      "name": "New York team arrives in 2012",
+      "description": "Stark, Rogers, Banner and Lang reach the city during the Chitauri invasion and separate to retrieve three Stones.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "tony-stark",
+        "steve-rogers",
+        "bruce-banner",
+        "scott-lang"
+      ]
+    },
+    {
+      "id": "eg-banner-sanctum",
+      "type": "meeting",
+      "name": "Banner encounters the Ancient One",
+      "description": "Banner seeks Strange but finds the Ancient One defending the Sanctum during the battle.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-new-york-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "eg-2012-ancient-one"
+      ],
+      "follows": [
+        "eg-ny-arrival"
+      ]
+    },
+    {
+      "id": "eg-banner-astral",
+      "type": "manifestation",
+      "name": "Ancient One separates Banner's astral form",
+      "description": "The Ancient One removes Banner from his physical form during their confrontation, then discusses the consequences of taking the Stone.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-new-york-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "eg-2012-ancient-one"
+      ],
+      "follows": [
+        "eg-banner-sanctum"
+      ]
+    },
+    {
+      "id": "eg-branch-explanation",
+      "type": "account",
+      "name": "Ancient One warns about missing Stones",
+      "description": "She explains that removing a Stone endangers the resulting reality; Banner proposes returning each Stone to its point of removal.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-new-york-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "eg-2012-ancient-one",
+        "eg-2012-time-stone"
+      ],
+      "follows": [
+        "eg-banner-astral"
+      ]
+    },
+    {
+      "id": "eg-strange-choice-disclosure",
+      "type": "disclosure",
+      "name": "Banner explains Strange's decision",
+      "description": "Banner says Strange voluntarily surrendered his Stone to Thanos, changing the Ancient One's assessment of the request.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-new-york-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "eg-2012-ancient-one"
+      ],
+      "follows": [
+        "eg-branch-explanation"
+      ]
+    },
+    {
+      "id": "eg-time-stone-loan",
+      "type": "transfer",
+      "name": "Ancient One lends the Time Stone",
+      "description": "She entrusts the local Stone to the restored Banner after his promise to return it.",
+      "time": "2012",
+      "universe": "eg-2012-universe",
+      "location": "eg-2012-new-york-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "bruce-banner",
+        "eg-2012-ancient-one",
+        "eg-2012-time-stone"
+      ],
+      "follows": [
+        "eg-strange-choice-disclosure"
+      ]
+    }
+  ]
+}

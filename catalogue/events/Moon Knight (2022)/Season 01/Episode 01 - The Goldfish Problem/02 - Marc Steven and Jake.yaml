@@ -1,0 +1,116 @@
+{
+  "events": [
+    {
+      "id": "mk-steven-routine",
+      "type": "activity",
+      "name": "Steven Grant follows his London routine",
+      "description": "Steven lives alone, works at a museum gift shop and uses restraints and other precautions because of apparent sleepwalking.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-donna",
+        "mk-museum"
+      ]
+    },
+    {
+      "id": "mk-steven-village-awakening",
+      "type": "encounter",
+      "name": "Steven awakens in an unfamiliar village",
+      "description": "Steven finds himself injured and carrying a scarab, with no memory of travelling there; Khonshu addresses him.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-village",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu",
+        "mk-scarab"
+      ]
+    },
+    {
+      "id": "mk-village-blackouts",
+      "type": "activity",
+      "name": "Steven experiences missing time during the pursuit",
+      "description": "Steven repeatedly loses awareness and returns to dangerous situations with evidence of actions he cannot remember; the acting identity is not established for every interval.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-village",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow-followers",
+        "mk-scarab"
+      ]
+    },
+    {
+      "id": "mk-steven-return",
+      "type": "journey",
+      "name": "Steven awakens in his London flat",
+      "description": "Steven finds himself back home with apparent discrepancies in his routine and possessions.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-missed-date",
+      "type": "encounter",
+      "name": "Steven discovers he missed his date",
+      "description": "Steven learns that more time has passed than he remembers.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-hidden-phone",
+      "type": "discovery",
+      "name": "Steven discovers a hidden phone",
+      "description": "Steven finds a phone and receives a call from Layla, who addresses him as Marc.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-mirror-warning",
+      "type": "communication",
+      "name": "Marc speaks to Steven through reflections",
+      "description": "Marc urges Steven to surrender control so he can survive the creature's attack.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-museum",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-first-suit",
+      "type": "magic",
+      "name": "Marc assumes control and manifests Moon Knight's suit",
+      "description": "Marc takes control during the attack and the suited avatar defeats the pursuing creature.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-museum",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu"
+      ]
+    }
+  ]
+}

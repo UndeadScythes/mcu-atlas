@@ -1,0 +1,194 @@
+{
+  "events": [
+    {
+      "id": "mk-field-choice",
+      "type": "decision",
+      "name": "Marc chooses to return for Steven",
+      "description": "Marc rejects remaining in the Field of Reeds alone and seeks Steven in the Duat.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-reeds",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-taweret"
+      ]
+    },
+    {
+      "id": "mk-steven-reunion",
+      "type": "experience",
+      "name": "Marc reunites with Steven in the Duat",
+      "description": "Marc reaches the immobile Steven and expresses his acceptance of their shared history; Steven subsequently moves again.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-gates-return",
+      "type": "journey",
+      "name": "Marc and Steven reach the gates of Osiris",
+      "description": "Taweret assists their escape as the two manifestations flee towards the gateway.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-taweret",
+        "mk-osiris"
+      ]
+    },
+    {
+      "id": "mk-physical-recovery",
+      "type": "magic",
+      "name": "Marc returns to his injured physical body",
+      "description": "Following Khonshu's release and the afterlife escape, Marc returns to the body and its wounds heal.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-release-negotiation",
+      "type": "agreement",
+      "name": "Marc and Steven negotiate their release from Khonshu",
+      "description": "They agree to confront Ammit in exchange for Khonshu releasing them from service.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-avatar-battle",
+      "type": "combat",
+      "name": "Marc and Steven fight Harrow alongside Layla",
+      "description": "Marc and Steven alternate control and suit forms while fighting Harrow with Taweret's avatar.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow",
+        "mk-layla",
+        "mk-khonshu",
+        "mk-taweret"
+      ]
+    },
+    {
+      "id": "mk-battle-blackout",
+      "type": "experience",
+      "name": "Marc and Steven experience another blackout during battle",
+      "description": "Awareness resumes after Harrow has been defeated; the acting identity is not explicitly revealed during this sequence.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-execution-refusal",
+      "type": "decision",
+      "name": "Marc refuses Khonshu's demand to kill Harrow",
+      "description": "Marc refuses to execute the bound Harrow and demands the promised release.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu",
+        "mk-harrow",
+        "mk-ammit"
+      ]
+    },
+    {
+      "id": "mk-avatar-release",
+      "type": "agreement",
+      "name": "Khonshu apparently releases Marc and Steven",
+      "description": "Khonshu agrees to release them; the credits later reveal his continuing arrangement with Jake.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-asylum-rejection",
+      "type": "experience",
+      "name": "Marc and Steven reject the apparent institution",
+      "description": "They challenge the doctor's account and leave the institution-like experience.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-flat-awakening",
+      "type": "experience",
+      "name": "Marc and Steven awaken in the London flat",
+      "description": "The character returns to the familiar flat and finds the restraints still attached.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-jake-revelation",
+      "type": "disclosure",
+      "name": "Khonshu introduces Jake Lockley",
+      "description": "The credits reveal Jake as another dissociative identity within the same character and show his continued service to Khonshu.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu",
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-jake-shooting",
+      "type": "combat",
+      "name": "Jake shoots Harrow in the limousine",
+      "description": "Jake fires at Harrow while Khonshu is present; the ultimate outcomes for Harrow and Ammit are not independently established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow",
+        "mk-ammit",
+        "mk-khonshu"
+      ]
+    }
+  ]
+}

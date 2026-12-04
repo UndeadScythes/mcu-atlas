@@ -1,0 +1,145 @@
+{
+  "events": [
+    {
+      "id": "mk-avatar-power-loss",
+      "type": "activity",
+      "name": "Marc and Steven lose access to Khonshu's protection",
+      "description": "Following Khonshu's imprisonment, they can no longer rely on his suit and healing during the expedition.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-tomb-agreement",
+      "type": "conversation",
+      "name": "Marc and Steven dispute control of the body",
+      "description": "Steven insists on continuing the investigation with Layla despite Marc's objections.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-steven-layla-kiss",
+      "type": "encounter",
+      "name": "Steven and Layla kiss",
+      "description": "Steven and Layla share an intimate moment after discussing Marc's concerns about Khonshu.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-tomb-interpretation",
+      "type": "investigation",
+      "name": "Steven interprets the tomb's layout",
+      "description": "Steven applies his knowledge of ancient Egypt to guide the exploration.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-ushabti-recovery",
+      "type": "discovery",
+      "name": "Steven retrieves Ammit's ushabti",
+      "description": "Steven searches Alexander's remains and retrieves the figurine.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-ammit-ushabti",
+        "mk-alexander"
+      ]
+    },
+    {
+      "id": "mk-marc-confession",
+      "type": "account",
+      "name": "Marc explains his involvement in Layla's father's expedition",
+      "description": "Marc tells Layla that his mercenary partner killed the expedition members and left him mortally wounded.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-ammit-tomb",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla",
+        "mk-abdallah",
+        "mk-bushman"
+      ]
+    },
+    {
+      "id": "mk-asylum-awakening",
+      "type": "experience",
+      "name": "Marc awakens in an apparent psychiatric institution",
+      "description": "After Harrow shoots him, Marc experiences an institution populated by familiar figures, including a doctor resembling Harrow; its precise nature is not assumed at this point.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-steven-sarcophagus",
+      "type": "encounter",
+      "name": "Marc releases Steven from a sarcophagus",
+      "description": "Marc encounters Steven as a separately manifested personality in the apparent institution.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-third-sarcophagus",
+      "type": "observation",
+      "name": "Marc and Steven pass another occupied sarcophagus",
+      "description": "A further sarcophagus is shown moving from within; its occupant is not identified in this scene.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-taweret-encounter",
+      "type": "encounter",
+      "name": "Marc and Steven encounter Taweret",
+      "description": "The two manifested identities encounter Taweret at the transition to the afterlife journey.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-taweret"
+      ]
+    }
+  ]
+}

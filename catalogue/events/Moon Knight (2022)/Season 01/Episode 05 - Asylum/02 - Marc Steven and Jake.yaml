@@ -1,0 +1,174 @@
+{
+  "events": [
+    {
+      "id": "mk-hearts-weighing",
+      "type": "magic",
+      "name": "Taweret weighs Marc and Steven's hearts",
+      "description": "Taweret places hearts associated with their separately manifested identities on the scales; the balance is initially unstable.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-taweret"
+      ]
+    },
+    {
+      "id": "mk-memory-doors",
+      "type": "experience",
+      "name": "Marc and Steven explore memories",
+      "description": "They encounter scenes from Marc's past in an institution-like environment aboard the afterlife journey.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-childhood-abuse",
+      "type": "activity",
+      "name": "Wendy mistreats Marc after Randall's death",
+      "description": "The remembered childhood scenes depict Wendy blaming and abusing Marc following Randall's drowning.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-wendy",
+        "mk-randall"
+      ]
+    },
+    {
+      "id": "mk-steven-emergence",
+      "type": "experience",
+      "name": "Steven's identity emerges during Marc's childhood",
+      "description": "The memories present Steven as a dissociative identity associated with coping with childhood abuse and inspired by a film character.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-wendy"
+      ]
+    },
+    {
+      "id": "mk-mercenary-history",
+      "type": "account",
+      "name": "Marc recalls his mercenary career",
+      "description": "Marc describes his earlier service and the circumstances leading to the archaeological expedition.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-khonshu-offer",
+      "type": "agreement",
+      "name": "Marc accepts Khonshu's offer at the temple",
+      "description": "After being wounded during the expedition, Marc encounters Khonshu and agrees to serve him in return for survival.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu",
+        "mk-bushman"
+      ]
+    },
+    {
+      "id": "mk-shiva-memory",
+      "type": "experience",
+      "name": "Marc experiences distress outside Wendy's mourning gathering",
+      "description": "Marc struggles with his mother's death and Steven emerges during the remembered episode outside the gathering.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-wendy",
+        "mk-elias"
+      ]
+    },
+    {
+      "id": "mk-steven-mother-discovery",
+      "type": "discovery",
+      "name": "Steven learns the truth about Wendy's death",
+      "description": "Steven confronts memories he previously lacked and learns that his mother is dead.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-wendy"
+      ]
+    },
+    {
+      "id": "mk-duat-attack",
+      "type": "combat",
+      "name": "Souls attack Marc and Steven aboard the vessel",
+      "description": "The separately manifested personalities struggle against souls as the boat approaches its destination.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-taweret",
+        "mk-taweret-boat"
+      ]
+    },
+    {
+      "id": "mk-steven-fall",
+      "type": "experience",
+      "name": "Steven falls from Taweret's vessel",
+      "description": "Steven falls into the sand and becomes immobile while Marc remains aboard; no separate character death or destruction is asserted.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-taweret",
+        "mk-taweret-boat"
+      ]
+    },
+    {
+      "id": "mk-scale-balance",
+      "type": "magic",
+      "name": "The scales balance after Steven's fall",
+      "description": "Taweret observes that the scales have balanced following Steven's separation from the vessel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-duat",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-taweret"
+      ]
+    },
+    {
+      "id": "mk-field-arrival",
+      "type": "journey",
+      "name": "Marc arrives in the Field of Reeds",
+      "description": "Marc experiences the peaceful afterlife destination without Steven present.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mk-reeds",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    }
+  ]
+}

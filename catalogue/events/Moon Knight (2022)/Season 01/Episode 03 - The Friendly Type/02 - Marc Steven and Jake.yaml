@@ -1,0 +1,120 @@
+{
+  "events": [
+    {
+      "id": "mk-cairo-interrogation",
+      "type": "investigation",
+      "name": "Marc interrogates Harrow's associates",
+      "description": "Marc seeks information about Harrow's location and experiences unexplained interruptions in awareness.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow-followers"
+      ]
+    },
+    {
+      "id": "mk-unexplained-violence",
+      "type": "discovery",
+      "name": "Marc discovers evidence of violence during missing time",
+      "description": "Marc and Steven deny responsibility for actions occurring during an interruption; the acting identity is not established at that point.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-khonshu-council-channel",
+      "type": "magic",
+      "name": "Khonshu speaks through Marc at the council",
+      "description": "Khonshu uses his avatar to present his accusation against Harrow.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-council-chamber",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu",
+        "mk-ennead",
+        "mk-harrow"
+      ]
+    },
+    {
+      "id": "mk-marc-layla-reunion",
+      "type": "meeting",
+      "name": "Marc and Layla reunite in Cairo",
+      "description": "Layla joins the search and offers assistance through her knowledge and contacts.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-senfu-clue-reading",
+      "type": "investigation",
+      "name": "Steven interprets Senfu's burial clues",
+      "description": "Steven uses his knowledge of Egyptian burial customs to identify material that can help locate the tomb.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-mogart-estate",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla",
+        "mk-senfu-sarcophagus"
+      ]
+    },
+    {
+      "id": "mk-mogart-fight",
+      "type": "combat",
+      "name": "Marc fights Mogart's men",
+      "description": "The confrontation escalates after Harrow intervenes, and Marc and Layla escape.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-mogart-estate",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla",
+        "mk-mogart"
+      ]
+    },
+    {
+      "id": "mk-star-map",
+      "type": "activity",
+      "name": "Steven reconstructs the star map",
+      "description": "Steven helps reconstruct the ancient celestial reference needed to interpret the tomb coordinates.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-sky-cooperation",
+      "type": "magic",
+      "name": "Steven assists Khonshu in recreating the ancient sky",
+      "description": "Steven cooperates with Khonshu's celestial manipulation so Layla can determine the coordinates; Khonshu is subsequently imprisoned.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu",
+        "mk-layla"
+      ]
+    }
+  ]
+}

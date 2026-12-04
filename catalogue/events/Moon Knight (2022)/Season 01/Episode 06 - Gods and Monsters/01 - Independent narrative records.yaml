@@ -128,7 +128,8 @@
       "participants": [
         "mk-khonshu",
         "mk-ammit",
-        "mk-harrow"
+        "mk-harrow",
+        "marc-spector"
       ]
     },
     {
@@ -178,7 +179,7 @@
       "id": "mk-binding",
       "type": "magic",
       "name": "Ammit is bound inside Harrow",
-      "description": "Layla assists in a ritual confining Ammit within Harrow's body.",
+      "description": "Layla and Marc perform a ritual confining Ammit within Harrow's body.",
       "universe": "sacred",
       "time": "2025",
       "location": "mk-council-chamber",
@@ -186,7 +187,8 @@
       "participants": [
         "mk-layla",
         "mk-ammit",
-        "mk-harrow"
+        "mk-harrow",
+        "marc-spector"
       ]
     },
     {
@@ -213,7 +215,8 @@
       "evidence": "observed",
       "participants": [
         "mk-harrow",
-        "mk-khonshu"
+        "mk-khonshu",
+        "marc-spector"
       ]
     }
   ]

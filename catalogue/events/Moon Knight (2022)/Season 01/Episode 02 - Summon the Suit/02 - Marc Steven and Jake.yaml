@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "mk-dismissal",
+      "type": "decision",
+      "name": "Steven loses his museum job",
+      "description": "Following the damage investigation, Steven is dismissed from his position.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-museum",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-donna"
+      ]
+    },
+    {
+      "id": "mk-storage-search",
+      "type": "discovery",
+      "name": "Steven discovers Marc's storage locker",
+      "description": "Steven finds a passport, money, weapons and the scarab among Marc's possessions.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-scarab"
+      ]
+    },
+    {
+      "id": "mk-marc-explanation",
+      "type": "account",
+      "name": "Marc explains his service to Khonshu",
+      "description": "Marc tells Steven about his role as Khonshu's avatar and asks him to relinquish control.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-marriage-disclosure",
+      "type": "conversation",
+      "name": "Layla discovers Steven's unfamiliarity with their marriage",
+      "description": "Layla recognises her husband's appearance but Steven does not remember their relationship.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-layla"
+      ]
+    },
+    {
+      "id": "mk-police-ruse",
+      "type": "activity",
+      "name": "Harrow's associates take Steven into custody",
+      "description": "People presenting themselves as police take Steven to Harrow's community.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow",
+        "mk-harrow-followers"
+      ]
+    },
+    {
+      "id": "mk-mr-knight-manifestation",
+      "type": "magic",
+      "name": "Steven manifests the Mr. Knight suit",
+      "description": "Under threat from the summoned creature, Steven manifests a different form of Khonshu's protective suit.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-marc-jackal-fight",
+      "type": "combat",
+      "name": "Marc takes over and defeats the jackal",
+      "description": "Marc assumes control after Steven struggles to fight the creature.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-khonshu"
+      ]
+    },
+    {
+      "id": "mk-reflection-conflict",
+      "type": "conversation",
+      "name": "Marc and Steven argue over control",
+      "description": "Marc retains control while Steven protests from the reflection.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector"
+      ]
+    },
+    {
+      "id": "mk-egypt-travel",
+      "type": "journey",
+      "name": "Marc travels to Cairo",
+      "description": "Marc pursues Harrow's expedition following the loss of the scarab.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "mk-cairo",
+      "evidence": "observed",
+      "participants": [
+        "marc-spector",
+        "mk-harrow",
+        "mk-scarab"
+      ]
+    }
+  ]
+}

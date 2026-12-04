@@ -19,7 +19,7 @@
     },
     {
       "id": "sc-wenwu-rings-removal",
-      "type": "decoupling",
+      "type": "removal",
       "name": "Wenwu puts away his rings",
       "description": "Wenwu chooses to live without the rings while building a family with Li.",
       "time": "unknown",
@@ -33,10 +33,7 @@
       "follows": [
         "sc-wenwu-li-bond"
       ],
-      "version": 1,
-      "parent": "sc-wenwu",
-      "child": "sc-rings",
-      "notes": "Depicted putting away of the rings; earlier installation boundary not established. The aggregate collection is used only when all ten are treated together."
+      "notes": "Generic v0 occurrence. The rings can move individually and be controlled by different people; a continuous spatial dependency of the full collection is not established. Individual ring identities and boundary events remain deferred."
     },
     {
       "id": "sc-wenwu-family-life",

@@ -98,7 +98,7 @@
     },
     {
       "id": "sc-wenwu-rings-release",
-      "type": "decoupling",
+      "type": "transfer",
       "name": "Wenwu relinquishes the Ten Rings",
       "description": "While being overcome by the Dweller, Wenwu transfers control of the rings to Shang-Chi.",
       "time": "2024",
@@ -113,10 +113,7 @@
       "follows": [
         "sc-wenwu-sacrifice"
       ],
-      "notes": "Final relinquishment of the full set; individual ring trajectories during combat remain unmodelled. This terminates the earlier aggregate dependency, not a new identity.",
-      "version": 1,
-      "parent": "sc-wenwu",
-      "child": "sc-rings"
+      "notes": "Generic v0 occurrence. The rings can move individually and be controlled by different people; a continuous spatial dependency of the full collection is not established. Individual ring identities and boundary events remain deferred."
     },
     {
       "id": "sc-shang-ring-attachment",

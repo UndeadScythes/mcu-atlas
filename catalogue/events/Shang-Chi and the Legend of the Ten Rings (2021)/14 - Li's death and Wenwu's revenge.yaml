@@ -80,7 +80,7 @@
     },
     {
       "id": "sc-wenwu-rings-reattachment",
-      "type": "combination",
+      "type": "acquisition",
       "name": "Wenwu takes up the Ten Rings again",
       "description": "Wenwu resolves to return to his former methods and wears the rings again after Li's death.",
       "time": "unknown",
@@ -95,10 +95,7 @@
         "sc-li-death",
         "sc-wenwu-rings-removal"
       ],
-      "version": 1,
-      "parent": "sc-wenwu",
-      "child": "sc-rings",
-      "notes": "Whole set resumes being worn; dynamic individual-ring trajectories and detachment during combat are not asserted by the aggregate dependency. Review projection limitations.",
+      "notes": "Generic v0 occurrence. The rings can move individually and be controlled by different people; a continuous spatial dependency of the full collection is not established. Individual ring identities and boundary events remain deferred.",
       "causedBy": [
         "sc-li-death"
       ]

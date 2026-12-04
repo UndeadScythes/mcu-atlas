@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "id": "ffh-school-memorial",
+      "type": "commemoration",
+      "name": "Midtown students commemorate fallen heroes",
+      "description": "The school broadcast honours the Avengers who died or are believed lost and recounts the Blip's effects on students.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "smh-midtown-school-site",
+      "evidence": "observed",
+      "participants": [
+        "smh-betty-brant",
+        "smh-midtown-school",
+        "tony-stark"
+      ]
+    },
+    {
+      "id": "ffh-school-return",
+      "type": "activity",
+      "name": "Midtown students complete the restarted school year",
+      "description": "Students who disappeared return without ageing through the five years, while classmates who remained have grown older.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "smh-midtown-school-site",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "michelle-jones",
+        "smh-betty-brant",
+        "flash-thompson",
+        "ffh-brad",
+        "smh-midtown-school"
+      ],
+      "follows": [
+        "eg-parker-return"
+      ]
+    },
+    {
+      "id": "ffh-peter-romantic-plan",
+      "type": "planning",
+      "name": "Peter plans to tell MJ how he feels",
+      "description": "Peter tells Ned his plan to confess his feelings during the European trip, hoping to set aside his superhero responsibilities.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "smh-midtown-school-site",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "michelle-jones"
+      ],
+      "follows": [
+        "ffh-school-return"
+      ]
+    },
+    {
+      "id": "ffh-charity-event",
+      "type": "activity",
+      "name": "Spider-Man supports May's fundraiser",
+      "description": "Peter appears at a charity event assisting people affected by the Blip, organised with May's involvement.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "may-parker"
+      ],
+      "follows": [
+        "ffh-school-return"
+      ]
+    },
+    {
+      "id": "ffh-happy-cheque",
+      "type": "transfer",
+      "name": "Happy brings support for May's charity",
+      "description": "Happy brings a donation from Stark's organisation and interacts with May, prompting Peter to suspect a relationship.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "may-parker",
+        "peter-parker",
+        "stark-industries"
+      ],
+      "follows": [
+        "ffh-charity-event"
+      ]
+    },
+    {
+      "id": "ffh-talos-call-avoidance",
+      "type": "refusal",
+      "name": "Peter avoids a call from the apparent Fury",
+      "description": "Peter declines the call while trying to focus on his school trip and cope with expectations after Tony's death.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "talos",
+        "happy-hogan"
+      ],
+      "follows": [
+        "ffh-charity-event"
+      ]
+    },
+    {
+      "id": "ffh-peter-grief",
+      "type": "experience",
+      "name": "Peter struggles with expectations of succeeding Stark",
+      "description": "Questions about the Avengers and his mentor overwhelm Peter; he seeks privacy before leaving for Europe.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "tony-stark"
+      ],
+      "follows": [
+        "ffh-charity-event"
+      ]
+    }
+  ]
+}

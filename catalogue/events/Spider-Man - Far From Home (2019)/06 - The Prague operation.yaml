@@ -1,0 +1,188 @@
+{
+  "events": [
+    {
+      "id": "ffh-beck-reassurance",
+      "type": "discussion",
+      "name": "Beck reassures Peter about his responsibilities",
+      "description": "Beck presents himself as an understanding mentor while Peter feels inadequate under the apparent Fury's pressure.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "peter-parker",
+        "ffh-mysterio"
+      ]
+    },
+    {
+      "id": "ffh-opera-diversion",
+      "type": "arrangement",
+      "name": "The students are directed to the opera",
+      "description": "Peter and the investigators arrange for the group to attend an opera rather than the carnival, attempting to keep them away from the expected attack.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "talos",
+        "ffh-midtown-trip",
+        "smh-roger-harrington"
+      ],
+      "follows": [
+        "ffh-prague-arrival"
+      ]
+    },
+    {
+      "id": "ffh-carnival-departure",
+      "type": "departure",
+      "name": "MJ, Ned and Betty leave the opera",
+      "description": "Several students abandon the intended safe location and head toward the festivities or follow Peter's movements.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "michelle-jones",
+        "ned-leeds",
+        "smh-betty-brant"
+      ],
+      "follows": [
+        "ffh-opera-diversion"
+      ]
+    },
+    {
+      "id": "ffh-fire-attack",
+      "type": "attack",
+      "name": "The team stages the Fire Elemental attack",
+      "description": "Beck's equipment creates a convincing attack at the carnival, putting the students and public in real danger.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-carnival",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "ffh-beck-drones",
+        "ffh-fire-projection",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-opera-diversion"
+      ]
+    },
+    {
+      "id": "ffh-night-monkey-identity",
+      "type": "naming",
+      "name": "Ned calls the disguised Peter Night Monkey",
+      "description": "Ned invents a name for the black-suited rescuer to avoid identifying Peter as Spider-Man to Betty.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-carnival",
+      "evidence": "observed",
+      "participants": [
+        "ned-leeds",
+        "peter-parker",
+        "smh-betty-brant",
+        "ffh-stealth-suit"
+      ],
+      "follows": [
+        "ffh-fire-attack"
+      ],
+      "notes": "Descriptive cover alias for Peter, not a separately constructed fictional individual."
+    },
+    {
+      "id": "ffh-carnival-rescue",
+      "type": "rescue",
+      "name": "Peter helps Ned and Betty survive the attack",
+      "description": "Peter protects his friends during the staged battle while Beck performs his heroic role.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-carnival",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "smh-betty-brant",
+        "ffh-beck"
+      ],
+      "follows": [
+        "ffh-fire-attack"
+      ]
+    },
+    {
+      "id": "ffh-projector-loss",
+      "type": "damage",
+      "name": "A projector is dislodged from the illusion equipment",
+      "description": "Peter's intervention leaves a damaged component that MJ subsequently retrieves.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-carnival",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-projector",
+        "ffh-beck-drones"
+      ],
+      "follows": [
+        "ffh-fire-attack"
+      ]
+    },
+    {
+      "id": "ffh-fire-portrayal",
+      "type": "portrayal",
+      "name": "Mysterio appears to defeat the Fire Elemental",
+      "description": "Beck stages a dangerous-looking sacrifice and apparent victory, further earning Peter's confidence.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-carnival",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-fire-projection",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-fire-attack"
+      ]
+    },
+    {
+      "id": "ffh-mj-projector-recovery",
+      "type": "acquisition",
+      "name": "MJ retrieves the damaged projector",
+      "description": "MJ finds a piece of equipment from the battle, which later provides physical evidence of Beck's deception.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-carnival",
+      "evidence": "observed",
+      "participants": [
+        "michelle-jones",
+        "ffh-projector"
+      ],
+      "follows": [
+        "ffh-projector-loss"
+      ]
+    },
+    {
+      "id": "ffh-berlin-invitation",
+      "type": "proposal",
+      "name": "Talos invites Beck and Peter to Berlin",
+      "description": "The investigators propose discussing further superhero cooperation after the apparent threat is defeated.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "soren",
+        "ffh-beck",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-fire-portrayal"
+      ]
+    }
+  ]
+}

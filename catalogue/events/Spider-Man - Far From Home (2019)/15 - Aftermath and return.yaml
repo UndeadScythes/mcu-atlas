@@ -1,0 +1,133 @@
+{
+  "events": [
+    {
+      "id": "ffh-peter-mj-reunion",
+      "type": "meeting",
+      "name": "Peter reunites with MJ after the attack",
+      "description": "Peter and MJ confirm their safety and MJ returns the damaged necklace Happy brought from Peter's belongings.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ffh-black-dahlia"
+      ],
+      "follows": [
+        "ffh-vault-rescue"
+      ]
+    },
+    {
+      "id": "ffh-peter-mj-kiss",
+      "type": "relationship",
+      "name": "Peter and MJ share their first kiss",
+      "description": "The pair acknowledges mutual feelings and begins a romantic relationship.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ffh-black-dahlia"
+      ],
+      "follows": [
+        "ffh-peter-mj-reunion"
+      ]
+    },
+    {
+      "id": "ffh-happy-talos-debrief",
+      "type": "discussion",
+      "name": "Happy and Talos discuss the warning and Peter's success",
+      "description": "The apparent Fury acknowledges the coded message and asks to speak with Peter, who is spending time with MJ.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "talos",
+        "soren",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-drone-cancellation"
+      ]
+    },
+    {
+      "id": "ffh-school-return-home",
+      "type": "journey",
+      "name": "The students return to New York",
+      "description": "The class returns from Europe after surviving the attacks.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "ffh-midtown-trip",
+        "peter-parker",
+        "michelle-jones",
+        "ned-leeds",
+        "smh-betty-brant"
+      ],
+      "follows": [
+        "ffh-peter-mj-kiss"
+      ]
+    },
+    {
+      "id": "ffh-ned-betty-breakup",
+      "type": "relationship",
+      "name": "Ned and Betty announce their breakup",
+      "description": "The two explain that their relationship ended by the time they return home.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "ned-leeds",
+        "smh-betty-brant",
+        "peter-parker",
+        "michelle-jones"
+      ],
+      "follows": [
+        "ffh-school-return-home"
+      ]
+    },
+    {
+      "id": "ffh-may-reunion",
+      "type": "meeting",
+      "name": "May reunites with Peter",
+      "description": "May collects Peter after the journey and learns that his luggage was destroyed.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "may-parker",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-school-return-home"
+      ]
+    },
+    {
+      "id": "ffh-may-happy-discussion",
+      "type": "discussion",
+      "name": "Peter asks May and Happy about their relationship",
+      "description": "May and Happy describe their relationship differently, leaving its future uncertain.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "may-parker",
+        "happy-hogan",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-may-reunion"
+      ]
+    }
+  ]
+}

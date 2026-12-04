@@ -1,0 +1,67 @@
+{
+  "events": [
+    {
+      "id": "ffh-mexico-investigation",
+      "type": "investigation",
+      "name": "Talos and Soren investigate damage in Mexico",
+      "description": "Disguised as Fury and Hill, the Skrulls investigate the apparent storm and encounter the projected attacker.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-ixtenco",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "soren",
+        "ffh-earth-projection"
+      ],
+      "follows": [
+        "ffh-mysterio-creation",
+        "ffh-talos-fury-impersonation",
+        "ffh-soren-hill-impersonation"
+      ]
+    },
+    {
+      "id": "ffh-earth-attack",
+      "type": "attack",
+      "name": "Beck's team stages the Earth Elemental attack",
+      "description": "The projected creature appears to attack the town; actual damage is inflicted by the equipment rather than an independent elemental being.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-ixtenco",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "ffh-beck-drones",
+        "ffh-earth-projection",
+        "talos",
+        "soren"
+      ],
+      "follows": [
+        "ffh-mexico-investigation",
+        "ffh-illusion-drone-integration"
+      ],
+      "notes": "Actual staged occurrence, not an independent creature or real attack by an elemental species."
+    },
+    {
+      "id": "ffh-mexico-portrayal",
+      "type": "portrayal",
+      "name": "Beck confronts the apparent Earth Elemental",
+      "description": "Beck presents himself as a hero capable of combating the apparent attacker, convincing the investigators to engage with him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-ixtenco",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-earth-projection",
+        "talos",
+        "soren"
+      ],
+      "follows": [
+        "ffh-earth-attack"
+      ]
+    }
+  ]
+}

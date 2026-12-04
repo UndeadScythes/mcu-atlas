@@ -1,0 +1,106 @@
+{
+  "events": [
+    {
+      "id": "ffh-peter-beck-discussion",
+      "type": "discussion",
+      "name": "Peter confides in Beck about Stark's legacy",
+      "description": "Peter says he believes someone more experienced should control the technology and become the hero the world needs.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-bar",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-edith"
+      ],
+      "follows": [
+        "ffh-berlin-invitation",
+        "ffh-beck-reassurance"
+      ]
+    },
+    {
+      "id": "ffh-edith-authority-transfer",
+      "type": "transfer",
+      "name": "Peter transfers EDITH authorisation to Beck",
+      "description": "Peter confirms the transfer of control and gives Beck the physical glasses, believing the fictional heroic account.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-bar",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-beck",
+        "ffh-edith",
+        "ffh-edith-glasses",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-peter-beck-discussion"
+      ],
+      "notes": "Authorisation and physical handover both described; no v1 spatial dependency or inferred permanent ownership."
+    },
+    {
+      "id": "ffh-peter-departure",
+      "type": "departure",
+      "name": "Peter leaves Beck with EDITH",
+      "description": "Peter returns to his friends, relieved to have handed over the responsibility.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-bar",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-beck"
+      ],
+      "follows": [
+        "ffh-edith-authority-transfer"
+      ]
+    },
+    {
+      "id": "ffh-beck-celebration",
+      "type": "meeting",
+      "name": "Beck reveals his collaborators and celebrates obtaining EDITH",
+      "description": "The bar's appearance changes and the group celebrates the success of the deception; Beck credits their individual contributions.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-bar",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "william-ginter-riva",
+        "ffh-guterman",
+        "ffh-victoria",
+        "ffh-janice",
+        "ffh-doug",
+        "ffh-edith"
+      ],
+      "follows": [
+        "ffh-peter-departure",
+        "ffh-janice-edith-discovery"
+      ]
+    },
+    {
+      "id": "ffh-edith-integration",
+      "type": "integration",
+      "name": "Beck's team integrates EDITH with its systems",
+      "description": "The team gains access to Stark's drone resources and plans to stage a much larger heroic event.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague-bar",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "william-ginter-riva",
+        "ffh-edith",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-beck-celebration"
+      ]
+    }
+  ]
+}

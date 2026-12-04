@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "ffh-peter-custody-awakening",
+      "type": "awakening",
+      "name": "Peter wakes in Dutch custody",
+      "description": "Peter awakens in a holding cell after the train incident and discovers he is in the Netherlands.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-broek-op-langedijk",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-peter-train-escape"
+      ]
+    },
+    {
+      "id": "ffh-peter-cell-exit",
+      "type": "escape",
+      "name": "Peter leaves the holding cell",
+      "description": "Peter uses his abilities to leave confinement and seeks help in the town.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-broek-op-langedijk",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-peter-custody-awakening"
+      ]
+    },
+    {
+      "id": "ffh-happy-call",
+      "type": "communication",
+      "name": "Peter contacts Happy for help",
+      "description": "Peter borrows a telephone and requests assistance after escaping Beck's deception.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-broek-op-langedijk",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "happy-hogan"
+      ],
+      "follows": [
+        "ffh-peter-cell-exit"
+      ]
+    },
+    {
+      "id": "ffh-happy-arrival",
+      "type": "arrival",
+      "name": "Happy arrives to collect Peter",
+      "description": "Happy reaches the Netherlands with a Stark aircraft; Peter verifies his identity before trusting him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-broek-op-langedijk",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "peter-parker",
+        "ffh-happy-jet"
+      ],
+      "follows": [
+        "ffh-happy-call"
+      ]
+    },
+    {
+      "id": "ffh-peter-happy-grief",
+      "type": "discussion",
+      "name": "Peter and Happy discuss Tony's legacy",
+      "description": "Happy reassures Peter that he need not become Tony and helps him regain confidence after his mistake.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-broek-op-langedijk",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "happy-hogan",
+        "tony-stark"
+      ],
+      "follows": [
+        "ffh-happy-arrival"
+      ]
+    },
+    {
+      "id": "ffh-london-target-discovery",
+      "type": "discovery",
+      "name": "Peter identifies London as the students' destination",
+      "description": "With Happy's assistance Peter determines the classmates' location and decides to intervene before Beck can harm them.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-broek-op-langedijk",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "happy-hogan",
+        "ffh-midtown-trip"
+      ],
+      "follows": [
+        "ffh-peter-happy-grief"
+      ]
+    },
+    {
+      "id": "ffh-suit-construction",
+      "type": "creation",
+      "name": "Peter constructs a new Spider-Man suit",
+      "description": "Peter uses the aircraft's fabrication equipment to build his own red-and-black suit for the confrontation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-broek-op-langedijk",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-upgraded-suit",
+        "ffh-happy-jet"
+      ],
+      "follows": [
+        "ffh-london-target-discovery"
+      ]
+    },
+    {
+      "id": "ffh-happy-warning",
+      "type": "communication",
+      "name": "Happy sends a coded warning to the apparent Fury",
+      "description": "Happy uses a deliberately indirect message to alert Talos to the deception without openly announcing Peter's return.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-broek-op-langedijk",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "talos",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-london-target-discovery"
+      ]
+    },
+    {
+      "id": "ffh-london-flight",
+      "type": "journey",
+      "name": "Happy flies Peter to London",
+      "description": "The aircraft carries Peter and his new equipment to the site of Beck's planned attack.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "peter-parker",
+        "ffh-happy-jet",
+        "ffh-upgraded-suit"
+      ],
+      "follows": [
+        "ffh-suit-construction"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "events": [
+    {
+      "id": "ffh-peter-mj-city-date",
+      "type": "activity",
+      "name": "Peter takes MJ swinging through New York",
+      "description": "Peter uses his abilities to travel with MJ and they part after the outing.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones"
+      ],
+      "follows": [
+        "ffh-school-return-home"
+      ]
+    },
+    {
+      "id": "ffh-video-fabrication",
+      "type": "creation",
+      "name": "Beck's account of the London attack is manipulated into a recording",
+      "description": "The published material combines Beck's false accusations with misleadingly edited EDITH dialogue. The exact author and production interval are not established.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-video",
+        "ffh-edith"
+      ],
+      "notes": "Manipulation inferred from conflict with observed cancellation order. Authorship and exact timing unknown; Riva's data retrieval is separate evidence."
+    },
+    {
+      "id": "ffh-bugle-publication",
+      "type": "publication",
+      "name": "The Daily Bugle publishes the London recording",
+      "description": "Jameson presents the anonymous recording as proof that Spider-Man orchestrated the attack and killed the apparent hero.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "ffh-daily-bugle",
+        "ffh-jameson",
+        "ffh-beck-video",
+        "ffh-mysterio",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-video-fabrication"
+      ]
+    },
+    {
+      "id": "ffh-peter-public-identity",
+      "type": "disclosure",
+      "name": "Beck's recording reveals Peter Parker's identity",
+      "description": "The broadcast exposes Peter's identity to the public, shocking Peter and MJ.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck-video",
+        "ffh-jameson",
+        "peter-parker",
+        "michelle-jones"
+      ],
+      "follows": [
+        "ffh-bugle-publication",
+        "ffh-peter-mj-city-date"
+      ],
+      "causedBy": [
+        "ffh-bugle-publication"
+      ]
+    }
+  ]
+}

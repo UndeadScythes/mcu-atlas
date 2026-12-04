@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "id": "ffh-beck-barf-development",
+      "type": "development",
+      "name": "Beck develops holographic technology at Stark Industries",
+      "description": "Beck claims responsibility for the technology Stark later presents as B.A.R.F.; the precise development process is not depicted.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "ffh-beck",
+        "tony-stark",
+        "stark-industries",
+        "cw-barf-system"
+      ],
+      "notes": "Beck's account, not a claim that he alone created every implementation; the 2016 presentation cw-stark-barf-presentation remains a separate observed occurrence."
+    },
+    {
+      "id": "ffh-beck-dismissal",
+      "type": "dismissal",
+      "name": "Stark dismisses Beck",
+      "description": "Beck says Stark fires him after disagreements over the technology and concern about his stability.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "ffh-beck",
+        "tony-stark",
+        "stark-industries"
+      ],
+      "follows": [
+        "ffh-beck-barf-development"
+      ]
+    },
+    {
+      "id": "ffh-beck-team-formation",
+      "type": "formation",
+      "name": "Beck gathers his collaborators",
+      "description": "The team of former Stark workers and other collaborators is organised around the fabricated hero scheme; its precise formation date is unknown.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "william-ginter-riva",
+        "ffh-guterman",
+        "ffh-victoria",
+        "ffh-janice"
+      ],
+      "follows": [
+        "ffh-beck-dismissal"
+      ]
+    },
+    {
+      "id": "ffh-illusion-drone-integration",
+      "type": "development",
+      "name": "Riva integrates Beck's illusion technology with drones",
+      "description": "Beck credits Riva with combining realistic imagery and physical damage in a system used for the staged attacks.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "ffh-beck",
+        "william-ginter-riva",
+        "ffh-beck-drones",
+        "cw-barf-system"
+      ],
+      "follows": [
+        "ffh-beck-team-formation"
+      ]
+    },
+    {
+      "id": "ffh-fiction-authorship",
+      "type": "creation",
+      "name": "Guterman writes Mysterio's fictional history",
+      "description": "Guterman constructs the story of a soldier from another Earth fighting monsters in Europe.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "ffh-guterman",
+        "ffh-beck",
+        "ffh-fabricated-history",
+        "ffh-elemental-fiction"
+      ],
+      "follows": [
+        "ffh-beck-team-formation"
+      ]
+    },
+    {
+      "id": "ffh-mysterio-creation",
+      "type": "creation",
+      "name": "Beck's team constructs the fictional hero Mysterio",
+      "description": "The team develops a heroic identity and performances to deceive the public and prospective allies; exact date and naming sequence unknown.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "ffh-guterman",
+        "ffh-mysterio",
+        "ffh-fabricated-history"
+      ],
+      "follows": [
+        "ffh-fiction-authorship"
+      ],
+      "notes": "Persona separate from actual Beck. The students' later naming of the apparent hero does not establish exact date of persona creation."
+    },
+    {
+      "id": "ffh-sensor-evidence-plan",
+      "type": "planning",
+      "name": "Victoria develops fabricated supporting evidence",
+      "description": "Beck credits Victoria with arranging apparent sensor confirmation of the supposed elemental encounters.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "ffh-victoria",
+        "ffh-beck-team"
+      ],
+      "follows": [
+        "ffh-beck-team-formation"
+      ]
+    },
+    {
+      "id": "ffh-janice-edith-discovery",
+      "type": "discovery",
+      "name": "Janice discovers that EDITH is intended for Peter",
+      "description": "After Tony's death Janice learns of the proposed handover, giving the team a reason to target Peter.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "ffh-janice",
+        "ffh-beck",
+        "peter-parker",
+        "ffh-edith"
+      ],
+      "follows": [
+        "ffh-beck-team-formation"
+      ]
+    }
+  ]
+}

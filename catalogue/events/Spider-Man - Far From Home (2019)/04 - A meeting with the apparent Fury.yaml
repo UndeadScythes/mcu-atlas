@@ -1,0 +1,139 @@
+{
+  "events": [
+    {
+      "id": "ffh-ned-sedation",
+      "type": "intervention",
+      "name": "Talos sedates Ned",
+      "description": "The apparent Fury incapacitates Ned so he can speak privately with Peter.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice-hotel",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "ned-leeds",
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "ffh-edith-transfer",
+      "type": "transfer",
+      "name": "Talos delivers Stark's EDITH glasses to Peter",
+      "description": "Acting on Fury's instructions, Talos gives Peter the glasses and explains that Stark intended him to receive them.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice-hotel",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "peter-parker",
+        "nick-fury",
+        "ffh-edith-glasses",
+        "ffh-edith"
+      ],
+      "follows": [
+        "ffh-ned-sedation"
+      ]
+    },
+    {
+      "id": "ffh-hideout-arrival",
+      "type": "arrival",
+      "name": "Talos brings Peter to the operations hideout",
+      "description": "Peter meets the apparent Hill, Dimitri and Beck, unaware of the Skrulls' impersonation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice-hideout",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "soren",
+        "peter-parker",
+        "ffh-dimitri",
+        "ffh-beck"
+      ],
+      "follows": [
+        "ffh-edith-transfer"
+      ]
+    },
+    {
+      "id": "ffh-beck-false-account",
+      "type": "deception",
+      "name": "Beck presents a fabricated multiverse history",
+      "description": "Beck claims he comes from Earth-833 and that the Elementals killed his family. Talos and Peter initially take the account seriously.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice-hideout",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-fabricated-history",
+        "ffh-elemental-fiction",
+        "talos",
+        "soren",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-hideout-arrival"
+      ],
+      "notes": "Fabricated Earth-833 origin and family history; no real universe or family entities created. The reference to Earth-616 is spoken within a deception and not independent evidence of cosmological numbering."
+    },
+    {
+      "id": "ffh-prague-prediction",
+      "type": "warning",
+      "name": "Beck predicts the next attack in Prague",
+      "description": "Beck claims the Fire Elemental will emerge in Prague; the prediction is part of the team's planned deception.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice-hideout",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-fire-projection",
+        "talos",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-beck-false-account"
+      ]
+    },
+    {
+      "id": "ffh-peter-refuses",
+      "type": "refusal",
+      "name": "Peter declines the mission",
+      "description": "Peter says he cannot abandon his school trip and asks the investigators to find another hero.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice-hideout",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "talos",
+        "ffh-beck"
+      ],
+      "follows": [
+        "ffh-prague-prediction"
+      ]
+    },
+    {
+      "id": "ffh-trip-diversion",
+      "type": "intervention",
+      "name": "Talos diverts the school trip to Prague",
+      "description": "The itinerary is changed through the apparent Fury's intervention so Peter will be available for the planned confrontation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice-hotel",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "ffh-dimitri",
+        "ffh-midtown-trip",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-peter-refuses"
+      ]
+    }
+  ]
+}

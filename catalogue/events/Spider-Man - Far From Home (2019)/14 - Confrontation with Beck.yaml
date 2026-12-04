@@ -1,0 +1,194 @@
+{
+  "events": [
+    {
+      "id": "ffh-peter-drone-fight",
+      "type": "combat",
+      "name": "Peter fights through Beck's drones",
+      "description": "Peter attempts to reach Beck as the latter abandons the heroic illusion and directs drones against him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-beck",
+        "ffh-edith-drones",
+        "ffh-upgraded-suit"
+      ],
+      "follows": [
+        "ffh-peter-illusion-disruption"
+      ]
+    },
+    {
+      "id": "ffh-beck-final-illusion",
+      "type": "deception",
+      "name": "Beck creates another deceptive environment",
+      "description": "Beck attempts to defeat Peter through projected threats and misleading appearances.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "peter-parker",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-peter-drone-fight"
+      ]
+    },
+    {
+      "id": "ffh-peter-sense-use",
+      "type": "manifestation",
+      "name": "Peter relies on his danger sense rather than sight",
+      "description": "Peter navigates the deceptive environment and neutralises the drones obstructing his approach.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-beck",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-beck-final-illusion"
+      ]
+    },
+    {
+      "id": "ffh-beck-injury",
+      "type": "injury",
+      "name": "Beck is injured by his own drone operation",
+      "description": "Beck orders the drones to continue despite the risk to himself and is struck during the confrontation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-edith-drones",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-peter-sense-use"
+      ]
+    },
+    {
+      "id": "ffh-beck-last-deception",
+      "type": "deception",
+      "name": "Beck attempts one final illusion",
+      "description": "Beck projects a misleading version of himself while attempting to attack Peter, who detects and stops the attempt.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-beck-injury"
+      ]
+    },
+    {
+      "id": "ffh-edith-recovery",
+      "type": "transfer",
+      "name": "Peter recovers EDITH control",
+      "description": "Peter obtains the glasses, is recognised by the system and regains control of the Stark resources.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-beck",
+        "ffh-edith",
+        "ffh-edith-glasses"
+      ],
+      "follows": [
+        "ffh-beck-last-deception"
+      ]
+    },
+    {
+      "id": "ffh-drone-cancellation",
+      "type": "deactivation",
+      "name": "Peter orders EDITH to cancel the drone operation",
+      "description": "EDITH executes cancellation protocols and the remaining attacks cease, freeing the students from immediate danger.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-edith",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-edith-recovery"
+      ],
+      "causedBy": [
+        "ffh-edith-recovery"
+      ]
+    },
+    {
+      "id": "ffh-beck-death",
+      "type": "death",
+      "name": "Quentin Beck dies following the confrontation",
+      "description": "Beck appears to die from his injuries after Peter regains control. EDITH confirms that the illusions are down, rather than independently verifying vital signs.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "peter-parker",
+        "ffh-edith"
+      ],
+      "follows": [
+        "ffh-beck-injury",
+        "ffh-drone-cancellation"
+      ],
+      "notes": "Provisional death based on depicted outcome and narrative sources. EDITH's confirmation concerns illusions, not physiological state. No terminal existence semantics."
+    },
+    {
+      "id": "ffh-riva-data-recovery",
+      "type": "acquisition",
+      "name": "Riva retrieves data from the operation",
+      "description": "Riva saves data associated with the drone operation and leaves; the precise contents are not fully shown.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "william-ginter-riva",
+        "ffh-beck-team"
+      ],
+      "follows": [
+        "ffh-drone-cancellation"
+      ]
+    },
+    {
+      "id": "ffh-vault-rescue",
+      "type": "rescue",
+      "name": "The students survive as the drones stop",
+      "description": "The pursuing drones cease their attacks, allowing Happy and the students to emerge from the vault.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-crown-jewels-vault",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "michelle-jones",
+        "ned-leeds",
+        "smh-betty-brant",
+        "flash-thompson"
+      ],
+      "follows": [
+        "ffh-drone-cancellation"
+      ],
+      "causedBy": [
+        "ffh-drone-cancellation"
+      ]
+    }
+  ]
+}

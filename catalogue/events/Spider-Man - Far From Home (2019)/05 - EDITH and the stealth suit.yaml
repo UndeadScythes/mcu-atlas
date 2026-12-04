@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "id": "ffh-edith-initial-use",
+      "type": "activation",
+      "name": "Peter activates EDITH",
+      "description": "Peter learns the glasses give him access to extensive Stark surveillance and weapon systems.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-edith",
+        "ffh-edith-glasses",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-edith-transfer"
+      ]
+    },
+    {
+      "id": "ffh-stealth-suit-delivery",
+      "type": "transfer",
+      "name": "Peter receives a stealth suit",
+      "description": "An operative supplies a black suit intended to conceal Spider-Man's usual appearance on the mission.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-suit-agent",
+        "ffh-stealth-suit"
+      ],
+      "follows": [
+        "ffh-trip-diversion"
+      ]
+    },
+    {
+      "id": "ffh-brad-photograph",
+      "type": "recording",
+      "name": "Brad photographs Peter changing clothes",
+      "description": "Brad misinterprets Peter's meeting with the operative and threatens to show MJ the photograph.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ffh-brad",
+        "peter-parker",
+        "ffh-suit-agent"
+      ],
+      "follows": [
+        "ffh-stealth-suit-delivery"
+      ]
+    },
+    {
+      "id": "ffh-drone-target-error",
+      "type": "activation",
+      "name": "Peter inadvertently targets Brad with EDITH",
+      "description": "Peter asks EDITH to remove the incriminating image and unintentionally initiates a dangerous drone response.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-brad",
+        "ffh-edith",
+        "ffh-edith-glasses",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-brad-photograph",
+        "ffh-edith-initial-use"
+      ]
+    },
+    {
+      "id": "ffh-drone-interception",
+      "type": "intervention",
+      "name": "Peter stops the unintended drone attack",
+      "description": "Peter intervenes before the drone harms Brad and prevents the immediate danger to the bus passengers.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-brad",
+        "ffh-edith",
+        "ffh-edith-drones",
+        "ffh-midtown-trip"
+      ],
+      "follows": [
+        "ffh-drone-target-error"
+      ]
+    },
+    {
+      "id": "ffh-photo-deletion",
+      "type": "deletion",
+      "name": "Peter has the photograph removed",
+      "description": "Peter uses EDITH to remove the image Brad intended to share, avoiding exposure of the incident.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-brad",
+        "ffh-edith"
+      ],
+      "follows": [
+        "ffh-drone-interception"
+      ]
+    },
+    {
+      "id": "ffh-prague-arrival",
+      "type": "arrival",
+      "name": "The students reach Prague",
+      "description": "The diverted school group reaches Prague and Peter is expected to participate in the operation against the apparent Fire Elemental.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "ffh-midtown-trip",
+        "peter-parker",
+        "talos",
+        "ffh-dimitri"
+      ],
+      "follows": [
+        "ffh-trip-diversion"
+      ]
+    }
+  ]
+}

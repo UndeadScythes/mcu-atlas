@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "ffh-london-trip-diversion",
+      "type": "arrangement",
+      "name": "Beck's plan directs the students toward London",
+      "description": "The students' return journey brings them to London, where Beck intends to eliminate those who know his secret.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "ffh-midtown-trip",
+        "ffh-beck",
+        "ffh-beck-team",
+        "michelle-jones",
+        "ned-leeds"
+      ],
+      "follows": [
+        "ffh-trip-cancellation"
+      ]
+    },
+    {
+      "id": "ffh-london-rehearsal",
+      "type": "preparation",
+      "name": "Beck rehearses the combined Elemental performance",
+      "description": "The team coordinates its planned large-scale illusion and Beck demands that the operation appear convincing to the public.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "william-ginter-riva",
+        "ffh-victoria",
+        "ffh-janice",
+        "ffh-guterman",
+        "ffh-edith-drones",
+        "ffh-combined-projection"
+      ],
+      "follows": [
+        "ffh-edith-integration"
+      ]
+    },
+    {
+      "id": "ffh-combined-attack",
+      "type": "attack",
+      "name": "Beck's team stages the combined Elemental attack",
+      "description": "A giant projected attacker appears near Tower Bridge while drones inflict real damage, threatening the students and other people nearby.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-beck-team",
+        "ffh-edith-drones",
+        "ffh-combined-projection",
+        "ffh-midtown-trip"
+      ],
+      "follows": [
+        "ffh-london-rehearsal",
+        "ffh-london-trip-diversion"
+      ]
+    },
+    {
+      "id": "ffh-beck-false-heroism",
+      "type": "portrayal",
+      "name": "Beck performs as Mysterio during the London crisis",
+      "description": "Beck presents the fabricated hero as the only one able to defeat the supposed threat.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-combined-projection"
+      ],
+      "follows": [
+        "ffh-combined-attack"
+      ]
+    },
+    {
+      "id": "ffh-peter-london-entry",
+      "type": "arrival",
+      "name": "Spider-Man arrives to disrupt the London operation",
+      "description": "Peter enters the attack wearing his newly constructed suit and seeks to expose the equipment behind the illusion.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-upgraded-suit",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-london-flight",
+        "ffh-combined-attack"
+      ]
+    },
+    {
+      "id": "ffh-peter-illusion-disruption",
+      "type": "intervention",
+      "name": "Peter disrupts the combined Elemental projection",
+      "description": "Peter damages the illusion infrastructure, exposing the drones to outside observers and undermining Beck's performance.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-edith-drones",
+        "ffh-combined-projection"
+      ],
+      "follows": [
+        "ffh-peter-london-entry"
+      ]
+    },
+    {
+      "id": "ffh-talos-soren-response",
+      "type": "intervention",
+      "name": "Talos and Soren respond to the exposed deception",
+      "description": "The disguised investigators recognise the true threat and act to protect themselves and others as the operation collapses.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-bridge",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "soren",
+        "ffh-beck",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-peter-illusion-disruption"
+      ]
+    }
+  ]
+}

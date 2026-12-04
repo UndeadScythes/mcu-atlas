@@ -1,0 +1,87 @@
+{
+  "events": [
+    {
+      "id": "ffh-talos-fury-impersonation",
+      "type": "impersonation",
+      "name": "Talos acts in Fury's place",
+      "description": "Talos assumes Fury's appearance and performs duties under Fury's instructions; the initial boundary of the substitution is not established.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "talos",
+        "nick-fury"
+      ],
+      "notes": "Applies to the film's apparent Fury operations; do not assume impersonation during other productions."
+    },
+    {
+      "id": "ffh-soren-hill-impersonation",
+      "type": "impersonation",
+      "name": "Soren acts in Hill's place",
+      "description": "Soren assumes Hill's appearance while assisting Talos; the initial boundary of the substitution is not established.",
+      "time": "unknown",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "soren",
+        "maria-hill"
+      ],
+      "notes": "Applies to the film's apparent Hill operations; actual Hill's location is unknown."
+    },
+    {
+      "id": "ffh-skrull-disguise-reveal",
+      "type": "disclosure",
+      "name": "Talos and Soren reveal their true appearances",
+      "description": "After the operation the two revert to their Skrull appearances and discuss how Beck deceived them.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "soren"
+      ],
+      "follows": [
+        "ffh-happy-talos-debrief"
+      ]
+    },
+    {
+      "id": "ffh-talos-fury-report",
+      "type": "communication",
+      "name": "Talos reports the EDITH mission to the real Fury",
+      "description": "Talos explains that he delivered the glasses as instructed but Beck's deception caused the mission to go wrong.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "nick-fury",
+        "soren",
+        "ffh-edith-glasses"
+      ],
+      "follows": [
+        "ffh-skrull-disguise-reveal"
+      ]
+    },
+    {
+      "id": "ffh-fury-space-reveal",
+      "type": "observation",
+      "name": "Fury is shown aboard a spacecraft",
+      "description": "The real Fury receives the report away from Earth and is shown among Skrulls aboard a spaceborne facility.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-fury-space-vessel",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury"
+      ],
+      "follows": [
+        "ffh-talos-fury-report"
+      ],
+      "notes": "No assumption of facility name, wider chronology or subsequent mission."
+    }
+  ]
+}

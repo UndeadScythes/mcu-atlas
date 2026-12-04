@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "id": "ffh-school-trip-departure",
+      "type": "journey",
+      "name": "Midtown students travel to Europe",
+      "description": "The school group departs under Harrington and Dell's supervision; Peter hopes to spend time with MJ.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ffh-midtown-trip",
+        "peter-parker",
+        "ned-leeds",
+        "michelle-jones",
+        "flash-thompson",
+        "smh-betty-brant",
+        "ffh-brad",
+        "smh-roger-harrington",
+        "ffh-dell"
+      ]
+    },
+    {
+      "id": "ffh-ned-betty-romance",
+      "type": "relationship",
+      "name": "Ned and Betty begin dating",
+      "description": "The two become a couple during the journey, altering Peter's plan to sit near MJ.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "ned-leeds",
+        "smh-betty-brant"
+      ],
+      "follows": [
+        "ffh-school-trip-departure"
+      ]
+    },
+    {
+      "id": "ffh-venice-arrival",
+      "type": "arrival",
+      "name": "The group arrives in Venice",
+      "description": "The students and teachers reach Venice and begin exploring the city.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice",
+      "evidence": "observed",
+      "participants": [
+        "ffh-midtown-trip",
+        "peter-parker",
+        "michelle-jones",
+        "ned-leeds",
+        "smh-betty-brant"
+      ],
+      "follows": [
+        "ffh-school-trip-departure"
+      ]
+    },
+    {
+      "id": "ffh-necklace-purchase",
+      "type": "acquisition",
+      "name": "Peter buys a Black Dahlia necklace",
+      "description": "Peter chooses the souvenir for MJ, intending to give it to her later in the trip.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-black-dahlia",
+        "michelle-jones"
+      ],
+      "follows": [
+        "ffh-venice-arrival"
+      ]
+    },
+    {
+      "id": "ffh-water-attack",
+      "type": "attack",
+      "name": "Beck's team stages the Water Elemental attack",
+      "description": "The drone-supported illusion threatens the students and city; Peter attempts to protect people without publicly exposing his identity.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "ffh-beck-drones",
+        "ffh-water-projection",
+        "peter-parker",
+        "ffh-midtown-trip"
+      ],
+      "follows": [
+        "ffh-necklace-purchase"
+      ]
+    },
+    {
+      "id": "ffh-peter-venice-rescue",
+      "type": "rescue",
+      "name": "Peter protects people during the Venice attack",
+      "description": "Peter uses his abilities and webs to limit the harm caused by the staged attack, including damage to a tower.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-midtown-trip"
+      ],
+      "follows": [
+        "ffh-water-attack"
+      ]
+    },
+    {
+      "id": "ffh-venice-portrayal",
+      "type": "portrayal",
+      "name": "Beck appears to defeat the Water Elemental",
+      "description": "The team stages Mysterio's intervention and apparent victory, presenting Beck as the city's saviour.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-water-projection",
+        "ffh-beck-drones"
+      ],
+      "follows": [
+        "ffh-water-attack"
+      ]
+    },
+    {
+      "id": "ffh-mysterio-name",
+      "type": "naming",
+      "name": "The students call the apparent hero Mysterio",
+      "description": "News coverage and discussion of the Venice incident lead the students to refer to Beck's heroic identity as Mysterio.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-venice",
+      "evidence": "observed",
+      "participants": [
+        "ffh-midtown-trip",
+        "ffh-mysterio",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-venice-portrayal"
+      ]
+    }
+  ]
+}

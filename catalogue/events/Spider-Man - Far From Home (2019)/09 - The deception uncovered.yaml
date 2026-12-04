@@ -1,0 +1,172 @@
+{
+  "events": [
+    {
+      "id": "ffh-trip-cancellation",
+      "type": "decision",
+      "name": "The teachers arrange the students' return home",
+      "description": "The apparent attacks prompt the school to cancel the remaining itinerary and arrange flights.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "smh-roger-harrington",
+        "ffh-dell",
+        "ffh-midtown-trip"
+      ],
+      "follows": [
+        "ffh-fire-portrayal"
+      ]
+    },
+    {
+      "id": "ffh-peter-mj-walk",
+      "type": "meeting",
+      "name": "Peter and MJ meet away from the hotel",
+      "description": "Peter tries to express his feelings while MJ raises her suspicions about his secret identity.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones"
+      ],
+      "follows": [
+        "ffh-peter-departure"
+      ]
+    },
+    {
+      "id": "ffh-mj-identity-disclosure",
+      "type": "disclosure",
+      "name": "MJ reveals she suspects Peter is Spider-Man",
+      "description": "MJ explains her observations and Peter initially resists confirming the conclusion.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "michelle-jones",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-peter-mj-walk"
+      ]
+    },
+    {
+      "id": "ffh-projector-activation",
+      "type": "activation",
+      "name": "Peter and MJ activate the recovered projector",
+      "description": "The device produces a fragment of a holographic scene, revealing a technological basis for the apparent monsters.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ffh-projector"
+      ],
+      "follows": [
+        "ffh-mj-identity-disclosure",
+        "ffh-mj-projector-recovery"
+      ]
+    },
+    {
+      "id": "ffh-beck-fraud-discovery",
+      "type": "discovery",
+      "name": "Peter and MJ recognise Beck's deception",
+      "description": "The pair concludes that the staged attacks were illusions and Peter realises he gave EDITH to the wrong person.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ffh-beck",
+        "ffh-mysterio",
+        "ffh-edith",
+        "ffh-projector"
+      ],
+      "follows": [
+        "ffh-projector-activation"
+      ],
+      "causedBy": [
+        "ffh-projector-activation"
+      ]
+    },
+    {
+      "id": "ffh-peter-identity-confirmation",
+      "type": "disclosure",
+      "name": "Peter confirms his identity to MJ",
+      "description": "Peter acknowledges he is Spider-Man and explains the danger created by the EDITH transfer.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones"
+      ],
+      "follows": [
+        "ffh-beck-fraud-discovery"
+      ]
+    },
+    {
+      "id": "ffh-missing-projector-discovery",
+      "type": "discovery",
+      "name": "Riva discovers a projector is missing",
+      "description": "Beck's team identifies a missing component from Prague and recognises that its recovered imagery could expose them.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "william-ginter-riva",
+        "ffh-beck",
+        "ffh-projector"
+      ],
+      "follows": [
+        "ffh-projector-loss"
+      ]
+    },
+    {
+      "id": "ffh-beck-targets-peter",
+      "type": "decision",
+      "name": "Beck decides to stop Peter exposing the scheme",
+      "description": "Beck realises the missing projector compromises the operation and prepares to intercept Peter.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "ffh-beck-team",
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-missing-projector-discovery"
+      ]
+    },
+    {
+      "id": "ffh-peter-berlin-departure",
+      "type": "journey",
+      "name": "Peter leaves the class trip to warn the investigators",
+      "description": "Peter tells Ned and MJ about the danger and travels to Berlin to warn the apparent Fury.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-prague",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "michelle-jones",
+        "talos",
+        "ffh-projector"
+      ],
+      "follows": [
+        "ffh-peter-identity-confirmation"
+      ]
+    }
+  ]
+}

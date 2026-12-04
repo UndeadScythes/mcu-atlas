@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "id": "ffh-false-fury-meeting",
+      "type": "deception",
+      "name": "Beck lures Peter with an apparent meeting with Fury",
+      "description": "Beck's projection simulates the investigator and surroundings, causing Peter to believe he is reporting to an ally.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-berlin-illusion-site",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "peter-parker",
+        "talos",
+        "ffh-beck-drones"
+      ],
+      "follows": [
+        "ffh-peter-berlin-departure"
+      ]
+    },
+    {
+      "id": "ffh-berlin-illusion-attack",
+      "type": "attack",
+      "name": "Beck subjects Peter to elaborate illusions",
+      "description": "Beck uses projected scenes and physical threats to disorient Peter and undermine his trust in his perceptions.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-berlin-illusion-site",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "peter-parker",
+        "ffh-beck-drones"
+      ],
+      "follows": [
+        "ffh-false-fury-meeting"
+      ]
+    },
+    {
+      "id": "ffh-false-rescue",
+      "type": "deception",
+      "name": "Beck simulates a rescue by Fury",
+      "description": "The apparent rescue causes Peter to believe the investigators have defeated Beck and that he can safely report what he knows.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-berlin-illusion-site",
+      "evidence": "observed",
+      "participants": [
+        "ffh-beck",
+        "peter-parker",
+        "talos"
+      ],
+      "follows": [
+        "ffh-berlin-illusion-attack"
+      ]
+    },
+    {
+      "id": "ffh-friends-exposure",
+      "type": "disclosure",
+      "name": "Peter reveals which friends know about the deception",
+      "description": "Peter identifies MJ and Ned to the simulated ally, unintentionally providing Beck with targets.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-berlin-illusion-site",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-beck",
+        "michelle-jones",
+        "ned-leeds"
+      ],
+      "follows": [
+        "ffh-false-rescue"
+      ]
+    },
+    {
+      "id": "ffh-train-impact",
+      "type": "injury",
+      "name": "Peter is struck by a train",
+      "description": "The illusion leaves Peter vulnerable to an approaching train; Beck believes the impact has eliminated him.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-berlin-illusion-site",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-beck"
+      ],
+      "follows": [
+        "ffh-friends-exposure"
+      ]
+    },
+    {
+      "id": "ffh-peter-train-escape",
+      "type": "journey",
+      "name": "Peter survives aboard the train",
+      "description": "Injured Peter reaches a carriage and loses consciousness as the train continues into the Netherlands.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-berlin-illusion-site",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker"
+      ],
+      "follows": [
+        "ffh-train-impact"
+      ]
+    }
+  ]
+}

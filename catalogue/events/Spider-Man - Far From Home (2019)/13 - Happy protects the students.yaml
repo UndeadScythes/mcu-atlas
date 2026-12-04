@@ -1,0 +1,106 @@
+{
+  "events": [
+    {
+      "id": "ffh-happy-student-rescue",
+      "type": "rescue",
+      "name": "Happy attempts to evacuate the threatened students",
+      "description": "Happy reaches the students targeted by Beck and attempts to take them to safety.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-of-london",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "michelle-jones",
+        "ned-leeds",
+        "smh-betty-brant",
+        "flash-thompson",
+        "ffh-happy-jet"
+      ],
+      "follows": [
+        "ffh-combined-attack"
+      ]
+    },
+    {
+      "id": "ffh-happy-aircraft-destruction",
+      "type": "destruction",
+      "name": "Drones destroy Happy's aircraft",
+      "description": "Beck's operation attacks the aircraft, cutting off the intended escape and forcing the group to seek shelter.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-of-london",
+      "evidence": "observed",
+      "participants": [
+        "ffh-happy-jet",
+        "ffh-edith-drones",
+        "happy-hogan"
+      ],
+      "follows": [
+        "ffh-happy-student-rescue"
+      ],
+      "notes": "Identity provisional; do not merge with prior Stark aircraft without continuity evidence."
+    },
+    {
+      "id": "ffh-tower-flight",
+      "type": "escape",
+      "name": "Happy and the students flee into the Tower of London",
+      "description": "The group evades pursuing drones and takes refuge in the Crown Jewels vault.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-tower-of-london",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "michelle-jones",
+        "ned-leeds",
+        "smh-betty-brant",
+        "flash-thompson"
+      ],
+      "follows": [
+        "ffh-happy-aircraft-destruction"
+      ]
+    },
+    {
+      "id": "ffh-vault-defence",
+      "type": "intervention",
+      "name": "Happy attempts to protect the students in the vault",
+      "description": "Happy uses available objects to obstruct the pursuing drones while Peter continues the confrontation.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-crown-jewels-vault",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "michelle-jones",
+        "ned-leeds",
+        "smh-betty-brant",
+        "flash-thompson",
+        "ffh-edith-drones"
+      ],
+      "follows": [
+        "ffh-tower-flight"
+      ]
+    },
+    {
+      "id": "ffh-vault-confessions",
+      "type": "discussion",
+      "name": "The trapped group shares personal secrets",
+      "description": "Fearing they may not survive, the students and Happy reveal private feelings including Happy's affection for May.",
+      "time": "2024",
+      "universe": "sacred",
+      "location": "ffh-crown-jewels-vault",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "michelle-jones",
+        "ned-leeds",
+        "smh-betty-brant",
+        "flash-thompson",
+        "may-parker"
+      ],
+      "follows": [
+        "ffh-vault-defence"
+      ]
+    }
+  ]
+}

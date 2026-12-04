@@ -1,0 +1,235 @@
+{
+  "events": [
+    {
+      "id": "si-evt-gravik-enhancement",
+      "type": "transformation",
+      "name": "Gravik acquires enhanced abilities",
+      "description": "Gravik uses the rebels' research to enhance himself before revealing its success to the council.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "si-new-skrullos",
+      "evidence": "reported",
+      "participants": [
+        "si-gravik",
+        "si-enhancement-machine"
+      ]
+    },
+    {
+      "id": "si-evt-super-skrull-plan",
+      "type": "announcement",
+      "name": "Gravik announces the Super-Skrull programme",
+      "description": "He outlines his intended enhanced force and the plan to provoke international conflict through infiltrated naval personnel.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "si-skrull-council",
+        "si-rebels",
+        "si-enhancement-machine",
+        "si-neptune"
+      ],
+      "follows": [
+        "si-evt-gravik-enhancement",
+        "si-evt-council-vote"
+      ]
+    },
+    {
+      "id": "si-evt-talos-parlay",
+      "type": "meeting",
+      "name": "Talos and Gravik meet",
+      "description": "The two discuss their opposing approaches to the future of the Skrulls; Gravik threatens G'iah and the meeting breaks down.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "si-gravik",
+        "giah"
+      ],
+      "follows": [
+        "si-evt-sagar-dissent"
+      ]
+    },
+    {
+      "id": "si-evt-naval-warning",
+      "type": "communication",
+      "name": "G'iah warns Talos of the naval plot",
+      "description": "G'iah passes information to Talos about the planned attack on a United Nations aircraft.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "talos",
+        "si-rebels",
+        "si-neptune"
+      ],
+      "follows": [
+        "si-evt-talos-parlay"
+      ]
+    },
+    {
+      "id": "si-evt-fury-talos-reunion",
+      "type": "agreement",
+      "name": "Fury and Talos agree to stop the naval attack",
+      "description": "Despite disagreements about Skrull migration, the two resume collaboration.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "talos"
+      ],
+      "follows": [
+        "si-evt-naval-warning",
+        "si-evt-talos-population"
+      ]
+    },
+    {
+      "id": "si-evt-fairbanks-identification",
+      "type": "investigation",
+      "name": "Falsworth identifies Fairbanks as a lead",
+      "description": "Falsworth provides information about the naval officer to Fury and Talos.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "si-sonya-falsworth",
+        "nick-fury",
+        "talos",
+        "si-fairbanks"
+      ],
+      "follows": [
+        "si-evt-fury-talos-reunion"
+      ]
+    },
+    {
+      "id": "si-evt-fairbanks-interrogation",
+      "type": "interrogation",
+      "name": "Fury and Talos confront the Fairbanks impersonator",
+      "description": "They discover the officer they are questioning is a Skrull.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "talos",
+        "si-fairbanks",
+        "si-fairbanks-impersonator"
+      ],
+      "follows": [
+        "si-evt-fairbanks-identification"
+      ]
+    },
+    {
+      "id": "si-evt-fairbanks-impersonator-death",
+      "type": "death",
+      "name": "Talos kills the Fairbanks impersonator",
+      "description": "Talos kills the impostor after he provokes him, leaving the required information unavailable from him.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "si-fairbanks-impersonator",
+        "nick-fury"
+      ],
+      "follows": [
+        "si-evt-fairbanks-interrogation"
+      ]
+    },
+    {
+      "id": "si-evt-fairbanks-code",
+      "type": "acquisition",
+      "name": "G'iah obtains the real Fairbanks's authorisation information",
+      "description": "G'iah accesses the captive officer's memories to obtain the information needed to stop the attack.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "si-fairbanks",
+        "talos"
+      ],
+      "follows": [
+        "si-evt-fairbanks-impersonator-death"
+      ]
+    },
+    {
+      "id": "si-evt-naval-attack-aborted",
+      "type": "intervention",
+      "name": "Fury and Talos prevent the attack on the aircraft",
+      "description": "The attack is called off after G'iah provides the necessary information.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-neptune",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "talos",
+        "giah",
+        "si-fairbanks",
+        "si-rebels"
+      ],
+      "follows": [
+        "si-evt-fairbanks-code"
+      ]
+    },
+    {
+      "id": "si-evt-giah-flight",
+      "type": "escape",
+      "name": "G'iah attempts to leave the rebels",
+      "description": "G'iah tries to escape New Skrullos after helping her father.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah"
+      ],
+      "follows": [
+        "si-evt-naval-attack-aborted"
+      ]
+    },
+    {
+      "id": "si-evt-giah-shot",
+      "type": "injury",
+      "name": "Gravik shoots G'iah",
+      "description": "Gravik confronts G'iah about her betrayal and leaves her apparently dead.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "russia",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "giah"
+      ],
+      "follows": [
+        "si-evt-giah-flight"
+      ]
+    },
+    {
+      "id": "si-evt-varra-call",
+      "type": "communication",
+      "name": "Varra contacts a rebel intermediary",
+      "description": "Varra attempts to speak to Gravik and is refused direct access.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-fury-home",
+      "evidence": "observed",
+      "participants": [
+        "si-varra",
+        "si-raava"
+      ]
+    }
+  ]
+}

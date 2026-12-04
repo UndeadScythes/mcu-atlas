@@ -1,0 +1,196 @@
+{
+  "events": [
+    {
+      "id": "si-evt-gravik-introduction",
+      "type": "meeting",
+      "name": "Varra introduces young Gravik to Fury",
+      "description": "Varra brings the orphaned Skrull to Fury among the refugee community.",
+      "universe": "sacred",
+      "time": "1997",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-varra",
+        "si-gravik",
+        "nick-fury"
+      ]
+    },
+    {
+      "id": "si-evt-recruitment",
+      "type": "agreement",
+      "name": "Fury recruits Skrulls in exchange for help finding a home",
+      "description": "Fury asks refugees to work with him while promising to help them find a permanent home.",
+      "universe": "sacred",
+      "time": "1997",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-gravik",
+        "si-varra",
+        "si-fury-skrull-network"
+      ],
+      "follows": [
+        "si-evt-gravik-introduction"
+      ]
+    },
+    {
+      "id": "si-evt-talos-population",
+      "type": "disclosure",
+      "name": "Talos reveals the extent of Skrull immigration",
+      "description": "Talos tells Fury that approximately a million Skrulls are on Earth and explains his invitation to refugees.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "nick-fury",
+        "skrulls"
+      ],
+      "follows": [
+        "si-evt-hill-death"
+      ]
+    },
+    {
+      "id": "si-evt-hill-repatriation",
+      "type": "transfer",
+      "name": "Hill's body is returned to her mother",
+      "description": "Fury meets Elizabeth Hill as Maria's remains are returned, and she asks him to explain her daughter's death.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "maria-hill",
+        "si-elizabeth-hill"
+      ],
+      "follows": [
+        "si-evt-hill-death"
+      ]
+    },
+    {
+      "id": "si-evt-council-vote",
+      "type": "appointment",
+      "name": "The Skrull Council endorses Gravik's leadership",
+      "description": "Gravik secures support from most council members to lead the conflict against humanity.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-skrull-council",
+        "si-gravik",
+        "si-sagar"
+      ],
+      "follows": [
+        "si-evt-moscow-attack"
+      ]
+    },
+    {
+      "id": "si-evt-sagar-dissent",
+      "type": "communication",
+      "name": "Sagar contacts Talos",
+      "description": "A dissenting council member approaches Talos to arrange a meeting with Gravik.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-sagar",
+        "talos",
+        "si-gravik"
+      ],
+      "follows": [
+        "si-evt-council-vote"
+      ]
+    },
+    {
+      "id": "si-evt-fury-dismissal",
+      "type": "dismissal",
+      "name": "Raava dismisses Fury from his duties",
+      "description": "The Skrull impersonating Rhodes holds Fury responsible for the Moscow incident and removes him from his official role.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "si-raava",
+        "nick-fury",
+        "james-rhodes"
+      ],
+      "follows": [
+        "si-evt-hill-death"
+      ]
+    },
+    {
+      "id": "si-evt-brogan-questioning",
+      "type": "interrogation",
+      "name": "Falsworth questions Brogan",
+      "description": "The captured rebel reveals the existence of a programme to augment Skrulls and identifies the scientists involved.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "russia",
+      "evidence": "observed",
+      "participants": [
+        "si-sonya-falsworth",
+        "si-brogan",
+        "si-enhancement-machine",
+        "si-rosa-dalton-impersonator",
+        "si-victor-dalton-impersonator"
+      ]
+    },
+    {
+      "id": "si-evt-giah-research",
+      "type": "discovery",
+      "name": "G'iah discovers the genetic enhancement research",
+      "description": "G'iah discovers records of the rebels' research into acquiring enhanced abilities.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "si-enhancement-machine",
+        "si-rebels"
+      ]
+    },
+    {
+      "id": "si-evt-brogan-execution",
+      "type": "death",
+      "name": "Gravik orders Brogan's death",
+      "description": "After extracting Brogan from custody, the rebels kill him rather than returning him to the compound.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "russia",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "si-brogan",
+        "si-pagon",
+        "giah"
+      ],
+      "follows": [
+        "si-evt-brogan-questioning"
+      ]
+    },
+    {
+      "id": "si-evt-fury-homecoming",
+      "type": "meeting",
+      "name": "Fury reunites with Varra at home",
+      "description": "Fury returns to the home he shares with his Skrull wife, who presents as Priscilla.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-fury-home",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-varra"
+      ],
+      "follows": [
+        "si-evt-fury-dismissal"
+      ]
+    }
+  ]
+}

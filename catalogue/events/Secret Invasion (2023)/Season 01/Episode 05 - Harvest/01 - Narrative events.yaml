@@ -1,0 +1,275 @@
+{
+  "events": [
+    {
+      "id": "si-evt-hospital-arrival",
+      "type": "journey",
+      "name": "Fury brings Ritson to hospital",
+      "description": "Fury gets the injured president to medical care.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-ritson-hospital",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-ritson"
+      ],
+      "follows": [
+        "si-evt-ritson-rescue"
+      ]
+    },
+    {
+      "id": "si-evt-raava-leak",
+      "type": "disclosure",
+      "name": "Raava reveals she has implicated Fury in Hill's death",
+      "description": "The impersonator reveals that misleading footage of Hill's killing has been released, compromising Fury.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-ritson-hospital",
+      "evidence": "observed",
+      "participants": [
+        "si-raava",
+        "nick-fury",
+        "maria-hill"
+      ],
+      "follows": [
+        "si-evt-hospital-arrival",
+        "si-evt-hill-death"
+      ]
+    },
+    {
+      "id": "si-evt-pagon-death",
+      "type": "death",
+      "name": "Gravik kills Pagon",
+      "description": "Pagon challenges Gravik's leadership and is killed by him.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "si-pagon"
+      ],
+      "follows": [
+        "si-evt-convoy-attack"
+      ]
+    },
+    {
+      "id": "si-evt-beto-mutiny",
+      "type": "mutiny",
+      "name": "Beto and other rebels turn against Gravik",
+      "description": "Disillusioned rebels attempt to remove Gravik from leadership.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "si-beto",
+        "si-rebels",
+        "si-gravik"
+      ],
+      "follows": [
+        "si-evt-pagon-death"
+      ]
+    },
+    {
+      "id": "si-evt-beto-death",
+      "type": "death",
+      "name": "Gravik kills Beto during the mutiny",
+      "description": "Gravik defeats the rebels challenging him, including Beto.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "si-beto",
+        "si-rebels"
+      ],
+      "follows": [
+        "si-evt-beto-mutiny"
+      ]
+    },
+    {
+      "id": "si-evt-giah-harvest-disclosure",
+      "type": "disclosure",
+      "name": "G'iah tells Fury that Gravik seeks the Harvest",
+      "description": "G'iah identifies the collection of enhanced genetic samples as Gravik's objective.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "nick-fury",
+        "si-gravik",
+        "si-harvest"
+      ],
+      "follows": [
+        "si-evt-talos-death"
+      ]
+    },
+    {
+      "id": "si-evt-weatherby-exposed",
+      "type": "discovery",
+      "name": "Falsworth exposes the Weatherby impersonator",
+      "description": "Falsworth identifies her superior as a Skrull and seeks information on the rebel scientists.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "si-sonya-falsworth",
+        "si-weatherby-impersonator",
+        "si-weatherby"
+      ],
+      "follows": [
+        "si-evt-brogan-questioning"
+      ]
+    },
+    {
+      "id": "si-evt-dalton-confrontation",
+      "type": "interrogation",
+      "name": "Falsworth confronts the Daltons",
+      "description": "Falsworth questions the scientists about the enhancement programme and intervenes against their research.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-sonya-falsworth",
+        "si-rosa-dalton-impersonator",
+        "si-victor-dalton-impersonator",
+        "si-enhancement-machine"
+      ],
+      "follows": [
+        "si-evt-weatherby-exposed"
+      ]
+    },
+    {
+      "id": "si-evt-ritson-manipulation",
+      "type": "coercion",
+      "name": "Raava urges Ritson to attack New Skrullos",
+      "description": "Raava presents information implicating Russia and encourages a strike against the rebel compound.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-ritson-hospital",
+      "evidence": "observed",
+      "participants": [
+        "si-raava",
+        "si-ritson",
+        "si-new-skrullos"
+      ],
+      "follows": [
+        "si-evt-hospital-arrival"
+      ]
+    },
+    {
+      "id": "si-evt-gravik-ultimatum",
+      "type": "communication",
+      "name": "Gravik demands the Harvest from Fury",
+      "description": "Gravik offers to avert the impending attack if Fury personally brings the genetic samples.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "nick-fury",
+        "si-harvest"
+      ],
+      "follows": [
+        "si-evt-ritson-manipulation",
+        "si-evt-giah-harvest-disclosure"
+      ]
+    },
+    {
+      "id": "si-evt-talos-funeral",
+      "type": "funeral",
+      "name": "G'iah and Varra mourn Talos",
+      "description": "The two conduct a funeral for Talos.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-fury-home",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "si-varra",
+        "talos"
+      ],
+      "follows": [
+        "si-evt-talos-death"
+      ]
+    },
+    {
+      "id": "si-evt-varra-attack",
+      "type": "combat",
+      "name": "G'iah and Varra repel Gravik's attackers",
+      "description": "The two defend themselves against rebels sent after them.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-fury-home",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "si-varra",
+        "si-rebels"
+      ],
+      "follows": [
+        "si-evt-talos-funeral"
+      ]
+    },
+    {
+      "id": "si-evt-mason-transport",
+      "type": "journey",
+      "name": "Rick Mason helps Fury travel to Finland",
+      "description": "Mason provides transport to enable Fury's journey to recover the Harvest.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "rick-mason"
+      ],
+      "follows": [
+        "si-evt-gravik-ultimatum"
+      ]
+    },
+    {
+      "id": "si-evt-harvest-collection",
+      "type": "collection",
+      "name": "Fury's operatives gather biological samples after the Battle of Earth",
+      "description": "Fury says Gravik and other Skrulls collected genetic material from combatants after the battle in 2023; individual sample provenance is unverified.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "nick-fury",
+        "si-gravik",
+        "si-fury-skrull-network",
+        "si-harvest"
+      ]
+    },
+    {
+      "id": "si-evt-harvest-retrieval",
+      "type": "acquisition",
+      "name": "Fury retrieves the Harvest from a concealed grave",
+      "description": "Fury and Falsworth recover the samples from a grave bearing his name and discuss their provenance.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-finland-grave",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-sonya-falsworth",
+        "si-harvest",
+        "si-harvest-vial"
+      ],
+      "follows": [
+        "si-evt-mason-transport",
+        "si-evt-harvest-collection"
+      ]
+    }
+  ]
+}

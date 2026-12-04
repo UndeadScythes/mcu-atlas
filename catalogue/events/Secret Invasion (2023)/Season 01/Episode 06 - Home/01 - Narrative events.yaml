@@ -1,0 +1,342 @@
+{
+  "events": [
+    {
+      "id": "si-evt-giah-disguise",
+      "type": "impersonation",
+      "name": "G'iah assumes Fury's appearance",
+      "description": "G'iah impersonates Fury as part of the plan to confront Gravik; she remains a distinct individual.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "nick-fury"
+      ],
+      "follows": [
+        "si-evt-harvest-retrieval"
+      ]
+    },
+    {
+      "id": "si-evt-harvest-delivery",
+      "type": "transfer",
+      "name": "G'iah delivers the Harvest to Gravik",
+      "description": "Disguised as Fury, G'iah hands the samples to Gravik and attempts to negotiate.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "nick-fury",
+        "si-gravik",
+        "si-harvest",
+        "si-harvest-vial"
+      ],
+      "follows": [
+        "si-evt-giah-disguise"
+      ]
+    },
+    {
+      "id": "si-evt-dual-enhancement",
+      "type": "transformation",
+      "name": "Gravik and G'iah acquire further abilities",
+      "description": "Gravik activates the enhancement machine with the Harvest; both occupants gain additional abilities.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "giah",
+        "si-harvest",
+        "si-enhancement-machine"
+      ],
+      "follows": [
+        "si-evt-harvest-delivery",
+        "si-evt-giah-enhancement",
+        "si-evt-gravik-enhancement"
+      ]
+    },
+    {
+      "id": "si-evt-giah-reveal",
+      "type": "disclosure",
+      "name": "G'iah reveals her identity to Gravik",
+      "description": "Gravik attempts to kill the apparent Fury and discovers his opponent is G'iah.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "giah",
+        "nick-fury"
+      ],
+      "follows": [
+        "si-evt-dual-enhancement"
+      ]
+    },
+    {
+      "id": "si-evt-super-skrull-fight",
+      "type": "combat",
+      "name": "G'iah fights Gravik",
+      "description": "Both use their enhanced abilities during their confrontation.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "si-gravik"
+      ],
+      "follows": [
+        "si-evt-giah-reveal"
+      ]
+    },
+    {
+      "id": "si-evt-gravik-death",
+      "type": "death",
+      "name": "G'iah kills Gravik",
+      "description": "G'iah defeats and kills the rebel leader.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "si-gravik"
+      ],
+      "follows": [
+        "si-evt-super-skrull-fight"
+      ]
+    },
+    {
+      "id": "si-evt-strike-authorisation",
+      "type": "decision",
+      "name": "Ritson authorises a strike against New Skrullos",
+      "description": "Raava succeeds in persuading the president to approve the attack.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-ritson-hospital",
+      "evidence": "observed",
+      "participants": [
+        "si-ritson",
+        "si-raava",
+        "si-new-skrullos"
+      ],
+      "follows": [
+        "si-evt-ritson-manipulation"
+      ]
+    },
+    {
+      "id": "si-evt-falsworth-deception",
+      "type": "intervention",
+      "name": "Falsworth draws Raava into a confrontation",
+      "description": "Falsworth's warning prompts Raava to move Ritson, enabling Fury and Falsworth to confront the impersonator.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-ritson-hospital",
+      "evidence": "observed",
+      "participants": [
+        "si-sonya-falsworth",
+        "si-raava",
+        "si-ritson",
+        "nick-fury"
+      ],
+      "follows": [
+        "si-evt-strike-authorisation"
+      ]
+    },
+    {
+      "id": "si-evt-raava-death",
+      "type": "death",
+      "name": "Fury kills Raava",
+      "description": "Fury shoots the Skrull impersonating Rhodes, exposing her identity to Ritson.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-ritson-hospital",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-raava",
+        "si-ritson",
+        "si-sonya-falsworth",
+        "james-rhodes"
+      ],
+      "follows": [
+        "si-evt-falsworth-deception"
+      ]
+    },
+    {
+      "id": "si-evt-strike-cancellation",
+      "type": "intervention",
+      "name": "Ritson cancels the strike",
+      "description": "After discovering the infiltrator, Ritson calls off the attack on the compound.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-ritson-hospital",
+      "evidence": "observed",
+      "participants": [
+        "si-ritson",
+        "nick-fury",
+        "si-new-skrullos"
+      ],
+      "follows": [
+        "si-evt-raava-death"
+      ]
+    },
+    {
+      "id": "si-evt-captives-rescue",
+      "type": "rescue",
+      "name": "G'iah releases the human prisoners",
+      "description": "G'iah frees captives at New Skrullos after defeating Gravik, including the real Everett Ross and James Rhodes.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "si-human-captives",
+        "everett-ross",
+        "james-rhodes"
+      ],
+      "follows": [
+        "si-evt-gravik-death",
+        "si-evt-strike-cancellation"
+      ]
+    },
+    {
+      "id": "si-evt-rhodes-captivity",
+      "type": "captivity",
+      "name": "Rhodes is held at New Skrullos",
+      "description": "Rhodes is revealed to have been a captive while Raava impersonated him; capture date and duration are not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "james-rhodes",
+        "si-raava"
+      ],
+      "notes": "No reassignment of prior appearances without separate evidence."
+    },
+    {
+      "id": "si-evt-ross-captivity",
+      "type": "captivity",
+      "name": "Ross is held at New Skrullos",
+      "description": "The real Ross is revealed to have been a captive while an infiltrator used his identity; timing remains unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "everett-ross",
+        "si-ross-impersonator"
+      ]
+    },
+    {
+      "id": "si-evt-ritson-policy",
+      "type": "announcement",
+      "name": "Ritson declares off-world species hostile",
+      "description": "Ritson announces a policy and proposed legislation treating extraterrestrial species as hostile forces, despite the defeat of Gravik.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-ritson",
+        "united-states-government",
+        "skrulls"
+      ],
+      "follows": [
+        "si-evt-strike-cancellation"
+      ]
+    },
+    {
+      "id": "si-evt-vigilante-violence",
+      "type": "attack",
+      "name": "Vigilantes attack suspected infiltrators",
+      "description": "Violence against humans and Skrulls follows the announcement; not every victim's identity is established.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "skrulls",
+        "si-ritson"
+      ],
+      "follows": [
+        "si-evt-ritson-policy"
+      ]
+    },
+    {
+      "id": "si-evt-falsworth-partnership",
+      "type": "agreement",
+      "name": "Falsworth proposes a partnership with G'iah",
+      "description": "Falsworth seeks G'iah's assistance in protecting Skrulls and pursuing their mutual interests.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "si-sonya-falsworth",
+        "giah"
+      ],
+      "follows": [
+        "si-evt-ritson-policy"
+      ]
+    },
+    {
+      "id": "si-evt-fury-warning",
+      "type": "communication",
+      "name": "Fury warns Ritson about the consequences of his policy",
+      "description": "Fury challenges the president over the violence resulting from his announcement.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-ritson"
+      ],
+      "follows": [
+        "si-evt-vigilante-violence"
+      ]
+    },
+    {
+      "id": "si-evt-peace-invitation",
+      "type": "conversation",
+      "name": "Fury invites Varra to help negotiate with the Kree",
+      "description": "Fury tells Varra of an opportunity for peace negotiations and invites her to assist.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-varra",
+        "kree-empire"
+      ],
+      "follows": [
+        "si-evt-fury-warning"
+      ]
+    },
+    {
+      "id": "si-evt-departure",
+      "type": "journey",
+      "name": "Fury and Varra leave Earth together",
+      "description": "The couple depart for Fury's space-based work and the planned negotiations.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-varra"
+      ],
+      "follows": [
+        "si-evt-peace-invitation"
+      ]
+    }
+  ]
+}

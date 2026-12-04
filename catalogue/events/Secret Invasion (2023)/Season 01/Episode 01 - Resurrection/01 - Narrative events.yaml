@@ -1,0 +1,323 @@
+{
+  "events": [
+    {
+      "id": "si-evt-prescod-investigation",
+      "type": "investigation",
+      "name": "Prescod investigates the Skrull conspiracy",
+      "description": "Prescod presents evidence suggesting a rebel faction is engineering conflict between nations.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "si-prescod",
+        "si-ross-impersonator",
+        "si-rebels"
+      ]
+    },
+    {
+      "id": "si-evt-prescod-death",
+      "type": "death",
+      "name": "The Ross impersonator kills Prescod",
+      "description": "The Skrull posing as Everett Ross kills the investigator after hearing his theory.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "si-prescod",
+        "si-ross-impersonator",
+        "everett-ross"
+      ],
+      "follows": [
+        "si-evt-prescod-investigation"
+      ]
+    },
+    {
+      "id": "si-evt-ross-pursuit",
+      "type": "pursuit",
+      "name": "Talos pursues the Ross impersonator",
+      "description": "Talos pursues the fleeing suspect; Hill responds to the impersonator's request for assistance.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "si-ross-impersonator",
+        "maria-hill"
+      ],
+      "follows": [
+        "si-evt-prescod-death"
+      ]
+    },
+    {
+      "id": "si-evt-ross-impersonator-death",
+      "type": "death",
+      "name": "The Ross impersonator dies",
+      "description": "The fleeing Skrull falls and reverts to Skrull appearance, revealing that he was not Ross.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "si-ross-impersonator",
+        "maria-hill",
+        "talos"
+      ],
+      "follows": [
+        "si-evt-ross-pursuit"
+      ]
+    },
+    {
+      "id": "si-evt-hill-call",
+      "type": "communication",
+      "name": "Hill contacts Fury",
+      "description": "Hill calls Fury to Earth following the discovery of the infiltrator.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "maria-hill",
+        "nick-fury"
+      ],
+      "follows": [
+        "si-evt-ross-impersonator-death"
+      ]
+    },
+    {
+      "id": "si-evt-fury-return",
+      "type": "journey",
+      "name": "Fury returns to Earth",
+      "description": "Fury leaves his work in space and reunites with Hill and Talos.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "maria-hill",
+        "talos"
+      ],
+      "follows": [
+        "si-evt-hill-call"
+      ]
+    },
+    {
+      "id": "si-evt-talos-exile",
+      "type": "exile",
+      "name": "Talos loses his position on the Skrull Council",
+      "description": "Talos reports that he was removed from the council and Gravik replaced him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "talos",
+        "si-gravik",
+        "si-skrull-council"
+      ]
+    },
+    {
+      "id": "si-evt-soren-death",
+      "type": "death",
+      "name": "Soren is killed",
+      "description": "Talos reports that the rebels killed his wife; the precise circumstances and timing are unresolved.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "soren",
+        "si-rebels",
+        "talos"
+      ]
+    },
+    {
+      "id": "si-evt-talos-report",
+      "type": "account",
+      "name": "Talos explains Gravik's rebellion",
+      "description": "Talos explains his exile, Soren's loss and the rebel threat to Fury.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "nick-fury",
+        "si-gravik",
+        "soren"
+      ],
+      "follows": [
+        "si-evt-fury-return",
+        "si-evt-talos-exile",
+        "si-evt-soren-death"
+      ]
+    },
+    {
+      "id": "si-evt-falsworth-meeting",
+      "type": "meeting",
+      "name": "Falsworth questions Fury",
+      "description": "British intelligence personnel bring Fury to Falsworth, who declines his proposed collaboration.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-sonya-falsworth",
+        "si-mi6"
+      ],
+      "follows": [
+        "si-evt-fury-return"
+      ]
+    },
+    {
+      "id": "si-evt-fury-surveillance",
+      "type": "surveillance",
+      "name": "Fury learns of a rebel supplier",
+      "description": "Fury obtains information by listening to Falsworth's conversation after placing a listening device.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-sonya-falsworth"
+      ],
+      "follows": [
+        "si-evt-falsworth-meeting"
+      ]
+    },
+    {
+      "id": "si-evt-beto-recruitment",
+      "type": "membership",
+      "name": "Beto arrives at New Skrullos",
+      "description": "Beto joins the rebel community and is shown its operations.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "si-beto",
+        "giah",
+        "si-rebels"
+      ]
+    },
+    {
+      "id": "si-evt-bomb-search",
+      "type": "investigation",
+      "name": "Fury and Talos pursue the bomb supplier",
+      "description": "Their search intersects with G'iah's assignment for the rebels.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "talos",
+        "maria-hill",
+        "giah",
+        "si-rebels"
+      ],
+      "follows": [
+        "si-evt-fury-surveillance"
+      ]
+    },
+    {
+      "id": "si-evt-father-daughter",
+      "type": "conversation",
+      "name": "Talos tells G'iah of Soren's death",
+      "description": "Talos confronts his daughter about the rebels; she subsequently provides information to him.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "giah",
+        "soren"
+      ],
+      "follows": [
+        "si-evt-bomb-search",
+        "si-evt-soren-death"
+      ]
+    },
+    {
+      "id": "si-evt-giah-tip",
+      "type": "communication",
+      "name": "G'iah reveals the planned attack",
+      "description": "G'iah supplies her father with information about the planned attack on the public gathering.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "talos",
+        "si-rebels"
+      ],
+      "follows": [
+        "si-evt-father-daughter"
+      ]
+    },
+    {
+      "id": "si-evt-attack-interception",
+      "type": "intervention",
+      "name": "Fury, Talos and Hill try to stop the attack",
+      "description": "The trio attempts to intercept the rebels before the attack occurs.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "talos",
+        "maria-hill",
+        "si-rebels"
+      ],
+      "follows": [
+        "si-evt-giah-tip"
+      ]
+    },
+    {
+      "id": "si-evt-moscow-attack",
+      "type": "attack",
+      "name": "Gravik attacks the Unity Day gathering",
+      "description": "The rebel attack succeeds despite the intervention, furthering the attempt to provoke international conflict.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "si-rebels",
+        "nick-fury",
+        "talos",
+        "maria-hill"
+      ],
+      "follows": [
+        "si-evt-attack-interception"
+      ]
+    },
+    {
+      "id": "si-evt-hill-death",
+      "type": "death",
+      "name": "Gravik kills Maria Hill",
+      "description": "Gravik takes Fury's appearance and fatally shoots Hill. Fury reaches her in the aftermath.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-moscow",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "maria-hill",
+        "nick-fury"
+      ],
+      "follows": [
+        "si-evt-moscow-attack"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "events": [
+    {
+      "id": "si-evt-giah-enhancement",
+      "type": "transformation",
+      "name": "G'iah secretly enhances herself",
+      "description": "Before attempting escape, G'iah uses the machine to acquire regenerative abilities.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-new-skrullos",
+      "evidence": "observed",
+      "participants": [
+        "giah",
+        "si-enhancement-machine"
+      ],
+      "follows": [
+        "si-evt-giah-research"
+      ]
+    },
+    {
+      "id": "si-evt-giah-recovery",
+      "type": "recovery",
+      "name": "G'iah recovers from Gravik's attack",
+      "description": "Her enhanced regenerative abilities allow her to survive and leave.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "russia",
+      "evidence": "observed",
+      "participants": [
+        "giah"
+      ],
+      "follows": [
+        "si-evt-giah-enhancement",
+        "si-evt-giah-shot"
+      ]
+    },
+    {
+      "id": "si-evt-fury-varra-paris",
+      "type": "meeting",
+      "name": "Fury and Varra meet in Paris",
+      "description": "A flashback depicts the developing personal relationship between Fury and Varra.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-varra"
+      ]
+    },
+    {
+      "id": "si-evt-talos-proposal",
+      "type": "conversation",
+      "name": "Talos explains his proposed solution to G'iah",
+      "description": "Talos hopes to earn human acceptance through saving the president; G'iah expresses disappointment.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "talos",
+        "giah",
+        "si-ritson"
+      ],
+      "follows": [
+        "si-evt-giah-recovery"
+      ]
+    },
+    {
+      "id": "si-evt-raava-order",
+      "type": "coercion",
+      "name": "Raava orders Varra to kill Fury",
+      "description": "Varra meets the Skrull impersonating Rhodes and receives orders to kill her husband.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "si-raava",
+        "si-varra",
+        "nick-fury",
+        "james-rhodes"
+      ],
+      "follows": [
+        "si-evt-varra-call"
+      ]
+    },
+    {
+      "id": "si-evt-priscilla-promise",
+      "type": "agreement",
+      "name": "Varra promises the human Priscilla not to harm Fury",
+      "description": "Varra recounts meeting the dying human and making a promise concerning Fury.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "si-varra",
+        "si-priscilla-davis",
+        "nick-fury"
+      ]
+    },
+    {
+      "id": "si-evt-priscilla-death",
+      "type": "death",
+      "name": "Priscilla Davis dies",
+      "description": "Varra recounts the human's fatal illness and her adoption of Priscilla's appearance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "si-priscilla-davis",
+        "si-varra"
+      ]
+    },
+    {
+      "id": "si-evt-marital-confrontation",
+      "type": "conversation",
+      "name": "Fury confronts Varra about her orders",
+      "description": "Fury reveals his knowledge of the assignment; Varra explains her promise to Priscilla, and both decline to kill the other.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "si-fury-home",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-varra",
+        "si-priscilla-davis"
+      ],
+      "follows": [
+        "si-evt-raava-order",
+        "si-evt-priscilla-promise"
+      ]
+    },
+    {
+      "id": "si-evt-raava-tracker",
+      "type": "intervention",
+      "name": "Fury secretly tracks Raava",
+      "description": "Fury meets the impersonator and covertly establishes a means to follow her movements.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "si-raava"
+      ],
+      "follows": [
+        "si-evt-raava-order"
+      ]
+    },
+    {
+      "id": "si-evt-convoy-attack",
+      "type": "attack",
+      "name": "Gravik's rebels attack Ritson's convoy",
+      "description": "The faction attempts to provoke conflict by disguising the attack as a Russian operation.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "si-rebels",
+        "si-ritson",
+        "si-raava"
+      ],
+      "follows": [
+        "si-evt-raava-tracker"
+      ]
+    },
+    {
+      "id": "si-evt-ritson-rescue",
+      "type": "rescue",
+      "name": "Fury and Talos rescue Ritson",
+      "description": "The pair intervene to extract the injured president from danger.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "talos",
+        "si-ritson"
+      ],
+      "follows": [
+        "si-evt-convoy-attack"
+      ]
+    },
+    {
+      "id": "si-evt-talos-death",
+      "type": "death",
+      "name": "Gravik kills Talos",
+      "description": "Gravik kills the injured Talos during the rescue of Ritson.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "si-gravik",
+        "talos",
+        "nick-fury",
+        "si-ritson"
+      ],
+      "follows": [
+        "si-evt-ritson-rescue"
+      ]
+    }
+  ]
+}

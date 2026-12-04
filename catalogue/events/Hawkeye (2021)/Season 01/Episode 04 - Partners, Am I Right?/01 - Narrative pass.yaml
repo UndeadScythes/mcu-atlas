@@ -1,0 +1,199 @@
+{
+  "events": [
+    {
+      "id": "hw-family-meeting",
+      "type": "meeting",
+      "name": "Clint meets Eleanor and Jack",
+      "description": "Eleanor asks Clint to keep Kate safe and away from the investigation.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-eleanor",
+        "hw-jack"
+      ]
+    },
+    {
+      "id": "hw-sword-recovery",
+      "type": "activity",
+      "name": "Clint retrieves the Ronin sword",
+      "description": "Clint leaves with the blade previously held by Jack.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-ronin-sword"
+      ]
+    },
+    {
+      "id": "hw-laura-investigation",
+      "type": "investigation",
+      "name": "Laura helps Clint investigate Sloan Limited",
+      "description": "Laura supplies information linking Jack and the company and asks about the missing watch.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "aou-laura-barton",
+        "clint-barton",
+        "hw-sloan",
+        "hw-jack",
+        "hw-rolex"
+      ]
+    },
+    {
+      "id": "hw-christmas-evening",
+      "type": "activity",
+      "name": "Kate brings Christmas activities to Clint",
+      "description": "Kate attempts to make up for Clint missing his family's celebration.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-aunt-apartment",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "clint-barton"
+      ]
+    },
+    {
+      "id": "hw-ronin-realisation",
+      "type": "disclosure",
+      "name": "Kate realises Clint was Ronin",
+      "description": "Kate connects Clint's grief and former vigilante activities.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-aunt-apartment",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "clint-barton"
+      ]
+    },
+    {
+      "id": "hw-natasha-account",
+      "type": "account",
+      "name": "Clint discusses Natasha and his past",
+      "description": "Clint shares his regret and the importance of choosing not to kill Natasha when first sent after her.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-aunt-apartment",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-kazi-warning",
+      "type": "warning",
+      "name": "Clint warns Kazi to stop Maya's pursuit",
+      "description": "Clint asks Kazi to prevent further escalation.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-kazi",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "hw-larp-help",
+      "type": "request",
+      "name": "Kate seeks help recovering trick arrows",
+      "description": "Kate approaches the LARP group for assistance obtaining the confiscated arrows.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-larpers",
+        "hw-grills",
+        "hw-missy"
+      ]
+    },
+    {
+      "id": "hw-watch-tracking",
+      "type": "investigation",
+      "name": "Clint tracks the missing watch",
+      "description": "Clint locates the watch and asks Kate to help retrieve it.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-rolex"
+      ]
+    },
+    {
+      "id": "hw-watch-recovery",
+      "type": "activity",
+      "name": "Kate retrieves the watch from Maya's apartment",
+      "description": "Kate finds the watch and notes concerning Clint's family.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-rolex",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "hw-rooftop-fight",
+      "type": "combat",
+      "name": "The archers confront Maya and a masked attacker",
+      "description": "Clint and Kate are attacked during the retrieval operation.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-maya",
+        "yelena-belova"
+      ]
+    },
+    {
+      "id": "hw-yelena-reveal",
+      "type": "discovery",
+      "name": "Clint recognises the attacker as a Black Widow",
+      "description": "The masked attacker is revealed as Yelena; Clint recognises the danger of the assignment.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "yelena-belova",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-partnership-ended",
+      "type": "decision",
+      "name": "Clint tells Kate to leave the investigation",
+      "description": "Clint attempts to end their partnership to protect Kate from further danger.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop"
+      ]
+    }
+  ]
+}

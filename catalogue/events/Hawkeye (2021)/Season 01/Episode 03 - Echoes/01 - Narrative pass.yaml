@@ -1,0 +1,197 @@
+{
+  "events": [
+    {
+      "id": "hw-maya-childhood",
+      "type": "activity",
+      "name": "Maya learns to adapt to hearing environments",
+      "description": "Childhood scenes show Maya navigating school and martial arts with support from her father.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-william"
+      ]
+    },
+    {
+      "id": "hw-dojo",
+      "type": "activity",
+      "name": "Maya trains in martial arts",
+      "description": "William encourages Maya as she develops fighting skills.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-william"
+      ]
+    },
+    {
+      "id": "hw-william-death",
+      "type": "death",
+      "name": "Ronin kills William Lopez",
+      "description": "Maya discovers her father fatally wounded following Ronin's attack on the garage.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "hw-fat-man",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-william",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "hw-interrogation",
+      "type": "conversation",
+      "name": "Maya questions Clint and Kate about Ronin",
+      "description": "Clint claims Ronin is dead while Maya seeks information about her father's killer.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-kazi",
+        "clint-barton",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-warehouse-escape",
+      "type": "combat",
+      "name": "Clint and Kate escape the Tracksuits",
+      "description": "The captives break free and fight the gang.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-maya",
+        "hw-tracksuits"
+      ]
+    },
+    {
+      "id": "hw-hearing-damage",
+      "type": "damage",
+      "name": "Clint's hearing aid is damaged",
+      "description": "Maya damages the hearing aid during the confrontation.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-maya",
+        "hw-hearing-aid"
+      ]
+    },
+    {
+      "id": "hw-car-chase",
+      "type": "combat",
+      "name": "Clint and Kate flee in a car",
+      "description": "Kate uses Clint's trick arrows to impede their pursuers during the escape.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-tracksuits"
+      ]
+    },
+    {
+      "id": "hw-pym-arrow",
+      "type": "activity",
+      "name": "Clint and Kate use an enlarging arrow",
+      "description": "A trick arrow enlarges another projectile during the pursuit.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-subway-escape",
+      "type": "journey",
+      "name": "The archers escape by subway",
+      "description": "Clint and Kate evade the pursuing gang and leave the area.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-phone-call",
+      "type": "conversation",
+      "name": "Kate helps Clint speak to Nathaniel",
+      "description": "Kate transcribes Nathaniel's words because Clint cannot hear the call clearly.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-aunt-apartment",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "aou-nathaniel-barton"
+      ]
+    },
+    {
+      "id": "hw-hearing-repair",
+      "type": "activity",
+      "name": "Clint gets his hearing aid repaired",
+      "description": "Clint restores use of the damaged device.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-hearing-aid"
+      ]
+    },
+    {
+      "id": "hw-security-search",
+      "type": "investigation",
+      "name": "Kate searches Bishop Security records",
+      "description": "Kate investigates the gang and Jack using her mother's system.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "clint-barton",
+        "hw-bishop-security",
+        "hw-jack"
+      ]
+    },
+    {
+      "id": "hw-jack-confrontation",
+      "type": "encounter",
+      "name": "Jack confronts Clint with the Ronin sword",
+      "description": "Jack surprises Clint while the pair are investigating.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-jack",
+        "clint-barton",
+        "hw-ronin-sword"
+      ]
+    }
+  ]
+}

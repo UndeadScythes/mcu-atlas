@@ -1,0 +1,420 @@
+{
+  "events": [
+    {
+      "id": "hw-eleanor-resignation",
+      "type": "meeting",
+      "name": "Eleanor attempts to end her arrangement with Fisk",
+      "description": "Eleanor says she wants to leave their business relationship and discusses her past actions.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-eleanor",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "hw-armand-account",
+      "type": "account",
+      "name": "Eleanor acknowledges responsibility for Armand's death",
+      "description": "Eleanor's conversation with Fisk establishes her account of the killing and Jack's framing.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-eleanor",
+        "hw-armand",
+        "hw-jack",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "hw-kate-evidence",
+      "type": "discovery",
+      "name": "Kate reviews Eleanor's recorded conversation",
+      "description": "Kate confronts the evidence of her mother's involvement with Fisk.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-eleanor",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "hw-maya-resignation",
+      "type": "meeting",
+      "name": "Maya tells Fisk she needs time away",
+      "description": "Maya seeks distance from the organisation while concealing her suspicions.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-fisk",
+        "hw-kazi"
+      ]
+    },
+    {
+      "id": "hw-fisk-orders",
+      "type": "assignment",
+      "name": "Fisk directs Kazi to resolve the threat",
+      "description": "Fisk responds to the challenge posed by Eleanor, Clint and Maya.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-kazi"
+      ]
+    },
+    {
+      "id": "hw-arrow-preparation",
+      "type": "activity",
+      "name": "Clint and Kate prepare trick arrows",
+      "description": "The pair assemble and label arrows for the anticipated confrontation.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-costumes",
+      "type": "transfer",
+      "name": "The LARP group provides costumes",
+      "description": "The group assists Clint and Kate with preparations.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-larpers",
+        "hw-wendy"
+      ]
+    },
+    {
+      "id": "hw-party-arrival",
+      "type": "meeting",
+      "name": "Clint and Kate attend Eleanor's Christmas party",
+      "description": "They enter the party to confront Eleanor and protect the guests.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-eleanor"
+      ]
+    },
+    {
+      "id": "hw-eleanor-confrontation",
+      "type": "conversation",
+      "name": "Kate confronts Eleanor about Fisk",
+      "description": "Eleanor explains her husband's debts and the arrangement that followed.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-eleanor",
+        "hw-derek",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "hw-party-attack",
+      "type": "combat",
+      "name": "Kazi attacks the Christmas party",
+      "description": "Kazi targets the party while the Tracksuits converge.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-kazi",
+        "hw-tracksuits",
+        "clint-barton",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-yelena-pursuit",
+      "type": "combat",
+      "name": "Kate tries to stop Yelena reaching Clint",
+      "description": "The two fight and converse while Yelena pursues her assignment.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "yelena-belova",
+        "clint-barton"
+      ]
+    },
+    {
+      "id": "hw-jack-defence",
+      "type": "combat",
+      "name": "Jack fights Tracksuit attackers",
+      "description": "Jack uses his swordsmanship to defend people during the disturbance.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-jack",
+        "hw-tracksuits"
+      ]
+    },
+    {
+      "id": "hw-evacuation",
+      "type": "rescue",
+      "name": "The LARP group helps evacuate guests",
+      "description": "The volunteers assist people escaping the dangerous party.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-larpers",
+        "hw-grills",
+        "hw-missy",
+        "hw-wendy"
+      ]
+    },
+    {
+      "id": "hw-tree",
+      "type": "rescue",
+      "name": "Kate helps Clint escape the Christmas tree",
+      "description": "Kate brings the large tree down to free Clint from his predicament.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "hw-rockefeller",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-rink-battle",
+      "type": "combat",
+      "name": "Clint and Kate defeat the Tracksuits at the rink",
+      "description": "The archers use their prepared arrows against the gang.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "hw-rockefeller",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-tracksuits"
+      ]
+    },
+    {
+      "id": "hw-maya-kazi-fight",
+      "type": "combat",
+      "name": "Maya confronts Kazi",
+      "description": "Maya tries to persuade Kazi to leave Fisk's organisation; they fight.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-kazi"
+      ]
+    },
+    {
+      "id": "hw-kazi-death",
+      "type": "death",
+      "name": "Kazi dies during the confrontation",
+      "description": "Kazi is fatally wounded in the struggle with Maya.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-kazi",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "hw-fisk-eleanor",
+      "type": "combat",
+      "name": "Fisk confronts Eleanor",
+      "description": "Fisk attempts to punish Eleanor for leaving his organisation.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-eleanor"
+      ]
+    },
+    {
+      "id": "hw-kate-fisk",
+      "type": "combat",
+      "name": "Kate confronts Fisk",
+      "description": "Kate fights Fisk to protect her mother, using her arrows to overcome him.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-fisk",
+        "hw-eleanor"
+      ]
+    },
+    {
+      "id": "hw-eleanor-arrest",
+      "type": "arrest",
+      "name": "Eleanor is arrested",
+      "description": "Kate allows the authorities to take her mother into custody for Armand's killing.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-eleanor",
+        "kate-bishop",
+        "hw-armand"
+      ]
+    },
+    {
+      "id": "hw-yelena-clint",
+      "type": "combat",
+      "name": "Yelena confronts Clint about Natasha",
+      "description": "Yelena attacks Clint and demands an explanation of Natasha's death.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "hw-rockefeller",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "clint-barton"
+      ]
+    },
+    {
+      "id": "hw-whistle",
+      "type": "conversation",
+      "name": "Clint explains Natasha's sacrifice to Yelena",
+      "description": "Clint uses the sisters' familiar whistle and shares his account of Natasha's choice.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "hw-rockefeller",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "yelena-belova"
+      ]
+    },
+    {
+      "id": "hw-yelena-departure",
+      "type": "decision",
+      "name": "Yelena abandons the assassination",
+      "description": "Yelena accepts Clint's grief and leaves without killing him.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "hw-rockefeller",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "clint-barton"
+      ]
+    },
+    {
+      "id": "hw-maya-fisk",
+      "type": "encounter",
+      "name": "Maya confronts Fisk",
+      "description": "Maya points a gun at Fisk and a shot is heard offscreen; his fate is not shown here.",
+      "universe": "sacred",
+      "time": "2024-12-24",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "hw-christmas-home",
+      "type": "journey",
+      "name": "Clint returns home with Kate and Lucky",
+      "description": "Clint fulfils his promise to his children and brings Kate and the dog to the family Christmas gathering.",
+      "universe": "sacred",
+      "time": "2024-12-25",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-lucky",
+        "aou-laura-barton",
+        "aou-cooper-barton",
+        "aou-lila-barton",
+        "aou-nathaniel-barton"
+      ]
+    },
+    {
+      "id": "hw-watch-return",
+      "type": "transfer",
+      "name": "Clint returns Laura's Rolex",
+      "description": "Clint gives Laura the recovered watch, which bears a S.H.I.E.L.D. emblem and the number 19.",
+      "universe": "sacred",
+      "time": "2024-12-25",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "aou-laura-barton",
+        "hw-rolex"
+      ]
+    },
+    {
+      "id": "hw-suit-burning",
+      "type": "destruction",
+      "name": "Clint and Kate burn the Ronin suit",
+      "description": "The pair destroy the costume associated with Clint's former vigilante activities.",
+      "universe": "sacred",
+      "time": "2024-12-25",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-ronin-suit"
+      ]
+    },
+    {
+      "id": "hw-name-discussion",
+      "type": "conversation",
+      "name": "Kate discusses possible hero names with Clint",
+      "description": "Kate considers names and Clint suggests an alternative without stating it onscreen.",
+      "universe": "sacred",
+      "time": "2024-12-25",
+      "location": "aou-barton-farm",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "clint-barton"
+      ]
+    }
+  ]
+}

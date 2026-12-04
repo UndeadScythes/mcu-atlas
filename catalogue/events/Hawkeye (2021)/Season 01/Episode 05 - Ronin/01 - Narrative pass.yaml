@@ -1,0 +1,225 @@
+{
+  "events": [
+    {
+      "id": "hw-widow-mission",
+      "type": "activity",
+      "name": "Yelena and Sonya visit Ana",
+      "description": "The pair attempt to free a former Widow and learn she is already independent.",
+      "universe": "sacred",
+      "time": "2018",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "hw-sonya",
+        "hw-ana"
+      ]
+    },
+    {
+      "id": "hw-yelena-snap",
+      "type": "disappearance",
+      "name": "Yelena disappears during the Snap",
+      "description": "Yelena vanishes in Ana's bathroom.",
+      "universe": "sacred",
+      "time": "2018",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova"
+      ]
+    },
+    {
+      "id": "hw-yelena-return",
+      "type": "return",
+      "name": "Yelena returns in Ana's bathroom",
+      "description": "Yelena experiences the intervening years as a brief interruption and learns time has passed.",
+      "universe": "sacred",
+      "time": "2023",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "hw-ana"
+      ]
+    },
+    {
+      "id": "hw-kate-home",
+      "type": "conversation",
+      "name": "Kate tells Eleanor about Sloan Limited",
+      "description": "Kate shares the evidence connecting Jack to the company.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-eleanor",
+        "hw-jack",
+        "hw-sloan"
+      ]
+    },
+    {
+      "id": "hw-jack-arrest",
+      "type": "arrest",
+      "name": "Jack is arrested",
+      "description": "Jack is taken into custody after the company allegations.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-jack",
+        "hw-eleanor",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-yelena-visit",
+      "type": "meeting",
+      "name": "Yelena visits Kate",
+      "description": "Yelena prepares food and questions Kate about Clint.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-kate-apartment",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-contract-account",
+      "type": "account",
+      "name": "Yelena explains her assignment",
+      "description": "Yelena says she was hired to kill Clint and holds him responsible for Natasha's death.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-kate-apartment",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "kate-bishop",
+        "clint-barton"
+      ]
+    },
+    {
+      "id": "hw-memorial",
+      "type": "activity",
+      "name": "Clint addresses Natasha at the memorial",
+      "description": "Clint reflects on his loss and his intended return to Ronin's methods.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-avengers-memorial",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton"
+      ]
+    },
+    {
+      "id": "hw-maya-message",
+      "type": "communication",
+      "name": "Clint summons Maya to the garage",
+      "description": "Clint arranges a confrontation at the site of their earlier encounter.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "hw-ronin-return",
+      "type": "combat",
+      "name": "Clint confronts Maya as Ronin",
+      "description": "Clint defeats the gang members and fights Maya while wearing the costume.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-fat-man",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-maya",
+        "hw-tracksuits",
+        "hw-ronin-suit"
+      ]
+    },
+    {
+      "id": "hw-ronin-disclosure",
+      "type": "disclosure",
+      "name": "Clint reveals his identity to Maya",
+      "description": "Clint admits killing her father and says an informant working for her employer supplied the tip.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-fat-man",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-maya",
+        "hw-william"
+      ]
+    },
+    {
+      "id": "hw-kate-rescue",
+      "type": "rescue",
+      "name": "Kate helps Clint leave the confrontation",
+      "description": "Kate intervenes and helps Clint escape.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-fat-man",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "clint-barton",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "hw-maya-kazi",
+      "type": "conversation",
+      "name": "Maya questions Kazi about William's death",
+      "description": "Maya questions Kazi's absence on the night her father was killed.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-kazi",
+        "hw-william"
+      ]
+    },
+    {
+      "id": "hw-yelena-surveillance",
+      "type": "investigation",
+      "name": "Yelena follows Eleanor",
+      "description": "Yelena discovers Eleanor's connection to Fisk.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "hw-eleanor",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "hw-fisk-disclosure",
+      "type": "communication",
+      "name": "Yelena sends Kate evidence of Eleanor's involvement",
+      "description": "Yelena identifies Eleanor as the person who hired her and shares an image of Eleanor with Fisk.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "yelena-belova",
+        "kate-bishop",
+        "hw-eleanor",
+        "hw-fisk"
+      ]
+    }
+  ]
+}

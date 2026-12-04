@@ -1,0 +1,258 @@
+{
+  "events": [
+    {
+      "id": "hw-childhood",
+      "type": "encounter",
+      "name": "Kate witnesses the Battle of New York",
+      "description": "The Bishop residence is damaged during the invasion and Kate sees Clint fighting the Chitauri from a nearby rooftop.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "clint-barton",
+        "hw-eleanor",
+        "hw-derek"
+      ]
+    },
+    {
+      "id": "hw-derek-loss",
+      "type": "death",
+      "name": "Kate loses her father",
+      "description": "Derek is lost during the invasion; the precise circumstances are not shown.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-derek",
+        "kate-bishop",
+        "hw-eleanor"
+      ]
+    },
+    {
+      "id": "hw-funeral",
+      "type": "activity",
+      "name": "Kate attends her father's funeral",
+      "description": "Kate asks for a bow so she can protect herself and her mother.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-eleanor",
+        "hw-derek"
+      ]
+    },
+    {
+      "id": "hw-training",
+      "type": "activity",
+      "name": "Kate develops her archery and martial skills",
+      "description": "The opening montage presents Kate's progression through archery, fencing and other training.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-bell-tower",
+      "type": "activity",
+      "name": "Kate damages a university bell tower",
+      "description": "Kate attempts a difficult archery shot that causes the bell tower to collapse.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop"
+      ]
+    },
+    {
+      "id": "hw-musical",
+      "type": "activity",
+      "name": "Clint attends Rogers: The Musical with his children",
+      "description": "Clint watches a dramatization of the Battle of New York and is uncomfortable with the portrayal of Natasha.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "aou-cooper-barton",
+        "aou-lila-barton",
+        "aou-nathaniel-barton",
+        "hw-rogers-musical"
+      ]
+    },
+    {
+      "id": "hw-family-dinner",
+      "type": "meeting",
+      "name": "Clint spends time with his children",
+      "description": "Clint plans to return home with the children for Christmas.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "aou-cooper-barton",
+        "aou-lila-barton",
+        "aou-nathaniel-barton"
+      ]
+    },
+    {
+      "id": "hw-kate-return",
+      "type": "journey",
+      "name": "Kate returns to her mother's home",
+      "description": "Kate learns Eleanor is engaged to Jack.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-eleanor",
+        "hw-jack"
+      ]
+    },
+    {
+      "id": "hw-gala",
+      "type": "meeting",
+      "name": "Kate attends the charity gala",
+      "description": "Kate encounters Jack and Armand and notices tension between Armand and Eleanor.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-jack",
+        "hw-armand",
+        "hw-eleanor"
+      ]
+    },
+    {
+      "id": "hw-auction",
+      "type": "activity",
+      "name": "Kate discovers a clandestine auction",
+      "description": "Kate follows Jack and Armand to an auction selling items recovered from the Avengers compound.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-jack",
+        "hw-armand",
+        "hw-ronin-suit",
+        "hw-ronin-sword",
+        "hw-rolex"
+      ]
+    },
+    {
+      "id": "hw-auction-attack",
+      "type": "combat",
+      "name": "Tracksuits raid the auction",
+      "description": "The gang attacks the auction and seeks the watch.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-tracksuits",
+        "hw-rolex"
+      ]
+    },
+    {
+      "id": "hw-jack-sword",
+      "type": "activity",
+      "name": "Jack takes the Ronin sword",
+      "description": "Jack obtains the blade during the disturbance.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-jack",
+        "hw-ronin-sword"
+      ]
+    },
+    {
+      "id": "hw-kate-suit",
+      "type": "activity",
+      "name": "Kate wears the Ronin suit",
+      "description": "Kate puts on the costume and fights her way out; the resulting footage prompts Clint's involvement.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-ronin-suit",
+        "hw-tracksuits"
+      ]
+    },
+    {
+      "id": "hw-dog-rescue",
+      "type": "rescue",
+      "name": "Kate saves a stray dog",
+      "description": "Kate rescues the one-eyed dog from traffic and takes him home.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-lucky"
+      ]
+    },
+    {
+      "id": "hw-armand-discovery",
+      "type": "discovery",
+      "name": "Kate finds Armand dead",
+      "description": "Kate investigates Armand's residence and discovers his body.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-armand"
+      ]
+    },
+    {
+      "id": "hw-clint-news",
+      "type": "discovery",
+      "name": "Clint sees footage of the Ronin suit",
+      "description": "Clint recognises his former costume in media coverage and searches for its wearer.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-ronin-suit"
+      ]
+    },
+    {
+      "id": "hw-first-meeting",
+      "type": "rescue",
+      "name": "Clint rescues Kate from the Tracksuits",
+      "description": "Clint intervenes and discovers the person wearing the Ronin suit is Kate.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-tracksuits"
+      ]
+    }
+  ]
+}

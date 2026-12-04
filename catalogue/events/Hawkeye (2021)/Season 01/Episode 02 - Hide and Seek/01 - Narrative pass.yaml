@@ -1,0 +1,185 @@
+{
+  "events": [
+    {
+      "id": "hw-apartment-attack",
+      "type": "combat",
+      "name": "Tracksuits attack Kate's apartment",
+      "description": "The gang attacks the apartment while Clint questions Kate; the pair escape the fire.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-kate-apartment",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-tracksuits"
+      ]
+    },
+    {
+      "id": "hw-suit-lost",
+      "type": "discovery",
+      "name": "Clint discovers the suit is missing",
+      "description": "Clint returns to the damaged apartment and finds the costume has been removed.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-kate-apartment",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-ronin-suit"
+      ]
+    },
+    {
+      "id": "hw-safehouse",
+      "type": "journey",
+      "name": "Clint and Kate move to temporary shelter",
+      "description": "The pair relocate with the dog to Kate's aunt's apartment.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-aunt-apartment",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "kate-bishop",
+        "hw-lucky"
+      ]
+    },
+    {
+      "id": "hw-children-home",
+      "type": "journey",
+      "name": "Clint sends his children home",
+      "description": "Clint promises to return by Christmas while the children leave New York.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "aou-cooper-barton",
+        "aou-lila-barton",
+        "aou-nathaniel-barton"
+      ]
+    },
+    {
+      "id": "hw-larp-search",
+      "type": "investigation",
+      "name": "Clint locates the costume through a LARP event",
+      "description": "Clint traces the missing suit to a participant in a role-playing gathering.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-grills",
+        "hw-larpers",
+        "hw-ronin-suit"
+      ]
+    },
+    {
+      "id": "hw-larp-duel",
+      "type": "activity",
+      "name": "Clint participates in a staged duel",
+      "description": "Clint agrees to a mock defeat so Grills can enjoy a victory in exchange for returning the costume.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-grills",
+        "hw-ronin-suit"
+      ]
+    },
+    {
+      "id": "hw-suit-recovery",
+      "type": "transfer",
+      "name": "Grills returns the Ronin suit",
+      "description": "Clint recovers the costume after the event.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-grills",
+        "hw-ronin-suit"
+      ]
+    },
+    {
+      "id": "hw-fencing",
+      "type": "activity",
+      "name": "Kate challenges Jack to fence",
+      "description": "Kate tests Jack's ability and suspects him of concealing his skill.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-jack",
+        "hw-eleanor"
+      ]
+    },
+    {
+      "id": "hw-armand-suspicion",
+      "type": "conversation",
+      "name": "Kate accuses Jack of concealing information",
+      "description": "Kate raises suspicions about Armand's death, but Eleanor does not accept her conclusion.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "hw-bishop-home",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "hw-jack",
+        "hw-eleanor"
+      ]
+    },
+    {
+      "id": "hw-clint-capture",
+      "type": "activity",
+      "name": "Clint allows the Tracksuits to capture him",
+      "description": "Clint deliberately enters the gang's custody to resolve the Ronin issue.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "clint-barton",
+        "hw-tracksuits"
+      ]
+    },
+    {
+      "id": "hw-kate-capture",
+      "type": "activity",
+      "name": "Kate attempts to rescue Clint and is captured",
+      "description": "Kate tracks Clint and falls into the gang's hands.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "kate-bishop",
+        "clint-barton",
+        "hw-tracksuits"
+      ]
+    },
+    {
+      "id": "hw-maya-notified",
+      "type": "meeting",
+      "name": "Maya is informed of the captives",
+      "description": "The gang informs Maya that Clint and Kate are being held.",
+      "universe": "sacred",
+      "time": "2024-12",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-tracksuits",
+        "clint-barton",
+        "kate-bishop"
+      ]
+    }
+  ]
+}

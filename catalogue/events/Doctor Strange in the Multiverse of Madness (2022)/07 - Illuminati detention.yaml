@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "mom-detention",
+      "type": "activity",
+      "name": "Strange and America awaken in confinement",
+      "description": "The visitors are held by the Illuminati.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america",
+        "cloak-of-levitation",
+        "mom-838-ultron-sentries"
+      ]
+    },
+    {
+      "id": "mom-christine-meeting",
+      "type": "meeting",
+      "name": "Strange meets Earth-838 Christine",
+      "description": "Christine identifies their universes as 838 and 616 and describes her research.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-christine"
+      ]
+    },
+    {
+      "id": "mom-incursion-account",
+      "type": "account",
+      "name": "Christine explains incursion risks",
+      "description": "Christine describes dangers associated with interactions between universes.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-christine",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-council",
+      "type": "meeting",
+      "name": "Strange appears before the Illuminati",
+      "description": "Mordo introduces the council assembled to assess the visitor.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-mordo",
+        "mom-838-carter",
+        "mom-838-maria",
+        "mom-838-black-bolt",
+        "mom-838-reed",
+        "mom-838-xavier",
+        "mom-838-illuminati"
+      ]
+    },
+    {
+      "id": "mom-838-history-account",
+      "type": "account",
+      "name": "The Illuminati recount their Strange's actions",
+      "description": "The council says their Strange caused an incursion using the Darkhold and was executed following Thanos's defeat.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-illuminati",
+        "mom-838-strange",
+        "mom-838-thanos",
+        "mom-838-xavier",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-vishanti-information",
+      "type": "account",
+      "name": "Xavier reveals the Book of Vishanti is accessible",
+      "description": "Xavier says the local Strange located the book and encourages the visitor.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-xavier",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-warning",
+      "type": "warning",
+      "name": "Strange warns the council about Wanda",
+      "description": "Strange argues the pursuing witch poses the immediate danger.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-illuminati"
+      ]
+    }
+  ]
+}

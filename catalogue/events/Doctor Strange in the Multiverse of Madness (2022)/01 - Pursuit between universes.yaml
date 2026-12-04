@@ -1,0 +1,62 @@
+{
+  "events": [
+    {
+      "id": "mom-pursuit",
+      "type": "combat",
+      "name": "America and Defender Strange flee a creature",
+      "description": "The pair seek the Book of Vishanti while pursued between universes.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "mom-between",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "mom-defender-strange",
+        "mom-ribbon-creature",
+        "mom-vishanti"
+      ]
+    },
+    {
+      "id": "mom-defender-attempt",
+      "type": "activity",
+      "name": "Defender Strange attempts to take America's power",
+      "description": "He attempts to extract her ability, claiming a need to protect the multiverse.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "mom-between",
+      "evidence": "observed",
+      "participants": [
+        "mom-defender-strange",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-defender-death",
+      "type": "death",
+      "name": "Defender Strange is fatally injured",
+      "description": "The creature attacks Strange; his body subsequently accompanies America through a portal.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "mom-between",
+      "evidence": "observed",
+      "participants": [
+        "mom-defender-strange",
+        "mom-ribbon-creature"
+      ]
+    },
+    {
+      "id": "mom-america-escape",
+      "type": "journey",
+      "name": "America escapes through a portal",
+      "description": "America opens a passage and leaves with her companion's body.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "mom-between",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "mom-defender-strange"
+      ]
+    }
+  ]
+}

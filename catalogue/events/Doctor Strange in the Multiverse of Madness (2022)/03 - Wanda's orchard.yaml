@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "mom-wanda-dream",
+      "type": "dream",
+      "name": "Wanda dreams of life with her sons",
+      "description": "Wanda experiences domestic life with the children before awakening alone.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-orchard-visit",
+      "type": "meeting",
+      "name": "Strange visits Wanda",
+      "description": "Strange seeks help protecting America.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-orchard",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-name-slip",
+      "type": "disclosure",
+      "name": "Wanda reveals prior knowledge of America",
+      "description": "Wanda mentions America's name before Strange supplies it.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-orchard",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "stephen-strange",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-illusion",
+      "type": "magic",
+      "name": "Wanda reveals the orchard's true appearance",
+      "description": "The pleasant illusion disappears, revealing a damaged landscape and the Darkhold.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-orchard",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "stephen-strange",
+        "wv-darkhold"
+      ]
+    },
+    {
+      "id": "mom-witch-plan",
+      "type": "account",
+      "name": "Wanda explains her plan to reach her children",
+      "description": "Wanda intends to obtain America's ability to reach a universe where her children live.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-orchard",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-america",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-ultimatum",
+      "type": "warning",
+      "name": "Wanda demands America be surrendered",
+      "description": "Wanda threatens Kamar-Taj if Strange refuses.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-orchard",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "stephen-strange",
+        "mom-america"
+      ]
+    }
+  ]
+}

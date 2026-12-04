@@ -1,0 +1,92 @@
+{
+  "events": [
+    {
+      "id": "mom-book-reach",
+      "type": "discovery",
+      "name": "The travellers reach the Book of Vishanti",
+      "description": "Strange reaches the book between universes.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "mom-between",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america",
+        "mom-838-christine",
+        "mom-vishanti"
+      ]
+    },
+    {
+      "id": "mom-book-burn",
+      "type": "destruction",
+      "name": "Wanda destroys the Book of Vishanti",
+      "description": "Wanda destroys the book before Strange can use it.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "mom-between",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "mom-vishanti"
+      ]
+    },
+    {
+      "id": "mom-america-capture",
+      "type": "activity",
+      "name": "Wanda seizes America",
+      "description": "Wanda forces America to open passages and separates her from her protectors.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "mom-between",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-strange-exile",
+      "type": "journey",
+      "name": "Strange and Christine are displaced",
+      "description": "The two are forced into a devastated universe.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "mom-between",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-christine"
+      ]
+    },
+    {
+      "id": "mom-america-transfer",
+      "type": "journey",
+      "name": "America is brought to Wundagore",
+      "description": "America reaches the sanctuary where the Sacred Timeline Wanda is present.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-838-release",
+      "type": "magic",
+      "name": "Wanda releases her Earth-838 counterpart",
+      "description": "The local Wanda regains control of her body.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "mom-838-arrival",
+      "type": "journey",
+      "name": "Strange and America arrive in Earth-838",
+      "description": "The travellers reach an unfamiliar city.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-838-streets",
+      "type": "activity",
+      "name": "The travellers explore the unfamiliar city",
+      "description": "They encounter unfamiliar customs while seeking the local Sanctum.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-pizza-encounter",
+      "type": "encounter",
+      "name": "Strange clashes with a pizza vendor",
+      "description": "A dispute ends with Strange enchanting the vendor's hand to strike himself.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america",
+        "mom-pizzapoppa"
+      ]
+    },
+    {
+      "id": "mom-strange-memory",
+      "type": "observation",
+      "name": "Strange views a memory of Christine",
+      "description": "A public display presents a moment from his relationship with Christine.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-memory",
+        "christine-palmer"
+      ]
+    },
+    {
+      "id": "mom-america-memory",
+      "type": "observation",
+      "name": "America views her childhood memory",
+      "description": "The display presents a portal incident separating America from her mothers.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "mom-838-memory"
+      ]
+    },
+    {
+      "id": "mom-america-uniqueness",
+      "type": "account",
+      "name": "America says she has no counterparts",
+      "description": "America cites her lack of dreams as evidence for her reported uniqueness.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-statue",
+      "type": "discovery",
+      "name": "Strange discovers his counterpart's memorial",
+      "description": "The local Sanctum commemorates a Strange credited with defeating Thanos.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-strange"
+      ]
+    },
+    {
+      "id": "mom-mordo-meeting",
+      "type": "meeting",
+      "name": "The travellers meet Earth-838 Mordo",
+      "description": "The local Sorcerer Supreme welcomes the visitors.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america",
+        "mom-838-mordo"
+      ]
+    },
+    {
+      "id": "mom-dreamwalk-explanation",
+      "type": "account",
+      "name": "Mordo explains dreamwalking",
+      "description": "Mordo describes a technique for controlling a counterpart in another universe.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-mordo",
+        "stephen-strange",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-sedation",
+      "type": "activity",
+      "name": "Mordo drugs the visitors",
+      "description": "Strange and America lose consciousness after accepting hospitality.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-mordo",
+        "stephen-strange",
+        "mom-america"
+      ]
+    }
+  ]
+}

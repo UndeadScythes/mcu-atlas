@@ -1,0 +1,171 @@
+{
+  "events": [
+    {
+      "id": "mom-838-possession-attack",
+      "type": "combat",
+      "name": "Dreamwalking Wanda attacks the facility",
+      "description": "Wanda acts through her counterpart's body to reach America.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "mom-838-ultron-sentries",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-black-bolt-killed",
+      "type": "death",
+      "name": "Black Bolt dies confronting Wanda",
+      "description": "Wanda removes his mouth and his own voice kills him.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "mom-838-black-bolt"
+      ]
+    },
+    {
+      "id": "mom-reed-killed",
+      "type": "death",
+      "name": "Reed Richards is killed",
+      "description": "Wanda kills Richards during the confrontation.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "mom-838-reed"
+      ]
+    },
+    {
+      "id": "mom-carter-killed",
+      "type": "death",
+      "name": "Captain Carter is killed",
+      "description": "Wanda kills the Earth-838 Carter.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "mom-838-carter"
+      ]
+    },
+    {
+      "id": "mom-maria-killed",
+      "type": "death",
+      "name": "Captain Marvel is killed",
+      "description": "Rambeau is crushed beneath a fallen statue.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "mom-838-maria"
+      ]
+    },
+    {
+      "id": "mom-xavier-mental",
+      "type": "magic",
+      "name": "Xavier attempts to free Wanda's counterpart",
+      "description": "Xavier enters the counterpart's mind to reach the trapped local Wanda.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-xavier",
+        "mom-838-wanda",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-xavier-killed",
+      "type": "death",
+      "name": "Xavier dies during the mental confrontation",
+      "description": "The invading Wanda attacks Xavier and his physical body dies.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-xavier",
+        "wanda-maximoff",
+        "mom-838-wanda"
+      ]
+    },
+    {
+      "id": "mom-mordo-fight",
+      "type": "combat",
+      "name": "Strange escapes Mordo",
+      "description": "Strange provokes Mordo into a fight and escapes confinement.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-mordo"
+      ]
+    },
+    {
+      "id": "mom-christine-release",
+      "type": "rescue",
+      "name": "Christine helps America escape",
+      "description": "Christine releases America and assists the travellers' flight.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-christine",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-tunnel-flight",
+      "type": "journey",
+      "name": "The travellers flee through the facility",
+      "description": "The trio evades the pursuing dreamwalking Wanda.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america",
+        "mom-838-christine",
+        "wanda-maximoff",
+        "mom-838-wanda"
+      ]
+    },
+    {
+      "id": "mom-gate",
+      "type": "magic",
+      "name": "Strange opens the passage to the Book of Vishanti",
+      "description": "The travellers use the local Strange's access mechanism.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-facility",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america",
+        "mom-838-christine",
+        "mom-vishanti"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "events": [
+    {
+      "id": "mom-darkhold-burning",
+      "type": "destruction",
+      "name": "Sinister Strange's Darkhold burns",
+      "description": "The book burns following the collapse of Wundagore.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-sinister-darkhold"
+      ]
+    },
+    {
+      "id": "mom-all-darkholds-account",
+      "type": "account",
+      "name": "Strange reports destruction of the Darkholds",
+      "description": "Strange attributes the disappearance of the books across universes to Wanda's action.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-christine-farewell",
+      "type": "conversation",
+      "name": "Strange and Christine discuss their relationship",
+      "description": "Strange expresses his feelings and acknowledges his fear before they part.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-christine"
+      ]
+    },
+    {
+      "id": "mom-america-retrieval",
+      "type": "journey",
+      "name": "America opens a passage to retrieve Strange and Christine",
+      "description": "America demonstrates greater control by reaching the stranded travellers.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "stephen-strange",
+        "mom-838-christine"
+      ]
+    },
+    {
+      "id": "mom-america-training",
+      "type": "activity",
+      "name": "America trains at Kamar-Taj",
+      "description": "America begins learning sorcery with the surviving defenders.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "wong",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-wong-conversation",
+      "type": "conversation",
+      "name": "Strange asks Wong about happiness",
+      "description": "The sorcerers discuss their lives and responsibilities.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "wong"
+      ]
+    },
+    {
+      "id": "mom-watch-repair",
+      "type": "activity",
+      "name": "Strange repairs his broken watch",
+      "description": "Strange restores the watch associated with Christine.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "ds-strange-watch"
+      ]
+    },
+    {
+      "id": "mom-third-eye",
+      "type": "transformation",
+      "name": "A third eye appears on Strange's forehead",
+      "description": "Strange experiences the manifestation while walking in New York.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-clea-warning",
+      "type": "encounter",
+      "name": "Clea approaches Strange about an incursion",
+      "description": "Clea says Strange caused an incursion and asks him to help repair it.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-clea",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-clea-portal",
+      "type": "journey",
+      "name": "Strange accompanies Clea through a portal",
+      "description": "Clea opens a passage and Strange follows her with his third eye visible.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-clea",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-pizza-release",
+      "type": "magic",
+      "name": "The pizza vendor's enchantment ends",
+      "description": "The vendor's hand stops striking him.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-pizzapoppa"
+      ]
+    }
+  ]
+}

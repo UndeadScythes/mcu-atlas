@@ -1,0 +1,151 @@
+{
+  "events": [
+    {
+      "id": "mom-dream",
+      "type": "dream",
+      "name": "Strange awakens from a disturbing dream",
+      "description": "Strange experiences the opening encounter as a dream.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-wedding",
+      "type": "meeting",
+      "name": "Strange attends Christine's wedding",
+      "description": "Strange discusses their past relationship with his former partner.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "christine-palmer"
+      ]
+    },
+    {
+      "id": "mom-gargantos-pursuit",
+      "type": "combat",
+      "name": "Gargantos pursues America in New York",
+      "description": "The creature attacks the city while pursuing America.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "mom-gargantos",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-strange-rescue",
+      "type": "rescue",
+      "name": "Strange intervenes in the street attack",
+      "description": "Strange leaves the wedding to protect America.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-america",
+        "mom-gargantos",
+        "cloak-of-levitation"
+      ]
+    },
+    {
+      "id": "mom-wong-arrival",
+      "type": "combat",
+      "name": "Wong joins the fight",
+      "description": "Wong assists Strange in confronting the creature.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "stephen-strange",
+        "mom-gargantos"
+      ]
+    },
+    {
+      "id": "mom-gargantos-death",
+      "type": "death",
+      "name": "Strange and Wong defeat Gargantos",
+      "description": "The sorcerers kill the creature during the street confrontation.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "wong",
+        "mom-gargantos"
+      ]
+    },
+    {
+      "id": "mom-america-account",
+      "type": "account",
+      "name": "America explains her ability and pursuit",
+      "description": "America describes travelling between universes and being hunted for her powers.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "stephen-strange",
+        "wong"
+      ]
+    },
+    {
+      "id": "mom-corpse-discovery",
+      "type": "discovery",
+      "name": "America shows the sorcerers Defender Strange's body",
+      "description": "Strange recognises the counterpart from his dream.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "mom-defender-strange",
+        "stephen-strange",
+        "wong"
+      ]
+    },
+    {
+      "id": "mom-corpse-burial",
+      "type": "activity",
+      "name": "Defender Strange's body is buried",
+      "description": "The sorcerers conceal the visiting Strange's body in New York.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "wong",
+        "mom-defender-strange"
+      ]
+    },
+    {
+      "id": "mom-runes",
+      "type": "discovery",
+      "name": "Strange identifies witchcraft markings",
+      "description": "The creature's markings lead Strange to seek a witch's assistance.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "wong"
+      ]
+    }
+  ]
+}

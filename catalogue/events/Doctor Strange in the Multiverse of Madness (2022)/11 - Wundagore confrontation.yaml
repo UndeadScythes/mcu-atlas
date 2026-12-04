@@ -1,0 +1,189 @@
+{
+  "events": [
+    {
+      "id": "mom-ritual",
+      "type": "magic",
+      "name": "Wanda begins extracting America's power",
+      "description": "Wanda restrains America and attempts to take her ability.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-wong-return",
+      "type": "activity",
+      "name": "Wong returns to the sanctuary",
+      "description": "Wong climbs back after being cast from the ledge.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "wong"
+      ]
+    },
+    {
+      "id": "mom-corpse-arrival",
+      "type": "journey",
+      "name": "The animated body reaches Wundagore",
+      "description": "Defender Strange's body arrives under the control of the Sacred Timeline Strange.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-defender-strange"
+      ]
+    },
+    {
+      "id": "mom-mountain-fight",
+      "type": "combat",
+      "name": "Strange and Wong oppose Wanda",
+      "description": "Wong and the animated body confront Wanda to rescue America.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-defender-strange",
+        "wong",
+        "wanda-maximoff",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-america-trust",
+      "type": "conversation",
+      "name": "Strange encourages America to control her ability",
+      "description": "Instead of taking her power, Strange encourages her to direct it herself.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-defender-strange",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-america-counterattack",
+      "type": "combat",
+      "name": "America confronts Wanda using portals",
+      "description": "America chooses to expose Wanda to the consequences of her actions.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-wanda-838-visit",
+      "type": "journey",
+      "name": "America sends Wanda to Earth-838",
+      "description": "The Sacred Timeline Wanda is physically transported to her counterpart's home.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-children-reaction",
+      "type": "encounter",
+      "name": "Billy and Tommy recoil from the visiting Wanda",
+      "description": "The children seek protection from their mother.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-home",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "mom-838-billy",
+        "mom-838-tommy"
+      ]
+    },
+    {
+      "id": "mom-wanda-reassurance",
+      "type": "conversation",
+      "name": "Earth-838 Wanda reassures her counterpart",
+      "description": "The local Wanda comforts the distressed visitor concerning the children.",
+      "universe": "mom-838",
+      "time": "unknown",
+      "location": "mom-838-home",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-wanda",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-wanda-return",
+      "type": "journey",
+      "name": "Wanda returns to Wundagore",
+      "description": "The visitor returns through the passage.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-wanda-decision",
+      "type": "decision",
+      "name": "Wanda decides to destroy the Darkhold's source",
+      "description": "Wanda abandons the attempt to seize America's powers.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-wundagore-collapse",
+      "type": "destruction",
+      "name": "Wanda collapses the Wundagore sanctuary",
+      "description": "The sanctuary collapses with Wanda inside; her ultimate fate is not established here.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-dreamwalk-end",
+      "type": "magic",
+      "name": "Strange ends his dreamwalk",
+      "description": "Strange ceases operating Defender Strange's body.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-defender-strange"
+      ]
+    }
+  ]
+}

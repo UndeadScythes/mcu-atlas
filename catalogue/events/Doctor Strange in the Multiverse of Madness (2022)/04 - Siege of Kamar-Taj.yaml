@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "id": "mom-defences",
+      "type": "activity",
+      "name": "The sorcerers prepare Kamar-Taj",
+      "description": "Wong and Strange organise a defence while sheltering America.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "stephen-strange",
+        "mom-america",
+        "mom-sara",
+        "mom-rintrah"
+      ]
+    },
+    {
+      "id": "mom-wanda-arrival",
+      "type": "encounter",
+      "name": "Wanda arrives at Kamar-Taj",
+      "description": "Wanda confronts the defenders and reiterates her demand.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "stephen-strange",
+        "wong"
+      ]
+    },
+    {
+      "id": "mom-mental-attack",
+      "type": "magic",
+      "name": "Wanda undermines the defensive formation",
+      "description": "Wanda frightens a defender into abandoning the shield formation.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-siege",
+      "type": "combat",
+      "name": "Wanda attacks Kamar-Taj",
+      "description": "The barrier fails and Wanda assaults the sanctuary.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wong",
+        "stephen-strange",
+        "mom-rintrah",
+        "mom-sara"
+      ]
+    },
+    {
+      "id": "mom-mirror-trap",
+      "type": "magic",
+      "name": "Strange attempts to trap Wanda",
+      "description": "Strange uses reflective magical confinement to delay her.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-mirror-escape",
+      "type": "magic",
+      "name": "Wanda escapes through reflections",
+      "description": "Wanda overcomes the confinement.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-extraction-attempt",
+      "type": "activity",
+      "name": "Wanda attempts to take America's ability",
+      "description": "Wanda reaches America and attempts to seize her power.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-america"
+      ]
+    },
+    {
+      "id": "mom-portal-flight",
+      "type": "journey",
+      "name": "America and Strange escape across universes",
+      "description": "America opens a portal and Strange accompanies her through multiple worlds.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "mom-america",
+        "stephen-strange"
+      ]
+    }
+  ]
+}

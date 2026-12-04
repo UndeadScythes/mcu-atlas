@@ -1,0 +1,163 @@
+{
+  "events": [
+    {
+      "id": "mom-ruined-city",
+      "type": "activity",
+      "name": "Strange and Christine explore the devastated city",
+      "description": "They seek a counterpart who may help them return.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-christine"
+      ]
+    },
+    {
+      "id": "mom-sinister-meeting",
+      "type": "meeting",
+      "name": "Strange meets his devastated-world counterpart",
+      "description": "The counterpart guards a Darkhold.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-sinister-strange",
+        "mom-sinister-darkhold"
+      ]
+    },
+    {
+      "id": "mom-sinister-account",
+      "type": "account",
+      "name": "Sinister Strange describes killing counterparts",
+      "description": "He describes actions against other Stranges; their histories remain unverified.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-sinister-strange",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-darkhold-request",
+      "type": "request",
+      "name": "Strange requests the Darkhold",
+      "description": "Strange seeks access to the book to reach America.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-sinister-strange",
+        "mom-sinister-darkhold"
+      ]
+    },
+    {
+      "id": "mom-music-fight",
+      "type": "combat",
+      "name": "The Stranges duel with magical musical notation",
+      "description": "The counterparts fight in the ruined Sanctum.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-sinister-strange"
+      ]
+    },
+    {
+      "id": "mom-sinister-death",
+      "type": "death",
+      "name": "Sinister Strange falls to his death",
+      "description": "The counterpart falls from the building during the duel.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-sinister-strange",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-corpse-plan",
+      "type": "decision",
+      "name": "Strange decides to dreamwalk into the buried counterpart",
+      "description": "The body offers a means to intervene in his own universe while physically elsewhere.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-christine",
+        "mom-defender-strange"
+      ]
+    },
+    {
+      "id": "mom-corpse-dreamwalk",
+      "type": "magic",
+      "name": "Strange dreamwalks into Defender Strange's corpse",
+      "description": "Strange animates the dead counterpart; the counterpart's consciousness is not shown returning.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-defender-strange",
+        "mom-sinister-darkhold"
+      ]
+    },
+    {
+      "id": "mom-souls-attack",
+      "type": "magic",
+      "name": "Damned souls confront the dreamwalking Strange",
+      "description": "Entities attack Strange for using a dead body.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-838-christine",
+        "mom-defender-strange"
+      ]
+    },
+    {
+      "id": "mom-christine-assistance",
+      "type": "rescue",
+      "name": "Christine protects Strange during the spell",
+      "description": "Christine assists the vulnerable physical Strange.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mom-838-christine",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "mom-souls-control",
+      "type": "magic",
+      "name": "Strange harnesses the attacking souls",
+      "description": "Strange uses the souls to help the animated body reach America.",
+      "universe": "mom-sinister-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "mom-defender-strange"
+      ]
+    }
+  ]
+}

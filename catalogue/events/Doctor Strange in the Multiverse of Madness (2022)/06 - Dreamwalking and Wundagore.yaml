@@ -1,0 +1,117 @@
+{
+  "events": [
+    {
+      "id": "mom-first-dreamwalk",
+      "type": "magic",
+      "name": "Wanda begins dreamwalking",
+      "description": "Using the Darkhold, Wanda takes control of her Earth-838 counterpart while physically at Kamar-Taj.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda",
+        "wv-darkhold"
+      ]
+    },
+    {
+      "id": "mom-sara-destruction",
+      "type": "destruction",
+      "name": "Sara destroys the Darkhold copy",
+      "description": "Sara destroys the book to interrupt the spell.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "mom-sara",
+        "wv-darkhold",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-sara-death",
+      "type": "death",
+      "name": "Sara dies destroying the Darkhold",
+      "description": "Sara is consumed during her intervention.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "mom-sara"
+      ]
+    },
+    {
+      "id": "mom-dreamwalk-interrupted",
+      "type": "magic",
+      "name": "Wanda's dreamwalk is interrupted",
+      "description": "The destruction interrupts the possession.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda"
+      ]
+    },
+    {
+      "id": "mom-wong-coercion",
+      "type": "activity",
+      "name": "Wanda coerces Wong into revealing the source",
+      "description": "Wanda threatens surviving sorcerers to obtain the location of the inscriptions.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "kamar-taj",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wong"
+      ]
+    },
+    {
+      "id": "mom-mountain-journey",
+      "type": "journey",
+      "name": "Wong takes Wanda to Wundagore",
+      "description": "The pair travel to the mountain associated with the Darkhold.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "wong",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "mom-mountain-discovery",
+      "type": "discovery",
+      "name": "Wanda discovers the Wundagore sanctuary",
+      "description": "Wanda encounters carvings and creatures that defer to her.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "wong"
+      ]
+    },
+    {
+      "id": "mom-second-dreamwalk",
+      "type": "magic",
+      "name": "Wanda resumes dreamwalking at Wundagore",
+      "description": "Wanda renews control of her counterpart using the sanctuary.",
+      "universe": "sacred",
+      "time": "2024",
+      "location": "mom-wundagore",
+      "evidence": "observed",
+      "participants": [
+        "wanda-maximoff",
+        "mom-838-wanda"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "events": [
+    {
+      "id": "g3-evt-departure",
+      "type": "journey",
+      "name": "The Guardians leave Knowhere to save Rocket",
+      "description": "The team travels aboard the Bowie while Rocket remains critically injured.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "rocket",
+        "peter-quill",
+        "nebula",
+        "drax",
+        "mantis",
+        "gotg-potted-sapling",
+        "hs-bowie"
+      ],
+      "follows": [
+        "g3-evt-rescue-plan"
+      ]
+    },
+    {
+      "id": "g3-evt-ravager-interception",
+      "type": "encounter",
+      "name": "The Guardians meet the Ravagers",
+      "description": "Nebula arranges assistance from the Ravagers for entering Orgocorp.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "nebula",
+        "gotg2-ravager-alliance",
+        "stakar-ogord",
+        "martinex",
+        "eg-2014-gamora"
+      ],
+      "follows": [
+        "g3-evt-departure"
+      ]
+    },
+    {
+      "id": "g3-evt-gamora-assistance",
+      "type": "agreement",
+      "name": "Gamora agrees to assist the Guardians",
+      "description": "The displaced 2014 Gamora joins the operation as a Ravager rather than resuming her counterpart's relationship with Peter.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-gamora",
+        "peter-quill",
+        "nebula",
+        "gotg2-ravager-alliance",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "g3-evt-ravager-interception"
+      ]
+    },
+    {
+      "id": "g3-evt-orgoscope-entry",
+      "type": "intrusion",
+      "name": "The Guardians infiltrate the Orgoscope",
+      "description": "The group approaches the station in protective suits and enters the organic facility.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-orgoscope",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "nebula",
+        "drax",
+        "mantis",
+        "gotg-potted-sapling",
+        "eg-2014-gamora"
+      ],
+      "follows": [
+        "g3-evt-gamora-assistance"
+      ]
+    },
+    {
+      "id": "g3-evt-ura-coercion",
+      "type": "coercion",
+      "name": "Quill obtains Ura's assistance",
+      "description": "Peter and his companions seek access to Rocket's records through an Orgocorp employee.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-orgoscope",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "eg-2014-gamora",
+        "g3-ura",
+        "g3-rocket-file"
+      ],
+      "follows": [
+        "g3-evt-orgoscope-entry"
+      ]
+    },
+    {
+      "id": "g3-evt-file-retrieval",
+      "type": "acquisition",
+      "name": "The Guardians retrieve Rocket's file",
+      "description": "The team obtains records of Rocket's earlier experiments.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-orgoscope",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "g3-ura",
+        "g3-rocket-file"
+      ],
+      "follows": [
+        "g3-evt-ura-coercion"
+      ]
+    },
+    {
+      "id": "g3-evt-code-absent",
+      "type": "discovery",
+      "name": "The Guardians discover the override code is missing",
+      "description": "The file indicates that Theel has removed the required information.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-orgoscope",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "g3-rocket-file",
+        "g3-override-code",
+        "g3-theel"
+      ],
+      "follows": [
+        "g3-evt-file-retrieval"
+      ]
+    },
+    {
+      "id": "g3-evt-orgoscope-fight",
+      "type": "combat",
+      "name": "Orgocorp security confronts the intruders",
+      "description": "Karja and the security personnel oppose the Guardians as they try to leave.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-orgoscope",
+      "evidence": "observed",
+      "participants": [
+        "g3-karja",
+        "guardians-of-the-galaxy",
+        "eg-2014-gamora"
+      ],
+      "follows": [
+        "g3-evt-file-retrieval"
+      ]
+    },
+    {
+      "id": "g3-evt-orgoscope-escape",
+      "type": "escape",
+      "name": "The Guardians escape the Orgoscope",
+      "description": "The team escapes with Rocket's file and plans to locate Theel.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-orgoscope",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "eg-2014-gamora",
+        "g3-rocket-file"
+      ],
+      "follows": [
+        "g3-evt-orgoscope-fight",
+        "g3-evt-code-absent"
+      ]
+    },
+    {
+      "id": "g3-evt-evolutionary-order",
+      "type": "coercion",
+      "name": "The High Evolutionary demands Rocket's recovery",
+      "description": "The High Evolutionary threatens the Sovereign over the failed retrieval and insists on obtaining his former subject.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "g3-adam",
+        "ayesha",
+        "rocket",
+        "sovereign"
+      ],
+      "follows": [
+        "g3-evt-adam-repelled"
+      ]
+    },
+    {
+      "id": "g3-evt-blurp-acquisition",
+      "type": "acquisition",
+      "name": "Adam takes Blurp with him",
+      "description": "Adam takes the small creature after a confrontation with its owner.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "g3-adam",
+        "g3-blurp"
+      ],
+      "follows": [
+        "g3-evt-evolutionary-order"
+      ]
+    }
+  ]
+}

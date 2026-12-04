@@ -1,0 +1,200 @@
+{
+  "events": [
+    {
+      "id": "g3-evt-names",
+      "type": "conversation",
+      "name": "The Batch 89 friends choose their names",
+      "description": "The animals discuss the future and adopt names for themselves, including Rocket's chosen name.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-lylla",
+        "g3-teefs",
+        "g3-floor"
+      ],
+      "follows": [
+        "g3-evt-batch-meeting"
+      ]
+    },
+    {
+      "id": "g3-evt-evolution-demonstration",
+      "type": "experiment",
+      "name": "The High Evolutionary demonstrates accelerated evolution",
+      "description": "Rocket observes experimental organisms being transformed, with violent behaviour in the results.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-high-evolutionary"
+      ],
+      "follows": [
+        "g3-evt-augmentation"
+      ]
+    },
+    {
+      "id": "g3-evt-rocket-solution",
+      "type": "discovery",
+      "name": "Rocket identifies a flaw in the experiment",
+      "description": "Rocket identifies the problem behind the aggression in the transformed subjects, surprising the scientist.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-high-evolutionary"
+      ],
+      "follows": [
+        "g3-evt-evolution-demonstration"
+      ]
+    },
+    {
+      "id": "g3-evt-planned-disposal",
+      "type": "announcement",
+      "name": "The High Evolutionary plans to dispose of Batch 89",
+      "description": "The scientist informs Rocket that the batch will not join the intended society; Rocket is to be retained for further research.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "rocket",
+        "g3-batch89"
+      ],
+      "follows": [
+        "g3-evt-rocket-solution"
+      ]
+    },
+    {
+      "id": "g3-evt-escape-preparation",
+      "type": "creation",
+      "name": "Rocket constructs an escape tool",
+      "description": "Rocket assembles a means of opening the cages in an attempt to rescue his friends.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-lylla",
+        "g3-teefs",
+        "g3-floor"
+      ],
+      "follows": [
+        "g3-evt-planned-disposal"
+      ]
+    },
+    {
+      "id": "g3-evt-lylla-release",
+      "type": "rescue",
+      "name": "Rocket releases Lylla from her cage",
+      "description": "Rocket opens Lylla's confinement and the two embrace before attempting to release the others.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-lylla"
+      ],
+      "follows": [
+        "g3-evt-escape-preparation"
+      ]
+    },
+    {
+      "id": "g3-evt-lylla-death",
+      "type": "death",
+      "name": "The High Evolutionary kills Lylla",
+      "description": "The scientist shoots Lylla during the escape attempt.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "g3-lylla",
+        "rocket"
+      ],
+      "follows": [
+        "g3-evt-lylla-release"
+      ]
+    },
+    {
+      "id": "g3-evt-rocket-retaliation",
+      "type": "combat",
+      "name": "Rocket injures the High Evolutionary",
+      "description": "Rocket attacks the scientist in anguish, severely injuring his face.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-high-evolutionary"
+      ],
+      "follows": [
+        "g3-evt-lylla-death"
+      ]
+    },
+    {
+      "id": "g3-evt-teefs-death",
+      "type": "death",
+      "name": "Teefs dies during the escape attempt",
+      "description": "Teefs is killed amid the confrontation between Rocket and his captors.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "g3-teefs",
+        "rocket",
+        "g3-high-evolutionary"
+      ],
+      "follows": [
+        "g3-evt-lylla-death"
+      ]
+    },
+    {
+      "id": "g3-evt-floor-death",
+      "type": "death",
+      "name": "Floor dies during the escape attempt",
+      "description": "Floor is killed amid the same confrontation; Rocket discovers that his friends have not survived.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "g3-floor",
+        "rocket",
+        "g3-high-evolutionary"
+      ],
+      "follows": [
+        "g3-evt-lylla-death"
+      ]
+    },
+    {
+      "id": "g3-evt-rocket-escape",
+      "type": "escape",
+      "name": "Rocket escapes the laboratory",
+      "description": "Rocket flees alone after the deaths of his friends and takes transport away from the facility.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket"
+      ],
+      "follows": [
+        "g3-evt-rocket-retaliation",
+        "g3-evt-teefs-death",
+        "g3-evt-floor-death"
+      ]
+    }
+  ]
+}

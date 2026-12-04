@@ -1,0 +1,343 @@
+{
+  "events": [
+    {
+      "id": "g3-evt-rocket-flatline",
+      "type": "medical-crisis",
+      "name": "Rocket's heart stops",
+      "description": "Rocket's condition worsens during efforts to save him; his monitors indicate cardiac arrest.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "eg-2014-gamora"
+      ],
+      "follows": [
+        "g3-evt-gamora-retrieval"
+      ]
+    },
+    {
+      "id": "g3-evt-lylla-experience",
+      "type": "experience",
+      "name": "Rocket encounters his deceased friends",
+      "description": "In a near-death experience Rocket sees Lylla, Teefs and Floor; Lylla encourages him to return to his life. No objective afterlife location is asserted.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-lylla",
+        "g3-teefs",
+        "g3-floor"
+      ],
+      "follows": [
+        "g3-evt-rocket-flatline"
+      ]
+    },
+    {
+      "id": "g3-evt-override",
+      "type": "deactivation",
+      "name": "The Guardians disable Rocket's kill switch",
+      "description": "The recovered code allows the team to bypass the implant's restriction.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "g3-override-code",
+        "g3-rocket-kill-switch"
+      ],
+      "follows": [
+        "g3-evt-code-recovery"
+      ]
+    },
+    {
+      "id": "g3-evt-rocket-recovery",
+      "type": "recovery",
+      "name": "Rocket's heart is restarted",
+      "description": "The Guardians resuscitate Rocket and he regains consciousness.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "eg-2014-gamora"
+      ],
+      "follows": [
+        "g3-evt-rocket-flatline",
+        "g3-evt-override"
+      ]
+    },
+    {
+      "id": "g3-evt-children-discovery",
+      "type": "discovery",
+      "name": "Nebula, Drax and Mantis discover captive children",
+      "description": "While searching Arête, the trio encounters genetically modified children held in confinement.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "drax",
+        "mantis",
+        "g3-children",
+        "g3-phyla"
+      ],
+      "follows": [
+        "g3-evt-boarding"
+      ]
+    },
+    {
+      "id": "g3-evt-trio-captured",
+      "type": "capture",
+      "name": "The High Evolutionary captures the trio",
+      "description": "The three are seized and placed with dangerous creatures.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "nebula",
+        "drax",
+        "mantis",
+        "g3-abilisk-trio"
+      ],
+      "follows": [
+        "g3-evt-children-discovery"
+      ]
+    },
+    {
+      "id": "g3-evt-drax-communication",
+      "type": "communication",
+      "name": "Drax communicates with the children",
+      "description": "Drax demonstrates an ability to understand and reassure the frightened captives.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "drax",
+        "nebula",
+        "mantis",
+        "g3-children"
+      ],
+      "follows": [
+        "g3-evt-children-discovery"
+      ]
+    },
+    {
+      "id": "g3-evt-abilisk-alliance",
+      "type": "interaction",
+      "name": "Mantis befriends the Abilisks",
+      "description": "Mantis calms the creatures rather than fighting them, enabling the trio to escape.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "nebula",
+        "g3-abilisk-trio"
+      ],
+      "follows": [
+        "g3-evt-trio-captured"
+      ]
+    },
+    {
+      "id": "g3-evt-knowhere-mobilised",
+      "type": "journey",
+      "name": "Kraglin brings Knowhere to the rescue",
+      "description": "Knowhere moves to confront Arête and assist the Guardians.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "kraglin-obfonteri",
+        "cosmo",
+        "knowhere",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "g3-evt-rocket-recovery"
+      ]
+    },
+    {
+      "id": "g3-evt-knowhere-attack",
+      "type": "combat",
+      "name": "Kraglin fires on Arête",
+      "description": "Knowhere engages the laboratory ship in support of the rescue.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "kraglin-obfonteri",
+        "knowhere",
+        "g3-arete"
+      ],
+      "follows": [
+        "g3-evt-knowhere-mobilised"
+      ]
+    },
+    {
+      "id": "g3-evt-hellspawn-assault",
+      "type": "combat",
+      "name": "The High Evolutionary's forces attack Knowhere",
+      "description": "The settlement's inhabitants face the opposing forces during the rescue operation.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "g3-hellspawn",
+        "kraglin-obfonteri",
+        "cosmo"
+      ],
+      "follows": [
+        "g3-evt-knowhere-attack"
+      ]
+    },
+    {
+      "id": "g3-evt-kraglin-arrow",
+      "type": "combat",
+      "name": "Kraglin uses the Yaka arrow to defend Knowhere",
+      "description": "Kraglin successfully controls the inherited weapon while confronting the attackers.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "kraglin-obfonteri",
+        "yondu-yaka-arrow",
+        "g3-hellspawn"
+      ],
+      "follows": [
+        "g3-evt-hellspawn-assault"
+      ]
+    },
+    {
+      "id": "g3-evt-mutiny",
+      "type": "mutiny",
+      "name": "The High Evolutionary's crew turns against him",
+      "description": "His subordinates challenge his refusal to retreat from the damaged ship.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "g3-vim"
+      ],
+      "follows": [
+        "g3-evt-knowhere-attack"
+      ]
+    },
+    {
+      "id": "g3-evt-crew-killing",
+      "type": "combat",
+      "name": "The High Evolutionary kills mutinous subordinates",
+      "description": "The scientist responds violently to the revolt, including his advisor Vim.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "g3-vim"
+      ],
+      "follows": [
+        "g3-evt-mutiny"
+      ]
+    },
+    {
+      "id": "g3-evt-guardians-reunion",
+      "type": "meeting",
+      "name": "The Guardians reunite aboard Arête",
+      "description": "Rocket and the others reach their trapped companions and regroup.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "rocket",
+        "peter-quill",
+        "nebula",
+        "drax",
+        "mantis",
+        "gotg-potted-sapling",
+        "eg-2014-gamora"
+      ],
+      "follows": [
+        "g3-evt-rocket-recovery",
+        "g3-evt-abilisk-alliance"
+      ]
+    },
+    {
+      "id": "g3-evt-rescue-decision",
+      "type": "decision",
+      "name": "The Guardians decide to rescue the captives",
+      "description": "Rather than simply leaving, they commit to evacuating the children and animals.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "g3-children",
+        "g3-captive-animals"
+      ],
+      "follows": [
+        "g3-evt-guardians-reunion"
+      ]
+    },
+    {
+      "id": "g3-evt-cosmo-bridge",
+      "type": "intervention",
+      "name": "Cosmo maintains an evacuation connection",
+      "description": "Cosmo uses telekinesis to hold a route between Knowhere and Arête.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "cosmo",
+        "knowhere",
+        "g3-arete"
+      ],
+      "follows": [
+        "g3-evt-rescue-decision"
+      ]
+    },
+    {
+      "id": "g3-evt-children-evacuation",
+      "type": "rescue",
+      "name": "The children escape to Knowhere",
+      "description": "The Guardians move the children across the connection to safety.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "g3-children",
+        "g3-phyla",
+        "guardians-of-the-galaxy",
+        "cosmo"
+      ],
+      "follows": [
+        "g3-evt-cosmo-bridge"
+      ]
+    }
+  ]
+}

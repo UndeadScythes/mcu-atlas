@@ -1,0 +1,179 @@
+{
+  "events": [
+    {
+      "id": "g3-evt-animal-discovery",
+      "type": "discovery",
+      "name": "Rocket discovers the captive animals",
+      "description": "Rocket sees other raccoons among the animals and recognises his species from their enclosure label.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-captive-animals"
+      ],
+      "follows": [
+        "g3-evt-rescue-decision"
+      ]
+    },
+    {
+      "id": "g3-evt-rocket-naming",
+      "type": "disclosure",
+      "name": "Rocket identifies himself as Rocket Raccoon",
+      "description": "Rocket acknowledges his species when confronted by the High Evolutionary.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-high-evolutionary"
+      ],
+      "follows": [
+        "g3-evt-animal-discovery"
+      ]
+    },
+    {
+      "id": "g3-evt-final-fight",
+      "type": "combat",
+      "name": "The Guardians defeat the High Evolutionary",
+      "description": "The team intervenes when the scientist attacks Rocket and overcomes him.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "rocket",
+        "guardians-of-the-galaxy",
+        "eg-2014-gamora"
+      ],
+      "follows": [
+        "g3-evt-rocket-naming"
+      ]
+    },
+    {
+      "id": "g3-evt-rocket-mercy",
+      "type": "decision",
+      "name": "Rocket refuses to kill the High Evolutionary",
+      "description": "Rocket chooses to spare the defeated scientist; the theatrical depiction does not establish his later custody or death.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-high-evolutionary",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "g3-evt-final-fight"
+      ]
+    },
+    {
+      "id": "g3-evt-animal-evacuation",
+      "type": "rescue",
+      "name": "The Guardians evacuate the captive animals",
+      "description": "The team transports animals to Knowhere rather than leaving them aboard the failing ship.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "g3-captive-animals",
+        "cosmo"
+      ],
+      "follows": [
+        "g3-evt-animal-discovery",
+        "g3-evt-final-fight"
+      ]
+    },
+    {
+      "id": "g3-evt-adam-rescue",
+      "type": "rescue",
+      "name": "Groot saves Adam from the wreckage",
+      "description": "Groot helps Adam escape despite the earlier attack on the Guardians.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "g3-adam"
+      ],
+      "follows": [
+        "g3-evt-final-fight"
+      ]
+    },
+    {
+      "id": "g3-evt-quill-stranded",
+      "type": "medical-crisis",
+      "name": "Quill is stranded in space",
+      "description": "Peter is caught outside the ships during the evacuation and begins to succumb to exposure.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill"
+      ],
+      "follows": [
+        "g3-evt-animal-evacuation"
+      ]
+    },
+    {
+      "id": "g3-evt-adam-saves-quill",
+      "type": "rescue",
+      "name": "Adam rescues Quill",
+      "description": "Adam intervenes and brings the incapacitated Peter to safety.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "g3-adam",
+        "peter-quill"
+      ],
+      "follows": [
+        "g3-evt-quill-stranded",
+        "g3-evt-adam-rescue"
+      ]
+    },
+    {
+      "id": "g3-evt-arete-destruction",
+      "type": "destruction",
+      "name": "Arête is destroyed",
+      "description": "The damaged laboratory ship breaks apart after the evacuation; the High Evolutionary's fate is not independently established by this occurrence.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "g3-arete"
+      ],
+      "follows": [
+        "g3-evt-animal-evacuation"
+      ]
+    },
+    {
+      "id": "g3-evt-quill-recovery",
+      "type": "recovery",
+      "name": "Peter recovers on Knowhere",
+      "description": "The Guardians revive and reunite with Peter after Adam's intervention.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "g3-adam",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "g3-evt-adam-saves-quill"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "events": [
+    {
+      "id": "g3-evt-counter-earth-arrival",
+      "type": "journey",
+      "name": "The Guardians reach Counter-Earth",
+      "description": "The Guardians travel to the planet to locate Theel.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-counter-earth",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "eg-2014-gamora",
+        "rocket",
+        "hs-bowie",
+        "g3-theel"
+      ],
+      "follows": [
+        "g3-evt-orgoscope-escape"
+      ]
+    },
+    {
+      "id": "g3-evt-local-hospitality",
+      "type": "meeting",
+      "name": "A local family helps the Guardians",
+      "description": "Peter's group receives assistance and borrows a vehicle to reach the laboratory complex.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-counter-earth",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "nebula",
+        "gotg-potted-sapling"
+      ],
+      "follows": [
+        "g3-evt-counter-earth-arrival"
+      ]
+    },
+    {
+      "id": "g3-evt-arete-entry",
+      "type": "intrusion",
+      "name": "Quill and Groot enter Arête",
+      "description": "The two gain access to the complex while Nebula is refused entry because of her equipment.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "gotg-potted-sapling",
+        "nebula"
+      ],
+      "follows": [
+        "g3-evt-local-hospitality"
+      ]
+    },
+    {
+      "id": "g3-evt-drax-departure",
+      "type": "journey",
+      "name": "Drax persuades Mantis to follow Quill",
+      "description": "The pair leave Gamora with Rocket aboard the Bowie and travel toward Arête.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-counter-earth",
+      "evidence": "observed",
+      "participants": [
+        "drax",
+        "mantis",
+        "eg-2014-gamora",
+        "rocket",
+        "hs-bowie"
+      ],
+      "follows": [
+        "g3-evt-arete-entry"
+      ]
+    },
+    {
+      "id": "g3-evt-ship-attack",
+      "type": "combat",
+      "name": "War Pig attempts to seize Rocket",
+      "description": "The High Evolutionary's operative attacks the Bowie to retrieve Rocket, drawing Gamora into the confrontation.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "g3-war-pig",
+        "eg-2014-gamora",
+        "rocket"
+      ],
+      "follows": [
+        "g3-evt-drax-departure"
+      ]
+    },
+    {
+      "id": "g3-evt-war-pig-defeat",
+      "type": "combat",
+      "name": "Adam intervenes against War Pig",
+      "description": "Adam fights the competing operative over possession of Rocket.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "g3-adam",
+        "g3-war-pig",
+        "rocket"
+      ],
+      "follows": [
+        "g3-evt-ship-attack"
+      ]
+    },
+    {
+      "id": "g3-evt-gamora-protection",
+      "type": "rescue",
+      "name": "Gamora protects Rocket",
+      "description": "Gamora prevents the attackers from taking Rocket and contacts the other Guardians.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-gamora",
+        "rocket",
+        "g3-adam"
+      ],
+      "follows": [
+        "g3-evt-ship-attack"
+      ]
+    },
+    {
+      "id": "g3-evt-counter-earth-conversation",
+      "type": "conversation",
+      "name": "Quill challenges the High Evolutionary's project",
+      "description": "The scientist explains the planet as an experiment and rejects its imperfect society.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "peter-quill",
+        "gotg-potted-sapling",
+        "g3-counter-earth"
+      ],
+      "follows": [
+        "g3-evt-arete-entry"
+      ]
+    },
+    {
+      "id": "g3-evt-planet-destruction",
+      "type": "destruction",
+      "name": "The High Evolutionary devastates Counter-Earth",
+      "description": "The scientist orders the planet's destruction, abandoning its inhabitants rather than accepting the experiment's outcome.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-counter-earth",
+      "evidence": "observed",
+      "participants": [
+        "g3-high-evolutionary",
+        "g3-counter-earth"
+      ],
+      "follows": [
+        "g3-evt-counter-earth-conversation"
+      ]
+    },
+    {
+      "id": "g3-evt-ayesha-death",
+      "type": "death",
+      "name": "Ayesha dies during Counter-Earth's destruction",
+      "description": "Ayesha is caught in an explosion while Adam is unable to save her.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-counter-earth",
+      "evidence": "observed",
+      "participants": [
+        "ayesha",
+        "g3-adam"
+      ],
+      "follows": [
+        "g3-evt-planet-destruction"
+      ]
+    },
+    {
+      "id": "g3-evt-arete-launch",
+      "type": "journey",
+      "name": "Arête lifts off from Counter-Earth",
+      "description": "The laboratory complex departs as a spacecraft while the planet is destroyed.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-counter-earth",
+      "evidence": "observed",
+      "participants": [
+        "g3-arete",
+        "g3-high-evolutionary",
+        "peter-quill",
+        "gotg-potted-sapling"
+      ],
+      "follows": [
+        "g3-evt-planet-destruction"
+      ]
+    },
+    {
+      "id": "g3-evt-boarding",
+      "type": "journey",
+      "name": "Nebula, Drax and Mantis board Arête",
+      "description": "They pursue Quill and Groot without realising that the latter are arranging their own escape.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "drax",
+        "mantis"
+      ],
+      "follows": [
+        "g3-evt-arete-launch",
+        "g3-evt-drax-departure"
+      ]
+    },
+    {
+      "id": "g3-evt-theel-seizure",
+      "type": "capture",
+      "name": "Quill and Groot seize Theel",
+      "description": "The two take the recorder from the laboratory to obtain the missing override information.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-arete",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "gotg-potted-sapling",
+        "g3-theel",
+        "g3-override-code"
+      ],
+      "follows": [
+        "g3-evt-counter-earth-conversation"
+      ]
+    },
+    {
+      "id": "g3-evt-theel-death",
+      "type": "death",
+      "name": "Theel dies during Quill and Groot's escape",
+      "description": "The recorder is taken from the departing complex and dies as the Guardians escape.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-counter-earth",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "gotg-potted-sapling",
+        "g3-theel"
+      ],
+      "follows": [
+        "g3-evt-theel-seizure"
+      ]
+    },
+    {
+      "id": "g3-evt-code-recovery",
+      "type": "acquisition",
+      "name": "Quill recovers the override code from Theel",
+      "description": "The Guardians retrieve the information necessary to disable Rocket's implant.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "g3-counter-earth",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "gotg-potted-sapling",
+        "g3-theel",
+        "g3-override-code"
+      ],
+      "follows": [
+        "g3-evt-theel-death"
+      ]
+    },
+    {
+      "id": "g3-evt-gamora-retrieval",
+      "type": "rescue",
+      "name": "Gamora retrieves Quill and Groot",
+      "description": "Gamora brings the escapees back aboard the Bowie with the recovered information.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-gamora",
+        "peter-quill",
+        "gotg-potted-sapling",
+        "g3-override-code"
+      ],
+      "follows": [
+        "g3-evt-code-recovery",
+        "g3-evt-gamora-protection"
+      ]
+    }
+  ]
+}

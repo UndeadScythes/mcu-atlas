@@ -1,0 +1,243 @@
+{
+  "events": [
+    {
+      "id": "g3-evt-quill-steps-down",
+      "type": "resignation",
+      "name": "Peter steps down as captain",
+      "description": "Peter announces his decision to leave the team and reconnect with his family.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "guardians-of-the-galaxy",
+        "rocket"
+      ],
+      "follows": [
+        "g3-evt-quill-recovery"
+      ]
+    },
+    {
+      "id": "g3-evt-rocket-captain",
+      "type": "appointment",
+      "name": "Peter names Rocket captain of the Guardians",
+      "description": "Leadership passes to Rocket while the existing organisation continues.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "rocket",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "g3-evt-quill-steps-down"
+      ]
+    },
+    {
+      "id": "g3-evt-nebula-decision",
+      "type": "decision",
+      "name": "Nebula chooses to build a home on Knowhere",
+      "description": "Nebula decides to remain and help develop the settlement for the rescued children.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "g3-children",
+        "knowhere"
+      ],
+      "follows": [
+        "g3-evt-quill-recovery"
+      ]
+    },
+    {
+      "id": "g3-evt-drax-decision",
+      "type": "decision",
+      "name": "Drax agrees to care for the children",
+      "description": "Nebula encourages Drax to embrace his role as a father figure rather than a destroyer.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "drax",
+        "nebula",
+        "g3-children"
+      ],
+      "follows": [
+        "g3-evt-nebula-decision"
+      ]
+    },
+    {
+      "id": "g3-evt-mantis-departure",
+      "type": "journey",
+      "name": "Mantis leaves to discover her own path",
+      "description": "Mantis chooses an independent journey and departs with the three Abilisks.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "g3-abilisk-trio"
+      ],
+      "follows": [
+        "g3-evt-quill-recovery"
+      ]
+    },
+    {
+      "id": "g3-evt-gamora-farewell",
+      "type": "conversation",
+      "name": "Gamora and Peter say goodbye",
+      "description": "Peter accepts that the Gamora who survived from 2014 has a different history and life.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-gamora",
+        "peter-quill"
+      ],
+      "follows": [
+        "g3-evt-quill-recovery"
+      ]
+    },
+    {
+      "id": "g3-evt-gamora-return",
+      "type": "journey",
+      "name": "Gamora reunites with the Ravagers",
+      "description": "Gamora returns to her companions and is welcomed by them.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "eg-2014-gamora",
+        "gotg2-ravager-alliance"
+      ],
+      "follows": [
+        "g3-evt-gamora-farewell"
+      ]
+    },
+    {
+      "id": "g3-evt-quill-earth",
+      "type": "journey",
+      "name": "Peter returns to Earth",
+      "description": "Peter leaves Knowhere and travels to his childhood home region.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill"
+      ],
+      "follows": [
+        "g3-evt-quill-steps-down"
+      ]
+    },
+    {
+      "id": "g3-evt-grandfather-reunion",
+      "type": "meeting",
+      "name": "Peter reunites with his grandfather",
+      "description": "Peter finds his grandfather Jason and the two embrace after their long separation.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "quill-grandfather"
+      ],
+      "follows": [
+        "g3-evt-quill-earth"
+      ]
+    },
+    {
+      "id": "g3-evt-knowhere-celebration",
+      "type": "celebration",
+      "name": "Rocket and the inhabitants celebrate on Knowhere",
+      "description": "The surviving community dances and celebrates its renewed home.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "nebula",
+        "drax",
+        "g3-children",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "g3-evt-quill-recovery"
+      ]
+    },
+    {
+      "id": "g3-evt-new-roster",
+      "type": "membership",
+      "name": "Rocket leads a new Guardians roster",
+      "description": "Rocket, Groot, Kraglin, Cosmo, Adam, Phyla and Blurp are seen operating together; exact joining dates remain unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "rocket",
+        "gotg-potted-sapling",
+        "kraglin-obfonteri",
+        "cosmo",
+        "g3-adam",
+        "g3-phyla",
+        "g3-blurp"
+      ],
+      "follows": [
+        "g3-evt-rocket-captain"
+      ]
+    },
+    {
+      "id": "g3-evt-new-mission",
+      "type": "mission",
+      "name": "The new Guardians defend a settlement",
+      "description": "Rocket's team prepares to confront an approaching group of creatures threatening a settlement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "rocket",
+        "gotg-potted-sapling",
+        "kraglin-obfonteri",
+        "cosmo",
+        "g3-adam",
+        "g3-phyla",
+        "g3-blurp"
+      ],
+      "follows": [
+        "g3-evt-new-roster"
+      ]
+    },
+    {
+      "id": "g3-evt-breakfast",
+      "type": "conversation",
+      "name": "Peter shares breakfast with his grandfather",
+      "description": "Peter and Jason discuss ordinary household matters during their life on Earth.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "quill-grandfather"
+      ],
+      "follows": [
+        "g3-evt-grandfather-reunion"
+      ]
+    }
+  ]
+}

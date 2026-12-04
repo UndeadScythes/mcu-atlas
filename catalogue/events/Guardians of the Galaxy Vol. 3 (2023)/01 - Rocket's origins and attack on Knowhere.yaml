@@ -1,0 +1,196 @@
+{
+  "events": [
+    {
+      "id": "g3-evt-selection",
+      "type": "capture",
+      "name": "Rocket is selected for experimentation",
+      "description": "The High Evolutionary takes a young raccoon from a cage of animals for his research.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-high-evolutionary"
+      ]
+    },
+    {
+      "id": "g3-evt-augmentation",
+      "type": "modification",
+      "name": "Rocket undergoes augmentation",
+      "description": "Surgical and genetic interventions alter Rocket's body and capabilities; no new individual is created.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-high-evolutionary"
+      ],
+      "follows": [
+        "g3-evt-selection"
+      ]
+    },
+    {
+      "id": "g3-evt-batch-meeting",
+      "type": "meeting",
+      "name": "Rocket meets Lylla, Teefs and Floor",
+      "description": "The newly modified Rocket is housed with the other experimental animals, who comfort him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-lylla",
+        "g3-teefs",
+        "g3-floor",
+        "g3-batch89"
+      ],
+      "follows": [
+        "g3-evt-augmentation"
+      ]
+    },
+    {
+      "id": "g3-evt-kill-switch-install",
+      "type": "modification",
+      "name": "Rocket receives an implanted kill switch",
+      "description": "Orgocorp's medical safeguard is installed at an unknown point in Rocket's augmentation history; inferred from the later discovery.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "g3-batch89-lab",
+      "evidence": "inferred",
+      "participants": [
+        "rocket",
+        "g3-rocket-kill-switch"
+      ]
+    },
+    {
+      "id": "g3-evt-quill-grief",
+      "type": "activity",
+      "name": "Quill drinks while grieving Gamora",
+      "description": "Peter struggles with the loss of the original Gamora while the Guardians settle on Knowhere.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "guardians-of-the-galaxy"
+      ]
+    },
+    {
+      "id": "g3-evt-adam-emergence",
+      "type": "birth",
+      "name": "Adam emerges from his birthing pod",
+      "description": "Adam is brought out before his development is complete according to later dialogue; precise timing unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "g3-adam",
+        "ayesha",
+        "gotg2-adam-birthing-pod"
+      ]
+    },
+    {
+      "id": "g3-evt-adam-attack",
+      "type": "combat",
+      "name": "Adam attacks the Guardians on Knowhere",
+      "description": "Adam arrives seeking Rocket and engages the team at their settlement.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "g3-adam",
+        "guardians-of-the-galaxy",
+        "rocket",
+        "nebula",
+        "gotg-potted-sapling",
+        "drax",
+        "mantis",
+        "kraglin-obfonteri",
+        "cosmo"
+      ]
+    },
+    {
+      "id": "g3-evt-rocket-injury",
+      "type": "injury",
+      "name": "Adam critically injures Rocket",
+      "description": "Rocket suffers severe injuries during the assault.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "g3-adam"
+      ],
+      "follows": [
+        "g3-evt-adam-attack"
+      ]
+    },
+    {
+      "id": "g3-evt-adam-repelled",
+      "type": "combat",
+      "name": "Nebula repels Adam",
+      "description": "Nebula wounds Adam, who withdraws from Knowhere.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "g3-adam"
+      ],
+      "follows": [
+        "g3-evt-rocket-injury"
+      ]
+    },
+    {
+      "id": "g3-evt-medical-failure",
+      "type": "discovery",
+      "name": "The Guardians discover Rocket's medical safeguard",
+      "description": "Attempts to treat Rocket reveal that normal medical intervention would trigger the implant.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "peter-quill",
+        "nebula",
+        "g3-rocket-kill-switch",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "g3-evt-rocket-injury",
+        "g3-evt-kill-switch-install"
+      ]
+    },
+    {
+      "id": "g3-evt-rescue-plan",
+      "type": "planning",
+      "name": "The Guardians seek the override code",
+      "description": "They identify Orgocorp as a lead and decide to retrieve the information needed to save Rocket.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "peter-quill",
+        "nebula",
+        "rocket",
+        "g3-orgocorp",
+        "g3-override-code"
+      ],
+      "follows": [
+        "g3-evt-medical-failure"
+      ]
+    }
+  ]
+}

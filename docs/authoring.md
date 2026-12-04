@@ -10,7 +10,7 @@ creation:
   location: unknown
 ```
 
-The creation shorthand asserts a creation occurrence and expands to a stable event ID (e.g. example-artefact.creation). An empty mapping asserts an occurrence with no known details; omission asserts nothing. A string event ID (e.g. `creation: existing-event`) reuses a separately defined occurrence. The authoring forms apply to birth, creation, death, formation and destruction. Normalisation replaces every inline declaration with the generated event ID; normalised entity lifecycle fields are always nonempty strings referencing events. Legacy single-key `{event: existing-event}` mappings remain accepted for compatibility, but new authoring uses bare IDs. Repeatable lifecycle events must have distinct IDs.
+The creation shorthand asserts a creation occurrence and expands to a stable event ID (e.g. example-artefact.creation). An empty mapping asserts an occurrence with no known details; omission asserts nothing. A string event ID (e.g. `creation: existing-event`) reuses a separately defined occurrence. The authoring forms apply to birth, creation, death, formation and destruction. Normalisation replaces every inline declaration with the generated event ID; normalised entity lifecycle fields are always nonempty strings referencing events. Legacy single-key `{event: existing-event}` mappings remain accepted for compatibility, but new authoring uses bare IDs. Repeatable lifecycle events must have distinct IDs. These declarations are structural occurrence references, not state transitions or existence boundaries. Generic v0 records have no type-specific semantic effects, including when referenced by lifecycle fields.
 
 ```yaml
 id: example-journey

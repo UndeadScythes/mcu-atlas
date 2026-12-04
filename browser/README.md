@@ -31,7 +31,7 @@ Select up to eight entities using catalogue search. Oldest recorded dates appear
 
 ### Continuous lanes
 
-Adjacent displayed event rows share boundary positions; identical groupings remain aligned and changing memberships curve into or out of the shared node. Faint dashed pass-through lanes represent an editorial assumption of persistence, not participation, physical presence or recorded travel. Within each universe, comparable explicit birth/creation/formation and death/destruction references bound persistence; otherwise begin at the first dated association and extend to the visible newest edge. Coarse dates retain their overlap uncertainty. Associations outside known bounds remain visible without extending persistence. Undated lifecycle references cannot be positioned in this iteration. Filtering shared events does not discard the underlying bounds. No new catalogue facts are authored.
+Adjacent displayed event rows share boundary positions; identical groupings remain aligned and changing memberships curve into or out of the shared node. Faint dashed pass-through lanes are schematic identity guides, not assertions of persistence, existence, activity, participation, physical presence or recorded travel. Within each universe/calendar scope, guides begin at the first comparable dated association and extend to the visible newest edge. Lifecycle references are ordinary associations; birth, creation, formation, death and destruction at v0 establish no lifetime boundaries. Coarse dates retain overlap uncertainty, and undated associations remain unplaced. Filtering shared events does not discard underlying associations. No lifecycle semantic contracts are implemented or new catalogue facts authored.
 
 ### Shareable Multiverse routes
 

@@ -28,40 +28,33 @@ export function projectWorldlines(c:Catalogue,selected:string[],newest=false){
 }
 
 export type Lane={id:string;x:number;active:boolean;top:boolean;bottom:boolean;topX:number;bottomX:number};
-const period=(e:RecordData|undefined)=>{if(!e)return null;const rank=infinityRank(e.time);return rank!==null?{first:rank*Infinity,last:rank*Infinity}:(e.calendar===undefined||e.calendar==='gregorian')?parsePeriod(e.time):null};
-export function layoutWorldlines(c:Catalogue,groups:WorldlineGroup[],ids:string[],newest:boolean,sharedOnly=false){
+export function layoutWorldlines(_c:Catalogue,groups:WorldlineGroup[],ids:string[],_newest:boolean,sharedOnly=false){
  const result=new Map<string,Lane[]>();
  for(const scope of new Set(groups.map(g=>JSON.stringify([g.universe,g.calendar??'gregorian'])))){
   const all=groups.filter(g=>JSON.stringify([g.universe,g.calendar??'gregorian'])===scope);
-  const universe=all[0].universe,calendar=all[0].calendar??'gregorian';
   const rows=all.flatMap(g=>g.rows.filter(r=>!sharedOnly||r.ids.length>1).map(r=>({r,g})));
+  // Generic associations provide a schematic lane start, not a lifetime.
+  // No event type or lifecycle shorthand is a semantic state boundary at v0.
   const bounds=ids.map(id=>{
-   const entity=c.byId.get(id);
    const associated=all.filter(g=>g.rows.some(r=>r.ids.includes(id)));
-   const lifecycle=(keys:string[])=>keys.flatMap(k=>{
-    const ref=entity?.[k],e=typeof ref==='string'?c.byId.get(ref):undefined;
-    const p=period(e);
-    return p&&e?.universe===universe&&(e?.calendar??'gregorian')===calendar?[p]:[];
-   });
-   const starts=lifecycle(['birth','creation','formation']),ends=lifecycle(['death','destruction']);
-   return {known:associated.length>0,start:starts.length?Math.min(...starts.map(p=>p.first)):Math.min(...associated.map(g=>g.first)),end:ends.length?Math.max(...ends.map(p=>p.last)):Infinity};
+   return {known:associated.length>0,start:Math.min(...associated.map(g=>g.first))};
   });
   const positions=rows.map(({r,g})=>{
    const center=r.ids.reduce((s,id)=>s+36+ids.indexOf(id)*72,0)/r.ids.length;
    return ids.map((id,i)=>{
     const b=bounds[i],active=r.ids.includes(id);
-    const alive=b.known&&g.last>=b.start&&g.first<=b.end;
-    return {id,x:active?center:36+i*72,active,alive};
+    const guide=b.known&&g.last>=b.start;
+    return {id,x:active?center:36+i*72,active,guide};
    });
   });
   rows.forEach(({r},j)=>{
    const current=positions[j],prev=positions[j-1],next=positions[j+1];
    result.set(r.event.id,current.flatMap((v,i)=>{
-    if(!v.active&&!v.alive)return [];
+    if(!v.active&&!v.guide)return [];
     const a=prev?.[i],b=next?.[i];
-    // A post-lifecycle reference remains a node but cannot extend persistence.
+    // A dashed guide is schematic only; it does not establish an active lifetime.
     const sameBoundary=(k:number)=>!Number.isFinite(rows[j].g.first)&&rows[k]?.g.first===rows[j].g.first;
-    const top=!!(v.alive&&a?.alive&&!sameBoundary(j-1)),bottom=!!(v.alive&&b?.alive&&!sameBoundary(j+1));
+    const top=!!(v.guide&&a?.guide&&!sameBoundary(j-1)),bottom=!!(v.guide&&b?.guide&&!sameBoundary(j+1));
     return [{id:v.id,x:v.x,active:v.active,top,bottom,topX:top?(a.x+v.x)/2:v.x,bottomX:bottom?(b.x+v.x)/2:v.x}];
    }));
   });

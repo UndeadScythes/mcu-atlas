@@ -12,20 +12,32 @@ describe('worldline associations',()=>{
 });
 
 describe('continuous schematic lanes',()=>{
- const fixture=indexCatalogue([{id:'a',_kind:'entity',creation:'start',death:'end'},{id:'b',_kind:'entity'},e('start','1940',['a']),e('together1','1945',['a','b']),e('together2','1945',['a','b']),e('gap','1950',['b']),e('end','1960',['a']),e('later','1970',['b']),e('reference','1980',['a','b'])]);
+ const fixture=indexCatalogue([{id:'a',_kind:'entity',creation:'start',death:'end'},{id:'b',_kind:'entity'},{...e('start','1940',['a']),type:'creation',version:0},e('together1','1945',['a','b']),e('together2','1945',['a','b']),e('gap','1950',['b']),{...e('end','1960',['a']),type:'death',version:0},e('later','1970',['b']),e('reference','1980',['a','b'])]);
  const layout=(newest:boolean,shared=false)=>layoutWorldlines(fixture,projectWorldlines(fixture,['a','b'],newest).dated,['a','b'],newest,shared);
  it('keeps a repeated grouping straight at the shared boundary',()=>{
   const l=layout(false),a=l.get('together1')!.find(x=>x.id==='a')!,b=l.get('together2')!.find(x=>x.id==='a')!;
   expect(a.bottomX).toBe(a.x);expect(b.topX).toBe(b.x);expect(lanePath(a)).toContain('L '+a.x+' 56');
  });
- it('continues through unrelated rows and stops at known death',()=>{
+ it('does not interpret v0 death as a terminal boundary',()=>{
   const l=layout(false);expect(l.get('gap')!.find(x=>x.id==='a')).toMatchObject({active:false,top:true,bottom:true});
-  expect(l.get('later')!.some(x=>x.id==='a')).toBe(false);
-  expect(l.get('reference')!.find(x=>x.id==='a')).toMatchObject({active:true,top:false,bottom:false});
+  expect(l.get('later')!.find(x=>x.id==='a')).toMatchObject({active:false,top:true,bottom:true});
+  expect(l.get('reference')!.find(x=>x.id==='a')).toMatchObject({active:true,top:true,bottom:false});
  });
- it('preserves lifecycle bounds when reversed or filtered',()=>{
+ it('preserves schematic guides when reversed or filtered',()=>{
   expect(layout(true).get('gap')!.find(x=>x.id==='a')).toMatchObject({active:false,top:true,bottom:true});
-  expect(layout(false,true).get('reference')!.find(x=>x.id==='a')).toMatchObject({top:false,bottom:false});
+  expect(layout(false,true).get('reference')!.find(x=>x.id==='a')).toMatchObject({top:true,bottom:false});
+ });
+ it('treats all lifecycle references as associations, never semantic bounds',()=>{
+  const records:RecordData[]=[{id:'a',_kind:'entity',birth:'birth',creation:'creation',formation:'formation',death:'death',destruction:'destruction'},{id:'b',_kind:'entity'},e('before','1900',['a']),e('gap-before','1910',['b']),{...e('birth','1920',[]),type:'birth',version:0},{...e('creation','1930',[]),type:'creation',version:0},{...e('formation','1940',[]),type:'formation',version:0},{...e('death','1950',[]),type:'death',version:0},{...e('destruction','1960',[]),type:'destruction',version:0},e('gap-after','1970',['b']),{...e('reactivation','1980',['a']),type:'activation',version:0}];
+  const withRefs=indexCatalogue(records);
+  const associationsOnly=indexCatalogue(records.map(r=>r.id==='a'?{id:'a',_kind:'entity'}:r._kind==='event'&&['birth','creation','formation','death','destruction'].includes(r.id)?{...r,participants:['a']}:r));
+  for(const newest of [false,true])for(const shared of [false,true]){
+   const project=(cat:typeof withRefs)=>layoutWorldlines(cat,projectWorldlines(cat,['a','b'],newest).dated,['a','b'],newest,shared);
+   expect(project(withRefs)).toEqual(project(associationsOnly));
+  }
+  const l=layoutWorldlines(withRefs,projectWorldlines(withRefs,['a','b']).dated,['a','b'],false);
+  for(const id of ['gap-before','gap-after'])expect(l.get(id)!.find(x=>x.id==='a')).toMatchObject({active:false,top:true,bottom:true});
+  expect(l.get('reactivation')!.find(x=>x.id==='a')).toMatchObject({active:true,top:true,bottom:false});
  });
 });
 

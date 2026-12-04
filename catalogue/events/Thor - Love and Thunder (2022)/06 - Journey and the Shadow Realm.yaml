@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-reconciliation",
+      "type": "conversation",
+      "name": "Thor and Jane discuss their relationship",
+      "description": "The pair acknowledge their feelings during the journey and Jane reveals her cancer.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "lt-goat-boat"
+      ]
+    },
+    {
+      "id": "lt-evt-shadow-arrival",
+      "type": "journey",
+      "name": "The group reaches the Shadow Realm",
+      "description": "The boat arrives in the realm where Gorr has laid a trap.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-shadow-realm",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "korg",
+        "lt-goat-boat"
+      ]
+    },
+    {
+      "id": "lt-evt-trap-discovery",
+      "type": "discovery",
+      "name": "Jane discovers Gorr's plan for Stormbreaker",
+      "description": "Jane finds evidence that Gorr requires the Bifrost to open the gateway to Eternity.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-shadow-realm",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "lt-gorr",
+        "iw-stormbreaker",
+        "lt-eternity"
+      ]
+    },
+    {
+      "id": "lt-evt-axe-thrown",
+      "type": "activity",
+      "name": "Jane attempts to keep Stormbreaker away from Gorr",
+      "description": "Jane throws the axe away after identifying the trap.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-shadow-realm",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "iw-stormbreaker"
+      ]
+    },
+    {
+      "id": "lt-evt-gorr-capture",
+      "type": "combat",
+      "name": "Gorr restrains Thor and his allies",
+      "description": "Gorr uses shadow-based restraints and pressures Thor to summon Stormbreaker.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-shadow-realm",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "iw-stormbreaker"
+      ]
+    },
+    {
+      "id": "lt-evt-shadow-battle",
+      "type": "combat",
+      "name": "The allies fight Gorr",
+      "description": "Thor and his companions engage Gorr and his creatures.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-shadow-realm",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "lt-gorr",
+        "lt-shadow-creatures",
+        "mjolnir",
+        "lt-thunderbolt"
+      ]
+    },
+    {
+      "id": "lt-evt-valkyrie-wounded",
+      "type": "injury",
+      "name": "Gorr seriously wounds Valkyrie",
+      "description": "Valkyrie is wounded during the battle, forcing the group to retreat.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-shadow-realm",
+      "evidence": "observed",
+      "participants": [
+        "rag-valkyrie",
+        "lt-gorr"
+      ]
+    },
+    {
+      "id": "lt-evt-axe-loss",
+      "type": "transfer",
+      "name": "Gorr obtains Stormbreaker",
+      "description": "Gorr seizes the axe during the group's attempted escape.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-shadow-realm",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "iw-stormbreaker",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "lt-evt-retreat",
+      "type": "journey",
+      "name": "Thor and his allies return to New Asgard",
+      "description": "The surviving companions retreat after losing Stormbreaker.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "korg"
+      ]
+    }
+  ]
+}

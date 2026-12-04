@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-treatment",
+      "type": "activity",
+      "name": "Jane receives cancer treatment",
+      "description": "Jane receives treatment and discusses her illness with Darcy.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-jane-hospital",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "darcy-lewis"
+      ]
+    },
+    {
+      "id": "lt-evt-selvig-consult",
+      "type": "communication",
+      "name": "Jane consults Erik Selvig",
+      "description": "Selvig discusses the lack of success of conventional treatment with Jane.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "erik-selvig"
+      ]
+    },
+    {
+      "id": "lt-evt-hammer-research",
+      "type": "investigation",
+      "name": "Jane researches Mjolnir's healing properties",
+      "description": "Jane examines accounts of the hammer and travels to New Asgard seeking help.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "mjolnir"
+      ]
+    },
+    {
+      "id": "lt-evt-hammer-call",
+      "type": "experience",
+      "name": "Jane is drawn to the fragments of Mjolnir",
+      "description": "Jane approaches the displayed fragments, which begin reacting to her presence.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "mjolnir"
+      ]
+    },
+    {
+      "id": "lt-evt-hammer-reconstruction",
+      "type": "reconstruction",
+      "name": "Mjolnir reassembles",
+      "description": "The fragments of the destroyed hammer reunite; the original artefact identity is retained.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "mjolnir",
+        "jane-foster"
+      ]
+    },
+    {
+      "id": "lt-evt-jane-transform",
+      "type": "transformation",
+      "name": "Jane becomes the Mighty Thor",
+      "description": "Jane gains a transformed appearance and abilities through wielding the reassembled hammer.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "mjolnir"
+      ]
+    },
+    {
+      "id": "lt-evt-relationship-account",
+      "type": "account",
+      "name": "Korg recounts Thor and Jane's relationship",
+      "description": "The account depicts their former domestic relationship, growing distance and eventual separation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "korg"
+      ]
+    },
+    {
+      "id": "lt-evt-protection-request",
+      "type": "magic",
+      "name": "Thor asks Mjolnir to protect Jane",
+      "description": "A remembered scene depicts Thor asking his hammer to protect Jane; the hammer reacts to the request.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "mjolnir"
+      ]
+    }
+  ]
+}

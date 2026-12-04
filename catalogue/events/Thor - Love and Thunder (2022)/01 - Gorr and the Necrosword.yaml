@@ -1,0 +1,92 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-desert",
+      "type": "journey",
+      "name": "Gorr and his daughter cross a desert",
+      "description": "Gorr seeks food and water while praying to Rapu.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-love",
+        "lt-rapu"
+      ]
+    },
+    {
+      "id": "lt-evt-love-death",
+      "type": "death",
+      "name": "Gorr's daughter dies",
+      "description": "Gorr's daughter dies despite his efforts to sustain her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-love"
+      ]
+    },
+    {
+      "id": "lt-evt-oasis",
+      "type": "journey",
+      "name": "Gorr reaches Rapu's oasis",
+      "description": "Gorr discovers the deity he worships celebrating a defeated wielder of the Necrosword.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "lt-rapu-oasis",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-rapu",
+        "lt-necrosword"
+      ]
+    },
+    {
+      "id": "lt-evt-rapu-rejection",
+      "type": "conversation",
+      "name": "Rapu rejects Gorr's pleas",
+      "description": "Rapu dismisses Gorr's suffering and the death of his daughter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "lt-rapu-oasis",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-rapu",
+        "lt-love"
+      ]
+    },
+    {
+      "id": "lt-evt-sword-taking",
+      "type": "transfer",
+      "name": "Gorr takes up the Necrosword",
+      "description": "The weapon calls to Gorr and he takes possession of it.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "lt-rapu-oasis",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-necrosword"
+      ]
+    },
+    {
+      "id": "lt-evt-rapu-death",
+      "type": "death",
+      "name": "Gorr kills Rapu",
+      "description": "Gorr kills the deity with the Necrosword and vows to kill other gods.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "lt-rapu-oasis",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-rapu",
+        "lt-necrosword"
+      ]
+    }
+  ]
+}

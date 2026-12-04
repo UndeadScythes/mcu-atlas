@@ -1,0 +1,163 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-city-arrival",
+      "type": "journey",
+      "name": "The group reaches Omnipotence City",
+      "description": "Thor and his allies arrive at the gathering of gods.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "korg",
+        "lt-goat-boat"
+      ]
+    },
+    {
+      "id": "lt-evt-zeus-assembly",
+      "type": "meeting",
+      "name": "Zeus addresses the assembled gods",
+      "description": "The visitors observe the gathering presided over by Zeus.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "lt-zeus",
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "korg"
+      ]
+    },
+    {
+      "id": "lt-evt-plea",
+      "type": "request",
+      "name": "Thor asks Zeus for help",
+      "description": "Thor warns of Gorr and requests assistance defending the abducted children.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-zeus",
+        "lt-gorr",
+        "lt-children"
+      ]
+    },
+    {
+      "id": "lt-evt-zeus-refusal",
+      "type": "decision",
+      "name": "Zeus refuses Thor's request",
+      "description": "Zeus declines to intervene and attempts to prevent the visitors from leaving with knowledge of the city's location.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "lt-zeus",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "lt-evt-eternity-account",
+      "type": "account",
+      "name": "Zeus discusses Eternity",
+      "description": "Zeus describes Eternity and the danger of Gorr reaching the being first.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "lt-zeus",
+        "thor-odinson",
+        "lt-eternity",
+        "lt-gorr"
+      ]
+    },
+    {
+      "id": "lt-evt-confrontation",
+      "type": "combat",
+      "name": "Thor's allies fight Zeus's guards",
+      "description": "The group resists detention and clashes with the guards.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "korg",
+        "lt-zeus"
+      ]
+    },
+    {
+      "id": "lt-evt-korg-shattered",
+      "type": "injury",
+      "name": "Zeus shatters Korg's body",
+      "description": "Zeus strikes Korg with his Thunderbolt, breaking apart his body; his face remains conscious.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "lt-zeus",
+        "korg",
+        "lt-thunderbolt"
+      ]
+    },
+    {
+      "id": "lt-evt-zeus-struck",
+      "type": "injury",
+      "name": "Thor strikes Zeus with the Thunderbolt",
+      "description": "Thor uses Zeus's weapon against him and escapes; Zeus's death is not established.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-zeus",
+        "lt-thunderbolt"
+      ]
+    },
+    {
+      "id": "lt-evt-thunderbolt-taking",
+      "type": "transfer",
+      "name": "Valkyrie obtains the Thunderbolt",
+      "description": "Valkyrie retrieves the weapon for the group's departure.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "rag-valkyrie",
+        "lt-thunderbolt"
+      ]
+    },
+    {
+      "id": "lt-evt-city-escape",
+      "type": "journey",
+      "name": "The group escapes Omnipotence City",
+      "description": "The companions depart with the Thunderbolt and Korg's surviving face.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "korg",
+        "lt-thunderbolt",
+        "lt-goat-boat"
+      ]
+    }
+  ]
+}

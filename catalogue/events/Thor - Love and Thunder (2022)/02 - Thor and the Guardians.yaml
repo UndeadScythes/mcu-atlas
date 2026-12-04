@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-korg-account",
+      "type": "account",
+      "name": "Korg recounts Thor's recent history",
+      "description": "Korg describes Thor's recovery and adventures following the conflict with Thanos.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-indigarr",
+      "evidence": "observed",
+      "participants": [
+        "korg",
+        "thor-odinson",
+        "guardians-of-the-galaxy"
+      ]
+    },
+    {
+      "id": "lt-evt-meditation",
+      "type": "activity",
+      "name": "Thor meditates while the Guardians fight",
+      "description": "Quill seeks Thor's assistance with the battle on Indigarr.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-indigarr",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "peter-quill",
+        "guardians-of-the-galaxy"
+      ]
+    },
+    {
+      "id": "lt-evt-battle",
+      "type": "combat",
+      "name": "Thor joins the fight on Indigarr",
+      "description": "Thor intervenes against the attackers and ends the battle, damaging the temple in the process.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-indigarr",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "iw-stormbreaker",
+        "guardians-of-the-galaxy",
+        "lt-king-yakan"
+      ]
+    },
+    {
+      "id": "lt-evt-goats-gift",
+      "type": "transfer",
+      "name": "King Yakan gives Thor two goats",
+      "description": "The king presents Toothgnasher and Toothgrinder in gratitude.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-indigarr",
+      "evidence": "observed",
+      "participants": [
+        "lt-king-yakan",
+        "thor-odinson",
+        "lt-toothgnasher",
+        "lt-toothgrinder"
+      ]
+    },
+    {
+      "id": "lt-evt-distress-signals",
+      "type": "discovery",
+      "name": "The Guardians discover numerous distress calls",
+      "description": "The group learns of attacks on gods across multiple worlds, including a call from Sif.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "peter-quill",
+        "rocket",
+        "nebula",
+        "drax",
+        "mantis",
+        "gotg-potted-sapling",
+        "kraglin-obfonteri",
+        "sif",
+        "guardians-of-the-galaxy"
+      ]
+    },
+    {
+      "id": "lt-evt-quill-advice",
+      "type": "conversation",
+      "name": "Quill advises Thor about connection and loss",
+      "description": "Quill encourages Thor to find people he cares about before the group separates.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "lt-evt-guardians-parting",
+      "type": "journey",
+      "name": "Thor and Korg part from the Guardians",
+      "description": "Thor follows Sif's distress call while the Guardians respond to others.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "korg",
+        "guardians-of-the-galaxy",
+        "lt-toothgnasher",
+        "lt-toothgrinder"
+      ]
+    },
+    {
+      "id": "lt-evt-sif-rescue",
+      "type": "rescue",
+      "name": "Thor finds the injured Sif",
+      "description": "Thor reaches Sif, who has lost an arm, and learns that Gorr is targeting New Asgard.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "korg"
+      ]
+    },
+    {
+      "id": "lt-evt-sif-return",
+      "type": "journey",
+      "name": "Thor brings Sif to New Asgard",
+      "description": "Thor transports Sif for treatment and responds to the threat.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "sif",
+        "korg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-eternity-arrival",
+      "type": "journey",
+      "name": "Gorr reaches Eternity",
+      "description": "Gorr enters the gateway and reaches the cosmic being; Thor and Jane follow.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-domain",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-eternity",
+        "thor-odinson",
+        "jane-foster"
+      ]
+    },
+    {
+      "id": "lt-evt-love-appeal",
+      "type": "conversation",
+      "name": "Thor urges Gorr to choose love",
+      "description": "Thor chooses to remain with the dying Jane and encourages Gorr to restore his daughter rather than destroy the gods.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-domain",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "lt-gorr",
+        "lt-love",
+        "lt-eternity"
+      ]
+    },
+    {
+      "id": "lt-evt-gorr-wish",
+      "type": "request",
+      "name": "Gorr wishes for his daughter's return",
+      "description": "Gorr makes his request to Eternity instead of wishing for the gods' deaths.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-domain",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-love",
+        "lt-eternity"
+      ]
+    },
+    {
+      "id": "lt-evt-love-return",
+      "type": "revival",
+      "name": "Eternity restores Gorr's daughter",
+      "description": "Love returns and appears before Gorr; the same character identity is retained without a separate lifecycle contract.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-domain",
+      "evidence": "observed",
+      "participants": [
+        "lt-love",
+        "lt-gorr",
+        "lt-eternity"
+      ]
+    },
+    {
+      "id": "lt-evt-jane-death",
+      "type": "death",
+      "name": "Jane dies with Thor",
+      "description": "Jane dies in Thor's arms and her body dissolves.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-domain",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "lt-evt-gorr-request",
+      "type": "request",
+      "name": "Gorr asks Thor to care for Love",
+      "description": "Gorr entrusts his daughter to Thor before dying.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-domain",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-love",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "lt-evt-gorr-death",
+      "type": "death",
+      "name": "Gorr dies after his wish is granted",
+      "description": "Gorr dies after reuniting with Love and entrusting her to Thor.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-domain",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-love",
+        "thor-odinson"
+      ]
+    }
+  ]
+}

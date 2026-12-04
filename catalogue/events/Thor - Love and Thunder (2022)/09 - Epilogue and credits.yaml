@@ -1,0 +1,151 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-new-asgard-recovery",
+      "type": "activity",
+      "name": "New Asgard recovers from the attack",
+      "description": "The community resumes its activities and commemorates Jane.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "rag-valkyrie",
+        "sif",
+        "lt-children",
+        "lt-axl",
+        "jane-foster"
+      ]
+    },
+    {
+      "id": "lt-evt-child-training",
+      "type": "activity",
+      "name": "Sif trains the children of New Asgard",
+      "description": "Sif and Valkyrie oversee training for the children, including Axl.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "sif",
+        "rag-valkyrie",
+        "lt-children",
+        "lt-axl"
+      ]
+    },
+    {
+      "id": "lt-evt-korg-family",
+      "type": "activity",
+      "name": "Korg forms a family with Dwayne",
+      "description": "Korg's narrated epilogue depicts him restored and forming a family with another Kronan.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "korg",
+        "lt-dwayne"
+      ]
+    },
+    {
+      "id": "lt-evt-love-care",
+      "type": "activity",
+      "name": "Thor cares for Love",
+      "description": "Thor prepares Love for their next adventure and the two live together.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-love"
+      ]
+    },
+    {
+      "id": "lt-evt-love-powers",
+      "type": "observation",
+      "name": "Love demonstrates unusual abilities",
+      "description": "Love displays energy projection while spending time with Thor; the source and extent of her abilities remain unresolved.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lt-love",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "lt-evt-love-thunder",
+      "type": "combat",
+      "name": "Thor and Love confront a new threat",
+      "description": "Love wields Stormbreaker and Thor wields Mjolnir as they enter another confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-love",
+        "mjolnir",
+        "iw-stormbreaker"
+      ]
+    },
+    {
+      "id": "lt-evt-zeus-recovery",
+      "type": "observation",
+      "name": "Zeus is shown alive following the confrontation",
+      "description": "Zeus recovers from his injury and expresses anger over the gods' diminished status.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "lt-zeus"
+      ]
+    },
+    {
+      "id": "lt-evt-hercules-assignment",
+      "type": "assignment",
+      "name": "Zeus commissions Hercules to confront Thor",
+      "description": "Zeus instructs his son to retaliate against Thor.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "lt-omnipotence-city",
+      "evidence": "observed",
+      "participants": [
+        "lt-zeus",
+        "lt-hercules",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "lt-evt-valhalla-arrival",
+      "type": "journey",
+      "name": "Jane arrives in Valhalla",
+      "description": "Jane appears in the afterlife following her physical death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "lt-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster"
+      ]
+    },
+    {
+      "id": "lt-evt-heimdall-welcome",
+      "type": "meeting",
+      "name": "Heimdall welcomes Jane to Valhalla",
+      "description": "Heimdall thanks Jane for helping rescue his son and welcomes her to the realm.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "lt-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "heimdall",
+        "jane-foster",
+        "lt-axl"
+      ]
+    }
+  ]
+}

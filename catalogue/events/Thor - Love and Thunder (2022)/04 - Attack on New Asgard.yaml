@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-shadow-attack",
+      "type": "combat",
+      "name": "Gorr's creatures attack New Asgard",
+      "description": "The shadow creatures descend on the settlement and the defenders respond.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-shadow-creatures",
+        "rag-valkyrie"
+      ]
+    },
+    {
+      "id": "lt-evt-thor-arrival",
+      "type": "combat",
+      "name": "Thor joins the defence of New Asgard",
+      "description": "Thor fights the attackers and encounters another wielder of Mjolnir.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "iw-stormbreaker",
+        "mjolnir",
+        "jane-foster"
+      ]
+    },
+    {
+      "id": "lt-evt-jane-reunion",
+      "type": "encounter",
+      "name": "Thor recognises Jane as the Mighty Thor",
+      "description": "Thor discovers his former partner wielding the reassembled hammer.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "mjolnir"
+      ]
+    },
+    {
+      "id": "lt-evt-abduction",
+      "type": "activity",
+      "name": "Gorr abducts the children of New Asgard",
+      "description": "The children are taken away by Gorr's creatures during the attack.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "lt-children",
+        "lt-axl",
+        "lt-shadow-creatures"
+      ]
+    },
+    {
+      "id": "lt-evt-council",
+      "type": "meeting",
+      "name": "New Asgard considers its response",
+      "description": "The community gathers after the attack while the defenders seek the missing children.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "rag-valkyrie",
+        "thor-odinson",
+        "jane-foster",
+        "korg"
+      ]
+    },
+    {
+      "id": "lt-evt-axl-contact",
+      "type": "communication",
+      "name": "Axl contacts Thor",
+      "description": "Axl uses an ability associated with Heimdall to communicate with Thor from captivity.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "lt-axl",
+        "thor-odinson",
+        "lt-children"
+      ]
+    },
+    {
+      "id": "lt-evt-child-projection",
+      "type": "experience",
+      "name": "Thor communicates with the abducted children",
+      "description": "Thor projects his presence to reassure the children and discovers Gorr is holding them in the Shadow Realm.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-shadow-realm",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-axl",
+        "lt-children",
+        "lt-gorr"
+      ]
+    },
+    {
+      "id": "lt-evt-recruitment-plan",
+      "type": "decision",
+      "name": "Thor proposes recruiting the gods",
+      "description": "Thor and his allies plan to obtain assistance against the Necrosword.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "korg"
+      ]
+    },
+    {
+      "id": "lt-evt-boat-departure",
+      "type": "journey",
+      "name": "The group departs aboard the goat boat",
+      "description": "Thor, Jane, Valkyrie and Korg leave with the goats, using Stormbreaker for travel.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "rag-valkyrie",
+        "korg",
+        "lt-goat-boat",
+        "lt-toothgnasher",
+        "lt-toothgrinder",
+        "iw-stormbreaker"
+      ]
+    }
+  ]
+}

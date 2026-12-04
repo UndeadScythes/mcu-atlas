@@ -1,0 +1,204 @@
+{
+  "events": [
+    {
+      "id": "lt-evt-hospital",
+      "type": "activity",
+      "name": "Jane receives treatment after the battle",
+      "description": "Jane's condition deteriorates and she is admitted for medical care.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-new-asgard-hospital",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "thor-odinson"
+      ]
+    },
+    {
+      "id": "lt-evt-hammer-cost",
+      "type": "account",
+      "name": "Thor learns the cost of Jane's transformations",
+      "description": "Thor learns that wielding Mjolnir prevents Jane's body from effectively fighting the cancer; the exact mechanism is not independently established.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-new-asgard-hospital",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "mjolnir"
+      ]
+    },
+    {
+      "id": "lt-evt-jane-stays",
+      "type": "agreement",
+      "name": "Thor asks Jane to remain in hospital",
+      "description": "Thor asks Jane not to use the hammer again and undertakes to rescue the children.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-new-asgard-hospital",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster"
+      ]
+    },
+    {
+      "id": "lt-evt-valkyrie-assistance",
+      "type": "transfer",
+      "name": "Valkyrie lends Thor the Thunderbolt",
+      "description": "Valkyrie cannot accompany Thor and gives him Zeus's weapon for his journey.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "rag-valkyrie",
+        "thor-odinson",
+        "lt-thunderbolt"
+      ]
+    },
+    {
+      "id": "lt-evt-temple-arrival",
+      "type": "journey",
+      "name": "Thor reaches the Temple of Eternity",
+      "description": "Thor uses the Thunderbolt to reach Gorr and the captive children.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-temple",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-thunderbolt",
+        "lt-children",
+        "lt-gorr"
+      ]
+    },
+    {
+      "id": "lt-evt-child-release",
+      "type": "rescue",
+      "name": "Thor frees the captive children",
+      "description": "Thor reaches the children and prepares to fight their captors.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-temple",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-children",
+        "lt-axl"
+      ]
+    },
+    {
+      "id": "lt-evt-child-empowerment",
+      "type": "magic",
+      "name": "Thor temporarily empowers the children",
+      "description": "Thor grants the children access to his power through their makeshift weapons.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-temple",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-children",
+        "lt-axl",
+        "lt-thunderbolt"
+      ]
+    },
+    {
+      "id": "lt-evt-temple-battle",
+      "type": "combat",
+      "name": "Thor and the children fight Gorr's creatures",
+      "description": "The children defend themselves while Thor confronts Gorr and attempts to recover Stormbreaker.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-temple",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-children",
+        "lt-axl",
+        "lt-gorr",
+        "lt-shadow-creatures",
+        "iw-stormbreaker"
+      ]
+    },
+    {
+      "id": "lt-evt-jane-decision",
+      "type": "decision",
+      "name": "Jane chooses to wield Mjolnir again",
+      "description": "Jane leaves medical care to assist Thor despite the danger to her health.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-new-asgard-hospital",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "mjolnir"
+      ]
+    },
+    {
+      "id": "lt-evt-jane-arrival",
+      "type": "journey",
+      "name": "Jane reaches the Temple of Eternity",
+      "description": "Jane arrives as the Mighty Thor and intervenes against Gorr.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-temple",
+      "evidence": "observed",
+      "participants": [
+        "jane-foster",
+        "thor-odinson",
+        "lt-gorr",
+        "mjolnir"
+      ]
+    },
+    {
+      "id": "lt-evt-sword-destruction",
+      "type": "destruction",
+      "name": "Thor and Jane destroy the Necrosword",
+      "description": "The Necrosword is broken and Jane uses Mjolnir's fragments to prevent it reforming.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-temple",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "jane-foster",
+        "lt-necrosword",
+        "mjolnir"
+      ]
+    },
+    {
+      "id": "lt-evt-gate-opening",
+      "type": "magic",
+      "name": "Gorr opens the gateway to Eternity",
+      "description": "Stormbreaker's Bifrost opens the gateway despite the destruction of the Necrosword.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "lt-eternity-temple",
+      "evidence": "observed",
+      "participants": [
+        "lt-gorr",
+        "iw-stormbreaker",
+        "lt-eternity"
+      ]
+    },
+    {
+      "id": "lt-evt-children-return",
+      "type": "journey",
+      "name": "The children return to New Asgard",
+      "description": "Thor sends the children home using Stormbreaker.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "eg-new-asgard",
+      "evidence": "observed",
+      "participants": [
+        "thor-odinson",
+        "lt-children",
+        "lt-axl",
+        "iw-stormbreaker"
+      ]
+    }
+  ]
+}

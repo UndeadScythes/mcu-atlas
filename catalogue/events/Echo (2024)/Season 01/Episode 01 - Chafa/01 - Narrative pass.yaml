@@ -1,0 +1,246 @@
+{
+  "events": [
+    {
+      "id": "echo-e1-origin-depiction",
+      "type": "account",
+      "name": "The origin story depicts Chafa leading her people out of the earth",
+      "description": "The opening presents a dramatized origin account, later framed by the children's retelling; its literal historical status is not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "echo-chafa",
+        "echo-origin-story"
+      ]
+    },
+    {
+      "id": "echo-e1-puppets",
+      "type": "activity",
+      "name": "Maya and Bonnie retell the origin story",
+      "description": "The cousins use shadow puppets to enact the story during childhood.",
+      "universe": "sacred",
+      "time": "2007",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-bonnie",
+        "echo-origin-story"
+      ]
+    },
+    {
+      "id": "echo-e1-crash",
+      "type": "accident",
+      "name": "Maya and Taloa suffer a car accident",
+      "description": "Their car crashes after a failure of its brakes.",
+      "universe": "sacred",
+      "time": "2007",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-taloa"
+      ]
+    },
+    {
+      "id": "echo-e1-taloa-death",
+      "type": "death",
+      "name": "Taloa dies following the crash",
+      "description": "Maya loses her mother in the accident.",
+      "universe": "sacred",
+      "time": "2007",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "echo-taloa",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e1-leg-loss",
+      "type": "injury",
+      "name": "Maya loses a leg",
+      "description": "The crash results in the loss of Maya's leg.",
+      "universe": "sacred",
+      "time": "2007",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e1-brakes-account",
+      "type": "account",
+      "name": "William learns the brakes were tampered with",
+      "description": "The family learns the crash was connected to William's criminal associations.",
+      "universe": "sacred",
+      "time": "2007",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-william",
+        "echo-taloa"
+      ]
+    },
+    {
+      "id": "echo-e1-departure",
+      "type": "journey",
+      "name": "William takes Maya to New York",
+      "description": "Following Taloa's death William leaves Tamaha with Maya amid conflict with Chula.",
+      "universe": "sacred",
+      "time": "2007",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-william",
+        "hw-maya",
+        "echo-chula",
+        "echo-bonnie"
+      ]
+    },
+    {
+      "id": "echo-e1-fisk-relationship",
+      "type": "activity",
+      "name": "Fisk becomes involved in Maya's upbringing",
+      "description": "Maya grows up with her father working for Fisk, who takes a close interest in her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-william",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "echo-e1-grave",
+      "type": "activity",
+      "name": "Maya visits William's grave",
+      "description": "After her father's death Maya mourns and receives a message from Bonnie.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-william",
+        "echo-bonnie"
+      ]
+    },
+    {
+      "id": "echo-e1-employment",
+      "type": "agreement",
+      "name": "Fisk recruits Maya into his operations",
+      "description": "Fisk offers Maya work and promises to help find William's killer.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e1-first-mission",
+      "type": "combat",
+      "name": "Maya undertakes an early assignment for Fisk",
+      "description": "Maya joins an operation during which she encounters a masked vigilante.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-fisk",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "echo-e1-daredevil-fight",
+      "type": "combat",
+      "name": "Maya fights Daredevil",
+      "description": "Maya holds her own against Murdock during the encounter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "echo-e1-fisk-approval",
+      "type": "conversation",
+      "name": "Fisk acknowledges Maya's performance",
+      "description": "Fisk is impressed by Maya's ability following her encounter with Daredevil.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e1-return",
+      "type": "journey",
+      "name": "Maya returns to Tamaha",
+      "description": "Five months after the December confrontation Maya returns injured and seeks refuge in her former home.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e1-biscuits-meeting",
+      "type": "encounter",
+      "name": "Biscuits discovers Maya's return",
+      "description": "Maya asks her cousin to keep her presence secret.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-family-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-biscuits"
+      ]
+    },
+    {
+      "id": "echo-e1-henry-meeting",
+      "type": "meeting",
+      "name": "Maya approaches Henry about Fisk's operations",
+      "description": "Maya asks Henry to help her strike at Fisk's organisation, but he refuses to endanger his community.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-henry",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "echo-e1-fisk-recovery",
+      "type": "observation",
+      "name": "Fisk recovers in hospital",
+      "description": "Fisk is shown alive and receiving treatment following Maya's earlier shooting.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ]
+    }
+  ]
+}

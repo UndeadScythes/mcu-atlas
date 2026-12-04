@@ -1,0 +1,220 @@
+{
+  "events": [
+    {
+      "id": "echo-e4-vendor",
+      "type": "encounter",
+      "name": "An ice cream vendor mistreats young Maya",
+      "description": "The vendor fails to understand her communication and treats her dismissively.",
+      "universe": "sacred",
+      "time": "2008",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e4-fisk-retaliation",
+      "type": "combat",
+      "name": "Fisk attacks the vendor",
+      "description": "Fisk retaliates against the vendor and Maya joins in the retaliation.",
+      "universe": "sacred",
+      "time": "2008",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e4-trust-lesson",
+      "type": "conversation",
+      "name": "Fisk teaches Maya his view of loyalty",
+      "description": "Before her work for him Fisk tells Maya they can trust only one another.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e4-interpreter-death",
+      "type": "death",
+      "name": "Fisk's interpreter is killed",
+      "description": "The interpreter is dismissed after the dinner and is subsequently killed.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "echo-e4-lens-gift",
+      "type": "transfer",
+      "name": "Fisk provides a translation contact lens",
+      "description": "Fisk uses the device to communicate with Maya without an interpreter.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-family-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-maya",
+        "echo-lens"
+      ]
+    },
+    {
+      "id": "echo-e4-inheritance-offer",
+      "type": "proposal",
+      "name": "Fisk offers Maya his criminal empire",
+      "description": "Fisk offers Maya a future in his organisation if she returns to New York with him.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-family-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e4-henry-consultation",
+      "type": "conversation",
+      "name": "Maya discusses Fisk's proposal with Henry",
+      "description": "Maya shares the offer while considering her next action.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-henry"
+      ]
+    },
+    {
+      "id": "echo-e4-shared-vision",
+      "type": "experience",
+      "name": "Maya and Chula experience corresponding visions",
+      "description": "Maya and Chula separately experience an ancestral vision.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-chula",
+        "echo-chafa",
+        "echo-lowak",
+        "echo-tuklo"
+      ]
+    },
+    {
+      "id": "echo-e4-family-meeting",
+      "type": "meeting",
+      "name": "Henry brings Maya to Chula",
+      "description": "Maya meets her grandmother and discusses their family's abilities and estrangement.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-chula-home",
+      "evidence": "observed",
+      "participants": [
+        "echo-henry",
+        "hw-maya",
+        "echo-chula"
+      ]
+    },
+    {
+      "id": "echo-e4-birth-account",
+      "type": "account",
+      "name": "Chula recounts a vision during Taloa's birth",
+      "description": "Chula describes experiencing ancestral assistance when giving birth to Maya's mother.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-chula-home",
+      "evidence": "observed",
+      "participants": [
+        "echo-chula",
+        "echo-taloa",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e4-estrangement",
+      "type": "conversation",
+      "name": "Maya confronts Chula about their separation",
+      "description": "Maya expresses anger that her grandmother did not maintain contact after Taloa's death.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-chula-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-chula"
+      ]
+    },
+    {
+      "id": "echo-e4-garment-making",
+      "type": "creation",
+      "name": "Chula makes a garment for Maya",
+      "description": "Chula prepares a garment reflecting Maya's family heritage.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-chula-home",
+      "evidence": "observed",
+      "participants": [
+        "echo-chula",
+        "echo-garment",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e4-hotel-confrontation",
+      "type": "encounter",
+      "name": "Maya visits Fisk intending to kill him",
+      "description": "Maya confronts Fisk at his accommodation but does not carry out her intention.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "echo-e4-father-account",
+      "type": "account",
+      "name": "Fisk recounts killing his father",
+      "description": "Fisk describes his father's violence against his mother and his own retaliation.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "echo-fisk-father",
+        "echo-fisk-mother"
+      ]
+    },
+    {
+      "id": "echo-e4-offer-rejected",
+      "type": "decision",
+      "name": "Maya leaves without accepting Fisk's offer",
+      "description": "Fisk discovers that Maya has departed rather than return to New York with him.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-fisk"
+      ]
+    }
+  ]
+}

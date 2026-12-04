@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "id": "echo-e3-tuklo-training",
+      "type": "activity",
+      "name": "Tuklo practices with her father",
+      "description": "Tuklo wants to become a Lighthorseman but her father objects.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "echo-tuklo",
+        "echo-tuklo-father",
+        "echo-lighthorsemen"
+      ]
+    },
+    {
+      "id": "echo-e3-tuklo-vision",
+      "type": "experience",
+      "name": "Tuklo experiences an ancestral vision",
+      "description": "Tuklo receives a vision of Chafa and Lowak and manifests glowing hands.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "echo-tuklo",
+        "echo-chafa",
+        "echo-lowak"
+      ]
+    },
+    {
+      "id": "echo-e3-tuklo-rescue",
+      "type": "rescue",
+      "name": "Tuklo rescues her father from an ambush",
+      "description": "Tuklo intervenes when criminals attack her father and the other Lighthorsemen.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "echo-tuklo",
+        "echo-tuklo-father",
+        "echo-lighthorsemen"
+      ]
+    },
+    {
+      "id": "echo-e3-skully-counsel",
+      "type": "conversation",
+      "name": "Skully encourages Chula to contact Maya",
+      "description": "Chula visits Skully and discusses their estrangement.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-skully-shop",
+      "evidence": "observed",
+      "participants": [
+        "echo-skully",
+        "echo-chula",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e3-maya-vision",
+      "type": "experience",
+      "name": "Maya sees her ancestors again",
+      "description": "Maya receives another vision of Chafa, Lowak and Tuklo.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-chafa",
+        "echo-lowak",
+        "echo-tuklo"
+      ]
+    },
+    {
+      "id": "echo-e3-vickie-capture",
+      "type": "activity",
+      "name": "Vickie captures Maya and Henry",
+      "description": "Vickie reveals his allegiance to Fisk's associates and holds the pair hostage.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-vickie",
+        "hw-maya",
+        "echo-henry"
+      ]
+    },
+    {
+      "id": "echo-e3-bonnie-capture",
+      "type": "activity",
+      "name": "Bonnie is taken hostage",
+      "description": "Bonnie arrives at the rink and is detained by Vickie.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-bonnie",
+        "echo-vickie"
+      ]
+    },
+    {
+      "id": "echo-e3-zane-arrival",
+      "type": "encounter",
+      "name": "Zane arrives to collect Maya",
+      "description": "Zane arrives with his associates and takes over the situation.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-zane",
+        "echo-black-knife",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e3-vickie-death",
+      "type": "death",
+      "name": "Zane kills Vickie",
+      "description": "Zane turns on the informant and kills him.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-zane",
+        "echo-vickie"
+      ]
+    },
+    {
+      "id": "echo-e3-cousin-confrontation",
+      "type": "conversation",
+      "name": "Bonnie confronts Maya about her absence",
+      "description": "Bonnie expresses hurt over Maya's refusal to contact her.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-bonnie",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e3-rink-fight",
+      "type": "combat",
+      "name": "Maya fights Zane's associates",
+      "description": "Maya breaks free and confronts the men holding her relatives.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-zane",
+        "echo-black-knife",
+        "echo-henry",
+        "echo-bonnie"
+      ]
+    },
+    {
+      "id": "echo-e3-zane-threat",
+      "type": "warning",
+      "name": "Zane threatens Maya and her relatives",
+      "description": "Zane prepares to kill the captives before a call interrupts him.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-zane",
+        "hw-maya",
+        "echo-henry",
+        "echo-bonnie"
+      ]
+    },
+    {
+      "id": "echo-e3-withdrawal",
+      "type": "activity",
+      "name": "Zane withdraws after receiving a call",
+      "description": "Zane and his associates leave the rink following the interruption.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-zane",
+        "echo-black-knife"
+      ]
+    },
+    {
+      "id": "echo-e3-bonnie-promise",
+      "type": "conversation",
+      "name": "Maya promises to reconnect with Bonnie",
+      "description": "Maya sends Bonnie away and promises to address their relationship later.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-bonnie"
+      ]
+    },
+    {
+      "id": "echo-e3-fisk-survival-disclosure",
+      "type": "disclosure",
+      "name": "Henry tells Maya Fisk is alive",
+      "description": "Henry reveals Fisk's survival and agrees to assist Maya.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-henry",
+        "hw-maya",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "echo-e3-prosthesis-decoration",
+      "type": "activity",
+      "name": "Skully decorates Maya's prosthesis",
+      "description": "Skully gives Maya's replacement leg a new appearance.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-skully-shop",
+      "evidence": "observed",
+      "participants": [
+        "echo-skully",
+        "hw-maya",
+        "echo-replacement-leg"
+      ]
+    },
+    {
+      "id": "echo-e3-fisk-return",
+      "type": "encounter",
+      "name": "Fisk confronts Maya in Tamaha",
+      "description": "Maya encounters Fisk at her former home while preparing to leave.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-family-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-maya"
+      ]
+    }
+  ]
+}

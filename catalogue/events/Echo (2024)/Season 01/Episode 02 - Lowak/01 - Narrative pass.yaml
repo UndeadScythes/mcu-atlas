@@ -1,0 +1,205 @@
+{
+  "events": [
+    {
+      "id": "echo-e2-stickball",
+      "type": "activity",
+      "name": "Lowak competes in a stickball contest",
+      "description": "Lowak's team faces serious consequences if defeated in the contest.",
+      "universe": "sacred",
+      "time": "1200",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "echo-lowak"
+      ]
+    },
+    {
+      "id": "echo-e2-lowak-vision",
+      "type": "experience",
+      "name": "Lowak experiences ancestral assistance",
+      "description": "During the contest Lowak experiences a vision and her hands glow as she breaks through the opposition.",
+      "universe": "sacred",
+      "time": "1200",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "echo-lowak",
+        "echo-chafa"
+      ]
+    },
+    {
+      "id": "echo-e2-lowak-victory",
+      "type": "activity",
+      "name": "Lowak secures victory for her team",
+      "description": "Lowak scores the decisive point, averting the threatened exile.",
+      "universe": "sacred",
+      "time": "1200",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "echo-lowak"
+      ]
+    },
+    {
+      "id": "echo-e2-supplies",
+      "type": "activity",
+      "name": "Maya obtains supplies with Biscuits' help",
+      "description": "Biscuits assists Maya with preparations for disrupting Fisk's shipment.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-biscuits",
+        "echo-skully"
+      ]
+    },
+    {
+      "id": "echo-e2-chula-informed",
+      "type": "conversation",
+      "name": "Chula learns Maya has returned",
+      "description": "Chula discusses Maya's presence with Henry and worries about the consequences for the family.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-rink",
+      "evidence": "observed",
+      "participants": [
+        "echo-chula",
+        "echo-henry",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e2-train-interception",
+      "type": "activity",
+      "name": "Maya intercepts Fisk's cargo train",
+      "description": "Maya boards the train with Biscuits' assistance to interfere with the shipment.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-biscuits",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "echo-e2-shipment-sabotage",
+      "type": "activity",
+      "name": "Maya sabotages a munitions shipment",
+      "description": "Maya places a device among the cargo destined for Fisk's operation.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e2-train-entrapment",
+      "type": "accident",
+      "name": "Maya's prosthesis becomes trapped",
+      "description": "Maya struggles to free her leg from the train coupling.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-prosthesis"
+      ]
+    },
+    {
+      "id": "echo-e2-ancestral-strength",
+      "type": "experience",
+      "name": "Maya experiences a vision and frees herself",
+      "description": "Her hands glow and she pushes the coupling away, freeing herself.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-chafa",
+        "echo-lowak",
+        "echo-prosthesis"
+      ]
+    },
+    {
+      "id": "echo-e2-armoury-loss",
+      "type": "destruction",
+      "name": "Fisk's armoury is destroyed",
+      "description": "The sabotaged shipment explodes after arrival, damaging Fisk's operation.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-armoury",
+      "evidence": "observed",
+      "participants": [
+        "echo-zane",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "echo-e2-leg-replacement",
+      "type": "activity",
+      "name": "Skully prepares a replacement prosthesis",
+      "description": "Skully helps Maya replace the damaged leg.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-skully-shop",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-skully",
+        "echo-replacement-leg"
+      ]
+    },
+    {
+      "id": "echo-e2-chafa-recognition",
+      "type": "conversation",
+      "name": "Skully identifies Chafa in Maya's account",
+      "description": "Maya learns the ancestral figure she describes is associated with the origin story.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-skully-shop",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-skully",
+        "echo-chafa"
+      ]
+    },
+    {
+      "id": "echo-e2-henry-warning",
+      "type": "warning",
+      "name": "Henry warns Maya against escalating the conflict",
+      "description": "Henry learns of the destruction and warns Maya about the danger to her family.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "echo-henry",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e2-bonnie-informed",
+      "type": "communication",
+      "name": "Bonnie learns Maya is in town",
+      "description": "Biscuits inadvertently reveals Maya's presence to Bonnie.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "echo-biscuits",
+        "echo-bonnie",
+        "hw-maya"
+      ]
+    }
+  ]
+}

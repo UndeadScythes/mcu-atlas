@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "id": "echo-e5-woodpecker-injury",
+      "type": "injury",
+      "name": "Young Maya injures a woodpecker",
+      "description": "Maya wounds a bird with a slingshot and brings it to her mother.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-taloa"
+      ]
+    },
+    {
+      "id": "echo-e5-woodpecker-healing",
+      "type": "magic",
+      "name": "Taloa heals the injured bird",
+      "description": "Taloa reprimands Maya and uses her glowing hands to heal the bird.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "echo-taloa",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e5-woodpecker-release",
+      "type": "activity",
+      "name": "Maya and Taloa release the bird",
+      "description": "The recovered bird is returned to the wild.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-taloa"
+      ]
+    },
+    {
+      "id": "echo-e5-missing-family",
+      "type": "communication",
+      "name": "Biscuits informs Maya her relatives are missing",
+      "description": "Maya learns Bonnie and Chula cannot be located and returns to Tamaha.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "echo-biscuits",
+        "hw-maya",
+        "echo-bonnie",
+        "echo-chula"
+      ]
+    },
+    {
+      "id": "echo-e5-mother-vision",
+      "type": "experience",
+      "name": "Maya experiences a vision of Taloa",
+      "description": "The vision presents Maya's mother comforting her and explaining the ancestral legacy expressed through Maya.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-chula-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-taloa"
+      ]
+    },
+    {
+      "id": "echo-e5-garment-discovery",
+      "type": "discovery",
+      "name": "Maya finds Chula's finished garment",
+      "description": "Maya discovers and wears the garment made for her.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-chula-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-garment",
+        "echo-chula"
+      ]
+    },
+    {
+      "id": "echo-e5-powwow-hostages",
+      "type": "encounter",
+      "name": "Maya finds Fisk holding Chula and Bonnie",
+      "description": "Fisk threatens Maya's family in response to her rejection of him.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-powwow",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-fisk",
+        "echo-chula",
+        "echo-bonnie"
+      ]
+    },
+    {
+      "id": "echo-e5-truck-intervention",
+      "type": "combat",
+      "name": "Biscuits intervenes with a monster truck",
+      "description": "Biscuits disrupts Fisk's men during the confrontation.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-powwow",
+      "evidence": "observed",
+      "participants": [
+        "echo-biscuits",
+        "echo-truck",
+        "echo-black-knife"
+      ]
+    },
+    {
+      "id": "echo-e5-zane-death",
+      "type": "death",
+      "name": "Henry kills Zane",
+      "description": "Henry confronts and kills Zane during the fighting.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-powwow",
+      "evidence": "observed",
+      "participants": [
+        "echo-henry",
+        "echo-zane"
+      ]
+    },
+    {
+      "id": "echo-e5-shared-power",
+      "type": "magic",
+      "name": "Maya extends her ancestral power to Chula and Bonnie",
+      "description": "The three manifest glowing hands and Chula and Bonnie overcome their captors.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-powwow",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-chula",
+        "echo-bonnie"
+      ]
+    },
+    {
+      "id": "echo-e5-fisk-memory-intervention",
+      "type": "experience",
+      "name": "Maya confronts Fisk with his childhood trauma",
+      "description": "Maya uses her ability to bring Fisk into a memory-like experience of his father's violence, seeking to relieve his anger; a permanent change is not established.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-powwow",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "hw-fisk",
+        "echo-fisk-father",
+        "echo-fisk-mother"
+      ]
+    },
+    {
+      "id": "echo-e5-fisk-withdrawal",
+      "type": "journey",
+      "name": "Fisk leaves the powwow",
+      "description": "Fisk reacts angrily to the experience and leaves before authorities arrive.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-powwow",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-maya"
+      ]
+    },
+    {
+      "id": "echo-e5-family-reconciliation",
+      "type": "meeting",
+      "name": "Maya reconnects with her family",
+      "description": "Maya spends time with her relatives after the conflict.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-bonnie",
+        "echo-chula",
+        "echo-biscuits",
+        "echo-henry"
+      ]
+    },
+    {
+      "id": "echo-e5-departure",
+      "type": "journey",
+      "name": "Maya leaves Tamaha",
+      "description": "Maya says goodbye to her family before departing.",
+      "universe": "sacred",
+      "time": "2025-05",
+      "location": "echo-tamaha",
+      "evidence": "observed",
+      "participants": [
+        "hw-maya",
+        "echo-bonnie",
+        "echo-chula",
+        "echo-biscuits",
+        "echo-henry"
+      ]
+    },
+    {
+      "id": "echo-e5-mayoral-interest",
+      "type": "observation",
+      "name": "Fisk watches a report about New York's mayoral election",
+      "description": "While travelling by aircraft Fisk takes interest in a report about the lack of leading candidates; no decision to run is asserted here.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ]
+    }
+  ]
+}

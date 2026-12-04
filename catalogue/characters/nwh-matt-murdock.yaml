@@ -2,6 +2,9 @@
   "id": "nwh-matt-murdock",
   "type": "character",
   "name": "Matt Murdock",
-  "description": "Lawyer who advises Peter following the London allegations.",
-  "universe": "sacred"
+  "description": "Blind lawyer and masked vigilante who advises Peter Parker and previously confronts Maya Lopez during an assignment for Fisk.",
+  "universe": "sacred",
+  "aliases": [
+    "Daredevil"
+  ]
 }

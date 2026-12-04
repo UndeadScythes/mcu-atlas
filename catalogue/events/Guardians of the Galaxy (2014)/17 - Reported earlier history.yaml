@@ -37,7 +37,8 @@
         "thanos"
       ],
       "evidence": "reported",
-      "location": "unknown"
+      "location": "iw-gamora-homeworld",
+      "notes": "Reported parental killing retained. Infinity War depicts the invasion and separation from her mother; the parents' individual deaths are not directly established by that flashback."
     },
     {
       "id": "gotg-gamora-adoption",
@@ -48,10 +49,12 @@
         "thanos"
       ],
       "evidence": "reported",
-      "location": "unknown",
+      "location": "iw-gamora-homeworld",
       "follows": [
-        "gotg-gamora-parent-killing"
-      ]
+        "gotg-gamora-parent-killing",
+        "iw-gamora-thanos-meeting"
+      ],
+      "notes": "Existing reported adoption retained; Infinity War depicts the initial encounter with the young Gamora, not the complete adoption process."
     },
     {
       "id": "gotg-gamora-modification",

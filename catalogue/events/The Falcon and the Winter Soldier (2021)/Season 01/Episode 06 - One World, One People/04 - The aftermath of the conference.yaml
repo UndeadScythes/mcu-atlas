@@ -109,9 +109,9 @@
     },
     {
       "id": "tfatws-oeznik-involvement",
-      "type": "inference",
-      "name": "Oeznik is implicated in the prisoners' deaths",
-      "description": "The proximity of Zemo's butler and Zemo's reaction suggest coordination, though the precise instructions are not shown.",
+      "type": "operation",
+      "name": "Oeznik is implicated in the destruction of the prisoner transport",
+      "description": "Oeznik appears near the destroyed prisoner transport and Zemo reacts to the subsequent news, supporting an inferred involvement in the operation. The precise actions, mechanism and instructions are not established.",
       "time": "2024",
       "universe": "sacred",
       "location": "new-york-city",
@@ -121,7 +121,8 @@
         "helmut-zemo",
         "tfatws-flag-enhanced"
       ],
-      "follows": [
+      "notes": "Inferred involvement in the same operation; no separately observed action or exact chronological placement established.",
+      "partOf": [
         "tfatws-flag-transport-destruction"
       ]
     }

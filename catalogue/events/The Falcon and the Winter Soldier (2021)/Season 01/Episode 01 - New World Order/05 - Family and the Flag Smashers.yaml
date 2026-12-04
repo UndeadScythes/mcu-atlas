@@ -125,25 +125,6 @@
         "tfatws-shield-donation"
       ],
       "notes": "The issue is inferred from museum donation and Walker's subsequent use; physical transfer is not depicted."
-    },
-    {
-      "id": "tfatws-sam-walker-announcement",
-      "type": "observation",
-      "name": "Sam sees the announcement of a new Captain America",
-      "description": "The government's choice of Walker surprises Wilson, who had intended the shield for museum display.",
-      "time": "2024",
-      "universe": "sacred",
-      "location": "tfatws-wilson-home",
-      "evidence": "observed",
-      "participants": [
-        "sam-wilson",
-        "tfatws-sarah",
-        "john-walker",
-        "eg-returned-shield"
-      ],
-      "follows": [
-        "tfatws101-walker-introduction"
-      ]
     }
   ]
 }

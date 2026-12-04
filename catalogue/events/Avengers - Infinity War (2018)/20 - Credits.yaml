@@ -1,0 +1,114 @@
+{
+  "events": [
+    {
+      "id": "iw-fury-hill-journey",
+      "type": "journey",
+      "description": "Fury and Hill travel together while investigating the emergency.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "nick-fury",
+        "maria-hill"
+      ]
+    },
+    {
+      "id": "iw-street-crash",
+      "type": "accident",
+      "description": "An uncontrolled vehicle crashes near Fury and Hill.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "nick-fury",
+        "maria-hill"
+      ],
+      "follows": [
+        "iw-snap",
+        "iw-fury-hill-journey"
+      ]
+    },
+    {
+      "id": "iw-aircraft-crash",
+      "type": "accident",
+      "description": "A helicopter crashes nearby as the disruption spreads.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "nick-fury",
+        "maria-hill"
+      ],
+      "follows": [
+        "iw-snap",
+        "iw-street-crash"
+      ]
+    },
+    {
+      "id": "iw-hill-disintegration",
+      "type": "disappearance",
+      "description": "Hill disintegrates in front of Fury.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "maria-hill",
+        "nick-fury"
+      ],
+      "follows": [
+        "iw-snap",
+        "iw-street-crash"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-fury-distress",
+      "type": "communication",
+      "description": "Fury activates his emergency pager before disappearing.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "nick-fury",
+        "fury-pager"
+      ],
+      "follows": [
+        "iw-hill-disintegration"
+      ]
+    },
+    {
+      "id": "iw-fury-disintegration",
+      "type": "disappearance",
+      "description": "Fury disintegrates while attempting to send the signal.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "nick-fury"
+      ],
+      "follows": [
+        "iw-snap",
+        "iw-fury-distress"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-pager-display",
+      "type": "manifestation",
+      "description": "The dropped pager displays a symbol associated with Captain Marvel.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "fury-pager"
+      ],
+      "follows": [
+        "iw-fury-disintegration"
+      ]
+    }
+  ]
+}

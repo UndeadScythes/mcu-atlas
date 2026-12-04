@@ -1,0 +1,159 @@
+{
+  "events": [
+    {
+      "id": "iw-vormir-journey",
+      "type": "journey",
+      "description": "Thanos and Gamora travel to Vormir.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "thanos",
+        "gamora",
+        "iw-vormir"
+      ],
+      "follows": [
+        "iw-vormir-disclosure"
+      ]
+    },
+    {
+      "id": "iw-stonekeeper-encounter",
+      "type": "meeting",
+      "description": "They meet the Stone's guardian, recognisable as Red Skull.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "thanos",
+        "gamora",
+        "johann-schmidt",
+        "soul-stone"
+      ],
+      "follows": [
+        "iw-vormir-journey"
+      ],
+      "notes": "Reuse Johann Schmidt provisionally; nature and continuity of embodiment on Vormir remain open."
+    },
+    {
+      "id": "iw-stonekeeper-history",
+      "type": "account",
+      "description": "The guardian describes being transported and condemned to guide seekers after pursuing a Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "johann-schmidt",
+        "space-stone",
+        "soul-stone"
+      ],
+      "follows": [
+        "iw-stonekeeper-encounter"
+      ]
+    },
+    {
+      "id": "iw-soul-price-disclosure",
+      "type": "disclosure",
+      "description": "The guardian explains that acquisition requires losing someone loved.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "johann-schmidt",
+        "thanos",
+        "gamora",
+        "soul-stone"
+      ],
+      "follows": [
+        "iw-stonekeeper-encounter"
+      ]
+    },
+    {
+      "id": "iw-gamora-self-sacrifice-attempt",
+      "type": "attack",
+      "description": "Gamora attempts to deny Thanos the sacrifice by killing herself; he prevents it.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "gamora",
+        "thanos",
+        "reality-stone"
+      ],
+      "follows": [
+        "iw-soul-price-disclosure"
+      ]
+    },
+    {
+      "id": "iw-gamora-fall",
+      "type": "attack",
+      "description": "Thanos throws Gamora from the cliff.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "thanos",
+        "gamora"
+      ],
+      "follows": [
+        "iw-gamora-self-sacrifice-attempt"
+      ]
+    },
+    {
+      "id": "iw-gamora-death",
+      "type": "death",
+      "description": "Gamora dies from the fall.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "gamora",
+        "thanos"
+      ],
+      "follows": [
+        "iw-gamora-fall"
+      ],
+      "causedBy": [
+        "iw-gamora-fall"
+      ]
+    },
+    {
+      "id": "iw-soul-acquisition",
+      "type": "acquisition",
+      "description": "Thanos awakens holding the Soul Stone after Gamora's death.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "thanos",
+        "soul-stone"
+      ],
+      "follows": [
+        "iw-gamora-death"
+      ],
+      "notes": "Acquisition after the sacrifice is depicted; metaphysical mechanism and fate of Gamora unresolved.",
+      "causedBy": [
+        "iw-gamora-death"
+      ]
+    },
+    {
+      "id": "iw-soul-installation",
+      "type": "combination",
+      "description": "The Soul Stone is mounted in the gauntlet by the Titan confrontation.",
+      "evidence": "inferred",
+      "time": "2018",
+      "location": "iw-vormir",
+      "participants": [
+        "thanos",
+        "soul-stone",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-soul-acquisition",
+        "iw-reality-installation"
+      ],
+      "version": 1,
+      "parent": "aou-thanos-gauntlet",
+      "child": "soul-stone"
+    }
+  ]
+}

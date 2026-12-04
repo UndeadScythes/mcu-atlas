@@ -1,0 +1,167 @@
+{
+  "events": [
+    {
+      "id": "iw-forge-restart",
+      "type": "activation",
+      "description": "Thor and Rocket restart the forge mechanism.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "iw-forge",
+        "iw-guardian-pod"
+      ],
+      "follows": [
+        "iw-stormbreaker-design"
+      ]
+    },
+    {
+      "id": "iw-forge-iris-failure",
+      "type": "failure",
+      "description": "The mechanism fails to keep the star's aperture open.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "iw-forge",
+        "thor-odinson",
+        "rocket"
+      ],
+      "follows": [
+        "iw-forge-restart"
+      ]
+    },
+    {
+      "id": "iw-thor-iris-holding",
+      "type": "intervention",
+      "description": "Thor holds the aperture open to expose the forge to stellar energy.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "thor-odinson",
+        "iw-forge"
+      ],
+      "follows": [
+        "iw-forge-iris-failure"
+      ]
+    },
+    {
+      "id": "iw-axe-casting",
+      "type": "manufacture",
+      "description": "Eitri casts the metal components of the weapon.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "iw-eitri",
+        "iw-forge",
+        "iw-stormbreaker"
+      ],
+      "follows": [
+        "iw-thor-iris-holding"
+      ]
+    },
+    {
+      "id": "iw-thor-collapse",
+      "type": "injury",
+      "description": "Thor collapses after exposure to the star.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "thor-odinson"
+      ],
+      "follows": [
+        "iw-thor-iris-holding"
+      ]
+    },
+    {
+      "id": "iw-groot-handle",
+      "type": "manufacture",
+      "description": "The younger Groot uses part of his body to form a handle.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "gotg-potted-sapling",
+        "iw-stormbreaker-handle"
+      ],
+      "follows": [
+        "iw-axe-casting"
+      ]
+    },
+    {
+      "id": "iw-stormbreaker-assembly",
+      "type": "creation",
+      "description": "The wooden handle and forged components become the completed weapon.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "gotg-potted-sapling",
+        "iw-eitri",
+        "iw-stormbreaker",
+        "iw-stormbreaker-handle"
+      ],
+      "follows": [
+        "iw-groot-handle",
+        "iw-axe-casting"
+      ]
+    },
+    {
+      "id": "iw-stormbreaker-handle-attachment",
+      "type": "combination",
+      "description": "The wooden handle becomes part of Stormbreaker.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "iw-stormbreaker",
+        "iw-stormbreaker-handle"
+      ],
+      "follows": [
+        "iw-groot-handle",
+        "iw-axe-casting"
+      ],
+      "version": 1,
+      "parent": "iw-stormbreaker",
+      "child": "iw-stormbreaker-handle"
+    },
+    {
+      "id": "iw-stormbreaker-recovery",
+      "type": "recovery",
+      "description": "Thor recovers after receiving the completed weapon.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "thor-odinson",
+        "iw-stormbreaker"
+      ],
+      "follows": [
+        "iw-stormbreaker-assembly"
+      ]
+    },
+    {
+      "id": "iw-thor-earth-journey",
+      "type": "journey",
+      "description": "Thor, Rocket and the younger Groot travel to Wakanda using Stormbreaker.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "gotg-potted-sapling",
+        "iw-stormbreaker",
+        "bifrost"
+      ],
+      "follows": [
+        "iw-stormbreaker-recovery"
+      ]
+    }
+  ]
+}

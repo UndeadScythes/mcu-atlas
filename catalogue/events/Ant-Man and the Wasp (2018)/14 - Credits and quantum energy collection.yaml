@@ -114,7 +114,11 @@
       "follows": [
         "amw-scott-second-entry"
       ],
-      "notes": "Cause and lifecycle status deferred to overlapping production."
+      "notes": "Observed in Ant-Man and the Wasp; linked to the Snap by cross-production reconciliation. No terminal lifecycle assertion.",
+      "causedBy": [
+        "iw-snap"
+      ],
+      "relationshipEvidence": "inferred"
     },
     {
       "id": "amw-hope-disintegration",
@@ -129,7 +133,11 @@
       "follows": [
         "amw-scott-second-entry"
       ],
-      "notes": "Cause and lifecycle status deferred to overlapping production."
+      "notes": "Observed in Ant-Man and the Wasp; linked to the Snap by cross-production reconciliation. No terminal lifecycle assertion.",
+      "causedBy": [
+        "iw-snap"
+      ],
+      "relationshipEvidence": "inferred"
     },
     {
       "id": "amw-janet-disintegration",
@@ -144,7 +152,11 @@
       "follows": [
         "amw-scott-second-entry"
       ],
-      "notes": "Cause and lifecycle status deferred to overlapping production."
+      "notes": "Observed in Ant-Man and the Wasp; linked to the Snap by cross-production reconciliation. No terminal lifecycle assertion.",
+      "causedBy": [
+        "iw-snap"
+      ],
+      "relationshipEvidence": "inferred"
     },
     {
       "id": "amw-scott-stranding",

@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "iw-maw-ship-crash",
+      "type": "accident",
+      "description": "The ring ship makes a destructive landing on Titan.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "iw-maw-ship",
+        "tony-stark",
+        "peter-parker",
+        "stephen-strange"
+      ],
+      "follows": [
+        "iw-titan-destination"
+      ]
+    },
+    {
+      "id": "iw-titan-guardian-arrival",
+      "type": "arrival",
+      "description": "Quill's group reaches Titan to meet Nebula.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "peter-quill",
+        "drax",
+        "mantis",
+        "iw-benatar"
+      ],
+      "follows": [
+        "iw-nebula-message"
+      ]
+    },
+    {
+      "id": "iw-titan-misunderstanding",
+      "type": "combat",
+      "description": "The groups initially mistake each other for enemies.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "peter-quill",
+        "drax",
+        "mantis",
+        "tony-stark",
+        "peter-parker",
+        "stephen-strange"
+      ],
+      "follows": [
+        "iw-maw-ship-crash",
+        "iw-titan-guardian-arrival"
+      ]
+    },
+    {
+      "id": "iw-titan-alliance",
+      "type": "agreement",
+      "description": "They recognise their common enemy and agree to cooperate.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "peter-quill",
+        "drax",
+        "mantis",
+        "tony-stark",
+        "peter-parker",
+        "stephen-strange"
+      ],
+      "follows": [
+        "iw-titan-misunderstanding"
+      ]
+    },
+    {
+      "id": "iw-titan-plan",
+      "type": "planning",
+      "description": "They formulate a plan to remove Thanos's gauntlet.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "peter-quill",
+        "drax",
+        "mantis",
+        "tony-stark",
+        "peter-parker",
+        "stephen-strange",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-titan-alliance"
+      ]
+    },
+    {
+      "id": "iw-strange-futures",
+      "type": "vision",
+      "description": "Strange examines possible outcomes using the Time Stone and reports finding only one victory among those considered.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "stephen-strange",
+        "time-stone",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "iw-titan-alliance"
+      ]
+    }
+  ]
+}

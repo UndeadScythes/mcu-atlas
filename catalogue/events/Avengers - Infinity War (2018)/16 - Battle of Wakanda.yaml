@@ -1,0 +1,225 @@
+{
+  "events": [
+    {
+      "id": "iw-wakanda-invasion",
+      "type": "attack",
+      "description": "Invading vessels land and their troops assault Wakanda's defences.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "iw-invasion-vessels",
+        "iw-outriders",
+        "iw-wakanda-barrier",
+        "iw-children-of-thanos"
+      ],
+      "follows": [
+        "iw-wakanda-mobilisation"
+      ]
+    },
+    {
+      "id": "iw-wakanda-parley",
+      "type": "meeting",
+      "description": "Rogers and T'Challa confront Proxima and Cull across the perimeter.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "steve-rogers",
+        "tchalla",
+        "iw-proxima-midnight",
+        "iw-cull-obsidian"
+      ],
+      "follows": [
+        "iw-wakanda-invasion"
+      ]
+    },
+    {
+      "id": "iw-barrier-assault",
+      "type": "attack",
+      "description": "The invading creatures attempt to pass through the barrier.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "iw-outriders",
+        "iw-wakanda-barrier"
+      ],
+      "follows": [
+        "iw-wakanda-parley"
+      ]
+    },
+    {
+      "id": "iw-barrier-opening",
+      "type": "intervention",
+      "description": "The defenders open a sector to draw attackers into an engagement.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "tchalla",
+        "steve-rogers",
+        "iw-wakanda-barrier"
+      ],
+      "follows": [
+        "iw-barrier-assault"
+      ]
+    },
+    {
+      "id": "iw-wakanda-combat",
+      "type": "combat",
+      "description": "The defenders engage the invading force.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "tchalla",
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "james-rhodes",
+        "bruce-banner",
+        "bucky-barnes",
+        "okoye",
+        "mbaku",
+        "iw-outriders"
+      ],
+      "follows": [
+        "iw-barrier-opening"
+      ]
+    },
+    {
+      "id": "iw-thor-wakanda-arrival",
+      "type": "arrival",
+      "description": "Thor, Rocket and the younger Groot arrive and join the defence.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "gotg-potted-sapling",
+        "iw-stormbreaker"
+      ],
+      "follows": [
+        "iw-thor-earth-journey",
+        "iw-wakanda-combat"
+      ]
+    },
+    {
+      "id": "iw-threshers-attack",
+      "type": "attack",
+      "description": "Enemy machines threaten the defenders.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "iw-outriders",
+        "wanda-maximoff",
+        "natasha-romanoff",
+        "okoye"
+      ],
+      "follows": [
+        "iw-wakanda-combat"
+      ]
+    },
+    {
+      "id": "iw-wanda-intervention",
+      "type": "intervention",
+      "description": "Wanda leaves Vision's protection to intervene against the machines.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "iw-threshers-attack"
+      ]
+    },
+    {
+      "id": "iw-corvus-lab-attack",
+      "type": "attack",
+      "description": "Corvus attacks the laboratory while Vision is vulnerable.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "bp-lab",
+      "participants": [
+        "iw-corvus-glaive",
+        "vision",
+        "shuri",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-wanda-intervention",
+        "iw-stone-surgery"
+      ]
+    },
+    {
+      "id": "iw-vision-lab-escape",
+      "type": "escape",
+      "description": "Vision fights Corvus and leaves the laboratory.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "vision",
+        "iw-corvus-glaive"
+      ],
+      "follows": [
+        "iw-corvus-lab-attack"
+      ]
+    },
+    {
+      "id": "iw-proxima-death",
+      "type": "death",
+      "description": "Wanda defeats Proxima by throwing her into an enemy machine.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "wanda-maximoff",
+        "iw-proxima-midnight",
+        "natasha-romanoff",
+        "okoye"
+      ],
+      "follows": [
+        "iw-wanda-intervention"
+      ]
+    },
+    {
+      "id": "iw-cull-death",
+      "type": "death",
+      "description": "Banner defeats Cull by sending him into the barrier.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "bruce-banner",
+        "iw-hulkbuster",
+        "iw-cull-obsidian",
+        "iw-wakanda-barrier"
+      ],
+      "follows": [
+        "iw-wakanda-combat"
+      ]
+    },
+    {
+      "id": "iw-corvus-death",
+      "type": "death",
+      "description": "Vision kills Corvus while saving Rogers.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "vision",
+        "iw-corvus-glaive",
+        "steve-rogers"
+      ],
+      "follows": [
+        "iw-vision-lab-escape"
+      ]
+    }
+  ]
+}

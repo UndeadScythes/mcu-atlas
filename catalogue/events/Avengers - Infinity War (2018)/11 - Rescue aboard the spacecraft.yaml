@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "id": "iw-maw-torture",
+      "type": "torture",
+      "description": "Maw attempts to force Strange to release the protected Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-maw-ship",
+      "participants": [
+        "iw-ebony-maw",
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "follows": [
+        "iw-strange-capture"
+      ]
+    },
+    {
+      "id": "iw-stark-parker-reunion",
+      "type": "meeting",
+      "description": "Stark discovers Peter still aboard the ship.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-maw-ship",
+      "participants": [
+        "tony-stark",
+        "peter-parker"
+      ],
+      "follows": [
+        "iw-parker-stowaway"
+      ]
+    },
+    {
+      "id": "iw-maw-rescue-plan",
+      "type": "planning",
+      "description": "Peter proposes rescuing Strange by breaching the ship's hull.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-maw-ship",
+      "participants": [
+        "peter-parker",
+        "tony-stark"
+      ],
+      "follows": [
+        "iw-stark-parker-reunion"
+      ]
+    },
+    {
+      "id": "iw-maw-ejection",
+      "type": "attack",
+      "description": "Stark breaches the hull and Maw is expelled into space.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-maw-ship",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "iw-ebony-maw"
+      ],
+      "follows": [
+        "iw-maw-rescue-plan",
+        "iw-maw-torture"
+      ]
+    },
+    {
+      "id": "iw-maw-death",
+      "type": "death",
+      "description": "Maw dies after exposure to space.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "iw-ebony-maw"
+      ],
+      "follows": [
+        "iw-maw-ejection"
+      ]
+    },
+    {
+      "id": "iw-strange-rescue",
+      "type": "rescue",
+      "description": "Peter and Stark secure Strange and prevent his ejection.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-maw-ship",
+      "participants": [
+        "peter-parker",
+        "tony-stark",
+        "stephen-strange"
+      ],
+      "follows": [
+        "iw-maw-ejection"
+      ]
+    },
+    {
+      "id": "iw-titan-destination",
+      "type": "decision",
+      "description": "Stark persuades Strange to continue toward Thanos.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-maw-ship",
+      "participants": [
+        "tony-stark",
+        "stephen-strange",
+        "peter-parker"
+      ],
+      "follows": [
+        "iw-strange-rescue"
+      ]
+    },
+    {
+      "id": "iw-parker-avenger",
+      "type": "appointment",
+      "description": "Stark acknowledges Peter as an Avenger.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-maw-ship",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "avengers"
+      ],
+      "follows": [
+        "iw-titan-destination"
+      ]
+    }
+  ]
+}

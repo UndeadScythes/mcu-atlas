@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "id": "iw-vision-warning",
+      "type": "manifestation",
+      "description": "Vision experiences an unexplained disturbance associated with the Mind Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-edinburgh",
+      "participants": [
+        "vision",
+        "mind-stone",
+        "wanda-maximoff"
+      ]
+    },
+    {
+      "id": "iw-wanda-vision-discussion",
+      "type": "discussion",
+      "description": "Wanda and Vision consider staying together.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-edinburgh",
+      "participants": [
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "iw-vision-warning"
+      ]
+    },
+    {
+      "id": "iw-edinburgh-ambush",
+      "type": "attack",
+      "description": "Corvus and Proxima ambush the pair and injure Vision.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-edinburgh",
+      "participants": [
+        "iw-corvus-glaive",
+        "iw-proxima-midnight",
+        "vision",
+        "wanda-maximoff",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-wanda-vision-discussion"
+      ]
+    },
+    {
+      "id": "iw-vision-defence",
+      "type": "combat",
+      "description": "Wanda defends Vision against the attackers.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-edinburgh",
+      "participants": [
+        "wanda-maximoff",
+        "vision",
+        "iw-corvus-glaive",
+        "iw-proxima-midnight"
+      ],
+      "follows": [
+        "iw-edinburgh-ambush"
+      ]
+    },
+    {
+      "id": "iw-rogers-intervention",
+      "type": "combat",
+      "description": "Rogers, Romanoff and Wilson arrive and drive off the attackers.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-edinburgh",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "iw-corvus-glaive",
+        "iw-proxima-midnight"
+      ],
+      "follows": [
+        "iw-vision-defence"
+      ]
+    },
+    {
+      "id": "iw-edinburgh-escape",
+      "type": "departure",
+      "description": "The rescuers leave with Wanda and Vision.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-edinburgh",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "iw-rogers-intervention"
+      ]
+    }
+  ]
+}

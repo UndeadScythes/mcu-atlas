@@ -1,0 +1,253 @@
+{
+  "events": [
+    {
+      "id": "iw-barnes-disintegration",
+      "type": "disappearance",
+      "description": "Barnes disintegrates in front of Rogers.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "bucky-barnes",
+        "steve-rogers"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-tchalla-disintegration",
+      "type": "disappearance",
+      "description": "T'Challa disintegrates while helping Okoye.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "tchalla",
+        "okoye"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-groot-disintegration",
+      "type": "disappearance",
+      "description": "The younger Groot disintegrates in Rocket's presence.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "gotg-potted-sapling",
+        "rocket"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-wanda-disintegration",
+      "type": "disappearance",
+      "description": "Wanda disintegrates near Vision's body.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-wilson-disintegration",
+      "type": "disappearance",
+      "description": "Wilson disintegrates on the battlefield.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "sam-wilson"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-wakanda-aftermath",
+      "type": "reaction",
+      "description": "The remaining defenders confront the losses and Vision's body.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "steve-rogers",
+        "thor-odinson",
+        "natasha-romanoff",
+        "bruce-banner",
+        "james-rhodes",
+        "rocket",
+        "okoye",
+        "mbaku",
+        "vision"
+      ],
+      "follows": [
+        "iw-barnes-disintegration",
+        "iw-tchalla-disintegration",
+        "iw-groot-disintegration",
+        "iw-wanda-disintegration",
+        "iw-wilson-disintegration"
+      ]
+    },
+    {
+      "id": "iw-mantis-disintegration",
+      "type": "disappearance",
+      "description": "Mantis disintegrates on Titan.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "mantis"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-drax-disintegration",
+      "type": "disappearance",
+      "description": "Drax disintegrates on Titan.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "drax"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-quill-disintegration",
+      "type": "disappearance",
+      "description": "Quill disintegrates on Titan.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "peter-quill"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-strange-disintegration",
+      "type": "disappearance",
+      "description": "Strange disintegrates after addressing Stark.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "stephen-strange",
+        "tony-stark"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-parker-disintegration",
+      "type": "disappearance",
+      "description": "Peter disintegrates while Stark tries to comfort him.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "peter-parker",
+        "tony-stark"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "causedBy": [
+        "iw-snap"
+      ]
+    },
+    {
+      "id": "iw-titan-aftermath",
+      "type": "reaction",
+      "description": "Stark and Nebula remain on Titan after the others vanish.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "tony-stark",
+        "nebula"
+      ],
+      "follows": [
+        "iw-mantis-disintegration",
+        "iw-drax-disintegration",
+        "iw-quill-disintegration",
+        "iw-strange-disintegration",
+        "iw-parker-disintegration"
+      ]
+    },
+    {
+      "id": "iw-retreat-arrival",
+      "type": "arrival",
+      "description": "Thanos is shown at a rural retreat after leaving Wakanda.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "iw-thanos-retreat",
+      "participants": [
+        "thanos"
+      ],
+      "follows": [
+        "iw-thanos-escape"
+      ]
+    },
+    {
+      "id": "iw-thanos-rest",
+      "type": "activity",
+      "description": "Thanos rests and looks out over the landscape.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "iw-thanos-retreat",
+      "participants": [
+        "thanos"
+      ],
+      "follows": [
+        "iw-retreat-arrival"
+      ]
+    }
+  ]
+}

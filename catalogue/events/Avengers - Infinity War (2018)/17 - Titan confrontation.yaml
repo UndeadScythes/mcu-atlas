@@ -1,0 +1,294 @@
+{
+  "events": [
+    {
+      "id": "iw-thanos-titan-arrival",
+      "type": "arrival",
+      "description": "Thanos arrives on his former homeworld.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos"
+      ],
+      "follows": [
+        "iw-soul-installation"
+      ]
+    },
+    {
+      "id": "iw-titan-history-account",
+      "type": "account",
+      "description": "Thanos describes Titan's collapse and his rejected population proposal.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos",
+        "stephen-strange"
+      ],
+      "follows": [
+        "iw-thanos-titan-arrival"
+      ]
+    },
+    {
+      "id": "iw-titan-combat",
+      "type": "combat",
+      "description": "The allies engage Thanos.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos",
+        "stephen-strange",
+        "tony-stark",
+        "peter-parker",
+        "peter-quill",
+        "drax",
+        "mantis"
+      ],
+      "follows": [
+        "iw-titan-history-account",
+        "iw-titan-plan"
+      ]
+    },
+    {
+      "id": "iw-nebula-titan-arrival",
+      "type": "arrival",
+      "description": "Nebula joins the fight on Titan.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "nebula",
+        "thanos"
+      ],
+      "follows": [
+        "iw-nebula-escape",
+        "iw-titan-combat"
+      ]
+    },
+    {
+      "id": "iw-gauntlet-restraint",
+      "type": "intervention",
+      "description": "The allies restrain Thanos and try unsuccessfully to remove the gauntlet.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos",
+        "mantis",
+        "peter-parker",
+        "tony-stark",
+        "peter-quill",
+        "drax",
+        "stephen-strange",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-titan-combat"
+      ],
+      "notes": "Unsuccessful removal; no decoupling asserted."
+    },
+    {
+      "id": "iw-gamora-death-discovery",
+      "type": "disclosure",
+      "description": "Nebula and Quill realise Thanos killed Gamora to obtain the Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "nebula",
+        "peter-quill",
+        "thanos",
+        "gamora",
+        "soul-stone"
+      ],
+      "follows": [
+        "iw-gauntlet-restraint",
+        "iw-gamora-death"
+      ]
+    },
+    {
+      "id": "iw-quill-interference",
+      "type": "intervention",
+      "description": "Quill strikes Thanos after learning about Gamora, disrupting the restraint.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "peter-quill",
+        "thanos",
+        "mantis"
+      ],
+      "follows": [
+        "iw-gamora-death-discovery"
+      ]
+    },
+    {
+      "id": "iw-gauntlet-recovery",
+      "type": "recovery",
+      "description": "Thanos breaks free before the gauntlet can be removed.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-quill-interference"
+      ]
+    },
+    {
+      "id": "iw-moon-attack",
+      "type": "attack",
+      "description": "Thanos hurls celestial debris at the battlefield.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-gauntlet-recovery"
+      ]
+    },
+    {
+      "id": "iw-strange-duel",
+      "type": "combat",
+      "description": "Strange confronts Thanos with magic.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "stephen-strange",
+        "thanos"
+      ],
+      "follows": [
+        "iw-gauntlet-recovery"
+      ]
+    },
+    {
+      "id": "iw-eye-decoy",
+      "type": "discovery",
+      "description": "Thanos discovers the Eye he seizes does not contain the Time Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos",
+        "stephen-strange",
+        "eye-of-agamotto",
+        "time-stone"
+      ],
+      "follows": [
+        "iw-strange-duel"
+      ]
+    },
+    {
+      "id": "iw-stark-duel",
+      "type": "combat",
+      "description": "Stark fights Thanos and is gravely wounded.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "tony-stark",
+        "thanos",
+        "iw-nanotech-armour"
+      ],
+      "follows": [
+        "iw-gauntlet-recovery"
+      ]
+    },
+    {
+      "id": "iw-strange-bargain",
+      "type": "agreement",
+      "description": "Strange offers the Time Stone in exchange for Stark's life.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "stephen-strange",
+        "thanos",
+        "tony-stark",
+        "time-stone"
+      ],
+      "follows": [
+        "iw-stark-duel"
+      ]
+    },
+    {
+      "id": "iw-time-removal",
+      "type": "decoupling",
+      "description": "The Time Stone is no longer within the Eye by the time Strange produces it separately.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "time-stone",
+        "eye-of-agamotto",
+        "stephen-strange"
+      ],
+      "follows": [
+        "ds-stone-containment"
+      ],
+      "notes": "Earlier containment observation retained; exact removal moment and intervening custody unknown.",
+      "version": 1,
+      "parent": "eye-of-agamotto",
+      "child": "time-stone"
+    },
+    {
+      "id": "iw-time-transfer",
+      "type": "transfer",
+      "description": "Strange surrenders the Time Stone to Thanos.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "stephen-strange",
+        "thanos",
+        "time-stone"
+      ],
+      "follows": [
+        "iw-strange-bargain",
+        "iw-time-removal"
+      ]
+    },
+    {
+      "id": "iw-time-installation",
+      "type": "combination",
+      "description": "Thanos seats the Time Stone in his gauntlet.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos",
+        "time-stone",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-time-transfer",
+        "iw-soul-installation"
+      ],
+      "version": 1,
+      "parent": "aou-thanos-gauntlet",
+      "child": "time-stone"
+    },
+    {
+      "id": "iw-thanos-titan-departure",
+      "type": "departure",
+      "description": "Thanos leaves Titan using the gauntlet.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-titan",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-time-installation"
+      ]
+    }
+  ]
+}

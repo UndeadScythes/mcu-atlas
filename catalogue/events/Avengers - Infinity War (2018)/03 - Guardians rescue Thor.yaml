@@ -1,0 +1,148 @@
+{
+  "events": [
+    {
+      "id": "iw-guardians-distress-response",
+      "type": "journey",
+      "description": "The Guardians respond to the distress transmission.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "iw-benatar"
+      ],
+      "follows": [
+        "iw-distress"
+      ]
+    },
+    {
+      "id": "iw-thor-recovery",
+      "type": "rescue",
+      "description": "The Guardians recover Thor from space.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "thor-odinson",
+        "peter-quill",
+        "gamora",
+        "rocket",
+        "drax",
+        "mantis",
+        "gotg-potted-sapling"
+      ],
+      "follows": [
+        "iw-guardians-distress-response",
+        "iw-thor-drifting"
+      ]
+    },
+    {
+      "id": "iw-thor-awakening",
+      "type": "recovery",
+      "description": "Mantis awakens Thor.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "thor-odinson",
+        "mantis"
+      ],
+      "follows": [
+        "iw-thor-recovery"
+      ]
+    },
+    {
+      "id": "iw-thanos-threat-explanation",
+      "type": "discussion",
+      "description": "Thor and Gamora explain Thanos's objective and the danger of the Stones.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "thor-odinson",
+        "gamora",
+        "peter-quill",
+        "rocket",
+        "thanos"
+      ],
+      "follows": [
+        "iw-thor-awakening"
+      ]
+    },
+    {
+      "id": "iw-stone-custody-account",
+      "type": "account",
+      "description": "Thor describes the Power and Space Stone seizures and other known Stone custody.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "thor-odinson",
+        "power-stone",
+        "space-stone",
+        "reality-stone",
+        "mind-stone",
+        "time-stone",
+        "soul-stone"
+      ],
+      "follows": [
+        "iw-thanos-threat-explanation"
+      ]
+    },
+    {
+      "id": "iw-guardian-division",
+      "type": "decision",
+      "description": "The group divides between Knowhere and Nidavellir.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "mantis",
+        "rocket",
+        "gotg-potted-sapling",
+        "thor-odinson"
+      ],
+      "follows": [
+        "iw-stone-custody-account"
+      ]
+    },
+    {
+      "id": "iw-nidavellir-departure",
+      "type": "journey",
+      "description": "Thor, Rocket and the younger Groot depart in the auxiliary craft.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "gotg-potted-sapling",
+        "iw-guardian-pod"
+      ],
+      "follows": [
+        "iw-guardian-division"
+      ]
+    },
+    {
+      "id": "iw-knowhere-departure",
+      "type": "journey",
+      "description": "Quill's group heads for Knowhere.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "mantis",
+        "iw-benatar"
+      ],
+      "follows": [
+        "iw-guardian-division"
+      ]
+    }
+  ]
+}

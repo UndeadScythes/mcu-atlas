@@ -1,0 +1,191 @@
+{
+  "events": [
+    {
+      "id": "iw-gamora-promise",
+      "type": "agreement",
+      "description": "Gamora asks Quill to kill her if Thanos captures her; Quill reluctantly agrees.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-benatar",
+      "participants": [
+        "gamora",
+        "peter-quill"
+      ],
+      "follows": [
+        "iw-knowhere-departure"
+      ]
+    },
+    {
+      "id": "iw-knowhere-arrival",
+      "type": "arrival",
+      "description": "Quill's group reaches Knowhere.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "drax",
+        "mantis",
+        "iw-benatar"
+      ],
+      "follows": [
+        "iw-gamora-promise"
+      ]
+    },
+    {
+      "id": "iw-reality-acquisition",
+      "type": "acquisition",
+      "description": "Thanos obtains the Reality Stone before exposing his deception.",
+      "evidence": "inferred",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "thanos",
+        "reality-stone",
+        "taneleer-tivan"
+      ],
+      "follows": [
+        "tdw-aether-collector-transfer"
+      ],
+      "notes": "Exact extraction, Collector's fate and container continuity unknown."
+    },
+    {
+      "id": "iw-reality-installation",
+      "type": "combination",
+      "description": "The Reality Stone is mounted in the gauntlet by the confrontation.",
+      "evidence": "inferred",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "thanos",
+        "reality-stone",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-reality-acquisition",
+        "iw-space-installation"
+      ],
+      "version": 1,
+      "parent": "aou-thanos-gauntlet",
+      "child": "reality-stone",
+      "notes": "The Aether is the same Reality Stone; previous container separation and physical change unknown."
+    },
+    {
+      "id": "iw-collector-illusion",
+      "type": "illusion",
+      "description": "Thanos presents a deceptive scene involving the Collector.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "thanos",
+        "taneleer-tivan",
+        "reality-stone"
+      ],
+      "follows": [
+        "iw-reality-installation"
+      ]
+    },
+    {
+      "id": "iw-gamora-apparent-killing",
+      "type": "illusion",
+      "description": "Gamora appears to kill Thanos within the deceptive scene.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "gamora",
+        "thanos",
+        "reality-stone"
+      ],
+      "follows": [
+        "iw-collector-illusion"
+      ]
+    },
+    {
+      "id": "iw-knowhere-revelation",
+      "type": "revelation",
+      "description": "Thanos dispels the illusion, revealing the damaged settlement.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "thanos",
+        "reality-stone",
+        "gamora",
+        "peter-quill",
+        "drax",
+        "mantis"
+      ],
+      "follows": [
+        "iw-gamora-apparent-killing"
+      ]
+    },
+    {
+      "id": "iw-guardian-alteration",
+      "type": "transformation",
+      "description": "Thanos temporarily alters Drax and Mantis using the Reality Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "thanos",
+        "reality-stone",
+        "drax",
+        "mantis"
+      ],
+      "follows": [
+        "iw-knowhere-revelation"
+      ]
+    },
+    {
+      "id": "iw-quill-promise-attempt",
+      "type": "attack",
+      "description": "Quill attempts to fulfil his promise, but Thanos alters the effect of his weapon.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "peter-quill",
+        "gamora",
+        "thanos",
+        "reality-stone"
+      ],
+      "follows": [
+        "iw-knowhere-revelation"
+      ]
+    },
+    {
+      "id": "iw-gamora-capture",
+      "type": "imprisonment",
+      "description": "Thanos takes Gamora away.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "thanos",
+        "gamora"
+      ],
+      "follows": [
+        "iw-quill-promise-attempt"
+      ]
+    },
+    {
+      "id": "iw-guardian-restoration",
+      "type": "restoration",
+      "description": "Drax and Mantis return to their usual forms.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "knowhere",
+      "participants": [
+        "drax",
+        "mantis"
+      ],
+      "follows": [
+        "iw-guardian-alteration",
+        "iw-gamora-capture"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "id": "iw-gamora-world-attack",
+      "type": "attack",
+      "description": "Thanos's forces invade Gamora's homeworld.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "iw-gamora-homeworld",
+      "participants": [
+        "thanos",
+        "gamora"
+      ]
+    },
+    {
+      "id": "iw-gamora-separation",
+      "type": "separation",
+      "description": "Young Gamora is separated from her mother.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "iw-gamora-homeworld",
+      "participants": [
+        "gamora"
+      ],
+      "follows": [
+        "iw-gamora-world-attack"
+      ]
+    },
+    {
+      "id": "iw-gamora-thanos-meeting",
+      "type": "meeting",
+      "description": "Thanos meets Gamora and gives her a knife.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "iw-gamora-homeworld",
+      "participants": [
+        "gamora",
+        "thanos",
+        "iw-gamora-knife"
+      ],
+      "follows": [
+        "iw-gamora-separation"
+      ]
+    },
+    {
+      "id": "iw-gamora-world-killings",
+      "type": "attack",
+      "description": "Thanos's forces kill inhabitants while he distracts Gamora.",
+      "evidence": "observed",
+      "time": "unknown",
+      "location": "iw-gamora-homeworld",
+      "participants": [
+        "thanos",
+        "gamora"
+      ],
+      "follows": [
+        "iw-gamora-thanos-meeting"
+      ]
+    },
+    {
+      "id": "iw-gamora-adoption",
+      "type": "adoption",
+      "description": "Thanos takes Gamora into his family as established by their later relationship.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "iw-gamora-homeworld",
+      "participants": [
+        "thanos",
+        "gamora"
+      ],
+      "follows": [
+        "iw-gamora-thanos-meeting"
+      ]
+    }
+  ]
+}

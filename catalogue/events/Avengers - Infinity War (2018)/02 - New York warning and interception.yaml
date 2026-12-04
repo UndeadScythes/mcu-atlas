@@ -1,0 +1,342 @@
+{
+  "events": [
+    {
+      "id": "iw-banner-arrival",
+      "type": "arrival",
+      "description": "Banner crashes into the New York Sanctum and returns to human form.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-sanctum",
+      "participants": [
+        "bruce-banner",
+        "stephen-strange",
+        "wong"
+      ],
+      "follows": [
+        "iw-heimdall-bifrost"
+      ]
+    },
+    {
+      "id": "iw-banner-warning",
+      "type": "warning",
+      "description": "Banner warns the sorcerers that Thanos is coming.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-sanctum",
+      "participants": [
+        "bruce-banner",
+        "stephen-strange",
+        "wong",
+        "thanos"
+      ],
+      "follows": [
+        "iw-banner-arrival"
+      ]
+    },
+    {
+      "id": "iw-park-discussion",
+      "type": "discussion",
+      "description": "Stark and Potts discuss their prospective family.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "central-park",
+      "participants": [
+        "tony-stark",
+        "pepper-potts"
+      ]
+    },
+    {
+      "id": "iw-strange-recruitment",
+      "type": "meeting",
+      "description": "Strange interrupts the couple and asks Stark to come with him.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "central-park",
+      "participants": [
+        "tony-stark",
+        "pepper-potts",
+        "stephen-strange"
+      ],
+      "follows": [
+        "iw-park-discussion",
+        "iw-banner-warning"
+      ]
+    },
+    {
+      "id": "iw-banner-stark-reunion",
+      "type": "meeting",
+      "description": "Banner and Stark reunite at the Sanctum.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-sanctum",
+      "participants": [
+        "bruce-banner",
+        "tony-stark",
+        "stephen-strange",
+        "wong"
+      ],
+      "follows": [
+        "iw-strange-recruitment"
+      ]
+    },
+    {
+      "id": "iw-stone-history-account",
+      "type": "account",
+      "description": "The sorcerers describe the origin and powers of the six Stones.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-sanctum",
+      "participants": [
+        "wong",
+        "stephen-strange",
+        "bruce-banner",
+        "tony-stark",
+        "space-stone",
+        "mind-stone",
+        "power-stone",
+        "reality-stone",
+        "soul-stone",
+        "time-stone"
+      ],
+      "follows": [
+        "iw-banner-stark-reunion"
+      ]
+    },
+    {
+      "id": "iw-vision-location-discussion",
+      "type": "discussion",
+      "description": "The group discusses finding Vision and protecting the Mind Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-sanctum",
+      "participants": [
+        "vision",
+        "mind-stone",
+        "tony-stark",
+        "bruce-banner",
+        "stephen-strange"
+      ],
+      "follows": [
+        "iw-stone-history-account"
+      ]
+    },
+    {
+      "id": "iw-maw-arrival",
+      "type": "arrival",
+      "description": "Maw and Cull arrive over New York.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "iw-maw-ship",
+        "iw-ebony-maw",
+        "iw-cull-obsidian"
+      ]
+    },
+    {
+      "id": "iw-parker-ship-sighting",
+      "type": "detection",
+      "description": "Peter spots the ship from his bus and leaves to intervene.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "iw-maw-ship"
+      ],
+      "follows": [
+        "iw-maw-arrival"
+      ]
+    },
+    {
+      "id": "iw-maw-demand",
+      "type": "demand",
+      "description": "Maw demands the Time Stone from Strange.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "iw-ebony-maw",
+        "stephen-strange",
+        "time-stone"
+      ],
+      "follows": [
+        "iw-maw-arrival"
+      ]
+    },
+    {
+      "id": "iw-banner-transformation-failure",
+      "type": "failure",
+      "description": "Banner fails to induce Hulk to emerge.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "bruce-banner"
+      ],
+      "follows": [
+        "iw-maw-demand"
+      ]
+    },
+    {
+      "id": "iw-new-york-combat",
+      "type": "combat",
+      "description": "Stark and the sorcerers fight the intruders.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "tony-stark",
+        "iw-nanotech-armour",
+        "stephen-strange",
+        "wong",
+        "iw-ebony-maw",
+        "iw-cull-obsidian"
+      ],
+      "follows": [
+        "iw-maw-demand"
+      ]
+    },
+    {
+      "id": "iw-parker-intervention",
+      "type": "intervention",
+      "description": "Peter joins the confrontation.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "peter-parker",
+        "cw-spider-man-stark-suit",
+        "tony-stark"
+      ],
+      "follows": [
+        "iw-new-york-combat"
+      ]
+    },
+    {
+      "id": "iw-cull-banishment",
+      "type": "journey",
+      "description": "Wong sends Cull through a portal and closes it on his arm.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "wong",
+        "iw-cull-obsidian"
+      ],
+      "follows": [
+        "iw-new-york-combat"
+      ]
+    },
+    {
+      "id": "iw-strange-capture",
+      "type": "imprisonment",
+      "description": "Maw subdues Strange and takes him toward the ship.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "stephen-strange",
+        "iw-ebony-maw",
+        "eye-of-agamotto"
+      ],
+      "follows": [
+        "iw-new-york-combat"
+      ]
+    },
+    {
+      "id": "iw-parker-pursuit",
+      "type": "pursuit",
+      "description": "Peter pursues Strange and is drawn upward.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "peter-parker",
+        "stephen-strange",
+        "iw-maw-ship"
+      ],
+      "follows": [
+        "iw-strange-capture"
+      ]
+    },
+    {
+      "id": "iw-iron-spider-deployment",
+      "type": "transfer",
+      "description": "Stark deploys the Iron Spider suit to protect Peter.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "tony-stark",
+        "peter-parker",
+        "smh-iron-spider-suit"
+      ],
+      "follows": [
+        "iw-parker-pursuit"
+      ]
+    },
+    {
+      "id": "iw-stark-pursuit",
+      "type": "journey",
+      "description": "Stark follows the ship into space.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "tony-stark",
+        "iw-maw-ship"
+      ],
+      "follows": [
+        "iw-strange-capture"
+      ]
+    },
+    {
+      "id": "iw-parker-stowaway",
+      "type": "entry",
+      "description": "Peter remains aboard the departing craft.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "peter-parker",
+        "iw-maw-ship"
+      ],
+      "follows": [
+        "iw-iron-spider-deployment"
+      ]
+    },
+    {
+      "id": "iw-banner-phone",
+      "type": "communication",
+      "description": "Banner uses Rogers's phone to seek help.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "bruce-banner",
+        "cw-rogers-phone",
+        "steve-rogers"
+      ],
+      "follows": [
+        "iw-stark-pursuit"
+      ]
+    },
+    {
+      "id": "iw-wong-sanctum-return",
+      "type": "departure",
+      "description": "Wong returns to protect the Sanctum.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "new-york-city",
+      "participants": [
+        "wong",
+        "new-york-sanctum"
+      ],
+      "follows": [
+        "iw-new-york-combat"
+      ]
+    }
+  ]
+}

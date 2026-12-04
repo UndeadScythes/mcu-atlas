@@ -1,0 +1,91 @@
+{
+  "events": [
+    {
+      "id": "iw-loki-tesseract-taking",
+      "type": "acquisition",
+      "description": "Loki obtains the Tesseract before Asgard's destruction, inferred from his later possession.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "rag-vault",
+      "participants": [
+        "loki",
+        "tesseract"
+      ],
+      "follows": [
+        "rag-loki-vault-entry"
+      ],
+      "notes": "Inferred from Loki seeing the cube in the vault and later possessing it. Exact taking not depicted."
+    },
+    {
+      "id": "iw-xandar-attack",
+      "type": "attack",
+      "description": "Thanos attacks Xandar according to Thor.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "xandar",
+      "participants": [
+        "thanos",
+        "xandar",
+        "nova-corps"
+      ],
+      "follows": [
+        "gotg-nova-stone-storage"
+      ],
+      "notes": "Thor places this about one week before his rescue."
+    },
+    {
+      "id": "iw-power-acquisition",
+      "type": "acquisition",
+      "description": "Thanos obtains the Power Stone from Xandar.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "xandar",
+      "participants": [
+        "thanos",
+        "power-stone"
+      ],
+      "follows": [
+        "iw-xandar-attack"
+      ]
+    },
+    {
+      "id": "iw-power-orb-removal",
+      "type": "decoupling",
+      "description": "The Power Stone leaves its previous Orb containment before its gauntlet installation.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "power-stone",
+        "power-stone-orb"
+      ],
+      "follows": [
+        "gotg-stone-recontainment"
+      ],
+      "notes": "Exact removal, actor, location and intervening custody unknown.",
+      "version": 1,
+      "parent": "power-stone-orb",
+      "child": "power-stone"
+    },
+    {
+      "id": "iw-power-installation",
+      "type": "combination",
+      "description": "The Power Stone is installed in the gauntlet before the refugee ship confrontation.",
+      "evidence": "inferred",
+      "time": "unknown",
+      "location": "unknown",
+      "participants": [
+        "thanos",
+        "power-stone",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-power-acquisition",
+        "iw-power-orb-removal"
+      ],
+      "version": 1,
+      "parent": "aou-thanos-gauntlet",
+      "child": "power-stone"
+    }
+  ]
+}

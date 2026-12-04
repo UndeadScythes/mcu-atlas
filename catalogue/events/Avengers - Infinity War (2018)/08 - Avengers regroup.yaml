@@ -1,0 +1,105 @@
+{
+  "events": [
+    {
+      "id": "iw-compound-arrival",
+      "type": "arrival",
+      "description": "Rogers's group arrives at the Avengers facility.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound",
+      "participants": [
+        "steve-rogers",
+        "natasha-romanoff",
+        "sam-wilson",
+        "wanda-maximoff",
+        "vision"
+      ],
+      "follows": [
+        "iw-edinburgh-escape"
+      ]
+    },
+    {
+      "id": "iw-ross-arrest-order",
+      "type": "order",
+      "description": "Ross demands the fugitives' arrest; Rhodes rejects the demand.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound",
+      "participants": [
+        "thaddeus-ross",
+        "james-rhodes",
+        "steve-rogers"
+      ],
+      "follows": [
+        "iw-compound-arrival"
+      ]
+    },
+    {
+      "id": "iw-banner-reunion",
+      "type": "meeting",
+      "description": "Banner reunites with the group.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound",
+      "participants": [
+        "bruce-banner",
+        "natasha-romanoff",
+        "steve-rogers",
+        "james-rhodes"
+      ],
+      "follows": [
+        "iw-compound-arrival",
+        "iw-banner-phone"
+      ]
+    },
+    {
+      "id": "iw-vision-sacrifice-proposal",
+      "type": "proposal",
+      "description": "Vision proposes destroying the Stone despite the cost to himself.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound",
+      "participants": [
+        "vision",
+        "mind-stone",
+        "wanda-maximoff",
+        "bruce-banner"
+      ],
+      "follows": [
+        "iw-banner-reunion"
+      ]
+    },
+    {
+      "id": "iw-stone-removal-hypothesis",
+      "type": "hypothesis",
+      "description": "Banner suggests Vision might survive removal of the Stone if other neural structures are preserved.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound",
+      "participants": [
+        "bruce-banner",
+        "vision",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-vision-sacrifice-proposal"
+      ]
+    },
+    {
+      "id": "iw-wakanda-decision",
+      "type": "decision",
+      "description": "Rogers proposes seeking assistance in Wakanda.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "avengers-compound",
+      "participants": [
+        "steve-rogers",
+        "vision",
+        "wanda-maximoff"
+      ],
+      "follows": [
+        "iw-stone-removal-hypothesis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "iw-gamora-meal",
+      "type": "meeting",
+      "description": "Thanos offers Gamora food and discusses their relationship.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-approaching-ship",
+      "participants": [
+        "thanos",
+        "gamora"
+      ],
+      "follows": [
+        "iw-gamora-capture"
+      ]
+    },
+    {
+      "id": "iw-nebula-captivity",
+      "type": "imprisonment",
+      "description": "Nebula is held in disassembled restraints aboard Thanos's ship.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-approaching-ship",
+      "participants": [
+        "nebula",
+        "thanos"
+      ]
+    },
+    {
+      "id": "iw-nebula-memory-evidence",
+      "type": "disclosure",
+      "description": "Thanos uses a recording from Nebula to establish that Gamora concealed knowledge of the Soul Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-approaching-ship",
+      "participants": [
+        "thanos",
+        "gamora",
+        "nebula",
+        "soul-stone"
+      ],
+      "follows": [
+        "iw-gamora-meal",
+        "iw-nebula-captivity"
+      ]
+    },
+    {
+      "id": "iw-nebula-torture",
+      "type": "torture",
+      "description": "Thanos inflicts suffering on Nebula to pressure Gamora.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-approaching-ship",
+      "participants": [
+        "thanos",
+        "nebula",
+        "gamora"
+      ],
+      "follows": [
+        "iw-nebula-memory-evidence"
+      ]
+    },
+    {
+      "id": "iw-vormir-disclosure",
+      "type": "disclosure",
+      "description": "Gamora discloses the Stone's location to stop Nebula's torture.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-approaching-ship",
+      "participants": [
+        "gamora",
+        "thanos",
+        "nebula",
+        "soul-stone",
+        "iw-vormir"
+      ],
+      "follows": [
+        "iw-nebula-torture"
+      ]
+    },
+    {
+      "id": "iw-nebula-escape",
+      "type": "escape",
+      "description": "Nebula frees herself and escapes confinement.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-approaching-ship",
+      "participants": [
+        "nebula"
+      ],
+      "follows": [
+        "iw-nebula-torture"
+      ]
+    },
+    {
+      "id": "iw-nebula-message",
+      "type": "communication",
+      "description": "Nebula directs the surviving Guardians to meet her on Titan.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-approaching-ship",
+      "participants": [
+        "nebula",
+        "mantis",
+        "iw-titan"
+      ],
+      "follows": [
+        "iw-nebula-escape"
+      ]
+    }
+  ]
+}

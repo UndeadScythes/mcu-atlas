@@ -1,0 +1,244 @@
+{
+  "events": [
+    {
+      "id": "iw-thanos-wakanda-arrival",
+      "type": "arrival",
+      "description": "Thanos reaches Wakanda.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-thanos-titan-departure"
+      ]
+    },
+    {
+      "id": "iw-vision-final-request",
+      "type": "request",
+      "description": "Vision asks Wanda to destroy the Mind Stone before Thanos reaches him.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "vision",
+        "wanda-maximoff",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-thanos-wakanda-arrival"
+      ]
+    },
+    {
+      "id": "iw-defenders-thanos-fight",
+      "type": "combat",
+      "description": "The defenders try unsuccessfully to stop Thanos from reaching Vision.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thanos",
+        "steve-rogers",
+        "bruce-banner",
+        "natasha-romanoff",
+        "sam-wilson",
+        "james-rhodes",
+        "tchalla",
+        "bucky-barnes",
+        "rocket",
+        "gotg-potted-sapling"
+      ],
+      "follows": [
+        "iw-thanos-wakanda-arrival"
+      ]
+    },
+    {
+      "id": "iw-mind-stone-first-destruction",
+      "type": "destruction",
+      "description": "Wanda destroys the Mind Stone while holding Thanos back.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "wanda-maximoff",
+        "vision",
+        "mind-stone",
+        "thanos"
+      ],
+      "follows": [
+        "iw-vision-final-request"
+      ],
+      "notes": "Locally reversed; not the Stone's terminal destruction. No persistent v1 dependency termination asserted at this temporary boundary."
+    },
+    {
+      "id": "iw-vision-first-death",
+      "type": "death",
+      "description": "Vision ceases functioning when Wanda destroys the Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "vision",
+        "wanda-maximoff",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-mind-stone-first-destruction"
+      ],
+      "notes": "Locally reversed; not Vision's final lifecycle reference.",
+      "causedBy": [
+        "iw-mind-stone-first-destruction"
+      ]
+    },
+    {
+      "id": "iw-vision-reversal",
+      "type": "restoration",
+      "description": "Thanos reverses the local destruction with the Time Stone, restoring Vision and the Mind Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thanos",
+        "time-stone",
+        "vision",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-vision-first-death"
+      ],
+      "notes": "Local reversal recorded at v0; no new branch, duplicate identity, reversed causal order or formal restoration semantics."
+    },
+    {
+      "id": "iw-mind-extraction",
+      "type": "decoupling",
+      "description": "Thanos tears the restored Mind Stone from Vision's forehead.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thanos",
+        "vision",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-vision-reversal",
+        "aou-mind-stone-insertion"
+      ],
+      "version": 1,
+      "parent": "vision",
+      "child": "mind-stone"
+    },
+    {
+      "id": "iw-vision-death",
+      "type": "death",
+      "description": "Vision dies after the Stone is removed.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "vision",
+        "thanos",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-mind-extraction"
+      ],
+      "causedBy": [
+        "iw-mind-extraction"
+      ]
+    },
+    {
+      "id": "iw-mind-installation",
+      "type": "combination",
+      "description": "Thanos installs the Mind Stone in the final gauntlet setting.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thanos",
+        "mind-stone",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-mind-extraction",
+        "iw-time-installation"
+      ],
+      "version": 1,
+      "parent": "aou-thanos-gauntlet",
+      "child": "mind-stone"
+    },
+    {
+      "id": "iw-thor-thanos-strike",
+      "type": "attack",
+      "description": "Thor wounds Thanos with Stormbreaker.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thor-odinson",
+        "thanos",
+        "iw-stormbreaker"
+      ],
+      "follows": [
+        "iw-mind-installation"
+      ]
+    },
+    {
+      "id": "iw-snap",
+      "type": "activation",
+      "description": "Thanos activates the six Stones together by snapping his fingers, causing widespread disintegration.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet",
+        "space-stone",
+        "mind-stone",
+        "power-stone",
+        "reality-stone",
+        "soul-stone",
+        "time-stone"
+      ],
+      "follows": [
+        "iw-thor-thanos-strike"
+      ],
+      "notes": "One originating occurrence; each individual disappearance is separate. No terminal lifecycle assertions or exact population count."
+    },
+    {
+      "id": "iw-snap-vision",
+      "type": "experience",
+      "description": "Thanos experiences an encounter with the image of Gamora as a child.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "thanos",
+        "gamora",
+        "soul-stone"
+      ],
+      "follows": [
+        "iw-snap"
+      ],
+      "notes": "No bodily journey, resurrected child or separate dimension asserted."
+    },
+    {
+      "id": "iw-thanos-escape",
+      "type": "departure",
+      "description": "Thanos departs after the activation.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-wakanda-battlefield",
+      "participants": [
+        "thanos",
+        "aou-thanos-gauntlet",
+        "thor-odinson"
+      ],
+      "follows": [
+        "iw-snap"
+      ]
+    }
+  ]
+}

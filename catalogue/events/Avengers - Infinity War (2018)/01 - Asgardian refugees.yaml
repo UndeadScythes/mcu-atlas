@@ -1,0 +1,296 @@
+{
+  "events": [
+    {
+      "id": "iw-distress",
+      "type": "communication",
+      "description": "The damaged refugee vessel broadcasts a distress appeal.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "rag-statesman",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "rag-ship-encounter"
+      ]
+    },
+    {
+      "id": "iw-refugee-assault",
+      "type": "attack",
+      "description": "Thanos and his followers overwhelm the refugee vessel.",
+      "evidence": "inferred",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "thanos",
+        "rag-statesman",
+        "rag-asgard-refugees",
+        "iw-children-of-thanos"
+      ],
+      "follows": [
+        "rag-ship-encounter"
+      ]
+    },
+    {
+      "id": "iw-thor-capture",
+      "type": "imprisonment",
+      "description": "Thor is restrained by Thanos.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "thor-odinson",
+        "thanos"
+      ],
+      "follows": [
+        "iw-refugee-assault"
+      ]
+    },
+    {
+      "id": "iw-maw-address",
+      "type": "declaration",
+      "description": "Maw addresses the defeated refugees.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "iw-ebony-maw",
+        "rag-asgard-refugees"
+      ],
+      "follows": [
+        "iw-refugee-assault"
+      ]
+    },
+    {
+      "id": "iw-loki-tesseract-demand",
+      "type": "demand",
+      "description": "Thanos threatens Thor to obtain the Tesseract.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "thanos",
+        "thor-odinson",
+        "loki",
+        "tesseract"
+      ],
+      "follows": [
+        "iw-thor-capture"
+      ]
+    },
+    {
+      "id": "iw-loki-tesseract-reveal",
+      "type": "disclosure",
+      "description": "Loki produces the Tesseract.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "loki",
+        "tesseract",
+        "thanos"
+      ],
+      "follows": [
+        "iw-loki-tesseract-demand",
+        "iw-loki-tesseract-taking"
+      ]
+    },
+    {
+      "id": "iw-hulk-attack",
+      "type": "combat",
+      "description": "Hulk attacks Thanos and is defeated.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "bruce-banner",
+        "thanos"
+      ],
+      "follows": [
+        "iw-loki-tesseract-reveal"
+      ]
+    },
+    {
+      "id": "iw-heimdall-bifrost",
+      "type": "journey",
+      "description": "Heimdall sends Hulk to Earth through the Bifrost.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "heimdall",
+        "bruce-banner",
+        "bifrost"
+      ],
+      "follows": [
+        "iw-hulk-attack"
+      ]
+    },
+    {
+      "id": "iw-heimdall-death",
+      "type": "death",
+      "description": "Thanos kills Heimdall.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "heimdall",
+        "thanos"
+      ],
+      "follows": [
+        "iw-heimdall-bifrost"
+      ]
+    },
+    {
+      "id": "iw-tesseract-transfer",
+      "type": "transfer",
+      "description": "Maw presents the Tesseract to Thanos.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "iw-ebony-maw",
+        "thanos",
+        "tesseract"
+      ],
+      "follows": [
+        "iw-heimdall-death"
+      ]
+    },
+    {
+      "id": "iw-space-extraction",
+      "type": "decoupling",
+      "description": "Thanos crushes the cube and extracts the Space Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "thanos",
+        "tesseract",
+        "space-stone"
+      ],
+      "follows": [
+        "iw-tesseract-transfer"
+      ],
+      "version": 1,
+      "parent": "tesseract",
+      "child": "space-stone"
+    },
+    {
+      "id": "iw-tesseract-destruction",
+      "type": "destruction",
+      "description": "The cube enclosure is destroyed; the Stone survives.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "tesseract"
+      ],
+      "follows": [
+        "iw-space-extraction"
+      ],
+      "causedBy": [
+        "iw-space-extraction"
+      ]
+    },
+    {
+      "id": "iw-space-installation",
+      "type": "combination",
+      "description": "Thanos seats the Space Stone in his gauntlet.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "thanos",
+        "space-stone",
+        "aou-thanos-gauntlet"
+      ],
+      "follows": [
+        "iw-space-extraction",
+        "iw-power-installation"
+      ],
+      "version": 1,
+      "parent": "aou-thanos-gauntlet",
+      "child": "space-stone"
+    },
+    {
+      "id": "iw-earth-mission",
+      "type": "assignment",
+      "description": "Thanos sends his followers to obtain Earth's two Stones.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "thanos",
+        "iw-children-of-thanos",
+        "mind-stone",
+        "time-stone"
+      ],
+      "follows": [
+        "iw-space-installation"
+      ]
+    },
+    {
+      "id": "iw-loki-attempt",
+      "type": "attack",
+      "description": "Loki feigns allegiance and attempts to kill Thanos.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "loki",
+        "thanos"
+      ],
+      "follows": [
+        "iw-earth-mission"
+      ]
+    },
+    {
+      "id": "iw-loki-death",
+      "type": "death",
+      "description": "Thanos kills Loki.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "thanos",
+        "loki"
+      ],
+      "follows": [
+        "iw-loki-attempt"
+      ]
+    },
+    {
+      "id": "iw-statesman-destruction",
+      "type": "destruction",
+      "description": "Thanos leaves and the refugee ship is destroyed.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "rag-statesman",
+      "participants": [
+        "thanos",
+        "rag-statesman",
+        "thor-odinson"
+      ],
+      "follows": [
+        "iw-loki-death"
+      ],
+      "notes": "Thor survives; refugee losses and survivors not individually enumerated."
+    },
+    {
+      "id": "iw-thor-drifting",
+      "type": "episode",
+      "description": "Thor survives among the wreckage.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "unknown",
+      "participants": [
+        "thor-odinson"
+      ],
+      "follows": [
+        "iw-statesman-destruction"
+      ]
+    }
+  ]
+}

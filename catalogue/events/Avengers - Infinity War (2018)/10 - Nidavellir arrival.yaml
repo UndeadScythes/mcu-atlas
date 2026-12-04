@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "iw-thor-rocket-discussion",
+      "type": "discussion",
+      "description": "Rocket talks with Thor about his losses.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-guardian-pod",
+      "participants": [
+        "rocket",
+        "thor-odinson"
+      ],
+      "follows": [
+        "iw-nidavellir-departure"
+      ]
+    },
+    {
+      "id": "iw-thor-eye-gift",
+      "type": "transfer",
+      "description": "Rocket gives Thor a replacement eye.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-guardian-pod",
+      "participants": [
+        "rocket",
+        "thor-odinson",
+        "iw-thor-eye"
+      ],
+      "follows": [
+        "iw-thor-rocket-discussion"
+      ]
+    },
+    {
+      "id": "iw-thor-eye-install",
+      "type": "combination",
+      "description": "Thor inserts the replacement eye.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-guardian-pod",
+      "participants": [
+        "thor-odinson",
+        "iw-thor-eye"
+      ],
+      "follows": [
+        "iw-thor-eye-gift"
+      ],
+      "version": 1,
+      "parent": "thor-odinson",
+      "child": "iw-thor-eye"
+    },
+    {
+      "id": "iw-forge-arrival",
+      "type": "arrival",
+      "description": "The three arrive at the inactive forge.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "thor-odinson",
+        "rocket",
+        "gotg-potted-sapling",
+        "iw-forge"
+      ],
+      "follows": [
+        "iw-thor-eye-install"
+      ]
+    },
+    {
+      "id": "iw-eitri-meeting",
+      "type": "meeting",
+      "description": "Thor finds the surviving Eitri.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "thor-odinson",
+        "iw-eitri"
+      ],
+      "follows": [
+        "iw-forge-arrival"
+      ]
+    },
+    {
+      "id": "iw-gauntlet-making",
+      "type": "creation",
+      "description": "Eitri reports being forced to manufacture Thanos's gauntlet.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "iw-nidavellir",
+      "participants": [
+        "iw-eitri",
+        "thanos",
+        "aou-thanos-gauntlet"
+      ],
+      "notes": "Provisional continuity with Age of Ultron gauntlet; date and order relative to earlier credits scene unresolved."
+    },
+    {
+      "id": "iw-dwarf-killings",
+      "type": "attack",
+      "description": "Eitri recounts Thanos killing the other dwarves and disabling his hands.",
+      "evidence": "reported",
+      "time": "unknown",
+      "location": "iw-nidavellir",
+      "participants": [
+        "iw-eitri",
+        "iw-dwarves",
+        "thanos"
+      ],
+      "follows": [
+        "iw-gauntlet-making"
+      ]
+    },
+    {
+      "id": "iw-stormbreaker-design",
+      "type": "disclosure",
+      "description": "Eitri shows the mould and describes the intended weapon.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "iw-nidavellir",
+      "participants": [
+        "iw-eitri",
+        "thor-odinson",
+        "iw-forge"
+      ],
+      "follows": [
+        "iw-eitri-meeting"
+      ]
+    }
+  ]
+}

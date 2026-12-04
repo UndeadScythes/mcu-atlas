@@ -1,0 +1,135 @@
+{
+  "events": [
+    {
+      "id": "iw-barnes-arm-gift",
+      "type": "transfer",
+      "description": "T'Challa and Okoye bring Barnes a new prosthetic arm.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "wakanda",
+      "participants": [
+        "tchalla",
+        "okoye",
+        "bucky-barnes",
+        "iw-barnes-arm"
+      ]
+    },
+    {
+      "id": "iw-wakanda-arrival",
+      "type": "arrival",
+      "description": "The Avengers reach Wakanda and are welcomed by T'Challa.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "wakanda",
+      "participants": [
+        "tchalla",
+        "steve-rogers",
+        "bruce-banner",
+        "vision",
+        "wanda-maximoff",
+        "natasha-romanoff",
+        "sam-wilson",
+        "james-rhodes"
+      ],
+      "follows": [
+        "iw-wakanda-decision"
+      ]
+    },
+    {
+      "id": "iw-barnes-reunion",
+      "type": "meeting",
+      "description": "Rogers reunites with Barnes.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "wakanda",
+      "participants": [
+        "steve-rogers",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "iw-wakanda-arrival",
+        "iw-barnes-arm-gift"
+      ]
+    },
+    {
+      "id": "iw-shuri-diagnosis",
+      "type": "investigation",
+      "description": "Shuri examines Vision's neural structure and assesses removal.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "bp-lab",
+      "participants": [
+        "shuri",
+        "vision",
+        "mind-stone",
+        "bruce-banner"
+      ],
+      "follows": [
+        "iw-wakanda-arrival"
+      ]
+    },
+    {
+      "id": "iw-stone-surgery",
+      "type": "treatment",
+      "description": "Shuri begins separating neural connections without removing the Stone.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "bp-lab",
+      "participants": [
+        "shuri",
+        "vision",
+        "mind-stone"
+      ],
+      "follows": [
+        "iw-shuri-diagnosis"
+      ]
+    },
+    {
+      "id": "iw-wakanda-mobilisation",
+      "type": "mobilisation",
+      "description": "Wakandan defenders mobilise against the incoming force.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "wakanda",
+      "participants": [
+        "tchalla",
+        "okoye",
+        "mbaku",
+        "bp-border-tribe"
+      ],
+      "follows": [
+        "iw-wakanda-arrival"
+      ]
+    },
+    {
+      "id": "iw-rogers-shield-issue",
+      "type": "transfer",
+      "description": "Rogers is equipped with Wakandan shields.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "wakanda",
+      "participants": [
+        "steve-rogers",
+        "iw-rogers-shields"
+      ],
+      "follows": [
+        "iw-wakanda-mobilisation"
+      ]
+    },
+    {
+      "id": "iw-banner-armour-use",
+      "type": "activation",
+      "description": "Banner operates a Hulkbuster suit instead of transforming.",
+      "evidence": "observed",
+      "time": "2018",
+      "location": "wakanda",
+      "participants": [
+        "bruce-banner",
+        "iw-hulkbuster"
+      ],
+      "follows": [
+        "iw-wakanda-mobilisation"
+      ]
+    }
+  ]
+}

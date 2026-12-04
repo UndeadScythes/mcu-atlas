@@ -75,7 +75,7 @@ The initial editorial pass is complete (24 approved batches, 381 authored events
 
 ## Cross-production retrospective
 
-Production cataloguing continues under production-level approval and exception-based editorial review. The approved spoiler scope extends through Ironheart in MCU chronological order; ambiguous or off-timeline productions require confirmation. Continue retrospective review of existing histories, identities, relationships and chronology leads in [research references](docs/references.md). Introduce engine or renderer changes only when supported by concrete catalogue use cases.
+Production cataloguing continues under production-level approval and exception-based editorial review. The approved spoiler scope extends through Wonder Man (inclusive) in MCU chronological viewing order, as approved by the maintainer on 2026-12-04; ambiguous or off-timeline productions require confirmation. This supersedes the previous Ironheart boundary. Earlier skipped or partially reviewed productions remain eligible for initial coverage; scope approval is not a claim of completeness. Continue retrospective review of existing histories, identities, relationships and chronology leads in [research references](docs/references.md). Introduce engine or renderer changes only when supported by concrete catalogue use cases.
 
 ## Editorial review principles
 

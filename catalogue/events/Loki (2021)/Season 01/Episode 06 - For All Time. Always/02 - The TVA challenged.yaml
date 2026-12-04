@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "id": "lok1-miss-minutes-files",
+      "type": "transfer",
+      "name": "Miss Minutes provides unexpected files",
+      "description": "The assistant gives Renslayer information chosen by the TVA's creator rather than the documents requested.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-miss-minutes",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok1-renslayer-founder-search"
+      ]
+    },
+    {
+      "id": "lok1-mobius-tva-arrival",
+      "type": "arrival",
+      "name": "Mobius returns to headquarters",
+      "description": "Having escaped the Void, Mobius confronts Renslayer over the deception and pruning.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-renslayer"
+      ],
+      "causedBy": [
+        "lok1-mobius-tempad-return"
+      ]
+    },
+    {
+      "id": "lok1-mobius-renslayer-confrontation",
+      "type": "discussion",
+      "name": "Mobius challenges Renslayer's loyalty",
+      "description": "The former allies argue over free will and the institutional lies, as Renslayer prepares to leave.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok1-mobius-tva-arrival",
+        "lok1-miss-minutes-files"
+      ]
+    },
+    {
+      "id": "lok1-renslayer-departure",
+      "type": "departure",
+      "name": "Renslayer leaves through a time door",
+      "description": "She departs in search of her own understanding of free will, destination undisclosed.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-mobius-renslayer-confrontation"
+      ]
+    }
+  ]
+}

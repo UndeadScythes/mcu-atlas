@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "id": "lok1-loki-tva-arrival",
+      "type": "arrival",
+      "name": "Loki is brought to the TVA",
+      "description": "The arrested variant is transported to the administrative complex, where his magic no longer works as expected.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-b15",
+        "lok1-tva"
+      ],
+      "causedBy": [
+        "lok1-loki-arrest"
+      ]
+    },
+    {
+      "id": "lok1-casey-cube",
+      "type": "transfer",
+      "name": "Casey receives the confiscated Tesseract",
+      "description": "The clerk takes custody of the cube while the detainee is processed.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-casey",
+        "eg-2012-tesseract",
+        "eg-2012-space-stone"
+      ],
+      "follows": [
+        "lok1-loki-tva-arrival"
+      ]
+    },
+    {
+      "id": "lok1-intake-clothes",
+      "type": "treatment",
+      "name": "Loki is issued prison clothing",
+      "description": "Automated intake removes Loki's previous clothing and supplies a detainee uniform.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-loki-tva-arrival"
+      ]
+    },
+    {
+      "id": "lok1-intake-signature",
+      "type": "activity",
+      "name": "Loki signs the intake paperwork",
+      "description": "The bureaucracy requires Loki to attest to a record of his previous statements.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-intake-clothes"
+      ]
+    },
+    {
+      "id": "lok1-intake-scan",
+      "type": "inspection",
+      "name": "Loki undergoes a mechanical scan",
+      "description": "A machine screens the prisoner before he enters the waiting area.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-intake-signature"
+      ]
+    },
+    {
+      "id": "lok1-miss-minutes-orientation",
+      "type": "communication",
+      "name": "Miss Minutes explains the TVA's official history",
+      "description": "The introductory film presents a sanctioned account of the multiversal war, Time-Keepers, variants, and the TVA's mandate.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-miss-minutes",
+        "eg-2012-loki",
+        "lok1-time-keepers",
+        "lok1-tva"
+      ],
+      "follows": [
+        "lok1-intake-scan"
+      ],
+      "notes": "Observed presentation of the TVA's claimed history, not objective confirmation of its assertions."
+    },
+    {
+      "id": "lok1-queue-pruning",
+      "type": "pruning",
+      "name": "A detainee is pruned in the queue",
+      "description": "A guard uses a pruning weapon on another detainee who fails to produce a required ticket, alarming Loki.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-miss-minutes-orientation"
+      ]
+    }
+  ]
+}

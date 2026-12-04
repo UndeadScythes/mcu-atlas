@@ -1,0 +1,38 @@
+{
+  "events": [
+    {
+      "id": "lok1-fremont-arrival",
+      "type": "arrival",
+      "name": "B-15 draws TVA officers to a school",
+      "description": "B-15 arranges for pursuing officers to encounter a person who looks like their judge.",
+      "time": "2018",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-fremont-school",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok1-minutemen"
+      ]
+    },
+    {
+      "id": "lok1-renslayer-counterpart-reveal",
+      "type": "disclosure",
+      "name": "B-15 exposes Renslayer's earlier or counterpart life",
+      "description": "The officers see a school administrator resembling Renslayer, providing evidence against the TVA's official account of their origins.",
+      "time": "2018",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-fremont-school",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-fremont-arrival"
+      ],
+      "notes": "Exact identity and relation of the school administrator to the TVA judge remain unresolved at the season boundary; no separate character identity asserted."
+    }
+  ]
+}

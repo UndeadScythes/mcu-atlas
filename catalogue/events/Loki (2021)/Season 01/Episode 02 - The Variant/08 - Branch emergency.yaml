@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "id": "lok1-charge-branches",
+      "type": "branching",
+      "name": "Multiple timeline deviations appear on TVA monitors",
+      "description": "The TVA sees a large number of new branches following the distributed activation of the stolen devices; their identities and exact causes are not individually established.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-tva",
+        "lok1-reset-charge-stock"
+      ],
+      "causedBy": [
+        "lok1-charge-dispatch"
+      ]
+    },
+    {
+      "id": "lok1-tva-emergency-response",
+      "type": "mobilisation",
+      "name": "TVA dispatches emergency patrols",
+      "description": "Officers respond to the simultaneous deviations while the fugitive exploits the disruption.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-tva",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-charge-branches"
+      ]
+    }
+  ]
+}

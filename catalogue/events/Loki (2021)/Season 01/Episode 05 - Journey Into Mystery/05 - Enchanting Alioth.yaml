@@ -1,0 +1,160 @@
+{
+  "events": [
+    {
+      "id": "lok1-loki-sylvie-discussion",
+      "type": "discussion",
+      "name": "Loki and Sylvie consider their future",
+      "description": "The pair discuss trust, their bond and what they might do if they survive the confrontation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-void-reunion"
+      ]
+    },
+    {
+      "id": "lok1-void-farewell",
+      "type": "departure",
+      "name": "The survivors prepare to separate",
+      "description": "Kid Loki gives Loki a sword, and the other variants prepare to return to their own survival strategy.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-kid-loki",
+        "lok1-classic-loki",
+        "lok1-alligator-loki",
+        "eg-2012-loki",
+        "lok1-kid-sword"
+      ],
+      "follows": [
+        "lok1-loki-sylvie-discussion"
+      ]
+    },
+    {
+      "id": "lok1-mobius-tempad-return",
+      "type": "departure",
+      "name": "Mobius leaves the Void",
+      "description": "Using the TemPad brought by Sylvie, Mobius opens a time door to return to the TVA after saying farewell to Loki.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-sylvie",
+        "eg-2012-loki",
+        "lok1-renslayer-tempad"
+      ],
+      "follows": [
+        "lok1-void-farewell"
+      ]
+    },
+    {
+      "id": "lok1-alioth-first-attempt",
+      "type": "enchantment",
+      "name": "Loki and Sylvie attempt to enchant Alioth",
+      "description": "Loki tries to distract the creature while Sylvie approaches it, but their initial attempt fails.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok1-void-farewell"
+      ]
+    },
+    {
+      "id": "lok1-classic-asgard-illusion",
+      "type": "illusion",
+      "name": "Classic Loki conjures an illusion of Asgard",
+      "description": "The older variant distracts Alioth by creating an extensive magical representation of his lost home.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-classic-loki",
+        "lok1-alioth",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-alioth-first-attempt"
+      ]
+    },
+    {
+      "id": "lok1-classic-sacrifice",
+      "type": "death",
+      "name": "Classic Loki sacrifices himself",
+      "description": "Alioth consumes Classic Loki as he sustains the illusion, giving the other two the opportunity to act.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-classic-loki",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok1-classic-asgard-illusion"
+      ],
+      "notes": "Depicted consumption after an illusion; survival not established. Lifecycle reference provisional."
+    },
+    {
+      "id": "lok1-alioth-enchantment",
+      "type": "enchantment",
+      "name": "Loki and Sylvie enchant Alioth together",
+      "description": "Working in concert, the pair overcome the creature's resistance and gain access beyond it.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok1-classic-asgard-illusion"
+      ]
+    },
+    {
+      "id": "lok1-citadel-path",
+      "type": "discovery",
+      "name": "The route to the Citadel is revealed",
+      "description": "Alioth's cloud parts, exposing a passage to the isolated Citadel.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-alioth",
+        "lok1-citadel"
+      ],
+      "follows": [
+        "lok1-alioth-enchantment"
+      ]
+    }
+  ]
+}

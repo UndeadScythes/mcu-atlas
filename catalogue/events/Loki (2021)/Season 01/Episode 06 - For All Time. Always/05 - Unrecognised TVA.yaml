@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "id": "lok1-loki-final-tva-arrival",
+      "type": "arrival",
+      "name": "Loki arrives in an unfamiliar TVA context",
+      "description": "Loki emerges inside a TVA facility after being sent away by Sylvie, without knowing how it relates to the one he previously visited.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "causedBy": [
+        "lok1-sylvie-loki-banishment"
+      ]
+    },
+    {
+      "id": "lok1-loki-unrecognised",
+      "type": "meeting",
+      "name": "TVA officers do not recognise Loki",
+      "description": "Loki attempts to warn two figures resembling Mobius and B-15, but they do not recognise him.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-loki-final-tva-arrival"
+      ],
+      "notes": "No definitive identification of the two officers or a new TVA universe; subsequent season not used."
+    },
+    {
+      "id": "lok1-hwr-statue-discovery",
+      "type": "discovery",
+      "name": "Loki sees a statue of He Who Remains",
+      "description": "The statue stands where he expected representations of the Time-Keepers, leaving the nature of the changed setting unresolved.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-he-who-remains"
+      ],
+      "follows": [
+        "lok1-loki-unrecognised"
+      ]
+    }
+  ]
+}

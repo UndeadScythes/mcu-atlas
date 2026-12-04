@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "id": "lok1-void-explanation",
+      "type": "account",
+      "name": "Renslayer explains the Void",
+      "description": "The judge tells Sylvie that pruned matter is sent to a place at the end of time and that Loki may still be alive.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-sylvie",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-sylvie-renslayer-capture"
+      ]
+    },
+    {
+      "id": "lok1-citadel-hypothesis",
+      "type": "hypothesis",
+      "name": "Sylvie seeks the TVA's creator beyond the Void",
+      "description": "Sylvie reasons that the controlling authority may exist beyond the place where the TVA sends its discarded matter.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok1-void-explanation"
+      ]
+    },
+    {
+      "id": "lok1-miss-minutes-delay",
+      "type": "deception",
+      "name": "Miss Minutes delays Sylvie's inquiry",
+      "description": "The assistant searches for supposed means of travelling beyond the Void while reinforcements approach.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-miss-minutes",
+        "lok1-sylvie",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok1-citadel-hypothesis"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-tempad-recovery",
+      "type": "acquisition",
+      "name": "Sylvie takes Renslayer's TemPad",
+      "description": "Sylvie secures the judge's device as the officers surround her.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-renslayer",
+        "lok1-renslayer-tempad"
+      ],
+      "follows": [
+        "lok1-miss-minutes-delay"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-self-pruning",
+      "type": "pruning",
+      "name": "Sylvie prunes herself",
+      "description": "Rather than surrender, she uses a pruning weapon on herself to reach the Void and find Loki.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-renslayer-tempad"
+      ],
+      "follows": [
+        "lok1-sylvie-tempad-recovery"
+      ]
+    }
+  ]
+}

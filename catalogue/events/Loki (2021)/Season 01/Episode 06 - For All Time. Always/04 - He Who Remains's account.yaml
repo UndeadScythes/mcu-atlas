@@ -1,0 +1,255 @@
+{
+  "events": [
+    {
+      "id": "lok1-hwr-foreknowledge",
+      "type": "disclosure",
+      "name": "He Who Remains describes his foreknowledge",
+      "description": "He presents records of the conversation and claims to have arranged the path that brought the two variants to him.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-hwr-evasion"
+      ]
+    },
+    {
+      "id": "lok1-hwr-multiverse-account",
+      "type": "account",
+      "name": "He Who Remains recounts inter-universe contact",
+      "description": "He describes a scientist from the thirty-first century discovering other universes and meeting counterparts, without establishing which precise identity or universe originated the discovery.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-hwr-foreknowledge"
+      ]
+    },
+    {
+      "id": "lok1-hwr-war-account",
+      "type": "account",
+      "name": "He Who Remains recounts the multiversal war",
+      "description": "He says that some counterparts fought for domination after contact was established, producing a conflict spanning realities.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-hwr-multiverse-account"
+      ]
+    },
+    {
+      "id": "lok1-hwr-alioth-account",
+      "type": "account",
+      "name": "He Who Remains claims to have weaponised Alioth",
+      "description": "He attributes his victory in the war to the creature's destructive ability, describing its emergence from damage to reality.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "lok1-alioth",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-hwr-war-account"
+      ]
+    },
+    {
+      "id": "lok1-hwr-tva-account",
+      "type": "account",
+      "name": "He Who Remains claims to have established the TVA",
+      "description": "He says he isolated a timeline and created a system to prevent competing histories from triggering another conflict.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "lok1-tva",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-hwr-alioth-account"
+      ],
+      "notes": "Account only; no independently established formation date or mechanism."
+    },
+    {
+      "id": "lok1-hwr-succession-offer",
+      "type": "proposal",
+      "name": "He Who Remains offers the variants a choice",
+      "description": "He proposes that they replace him as administrators or kill him and risk a renewed conflict among his counterparts.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-hwr-tva-account"
+      ]
+    },
+    {
+      "id": "lok1-hwr-threshold",
+      "type": "disclosure",
+      "name": "He Who Remains reaches an unknown threshold",
+      "description": "He states that his knowledge of future events no longer extends beyond the present conversation, and the timeline begins changing.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-hwr-succession-offer"
+      ]
+    },
+    {
+      "id": "lok1-hwr-tempad-removal",
+      "type": "decoupling",
+      "name": "He Who Remains removes his navigation device",
+      "description": "He takes off the wrist-worn device and places it within reach of the variants.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "lok1-hwr-tempad"
+      ],
+      "follows": [
+        "lok1-hwr-threshold"
+      ],
+      "version": 1,
+      "parent": "lok1-he-who-remains",
+      "child": "lok1-hwr-tempad"
+    },
+    {
+      "id": "lok1-citadel-duel",
+      "type": "combat",
+      "name": "Loki and Sylvie fight over the decision",
+      "description": "Loki tries to prevent Sylvie from killing the resident because of the risks described in his account.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-he-who-remains"
+      ],
+      "follows": [
+        "lok1-hwr-threshold"
+      ]
+    },
+    {
+      "id": "lok1-citadel-kiss",
+      "type": "activity",
+      "name": "Loki and Sylvie kiss",
+      "description": "Loki tries to reassure Sylvie that he is concerned for her rather than seeking power; she briefly reciprocates.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-citadel-duel"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-loki-banishment",
+      "type": "departure",
+      "name": "Sylvie sends Loki away",
+      "description": "Using the resident's device, Sylvie opens a door and pushes Loki through it to remove his opposition.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki",
+        "lok1-hwr-tempad"
+      ],
+      "follows": [
+        "lok1-citadel-kiss",
+        "lok1-hwr-tempad-removal"
+      ]
+    },
+    {
+      "id": "lok1-hwr-death",
+      "type": "death",
+      "name": "Sylvie kills He Who Remains",
+      "description": "Sylvie kills the resident after removing Loki, rejecting the proposed succession.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-he-who-remains"
+      ],
+      "follows": [
+        "lok1-sylvie-loki-banishment"
+      ]
+    },
+    {
+      "id": "lok1-multiverse-branching",
+      "type": "branching",
+      "name": "Numerous timeline branches become visible",
+      "description": "The timeline viewed from the Citadel develops extensive branching; the precise causal mechanism and persistence of individual branches remain unresolved.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-hwr-death"
+      ],
+      "notes": "Branching is observed already around the threshold. Sequence here does not assert killing as the sole cause, nor creation of the multiverse from nothing."
+    }
+  ]
+}

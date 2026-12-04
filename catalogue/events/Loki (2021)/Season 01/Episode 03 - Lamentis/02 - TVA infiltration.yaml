@@ -1,0 +1,100 @@
+{
+  "events": [
+    {
+      "id": "lok1-sylvie-tva-entry",
+      "type": "arrival",
+      "name": "Sylvie infiltrates the TVA",
+      "description": "With field officers distracted, she advances toward the elevators leading to the apparent rulers.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-sylvie-tempad"
+      ],
+      "causedBy": [
+        "lok1-sylvie-roxxcart-departure"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-guard-fight",
+      "type": "combat",
+      "name": "Sylvie fights TVA guards",
+      "description": "She confronts the remaining guards while trying to reach the chamber.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-sylvie-tva-entry"
+      ]
+    },
+    {
+      "id": "lok1-loki-tva-pursuit",
+      "type": "arrival",
+      "name": "Loki pursues Sylvie at headquarters",
+      "description": "He catches up with the fugitive and interferes with her attempt to reach the elevators.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-sylvie-tva-entry"
+      ],
+      "causedBy": [
+        "lok1-loki-roxxcart-departure"
+      ]
+    },
+    {
+      "id": "lok1-renslayer-intervention",
+      "type": "combat",
+      "name": "Renslayer intercepts the two Lokis",
+      "description": "Renslayer confronts them, forcing Loki to use the TemPad to escape with Sylvie.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-sylvie-tempad"
+      ],
+      "follows": [
+        "lok1-loki-tva-pursuit"
+      ]
+    },
+    {
+      "id": "lok1-lamentis-escape",
+      "type": "departure",
+      "name": "Loki sends both variants through a time door",
+      "description": "Loki uses Sylvie's device to leave the confrontation without selecting a safe destination.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-sylvie-tempad"
+      ],
+      "follows": [
+        "lok1-renslayer-intervention"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "events": [
+    {
+      "id": "lok1-salina-ambush",
+      "type": "attack",
+      "name": "Sylvie ambushes a TVA patrol",
+      "description": "The hooded fugitive attacks officers investigating a disturbance in an Oklahoma field.",
+      "time": "1858",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-salina",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-minutemen"
+      ]
+    },
+    {
+      "id": "lok1-salina-charge-theft",
+      "type": "acquisition",
+      "name": "Sylvie takes the patrol's reset charge",
+      "description": "She removes the equipment following the ambush, continuing her accumulation of TVA devices.",
+      "time": "1858",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-salina",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-reset-charge-stock"
+      ],
+      "follows": [
+        "lok1-salina-ambush"
+      ]
+    }
+  ]
+}

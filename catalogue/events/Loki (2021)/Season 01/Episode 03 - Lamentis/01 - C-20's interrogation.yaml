@@ -1,0 +1,19 @@
+{
+  "events": [
+    {
+      "id": "lok1-c20-memory-interrogation",
+      "type": "enchantment",
+      "name": "Sylvie extracts information from C-20",
+      "description": "Sylvie constructs an encounter using C-20's memories and pressures her to reveal the route to the Time-Keepers.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-c20"
+      ]
+    }
+  ]
+}

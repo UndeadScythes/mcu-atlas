@@ -1,0 +1,266 @@
+{
+  "events": [
+    {
+      "id": "lok1-variants-return",
+      "type": "arrival",
+      "name": "Loki and Sylvie are returned to TVA custody",
+      "description": "The two fugitives are separated for interrogation after the Lamentis rescue.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-mobius",
+        "lok1-b15"
+      ],
+      "causedBy": [
+        "lok1-lamentis-arrest"
+      ]
+    },
+    {
+      "id": "lok1-loki-warning",
+      "type": "warning",
+      "name": "Loki tells Mobius the TVA is lying",
+      "description": "Loki attempts to communicate Sylvie's revelation, but Mobius initially dismisses him.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-variants-return"
+      ]
+    },
+    {
+      "id": "lok1-loki-time-cell-entry",
+      "type": "imprisonment",
+      "name": "Mobius sends Loki into a time cell",
+      "description": "The investigator confines Loki within an unpleasant repeating scenario drawn from his memories.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-time-cell",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-loki-warning"
+      ]
+    },
+    {
+      "id": "lok1-sif-loop",
+      "type": "episode",
+      "name": "Loki repeatedly encounters Sif",
+      "description": "Within the punishment scenario, Loki repeatedly experiences Sif's anger over an earlier incident; no repeated historical Sif events are asserted.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-time-cell",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-loki-time-cell-entry"
+      ],
+      "notes": "Repeating memory environment; iteration count, mechanics and the identity of the Sif representation are unresolved."
+    },
+    {
+      "id": "lok1-loki-loop-apology",
+      "type": "reaction",
+      "name": "Loki acknowledges his insecurity",
+      "description": "After repetitions of the encounter, Loki apologises and acknowledges his fear of isolation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-time-cell",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-sif-loop"
+      ]
+    },
+    {
+      "id": "lok1-mobius-sylvie-request",
+      "type": "request",
+      "name": "Mobius requests access to Sylvie",
+      "description": "Renslayer refuses to allow him to interview her, limiting his investigation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-renslayer",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-variants-return"
+      ]
+    },
+    {
+      "id": "lok1-mobius-loki-interrogation",
+      "type": "discussion",
+      "name": "Mobius questions Loki about the Nexus Event",
+      "description": "He challenges Loki about his feelings for Sylvie; Loki insists that the TVA's workers are variants.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-loki-loop-apology"
+      ]
+    },
+    {
+      "id": "lok1-loki-time-cell-return",
+      "type": "imprisonment",
+      "name": "Mobius returns Loki to the time cell",
+      "description": "Mobius sends him back after their disagreement, before investigating the claim independently.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-time-cell",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-mobius-loki-interrogation"
+      ]
+    },
+    {
+      "id": "lok1-b15-sylvie-removal",
+      "type": "journey",
+      "name": "B-15 secretly takes Sylvie out of custody",
+      "description": "Seeking an explanation for the memories recovered during enchantment, B-15 opens a time door with Sylvie.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-variants-return"
+      ]
+    },
+    {
+      "id": "lok1-mobius-renslayer-discussion",
+      "type": "discussion",
+      "name": "Mobius questions Renslayer about C-20",
+      "description": "He presses the judge about the Hunter's condition and receives a further account of her supposed deterioration.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-renslayer",
+        "lok1-c20"
+      ],
+      "follows": [
+        "lok1-mobius-sylvie-request"
+      ]
+    },
+    {
+      "id": "lok1-tempad-swap",
+      "type": "transfer",
+      "name": "Mobius exchanges TemPads with Renslayer",
+      "description": "While Renslayer is distracted, Mobius switches their devices to examine restricted evidence.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-renslayer",
+        "lok1-renslayer-tempad",
+        "lok1-mobius-tempad"
+      ],
+      "follows": [
+        "lok1-mobius-renslayer-discussion"
+      ]
+    },
+    {
+      "id": "lok1-c20-recording-review",
+      "type": "investigation",
+      "name": "Mobius discovers C-20's testimony",
+      "description": "On the judge's device, Mobius sees C-20 lucidly describing her earlier life and the variant origins of TVA personnel.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-c20",
+        "lok1-c20-recording",
+        "lok1-renslayer-tempad"
+      ],
+      "follows": [
+        "lok1-tempad-swap"
+      ]
+    },
+    {
+      "id": "lok1-mobius-loki-release",
+      "type": "release",
+      "name": "Mobius frees Loki from the time cell",
+      "description": "Having found supporting evidence, Mobius acknowledges Loki's claim and offers to help him.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-time-cell",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-c20-recording-review",
+        "lok1-loki-time-cell-return"
+      ]
+    },
+    {
+      "id": "lok1-mobius-pruning",
+      "type": "pruning",
+      "name": "Renslayer orders Mobius pruned",
+      "description": "The judge confronts the pair, recovers her device and has Mobius removed with a pruning weapon.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-mobius",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-mobius-loki-release"
+      ]
+    }
+  ]
+}

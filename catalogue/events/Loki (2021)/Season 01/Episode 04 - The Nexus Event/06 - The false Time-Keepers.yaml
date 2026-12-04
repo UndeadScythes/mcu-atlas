@@ -1,0 +1,139 @@
+{
+  "events": [
+    {
+      "id": "lok1-keepers-audience",
+      "type": "meeting",
+      "name": "Loki and Sylvie confront the Time-Keepers",
+      "description": "Renslayer brings the prisoners before the three apparent rulers, who order their elimination.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-keepers-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-time-keepers"
+      ],
+      "follows": [
+        "lok1-mobius-pruning"
+      ]
+    },
+    {
+      "id": "lok1-b15-intervention",
+      "type": "intervention",
+      "name": "B-15 frees the prisoners",
+      "description": "B-15 interrupts the proceedings and gives the variants an opportunity to fight back.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-keepers-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-keepers-audience"
+      ]
+    },
+    {
+      "id": "lok1-keepers-guard-fight",
+      "type": "combat",
+      "name": "Loki and Sylvie defeat the chamber guards",
+      "description": "The variants and B-15 fight the officers defending the apparent rulers.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-keepers-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-b15",
+        "lok1-renslayer",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-b15-intervention"
+      ]
+    },
+    {
+      "id": "lok1-keeper-beheading",
+      "type": "attack",
+      "name": "Sylvie strikes a Time-Keeper",
+      "description": "Sylvie decapitates one of the figures with a weapon, exposing its mechanical construction.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-keepers-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-time-keepers"
+      ],
+      "follows": [
+        "lok1-keepers-guard-fight"
+      ]
+    },
+    {
+      "id": "lok1-keepers-reveal",
+      "type": "discovery",
+      "name": "The Time-Keepers are exposed as constructs",
+      "description": "The severed head and reactions of the other figures establish that the apparent rulers are not what the TVA claims.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-keepers-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki",
+        "lok1-time-keepers"
+      ],
+      "follows": [
+        "lok1-keeper-beheading"
+      ],
+      "notes": "Three apparent figures are treated as a group for now. Separate persona versus construct identities and controller are unresolved."
+    },
+    {
+      "id": "lok1-loki-pruning",
+      "type": "pruning",
+      "name": "Renslayer prunes Loki",
+      "description": "As Loki attempts to speak to Sylvie, the recovered judge strikes him with a pruning weapon.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-keepers-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-keepers-reveal"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-renslayer-capture",
+      "type": "intervention",
+      "name": "Sylvie subdues Renslayer",
+      "description": "Sylvie turns on the judge and demands the identity of the authority behind the TVA.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-keepers-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok1-loki-pruning"
+      ]
+    }
+  ]
+}

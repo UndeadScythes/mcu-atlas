@@ -1,0 +1,99 @@
+{
+  "events": [
+    {
+      "id": "lok1-citadel-arrival",
+      "type": "arrival",
+      "name": "Loki and Sylvie reach the Citadel",
+      "description": "The variants arrive at the isolated structure beyond the Void and enter its interior.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "causedBy": [
+        "lok1-citadel-path"
+      ]
+    },
+    {
+      "id": "lok1-miss-minutes-citadel",
+      "type": "meeting",
+      "name": "Miss Minutes greets the variants",
+      "description": "The assistant identifies the resident as He Who Remains and offers to fulfil their wishes within a timeline.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-miss-minutes",
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-he-who-remains"
+      ],
+      "follows": [
+        "lok1-citadel-arrival"
+      ]
+    },
+    {
+      "id": "lok1-citadel-offer-rejection",
+      "type": "refusal",
+      "name": "The variants reject the offer",
+      "description": "Both choose to continue seeking the authority behind the TVA instead of accepting the offered lives.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok1-miss-minutes-citadel"
+      ]
+    },
+    {
+      "id": "lok1-hwr-meeting",
+      "type": "meeting",
+      "name": "The variants meet He Who Remains",
+      "description": "The resident greets them and invites them to discuss their arrival and the TVA.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-citadel-offer-rejection"
+      ]
+    },
+    {
+      "id": "lok1-hwr-evasion",
+      "type": "combat",
+      "name": "He Who Remains evades Sylvie's attacks",
+      "description": "He uses his device to move out of the path of her weapon, demonstrating foreknowledge of her actions.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-he-who-remains",
+        "lok1-sylvie",
+        "lok1-hwr-tempad"
+      ],
+      "follows": [
+        "lok1-hwr-meeting"
+      ]
+    }
+  ]
+}

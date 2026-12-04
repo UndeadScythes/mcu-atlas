@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "id": "lok1-mobius-last-chance",
+      "type": "discussion",
+      "name": "Mobius secures another chance for Loki",
+      "description": "Renslayer objects to the failed operation but Mobius persuades her to retain his consultant.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-renslayer",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-variant-briefing"
+      ]
+    },
+    {
+      "id": "lok1-loki-file-research",
+      "type": "investigation",
+      "name": "Loki studies TVA case files",
+      "description": "Denied access to classified material, Loki examines records relating to his own history and the destruction of Asgard.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-archives",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-mobius-last-chance"
+      ]
+    },
+    {
+      "id": "lok1-apocalypse-hypothesis",
+      "type": "hypothesis",
+      "name": "Loki identifies apocalypses as hiding places",
+      "description": "He proposes that a traveller's actions immediately before total destruction might leave no measurable deviation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-archives",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-loki-file-research"
+      ]
+    },
+    {
+      "id": "lok1-apocalypse-demonstration",
+      "type": "demonstration",
+      "name": "Loki demonstrates his hypothesis to Mobius",
+      "description": "Using objects at lunch, Loki explains why doomed places could conceal the fugitive.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-apocalypse-hypothesis"
+      ]
+    }
+  ]
+}

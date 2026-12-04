@@ -1,0 +1,202 @@
+{
+  "events": [
+    {
+      "id": "lok1-president-faction-arrival",
+      "type": "arrival",
+      "name": "President Loki's faction enters the hideout",
+      "description": "A rival group appears when Loki attempts to leave the shelter, threatening the survivors' leadership.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void-bunker",
+      "evidence": "observed",
+      "participants": [
+        "lok1-president-loki",
+        "lok1-president-faction",
+        "eg-2012-loki",
+        "lok1-void-loki-group"
+      ],
+      "follows": [
+        "lok1-loki-escape-plan"
+      ]
+    },
+    {
+      "id": "lok1-boastful-betrayal",
+      "type": "betrayal",
+      "name": "Boastful Loki betrays Kid Loki",
+      "description": "He reveals his arrangement with the rival leader, who then refuses to honour their agreement.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void-bunker",
+      "evidence": "observed",
+      "participants": [
+        "lok1-boastful-loki",
+        "lok1-kid-loki",
+        "lok1-president-loki"
+      ],
+      "follows": [
+        "lok1-president-faction-arrival"
+      ]
+    },
+    {
+      "id": "lok1-void-faction-fight",
+      "type": "combat",
+      "name": "The Loki factions turn against one another",
+      "description": "The dispute becomes a chaotic fight in which Alligator Loki bites President Loki's hand.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void-bunker",
+      "evidence": "observed",
+      "participants": [
+        "lok1-president-loki",
+        "lok1-president-faction",
+        "lok1-boastful-loki",
+        "lok1-alligator-loki",
+        "lok1-void-loki-group"
+      ],
+      "follows": [
+        "lok1-boastful-betrayal"
+      ]
+    },
+    {
+      "id": "lok1-bunker-escape",
+      "type": "escape",
+      "name": "Classic Loki leads the others out",
+      "description": "Classic Loki uses magic to enable the travelling Loki, Kid Loki and Alligator Loki to escape the fighting.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-classic-loki",
+        "lok1-kid-loki",
+        "lok1-alligator-loki",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-void-faction-fight"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-void-arrival",
+      "type": "arrival",
+      "name": "Sylvie awakens in the Void",
+      "description": "Sylvie survives her pruning and finds herself in danger from Alioth.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-alioth",
+        "lok1-renslayer-tempad"
+      ],
+      "causedBy": [
+        "lok1-sylvie-self-pruning"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-alioth-contact",
+      "type": "enchantment",
+      "name": "Sylvie briefly makes contact with Alioth",
+      "description": "Contact with the creature provides a glimpse of a place beyond it, suggesting that it can be enchanted.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok1-sylvie-void-arrival"
+      ]
+    },
+    {
+      "id": "lok1-mobius-void-rescue",
+      "type": "rescue",
+      "name": "Mobius rescues Sylvie",
+      "description": "Mobius, himself surviving pruning, arrives in a vehicle and helps Sylvie escape the approaching cloud.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-sylvie",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok1-sylvie-alioth-contact"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-alioth-plan",
+      "type": "planning",
+      "name": "Sylvie proposes enchanting Alioth",
+      "description": "Sylvie concludes that the creature guards the route she needs and persuades Mobius to return toward it.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-mobius",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok1-mobius-void-rescue"
+      ]
+    },
+    {
+      "id": "lok1-ship-consumption",
+      "type": "attack",
+      "name": "Alioth consumes a newly arrived ship",
+      "description": "Loki and the survivors witness the creature envelop a vessel, demonstrating the danger of a direct attack.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-alioth",
+        "eg-2012-loki",
+        "lok1-kid-loki",
+        "lok1-classic-loki"
+      ],
+      "follows": [
+        "lok1-bunker-escape"
+      ]
+    },
+    {
+      "id": "lok1-void-reunion",
+      "type": "meeting",
+      "name": "Loki reunites with Sylvie and Mobius",
+      "description": "The groups meet and Sylvie proposes enchantment rather than attempting to kill the creature.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-mobius",
+        "lok1-classic-loki",
+        "lok1-kid-loki",
+        "lok1-alligator-loki"
+      ],
+      "follows": [
+        "lok1-sylvie-alioth-plan",
+        "lok1-ship-consumption"
+      ]
+    }
+  ]
+}

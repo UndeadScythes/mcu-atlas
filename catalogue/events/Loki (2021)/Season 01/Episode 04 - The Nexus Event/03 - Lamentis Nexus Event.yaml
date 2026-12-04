@@ -1,0 +1,61 @@
+{
+  "events": [
+    {
+      "id": "lok1-lamentis-bond",
+      "type": "meeting",
+      "name": "Loki and Sylvie face the catastrophe together",
+      "description": "With the ark gone, the two discuss survival and share an intimate moment as the moon's destruction approaches.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-ark-destruction"
+      ]
+    },
+    {
+      "id": "lok1-lamentis-branching",
+      "type": "branching",
+      "name": "A new branch is detected on Lamentis",
+      "description": "A rapidly growing deviation appears during the encounter, alerting the TVA despite the imminent catastrophe.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-lamentis-branch"
+      ],
+      "follows": [
+        "lok1-lamentis-bond"
+      ],
+      "notes": "TVA detects a deviation during the bond; whether emotion, survival, or another factor causes it is not established. No causedBy assertion for the bond."
+    },
+    {
+      "id": "lok1-lamentis-arrest",
+      "type": "arrest",
+      "name": "TVA apprehends both variants",
+      "description": "Time doors open and officers remove Loki and Sylvie from danger before the catastrophe reaches them.",
+      "time": "2077",
+      "universe": "lok1-lamentis-branch",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-minutemen"
+      ],
+      "causedBy": [
+        "lok1-lamentis-branching"
+      ]
+    }
+  ]
+}

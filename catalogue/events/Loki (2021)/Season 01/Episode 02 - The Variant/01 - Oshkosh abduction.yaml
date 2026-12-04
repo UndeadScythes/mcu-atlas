@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "id": "lok1-oshkosh-patrol",
+      "type": "arrival",
+      "name": "Minutemen arrive at the renaissance fair",
+      "description": "C-20 leads an investigation of a variant disturbance at the fair.",
+      "time": "1985",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-oshkosh",
+      "evidence": "observed",
+      "participants": [
+        "lok1-c20",
+        "lok1-minutemen"
+      ]
+    },
+    {
+      "id": "lok1-c20-enchantment",
+      "type": "enchantment",
+      "name": "Sylvie enchants C-20",
+      "description": "Sylvie controls the Hunter and uses her to disable fellow officers.",
+      "time": "1985",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-oshkosh",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-c20",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-oshkosh-patrol"
+      ]
+    },
+    {
+      "id": "lok1-c20-abduction",
+      "type": "imprisonment",
+      "name": "Sylvie abducts C-20",
+      "description": "The fugitive leaves the fair with the captured Hunter and her stolen equipment.",
+      "time": "1985",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-oshkosh",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-c20",
+        "lok1-reset-charge-stock"
+      ],
+      "follows": [
+        "lok1-c20-enchantment"
+      ]
+    }
+  ]
+}

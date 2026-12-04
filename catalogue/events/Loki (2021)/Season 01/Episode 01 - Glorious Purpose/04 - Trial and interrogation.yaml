@@ -1,0 +1,292 @@
+{
+  "events": [
+    {
+      "id": "lok1-loki-trial",
+      "type": "trial",
+      "name": "Loki stands trial for a sequence violation",
+      "description": "Renslayer hears the case; Loki argues that the Avengers' intervention is responsible for his possession of the cube.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-court",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-loki-tva-arrival"
+      ]
+    },
+    {
+      "id": "lok1-renslayer-verdict",
+      "type": "judgment",
+      "name": "Renslayer rejects Loki's defence",
+      "description": "She asserts that the Avengers' journeys were intended and that his escape was not; Loki is sentenced to reset.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-court",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-loki-trial"
+      ]
+    },
+    {
+      "id": "lok1-mobius-intervention",
+      "type": "intervention",
+      "name": "Mobius takes custody of Loki",
+      "description": "Mobius persuades Renslayer to let him question the prisoner for the fugitive investigation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-court",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-renslayer",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-renslayer-verdict"
+      ]
+    },
+    {
+      "id": "lok1-loki-tva-tour",
+      "type": "journey",
+      "name": "Mobius introduces Loki to the TVA",
+      "description": "Mobius escorts the prisoner past the complex's offices and explains its claimed authority.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-mobius-intervention"
+      ]
+    },
+    {
+      "id": "lok1-loki-purpose-interview",
+      "type": "discussion",
+      "name": "Mobius questions Loki's motives",
+      "description": "The investigator probes Loki's desire for power and the harm caused by his actions.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki",
+        "lok1-loki-life-recording"
+      ],
+      "follows": [
+        "lok1-loki-tva-tour"
+      ]
+    },
+    {
+      "id": "lok1-loki-past-review",
+      "type": "observation",
+      "name": "Loki reviews recordings of his past",
+      "description": "Mobius shows records of earlier deeds, including the attack on New York and the aircraft incident attributed to D. B. Cooper.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki",
+        "lok1-loki-life-recording"
+      ],
+      "follows": [
+        "lok1-loki-purpose-interview"
+      ]
+    },
+    {
+      "id": "lok1-frigga-death-review",
+      "type": "observation",
+      "name": "Loki sees Frigga's future death",
+      "description": "Mobius shows the course of the Sacred Timeline counterpart's history and challenges the prisoner about his role in it.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki",
+        "frigga",
+        "lok1-loki-life-recording"
+      ],
+      "follows": [
+        "lok1-loki-past-review"
+      ]
+    },
+    {
+      "id": "lok1-loki-escape-theater",
+      "type": "escape",
+      "name": "Loki escapes the interrogation room",
+      "description": "While Mobius is distracted, Loki takes the collar controller and leaves the room.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-loki-collar-controller"
+      ],
+      "follows": [
+        "lok1-frigga-death-review"
+      ]
+    },
+    {
+      "id": "lok1-loki-stone-drawer",
+      "type": "discovery",
+      "name": "Loki discovers confiscated Infinity Stones",
+      "description": "Seeking the Tesseract, Loki finds a drawer of Stones and learns that they have no apparent utility in the TVA.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-casey",
+        "eg-2012-tesseract",
+        "lok1-tva-confiscated-stones"
+      ],
+      "follows": [
+        "lok1-loki-escape-theater"
+      ]
+    },
+    {
+      "id": "lok1-loki-future-review",
+      "type": "observation",
+      "name": "Loki watches his counterpart's remaining life",
+      "description": "He returns to the theater and sees the reconciliation with his family and his death at Thanos's hands, confronting his own vulnerability.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "loki",
+        "lok1-loki-life-recording"
+      ],
+      "follows": [
+        "lok1-loki-stone-drawer"
+      ],
+      "notes": "Recorded scenes refer to existing Sacred Timeline occurrences; no new duplicate deaths or journeys for this Loki. Replay is distinct from depicted events."
+    },
+    {
+      "id": "lok1-b15-theater-fight",
+      "type": "combat",
+      "name": "Loki turns the restraint against B-15",
+      "description": "Loki confronts B-15 and transfers the collar to her, using the controller to evade her.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-b15",
+        "lok1-loki-collar",
+        "lok1-loki-collar-controller"
+      ],
+      "follows": [
+        "lok1-loki-future-review"
+      ]
+    },
+    {
+      "id": "lok1-loki-collar-removal",
+      "type": "decoupling",
+      "name": "Loki removes his own collar",
+      "description": "The restraint ceases to be attached to Loki when he transfers it to B-15.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-loki-collar"
+      ],
+      "follows": [
+        "lok1-loki-future-review"
+      ],
+      "version": 1,
+      "parent": "eg-2012-loki",
+      "child": "lok1-loki-collar"
+    },
+    {
+      "id": "lok1-b15-collar-attachment",
+      "type": "combination",
+      "name": "Loki attaches the collar to B-15",
+      "description": "Loki briefly uses the same restraint to control his captor's movement.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok1-loki-collar"
+      ],
+      "follows": [
+        "lok1-loki-collar-removal"
+      ],
+      "version": 1,
+      "parent": "lok1-b15",
+      "child": "lok1-loki-collar"
+    },
+    {
+      "id": "lok1-loki-confession",
+      "type": "discussion",
+      "name": "Loki acknowledges the motives behind his cruelty",
+      "description": "Loki tells Mobius that hurting others is a means of maintaining the appearance of control, rather than something he enjoys.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-b15-theater-fight"
+      ]
+    },
+    {
+      "id": "lok1-loki-recruitment",
+      "type": "agreement",
+      "name": "Mobius recruits Loki",
+      "description": "Mobius explains that the fugitive is another Loki variant and asks the prisoner to help catch her.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-loki-confession"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "events": [
+    {
+      "id": "lok1-loki-void-arrival",
+      "type": "arrival",
+      "name": "Loki awakens in the Void",
+      "description": "He regains awareness among wreckage and is approached by four unfamiliar Loki variants who warn him of danger.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-classic-loki",
+        "lok1-kid-loki",
+        "lok1-boastful-loki",
+        "lok1-alligator-loki"
+      ],
+      "causedBy": [
+        "lok1-loki-pruning"
+      ]
+    }
+  ]
+}

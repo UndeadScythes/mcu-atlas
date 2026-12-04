@@ -1,0 +1,39 @@
+{
+  "events": [
+    {
+      "id": "lok1-child-sylvie-arrest",
+      "type": "arrest",
+      "name": "TVA apprehends Sylvie as a child",
+      "description": "A TVA squad led by Renslayer removes the young Sylvie from her Asgardian home; the alleged violation is not specified.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-renslayer",
+        "lok1-minutemen"
+      ]
+    },
+    {
+      "id": "lok1-child-asgard-reset",
+      "type": "pruning",
+      "name": "TVA resets Sylvie's childhood deviation",
+      "description": "The officers deploy a reset charge in the visited Asgardian history; the exact branch and its subsequent fate are unknown.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lok1-tva",
+        "lok1-minutemen",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-child-sylvie-arrest"
+      ]
+    }
+  ]
+}

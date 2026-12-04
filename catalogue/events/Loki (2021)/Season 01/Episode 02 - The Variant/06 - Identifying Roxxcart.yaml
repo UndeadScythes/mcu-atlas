@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "id": "lok1-apocalypse-search",
+      "type": "investigation",
+      "name": "Investigators search recorded catastrophes",
+      "description": "Loki and Mobius look for disasters whose aftermath would hide the fugitive's actions.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-archives",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-apocalypse-demonstration"
+      ]
+    },
+    {
+      "id": "lok1-mobius-belief-discussion",
+      "type": "discussion",
+      "name": "Loki questions Mobius's belief in the TVA",
+      "description": "The two discuss identity, origins, and Mobius's interest in ordinary life outside the organisation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-archives",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-apocalypse-search"
+      ]
+    },
+    {
+      "id": "lok1-gum-date-clue",
+      "type": "investigation",
+      "name": "Mobius uses the gum's sales period",
+      "description": "The evidence from France narrows the search to catastrophes within the product's availability period.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-archives",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki",
+        "lok1-kablooie-wrapper"
+      ],
+      "follows": [
+        "lok1-mobius-belief-discussion"
+      ]
+    },
+    {
+      "id": "lok1-roxxcart-identification",
+      "type": "discovery",
+      "name": "Loki identifies the 2050 disaster",
+      "description": "The records point to a hurricane and a store in Alabama where the fugitive could hide.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-archives",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-gum-date-clue"
+      ]
+    },
+    {
+      "id": "lok1-roxxcart-authorization",
+      "type": "decision",
+      "name": "TVA authorizes the Roxxcart mission",
+      "description": "Mobius presents the lead and prepares a patrol with Loki and B-15.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-archives",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-renslayer",
+        "lok1-b15",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-roxxcart-identification"
+      ]
+    }
+  ]
+}

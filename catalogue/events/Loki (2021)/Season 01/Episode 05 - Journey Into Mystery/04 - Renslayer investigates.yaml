@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "id": "lok1-b15-custody",
+      "type": "imprisonment",
+      "name": "B-15 is held by the TVA",
+      "description": "The Hunter is detained following her intervention in the Time-Keepers' chamber.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok1-tva"
+      ],
+      "follows": [
+        "lok1-b15-intervention"
+      ]
+    },
+    {
+      "id": "lok1-renslayer-b15-interview",
+      "type": "discussion",
+      "name": "Renslayer questions B-15",
+      "description": "B-15 challenges the judge's commitment to preserving the institution and suggests Sylvie will reach its creator first.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-b15"
+      ],
+      "follows": [
+        "lok1-b15-custody"
+      ]
+    },
+    {
+      "id": "lok1-renslayer-founder-search",
+      "type": "investigation",
+      "name": "Renslayer seeks information on the TVA's origins",
+      "description": "Renslayer directs Miss Minutes to retrieve records relating to the organisation's creation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok1-renslayer-b15-interview"
+      ]
+    }
+  ]
+}

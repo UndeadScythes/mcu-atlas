@@ -1,0 +1,61 @@
+{
+  "events": [
+    {
+      "id": "lok1-oshkosh-investigation",
+      "type": "investigation",
+      "name": "Loki joins the investigation in Oshkosh",
+      "description": "The team finds that C-20 was taken rather than killed with the other officers.",
+      "time": "1985",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-oshkosh",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-b15",
+        "lok1-c20"
+      ],
+      "follows": [
+        "lok1-c20-abduction"
+      ]
+    },
+    {
+      "id": "lok1-loki-delay",
+      "type": "deception",
+      "name": "Loki stalls the mission",
+      "description": "Loki attempts to bargain for access to the Time-Keepers, but Mobius recognises the delaying tactic.",
+      "time": "1985",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-oshkosh",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-b15"
+      ],
+      "follows": [
+        "lok1-oshkosh-investigation"
+      ]
+    },
+    {
+      "id": "lok1-oshkosh-reset",
+      "type": "pruning",
+      "name": "The TVA resets the fair deviation",
+      "description": "The patrol activates a charge after abandoning the immediate search.",
+      "time": "1985",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-oshkosh",
+      "evidence": "observed",
+      "participants": [
+        "lok1-tva",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-loki-delay"
+      ]
+    }
+  ]
+}

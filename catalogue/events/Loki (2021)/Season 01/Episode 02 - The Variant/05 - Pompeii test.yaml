@@ -1,0 +1,73 @@
+{
+  "events": [
+    {
+      "id": "lok1-pompeii-arrival",
+      "type": "arrival",
+      "name": "Loki and Mobius visit Pompeii",
+      "description": "The pair choose the impending volcanic catastrophe to test the concealment hypothesis.",
+      "time": "0079",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-pompeii",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ]
+    },
+    {
+      "id": "lok1-pompeii-interference",
+      "type": "intervention",
+      "name": "Loki deliberately disrupts Pompeii",
+      "description": "He releases animals and warns inhabitants of the eruption, while Mobius monitors for a deviation.",
+      "time": "0079",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-pompeii",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-pompeii-arrival"
+      ]
+    },
+    {
+      "id": "lok1-pompeii-eruption",
+      "type": "disaster",
+      "name": "Vesuvius erupts",
+      "description": "The catastrophe overtakes the settlement during the test.",
+      "time": "0079",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-pompeii",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok1-pompeii-interference"
+      ]
+    },
+    {
+      "id": "lok1-pompeii-test-result",
+      "type": "observation",
+      "name": "Mobius detects no branching signal",
+      "description": "The monitor registers no variance despite the intervention, supporting Loki's hypothesis for this particular test.",
+      "time": "0079",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-pompeii",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-pompeii-interference"
+      ]
+    }
+  ]
+}

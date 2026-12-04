@@ -1,0 +1,37 @@
+{
+  "events": [
+    {
+      "id": "lok1-b15-memory-request",
+      "type": "request",
+      "name": "B-15 asks Sylvie about her earlier memories",
+      "description": "B-15 brings Sylvie back to the storm site and demands an explanation of what she experienced.",
+      "time": "2050",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-roxxcart",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok1-sylvie"
+      ]
+    },
+    {
+      "id": "lok1-b15-memory-restoration",
+      "type": "enchantment",
+      "name": "Sylvie shows B-15 her earlier life",
+      "description": "Sylvie helps the Hunter recognise memories of a life before TVA service, undermining its origin story.",
+      "time": "2050",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-roxxcart",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-b15"
+      ],
+      "follows": [
+        "lok1-b15-memory-request"
+      ]
+    }
+  ]
+}

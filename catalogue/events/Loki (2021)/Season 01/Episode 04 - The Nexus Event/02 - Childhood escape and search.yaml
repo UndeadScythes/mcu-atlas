@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "id": "lok1-child-sylvie-intake",
+      "type": "imprisonment",
+      "name": "Young Sylvie is processed at the TVA",
+      "description": "Sylvie is taken through intake and brought before the court for an alleged deviation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-renslayer"
+      ]
+    },
+    {
+      "id": "lok1-child-sylvie-escape",
+      "type": "escape",
+      "name": "Young Sylvie escapes the TVA",
+      "description": "She takes a TemPad during processing and opens a time door before the officers can stop her.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok1-child-sylvie-intake"
+      ]
+    },
+    {
+      "id": "lok1-renslayer-keepers-audience",
+      "type": "meeting",
+      "name": "Renslayer consults the Time-Keepers",
+      "description": "The judge visits the chamber during the search for the escaped adult variants.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-keepers-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-time-keepers"
+      ],
+      "follows": [
+        "lok1-tva-emergency-response"
+      ]
+    },
+    {
+      "id": "lok1-c20-death-account",
+      "type": "account",
+      "name": "Renslayer reports C-20's death",
+      "description": "Renslayer tells Mobius that C-20 died after the enchantment; her later-discovered recording calls the official explanation into question.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-mobius",
+        "lok1-c20"
+      ],
+      "follows": [
+        "lok1-renslayer-keepers-audience"
+      ],
+      "notes": "Death reported by Renslayer, who has concealed evidence. Do not assign a terminal lifecycle event or confirm causal attribution."
+    },
+    {
+      "id": "lok1-lamentis-monitoring",
+      "type": "monitoring",
+      "name": "TVA searches for Loki and Sylvie",
+      "description": "The officers monitor the timeline for evidence of the fugitives' whereabouts.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-tva",
+        "lok1-mobius",
+        "lok1-b15"
+      ],
+      "follows": [
+        "lok1-c20-death-account"
+      ]
+    }
+  ]
+}

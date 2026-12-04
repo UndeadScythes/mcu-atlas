@@ -1,0 +1,283 @@
+{
+  "events": [
+    {
+      "id": "lok1-lamentis-arrival",
+      "type": "arrival",
+      "name": "Loki and Sylvie arrive on Lamentis-1",
+      "description": "They land on a moon facing imminent destruction and recognise that they cannot simply leave.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-sylvie-tempad"
+      ],
+      "causedBy": [
+        "lok1-lamentis-escape"
+      ]
+    },
+    {
+      "id": "lok1-tempad-power-failure",
+      "type": "failure",
+      "name": "The TemPad runs out of power",
+      "description": "The device cannot open another time door, forcing the pair to seek a power source.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-sylvie-tempad"
+      ],
+      "follows": [
+        "lok1-lamentis-arrival"
+      ]
+    },
+    {
+      "id": "lok1-lamentis-truce",
+      "type": "agreement",
+      "name": "Loki and Sylvie agree to cooperate",
+      "description": "They suspend their conflict to find a means of escaping the catastrophe.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-tempad-power-failure"
+      ]
+    },
+    {
+      "id": "lok1-sylvie-name",
+      "type": "disclosure",
+      "name": "Sylvie introduces her chosen name",
+      "description": "She rejects the labels Loki uses for her and identifies herself as Sylvie.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-lamentis-truce"
+      ]
+    },
+    {
+      "id": "lok1-lamentis-cabin",
+      "type": "meeting",
+      "name": "The variants question a resident",
+      "description": "Their attempts to deceive a woman fail, but she directs them toward an evacuation train.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-sylvie-name"
+      ]
+    },
+    {
+      "id": "lok1-train-boarding",
+      "type": "entry",
+      "name": "Loki and Sylvie board the evacuation train",
+      "description": "Loki disguises himself as a guard and Sylvie uses enchantment to gain access to the transport.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis-train",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-lamentis-cabin"
+      ]
+    },
+    {
+      "id": "lok1-train-discussion",
+      "type": "discussion",
+      "name": "The variants discuss their mothers and relationships",
+      "description": "During their journey they share personal memories, magical abilities and views of love.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-train-boarding"
+      ]
+    },
+    {
+      "id": "lok1-train-disturbance",
+      "type": "combat",
+      "name": "Loki exposes their cover",
+      "description": "Loki draws attention while drinking and singing; the guards confront the pair and a fight follows.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-train-discussion"
+      ]
+    },
+    {
+      "id": "lok1-train-ejection",
+      "type": "departure",
+      "name": "Loki and Sylvie leave the moving train",
+      "description": "Loki is thrown out during the fight and Sylvie follows him, abandoning the transport.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-train-disturbance"
+      ]
+    },
+    {
+      "id": "lok1-tempad-break",
+      "type": "destruction",
+      "name": "Sylvie's TemPad is found broken",
+      "description": "The device is unusable after the fall, leaving the pair without a functioning means of opening a time door.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki",
+        "lok1-sylvie-tempad"
+      ],
+      "follows": [
+        "lok1-train-ejection"
+      ]
+    },
+    {
+      "id": "lok1-ark-plan",
+      "type": "planning",
+      "name": "Loki proposes taking the evacuation ark",
+      "description": "The pair decide to reach the city and escape aboard the vessel instead of repairing the TemPad.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-lamentis-ark"
+      ],
+      "follows": [
+        "lok1-tempad-break"
+      ]
+    },
+    {
+      "id": "lok1-tva-variant-disclosure",
+      "type": "disclosure",
+      "name": "Sylvie reveals that TVA workers are variants",
+      "description": "She explains that C-20's recovered memories indicate an earlier life, contradicting the TVA's official history.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-lamentis",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki",
+        "lok1-c20",
+        "lok1-tva"
+      ],
+      "follows": [
+        "lok1-ark-plan"
+      ]
+    },
+    {
+      "id": "lok1-shuroo-arrival",
+      "type": "arrival",
+      "name": "The pair reach the evacuation city",
+      "description": "Loki and Sylvie enter a crowd attempting to reach the last available transport.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-sharoo",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-lamentis-ark"
+      ],
+      "follows": [
+        "lok1-ark-plan"
+      ]
+    },
+    {
+      "id": "lok1-ark-approach",
+      "type": "combat",
+      "name": "The variants fight toward the ark",
+      "description": "They attempt to reach the vessel through the crowd and guards while the catastrophe intensifies.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-sharoo",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-lamentis-ark"
+      ],
+      "follows": [
+        "lok1-shuroo-arrival"
+      ]
+    },
+    {
+      "id": "lok1-ark-destruction",
+      "type": "destruction",
+      "name": "The evacuation ark is destroyed",
+      "description": "Falling planetary debris destroys the spacecraft before the pair can use it, eliminating their escape plan.",
+      "time": "2077",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-sharoo",
+      "evidence": "observed",
+      "participants": [
+        "lok1-lamentis-ark",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok1-ark-approach"
+      ]
+    }
+  ]
+}

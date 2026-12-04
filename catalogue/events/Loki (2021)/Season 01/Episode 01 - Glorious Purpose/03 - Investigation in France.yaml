@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "id": "lok1-aix-patrol-attack",
+      "type": "attack",
+      "name": "A TVA patrol is killed in France",
+      "description": "Mobius investigates the remains of an attacked unit whose reset charge is missing.",
+      "time": "1549",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-aix",
+      "evidence": "inferred",
+      "participants": [
+        "lok1-minutemen",
+        "lok1-sylvie"
+      ],
+      "notes": "Attribution to Sylvie inferred from the later investigation, not observed attack."
+    },
+    {
+      "id": "lok1-aix-investigation",
+      "type": "investigation",
+      "name": "Mobius interviews a witness",
+      "description": "A child provides evidence connected with the fugitive and Mobius reassures the witness.",
+      "time": "1549",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-aix",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-kablooie-wrapper"
+      ],
+      "follows": [
+        "lok1-aix-patrol-attack"
+      ]
+    },
+    {
+      "id": "lok1-aix-gum-recovery",
+      "type": "recovery",
+      "name": "Mobius retains the gum evidence",
+      "description": "The unusual wrapper is collected as a clue to a possible period of origin.",
+      "time": "1549",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-aix",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-kablooie-wrapper"
+      ],
+      "follows": [
+        "lok1-aix-investigation"
+      ]
+    },
+    {
+      "id": "lok1-mobius-loki-file",
+      "type": "communication",
+      "name": "Mobius receives Loki's case file",
+      "description": "Another TVA worker informs Mobius of the new detainee while he investigates the attack.",
+      "time": "1549",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "lok1-aix",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-aix-investigation"
+      ]
+    }
+  ]
+}

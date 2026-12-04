@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "lok1-alioth-introduction",
+      "type": "disclosure",
+      "name": "Classic Loki warns Loki about Alioth",
+      "description": "The survivors identify the approaching cloudlike creature as a threat and urge the newcomer to follow them.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-classic-loki",
+        "lok1-kid-loki",
+        "lok1-boastful-loki",
+        "lok1-alligator-loki",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok1-loki-void-arrival"
+      ]
+    },
+    {
+      "id": "lok1-void-bunker-arrival",
+      "type": "arrival",
+      "name": "The variants reach their hideout",
+      "description": "The group leads Loki to a concealed shelter and explains their strategy of surviving rather than escaping.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void-bunker",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-void-loki-group"
+      ],
+      "follows": [
+        "lok1-alioth-introduction"
+      ]
+    },
+    {
+      "id": "lok1-kid-history-account",
+      "type": "account",
+      "name": "Kid Loki describes his Nexus Event",
+      "description": "The young variant says he killed Thor in his own history, explaining why the others acknowledge his leadership.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void-bunker",
+      "evidence": "observed",
+      "participants": [
+        "lok1-kid-loki",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-void-bunker-arrival"
+      ]
+    },
+    {
+      "id": "lok1-boastful-account",
+      "type": "account",
+      "name": "Boastful Loki claims to have defeated the Avengers",
+      "description": "He claims a history of victories and collecting the Infinity Stones, disputed by the other survivors.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void-bunker",
+      "evidence": "observed",
+      "participants": [
+        "lok1-boastful-loki",
+        "lok1-alligator-loki",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-void-bunker-arrival"
+      ]
+    },
+    {
+      "id": "lok1-classic-history-account",
+      "type": "account",
+      "name": "Classic Loki describes his survival and isolation",
+      "description": "He says that an illusion let him evade Thanos and that the TVA captured him when he eventually sought companionship.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void-bunker",
+      "evidence": "observed",
+      "participants": [
+        "lok1-classic-loki",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok1-void-bunker-arrival"
+      ]
+    },
+    {
+      "id": "lok1-loki-escape-plan",
+      "type": "proposal",
+      "name": "Loki proposes escaping the Void",
+      "description": "Loki asks the survivors to help defeat Alioth and return to the TVA to aid Sylvie.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void-bunker",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-void-loki-group",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok1-classic-history-account"
+      ]
+    }
+  ]
+}

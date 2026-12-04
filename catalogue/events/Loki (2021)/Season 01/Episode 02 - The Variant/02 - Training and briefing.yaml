@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "id": "lok1-loki-training",
+      "type": "training",
+      "name": "Miss Minutes tests Loki's TVA knowledge",
+      "description": "Loki studies procedures and argues with the animated instructor before his first field mission.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok1-loki-recruitment"
+      ]
+    },
+    {
+      "id": "lok1-variant-briefing",
+      "type": "meeting",
+      "name": "The team reviews known Loki variants",
+      "description": "Mobius and B-15 brief the patrol; Loki clarifies the difference between his illusion and duplication abilities.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-b15",
+        "eg-2012-loki",
+        "lok1-minutemen"
+      ],
+      "follows": [
+        "lok1-loki-training"
+      ]
+    }
+  ]
+}

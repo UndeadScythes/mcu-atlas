@@ -1,0 +1,247 @@
+{
+  "events": [
+    {
+      "id": "wm-evt-doorman-work",
+      "type": "activity",
+      "name": "DeMarr works at the Wilcox Club",
+      "description": "DeMarr is employed as a club doorman.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-wilcox-club",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr"
+      ]
+    },
+    {
+      "id": "wm-evt-waste-exposure",
+      "type": "exposure",
+      "name": "DeMarr encounters Roxxon waste",
+      "description": "Exposure to material from a waste container precipitates an unusual experience.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-wilcox-club",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr"
+      ],
+      "follows": [
+        "wm-evt-doorman-work"
+      ]
+    },
+    {
+      "id": "wm-evt-door-experience",
+      "type": "experience",
+      "name": "DeMarr experiences a space containing doors",
+      "description": "DeMarr finds himself in an unfamiliar environment; its nature and cosmological identity remain unresolved.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr"
+      ],
+      "follows": [
+        "wm-evt-waste-exposure"
+      ]
+    },
+    {
+      "id": "wm-evt-doorman-abilities",
+      "type": "discovery",
+      "name": "DeMarr discovers his new abilities",
+      "description": "DeMarr can pass through solid matter and permit objects to pass through him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr"
+      ],
+      "follows": [
+        "wm-evt-door-experience"
+      ]
+    },
+    {
+      "id": "wm-evt-club-fire",
+      "type": "incident",
+      "name": "A fire occurs at the Wilcox Club",
+      "description": "The club's occupants are endangered by a fire.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-wilcox-club",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr",
+        "wm-josh-gad"
+      ]
+    },
+    {
+      "id": "wm-evt-club-rescue",
+      "type": "rescue",
+      "name": "DeMarr rescues club patrons",
+      "description": "DeMarr uses his abilities to help Josh Gad and other people escape the fire.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-wilcox-club",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr",
+        "wm-josh-gad"
+      ],
+      "follows": [
+        "wm-evt-club-fire",
+        "wm-evt-doorman-abilities"
+      ]
+    },
+    {
+      "id": "wm-evt-doorman-celebrity",
+      "type": "announcement",
+      "name": "DeMarr becomes known publicly as Doorman",
+      "description": "Publicity surrounding his rescue establishes the name.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr"
+      ],
+      "follows": [
+        "wm-evt-club-rescue"
+      ]
+    },
+    {
+      "id": "wm-evt-bodyguard-employment",
+      "type": "agreement",
+      "name": "Gad employs DeMarr",
+      "description": "Gad recruits DeMarr as a bodyguard.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-josh-gad",
+        "wm-demarr"
+      ],
+      "follows": [
+        "wm-evt-club-rescue"
+      ]
+    },
+    {
+      "id": "wm-evt-cash-grab-casting",
+      "type": "casting",
+      "name": "Gad casts DeMarr in Cash Grab",
+      "description": "Gad arranges for DeMarr's abilities to be incorporated into the heist movie.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-josh-gad",
+        "wm-demarr",
+        "wm-cash-grab"
+      ],
+      "follows": [
+        "wm-evt-bodyguard-employment"
+      ]
+    },
+    {
+      "id": "wm-evt-cash-grab-success",
+      "type": "publication",
+      "name": "Cash Grab is released successfully",
+      "description": "The film's reception makes DeMarr a celebrity.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-cash-grab"
+      ],
+      "follows": [
+        "wm-evt-cash-grab-casting"
+      ]
+    },
+    {
+      "id": "wm-evt-celebrity-strain",
+      "type": "experience",
+      "name": "DeMarr struggles with fame",
+      "description": "Public scrutiny and the demands of celebrity contribute to DeMarr's difficulties.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr"
+      ],
+      "follows": [
+        "wm-evt-cash-grab-success"
+      ]
+    },
+    {
+      "id": "wm-evt-sequel-production",
+      "type": "activity",
+      "name": "Cash Grab 2 enters production",
+      "description": "DeMarr and Gad return for the sequel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr",
+        "wm-josh-gad",
+        "wm-cash-grab-2"
+      ],
+      "follows": [
+        "wm-evt-cash-grab-success"
+      ]
+    },
+    {
+      "id": "wm-evt-gad-disappearance",
+      "type": "disappearance",
+      "name": "Josh Gad disappears during filming",
+      "description": "Gad passes into DeMarr's portal-like manifestation and fails to emerge; his destination and fate are not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-josh-gad",
+        "wm-demarr"
+      ],
+      "follows": [
+        "wm-evt-sequel-production"
+      ]
+    },
+    {
+      "id": "wm-evt-doorman-surveillance",
+      "type": "surveillance",
+      "name": "Damage Control imposes surveillance on DeMarr",
+      "description": "The agency monitors DeMarr after Gad's disappearance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-demarr"
+      ],
+      "follows": [
+        "wm-evt-gad-disappearance"
+      ]
+    },
+    {
+      "id": "wm-evt-clause-creation",
+      "type": "agreement",
+      "name": "Hollywood studios introduce the Doorman Clause",
+      "description": "The industry adopts contractual restrictions preventing superpowered people from working on film productions.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-doorman-clause"
+      ],
+      "follows": [
+        "wm-evt-gad-disappearance"
+      ]
+    }
+  ]
+}

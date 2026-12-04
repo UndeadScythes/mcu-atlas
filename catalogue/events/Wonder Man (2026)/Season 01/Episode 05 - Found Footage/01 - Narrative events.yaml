@@ -1,0 +1,202 @@
+{
+  "events": [
+    {
+      "id": "wm-evt-callback-celebration",
+      "type": "celebration",
+      "name": "Simon and Trevor celebrate their callbacks",
+      "description": "Trevor spends time with Simon despite Cleary's attempts to contact him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-callbacks"
+      ]
+    },
+    {
+      "id": "wm-evt-debt-confrontation",
+      "type": "encounter",
+      "name": "People seeking repayment confront Trevor",
+      "description": "Simon and Trevor encounter Patrick Connor and his associates over Trevor's debt.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-patrick"
+      ],
+      "follows": [
+        "wm-evt-callback-celebration"
+      ]
+    },
+    {
+      "id": "wm-evt-simon-defence",
+      "type": "intervention",
+      "name": "Simon uses his abilities to defend Trevor",
+      "description": "Simon reveals his abilities during the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-patrick"
+      ],
+      "follows": [
+        "wm-evt-debt-confrontation"
+      ]
+    },
+    {
+      "id": "wm-evt-jayden-recording",
+      "type": "recording",
+      "name": "Jayden records Simon using his powers",
+      "description": "Jayden captures evidence of the incident on his camera.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-jayden",
+        "wm-jayden-camera"
+      ],
+      "follows": [
+        "wm-evt-simon-defence"
+      ]
+    },
+    {
+      "id": "wm-evt-footage-pursuit",
+      "type": "pursuit",
+      "name": "Simon and Trevor pursue Jayden",
+      "description": "The actors attempt to recover the footage before Simon's abilities become public.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-jayden"
+      ],
+      "follows": [
+        "wm-evt-jayden-recording"
+      ]
+    },
+    {
+      "id": "wm-evt-footage-bargain",
+      "type": "agreement",
+      "name": "Jayden offers to erase the recording",
+      "description": "Jayden asks the pair to help retrieve a motorcycle in exchange for deleting the footage.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-jayden",
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-footage-pursuit"
+      ]
+    },
+    {
+      "id": "wm-evt-esteban-encounter",
+      "type": "meeting",
+      "name": "The actors confront Esteban",
+      "description": "Esteban disputes Jayden's account of the motorcycle.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-esteban",
+        "wm-jayden",
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-footage-bargain"
+      ]
+    },
+    {
+      "id": "wm-evt-debt-return",
+      "type": "conflict",
+      "name": "Trevor's pursuers confront the group again",
+      "description": "The pursuers take Jayden hostage during the dispute.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-patrick",
+        "wm-jayden",
+        "wm-esteban",
+        "trevor-slattery",
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-esteban-encounter"
+      ]
+    },
+    {
+      "id": "wm-evt-footage-deletion",
+      "type": "destruction",
+      "name": "Trevor deletes Jayden's recording",
+      "description": "With assistance Trevor removes the footage from the camera.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "wm-jayden-camera"
+      ],
+      "follows": [
+        "wm-evt-debt-return"
+      ]
+    },
+    {
+      "id": "wm-evt-police-intervention",
+      "type": "intervention",
+      "name": "Police intervene in the confrontation",
+      "description": "Police arrive and Simon and Trevor leave the scene.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-patrick"
+      ],
+      "follows": [
+        "wm-evt-debt-return"
+      ]
+    },
+    {
+      "id": "wm-evt-callback-reschedule",
+      "type": "communication",
+      "name": "Janelle announces an earlier callback",
+      "description": "The actors learn that the callback will take place at Kovak's home that day.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-janelle",
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-police-intervention"
+      ]
+    }
+  ]
+}

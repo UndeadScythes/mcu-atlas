@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "id": "wm-evt-callback-arrival",
+      "type": "arrival",
+      "name": "Simon and Trevor arrive at Kovak's home",
+      "description": "The exhausted actors join the other candidates for the final auditions.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-kovak-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-von-kovak"
+      ],
+      "follows": [
+        "wm-evt-callback-reschedule"
+      ]
+    },
+    {
+      "id": "wm-evt-improv-exercise",
+      "type": "audition",
+      "name": "Kovak tests the actors' improvisation",
+      "description": "Trevor performs successfully while Simon struggles to respond authentically.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-kovak-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-von-kovak"
+      ],
+      "follows": [
+        "wm-evt-callback-arrival"
+      ]
+    },
+    {
+      "id": "wm-evt-simon-dream",
+      "type": "experience",
+      "name": "Simon dreams of losing control of his abilities",
+      "description": "Simon imagines harming another actor while asleep. The dreamed occurrence is not catalogued as a death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-kovak-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-improv-exercise"
+      ]
+    },
+    {
+      "id": "wm-evt-trevor-reassurance",
+      "type": "conversation",
+      "name": "Trevor encourages Simon to express his emotions",
+      "description": "Trevor reassures Simon about his abilities and encourages him to draw upon his own experience.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-kovak-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-simon-dream"
+      ]
+    },
+    {
+      "id": "wm-evt-paired-audition",
+      "type": "audition",
+      "name": "Simon and Trevor perform together",
+      "description": "The pair impress Kovak with their performance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-kovak-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-von-kovak"
+      ],
+      "follows": [
+        "wm-evt-trevor-reassurance"
+      ]
+    },
+    {
+      "id": "wm-evt-casting",
+      "type": "casting",
+      "name": "Kovak casts Simon and Trevor",
+      "description": "Kovak selects Simon for Wonder Man and Trevor for Barnaby.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-kovak-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-von-kovak",
+        "wm-wonder-man-persona",
+        "wm-barnaby-persona",
+        "wm-remake-film"
+      ],
+      "follows": [
+        "wm-evt-paired-audition"
+      ]
+    },
+    {
+      "id": "wm-evt-cleary-pressure",
+      "type": "conversation",
+      "name": "Cleary demands progress from Trevor",
+      "description": "Trevor confirms Simon has abilities but asks for additional time to obtain evidence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-casting",
+        "wm-evt-recording-destruction"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "id": "wm-evt-hack-review",
+      "type": "investigation",
+      "name": "Cleary reviews the retrieved computer data",
+      "description": "The data does not provide the evidence of Simon's abilities that Cleary sought.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary"
+      ],
+      "follows": [
+        "wm-evt-computer-access"
+      ]
+    },
+    {
+      "id": "wm-evt-party-assignment",
+      "type": "assignment",
+      "name": "Cleary instructs Trevor to record Simon's family",
+      "description": "Trevor is tasked with attending the family gathering and collecting information.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary",
+        "trevor-slattery",
+        "wm-wiretap"
+      ],
+      "follows": [
+        "wm-evt-hack-review"
+      ]
+    },
+    {
+      "id": "wm-evt-family-party",
+      "type": "celebration",
+      "name": "Simon and Trevor attend Martha's birthday",
+      "description": "Trevor meets Simon's relatives at the Williams home.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-pacoima-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-martha",
+        "wm-eric"
+      ],
+      "follows": [
+        "wm-evt-party-assignment"
+      ]
+    },
+    {
+      "id": "wm-evt-martha-conversation",
+      "type": "conversation",
+      "name": "Martha tells Trevor about Simon's isolation",
+      "description": "Martha describes her son's difficulty forming close friendships.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-pacoima-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-martha",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-family-party"
+      ]
+    },
+    {
+      "id": "wm-evt-brothers-argument",
+      "type": "conflict",
+      "name": "Simon argues with Eric",
+      "description": "The brothers clash over Simon's acting career.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-pacoima-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-eric"
+      ],
+      "follows": [
+        "wm-evt-family-party"
+      ]
+    },
+    {
+      "id": "wm-evt-kitchen-outburst",
+      "type": "manifestation",
+      "name": "Simon damages the kitchen island",
+      "description": "An uncontrolled manifestation of Simon's abilities damages the kitchen during the argument.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-pacoima-home",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-eric",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-brothers-argument"
+      ]
+    },
+    {
+      "id": "wm-evt-powers-disclosure",
+      "type": "conversation",
+      "name": "Simon speaks to Trevor about his abilities",
+      "description": "After leaving the party Simon acknowledges his powers to Trevor.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-kitchen-outburst"
+      ]
+    },
+    {
+      "id": "wm-evt-recording-destruction",
+      "type": "destruction",
+      "name": "Trevor destroys his recording",
+      "description": "Trevor removes the evidence collected at the gathering instead of supplying it to Cleary.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "wm-wiretap"
+      ],
+      "follows": [
+        "wm-evt-powers-disclosure"
+      ]
+    },
+    {
+      "id": "wm-evt-callbacks",
+      "type": "communication",
+      "name": "Janelle announces callbacks for both actors",
+      "description": "The actors learn they have progressed in the casting process.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-janelle"
+      ],
+      "follows": [
+        "wm-evt-recording-destruction"
+      ]
+    }
+  ]
+}

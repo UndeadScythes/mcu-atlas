@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "wm-evt-remake-production",
+      "type": "activity",
+      "name": "Production begins on the Wonder Man remake",
+      "description": "Simon and Trevor begin work on the movie.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-film-set",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-von-kovak",
+        "wm-remake-film"
+      ],
+      "follows": [
+        "wm-evt-casting"
+      ]
+    },
+    {
+      "id": "wm-evt-profile-notice",
+      "type": "communication",
+      "name": "Janelle informs the actors of Friedman's profile",
+      "description": "Simon worries that the journalist may discover his abilities.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-janelle",
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-remake-production"
+      ]
+    },
+    {
+      "id": "wm-evt-family-interviews",
+      "type": "investigation",
+      "name": "Friedman interviews people close to Simon",
+      "description": "Friedman speaks with Vivian and Simon's family as part of her research.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "reported",
+      "participants": [
+        "wm-kathy",
+        "wm-vivian",
+        "wm-martha",
+        "wm-eric"
+      ]
+    },
+    {
+      "id": "wm-evt-vivian-knowledge",
+      "type": "disclosure",
+      "name": "Vivian tells Simon she knows about his powers",
+      "description": "Vivian assures Simon she did not reveal his abilities to Friedman.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-vivian",
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-family-interviews"
+      ]
+    },
+    {
+      "id": "wm-evt-profile-interview",
+      "type": "interview",
+      "name": "Friedman interviews Simon and Trevor",
+      "description": "Friedman discusses Simon's family and challenges Trevor about his recent arrest and arrangement with authorities.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-kathy",
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-profile-notice",
+        "wm-evt-vivian-knowledge"
+      ]
+    },
+    {
+      "id": "wm-evt-trevor-walkout",
+      "type": "departure",
+      "name": "Trevor leaves the interview",
+      "description": "Trevor departs after Friedman's questions about his legal situation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-profile-interview"
+      ]
+    },
+    {
+      "id": "wm-evt-surveillance-confession",
+      "type": "disclosure",
+      "name": "Trevor admits spying on Simon",
+      "description": "Trevor explains his agreement with Damage Control after Simon confronts him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-trevor-walkout",
+        "wm-evt-cleary-deal"
+      ]
+    },
+    {
+      "id": "wm-evt-soundstage-outburst",
+      "type": "manifestation",
+      "name": "Simon destroys the Wonder Man set",
+      "description": "Distressed by the revelation Simon releases energy on the soundstage, damaging the production site.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-film-set",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-surveillance-confession"
+      ]
+    }
+  ]
+}

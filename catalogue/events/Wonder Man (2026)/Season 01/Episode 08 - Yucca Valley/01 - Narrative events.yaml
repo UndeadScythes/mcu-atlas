@@ -1,0 +1,282 @@
+{
+  "events": [
+    {
+      "id": "wm-evt-simon-fear",
+      "type": "experience",
+      "name": "Simon fears arrest by Damage Control",
+      "description": "Simon returns home and expects the agency to take him into custody.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-simon-apartment",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-soundstage-outburst"
+      ]
+    },
+    {
+      "id": "wm-evt-mandarin-return",
+      "type": "portrayal",
+      "name": "Trevor reprises the fabricated Mandarin",
+      "description": "Trevor records a public statement in the Mandarin role, falsely accepting responsibility for the soundstage incident.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-trevor-hotel",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "mandarin-fabricated-persona"
+      ],
+      "follows": [
+        "wm-evt-soundstage-outburst"
+      ]
+    },
+    {
+      "id": "wm-evt-trevor-call",
+      "type": "communication",
+      "name": "Trevor tells Simon he has a solution",
+      "description": "Trevor contacts Simon before his arrest and takes responsibility for their situation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-simon-fear"
+      ]
+    },
+    {
+      "id": "wm-evt-trevor-detention",
+      "type": "arrest",
+      "name": "Damage Control arrests Trevor",
+      "description": "Cleary accepts Trevor's public claim despite suspecting that Simon caused the incident.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-trevor-hotel",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "mm-cleary"
+      ],
+      "follows": [
+        "wm-evt-mandarin-return"
+      ]
+    },
+    {
+      "id": "wm-evt-production-resumption",
+      "type": "activity",
+      "name": "Kovak resumes filming Wonder Man",
+      "description": "The director encourages Simon to draw on his experience with Trevor in completing the performance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-film-set",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-von-kovak",
+        "wm-remake-film"
+      ],
+      "follows": [
+        "wm-evt-trevor-detention"
+      ]
+    },
+    {
+      "id": "wm-evt-barnaby-recast",
+      "type": "casting",
+      "name": "Joe Pantoliano replaces Trevor as Barnaby",
+      "description": "The production completes the role with a different performer.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-film-set",
+      "evidence": "observed",
+      "participants": [
+        "wm-joe-pantoliano",
+        "wm-barnaby-persona",
+        "wm-remake-film"
+      ],
+      "follows": [
+        "wm-evt-trevor-detention"
+      ]
+    },
+    {
+      "id": "wm-evt-glasses-transfer",
+      "type": "transfer",
+      "name": "Simon receives the original Wonder Man sunglasses",
+      "description": "Simon receives the accessory for his performance in the remake.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-film-set",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-wonder-man-glasses"
+      ],
+      "follows": [
+        "wm-evt-production-resumption"
+      ]
+    },
+    {
+      "id": "wm-evt-hero-portrayal",
+      "type": "portrayal",
+      "name": "Simon performs as Wonder Man",
+      "description": "Simon completes his performance in the fictional superhero role.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-film-set",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-wonder-man-persona",
+        "wm-remake-film",
+        "wm-wonder-man-glasses"
+      ],
+      "follows": [
+        "wm-evt-glasses-transfer",
+        "wm-evt-barnaby-recast"
+      ]
+    },
+    {
+      "id": "wm-evt-film-premiere",
+      "type": "publication",
+      "name": "The Wonder Man remake premieres",
+      "description": "The completed movie is presented publicly and Simon achieves professional success.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-von-kovak",
+        "wm-remake-film"
+      ],
+      "follows": [
+        "wm-evt-hero-portrayal"
+      ]
+    },
+    {
+      "id": "wm-evt-brothers-reconciliation",
+      "type": "conversation",
+      "name": "Eric expresses pride in Simon",
+      "description": "Simon receives recognition from his brother following the film's success.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-eric"
+      ],
+      "follows": [
+        "wm-evt-film-premiere"
+      ]
+    },
+    {
+      "id": "wm-evt-career-opportunities",
+      "type": "conversation",
+      "name": "Janelle discusses Simon's future roles",
+      "description": "Simon's success gives him greater choice over future work.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-janelle"
+      ],
+      "follows": [
+        "wm-evt-film-premiere"
+      ]
+    },
+    {
+      "id": "wm-evt-chuck-approach",
+      "type": "deception",
+      "name": "Simon approaches Chuck Eastman",
+      "description": "Simon presents his interest in Chuck's work as research for a film role.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-chuck"
+      ],
+      "follows": [
+        "wm-evt-career-opportunities"
+      ]
+    },
+    {
+      "id": "wm-evt-prison-access",
+      "type": "intrusion",
+      "name": "Simon gains access to the Damage Control prison",
+      "description": "Chuck allows Simon to accompany him at work, giving Simon access to the detention facility.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-yucca-valley-prison",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-chuck"
+      ],
+      "follows": [
+        "wm-evt-chuck-approach"
+      ]
+    },
+    {
+      "id": "wm-evt-ionic-assessment",
+      "type": "discovery",
+      "name": "Cleary identifies the nature of Simon's energy",
+      "description": "Cleary reports findings about Simon's ionic abilities to Heyerdahl.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary",
+        "wm-heyerdahl"
+      ],
+      "follows": [
+        "wm-evt-soundstage-outburst"
+      ]
+    },
+    {
+      "id": "wm-evt-trevor-rescue",
+      "type": "rescue",
+      "name": "Simon frees Trevor from prison",
+      "description": "Simon uses his abilities to remove Trevor from captivity.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-yucca-valley-prison",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-prison-access",
+        "wm-evt-trevor-detention"
+      ]
+    },
+    {
+      "id": "wm-evt-flight-escape",
+      "type": "escape",
+      "name": "Simon flies away with Trevor",
+      "description": "The pair escapes the facility using Simon's ability to fly; their subsequent destination is not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-trevor-rescue"
+      ]
+    }
+  ]
+}

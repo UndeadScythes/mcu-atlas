@@ -1,0 +1,179 @@
+{
+  "events": [
+    {
+      "id": "wm-evt-original-portrayal",
+      "type": "portrayal",
+      "name": "Brent Willard portrays Wonder Man",
+      "description": "Willard plays the fictional superhero in the original movie.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wm-brent-willard",
+        "wm-wonder-man-persona",
+        "wm-original-film"
+      ]
+    },
+    {
+      "id": "wm-evt-childhood-film",
+      "type": "activity",
+      "name": "Simon's father takes him to see Wonder Man",
+      "description": "Simon watches the original film with his father during childhood; the experience helps inspire his ambitions.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "wm-sanford",
+        "wm-original-film"
+      ]
+    },
+    {
+      "id": "wm-evt-ahs-dismissal",
+      "type": "dismissal",
+      "name": "Simon loses his American Horror Story role",
+      "description": "The production dismisses Simon after repeated disagreements over his performance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon"
+      ]
+    },
+    {
+      "id": "wm-evt-vivian-breakup",
+      "type": "separation",
+      "name": "Vivian ends her relationship with Simon",
+      "description": "Simon's relationship ends on the day he loses his role.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-simon-apartment",
+      "evidence": "observed",
+      "participants": [
+        "wm-vivian",
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-ahs-dismissal"
+      ]
+    },
+    {
+      "id": "wm-evt-trevor-meeting",
+      "type": "meeting",
+      "name": "Simon meets Trevor Slattery",
+      "description": "The actors meet and Trevor tells Simon about the upcoming Wonder Man remake.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ]
+    },
+    {
+      "id": "wm-evt-agent-rejection",
+      "type": "conversation",
+      "name": "Janelle declines to secure Simon an audition",
+      "description": "Simon's recent conduct makes his agent reluctant to arrange another opportunity.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-janelle",
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-trevor-meeting",
+        "wm-evt-ahs-dismissal"
+      ]
+    },
+    {
+      "id": "wm-evt-audition-information",
+      "type": "acquisition",
+      "name": "Simon obtains the audition information",
+      "description": "Simon accesses his agent's computer and goes to the casting session without her approval.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-agent-rejection"
+      ]
+    },
+    {
+      "id": "wm-evt-audition-advice",
+      "type": "conversation",
+      "name": "Trevor advises Simon on his audition",
+      "description": "Trevor encourages Simon to approach the performance less mechanically.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-audition-information"
+      ]
+    },
+    {
+      "id": "wm-evt-first-audition",
+      "type": "audition",
+      "name": "Simon auditions for Wonder Man",
+      "description": "Simon performs for the casting team using Trevor's advice.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-audition-advice"
+      ]
+    },
+    {
+      "id": "wm-evt-actors-drinks",
+      "type": "meeting",
+      "name": "Simon and Trevor spend time together",
+      "description": "The actors begin developing a friendship following the auditions.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-first-audition"
+      ]
+    },
+    {
+      "id": "wm-evt-cleary-contact",
+      "type": "communication",
+      "name": "Cleary checks Trevor's contact with Simon",
+      "description": "The audience learns Trevor is acting under instructions from Damage Control.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "mm-cleary"
+      ],
+      "follows": [
+        "wm-evt-actors-drinks"
+      ]
+    }
+  ]
+}

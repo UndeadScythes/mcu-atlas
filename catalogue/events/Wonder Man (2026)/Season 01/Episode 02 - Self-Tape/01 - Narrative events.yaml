@@ -1,0 +1,171 @@
+{
+  "events": [
+    {
+      "id": "wm-evt-trevor-return",
+      "type": "journey",
+      "name": "Trevor returns to Hollywood",
+      "description": "After his captivity with the Ten Rings, Trevor resumes his pursuit of an acting career.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery"
+      ]
+    },
+    {
+      "id": "wm-evt-trevor-arrest",
+      "type": "arrest",
+      "name": "Authorities arrest Trevor",
+      "description": "Trevor is detained after his return to the United States.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-trevor-return"
+      ]
+    },
+    {
+      "id": "wm-evt-cleary-deal",
+      "type": "agreement",
+      "name": "Trevor agrees to assist Damage Control",
+      "description": "Cleary offers Trevor an alternative to serving the remainder of his sentence in exchange for cooperation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "mm-cleary"
+      ],
+      "follows": [
+        "wm-evt-trevor-arrest"
+      ]
+    },
+    {
+      "id": "wm-evt-self-tape-request",
+      "type": "communication",
+      "name": "Janelle arranges another audition",
+      "description": "Janelle reports a favourable response to Simon's audition and asks him to prepare a recording for another role.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-janelle",
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-first-audition"
+      ]
+    },
+    {
+      "id": "wm-evt-apartment-outburst",
+      "type": "manifestation",
+      "name": "Simon releases energy inside his apartment",
+      "description": "Frustration while preparing the recording culminates in an uncontrolled discharge that damages the apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-simon-apartment",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon"
+      ],
+      "follows": [
+        "wm-evt-self-tape-request"
+      ]
+    },
+    {
+      "id": "wm-evt-trevor-help",
+      "type": "communication",
+      "name": "Simon asks Trevor to help with his recording",
+      "description": "Simon seeks Trevor's assistance after struggling to prepare the audition alone.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-apartment-outburst"
+      ]
+    },
+    {
+      "id": "wm-evt-hack-assignment",
+      "type": "assignment",
+      "name": "Cleary instructs Trevor to access Simon's computer",
+      "description": "Cleary provides a device for Trevor to obtain evidence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mm-cleary",
+        "trevor-slattery",
+        "wm-hacking-device"
+      ],
+      "follows": [
+        "wm-evt-cleary-contact"
+      ]
+    },
+    {
+      "id": "wm-evt-recording-attempts",
+      "type": "activity",
+      "name": "Simon and Trevor attempt to film the audition",
+      "description": "They try several locations, including Joe Pantoliano's home, without producing a satisfactory recording.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery",
+        "wm-joe-pantoliano"
+      ],
+      "follows": [
+        "wm-evt-trevor-help"
+      ]
+    },
+    {
+      "id": "wm-evt-self-tape-completion",
+      "type": "activity",
+      "name": "Simon and Trevor complete the audition recording",
+      "description": "They return to Simon's apartment and produce a successful take.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-simon-apartment",
+      "evidence": "observed",
+      "participants": [
+        "wm-simon",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "wm-evt-recording-attempts"
+      ]
+    },
+    {
+      "id": "wm-evt-computer-access",
+      "type": "surveillance",
+      "name": "Trevor covertly accesses Simon's computer",
+      "description": "During the visit Trevor uses the supplied device and notices evidence of damage.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wm-simon-apartment",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "wm-hacking-device"
+      ],
+      "follows": [
+        "wm-evt-hack-assignment",
+        "wm-evt-self-tape-completion"
+      ]
+    }
+  ]
+}

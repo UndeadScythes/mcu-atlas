@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "id": "lok2-timely-demonstration",
+      "type": "demonstration",
+      "name": "Victor Timely demonstrates his prototype",
+      "description": "The inventor presents a miniature temporal device at the exposition, hoping to attract support for his research.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-fair",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "lok2-prototype"
+      ]
+    },
+    {
+      "id": "lok2-loki-fair-arrival",
+      "type": "arrival",
+      "name": "Loki and Mobius track Renslayer to the exposition",
+      "description": "They recognise the inventor as a counterpart of He Who Remains and realise his aura may unlock the Loom.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-fair",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok2-timely"
+      ],
+      "follows": [
+        "lok2-timely-demonstration"
+      ]
+    },
+    {
+      "id": "lok2-renslayer-timely-approach",
+      "type": "meeting",
+      "name": "Renslayer approaches Timely",
+      "description": "Renslayer and Miss Minutes seek to recruit the inventor as a replacement for the deceased creator.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-fair",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes",
+        "lok2-timely"
+      ],
+      "follows": [
+        "lok2-timely-demonstration"
+      ]
+    },
+    {
+      "id": "lok2-timely-scam-pursuit",
+      "type": "pursuit",
+      "name": "Timely is pursued by an aggrieved customer",
+      "description": "An investor challenges the inventor over a device that does not perform as promised, complicating the pursuit.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-fair",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely"
+      ],
+      "follows": [
+        "lok2-timely-demonstration"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-timely-attack",
+      "type": "combat",
+      "name": "Sylvie attempts to kill Timely",
+      "description": "Sylvie seeks to prevent another version of the TVA's creator from gaining power; Loki and Mobius intervene.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-fair",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok2-timely",
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok2-loki-fair-arrival"
+      ]
+    },
+    {
+      "id": "lok2-timely-fair-escape",
+      "type": "escape",
+      "name": "Timely escapes the competing pursuers",
+      "description": "Timely and Renslayer leave the exposition and travel toward his workshop.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-fair",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "lok1-renslayer",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-sylvie-timely-attack"
+      ]
+    },
+    {
+      "id": "lok2-renslayer-abandonment",
+      "type": "betrayal",
+      "name": "Timely abandons Renslayer",
+      "description": "During the journey Timely rejects a proposed partnership and leaves Renslayer behind with Miss Minutes's assistance.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-fair",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "lok1-renslayer",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-timely-fair-escape"
+      ]
+    }
+  ]
+}

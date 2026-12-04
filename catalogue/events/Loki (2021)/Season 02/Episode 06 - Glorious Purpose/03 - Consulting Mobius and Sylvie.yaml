@@ -1,0 +1,35 @@
+{
+  "events": [
+    {
+      "id": "lok2-mobius-earlier-consultation",
+      "type": "discussion",
+      "name": "Loki consults Mobius at an earlier interrogation",
+      "description": "Loki revisits a moment from his initial TVA detention and asks Mobius about the burden of choosing who survives.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-time-theater",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "notes": "Revisited interrogation, not a replay of an identical season-one conversation. The local ordering relative to the original interrogation is unresolved."
+    },
+    {
+      "id": "lok2-sylvie-final-consultation",
+      "type": "discussion",
+      "name": "Loki consults Sylvie about free will",
+      "description": "In a revisited moment Sylvie argues that people deserve the chance to fight for their own histories rather than be erased for safety.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "events": [
+    {
+      "id": "lok2-loki-final-choice",
+      "type": "decision",
+      "name": "Loki chooses a different solution",
+      "description": "Loki returns to the Loom emergency with a plan to destroy the installation instead of expanding its capacity or killing Sylvie.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-loom",
+        "lok1-sylvie",
+        "lok2-timely"
+      ],
+      "notes": "Returns to the same emergency interval; no local follows relationship to repeated earlier outcomes."
+    },
+    {
+      "id": "lok2-loki-gantry",
+      "type": "activity",
+      "name": "Loki replaces Timely on the gantry",
+      "description": "Loki walks into the temporal radiation without relying on the protective suit or the multiplier.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-timely",
+        "lok2-loom"
+      ]
+    },
+    {
+      "id": "lok2-loom-destruction",
+      "type": "destruction",
+      "name": "Loki destroys the Temporal Loom",
+      "description": "Loki breaks the installation that constrains the branching histories; the destruction is distinct from its earlier overload failures.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-loom"
+      ],
+      "follows": [
+        "lok2-loki-gantry"
+      ]
+    },
+    {
+      "id": "lok2-branches-dimming",
+      "type": "catastrophe",
+      "name": "The exposed timelines begin to die",
+      "description": "After the Loom is destroyed, the surrounding timelines lose their vitality, prompting Loki to intervene.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-timelines-tree"
+      ],
+      "follows": [
+        "lok2-loom-destruction"
+      ]
+    },
+    {
+      "id": "lok2-loki-timeline-revival",
+      "type": "restoration",
+      "name": "Loki magically revives the dying timelines",
+      "description": "Loki grasps the branches and restores their vitality instead of allowing them to disappear.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-timelines-tree"
+      ],
+      "follows": [
+        "lok2-branches-dimming"
+      ]
+    },
+    {
+      "id": "lok2-loki-ascension",
+      "type": "journey",
+      "name": "Loki carries the timelines toward the End of Time",
+      "description": "Loki gathers the branches and moves beyond the destroyed Loom, accepting separation from his companions.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-timelines-tree"
+      ],
+      "follows": [
+        "lok2-loki-timeline-revival"
+      ]
+    }
+  ]
+}

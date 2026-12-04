@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "id": "lok2-frank-escape",
+      "type": "escape",
+      "name": "Frank Morris attempts to escape Alcatraz",
+      "description": "Frank and fellow prisoners leave the prison in a branched version of the 1962 escape.",
+      "time": "1962",
+      "universe": "lok2-frank-branch",
+      "calendar": "gregorian",
+      "location": "lok2-alcatraz",
+      "evidence": "observed",
+      "participants": [
+        "lok2-frank"
+      ]
+    },
+    {
+      "id": "lok2-frank-loki-encounter",
+      "type": "meeting",
+      "name": "Loki encounters Frank",
+      "description": "Loki appears during the escape and recognises a person resembling Casey, who does not recognise him.",
+      "time": "1962",
+      "universe": "lok2-frank-branch",
+      "calendar": "gregorian",
+      "location": "lok2-alcatraz",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-frank"
+      ],
+      "follows": [
+        "lok2-frank-escape"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "id": "lok2-don-work",
+      "type": "activity",
+      "name": "Don sells recreational vehicles",
+      "description": "The salesman works in Cleveland and discusses his two children.",
+      "time": "2022",
+      "universe": "lok2-don-branch",
+      "calendar": "gregorian",
+      "location": "lok2-powersports",
+      "evidence": "observed",
+      "participants": [
+        "lok2-don"
+      ]
+    },
+    {
+      "id": "lok2-don-loki-encounter",
+      "type": "meeting",
+      "name": "Loki encounters Don at work",
+      "description": "Loki tries to explain the TVA's disappearance to the man resembling Mobius, who has no knowledge of it.",
+      "time": "2022",
+      "universe": "lok2-don-branch",
+      "calendar": "gregorian",
+      "location": "lok2-powersports",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-don"
+      ],
+      "follows": [
+        "lok2-don-work"
+      ]
+    }
+  ]
+}

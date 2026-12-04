@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "id": "lok2-citadel-revisits",
+      "type": "episode",
+      "name": "Loki repeatedly revisits Sylvie's confrontation",
+      "description": "Loki attempts to prevent the killing without sacrificing Sylvie; she continues to resist his intervention.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-he-who-remains"
+      ],
+      "notes": "Revisits the season-one killing; no duplicate terminal death references or newly invented universes."
+    },
+    {
+      "id": "lok2-hwr-time-freeze",
+      "type": "manifestation",
+      "name": "He Who Remains suspends Sylvie's movement",
+      "description": "The resident demonstrates awareness of Loki's repeated attempts and temporarily freezes the confrontation to speak to him.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-he-who-remains",
+        "lok1-sylvie"
+      ]
+    },
+    {
+      "id": "lok2-hwr-slip-explanation",
+      "type": "account",
+      "name": "He Who Remains claims to have arranged Loki's path",
+      "description": "He indicates that he anticipated Loki's time slipping; whether he directly caused the ability is not independently established.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-he-who-remains"
+      ]
+    },
+    {
+      "id": "lok2-loom-failsafe-disclosure",
+      "type": "account",
+      "name": "He Who Remains explains the Loom's fail-safe",
+      "description": "He claims its overload eliminates branches to preserve the Sacred Timeline, even at the cost of the TVA.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-he-who-remains",
+        "lok2-loom"
+      ],
+      "notes": "Creator's account, not an independently verified universal rule; the depicted failures are separate observations."
+    },
+    {
+      "id": "lok2-loki-time-freeze",
+      "type": "manifestation",
+      "name": "Loki demonstrates control over temporal suspension",
+      "description": "Loki demonstrates that his growing control is not limited to involuntary travel.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-he-who-remains",
+        "lok1-sylvie"
+      ]
+    },
+    {
+      "id": "lok2-hwr-ultimatum",
+      "type": "proposal",
+      "name": "He Who Remains presents Loki with a choice",
+      "description": "The resident argues that Loki must protect his system by killing Sylvie or accept the danger of renewed multiversal conflict.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-he-who-remains",
+        "lok1-sylvie",
+        "lok2-loom"
+      ]
+    }
+  ]
+}

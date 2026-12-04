@@ -1,0 +1,63 @@
+{
+  "events": [
+    {
+      "id": "lok2-renslayer-chicago-arrival",
+      "type": "arrival",
+      "name": "Renslayer and Miss Minutes visit Chicago in 1868",
+      "description": "Following instructions left by He Who Remains, they approach a young Victor Timely.",
+      "time": "1868",
+      "universe": "sacred",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-1868",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes",
+        "lok2-young-timely",
+        "lok2-handbook-copy"
+      ]
+    },
+    {
+      "id": "lok2-handbook-delivery",
+      "type": "transfer",
+      "name": "Renslayer delivers the TVA handbook to young Timely",
+      "description": "She leaves a copy of the technical guide for the child, giving him knowledge not otherwise available to him.",
+      "time": "1868",
+      "universe": "sacred",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-1868",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes",
+        "lok2-young-timely",
+        "lok2-handbook-copy"
+      ],
+      "follows": [
+        "lok2-renslayer-chicago-arrival"
+      ]
+    },
+    {
+      "id": "lok2-handbook-branching",
+      "type": "branching",
+      "name": "Handbook delivery produces a divergent history",
+      "description": "The subsequent 1893 history is identified as branched, with Timely's inventions shaped by the guide.",
+      "time": "1868",
+      "universe": "sacred",
+      "calendar": "gregorian",
+      "location": "lok2-chicago-1868",
+      "evidence": "inferred",
+      "participants": [
+        "lok2-timely-branch",
+        "lok2-handbook-copy"
+      ],
+      "follows": [
+        "lok2-handbook-delivery"
+      ],
+      "causedBy": [
+        "lok2-handbook-delivery"
+      ],
+      "notes": "The 1868 delivery is on the pre-divergence history; the 1893 inventor has a distinct branch identity. Exact identity boundary and correspondence to child not established."
+    }
+  ]
+}

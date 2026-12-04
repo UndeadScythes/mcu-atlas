@@ -1,0 +1,41 @@
+{
+  "events": [
+    {
+      "id": "lok2-timeline-tree-formation",
+      "type": "formation",
+      "name": "Loki arranges the branching timelines into a tree",
+      "description": "Loki gathers the surviving histories in a tree-like configuration and takes a central position sustaining them.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok2-throne",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-timelines-tree"
+      ],
+      "causedBy": [
+        "lok2-loki-ascension"
+      ],
+      "notes": "Collective arrangement of timelines, not a new universe or literal botanical entity. Individual branch identity and physical substrate unresolved."
+    },
+    {
+      "id": "lok2-loki-throne",
+      "type": "activity",
+      "name": "Loki assumes the burden of sustaining the timelines",
+      "description": "Loki remains at the End of Time maintaining the branches rather than returning to his friends.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok2-throne",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-timelines-tree"
+      ],
+      "follows": [
+        "lok2-timeline-tree-formation"
+      ]
+    }
+  ]
+}

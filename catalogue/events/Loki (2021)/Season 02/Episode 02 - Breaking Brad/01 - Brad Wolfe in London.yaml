@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "id": "lok2-x5-acting",
+      "type": "activity",
+      "name": "X-5 lives as actor Brad Wolfe",
+      "description": "The Hunter has abandoned his TVA assignment and appears at a film premiere in the life he has adopted.",
+      "time": "1977",
+      "universe": "sacred",
+      "calendar": "gregorian",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5"
+      ]
+    },
+    {
+      "id": "lok2-x5-pursuit",
+      "type": "pursuit",
+      "name": "Loki and the TVA pursue X-5",
+      "description": "Loki, Mobius and B-15 locate the missing Hunter, who attempts to flee through London.",
+      "time": "1977",
+      "universe": "sacred",
+      "calendar": "gregorian",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5",
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-b15"
+      ],
+      "follows": [
+        "lok2-x5-acting"
+      ]
+    },
+    {
+      "id": "lok2-x5-capture",
+      "type": "arrest",
+      "name": "Loki captures X-5",
+      "description": "Loki uses his magic to intercept the fugitive and the team returns him to TVA custody.",
+      "time": "1977",
+      "universe": "sacred",
+      "calendar": "gregorian",
+      "location": "london",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5",
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-b15"
+      ],
+      "follows": [
+        "lok2-x5-pursuit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "id": "lok2-x5-interview",
+      "type": "interrogation",
+      "name": "Loki and Mobius question X-5",
+      "description": "Brad refuses to explain Dox's operation and challenges Loki's motives and Mobius's commitment to the TVA.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5",
+        "eg-2012-loki",
+        "lok1-mobius"
+      ]
+    },
+    {
+      "id": "lok2-mobius-anger",
+      "type": "reaction",
+      "name": "Mobius loses his temper",
+      "description": "X-5 provokes Mobius into striking him, prompting Loki to take a break with his colleague.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5",
+        "lok1-mobius",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-x5-interview"
+      ]
+    },
+    {
+      "id": "lok2-mobius-life-discussion",
+      "type": "discussion",
+      "name": "Mobius and Loki discuss his former life",
+      "description": "Mobius admits reluctance to learn about the life he was taken from, while Loki reassures him.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-mobius-anger"
+      ]
+    },
+    {
+      "id": "lok2-x5-coercion",
+      "type": "interrogation",
+      "name": "Loki coerces X-5 into revealing Sylvie's location",
+      "description": "Loki confines the Hunter with a shrinking restraint until Brad provides a lead to Sylvie.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-x5",
+        "lok1-mobius",
+        "lok2-time-box"
+      ],
+      "follows": [
+        "lok2-mobius-life-discussion"
+      ]
+    },
+    {
+      "id": "lok2-loom-access-block",
+      "type": "failure",
+      "name": "O.B. cannot access the Loom",
+      "description": "O.B. and Casey determine that its security requires Miss Minutes or the temporal aura of He Who Remains.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "lok1-casey",
+        "lok2-loom",
+        "lok1-miss-minutes",
+        "lok1-he-who-remains"
+      ],
+      "follows": [
+        "lok2-loom-overload"
+      ]
+    }
+  ]
+}

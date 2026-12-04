@@ -1,0 +1,120 @@
+{
+  "events": [
+    {
+      "id": "lok2-b15-dox-appeal",
+      "type": "discussion",
+      "name": "B-15 asks Dox to support the reformed TVA",
+      "description": "B-15 attempts to persuade the detained general and Hunters to help preserve the institution without its old mandate.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok2-dox",
+        "lok2-dox-loyalists"
+      ]
+    },
+    {
+      "id": "lok2-renslayer-recruitment",
+      "type": "proposal",
+      "name": "Renslayer offers the detainees a deal",
+      "description": "Renslayer and Miss Minutes seek support for their takeover; X-5 agrees while Dox and her loyalists refuse.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes",
+        "lok2-dox",
+        "lok2-dox-loyalists",
+        "lok2-x5"
+      ],
+      "follows": [
+        "lok2-b15-dox-appeal"
+      ]
+    },
+    {
+      "id": "lok2-dox-killing",
+      "type": "killing",
+      "name": "Miss Minutes and Renslayer kill Dox and the refusing Hunters",
+      "description": "The detainees are crushed in a containment device after refusing to join the takeover.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "lok2-dox",
+        "lok2-dox-loyalists",
+        "lok1-renslayer",
+        "lok1-miss-minutes",
+        "lok2-time-box"
+      ],
+      "follows": [
+        "lok2-renslayer-recruitment"
+      ]
+    },
+    {
+      "id": "lok2-d90-pruning",
+      "type": "pruning",
+      "name": "X-5 prunes D-90",
+      "description": "X-5 removes Timely's guard before abducting the inventor.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5",
+        "lok2-d90",
+        "lok2-timely"
+      ],
+      "follows": [
+        "lok2-renslayer-recruitment"
+      ]
+    },
+    {
+      "id": "lok2-timely-abduction",
+      "type": "imprisonment",
+      "name": "X-5 abducts Timely",
+      "description": "The takeover faction captures Timely to obtain leverage over the TVA's security systems.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5",
+        "lok2-timely",
+        "lok1-renslayer",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-d90-pruning"
+      ]
+    },
+    {
+      "id": "lok2-b15-dox-discovery",
+      "type": "discovery",
+      "name": "B-15 discovers the dead detainees",
+      "description": "B-15 finds the aftermath of Renslayer's attempt to recruit Dox's faction.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-detention",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok2-dox",
+        "lok2-dox-loyalists"
+      ],
+      "follows": [
+        "lok2-dox-killing"
+      ]
+    }
+  ]
+}

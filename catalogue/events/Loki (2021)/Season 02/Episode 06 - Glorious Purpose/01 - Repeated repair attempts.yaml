@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "id": "lok2-loki-pre-failure-return",
+      "type": "arrival",
+      "name": "Loki returns to the earlier Loom emergency",
+      "description": "Loki reaches the control room before Timely's first failed deployment, retaining his experiences from the catastrophe.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-ouroboros",
+        "lok2-timely",
+        "lok2-loom"
+      ],
+      "causedBy": [
+        "lok2-loki-return-intent"
+      ]
+    },
+    {
+      "id": "lok2-repair-repetition",
+      "type": "episode",
+      "name": "Loki repeatedly attempts to prevent the Loom failure",
+      "description": "Loki tries different timing and procedures over multiple revisits, without immediately achieving a successful deployment.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-timely",
+        "lok2-ouroboros",
+        "lok2-multiplier",
+        "lok2-loom"
+      ],
+      "notes": "Aggregate experience; no invented attempt count, universes or counterpart identities. Chronological order within the repeated TVA interval is not inferred."
+    },
+    {
+      "id": "lok2-centuries-learning",
+      "type": "training",
+      "name": "Loki spends centuries learning the necessary science",
+      "description": "Across repeated experiences Loki studies the technical knowledge needed to coordinate the repair. The indicated centuries refer to his experience, not elapsed Gregorian time.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-ouroboros",
+        "lok2-multiplier"
+      ],
+      "notes": "Subjective duration indicated by the production; no absolute or local calendar elapsed-time assignment."
+    },
+    {
+      "id": "lok2-repair-successful-deployment",
+      "type": "experiment",
+      "name": "Timely successfully deploys the multiplier in a later attempt",
+      "description": "Using Loki's accumulated knowledge, Timely reaches the deployment point, activates the device and returns to safety.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-timely",
+        "lok2-multiplier",
+        "lok2-ouroboros",
+        "lok2-loom"
+      ],
+      "notes": "Revisited interval; same Timely identity provisionally. Not asserted to follow the first failure in TVA-local chronology."
+    },
+    {
+      "id": "lok2-multiplier-insufficiency",
+      "type": "failure",
+      "name": "The multiplier cannot handle unlimited branching",
+      "description": "Despite the successful deployment, the number of branches exceeds the Loom's capacity, and the attempted solution fails.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok2-loom",
+        "lok2-multiplier",
+        "lok2-timely",
+        "eg-2012-loki",
+        "lok2-ouroboros"
+      ]
+    }
+  ]
+}

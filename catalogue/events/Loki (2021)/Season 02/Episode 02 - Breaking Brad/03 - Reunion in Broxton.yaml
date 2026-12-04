@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "id": "lok2-sylvie-employment",
+      "type": "activity",
+      "name": "Sylvie works at the restaurant",
+      "description": "Sylvie has taken a job and become part of the town's ordinary daily life.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok2-sylvie-meal"
+      ]
+    },
+    {
+      "id": "lok2-broxton-reunion",
+      "type": "meeting",
+      "name": "Loki and Mobius locate Sylvie",
+      "description": "The visitors arrive with X-5 and Loki asks Sylvie to help avert the future TVA crisis.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok2-x5",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok2-sylvie-employment"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-refusal",
+      "type": "refusal",
+      "name": "Sylvie declines to return to the TVA",
+      "description": "Sylvie rejects Loki's request, unwilling to sacrifice the life she has found for the institution that pursued her.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-broxton-reunion"
+      ]
+    },
+    {
+      "id": "lok2-x5-warning",
+      "type": "warning",
+      "name": "Brad warns the visitors of imminent danger",
+      "description": "X-5 reveals that remaining in the branch puts them at risk, prompting Sylvie to investigate.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5",
+        "lok1-sylvie",
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok2-broxton-reunion"
+      ]
+    },
+    {
+      "id": "lok2-x5-enchantment",
+      "type": "enchantment",
+      "name": "Sylvie extracts Dox's plan from Brad",
+      "description": "Sylvie discovers that Dox's Hunters are preparing coordinated resets to eliminate the growing branches.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok2-x5",
+        "lok2-dox"
+      ],
+      "follows": [
+        "lok2-x5-warning"
+      ]
+    }
+  ]
+}

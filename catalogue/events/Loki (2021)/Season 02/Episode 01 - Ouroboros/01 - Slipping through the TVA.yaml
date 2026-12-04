@@ -1,0 +1,136 @@
+{
+  "events": [
+    {
+      "id": "lok2-past-pursuit",
+      "type": "pursuit",
+      "name": "TVA officers pursue Loki in their past",
+      "description": "The officers do not recognise Loki and attempt to detain him; he begins involuntarily moving between different moments in the TVA's history.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-b15"
+      ],
+      "follows": [
+        "lok1-hwr-statue-discovery"
+      ],
+      "notes": "Same TVA in an earlier era, not a variant TVA. The preceding season's encounter is retained and enriched."
+    },
+    {
+      "id": "lok2-past-recording",
+      "type": "discovery",
+      "name": "Loki hears a recording of He Who Remains and Renslayer",
+      "description": "In an earlier TVA setting Loki discovers evidence of the creator's relationship with the judge.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-he-who-remains",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok2-past-pursuit"
+      ]
+    },
+    {
+      "id": "lok2-present-reunion",
+      "type": "meeting",
+      "name": "Loki reunites with Mobius in the present",
+      "description": "Loki returns to the era in which Mobius recognises him and explains the threat posed by the creator's variants.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius"
+      ]
+    },
+    {
+      "id": "lok2-tva-leadership-discussion",
+      "type": "meeting",
+      "name": "TVA leaders debate the revelations",
+      "description": "Gamble and Dox hear B-15 and Mobius's evidence that the workers are variants and disagree on the treatment of the new branches.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-war-room",
+      "evidence": "observed",
+      "participants": [
+        "lok2-gamble",
+        "lok2-dox",
+        "lok1-b15",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok2-present-reunion"
+      ]
+    },
+    {
+      "id": "lok2-pruning-halt",
+      "type": "decision",
+      "name": "Gamble orders a halt to timeline pruning",
+      "description": "The judge accepts the need to stop destroying branches while the TVA reassesses its mandate.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-war-room",
+      "evidence": "observed",
+      "participants": [
+        "lok2-gamble",
+        "lok2-dox",
+        "lok1-tva"
+      ],
+      "follows": [
+        "lok2-tva-leadership-discussion"
+      ]
+    },
+    {
+      "id": "lok2-loki-founder-reveal",
+      "type": "disclosure",
+      "name": "Loki exposes the TVA's creator",
+      "description": "Loki reveals the concealed representation of He Who Remains and warns the leadership of the wider threat.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-war-room",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-he-who-remains",
+        "lok2-gamble",
+        "lok2-dox"
+      ],
+      "follows": [
+        "lok2-tva-leadership-discussion"
+      ]
+    },
+    {
+      "id": "lok2-dox-mobilisation",
+      "type": "mobilisation",
+      "name": "Dox mobilises armed Hunters",
+      "description": "Dox assembles a force ostensibly to locate Sylvie, despite the newly agreed policy.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok2-dox",
+        "lok2-x5",
+        "lok2-dox-loyalists"
+      ],
+      "follows": [
+        "lok2-pruning-halt"
+      ]
+    }
+  ]
+}

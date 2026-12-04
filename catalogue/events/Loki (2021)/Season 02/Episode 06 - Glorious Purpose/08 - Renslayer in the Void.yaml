@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "id": "lok2-renslayer-void-arrival",
+      "type": "arrival",
+      "name": "Renslayer awakens in the Void",
+      "description": "The judge regains consciousness after being pruned and sees wreckage from the TVA's past.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer"
+      ],
+      "causedBy": [
+        "lok2-renslayer-pruning"
+      ]
+    },
+    {
+      "id": "lok2-renslayer-alioth",
+      "type": "encounter",
+      "name": "Renslayer confronts an approaching presence",
+      "description": "A threatening light approaches Renslayer in the Void, suggesting Alioth; her ultimate fate is not shown.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "void-local",
+      "location": "lok1-void",
+      "evidence": "inferred",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-alioth"
+      ],
+      "follows": [
+        "lok2-renslayer-void-arrival"
+      ],
+      "notes": "Presence inferred from depiction; no death assertion."
+    }
+  ]
+}

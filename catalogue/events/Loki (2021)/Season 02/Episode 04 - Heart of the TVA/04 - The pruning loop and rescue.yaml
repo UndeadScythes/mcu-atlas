@@ -1,0 +1,138 @@
+{
+  "events": [
+    {
+      "id": "lok2-rescue-pursuit",
+      "type": "pursuit",
+      "name": "Loki and Sylvie seek the captive Timely",
+      "description": "The pair attempt to reach the inventor while Miss Minutes interferes with the TVA's systems.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok2-timely",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-timely-abduction"
+      ]
+    },
+    {
+      "id": "lok2-self-pruning-recognition",
+      "type": "recognition",
+      "name": "Loki recognises his earlier self",
+      "description": "Loki sees the earlier version of himself from episode one and realises he must carry out the pruning he already experienced.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok2-rescue-pursuit"
+      ],
+      "notes": "This recognition precedes the same pruning already catalogued in episode one; no second pruning record."
+    },
+    {
+      "id": "lok2-ob-phone-contact",
+      "type": "communication",
+      "name": "Loki speaks to O.B. by telephone",
+      "description": "The call leads to a plan to reboot the TVA systems and remove the assistant's interference.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-ouroboros",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-future-self-pruning"
+      ]
+    },
+    {
+      "id": "lok2-tva-system-reboot",
+      "type": "deactivation",
+      "name": "O.B. disables Miss Minutes and magic suppression",
+      "description": "The technician reboots the systems, disabling the assistant and permitting magic inside the TVA.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "lok1-miss-minutes",
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok2-ob-phone-contact"
+      ]
+    },
+    {
+      "id": "lok2-x5-controlled",
+      "type": "enchantment",
+      "name": "Sylvie enchants X-5",
+      "description": "With magic available, Sylvie takes control of Brad to defeat the takeover faction.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok2-x5"
+      ],
+      "follows": [
+        "lok2-tva-system-reboot"
+      ]
+    },
+    {
+      "id": "lok2-renslayer-pruning",
+      "type": "pruning",
+      "name": "Enchanted X-5 prunes Renslayer",
+      "description": "Acting under Sylvie's control, X-5 removes Renslayer with a pruning weapon.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok2-x5",
+        "lok1-sylvie",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok2-x5-controlled"
+      ]
+    },
+    {
+      "id": "lok2-timely-rescue",
+      "type": "rescue",
+      "name": "The team retrieves Timely",
+      "description": "Loki and Sylvie recover the inventor and bring him to the Loom's access controls.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok2-timely"
+      ],
+      "follows": [
+        "lok2-renslayer-pruning"
+      ]
+    }
+  ]
+}

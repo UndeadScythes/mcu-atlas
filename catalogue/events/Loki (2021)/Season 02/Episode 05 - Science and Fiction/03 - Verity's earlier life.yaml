@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "id": "lok2-verity-work",
+      "type": "activity",
+      "name": "Dr. Willis treats patients",
+      "description": "Verity works as a pediatrician in a branched New York history.",
+      "time": "2012",
+      "universe": "lok2-verity-branch",
+      "calendar": "gregorian",
+      "location": "lok2-verity-hospital",
+      "evidence": "observed",
+      "participants": [
+        "lok2-verity"
+      ]
+    },
+    {
+      "id": "lok2-verity-loki-encounter",
+      "type": "meeting",
+      "name": "Loki encounters Verity",
+      "description": "Loki briefly appears at the hospital and recognises a counterpart of B-15.",
+      "time": "2012",
+      "universe": "lok2-verity-branch",
+      "calendar": "gregorian",
+      "location": "lok2-verity-hospital",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-verity"
+      ],
+      "follows": [
+        "lok2-verity-work"
+      ]
+    }
+  ]
+}

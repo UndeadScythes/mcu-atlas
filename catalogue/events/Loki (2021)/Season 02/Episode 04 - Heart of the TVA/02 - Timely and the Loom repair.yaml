@@ -1,0 +1,83 @@
+{
+  "events": [
+    {
+      "id": "lok2-timely-tva-arrival",
+      "type": "arrival",
+      "name": "Timely arrives at the TVA",
+      "description": "Loki and Mobius bring the inventor to O.B. so his aura can open the installation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok2-ouroboros"
+      ],
+      "causedBy": [
+        "lok2-timely-tva-departure"
+      ]
+    },
+    {
+      "id": "lok2-handbook-loop-disclosure",
+      "type": "disclosure",
+      "name": "O.B. and Timely recognise their mutual inspiration",
+      "description": "Timely learnt from O.B.'s handbook, while O.B. credits Timely's work as an influence on his own technical knowledge.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "lok2-ouroboros",
+        "lok2-handbook-copy"
+      ],
+      "follows": [
+        "lok2-timely-tva-arrival"
+      ],
+      "notes": "Circular attribution of knowledge, not identity of physical handbook copies. The apparent information-origin paradox is unresolved. No causal contract or invented original author. A formal information dependency model is deferred."
+    },
+    {
+      "id": "lok2-multiplier-preparation",
+      "type": "development",
+      "name": "O.B. and Timely prepare a capacity multiplier",
+      "description": "The two work with Casey on a device intended to widen the Loom's processing capacity before it fails.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "lok2-timely",
+        "lok1-casey",
+        "lok2-multiplier",
+        "lok2-loom"
+      ],
+      "follows": [
+        "lok2-handbook-loop-disclosure"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-loki-policy-discussion",
+      "type": "discussion",
+      "name": "Sylvie and Loki debate saving the TVA",
+      "description": "Sylvie challenges the value of saving the institution; Loki argues it can be changed to protect the branches.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-timely-tva-arrival"
+      ]
+    }
+  ]
+}

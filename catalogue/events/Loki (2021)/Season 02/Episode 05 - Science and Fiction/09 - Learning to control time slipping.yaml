@@ -1,0 +1,194 @@
+{
+  "events": [
+    {
+      "id": "lok2-loki-releases-friends",
+      "type": "decision",
+      "name": "Loki decides to let the companions return home",
+      "description": "After his discussion with Sylvie, Loki no longer wishes to force the others to return to the TVA.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-doug",
+        "lok2-don",
+        "lok2-verity",
+        "lok2-frank"
+      ],
+      "follows": [
+        "lok2-companions-gathering"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-workshop-arrival",
+      "type": "arrival",
+      "name": "Sylvie joins the group after losing her branch",
+      "description": "Sylvie arrives to help the attempt to return before the Loom explosion.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki",
+        "lok2-doug"
+      ],
+      "follows": [
+        "lok2-loki-releases-friends"
+      ],
+      "causedBy": [
+        "lok2-sylvie-escape"
+      ]
+    },
+    {
+      "id": "lok2-workshop-tempad-loss",
+      "type": "disappearance",
+      "name": "Doug's TemPad disappears",
+      "description": "The group discovers the navigation device is missing as the workshop begins to disintegrate.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-doug-tempad",
+        "eg-2012-loki",
+        "lok2-doug"
+      ],
+      "follows": [
+        "lok2-sylvie-workshop-arrival"
+      ]
+    },
+    {
+      "id": "lok2-frank-disappearance",
+      "type": "disappearance",
+      "name": "Frank disintegrates",
+      "description": "Frank disappears as the catastrophic phenomenon reaches the gathered companions.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-frank",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-workshop-tempad-loss"
+      ]
+    },
+    {
+      "id": "lok2-doug-disappearance",
+      "type": "disappearance",
+      "name": "Doug disintegrates",
+      "description": "Doug disappears during the collapse of his workshop.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-doug",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-frank-disappearance"
+      ]
+    },
+    {
+      "id": "lok2-don-disappearance",
+      "type": "disappearance",
+      "name": "Don disintegrates",
+      "description": "Don disappears before Loki can save him.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-don",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-doug-disappearance"
+      ]
+    },
+    {
+      "id": "lok2-verity-disappearance",
+      "type": "disappearance",
+      "name": "Verity disintegrates",
+      "description": "Verity vanishes as the branch continues to collapse.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-verity",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-don-disappearance"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-disappearance",
+      "type": "disappearance",
+      "name": "Sylvie disintegrates",
+      "description": "Sylvie is the last companion to disappear in front of Loki.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-verity-disappearance"
+      ]
+    },
+    {
+      "id": "lok2-loki-slip-control",
+      "type": "discovery",
+      "name": "Loki learns to control time slipping",
+      "description": "Loki revisits moments before the losses and realises that focusing on people allows him to direct the ability.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok2-doug",
+        "lok2-don",
+        "lok2-frank",
+        "lok2-verity"
+      ],
+      "notes": "The backwards revisits restore previously lost people in Loki's experience. The underlying relation among these histories is unresolved; do not interpret as ordinary forward local follows."
+    },
+    {
+      "id": "lok2-loki-return-intent",
+      "type": "decision",
+      "name": "Loki chooses to return before the Loom fails",
+      "description": "He focuses on O.B. to reach the earlier TVA emergency and attempt to change the outcome.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-ouroboros"
+      ],
+      "follows": [
+        "lok2-loki-slip-control"
+      ]
+    }
+  ]
+}

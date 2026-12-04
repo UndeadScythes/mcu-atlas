@@ -1,0 +1,60 @@
+{
+  "events": [
+    {
+      "id": "lok2-renslayer-recording",
+      "type": "observation",
+      "name": "Renslayer sees evidence of her earlier command",
+      "description": "Miss Minutes shows a record of the creator praising Renslayer's military role and proposing that they rule together.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes",
+        "lok1-he-who-remains"
+      ],
+      "follows": [
+        "lok2-miss-minutes-secret"
+      ]
+    },
+    {
+      "id": "lok2-memory-erasure-disclosure",
+      "type": "disclosure",
+      "name": "Miss Minutes reveals the memory erasure",
+      "description": "The recording indicates that He Who Remains subsequently ordered the assistant to erase the TVA workers' memories, including Renslayer's.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes",
+        "lok1-he-who-remains"
+      ],
+      "follows": [
+        "lok2-renslayer-recording"
+      ]
+    },
+    {
+      "id": "lok2-renslayer-takeover-plan",
+      "type": "decision",
+      "name": "Renslayer seeks control of the TVA",
+      "description": "Having learned of the betrayal, Renslayer and Miss Minutes decide to exploit the crisis to seize authority.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-memory-erasure-disclosure"
+      ]
+    }
+  ]
+}

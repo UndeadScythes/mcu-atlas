@@ -3,12 +3,12 @@
     {
       "id": "lok1-loki-final-tva-arrival",
       "type": "arrival",
-      "name": "Loki arrives in an unfamiliar TVA context",
-      "description": "Loki emerges inside a TVA facility after being sent away by Sylvie, without knowing how it relates to the one he previously visited.",
+      "name": "Loki arrives in the TVA's past",
+      "description": "Loki emerges in the TVA after Sylvie sends him away; season two establishes that he is in an earlier era of the same institution.",
       "time": "unknown",
       "universe": "unknown",
-      "calendar": "unknown",
-      "location": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
       "evidence": "observed",
       "participants": [
         "eg-2012-loki"
@@ -20,30 +20,32 @@
     {
       "id": "lok1-loki-unrecognised",
       "type": "meeting",
-      "name": "TVA officers do not recognise Loki",
-      "description": "Loki attempts to warn two figures resembling Mobius and B-15, but they do not recognise him.",
+      "name": "Earlier Mobius and B-15 do not recognise Loki",
+      "description": "Loki attempts to warn Mobius and B-15, but in this earlier TVA era they do not yet recognise him.",
       "time": "unknown",
       "universe": "unknown",
-      "calendar": "unknown",
-      "location": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
       "evidence": "observed",
       "participants": [
-        "eg-2012-loki"
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-b15"
       ],
       "follows": [
         "lok1-loki-final-tva-arrival"
       ],
-      "notes": "No definitive identification of the two officers or a new TVA universe; subsequent season not used."
+      "notes": "Identity and context clarified by season two episode one; no alternate TVA universe asserted."
     },
     {
       "id": "lok1-hwr-statue-discovery",
       "type": "discovery",
       "name": "Loki sees a statue of He Who Remains",
-      "description": "The statue stands where he expected representations of the Time-Keepers, leaving the nature of the changed setting unresolved.",
+      "description": "Loki sees a statue of He Who Remains in the earlier TVA, before the Time-Keepers' representations replaced it.",
       "time": "unknown",
       "universe": "unknown",
-      "calendar": "unknown",
-      "location": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
       "evidence": "observed",
       "participants": [
         "eg-2012-loki",

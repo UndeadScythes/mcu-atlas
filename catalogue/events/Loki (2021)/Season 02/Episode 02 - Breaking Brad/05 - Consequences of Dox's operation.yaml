@@ -1,0 +1,62 @@
+{
+  "events": [
+    {
+      "id": "lok2-reset-loss-monitoring",
+      "type": "observation",
+      "name": "TVA workers witness widespread branch loss",
+      "description": "The displays show the extent of the disappearing branches, undermining the effort to protect their inhabitants.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-war-room",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-sylvie",
+        "lok1-tva"
+      ],
+      "causedBy": [
+        "lok2-dox-mass-reset"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-tva-rejection",
+      "type": "departure",
+      "name": "Sylvie rejects the TVA again",
+      "description": "After witnessing the harm caused by the reset operation, she leaves the TVA and returns to her adopted branch.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-war-room",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-hwr-tempad"
+      ],
+      "follows": [
+        "lok2-reset-loss-monitoring"
+      ]
+    },
+    {
+      "id": "lok2-renslayer-tracking",
+      "type": "investigation",
+      "name": "Casey locates Renslayer's TemPad",
+      "description": "Casey identifies a trace on a remaining branch, providing a lead to Renslayer and Miss Minutes.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-war-room",
+      "evidence": "observed",
+      "participants": [
+        "lok1-casey",
+        "lok1-renslayer",
+        "lok1-renslayer-tempad"
+      ],
+      "follows": [
+        "lok2-reset-loss-monitoring"
+      ]
+    }
+  ]
+}

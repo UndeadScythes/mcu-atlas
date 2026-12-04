@@ -1,0 +1,41 @@
+{
+  "events": [
+    {
+      "id": "lok2-renslayer-citadel-arrival",
+      "type": "arrival",
+      "name": "Renslayer finds the creator's remains",
+      "description": "Renslayer and Miss Minutes reach the Citadel and encounter the decaying body of He Who Remains.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-miss-minutes",
+        "lok1-he-who-remains"
+      ],
+      "causedBy": [
+        "lok2-renslayer-banishment"
+      ]
+    },
+    {
+      "id": "lok2-miss-minutes-secret",
+      "type": "disclosure",
+      "name": "Miss Minutes offers to reveal a secret",
+      "description": "The assistant tells Renslayer that the creator concealed important information about their shared past.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "citadel-local",
+      "location": "lok1-citadel",
+      "evidence": "observed",
+      "participants": [
+        "lok1-miss-minutes",
+        "lok1-renslayer"
+      ],
+      "follows": [
+        "lok2-renslayer-citadel-arrival"
+      ]
+    }
+  ]
+}

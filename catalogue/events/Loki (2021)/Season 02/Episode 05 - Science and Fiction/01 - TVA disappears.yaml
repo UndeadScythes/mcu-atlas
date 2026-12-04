@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "id": "lok2-loki-alone-tva",
+      "type": "discovery",
+      "name": "Loki finds himself alone after the catastrophe",
+      "description": "Loki remains in the TVA but his companions are missing and the surrounding facility starts disintegrating.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-tva"
+      ],
+      "follows": [
+        "lok2-loom-first-failure"
+      ]
+    },
+    {
+      "id": "lok2-tva-spaghettification",
+      "type": "disappearance",
+      "name": "The TVA disintegrates around Loki",
+      "description": "Loki resumes time slipping and escapes the disappearing surroundings without a known destination.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-tva"
+      ],
+      "follows": [
+        "lok2-loki-alone-tva"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "events": [
+    {
+      "id": "lok2-tva-reform",
+      "type": "reform",
+      "name": "TVA adopts a new monitoring mission",
+      "description": "The organisation shifts from routinely pruning branches to monitoring threats posed by variants of He Who Remains.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-tva",
+        "lok1-b15",
+        "lok1-mobius",
+        "lok1-he-who-remains"
+      ]
+    },
+    {
+      "id": "lok2-variant-report",
+      "type": "communication",
+      "name": "Mobius reports a variant stopped in an adjacent realm",
+      "description": "Mobius tells B-15 about a reported incident involving one of the creator's counterparts near Earth-616. Specific identity is deferred to the relevant production.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-b15",
+        "lok1-he-who-remains"
+      ],
+      "follows": [
+        "lok2-tva-reform"
+      ]
+    },
+    {
+      "id": "lok2-b15-leadership",
+      "type": "appointment",
+      "name": "B-15 takes a leadership role",
+      "description": "B-15 participates in the reformed TVA's leadership and receives reports on its new mission.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-b15",
+        "lok1-tva"
+      ],
+      "follows": [
+        "lok2-tva-reform"
+      ]
+    },
+    {
+      "id": "lok2-minutes-reactivation",
+      "type": "activation",
+      "name": "O.B. reactivates Miss Minutes",
+      "description": "O.B. and Casey oversee the restored assistant, whose behaviour is now subject to their supervision.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "lok1-casey",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-tva-reform"
+      ]
+    },
+    {
+      "id": "lok2-handbook-revision",
+      "type": "publication",
+      "name": "O.B. and Timely publish a revised handbook",
+      "description": "The new technical handbook credits both contributors, reflecting their collaboration after the crisis.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "lok2-timely",
+        "lok2-new-handbook"
+      ],
+      "follows": [
+        "lok2-tva-reform"
+      ]
+    },
+    {
+      "id": "lok2-mobius-retirement",
+      "type": "departure",
+      "name": "Mobius leaves TVA service",
+      "description": "Mobius chooses to spend time exploring life outside the institution rather than continuing his duties indefinitely.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok1-tva"
+      ],
+      "follows": [
+        "lok2-variant-report"
+      ]
+    }
+  ]
+}

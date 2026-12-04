@@ -1,0 +1,110 @@
+{
+  "events": [
+    {
+      "id": "lok2-doug-writing",
+      "type": "activity",
+      "name": "Doug attempts to sell his fiction",
+      "description": "The physicist unsuccessfully promotes his own science-fiction novel before returning to his workshop.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-doug"
+      ]
+    },
+    {
+      "id": "lok2-doug-loki-encounter",
+      "type": "meeting",
+      "name": "Loki asks Doug for help",
+      "description": "The physicist accepts Loki's account and helps investigate how to return to the moment before the disaster.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-doug",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-doug-writing"
+      ]
+    },
+    {
+      "id": "lok2-slip-control-tests",
+      "type": "experiment",
+      "name": "Doug tests possible triggers for time slipping",
+      "description": "Doug and Loki test several methods of inducing controlled displacement without immediate success.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-doug",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-doug-loki-encounter"
+      ]
+    },
+    {
+      "id": "lok2-aura-reassembly-plan",
+      "type": "hypothesis",
+      "name": "Doug proposes reassembling the group",
+      "description": "Doug suggests that the combined temporal auras of the people present at the catastrophe might provide a destination.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-doug",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-slip-control-tests"
+      ]
+    },
+    {
+      "id": "lok2-doug-handbook-transfer",
+      "type": "transfer",
+      "name": "Loki gives Doug a TVA handbook",
+      "description": "Loki supplies the physicist with the technical guide to accelerate construction of a navigation device.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-doug",
+        "lok2-loki-handbook"
+      ],
+      "follows": [
+        "lok2-aura-reassembly-plan"
+      ]
+    },
+    {
+      "id": "lok2-doug-tempad-creation",
+      "type": "creation",
+      "name": "Doug builds a TemPad",
+      "description": "Doug develops a working navigation device using the imported technical knowledge and subsequently joins Loki.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "lok2-doug",
+        "lok2-doug-tempad",
+        "lok2-loki-handbook"
+      ],
+      "follows": [
+        "lok2-doug-handbook-transfer"
+      ]
+    }
+  ]
+}

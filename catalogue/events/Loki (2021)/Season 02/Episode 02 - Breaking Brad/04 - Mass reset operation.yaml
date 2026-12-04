@@ -1,0 +1,61 @@
+{
+  "events": [
+    {
+      "id": "lok2-dox-mass-reset",
+      "type": "pruning",
+      "name": "Dox's forces reset numerous branches",
+      "description": "The loyalist operation dispatches reset devices to many histories, causing extensive losses shown on TVA monitors.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lok2-dox",
+        "lok2-dox-loyalists"
+      ],
+      "notes": "Collective operation; individual target universes, inhabitants, and final fates not established. No terminal universe lifecycle records."
+    },
+    {
+      "id": "lok2-dox-interception",
+      "type": "combat",
+      "name": "Loki, Mobius and Sylvie disrupt Dox's operation",
+      "description": "The three reach the operation and defeat or detain its personnel, but many of the resets have already occurred.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-sylvie",
+        "lok2-dox",
+        "lok2-dox-loyalists"
+      ],
+      "follows": [
+        "lok2-dox-mass-reset"
+      ]
+    },
+    {
+      "id": "lok2-dox-capture",
+      "type": "arrest",
+      "name": "Dox is taken into custody",
+      "description": "The attackers apprehend Dox and some of her loyalists while other participants escape.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lok2-dox",
+        "lok2-dox-loyalists",
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok2-dox-interception"
+      ]
+    }
+  ]
+}

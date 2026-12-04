@@ -1,0 +1,44 @@
+{
+  "events": [
+    {
+      "id": "lok2-companions-gathering",
+      "type": "meeting",
+      "name": "Loki gathers Frank, Verity and Don with Doug",
+      "description": "The travellers bring the counterparts together at the workshop in preparation for the return attempt.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-frank",
+        "lok2-verity",
+        "lok2-don",
+        "lok2-doug",
+        "lok2-doug-tempad"
+      ],
+      "follows": [
+        "lok2-doug-tempad-creation"
+      ]
+    },
+    {
+      "id": "lok2-loki-sylvie-search",
+      "type": "departure",
+      "name": "Loki leaves to recruit Sylvie",
+      "description": "Loki uses the navigation device to locate the remaining person needed for the attempted return.",
+      "time": "1994",
+      "universe": "lok2-doug-branch",
+      "calendar": "gregorian",
+      "location": "lok2-doug-workshop",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-doug-tempad"
+      ],
+      "follows": [
+        "lok2-companions-gathering"
+      ]
+    }
+  ]
+}

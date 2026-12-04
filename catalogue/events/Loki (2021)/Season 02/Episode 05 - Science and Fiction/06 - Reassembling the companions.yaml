@@ -1,0 +1,21 @@
+{
+  "events": [
+    {
+      "id": "lok2-don-recruitment",
+      "type": "meeting",
+      "name": "Loki and Doug recruit Don",
+      "description": "The pair demonstrate temporal travel by revisiting a moment at Don's home, persuading him to join despite his family responsibilities.",
+      "time": "2022",
+      "universe": "lok2-don-branch",
+      "calendar": "gregorian",
+      "location": "lok2-don-home",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-doug",
+        "lok2-don",
+        "lok2-doug-tempad"
+      ]
+    }
+  ]
+}

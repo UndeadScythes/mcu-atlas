@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "id": "lok2-sylvie-broxton-arrival",
+      "type": "arrival",
+      "name": "Sylvie arrives in Broxton",
+      "description": "After leaving the Citadel, Sylvie enters a branched Oklahoma history and visits a restaurant, seeking an ordinary life.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-hwr-tempad"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-meal",
+      "type": "activity",
+      "name": "Sylvie orders a meal",
+      "description": "Sylvie watches ordinary people enjoying their lives and chooses to stay rather than return to the TVA.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok2-sylvie-broxton-arrival"
+      ]
+    }
+  ]
+}

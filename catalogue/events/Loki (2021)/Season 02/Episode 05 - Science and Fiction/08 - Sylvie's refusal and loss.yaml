@@ -1,0 +1,73 @@
+{
+  "events": [
+    {
+      "id": "lok2-sylvie-recognition",
+      "type": "meeting",
+      "name": "Sylvie recognises Loki after the Loom failure",
+      "description": "Unlike the other people encountered, Sylvie remembers the TVA and their shared experiences.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-autonomy-discussion",
+      "type": "discussion",
+      "name": "Sylvie challenges Loki's reason for returning",
+      "description": "Sylvie argues that the others deserve their own lives, leading Loki to admit he wants his friends back and fears isolation.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-sylvie-recognition"
+      ]
+    },
+    {
+      "id": "lok2-broxton-spaghettification",
+      "type": "catastrophe",
+      "name": "Sylvie's adopted branch disintegrates",
+      "description": "The record shop and people around Sylvie dissolve, convincing her that the danger extends beyond the TVA.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok2-broxton-branch"
+      ],
+      "follows": [
+        "lok2-sylvie-autonomy-discussion"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-escape",
+      "type": "departure",
+      "name": "Sylvie escapes the disintegrating branch",
+      "description": "Sylvie uses her device to leave and seek Loki's help.",
+      "time": "1982",
+      "universe": "lok2-broxton-branch",
+      "calendar": "gregorian",
+      "location": "lok2-broxton",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-hwr-tempad"
+      ],
+      "follows": [
+        "lok2-broxton-spaghettification"
+      ]
+    }
+  ]
+}

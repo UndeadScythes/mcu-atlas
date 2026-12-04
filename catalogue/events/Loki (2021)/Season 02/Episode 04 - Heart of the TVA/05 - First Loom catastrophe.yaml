@@ -1,0 +1,87 @@
+{
+  "events": [
+    {
+      "id": "lok2-loom-unlock",
+      "type": "activation",
+      "name": "Timely unlocks the Loom's access",
+      "description": "The inventor's temporal aura satisfies the security system, allowing the group to attempt the repair.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "lok2-loom",
+        "lok2-ouroboros"
+      ],
+      "follows": [
+        "lok2-timely-rescue"
+      ]
+    },
+    {
+      "id": "lok2-timely-gantry-attempt",
+      "type": "activity",
+      "name": "Timely volunteers to deploy the multiplier",
+      "description": "Timely puts on protective equipment and attempts to reach the deployment point on the gantry.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "lok2-multiplier",
+        "lok2-temporal-suit"
+      ],
+      "follows": [
+        "lok2-loom-unlock",
+        "lok2-multiplier-preparation"
+      ]
+    },
+    {
+      "id": "lok2-timely-spaghettification",
+      "type": "disappearance",
+      "name": "Timely disintegrates in temporal radiation",
+      "description": "The inventor is torn apart before reaching the deployment point; subsequent temporal revisits show this is not a terminal lifecycle endpoint.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "lok2-multiplier"
+      ],
+      "follows": [
+        "lok2-timely-gantry-attempt"
+      ],
+      "notes": "Disappearance in the first attempt, not a death reference. Later revisits feature the same Timely identity provisionally."
+    },
+    {
+      "id": "lok2-loom-first-failure",
+      "type": "catastrophe",
+      "name": "The overloaded Loom explodes",
+      "description": "The initial repair attempt fails and the Loom releases a destructive wave that reaches the control room.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok2-loom",
+        "lok2-timely",
+        "eg-2012-loki",
+        "lok1-sylvie",
+        "lok1-mobius",
+        "lok1-b15",
+        "lok1-casey",
+        "lok2-ouroboros"
+      ],
+      "follows": [
+        "lok2-timely-spaghettification"
+      ],
+      "notes": "Observed initial outcome, distinct from final deliberate destruction. No terminal lifecycle link for this attempt."
+    }
+  ]
+}

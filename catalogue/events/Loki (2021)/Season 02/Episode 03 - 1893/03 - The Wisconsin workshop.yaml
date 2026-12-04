@@ -1,0 +1,117 @@
+{
+  "events": [
+    {
+      "id": "lok2-miss-minutes-confession",
+      "type": "discussion",
+      "name": "Miss Minutes reveals her desires to Timely",
+      "description": "At his laboratory, Miss Minutes expresses her wish for a more intimate partnership and a physical form.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-timely-lab",
+      "evidence": "observed",
+      "participants": [
+        "lok1-miss-minutes",
+        "lok2-timely"
+      ],
+      "follows": [
+        "lok2-renslayer-abandonment"
+      ]
+    },
+    {
+      "id": "lok2-timely-minutes-deactivation",
+      "type": "deactivation",
+      "name": "Timely switches off Miss Minutes",
+      "description": "Disturbed by her behaviour, Timely disables the assistant's immediate manifestation.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-timely-lab",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-miss-minutes-confession"
+      ]
+    },
+    {
+      "id": "lok2-workshop-confrontation",
+      "type": "combat",
+      "name": "The competing parties converge on Timely",
+      "description": "Renslayer, Loki, Mobius and Sylvie reach the workshop and struggle over the inventor's fate.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-timely-lab",
+      "evidence": "observed",
+      "participants": [
+        "lok1-renslayer",
+        "lok1-sylvie",
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok2-timely"
+      ],
+      "follows": [
+        "lok2-timely-minutes-deactivation"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-spares-timely",
+      "type": "decision",
+      "name": "Sylvie chooses not to kill Timely",
+      "description": "Timely's insistence on his own identity persuades Sylvie not to condemn him for his counterpart's deeds.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-timely-lab",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok2-timely"
+      ],
+      "follows": [
+        "lok2-workshop-confrontation"
+      ]
+    },
+    {
+      "id": "lok2-timely-tva-departure",
+      "type": "departure",
+      "name": "Loki and Mobius bring Timely to the TVA",
+      "description": "The inventor agrees to accompany them to assist with the Loom crisis.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-timely-lab",
+      "evidence": "observed",
+      "participants": [
+        "lok2-timely",
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok2-sylvie-spares-timely"
+      ]
+    },
+    {
+      "id": "lok2-renslayer-banishment",
+      "type": "departure",
+      "name": "Sylvie sends Renslayer to the Citadel",
+      "description": "Sylvie uses a time door to remove the judge and Miss Minutes from Timely's workshop.",
+      "time": "1893",
+      "universe": "lok2-timely-branch",
+      "calendar": "gregorian",
+      "location": "lok2-timely-lab",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-renslayer",
+        "lok1-miss-minutes"
+      ],
+      "follows": [
+        "lok2-sylvie-spares-timely"
+      ]
+    }
+  ]
+}

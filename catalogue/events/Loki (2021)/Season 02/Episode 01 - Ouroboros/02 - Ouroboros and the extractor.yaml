@@ -1,0 +1,216 @@
+{
+  "events": [
+    {
+      "id": "lok2-ob-meeting",
+      "type": "meeting",
+      "name": "Mobius introduces Loki to O.B.",
+      "description": "The technician identifies Loki's involuntary displacement as time slipping, despite previously considering it impossible inside the TVA.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "eg-2012-loki",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok2-present-reunion"
+      ]
+    },
+    {
+      "id": "lok2-ob-past-meeting",
+      "type": "meeting",
+      "name": "Loki encounters O.B. in the past",
+      "description": "Loki explains the condition to an earlier O.B.; information from this encounter becomes available to O.B. in the later workshop encounter.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "eg-2012-loki"
+      ],
+      "notes": "Same O.B. at an earlier local moment. The apparent alteration/recall of memories in the later workshop is not a formal overwrite or branch assertion."
+    },
+    {
+      "id": "lok2-extractor-development",
+      "type": "development",
+      "name": "O.B. prepares the aura extraction solution",
+      "description": "O.B. supplies equipment intended to recover Loki when his temporal connection is severed, drawing on the earlier conversation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "lok2-extractor",
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-ob-past-meeting"
+      ]
+    },
+    {
+      "id": "lok2-loom-overload",
+      "type": "discovery",
+      "name": "O.B. identifies dangerous Loom overload",
+      "description": "The technician explains that the growing branches exceed the installation's processing capacity and threaten the TVA.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "lok1-mobius",
+        "eg-2012-loki",
+        "lok2-loom"
+      ],
+      "follows": [
+        "lok2-ob-meeting"
+      ]
+    },
+    {
+      "id": "lok2-extraction-plan",
+      "type": "planning",
+      "name": "O.B. coordinates Loki's extraction",
+      "description": "Mobius must activate the extractor near the Loom while Loki is pruned at the appropriate moment.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok2-ouroboros",
+        "lok1-mobius",
+        "eg-2012-loki",
+        "lok2-extractor",
+        "lok2-loom"
+      ],
+      "follows": [
+        "lok2-extractor-development",
+        "lok2-loom-overload"
+      ]
+    },
+    {
+      "id": "lok2-mobius-gantry",
+      "type": "activity",
+      "name": "Mobius carries the extractor onto the gantry",
+      "description": "Mobius enters the dangerous radiation environment to prepare Loki's recovery.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "lok1-mobius",
+        "lok2-extractor",
+        "lok2-temporal-suit"
+      ],
+      "follows": [
+        "lok2-extraction-plan"
+      ]
+    },
+    {
+      "id": "lok2-future-slip",
+      "type": "arrival",
+      "name": "Loki slips to a later TVA emergency",
+      "description": "Loki arrives during evacuation and searches for a pruning weapon while the Loom approaches failure.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok2-loom"
+      ]
+    },
+    {
+      "id": "lok2-future-sylvie-meeting",
+      "type": "meeting",
+      "name": "Loki encounters Sylvie by the elevator",
+      "description": "The earlier Loki sees Sylvie during the emergency shortly before being pruned; the pruning itself is recorded separately.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok2-future-slip"
+      ]
+    },
+    {
+      "id": "lok2-future-self-pruning",
+      "type": "pruning",
+      "name": "Loki's later self prunes his earlier self",
+      "description": "The later Loki carries out the pruning that his earlier self needs for the extraction; the identity of the agent is revealed in episode four.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok1-tva-headquarters",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki"
+      ],
+      "follows": [
+        "lok2-future-sylvie-meeting"
+      ],
+      "causedBy": [
+        "lok2-self-pruning-recognition"
+      ],
+      "notes": "One physical pruning occurrence, viewed in episodes one and four. Both participant roles refer to eg-2012-loki; the later traveller is not a separate variant. The earlier experience and later intervention are not separate occurrences."
+    },
+    {
+      "id": "lok2-loki-extraction",
+      "type": "rescue",
+      "name": "Mobius extracts Loki from the time stream",
+      "description": "The extractor retrieves Loki into Mobius's present and the pair escape the closing blast doors.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-loom-chamber",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok2-extractor",
+        "lok2-ouroboros"
+      ],
+      "follows": [
+        "lok2-mobius-gantry"
+      ],
+      "causedBy": [
+        "lok2-future-self-pruning",
+        "lok2-mobius-gantry"
+      ]
+    },
+    {
+      "id": "lok2-sylvie-search-plan",
+      "type": "decision",
+      "name": "Loki and Mobius decide to find Sylvie",
+      "description": "Loki believes his encounter in the future is a clue to preventing the approaching crisis.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "tva-local",
+      "location": "lok2-repairs",
+      "evidence": "observed",
+      "participants": [
+        "eg-2012-loki",
+        "lok1-mobius",
+        "lok1-sylvie"
+      ],
+      "follows": [
+        "lok2-loki-extraction"
+      ]
+    }
+  ]
+}

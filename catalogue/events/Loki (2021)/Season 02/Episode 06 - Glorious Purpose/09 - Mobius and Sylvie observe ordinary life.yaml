@@ -1,0 +1,37 @@
+{
+  "events": [
+    {
+      "id": "lok2-mobius-don-observation",
+      "type": "observation",
+      "name": "Mobius observes Don with his children",
+      "description": "Mobius watches a counterpart living with his sons; the precise continuity with the earlier visited Don is unresolved.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "lok1-mobius"
+      ],
+      "notes": "Date inferred from the corresponding home and 2022 setting; universe and precise counterpart identity not established."
+    },
+    {
+      "id": "lok2-sylvie-mobius-farewell",
+      "type": "meeting",
+      "name": "Sylvie speaks with Mobius outside the TVA",
+      "description": "The two reflect on their new freedom before Sylvie leaves and Mobius remains to watch ordinary life.",
+      "time": "unknown",
+      "universe": "unknown",
+      "calendar": "gregorian",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lok1-sylvie",
+        "lok1-mobius"
+      ],
+      "follows": [
+        "lok2-mobius-don-observation"
+      ]
+    }
+  ]
+}

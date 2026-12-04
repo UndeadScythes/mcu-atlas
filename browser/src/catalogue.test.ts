@@ -1,5 +1,5 @@
 import {describe,it,expect} from 'vitest';
-import {indexCatalogue,findRecords,timelineEvents,timelineGroups,availableTypes,updateFilter,constituentEvents,searchMatch,variantFamily,variantLabel,familySearchMatch} from './catalogue';
+import {indexCatalogue,findRecords,timelineEvents,timelineGroups,availableTypes,updateFilter,constituentEvents,searchMatch,variantFamily,variantLabel,familySearchMatch,title,detailDescription} from './catalogue';
 const entity={id:'tony',_kind:'entity',type:'character',name:'Tony Stark'};
 const event={id:'e',_kind:'event',type:'unknown-new-type',participants:['tony'],time:'2008',_production:{name:'opaque'}};
 const other={id:'f',_kind:'event',time:'unknown',participants:['tony']};
@@ -78,4 +78,20 @@ describe('variant families and category priority',()=>{
   expect(findRecords(c,{...f,query:'hero-event'})[0]).toBe(event);
   expect(findRecords(c,{...f,type:'artefact'})).toEqual([artefact]);
  });
+});
+
+
+it('uses concise names and independent descriptions for both record kinds, retaining legacy fallbacks',()=>{
+ for(const kind of ['entity','event']){
+  const r={id:'x',_kind:kind,name:'Short title',label:'Legacy label',description:'Longer explanatory prose'};
+  expect(title(r)).toBe('Short title');
+  expect(detailDescription(r)).toBe('Longer explanatory prose');
+  const c=indexCatalogue([r]);
+  expect(searchMatch(c,r,'Short title')?.kind).toBe('Exact name or alias');
+  expect(searchMatch(c,r,'explanatory prose')?.kind).toBe('Description');
+  expect(title({...r,name:undefined})).toBe('Legacy label');
+  const legacy={...r,name:undefined,label:undefined};
+  expect(title(legacy)).toBe(r.description);
+  expect(detailDescription(legacy)).toBeUndefined();
+ }
 });

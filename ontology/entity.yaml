@@ -16,6 +16,7 @@ properties:
   id: {$ref: '#/$defs/nonempty'}
   type: {$ref: '#/$defs/nonempty'}
   name: {$ref: '#/$defs/nonempty'}
+  description: {type: string}
   label: {$ref: '#/$defs/nonempty'}
   aliases:
     type: array

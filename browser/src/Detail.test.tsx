@@ -91,3 +91,12 @@ it('shows variant navigation with independent identity links',()=>{
   const {container}=render(<Detail record={entity} c={graph} id="e"/>);
   expect(Array.from(container.querySelectorAll('.timeline-event > a')).map(a=>a.textContent)).toEqual(['earliest','earlier','later','latest']);
  });
+
+
+it('shows a named record with separate explanatory prose',()=>{
+ const named={...event,name:'Short occurrence name',description:'Explanatory details of the occurrence.'};
+ const graph=indexCatalogue([entity,named]);
+ render(<Detail record={named} c={graph} id={named.id}/>);
+ expect(screen.getByRole('heading',{name:named.name})).toBeTruthy();
+ expect(screen.getByText(named.description)).toBeTruthy();
+});

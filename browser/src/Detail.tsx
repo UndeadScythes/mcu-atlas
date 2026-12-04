@@ -1,5 +1,5 @@
 import React,{useState} from 'react';
-import {asArray,referenceFields,summary,timelineEvents,title,constituentEvents,variantFamily,variantLabel} from './catalogue';
+import {asArray,referenceFields,summary,timelineEvents,title,detailDescription,constituentEvents,variantFamily,variantLabel} from './catalogue';
 import type {Catalogue,RecordData} from './catalogue';
 import {projectChronology} from './chronology';
 import {RelativeGroups} from './RelativeGroups';
@@ -22,7 +22,7 @@ function TimelineCard({event:e,entity,c,precision,reason}:{event:RecordData;enti
  const children=constituentEvents(c,e.id);
  const following=(c.reverse.get(e.id)||[]).filter(r=>r._kind==='event'&&asArray(r.follows).includes(e.id));
  return <div className="timeline-event"><RecordLink record={e}/><div className="record-meta"><small>{[e.type,e.calendar].filter(Boolean).join(' · ')}</small><span className="precision-label">{precision}</span><Evidence value={e.evidence}/></div>
- {reason&&<p className="empty-note">{reason}</p>}{e.time!==undefined&&<div><small>Recorded time</small><Value value={e.time} c={c}/></div>}
+ {detailDescription(e)&&<p>{detailDescription(e)}</p>}{reason&&<p className="empty-note">{reason}</p>}{e.time!==undefined&&<div><small>Recorded time</small><Value value={e.time} c={c}/></div>}
  {fields.filter(([,v])=>v!==undefined&&(!Array.isArray(v)||v.length)).map(([label,v])=><div key={label}><small>{label}</small>{asArray(v).map((x,i)=><React.Fragment key={i}>{i>0?' · ':null}<Value value={x} c={c} reference/></React.Fragment>)}</div>)}
  {Array.isArray(e.follows)&&e.follows.length>0&&<div><small>Recorded as following{e.relationshipEvidence!==undefined?' · relationship evidence: '+String(e.relationshipEvidence):''}</small>{e.follows.map((id,i)=><React.Fragment key={i}>{i>0?' · ':null}<Value value={id} c={c} reference/></React.Fragment>)}</div>}
  {following.length>0&&<div><small>Events explicitly recorded as following this event</small>{following.map((r,i)=><React.Fragment key={r.id}>{i>0?' · ':null}<RecordLink record={r}/></React.Fragment>)}</div>}
@@ -82,7 +82,7 @@ function RecordView({record,c}:{record:RecordData;c:Catalogue}){
  const [tab,setTab]=useState<Tab>(()=>isEntity?prefs.entityView:prefs.eventView==='constituents'&&constituentEvents(c,id).length?'constituents':'overview');
  const [copy,setCopy]=useState('');
  const tabs:{id:Tab;label:string}[]=[{id:'overview',label:'Overview'},...(isEntity?[{id:'history' as const,label:'History ('+timelineEvents(record,c.records).length+')'}]:[]),...(!isEntity&&constituentEvents(c,id).length?[{id:'constituents' as const,label:'Constituents ('+constituentEvents(c,id).length+')'}]:[]),{id:'references',label:'References ('+incoming.length+')'},{id:'data',label:'Data'}];
- const entries=Object.entries(record).filter(([k])=>k!=='id'&&!k.startsWith('_'));
+ const entries=Object.entries(record).filter(([k])=>k!=='id'&&k!=='description'&&!k.startsWith('_'));
  const refs=referenceFields(record);
  const variants=isEntity?variantFamily(c,record):[];
  const copyText=async(text:string)=>{try{await navigator.clipboard.writeText(text);setCopy('Copied')}catch{setCopy('Unable to copy; use the browser address bar or select the JSON.')}};
@@ -91,6 +91,7 @@ function RecordView({record,c}:{record:RecordData;c:Catalogue}){
  <div className="record-heading">
  <div className="record-meta"><span className="record-kind">{record._kind}</span>{record.type&&<span className="record-type">{record.type}</span>}{!isEntity&&<Evidence value={record.evidence}/>}</div>
  <h2>{title(record)}</h2>
+ {detailDescription(record)&&<p className="record-description">{detailDescription(record)}</p>}
  <div className="record-context">{record.universe!==undefined&&<span><Value value={record.universe} c={c} reference/></span>}{record.time!==undefined&&<span>Recorded time: <Value value={record.time} c={c}/></span>}</div>
  {variants.length>1&&<div className="record-context"><label htmlFor="entity-variant">Universe / variant</label><select id="entity-variant" value={id} onChange={e=>{window.location.hash=href(e.target.value)}}>{variants.map(v=><option key={v.id} value={v.id}>{variantLabel(c,v)}{c.familyRoot.get(v.id)===v.id?' (reference)':''}</option>)}</select></div>}
  <div className="record-actions"><span className="record-id">{id}</span><button type="button" onClick={()=>void copyText(window.location.href)}>Copy record link</button><span role="status">{copy}</span></div>

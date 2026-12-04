@@ -9,6 +9,7 @@ properties:
   id: {$ref: '#/$defs/identifier'}
   type: {$ref: '#/$defs/identifier'}
   version: {type: integer, minimum: 0}
+  name: {$ref: '#/$defs/identifier'}
   description: {type: string}
   participants: {$ref: '#/$defs/references'}
   universe: {$ref: '#/$defs/identifier'}

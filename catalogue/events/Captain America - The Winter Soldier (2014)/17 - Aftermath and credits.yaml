@@ -162,7 +162,7 @@
     {
       "id": "ws-fury-grave-visit",
       "type": "visit",
-      "description": "Fury meets Rogers and Wilson at his own purported grave.",
+      "description": "Following SHIELD's collapse, Fury meets Rogers and Wilson at his purported grave. He reports finding surviving HYDRA cells and invites them to join his planned pursuit in Europe. They decline; Rogers and Wilson instead plan to search for Barnes.",
       "participants": [
         "nick-fury",
         "steve-rogers",
@@ -177,7 +177,8 @@
       },
       "follows": [
         "ws-rogers-hospital-recovery"
-      ]
+      ],
+      "name": "Fury's graveside meeting"
     },
     {
       "id": "ws-fury-hydra-investigation",
@@ -194,6 +195,9 @@
         "end": "2014"
       },
       "follows": [
+        "ws-fury-grave-visit"
+      ],
+      "partOf": [
         "ws-fury-grave-visit"
       ]
     },
@@ -214,6 +218,9 @@
       },
       "follows": [
         "ws-fury-hydra-investigation"
+      ],
+      "partOf": [
+        "ws-fury-grave-visit"
       ]
     },
     {
@@ -233,6 +240,9 @@
       },
       "follows": [
         "ws-fury-europe-plan"
+      ],
+      "partOf": [
+        "ws-fury-grave-visit"
       ]
     },
     {

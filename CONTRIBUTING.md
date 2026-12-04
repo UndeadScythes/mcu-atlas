@@ -4,7 +4,11 @@ Correctness and consistency matter; selection and granularity are editorial choi
 
 ## Editorial progress
 
-Reviewed means an editorial pass has occurred, not exhaustive coverage.
+Reviewed means an initial catalogue pass has occurred, not exhaustive coverage or completion of subsequent quality reviews.
+
+Track three independent editorial passes: initial catalogue coverage; narrative coherence and descriptive enrichment; evidence and chronology verification. A coherence pass reviews production sequences and relevant entity histories for thin descriptions, missing significant occurrences, disconnected context, causal or chronological links, unnecessary fragmentation, and unresolved plans, journeys and consequences where evidence establishes a resolution. Preserve genuine open ends and unknowns; never add links simply to satisfy a checklist. Use existing `partOf`, `follows`, `causedBy` and `enabledBy` according to their distinct meanings. Review names and descriptions on both entity and event records, retaining stable IDs and versions. Routine evidence-supported improvements follow production-level approval; escalate exceptional modelling questions.
+
+- Coherence review: pilot only, Fury's graveside meeting and grave marker in The Winter Soldier. No production-wide coherence pass completed. Proposed review order starts with Captain America: The First Avenger.
 
 - Reviewed: Captain America: The First Avenger; Agent Carter season 1 (episodes 1–8); Captain Marvel (2019); Iron Man (2008); Iron Man 2 (2010); The Incredible Hulk (2008); Thor (2011); The Avengers (2012); Iron Man 3 (2013); Thor: The Dark World (2013); Captain America: The Winter Soldier (2014); Guardians of the Galaxy (2014); Guardians of the Galaxy Vol. 2 (2017); Avengers: Age of Ultron (2015); Ant-Man (2015); Captain America: Civil War (2016); Black Widow (2021); Black Panther (2018); Spider-Man: Homecoming (2017); Doctor Strange (2016); Thor: Ragnarok (2017); Ant-Man and the Wasp (2018); Avengers: Infinity War (2018).
 - Partially reviewed: targeted Thunderbolts character collection and associated productions.

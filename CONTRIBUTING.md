@@ -15,6 +15,8 @@ Track three independent editorial passes: initial catalogue coverage; narrative 
 - Other productions: no general review recorded here.
 - Known issues: contributors may document specific factual uncertainties or modelling questions here or in GitHub issues. Missing detail alone is not a defect.
 
+- Repository-derived production inventory and outstanding gaps: [coverage audit](docs/coverage-audit.md). Eyes of Wakanda season 1 (episodes 1–4) has a coarse initial pass; Ms. Marvel S1, She-Hulk S1, Ironheart S1 and Thor: Love and Thunder also have narrative files despite omissions from the summary above. See audit for source limitations and next cursor.
+
 This document is editorial tracking only; the engine does not consume it.
 
 ## Captain Marvel retrospective — evidence review backlog

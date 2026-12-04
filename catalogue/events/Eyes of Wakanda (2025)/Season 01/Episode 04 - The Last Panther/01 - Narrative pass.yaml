@@ -1,0 +1,182 @@
+{
+  "events": [
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-axe-assignment",
+      "type": "assignment",
+      "name": "Kuda supervises Tafari's first mission",
+      "description": "The two War Dogs seek the Wakandan axe during the conflict at Adwa.",
+      "participants": [
+        "eow-kuda",
+        "eow-tafari"
+      ],
+      "location": "eow-adwa",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-axe-retrieval",
+      "type": "retrieval",
+      "name": "Tafari retrieves the axe",
+      "description": "Tafari secures the artefact that the pair were assigned to recover.",
+      "participants": [
+        "eow-tafari",
+        "bp-axe"
+      ],
+      "location": "eow-adwa",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-axe-transport",
+      "type": "journey",
+      "name": "The War Dogs depart with the axe",
+      "description": "Kuda and Tafari set out for Wakanda.",
+      "participants": [
+        "eow-kuda",
+        "eow-tafari",
+        "bp-axe"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-panther-interception",
+      "type": "attack",
+      "name": "An armoured stranger intercepts the transport",
+      "description": "The stranger forces the vessel down and confronts the two operatives.",
+      "participants": [
+        "eow-kuda",
+        "eow-tafari",
+        "eow-future-panther",
+        "bp-axe"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-panther-fight",
+      "type": "combat",
+      "name": "Kuda and Tafari fight the stranger",
+      "description": "The operatives gain the upper hand before learning her stated purpose.",
+      "participants": [
+        "eow-kuda",
+        "eow-tafari",
+        "eow-future-panther"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-panther-disclosure",
+      "type": "disclosure",
+      "name": "The stranger identifies herself as the last Black Panther",
+      "description": "She claims to be Wakanda's queen from five centuries in their future.",
+      "participants": [
+        "eow-future-panther",
+        "eow-kuda",
+        "eow-tafari"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-future-vision",
+      "type": "demonstration",
+      "name": "The Panther shows a ruined Wakanda",
+      "description": "She presents an account of a future alien invasion and argues that Wakanda's isolation prevents its survival. The vision's reality and lineage are unresolved.",
+      "participants": [
+        "eow-future-panther",
+        "eow-kuda",
+        "eow-tafari"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-axe-warning",
+      "type": "conversation",
+      "name": "The Panther urges the return of the axe",
+      "description": "She claims the artefact's later history will influence a future king and cites the current queen's pregnancy as evidence of her knowledge.",
+      "participants": [
+        "eow-future-panther",
+        "eow-kuda",
+        "eow-tafari",
+        "bp-axe"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-panther-departure",
+      "type": "disappearance",
+      "name": "The future visitor disappears",
+      "description": "The visitor is drawn away; her destination is not independently established here.",
+      "participants": [
+        "eow-future-panther",
+        "eow-kuda",
+        "eow-tafari"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-axe-return-decision",
+      "type": "agreement",
+      "name": "Tafari and Kuda decide to return the axe",
+      "description": "Tafari confirms the pregnancy to Kuda and they decide to reverse their recovery mission.",
+      "participants": [
+        "eow-tafari",
+        "eow-kuda",
+        "bp-axe"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-axe-return",
+      "type": "activity",
+      "name": "The War Dogs return the axe to Adwa",
+      "description": "The pair restore the artefact to its prior setting; Kuda is injured during the operation.",
+      "participants": [
+        "eow-kuda",
+        "eow-tafari",
+        "bp-axe"
+      ],
+      "location": "eow-adwa",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1896",
+      "id": "eow-tafari-report",
+      "type": "deception",
+      "name": "Tafari conceals the mission's actual outcome",
+      "description": "He reports to the royal family without revealing the encounter and the deliberate return of the artefact.",
+      "participants": [
+        "eow-tafari"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    }
+  ]
+}

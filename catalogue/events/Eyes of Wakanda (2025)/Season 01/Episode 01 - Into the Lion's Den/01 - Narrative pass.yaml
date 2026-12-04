@@ -1,0 +1,166 @@
+{
+  "events": [
+    {
+      "universe": "sacred",
+      "time": "unknown",
+      "id": "eow-lion-defection",
+      "type": "defection",
+      "name": "Nkati leaves Wakanda",
+      "description": "Nkati abandons his service and uses Wakandan resources to pursue his own ambitions.",
+      "participants": [
+        "eow-nkati"
+      ],
+      "location": "unknown",
+      "evidence": "reported"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-lion-mission",
+      "type": "assignment",
+      "name": "Akeya commissions Noni",
+      "description": "Akeya tasks Noni with stopping Nkati before he exposes Wakandan technology.",
+      "participants": [
+        "eow-akeya",
+        "eow-noni"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-crete-raid",
+      "type": "attack",
+      "name": "The Lion's pirates raid Crete",
+      "description": "The raiders seize captives as part of Nkati's campaign.",
+      "participants": [
+        "eow-nkati"
+      ],
+      "location": "eow-crete",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-noni-capture",
+      "type": "capture",
+      "name": "Noni allows herself to be taken",
+      "description": "Noni uses the raid to gain access to the pirates.",
+      "participants": [
+        "eow-noni"
+      ],
+      "location": "eow-crete",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-captive-rescue",
+      "type": "rescue",
+      "name": "Noni frees the captives",
+      "description": "Noni takes control of a vessel and releases the people aboard.",
+      "participants": [
+        "eow-noni"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-base-infiltration",
+      "type": "infiltration",
+      "name": "Noni enters the submerged stronghold",
+      "description": "Noni penetrates Nkati's base to confront him.",
+      "participants": [
+        "eow-noni"
+      ],
+      "location": "eow-lion-base",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-base-fights",
+      "type": "combat",
+      "name": "Noni fights the Lion's defenders",
+      "description": "She overcomes opposition inside the complex.",
+      "participants": [
+        "eow-noni"
+      ],
+      "location": "eow-lion-base",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-lion-duel",
+      "type": "combat",
+      "name": "Noni defeats Nkati",
+      "description": "Noni wounds the Lion during their confrontation.",
+      "participants": [
+        "eow-noni",
+        "eow-nkati"
+      ],
+      "location": "eow-lion-base",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-base-destruction",
+      "type": "destruction",
+      "name": "Nkati destroys his stronghold",
+      "description": "The wounded Nkati activates a device that destroys the complex.",
+      "participants": [
+        "eow-nkati",
+        "eow-noni",
+        "eow-lion-base"
+      ],
+      "location": "eow-lion-base",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-noni-survival",
+      "type": "escape",
+      "name": "Noni survives the destruction",
+      "description": "Noni escapes the destruction of the base.",
+      "participants": [
+        "eow-noni"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-noni-offer",
+      "type": "offer",
+      "name": "Akeya offers Noni reinstatement",
+      "description": "Akeya offers her former pupil a return to the Dora Milaje.",
+      "participants": [
+        "eow-akeya",
+        "eow-noni"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001259",
+      "id": "eow-noni-joins",
+      "type": "membership",
+      "name": "Noni chooses the War Dogs",
+      "description": "Noni opts for covert field service rather than returning to the Dora Milaje.",
+      "participants": [
+        "eow-noni",
+        "bp-war-dogs"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "events": [
+    {
+      "universe": "sacred",
+      "time": "unknown",
+      "id": "eow-bkai-infiltration",
+      "type": "infiltration",
+      "name": "B'Kai enters Greek service as Memnon",
+      "description": "B'Kai adopts an alias to conduct a covert mission during the war.",
+      "participants": [
+        "eow-bkai"
+      ],
+      "location": "unknown",
+      "evidence": "reported"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-greek-battle",
+      "type": "combat",
+      "name": "Memnon fights alongside Achilles",
+      "description": "The undercover Wakandan assists the Greeks in their campaign against Troy.",
+      "participants": [
+        "eow-bkai",
+        "eow-achilles"
+      ],
+      "location": "eow-troy",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-ferro-suspicion",
+      "type": "conversation",
+      "name": "Ferro challenges Memnon's loyalty",
+      "description": "Achilles defends his comrade when Ferro questions him.",
+      "participants": [
+        "eow-bkai",
+        "eow-achilles",
+        "eow-ferro"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-horse-plan",
+      "type": "planning",
+      "name": "Odysseus proposes the horse stratagem",
+      "description": "Odysseus presents a way to infiltrate Troy.",
+      "participants": [
+        "eow-odysseus"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-horse-construction",
+      "type": "creation",
+      "name": "The Greeks construct the horse",
+      "description": "A wooden structure is prepared to conceal soldiers.",
+      "participants": [
+        "eow-horse"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-horse-entry",
+      "type": "journey",
+      "name": "The horse enters Troy",
+      "description": "The Trojans receive the structure without discovering the concealed Greeks.",
+      "participants": [
+        "eow-horse",
+        "eow-bkai",
+        "eow-achilles"
+      ],
+      "location": "eow-troy",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-troy-infiltration",
+      "type": "infiltration",
+      "name": "Greek soldiers emerge from the horse",
+      "description": "The concealed men open access for the attacking army.",
+      "participants": [
+        "eow-horse",
+        "eow-bkai",
+        "eow-achilles"
+      ],
+      "location": "eow-troy",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-troy-alarm",
+      "type": "activity",
+      "name": "A Trojan guard raises the alarm",
+      "description": "The infiltrators lose the advantage of remaining undetected.",
+      "participants": [],
+      "location": "eow-troy",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-necklace-recovery",
+      "type": "retrieval",
+      "name": "Memnon obtains Helen's necklace",
+      "description": "B'Kai persuades Helen and Paris to surrender the artefact he was sent to recover.",
+      "participants": [
+        "eow-bkai",
+        "eow-helen",
+        "eow-paris",
+        "eow-necklace"
+      ],
+      "location": "eow-troy",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-helen-escape",
+      "type": "escape",
+      "name": "Helen and Paris leave",
+      "description": "B'Kai permits the pair to flee.",
+      "participants": [
+        "eow-bkai",
+        "eow-helen",
+        "eow-paris"
+      ],
+      "location": "eow-troy",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-achilles-confrontation",
+      "type": "combat",
+      "name": "Achilles confronts Memnon",
+      "description": "Their disagreement over the necklace leads to a fight in which B'Kai wounds and stabs Achilles.",
+      "participants": [
+        "eow-achilles",
+        "eow-bkai",
+        "eow-necklace"
+      ],
+      "location": "eow-troy",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-bkai-returns",
+      "type": "journey",
+      "name": "B'Kai returns to Wakanda",
+      "description": "He brings the recovered necklace home.",
+      "participants": [
+        "eow-bkai",
+        "eow-necklace"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "-001199",
+      "id": "eow-noni-debrief",
+      "type": "conversation",
+      "name": "B'Kai speaks with an older Noni",
+      "description": "Noni defends the need for secrecy, while B'Kai explains his alienation and requests another assignment.",
+      "participants": [
+        "eow-bkai",
+        "eow-noni"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    }
+  ]
+}

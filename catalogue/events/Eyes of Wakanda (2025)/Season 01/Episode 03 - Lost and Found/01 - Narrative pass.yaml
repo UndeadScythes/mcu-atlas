@@ -1,0 +1,179 @@
+{
+  "events": [
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-jorani-aid",
+      "type": "rescue",
+      "name": "Jorani shelters Basha",
+      "description": "Jorani finds Basha in the mountains and nurses him back to health.",
+      "participants": [
+        "eow-jorani",
+        "eow-basha"
+      ],
+      "location": "eow-kun-lun",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-statue-recovery",
+      "type": "retrieval",
+      "name": "Basha removes the dragon statue's head",
+      "description": "Unable to extract the vibranium separately, Basha takes the portion of the statue containing it.",
+      "participants": [
+        "eow-basha",
+        "eow-dragon-head",
+        "eow-statue-vibranium"
+      ],
+      "location": "eow-kun-lun",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-jorani-stowaway",
+      "type": "infiltration",
+      "name": "Jorani boards Basha's transport",
+      "description": "Jorani travels covertly aboard the departing vessel.",
+      "participants": [
+        "eow-jorani"
+      ],
+      "location": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-basha-return",
+      "type": "journey",
+      "name": "Basha returns to Wakanda",
+      "description": "The transport arrives with Basha and the undiscovered Jorani.",
+      "participants": [
+        "eow-basha",
+        "eow-jorani",
+        "eow-dragon-head"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-basha-debrief",
+      "type": "meeting",
+      "name": "Basha reports to Ebo and Rakim",
+      "description": "Basha briefs his superiors after his mission.",
+      "participants": [
+        "eow-basha",
+        "eow-ebo",
+        "eow-rakim"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-intruder-discovery",
+      "type": "encounter",
+      "name": "Ebo discovers an intruder",
+      "description": "Jorani seeks Basha after leaving the transport.",
+      "participants": [
+        "eow-ebo",
+        "eow-jorani"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-jorani-fight",
+      "type": "combat",
+      "name": "Jorani fights the War Dogs",
+      "description": "Ebo leads her into an area occupied by operatives, whom she overcomes.",
+      "participants": [
+        "eow-jorani",
+        "bp-war-dogs"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-jorani-revelation",
+      "type": "encounter",
+      "name": "Basha recognises Jorani",
+      "description": "Basha discovers that his pursuer is the woman who helped him.",
+      "participants": [
+        "eow-basha",
+        "eow-jorani"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-vibranium-removal",
+      "type": "separation",
+      "name": "Jorani extracts the vibranium",
+      "description": "Jorani uses her power to separate the metal from the statue head.",
+      "participants": [
+        "eow-basha",
+        "eow-jorani",
+        "eow-dragon-head",
+        "eow-statue-vibranium"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-incident-cover",
+      "type": "deception",
+      "name": "Basha and Ebo conceal the intrusion",
+      "description": "They persuade Rakim that the incident was a readiness exercise.",
+      "participants": [
+        "eow-basha",
+        "eow-ebo",
+        "eow-rakim"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-ebo-promotion",
+      "type": "appointment",
+      "name": "Rakim promotes Ebo",
+      "description": "Rakim rewards Ebo after the account of the incident.",
+      "participants": [
+        "eow-rakim",
+        "eow-ebo"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    },
+    {
+      "universe": "sacred",
+      "time": "1400",
+      "id": "eow-jorani-departure",
+      "type": "journey",
+      "name": "Jorani departs with the statue head",
+      "description": "Basha and Ebo assist her departure so she can return to K'un-Lun.",
+      "participants": [
+        "eow-jorani",
+        "eow-basha",
+        "eow-ebo",
+        "eow-dragon-head"
+      ],
+      "location": "wakanda",
+      "evidence": "observed"
+    }
+  ]
+}

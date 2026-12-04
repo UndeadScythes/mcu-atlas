@@ -1,0 +1,48 @@
+# Production coverage audit — 2026-12-04
+
+Baseline: `b2e37c392ee3815038c47535654f445b9c82fbbf` (Eternals validation and deployment passed). A non-truncated recursive Git tree contains 52 production event directories and 785 non-metadata event-area YAML files, including the standalone Space Stone occurrence. File presence is not a claim of exhaustive coverage; metadata is not fictional truth.
+
+Scope: production-level approval through Wonder Man in MCU viewing order, including the established Agent Carter/Defenders backlog. Viewing-order references: https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1 (title list only, stop at Wonder Man); https://marvelwatchorder.com/disney-plus-timeline-order/ ; https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline . These are secondary reports of Disney+ ordering, not canonical dates. No later production research or expansion authorised.
+
+## Verified gaps at baseline
+
+| Production | Dedicated event-file status |
+|---|---|
+| Eyes of Wakanda | Absent; four episodes — coarse pass added in this audit batch |
+| Agent Carter One-Shot | Absent |
+| Agent Carter season 2 | Absent; ten episodes |
+| A Funny Thing Happened on the Way to Thor's Hammer | Absent |
+| The Consultant | Absent |
+| Item 47 | Absent |
+| All Hail the King | Absent |
+| I Am Groot seasons 1–2 | Absent; five shorts each |
+| Daredevil seasons 1–3 | Absent; 39 episodes |
+| Jessica Jones seasons 1–3 | Absent; 39 episodes |
+| Luke Cage seasons 1–2 | Absent; 26 episodes |
+| Iron Fist seasons 1–2 | Absent; 23 episodes |
+| The Defenders | Absent; eight episodes |
+| The Punisher seasons 1–2 | Absent; 26 episodes |
+| What If...? seasons 1–3 | Targeted/partial: S01E01 nexus file, S03E06 Hood files; remaining 24 episodes absent; both present episodes need general passes |
+| Marvel Zombies | Absent; four episodes |
+| Deadpool & Wolverine | Absent |
+| The Fantastic Four: First Steps | Absent |
+
+No dedicated files does not mean characters or shared occurrences are absent: reconcile cross-production evidence, especially Daredevil and Fisk, Trevor Slattery, and the Consultant's Stark/Ross encounter.
+
+All other production directories contain multi-scene film passes or episode files spanning the expected seasons. Ms. Marvel (six), She-Hulk (nine), Ironheart (six), Thor: Love and Thunder (nine scene files) are present despite omissions from CONTRIBUTING's summary. Other TV files cover Agent Carter S1 (eight), Loki S1–2 (six each), WandaVision (nine), Falcon and Winter Soldier (six), Hawkeye (six), Moon Knight (six), Echo (five), Secret Invasion (six), Agatha All Along (nine), Born Again S1 (nine), Wonder Man (eight). Initial passes remain distinct from primary evidence and coherence audits.
+
+## Next cursor
+
+Eyes of Wakanda is earliest in the selected viewing-order baseline; its coarse four-episode pass is part of this batch. Next: Agent Carter One-Shot and Agent Carter S2; resolve overlap/continuity without imposing a precise ordering between conflicting accounts. Then remaining One-Shots and Defenders seasons in viewing order. Revisit What If and other alternate-reality productions at their editorial viewing positions; ordering does not establish fictional synchronisation.
+
+## Scope decisions still needed
+
+Agents of S.H.I.E.L.D. (including Slingshot), Inhumans, Runaways, Cloak & Dagger, Helstrom, promotional/web shorts (WHIH, Daily Bugle, Peter's To-Do List), Team Thor/Darryl, X-Men '97 and Your Friendly Neighborhood Spider-Man are candidates for separate scope classification, not silently assigned Sacred Timeline status. Fox and Sony legacy film backlogs remain deferred. No post-Wonder Man titles approved. Do not confuse archive/recap material with new historical occurrences.
+
+## Eyes of Wakanda retrospective
+
+Coarse narrative pass: 49 events across four episodes, 25 new entities. Sources: https://www.disneyplus.com/en-gb/explore/articles/eyes-of-wakanda-plot-cast ; https://tv.apple.com/gb/show/eyes-of-wakanda/umc.cmc.3as3o4999xt89yi9h2upaxv1z ; https://en.wikipedia.org/wiki/Eyes_of_Wakanda ; https://readysteadycut.com/2025/08/01/eyes-of-wakanda-season-1-recap/ (search excerpt); https://sf-encyclopedia.com/entry/eyes_of_wakanda . No footage independently inspected. Year precision only: 1260 BCE (-001259), 1200 BCE (-001199), 1400 CE, 1896 CE; verify signed-year rendering and historical scene dates. Explicit prior reported occurrences remain undated. Episode 3 flashback is arranged with the earlier aid preceding the recovery; exact narrative reveal order to review.
+
+Reuse bp-war-dogs, bp-dora, wakanda and bp-axe; the concluding museum scene reprises bp-erik-museum-visit / bp-axe-identification and is not a separate theft. Verify exact scene overlap and attach additional provenance when supported; no duplicate event created. B'Kai and Memnon share identity; Jorani's Iron Fist is an alias/mantle, not a fabricated persona. K'un-Lun's universe is unknown. Future Black Panther is a provisional character with unknown originating universe, encountered in 1896; her account and displayed future are not verified events in a known branch. No nexus, destroyed-future universe, fixed date, time-travel mechanism, or causal overwrite semantics asserted. Escalate the future history/lineage question before cataloguing it as independent history. Review Nkati's fate, Achilles' fate, individual artefact provenance, War Dogs' history, Watcher cameo, the future queen's precise identity and episode ordering against footage. Legacy participants and v0 remain in force; no ontology/engine changes.
+
+Validation: pre-commit structural/reference checks against authored IDs and known reused IDs; repository CI remains authoritative.

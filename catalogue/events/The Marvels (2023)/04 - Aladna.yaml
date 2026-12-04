@@ -1,0 +1,150 @@
+{
+  "events": [
+    {
+      "id": "mv-evt-marriage",
+      "type": "marriage",
+      "name": "Carol enters a diplomatic marriage with Prince Yan",
+      "description": "Carol explains that her existing marriage arose from a diplomatic arrangement; its date and ceremony are not depicted.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "mv-aladna",
+      "evidence": "reported",
+      "participants": [
+        "carol-danvers",
+        "mv-prince-yan"
+      ]
+    },
+    {
+      "id": "mv-evt-aladna-arrival",
+      "type": "journey",
+      "name": "The three heroes arrive on Aladna",
+      "description": "They reach the ocean world before Dar-Benn and seek help from its inhabitants.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-aladna",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-aladna-target",
+        "mv-evt-swap-training"
+      ]
+    },
+    {
+      "id": "mv-evt-yan-reunion",
+      "type": "meeting",
+      "name": "Carol reunites with Prince Yan",
+      "description": "The heroes encounter Yan and learn about Carol's position and the local customs.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-aladna",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "mv-prince-yan"
+      ],
+      "follows": [
+        "mv-evt-aladna-arrival",
+        "mv-evt-marriage"
+      ]
+    },
+    {
+      "id": "mv-evt-yan-warning",
+      "type": "communication",
+      "name": "Carol warns Yan about Dar-Benn's campaign",
+      "description": "Carol explains the danger posed by the Kree leader and seeks Aladna's assistance in resisting.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-aladna",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "mv-prince-yan",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-yan-reunion"
+      ]
+    },
+    {
+      "id": "mv-evt-aladna-defence",
+      "type": "combat",
+      "name": "Aladna and the heroes oppose the Kree attack",
+      "description": "Dar-Benn arrives and the three heroes use their improved coordination in the ensuing fighting.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-aladna",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "mv-prince-yan",
+        "mv-dar-benn",
+        "mv-kree-troops"
+      ],
+      "follows": [
+        "mv-evt-yan-warning"
+      ]
+    },
+    {
+      "id": "mv-evt-water-transfer",
+      "type": "transfer",
+      "name": "Dar-Benn siphons water from Aladna",
+      "description": "Dar-Benn opens a connection to Hala through which ocean water is drawn.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-aladna",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-aladna-defence"
+      ]
+    },
+    {
+      "id": "mv-evt-aladna-departure",
+      "type": "journey",
+      "name": "The trio leaves Aladna",
+      "description": "They depart after failing to prevent the resource transfer; the long-term condition of Aladna is unresolved.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-water-transfer"
+      ]
+    },
+    {
+      "id": "mv-evt-earth-target",
+      "type": "deduction",
+      "name": "Monica identifies Earth's sun as the next target",
+      "description": "The heroes establish that Dar-Benn intends to restore Hala's sun using energy from Earth's sun.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "carol-danvers",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-water-transfer"
+      ]
+    }
+  ]
+}

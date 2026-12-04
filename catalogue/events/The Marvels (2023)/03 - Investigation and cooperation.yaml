@@ -1,0 +1,198 @@
+{
+  "events": [
+    {
+      "id": "mv-evt-team-naming",
+      "type": "conversation",
+      "name": "Kamala proposes a name for the team",
+      "description": "Kamala enthusiastically describes the three as a superhero team despite Carol and Monica's reservations.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "carol-danvers",
+        "monica-rambeau"
+      ],
+      "follows": [
+        "mv-evt-refugee-handover"
+      ]
+    },
+    {
+      "id": "mv-evt-band-identification",
+      "type": "discovery",
+      "name": "Carol identifies the two Quantum Bands",
+      "description": "Carol recognises Kamala's bangle as the counterpart of Dar-Benn's artefact and explains the Kree legends of the jump-point network.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "mm-bangle"
+      ],
+      "follows": [
+        "mv-evt-team-naming",
+        "mv-evt-band-discovery"
+      ]
+    },
+    {
+      "id": "mv-evt-memory-investigation",
+      "type": "investigation",
+      "name": "The trio examines Kamala's memories",
+      "description": "They use Carol's memory-scanning equipment to retrieve navigational information from Kamala's earlier experience of Dar-Benn's vessel.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-band-identification"
+      ]
+    },
+    {
+      "id": "mv-evt-maria-request",
+      "type": "conversation",
+      "name": "Maria asks Carol to look after Goose",
+      "description": "In a recollection, Maria tells Carol of her returning illness and asks her to care for Goose.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "rambeau-residence",
+      "evidence": "observed",
+      "participants": [
+        "maria-rambeau",
+        "carol-danvers"
+      ]
+    },
+    {
+      "id": "mv-evt-monica-recollection",
+      "type": "experience",
+      "name": "Monica sees Carol's memories of Maria",
+      "description": "The memory examination reveals Carol's earlier contact with Maria, prompting difficult feelings about Carol's absence.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "carol-danvers",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-memory-investigation",
+        "mv-evt-maria-request"
+      ]
+    },
+    {
+      "id": "mv-evt-carol-confession",
+      "type": "conversation",
+      "name": "Carol explains her responsibility for Hala's condition",
+      "description": "Carol discusses her attack on the Supreme Intelligence and the consequences she did not anticipate.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-monica-recollection",
+        "mv-evt-civil-war"
+      ]
+    },
+    {
+      "id": "mv-evt-aladna-target",
+      "type": "deduction",
+      "name": "The heroes identify Aladna as Dar-Benn's next target",
+      "description": "Combining the recovered coordinates and the resource shortage on Hala, they identify a water-rich world.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-memory-investigation",
+        "mv-evt-carol-confession"
+      ]
+    },
+    {
+      "id": "mv-evt-khan-station",
+      "type": "journey",
+      "name": "Fury brings Kamala's family to S.A.B.E.R.",
+      "description": "The Khans visit the orbital facility while the three heroes pursue Dar-Benn.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "mm-yusuf",
+        "mm-muneeba",
+        "mm-aamir"
+      ]
+    },
+    {
+      "id": "mv-evt-kamala-stays",
+      "type": "decision",
+      "name": "Kamala remains aboard Carol's ship",
+      "description": "The team agrees to remain together to mitigate the dangerous location exchanges.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-aladna-target"
+      ]
+    },
+    {
+      "id": "mv-evt-swap-training",
+      "type": "training",
+      "name": "The heroes practise coordinating their exchanges",
+      "description": "They experiment with using their abilities in concert and learn to exploit the involuntary switching.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-kamala-stays"
+      ]
+    },
+    {
+      "id": "mv-evt-flerken-eggs",
+      "type": "discovery",
+      "name": "S.A.B.E.R. personnel discover unexplained eggs",
+      "description": "Unidentified eggs appear around the station; the crew investigates their origin.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "mv-saber-personnel",
+        "mv-talia",
+        "mv-dag"
+      ]
+    }
+  ]
+}

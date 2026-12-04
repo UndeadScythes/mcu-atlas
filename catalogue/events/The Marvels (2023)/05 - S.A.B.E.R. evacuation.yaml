@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "mv-evt-station-damage",
+      "type": "damage",
+      "name": "S.A.B.E.R. suffers escalating damage",
+      "description": "Network instability compromises the station and the crew begins emergency procedures.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "mv-saber-personnel",
+        "nick-fury"
+      ],
+      "follows": [
+        "mv-evt-network-surge",
+        "mv-evt-water-transfer"
+      ]
+    },
+    {
+      "id": "mv-evt-evacuation-problem",
+      "type": "discovery",
+      "name": "Fury learns that conventional evacuation capacity is insufficient",
+      "description": "The station cannot accommodate all its personnel in the available escape craft.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "mv-saber-personnel",
+        "mm-yusuf",
+        "mm-muneeba",
+        "mm-aamir"
+      ],
+      "follows": [
+        "mv-evt-station-damage"
+      ]
+    },
+    {
+      "id": "mv-evt-flerken-hatching",
+      "type": "birth",
+      "name": "Goose's offspring hatch",
+      "description": "The eggs hatch into young Flerken and their ability to swallow objects and people becomes apparent.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "mv-flerken-offspring",
+        "goose"
+      ],
+      "follows": [
+        "mv-evt-flerken-eggs"
+      ]
+    },
+    {
+      "id": "mv-evt-flerken-plan",
+      "type": "planning",
+      "name": "Fury plans to use the Flerken to evacuate personnel",
+      "description": "Fury and the crew use the young creatures' unusual storage ability as an alternative to insufficient transport capacity.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "mv-saber-personnel",
+        "mv-flerken-offspring",
+        "goose"
+      ],
+      "follows": [
+        "mv-evt-evacuation-problem",
+        "mv-evt-flerken-hatching"
+      ]
+    },
+    {
+      "id": "mv-evt-personnel-ingestion",
+      "type": "rescue",
+      "name": "The young Flerken swallow station personnel",
+      "description": "The crew allows the Flerken to ingest people temporarily to reduce the number of passengers requiring space.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "mv-flerken-offspring",
+        "mv-saber-personnel",
+        "nick-fury",
+        "mm-yusuf",
+        "mm-muneeba",
+        "mm-aamir"
+      ],
+      "follows": [
+        "mv-evt-flerken-plan"
+      ]
+    },
+    {
+      "id": "mv-evt-station-escape",
+      "type": "escape",
+      "name": "Fury, the Khans and the Flerken evacuate S.A.B.E.R.",
+      "description": "The evacuation party leaves the damaged facility with the swallowed personnel.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "mm-yusuf",
+        "mm-muneeba",
+        "mm-aamir",
+        "mv-flerken-offspring",
+        "goose",
+        "mv-saber-personnel"
+      ],
+      "follows": [
+        "mv-evt-personnel-ingestion"
+      ]
+    },
+    {
+      "id": "mv-evt-personnel-release",
+      "type": "rescue",
+      "name": "The swallowed personnel are released on Earth",
+      "description": "The evacuees survive the return and are disgorged by the Flerken.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "mv-flerken-offspring",
+        "mv-saber-personnel",
+        "nick-fury",
+        "mm-yusuf",
+        "mm-muneeba",
+        "mm-aamir"
+      ],
+      "follows": [
+        "mv-evt-station-escape"
+      ]
+    }
+  ]
+}

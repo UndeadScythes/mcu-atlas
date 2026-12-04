@@ -1,0 +1,199 @@
+{
+  "events": [
+    {
+      "id": "mv-evt-home-visit",
+      "type": "meeting",
+      "name": "Fury and Monica visit the Khan household",
+      "description": "The pair seek Kamala and try to understand her unexpected displacement.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "nick-fury",
+        "monica-rambeau",
+        "kamala-khan",
+        "mm-yusuf",
+        "mm-muneeba",
+        "mm-aamir"
+      ],
+      "follows": [
+        "mv-evt-first-entanglement",
+        "mm-e6-credits-displacement"
+      ]
+    },
+    {
+      "id": "mv-evt-khan-home-combat",
+      "type": "combat",
+      "name": "The location exchanges bring combat into the Khan home",
+      "description": "The heroes switch during confrontations with Kree soldiers, and the household suffers extensive damage.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "nick-fury",
+        "mm-yusuf",
+        "mm-muneeba",
+        "mm-aamir",
+        "goose",
+        "mv-kree-troops"
+      ],
+      "follows": [
+        "mv-evt-home-visit"
+      ]
+    },
+    {
+      "id": "mv-evt-switch-hypothesis",
+      "type": "discovery",
+      "name": "Monica identifies a connection between their powers",
+      "description": "Monica proposes that use of their light-related abilities triggers the exchanges.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mm-khan-home",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "kamala-khan",
+        "nick-fury"
+      ],
+      "follows": [
+        "mv-evt-khan-home-combat"
+      ]
+    },
+    {
+      "id": "mv-evt-peace-talks",
+      "type": "negotiation",
+      "name": "Dar-Benn negotiates with Dro'ge",
+      "description": "The Kree and Skrull representatives meet over the future of the Tarnax settlement; Dar-Benn demands access to its atmosphere.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-tarnax",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "mv-droge",
+        "mv-kree-troops",
+        "mv-tarnax-refugees"
+      ]
+    },
+    {
+      "id": "mv-evt-tarnax-arrival",
+      "type": "journey",
+      "name": "Carol reaches Tarnax",
+      "description": "Carol arrives at the settlement and intervenes in the confrontation with Dar-Benn.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-tarnax",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "mv-dar-benn",
+        "mv-droge"
+      ],
+      "follows": [
+        "mv-evt-carol-warning"
+      ]
+    },
+    {
+      "id": "mv-evt-tarnax-group",
+      "type": "journey",
+      "name": "Kamala and Monica reach Tarnax through exchanges",
+      "description": "The heroes reunite amid the conflict at the Skrull settlement.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-tarnax",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "monica-rambeau",
+        "carol-danvers"
+      ],
+      "follows": [
+        "mv-evt-switch-hypothesis",
+        "mv-evt-tarnax-arrival"
+      ]
+    },
+    {
+      "id": "mv-evt-tarnax-fight",
+      "type": "combat",
+      "name": "The three heroes confront Dar-Benn's forces",
+      "description": "Their involuntary exchanges complicate the fighting at Tarnax.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-tarnax",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "mv-dar-benn",
+        "mv-kree-troops"
+      ],
+      "follows": [
+        "mv-evt-tarnax-group"
+      ]
+    },
+    {
+      "id": "mv-evt-air-transfer",
+      "type": "transfer",
+      "name": "Dar-Benn siphons Tarnax's atmosphere",
+      "description": "Dar-Benn forces open a connection to Hala, draining air from the settlement and endangering the inhabitants.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-tarnax",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "mv-dar-benn-band",
+        "mv-tarnax-refugees"
+      ],
+      "follows": [
+        "mv-evt-peace-talks",
+        "mv-evt-tarnax-fight"
+      ]
+    },
+    {
+      "id": "mv-evt-tarnax-evacuation",
+      "type": "rescue",
+      "name": "The heroes evacuate surviving Skrulls",
+      "description": "The three rescue refugees as the atmosphere is lost; the rescue does not reach every inhabitant.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-tarnax",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "mv-droge",
+        "mv-tarnax-refugees"
+      ],
+      "follows": [
+        "mv-evt-air-transfer"
+      ]
+    },
+    {
+      "id": "mv-evt-refugee-handover",
+      "type": "transfer",
+      "name": "Valkyrie helps relocate the rescued Skrulls",
+      "description": "Valkyrie arrives to assist Carol and takes responsibility for finding refuge for survivors.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "rag-valkyrie",
+        "carol-danvers",
+        "mv-droge",
+        "mv-tarnax-refugees"
+      ],
+      "follows": [
+        "mv-evt-tarnax-evacuation"
+      ]
+    }
+  ]
+}

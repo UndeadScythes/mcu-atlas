@@ -1,0 +1,236 @@
+{
+  "events": [
+    {
+      "id": "mv-evt-supreme-destruction",
+      "type": "destruction",
+      "name": "Carol destroys the Supreme Intelligence",
+      "description": "A recollection depicts Carol's attack on the Kree governing intelligence after her earlier break with it.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "hala",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "supreme-intelligence"
+      ]
+    },
+    {
+      "id": "mv-evt-civil-war",
+      "type": "conflict",
+      "name": "The Kree undergo a civil war",
+      "description": "Carol and Dar-Benn describe the conflict and its devastating effects on Hala after the destruction of the Supreme Intelligence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "hala",
+      "evidence": "reported",
+      "participants": [
+        "kree-empire"
+      ],
+      "follows": [
+        "mv-evt-supreme-destruction"
+      ]
+    },
+    {
+      "id": "mv-evt-hala-decline",
+      "type": "environmental-change",
+      "name": "Hala loses vital resources",
+      "description": "The Kree homeworld suffers ecological decline, with diminished atmosphere, water and sunlight, following the civil war.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "hala",
+      "evidence": "reported",
+      "participants": [
+        "hala"
+      ],
+      "follows": [
+        "mv-evt-civil-war"
+      ]
+    },
+    {
+      "id": "mv-evt-band-discovery",
+      "type": "discovery",
+      "name": "Dar-Benn recovers a Quantum Band",
+      "description": "Dar-Benn's expedition locates one of the paired ancient artefacts on MB-418.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-mb418",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "mv-dar-benn-band",
+        "mv-kree-troops"
+      ]
+    },
+    {
+      "id": "mv-evt-jump-point",
+      "type": "activation",
+      "name": "Dar-Benn forces open a jump point",
+      "description": "Using her newly recovered band and hammer, Dar-Benn opens an unstable connection.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-mb418",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-band-discovery"
+      ]
+    },
+    {
+      "id": "mv-evt-network-surge",
+      "type": "disturbance",
+      "name": "The jump-point network suffers a surge",
+      "description": "The disruption affects the wider network and is detected by S.A.B.E.R.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "mv-saber-personnel",
+        "nick-fury"
+      ],
+      "follows": [
+        "mv-evt-jump-point"
+      ]
+    },
+    {
+      "id": "mv-evt-memory-recovery",
+      "type": "activity",
+      "name": "Carol examines her memories",
+      "description": "Aboard her ship, Carol uses a memory device to revisit experiences lost under Kree control.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "goose"
+      ]
+    },
+    {
+      "id": "mv-evt-fury-call",
+      "type": "communication",
+      "name": "Fury asks Carol to investigate MB-418",
+      "description": "Fury alerts Carol to the disruption and requests her help investigating its origin.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "follows": [
+        "mv-evt-network-surge",
+        "mv-evt-memory-recovery"
+      ]
+    },
+    {
+      "id": "mv-evt-monica-spacewalk",
+      "type": "investigation",
+      "name": "Monica investigates the damaged jump point",
+      "description": "Monica leaves the station to examine the anomaly using her abilities.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-saber-station",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "mv-talia",
+        "mv-dag"
+      ],
+      "follows": [
+        "mv-evt-network-surge"
+      ]
+    },
+    {
+      "id": "mv-evt-carol-investigation",
+      "type": "investigation",
+      "name": "Carol investigates Dar-Benn's jump point",
+      "description": "Carol reaches MB-418 and discovers a connection that remains open.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-mb418",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers"
+      ],
+      "follows": [
+        "mv-evt-fury-call"
+      ]
+    },
+    {
+      "id": "mv-evt-first-entanglement",
+      "type": "experience",
+      "name": "Monica, Carol and Kamala exchange locations",
+      "description": "Contact with the anomalies coincides with the first exchanges of the three heroes' locations. Kamala's disappearance from her bedroom and Carol's arrival there are already recorded in Ms. Marvel.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "mm-bangle"
+      ],
+      "follows": [
+        "mv-evt-monica-spacewalk",
+        "mv-evt-carol-investigation"
+      ]
+    },
+    {
+      "id": "mv-evt-monica-kree-fight",
+      "type": "combat",
+      "name": "Monica encounters Kree soldiers",
+      "description": "Displaced to Carol's investigation site, Monica faces Kree personnel before the subsequent exchanges.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-mb418",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "mv-kree-troops"
+      ],
+      "follows": [
+        "mv-evt-first-entanglement"
+      ]
+    },
+    {
+      "id": "mv-evt-kamala-space",
+      "type": "experience",
+      "name": "Kamala is displaced into space",
+      "description": "Kamala unexpectedly appears near S.A.B.E.R. during the exchanges.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bangle"
+      ],
+      "follows": [
+        "mv-evt-first-entanglement"
+      ]
+    },
+    {
+      "id": "mv-evt-carol-warning",
+      "type": "communication",
+      "name": "Carol warns Fury of the threat to Tarnax",
+      "description": "Carol discovers Kree activity directed toward the Skrull settlement and travels to intervene.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-carol-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "nick-fury"
+      ],
+      "follows": [
+        "mv-evt-first-entanglement"
+      ]
+    }
+  ]
+}

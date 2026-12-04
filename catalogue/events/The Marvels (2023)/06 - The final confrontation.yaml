@@ -1,0 +1,257 @@
+{
+  "events": [
+    {
+      "id": "mv-evt-sun-extraction",
+      "type": "transfer",
+      "name": "Dar-Benn begins drawing energy from Earth's sun",
+      "description": "Dar-Benn attempts to use another forced connection to restore the Kree sun.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-earth-target"
+      ]
+    },
+    {
+      "id": "mv-evt-flagship-interception",
+      "type": "combat",
+      "name": "The heroes confront Dar-Benn aboard her ship",
+      "description": "Carol, Monica and Kamala attack the Kree leader to prevent further extraction.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "mv-dar-benn",
+        "mv-kree-troops"
+      ],
+      "follows": [
+        "mv-evt-sun-extraction",
+        "mv-evt-swap-training"
+      ]
+    },
+    {
+      "id": "mv-evt-restoration-offer",
+      "type": "negotiation",
+      "name": "Carol offers to restore Hala's sun",
+      "description": "The heroes propose an alternative means of helping Hala; Dar-Benn does not accept the offer.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan",
+        "mv-dar-benn"
+      ],
+      "follows": [
+        "mv-evt-flagship-interception"
+      ]
+    },
+    {
+      "id": "mv-evt-band-seizure",
+      "type": "transfer",
+      "name": "Dar-Benn obtains Kamala's Quantum Band",
+      "description": "Dar-Benn takes the second band and brings both artefacts together.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "kamala-khan",
+        "mm-bangle",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-restoration-offer"
+      ]
+    },
+    {
+      "id": "mv-evt-dual-band-activation",
+      "type": "activation",
+      "name": "Dar-Benn activates both Quantum Bands",
+      "description": "Dar-Benn attempts to wield both bands, triggering an uncontrolled energy release.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "mm-bangle",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-band-seizure"
+      ]
+    },
+    {
+      "id": "mv-evt-dar-benn-death",
+      "type": "death",
+      "name": "Dar-Benn is destroyed by the energy release",
+      "description": "Dar-Benn is overwhelmed by the energy released during her use of both bands.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "mv-dar-benn",
+        "mm-bangle",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-dual-band-activation"
+      ]
+    },
+    {
+      "id": "mv-evt-rupture",
+      "type": "formation",
+      "name": "A rupture opens between realities",
+      "description": "The release creates a breach through which another reality is accessible; no branch formation is inferred.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-interuniversal-rupture",
+      "evidence": "observed",
+      "participants": [
+        "mm-bangle",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-dual-band-activation"
+      ]
+    },
+    {
+      "id": "mv-evt-entanglement-end",
+      "type": "observation",
+      "name": "The three heroes cease exchanging locations",
+      "description": "Their prior switching effect no longer operates after Dar-Benn's use of both bands; precise mechanism is not established.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "monica-rambeau",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-dual-band-activation"
+      ]
+    },
+    {
+      "id": "mv-evt-bands-recovery",
+      "type": "acquisition",
+      "name": "Kamala recovers both Quantum Bands",
+      "description": "Kamala retrieves the artefacts after Dar-Benn's defeat.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "mm-bangle",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-dar-benn-death"
+      ]
+    },
+    {
+      "id": "mv-evt-monica-plan",
+      "type": "planning",
+      "name": "Monica proposes closing the interuniversal breach",
+      "description": "Monica explains that she can repair the rupture if Carol and Kamala supply sufficient energy.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-dar-benn-ship",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau",
+        "carol-danvers",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-rupture",
+        "mv-evt-bands-recovery"
+      ]
+    },
+    {
+      "id": "mv-evt-energy-transfer",
+      "type": "transfer",
+      "name": "Carol and Kamala energise Monica",
+      "description": "The two supply energy to Monica to enable her intervention.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-interuniversal-rupture",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "kamala-khan",
+        "monica-rambeau",
+        "mm-bangle",
+        "mv-dar-benn-band"
+      ],
+      "follows": [
+        "mv-evt-monica-plan"
+      ]
+    },
+    {
+      "id": "mv-evt-monica-crossing",
+      "type": "journey",
+      "name": "Monica crosses to the other side of the rupture",
+      "description": "Monica reaches the opposite side so she can close the breach from there.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-interuniversal-rupture",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau"
+      ],
+      "follows": [
+        "mv-evt-energy-transfer"
+      ]
+    },
+    {
+      "id": "mv-evt-rupture-closure",
+      "type": "intervention",
+      "name": "Monica closes the interuniversal rupture",
+      "description": "Monica repairs the breach and is separated from Carol and Kamala.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "mv-interuniversal-rupture",
+      "evidence": "observed",
+      "participants": [
+        "monica-rambeau"
+      ],
+      "follows": [
+        "mv-evt-monica-crossing"
+      ]
+    },
+    {
+      "id": "mv-evt-carol-kamala-separation",
+      "type": "journey",
+      "name": "Carol and Kamala return without Monica",
+      "description": "The surviving pair return from the confrontation unable to retrieve Monica.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "earth",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-rupture-closure"
+      ]
+    }
+  ]
+}

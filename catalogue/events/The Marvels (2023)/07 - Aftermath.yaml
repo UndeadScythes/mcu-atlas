@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "id": "mv-evt-hala-sun",
+      "type": "restoration",
+      "name": "Carol restores Hala's sun",
+      "description": "Carol uses her energy abilities to revitalise the Kree homeworld's sun, fulfilling her offer to help.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "hala",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers"
+      ],
+      "follows": [
+        "mv-evt-carol-kamala-separation"
+      ]
+    },
+    {
+      "id": "mv-evt-rambeau-home",
+      "type": "journey",
+      "name": "Carol returns to the Rambeau residence",
+      "description": "Carol settles at the former Rambeau home with assistance from Kamala's family.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "rambeau-residence",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "kamala-khan",
+        "mm-yusuf",
+        "mm-muneeba",
+        "mm-aamir"
+      ],
+      "follows": [
+        "mv-evt-carol-kamala-separation"
+      ]
+    },
+    {
+      "id": "mv-evt-monica-search-intent",
+      "type": "conversation",
+      "name": "Carol expresses her hope of recovering Monica",
+      "description": "Carol and Kamala discuss Monica's absence and the possibility of bringing her back.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "rambeau-residence",
+      "evidence": "observed",
+      "participants": [
+        "carol-danvers",
+        "kamala-khan"
+      ],
+      "follows": [
+        "mv-evt-rambeau-home"
+      ]
+    },
+    {
+      "id": "mv-evt-kate-recruitment",
+      "type": "meeting",
+      "name": "Kamala approaches Kate Bishop",
+      "description": "Inspired by her experience, Kamala approaches Kate about assembling a group of young heroes. No formal organisation formation or acceptance is established.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "kamala-khan",
+        "kate-bishop"
+      ],
+      "follows": [
+        "mv-evt-carol-kamala-separation"
+      ]
+    }
+  ]
+}

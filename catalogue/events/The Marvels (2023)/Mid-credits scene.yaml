@@ -16,7 +16,11 @@
         "editorialNotes": [
           "Scene corroborated by secondary accounts; primary footage not independently reviewed."
         ]
-      }
+      },
+      "name": "Monica awakens in a parallel reality",
+      "follows": [
+        "mv-evt-rupture-closure"
+      ]
     },
     {
       "id": "beast-monica-condition-discussion",
@@ -38,7 +42,8 @@
         "editorialNotes": [
           "Scene corroborated by secondary accounts; primary footage not independently reviewed."
         ]
-      }
+      },
+      "name": "Beast explains Monica's displacement"
     },
     {
       "id": "beast-departure-to-update-charles",
@@ -58,7 +63,8 @@
         "editorialNotes": [
           "Scene corroborated by secondary accounts; primary footage not independently reviewed."
         ]
-      }
+      },
+      "name": "Beast leaves to update Charles"
     }
   ]
 }

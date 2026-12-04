@@ -87,6 +87,12 @@ Character references may contextually denote their physical embodiment, includin
 
 Participants are optional broad associations with any entity, without implied presence, agency or awareness. Additional properties are allowed at v0 but are not formal references or semantic roles unless a supported contract defines them. Consumers choose their own projections and temporal presentation; no canonical history or sorting is required. Preserve known temporal precision and explicit ordering only where supported. Omission without a default asserts nothing. Selection and granularity are editorial choices; missing information is not inherently incorrect. Production metadata may be retained as optional provenance but consumers must not depend on it. See [modelling patterns](patterns.md).
 
+## Planned participant/reference distinction (not yet implemented)
+
+The agreed revision in [ontology](ontology.md#event-entity-associations--agreed-revision-implementation-pending) separates actual presence from other entity associations. In the target common contract, `participants` lists entities established as present within the event's spatiotemporal extent; `references` lists relevant entities not established as present. A discussion of an absent person, artefact or organisation references that entity; an actual encounter with it lists it as a participant. A recording may be present without its subject being present. An uncertain presence is not promoted to a participant simply because the entity is mentioned. Neither list supplies semantic roles or effects.
+
+The current authoring and validation contract remains in force until the migration is implemented. Treat legacy participants as broad associations in the meantime; do not interpret them as proof of presence. The future audit must assess the actual occurrence, evidence and context, not merely keywords or the event type. No new field is required or emitted by this documentation change. See [refinement backlog](../REFINEMENT.md#participantreference-classification-audit--pending).
+
 ## Relative chronology presentation
 
 Browser chronology views group explicitly linked `follows` occurrences within each visible calendar bucket, range collection or unplaced collection, and matching universe/calendar context. The projection preserves independent groups, unordered levels and cyclic constraints; it does not infer dates, causal ordering, cross-bucket placement or relationships through omitted records. The display direction is a presentation choice. No catalogue records are modified by this projection.

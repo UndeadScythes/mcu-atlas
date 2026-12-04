@@ -40,3 +40,19 @@ Not started. Next production: Captain America: The First Avenger (2011), beginni
 ## Editorial diagnostic entry points
 
 Use the read-only engine-backed reports in [reporting/README.md](reporting/README.md#editorial-diagnostics) to identify targeted review batches: run coverage or alignment with `--summary`, then filter by issue code and/or source path. Findings are review leads, not defects or mandatory fixes. Record any evidence-supported changes and unresolved exceptions under the existing review procedure; running a report alone does not advance the systematic cursor.
+
+## Participant/reference classification audit — pending
+
+Decision date: 2026-12-04. See the [agreed common event contract revision](docs/ontology.md#event-entity-associations--agreed-revision-implementation-pending) and [authoring transition](docs/authoring.md#planned-participantreference-distinction-not-yet-implemented). Status: not started; no records audited or migrated.
+
+The current catalogue uses broad participant associations. Review all events (including normalised implicit lifecycle occurrences and versioned events) to distinguish entities actually present in the event's spatiotemporal extent from other relevant entities. The scope includes existing entries and any further entries authored under the legacy contract. Preserve stable IDs, evidence, uncertainty, typed roles, provenance and all warranted associations. Do not assume every mention is a participant or that a reference proves absence.
+
+Future work:
+
+1. Define a compatible implementation of the common schema and normalisation changes, including optional entity-ID references, reference validation, implicit event generation, and handling of unaudited legacy associations. Review existing consumers (history, browser search, timeline/worldline, spatial projection, editorial diagnostics) so relevance remains discoverable without being mistaken for presence. Do not silently reinterpret unaudited data. No event-type version bump solely for this common-field distinction.
+2. Develop a read-only engine-backed editorial report following existing diagnostic conventions. Emit concise event ID, source path, event name/description, type/version, evidence, effective universe/location/time, and existing associated entity IDs with resolved names/types; include relevant explicit roles and references where available. Retain enough parent/constituent context and provenance to assess ambiguous cases. Support production/path filters and manageable review batches; use TSV/JSON or another compact format suited to review. Heuristics may flag likely candidates but cannot decide presence.
+3. Pilot a bounded production batch, classify each association as established present, reference-only, or unresolved pending evidence/editorial review. Identify missing relevant associations when warranted. Decide how to preserve unresolved cases and track migration state before rollout. Review special cases (remote communication, recordings, reported events, personas, collective/universal entities, nested events, and generated lifecycle events) without inventing general semantics.
+4. Migrate evidence-supported batches, validate reference integrity and typed contracts, and regression-test consumers. Preserve uncertainty and avoid destructive bulk replacement. Track reviewed scope, unresolved IDs and exact next cursor separately from initial production coverage and narrative coherence reviews.
+
+Cursor: not started; first pilot production and implementation order to be agreed when work resumes. This is a documentation-only decision; no schema, engine, reporting or catalogue changes are made now.
+

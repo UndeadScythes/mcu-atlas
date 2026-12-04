@@ -36,3 +36,7 @@ Not started. Next production: Captain America: The First Avenger (2011), beginni
 - Focused follow-up: revised only the reported event's description to include Fury's announced departure, the responses of Rogers and Wilson, the continuing cover story and the subsequent Barnes search agreement. No new event, identity, chronology or relationship assertions were added to the structured fields in this follow-up.
 - Evidence: [Springfield transcript](https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-the-winter-soldier), closing cemetery conversation; [Moviepedia transcript](https://movies.fandom.com/wiki/Captain_America%3A_The_Winter_Soldier/Transcript) corroborates the encounter. Secondary textual evidence, not direct footage inspection. Europe is an announced intention, not a confirmed journey.
 - Status: targeted descriptive fix complete; validation/deployment not yet confirmed. Nearby records and any cross-production outcome links remain available for a future retrospective. Systematic cursor unchanged.
+
+## Editorial diagnostic entry points
+
+Use the read-only engine-backed reports in [reporting/README.md](reporting/README.md#editorial-diagnostics) to identify targeted review batches: run coverage or alignment with `--summary`, then filter by issue code and/or source path. Findings are review leads, not defects or mandatory fixes. Record any evidence-supported changes and unresolved exceptions under the existing review procedure; running a report alone does not advance the systematic cursor.

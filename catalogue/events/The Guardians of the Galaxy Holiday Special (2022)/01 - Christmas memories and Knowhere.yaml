@@ -1,0 +1,152 @@
+{
+  "events": [
+    {
+      "id": "hs-evt-knowhere-purchase",
+      "type": "transfer",
+      "name": "The Guardians purchase Knowhere",
+      "description": "The Guardians acquire Knowhere from Taneleer Tivan before the Christmas preparations. The transaction date and terms are not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "knowhere",
+      "evidence": "reported",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "taneleer-tivan",
+        "knowhere"
+      ]
+    },
+    {
+      "id": "hs-evt-cosmo-membership",
+      "type": "membership",
+      "name": "Cosmo joins the Guardians",
+      "description": "Cosmo is part of the Guardians' community by the time of the Christmas preparations; the precise joining circumstances remain unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "knowhere",
+      "evidence": "inferred",
+      "participants": [
+        "cosmo",
+        "guardians-of-the-galaxy"
+      ]
+    },
+    {
+      "id": "hs-evt-childhood-tree",
+      "type": "activity",
+      "name": "Peter and Kraglin prepare a childhood Christmas",
+      "description": "As depicted in Kraglin's account, young Peter makes preparations to celebrate the Earth holiday aboard the Ravagers' ship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "peter-quill",
+        "kraglin-obfonteri"
+      ]
+    },
+    {
+      "id": "hs-evt-yondu-rejection",
+      "type": "conversation",
+      "name": "Yondu rejects Peter's Christmas celebration",
+      "description": "Yondu objects to the decorations and gifts during Peter's childhood.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill",
+        "kraglin-obfonteri"
+      ],
+      "follows": [
+        "hs-evt-childhood-tree"
+      ]
+    },
+    {
+      "id": "hs-evt-childhood-account",
+      "type": "account",
+      "name": "Kraglin recalls Peter's ruined Christmas",
+      "description": "Kraglin relates the childhood incident to the Guardians as the Earth holiday approaches.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "kraglin-obfonteri",
+        "peter-quill",
+        "guardians-of-the-galaxy",
+        "yondu-udonta"
+      ],
+      "follows": [
+        "hs-evt-yondu-rejection",
+        "hs-evt-knowhere-purchase"
+      ]
+    },
+    {
+      "id": "hs-evt-cosmo-work",
+      "type": "activity",
+      "name": "Cosmo helps with Knowhere repairs",
+      "description": "Cosmo uses telekinesis to move debris while Rocket directs work on the settlement.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "cosmo",
+        "rocket"
+      ],
+      "follows": [
+        "hs-evt-knowhere-purchase"
+      ]
+    },
+    {
+      "id": "hs-evt-band-first-song",
+      "type": "performance",
+      "name": "Knowhere musicians perform a Christmas song for Quill",
+      "description": "The musicians use their imperfect understanding of Earth customs to perform a newly prepared song.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "hs-knowhere-band",
+        "peter-quill"
+      ]
+    },
+    {
+      "id": "hs-evt-siblings-private",
+      "type": "conversation",
+      "name": "Mantis discusses her kinship with Drax",
+      "description": "Mantis tells Drax of her reluctance to disclose to Peter that they share Ego as their father.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "peter-quill",
+        "ego"
+      ]
+    },
+    {
+      "id": "hs-evt-christmas-plan",
+      "type": "planning",
+      "name": "Mantis and Drax plan a Christmas gift for Peter",
+      "description": "They decide to find the Earth celebrity Peter has long admired in an attempt to cheer him up.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "peter-quill",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-childhood-account",
+        "hs-evt-siblings-private"
+      ]
+    }
+  ]
+}

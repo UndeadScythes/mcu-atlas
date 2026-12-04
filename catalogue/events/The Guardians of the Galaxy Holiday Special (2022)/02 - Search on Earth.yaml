@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "hs-evt-earth-trip",
+      "type": "journey",
+      "name": "Mantis and Drax travel to Earth",
+      "description": "The pair travel in the Bowie to Los Angeles to locate Kevin Bacon.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-bowie",
+        "earth"
+      ],
+      "follows": [
+        "hs-evt-christmas-plan"
+      ]
+    },
+    {
+      "id": "hs-evt-ship-cloak",
+      "type": "concealment",
+      "name": "Mantis and Drax conceal the Bowie",
+      "description": "The spacecraft is concealed before the pair search the city.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-bowie"
+      ],
+      "follows": [
+        "hs-evt-earth-trip"
+      ]
+    },
+    {
+      "id": "hs-evt-street-search",
+      "type": "search",
+      "name": "Mantis and Drax question people in Hollywood",
+      "description": "They seek information about Bacon while exploring a tourist district.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-earth-trip"
+      ]
+    },
+    {
+      "id": "hs-evt-street-photos",
+      "type": "activity",
+      "name": "Tourists pay Mantis and Drax for photographs",
+      "description": "The pair are mistaken for costumed performers and receive money from people posing with them.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax"
+      ],
+      "follows": [
+        "hs-evt-street-search"
+      ]
+    },
+    {
+      "id": "hs-evt-nightclub",
+      "type": "activity",
+      "name": "Mantis and Drax visit a nightclub",
+      "description": "The pair drink and socialize but fail to locate Bacon through the patrons.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax"
+      ],
+      "follows": [
+        "hs-evt-street-search"
+      ]
+    },
+    {
+      "id": "hs-evt-map-acquisition",
+      "type": "transfer",
+      "name": "Mantis obtains a celebrity homes map",
+      "description": "Mantis uses her ability to influence a vendor to obtain directions and money.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-nightclub"
+      ]
+    },
+    {
+      "id": "hs-evt-home-arrival",
+      "type": "journey",
+      "name": "Mantis and Drax reach Bacon's residence",
+      "description": "Using the directions, they arrive at the actor's decorated home.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "hs-bacon-home",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-map-acquisition"
+      ]
+    }
+  ]
+}

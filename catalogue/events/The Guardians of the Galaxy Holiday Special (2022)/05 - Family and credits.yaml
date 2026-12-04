@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": "hs-evt-peter-thanks",
+      "type": "conversation",
+      "name": "Peter thanks Mantis for Christmas",
+      "description": "Peter asks why Mantis went to such lengths; she explains that Kraglin's story motivated her.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "mantis"
+      ],
+      "follows": [
+        "hs-evt-bacon-departure"
+      ]
+    },
+    {
+      "id": "hs-evt-yondu-acceptance",
+      "type": "transfer",
+      "name": "Yondu accepts Peter's childhood gift",
+      "description": "Peter's recollection reveals that Yondu did accept his gift and reciprocated with blasters, correcting Kraglin's incomplete account.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "yondu-udonta",
+        "peter-quill"
+      ],
+      "follows": [
+        "hs-evt-yondu-rejection"
+      ]
+    },
+    {
+      "id": "hs-evt-mantis-revelation",
+      "type": "disclosure",
+      "name": "Mantis tells Peter that Ego is also her father",
+      "description": "Mantis discloses their shared parentage. Peter welcomes her as his sister rather than treating the revelation as a burden.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "peter-quill",
+        "ego"
+      ],
+      "follows": [
+        "hs-evt-peter-thanks",
+        "hs-evt-siblings-private"
+      ]
+    },
+    {
+      "id": "hs-evt-siblings-embrace",
+      "type": "celebration",
+      "name": "Peter and Mantis embrace",
+      "description": "Peter and Mantis celebrate their newly acknowledged sibling relationship.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "peter-quill"
+      ],
+      "follows": [
+        "hs-evt-mantis-revelation"
+      ]
+    },
+    {
+      "id": "hs-evt-groot-tree",
+      "type": "activity",
+      "name": "Rocket and Cosmo decorate Groot as a Christmas tree",
+      "description": "In the credits scene, Groot shakes off the decorations after Rocket and Cosmo arrange them. The scene's remark about another special is not treated as a new narrative-revision event.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "rocket",
+        "cosmo",
+        "gotg-potted-sapling"
+      ]
+    }
+  ]
+}

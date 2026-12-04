@@ -1,0 +1,275 @@
+{
+  "events": [
+    {
+      "id": "hs-evt-decorations",
+      "type": "preparation",
+      "name": "The Guardians decorate Knowhere",
+      "description": "The team prepares a large Christmas celebration to surprise Quill.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "guardians-of-the-galaxy",
+        "nebula",
+        "rocket",
+        "gotg-potted-sapling",
+        "kraglin-obfonteri",
+        "cosmo"
+      ]
+    },
+    {
+      "id": "hs-evt-surprise",
+      "type": "celebration",
+      "name": "Quill discovers the Christmas decorations",
+      "description": "Peter is surprised by the transformed settlement and his friends' preparations.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "hs-evt-decorations"
+      ]
+    },
+    {
+      "id": "hs-evt-bacon-gift",
+      "type": "presentation",
+      "name": "Mantis and Drax present Bacon to Quill",
+      "description": "The pair reveal the captive actor as Peter's intended Christmas gift.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "peter-quill",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-return-trip",
+        "hs-evt-surprise"
+      ]
+    },
+    {
+      "id": "hs-evt-quill-objection",
+      "type": "conversation",
+      "name": "Quill objects to Bacon's abduction",
+      "description": "Peter rejects the idea of giving him a person and demands that Mantis release her influence and arrange Bacon's return.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "mantis",
+        "drax",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-bacon-gift"
+      ]
+    },
+    {
+      "id": "hs-evt-control-release",
+      "type": "influence",
+      "name": "Mantis releases Bacon from her influence",
+      "description": "Bacon regains his uninfluenced reaction to his predicament and is frightened by the unfamiliar inhabitants.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "hs-kevin-bacon",
+        "peter-quill"
+      ],
+      "follows": [
+        "hs-evt-quill-objection"
+      ]
+    },
+    {
+      "id": "hs-evt-bacon-flight",
+      "type": "escape",
+      "name": "Bacon flees the celebration",
+      "description": "Bacon tries to get away from the aliens, prompting efforts to arrange a safe return.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "hs-kevin-bacon",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "hs-evt-control-release"
+      ]
+    },
+    {
+      "id": "hs-evt-kraglin-explanation",
+      "type": "conversation",
+      "name": "Kraglin explains Bacon's significance to Peter",
+      "description": "While preparing to take Bacon home, Kraglin tells him how his performances inspired Peter and helped shape his experiences.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "kraglin-obfonteri",
+        "hs-kevin-bacon",
+        "peter-quill"
+      ],
+      "follows": [
+        "hs-evt-bacon-flight"
+      ]
+    },
+    {
+      "id": "hs-evt-bacon-stays",
+      "type": "decision",
+      "name": "Bacon chooses to stay for Christmas",
+      "description": "Bacon elects to join the celebration before going home, after learning what it means to Peter.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "hs-kevin-bacon",
+        "kraglin-obfonteri",
+        "peter-quill"
+      ],
+      "follows": [
+        "hs-evt-kraglin-explanation"
+      ]
+    },
+    {
+      "id": "hs-evt-bacon-performance",
+      "type": "performance",
+      "name": "Bacon performs with the Knowhere musicians",
+      "description": "Bacon joins the local band for a Christmas performance while the Guardians celebrate.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "hs-kevin-bacon",
+        "hs-knowhere-band",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "hs-evt-bacon-stays"
+      ]
+    },
+    {
+      "id": "hs-evt-arm-gift",
+      "type": "transfer",
+      "name": "Nebula gives Rocket Barnes's prosthetic arm",
+      "description": "Rocket receives the arm identified by him as Bucky's. The prior acquisition is not shown.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "nebula",
+        "rocket",
+        "iw-barnes-arm",
+        "bucky-barnes"
+      ],
+      "follows": [
+        "hs-evt-bacon-stays"
+      ]
+    },
+    {
+      "id": "hs-evt-game-boy-gift",
+      "type": "transfer",
+      "name": "Peter gives Groot a Game Boy",
+      "description": "Peter presents the younger Groot with the Earth handheld console.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "peter-quill",
+        "gotg-potted-sapling",
+        "hs-game-boy"
+      ],
+      "follows": [
+        "hs-evt-bacon-stays"
+      ]
+    },
+    {
+      "id": "hs-evt-elf-gift",
+      "type": "transfer",
+      "name": "Mantis gives Drax the inflatable elf",
+      "description": "Mantis gives Drax the decoration he wanted during their trip to Earth.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-inflatable-elf"
+      ],
+      "follows": [
+        "hs-evt-elf-interest",
+        "hs-evt-bacon-stays"
+      ]
+    },
+    {
+      "id": "hs-evt-groot-gifts",
+      "type": "transfer",
+      "name": "Groot gives his friends carved gifts",
+      "description": "Groot distributes handmade miniature depictions of shared moments.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "guardians-of-the-galaxy"
+      ],
+      "follows": [
+        "hs-evt-bacon-stays"
+      ]
+    },
+    {
+      "id": "hs-evt-cosmo-gift",
+      "type": "transfer",
+      "name": "Cosmo presents Kraglin with a small dead creature",
+      "description": "Cosmo participates in the gift exchange with a creature she has caught.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "cosmo",
+        "kraglin-obfonteri"
+      ],
+      "follows": [
+        "hs-evt-bacon-stays"
+      ]
+    },
+    {
+      "id": "hs-evt-bacon-departure",
+      "type": "journey",
+      "name": "Bacon departs Knowhere",
+      "description": "The Guardians bid Bacon farewell as he leaves to return to his family. His arrival on Earth is not shown.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "knowhere",
+      "evidence": "observed",
+      "participants": [
+        "hs-kevin-bacon",
+        "guardians-of-the-galaxy",
+        "kraglin-obfonteri"
+      ],
+      "follows": [
+        "hs-evt-bacon-performance"
+      ]
+    }
+  ]
+}

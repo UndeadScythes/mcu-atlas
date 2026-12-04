@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "hs-evt-family-call",
+      "type": "communication",
+      "name": "Bacon speaks with his family",
+      "description": "Bacon communicates with his wife while awaiting the family's return for Christmas.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "hs-bacon-home",
+      "evidence": "observed",
+      "participants": [
+        "hs-kevin-bacon"
+      ]
+    },
+    {
+      "id": "hs-evt-doorbell",
+      "type": "encounter",
+      "name": "Mantis and Drax demand to see Kevin Bacon",
+      "description": "The visitors announce their intention to meet the celebrity, alarming him.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "hs-bacon-home",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-home-arrival"
+      ]
+    },
+    {
+      "id": "hs-evt-home-intrusion",
+      "type": "intrusion",
+      "name": "Mantis and Drax enter Bacon's property",
+      "description": "They enter without his permission and pursue him after he attempts to avoid them.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "hs-bacon-home",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-doorbell"
+      ]
+    },
+    {
+      "id": "hs-evt-elf-interest",
+      "type": "observation",
+      "name": "Drax takes an interest in an inflatable elf",
+      "description": "Drax is distracted by a Christmas decoration during the pursuit.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "hs-bacon-home",
+      "evidence": "observed",
+      "participants": [
+        "drax",
+        "hs-inflatable-elf"
+      ],
+      "follows": [
+        "hs-evt-home-intrusion"
+      ]
+    },
+    {
+      "id": "hs-evt-police",
+      "type": "intervention",
+      "name": "Police intervene during Bacon's flight",
+      "description": "Officers respond to the disturbance; Mantis and Drax overcome their intervention.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-home-intrusion"
+      ]
+    },
+    {
+      "id": "hs-evt-bacon-control",
+      "type": "influence",
+      "name": "Mantis influences Kevin Bacon",
+      "description": "Mantis uses her ability to suppress Bacon's resistance so that he will accompany them.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "los-angeles",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "hs-kevin-bacon",
+        "drax"
+      ],
+      "follows": [
+        "hs-evt-police"
+      ]
+    },
+    {
+      "id": "hs-evt-return-trip",
+      "type": "journey",
+      "name": "Mantis and Drax transport Bacon to Knowhere",
+      "description": "They leave Earth with Bacon aboard the Bowie without his freely given consent.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-kevin-bacon",
+        "hs-bowie"
+      ],
+      "follows": [
+        "hs-evt-bacon-control"
+      ]
+    },
+    {
+      "id": "hs-evt-actor-discovery",
+      "type": "discovery",
+      "name": "Mantis and Drax discover Bacon is an actor",
+      "description": "Bacon explains that his heroic feats were performances rather than his own real adventures.",
+      "universe": "sacred",
+      "time": "2025-12",
+      "location": "hs-bowie",
+      "evidence": "observed",
+      "participants": [
+        "mantis",
+        "drax",
+        "hs-kevin-bacon"
+      ],
+      "follows": [
+        "hs-evt-return-trip"
+      ]
+    }
+  ]
+}

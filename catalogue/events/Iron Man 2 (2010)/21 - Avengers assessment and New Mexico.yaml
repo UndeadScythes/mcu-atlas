@@ -119,7 +119,7 @@
     {
       "id": "im2-coulson-new-mexico-journey",
       "type": "journey",
-      "description": "Coulson travels to New Mexico following his reassignment.",
+      "description": "Following his reassignment, Coulson travels towards the crater, stopping at a Roxxon station where he interrupts a robbery before resuming the journey.",
       "participants": [
         "phil-coulson"
       ],
@@ -128,7 +128,8 @@
       "follows": [
         "im2-coulson-malibu-departure",
         "im2-coulson-new-mexico-assignment"
-      ]
+      ],
+      "name": "Coulson travels to investigate the New Mexico hammer"
     },
     {
       "id": "im2-coulson-hammer-discovery",
@@ -144,7 +145,8 @@
         "im2-coulson-new-mexico-journey",
         "thor-mjolnir-earth-impact",
         "thor-mjolnir-truck-extraction-attempt",
-        "thor-mjolnir-extraction-truck-damage"
+        "thor-mjolnir-extraction-truck-damage",
+        "osh-hammer-departure"
       ]
     },
     {

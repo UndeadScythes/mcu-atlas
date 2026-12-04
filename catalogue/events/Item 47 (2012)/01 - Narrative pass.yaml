@@ -1,0 +1,235 @@
+{
+  "events": [
+    {
+      "id": "osh-item47-discovery",
+      "type": "discovery",
+      "name": "Pollack and Weiss find a Chitauri weapon",
+      "description": "They obtain a discarded weapon from the aftermath of the New York invasion.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "new-york-city",
+      "evidence": "reported",
+      "participants": [
+        "item47-bennie",
+        "item47-claire",
+        "item47-weapon"
+      ],
+      "follows": [
+        "avengers-new-york-portal-closure"
+      ]
+    },
+    {
+      "id": "osh-item47-restoration",
+      "type": "repair",
+      "name": "Pollack restores the weapon's functionality",
+      "description": "Pollack works out how to make the alien device operate again.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "item47-bennie",
+        "item47-weapon"
+      ],
+      "follows": [
+        "osh-item47-discovery"
+      ]
+    },
+    {
+      "id": "osh-item47-robberies",
+      "type": "robbery",
+      "name": "Pollack and Weiss rob banks",
+      "description": "The couple use the restored weapon in a series of robberies and accumulate stolen cash.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "item47-bennie",
+        "item47-claire",
+        "item47-weapon",
+        "item47-cash"
+      ],
+      "follows": [
+        "osh-item47-restoration"
+      ]
+    },
+    {
+      "id": "osh-item47-assignment",
+      "type": "assignment",
+      "name": "S.H.I.E.L.D. assigns recovery of Item 47",
+      "description": "Sitwell and Blake are tasked with recovering the weapon and neutralising the pair.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jasper-sitwell",
+        "felix-blake"
+      ],
+      "follows": [
+        "osh-item47-robberies"
+      ]
+    },
+    {
+      "id": "osh-item47-tracking",
+      "type": "investigation",
+      "name": "Sitwell locates the couple",
+      "description": "He tracks their movements and reaches their motel.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "item47-motel",
+      "evidence": "observed",
+      "participants": [
+        "jasper-sitwell"
+      ],
+      "follows": [
+        "osh-item47-assignment"
+      ]
+    },
+    {
+      "id": "osh-item47-bennie-capture",
+      "type": "capture",
+      "name": "Sitwell restrains Pollack",
+      "description": "Sitwell confronts Pollack in the motel, leading to a struggle.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "item47-motel",
+      "evidence": "observed",
+      "participants": [
+        "jasper-sitwell",
+        "item47-bennie"
+      ],
+      "follows": [
+        "osh-item47-tracking"
+      ]
+    },
+    {
+      "id": "osh-item47-claire-confrontation",
+      "type": "combat",
+      "name": "Weiss confronts Sitwell with Item 47",
+      "description": "The ensuing confrontation damages the motel room.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "item47-motel",
+      "evidence": "observed",
+      "participants": [
+        "jasper-sitwell",
+        "item47-claire",
+        "item47-weapon"
+      ],
+      "follows": [
+        "osh-item47-bennie-capture"
+      ]
+    },
+    {
+      "id": "osh-item47-cash-loss",
+      "type": "destruction",
+      "name": "The stolen cash is destroyed",
+      "description": "The weapon's discharge during the confrontation destroys the proceeds of the robberies.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "item47-motel",
+      "evidence": "observed",
+      "participants": [
+        "item47-cash",
+        "item47-weapon"
+      ],
+      "partOf": [
+        "osh-item47-claire-confrontation"
+      ]
+    },
+    {
+      "id": "osh-item47-recovery",
+      "type": "retrieval",
+      "name": "Sitwell secures the weapon",
+      "description": "Sitwell gains control of the alien device and apprehends the pair.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "item47-motel",
+      "evidence": "observed",
+      "participants": [
+        "jasper-sitwell",
+        "item47-weapon",
+        "item47-bennie",
+        "item47-claire"
+      ],
+      "follows": [
+        "osh-item47-claire-confrontation"
+      ]
+    },
+    {
+      "id": "osh-item47-offer",
+      "type": "offer",
+      "name": "Sitwell offers the pair recruitment",
+      "description": "After learning that Pollack made the weapon functional, Sitwell offers an alternative to their expected punishment.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "item47-motel",
+      "evidence": "observed",
+      "participants": [
+        "jasper-sitwell",
+        "item47-bennie",
+        "item47-claire"
+      ],
+      "follows": [
+        "osh-item47-recovery"
+      ]
+    },
+    {
+      "id": "osh-item47-blake-meeting",
+      "type": "meeting",
+      "name": "Sitwell introduces the recruits to Blake",
+      "description": "Sitwell returns with the recovered weapon and presents the civilians as new personnel.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jasper-sitwell",
+        "felix-blake",
+        "item47-bennie",
+        "item47-claire"
+      ],
+      "follows": [
+        "osh-item47-offer"
+      ]
+    },
+    {
+      "id": "osh-item47-bennie-role",
+      "type": "appointment",
+      "name": "Pollack joins S.H.I.E.L.D. research",
+      "description": "He is assigned to research and reverse-engineering of Chitauri technology.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "item47-bennie",
+        "jasper-sitwell",
+        "felix-blake"
+      ],
+      "partOf": [
+        "osh-item47-blake-meeting"
+      ]
+    },
+    {
+      "id": "osh-item47-claire-role",
+      "type": "appointment",
+      "name": "Weiss becomes Blake's assistant",
+      "description": "Sitwell assigns her to assist Blake, who is not pleased with the arrangement.",
+      "universe": "sacred",
+      "time": "2012",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "item47-claire",
+        "felix-blake",
+        "jasper-sitwell"
+      ],
+      "partOf": [
+        "osh-item47-blake-meeting"
+      ]
+    }
+  ]
+}

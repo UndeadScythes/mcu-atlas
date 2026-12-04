@@ -1,0 +1,122 @@
+{
+  "events": [
+    {
+      "id": "osh-consultant-council-order",
+      "type": "order",
+      "name": "The Council seeks Blonsky's release",
+      "description": "According to Coulson, the World Security Council directs S.H.I.E.L.D. to obtain Blonsky from military custody for the Avengers Initiative, attributing the Harlem destruction to Banner.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "world-security-council"
+      ],
+      "notes": "The Council's account of responsibility is not independently established; Blonsky remains in custody."
+    },
+    {
+      "id": "osh-consultant-briefing",
+      "type": "conversation",
+      "name": "Coulson explains the directive to Sitwell",
+      "description": "At the diner, Coulson explains Fury's opposition to the requested release.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "consultant-diner",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson",
+        "jasper-sitwell"
+      ],
+      "follows": [
+        "osh-consultant-council-order"
+      ]
+    },
+    {
+      "id": "osh-consultant-plan",
+      "type": "agreement",
+      "name": "The agents agree to undermine the request",
+      "description": "They decide that an intentionally unsuitable emissary can cause Ross to reject the transfer.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "consultant-diner",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson",
+        "jasper-sitwell"
+      ],
+      "follows": [
+        "osh-consultant-briefing"
+      ]
+    },
+    {
+      "id": "osh-consultant-stark-selection",
+      "type": "decision",
+      "name": "Coulson selects Stark as the consultant",
+      "description": "The agents choose Stark, already offered a consultancy role, to approach Ross.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "consultant-diner",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson",
+        "jasper-sitwell"
+      ],
+      "follows": [
+        "osh-consultant-plan",
+        "im2-tony-consultancy-agreement"
+      ]
+    },
+    {
+      "id": "osh-consultant-ross-rejection",
+      "type": "rejection",
+      "name": "Ross rejects the proposed transfer",
+      "description": "Coulson later reports that Stark deliberately antagonised Ross and Ross refused to release Blonsky.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "ross-epilogue-bar",
+      "evidence": "reported",
+      "participants": [
+        "tony-stark",
+        "thaddeus-ross"
+      ],
+      "follows": [
+        "hulk-stark-ross-encounter"
+      ]
+    },
+    {
+      "id": "osh-consultant-bar-purchase",
+      "type": "purchase",
+      "name": "Stark reportedly purchases the bar",
+      "description": "Coulson recounts that Stark bought the establishment after Ross tried to have him removed.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "ross-epilogue-bar",
+      "evidence": "reported",
+      "participants": [
+        "tony-stark"
+      ],
+      "follows": [
+        "hulk-stark-ross-encounter"
+      ],
+      "notes": "Reported plan to demolish the bar does not establish actual demolition."
+    },
+    {
+      "id": "osh-consultant-result",
+      "type": "conversation",
+      "name": "Coulson confirms the plan succeeded",
+      "description": "Coulson informs Sitwell at their next meeting that Blonsky will remain in custody.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "consultant-diner",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson",
+        "jasper-sitwell"
+      ],
+      "follows": [
+        "osh-consultant-ross-rejection",
+        "osh-consultant-bar-purchase"
+      ]
+    }
+  ]
+}

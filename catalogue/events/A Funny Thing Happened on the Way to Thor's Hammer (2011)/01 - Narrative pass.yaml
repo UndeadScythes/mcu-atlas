@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "id": "osh-hammer-stop",
+      "type": "arrival",
+      "name": "Coulson stops at a Roxxon gas station",
+      "description": "During his journey to investigate the hammer, Coulson stops for fuel and enters the convenience store.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "thor-hammer-roxxon-station",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson"
+      ],
+      "partOf": [
+        "im2-coulson-new-mexico-journey"
+      ]
+    },
+    {
+      "id": "osh-hammer-snack",
+      "type": "activity",
+      "name": "Coulson chooses a snack",
+      "description": "He considers the available doughnuts while shopping.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "thor-hammer-roxxon-station",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson"
+      ],
+      "follows": [
+        "osh-hammer-stop"
+      ],
+      "partOf": [
+        "im2-coulson-new-mexico-journey"
+      ]
+    },
+    {
+      "id": "osh-hammer-robbery",
+      "type": "attempt",
+      "name": "Two robbers attempt to rob the station",
+      "description": "The pair threaten the clerk and demand the register's money.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "thor-hammer-roxxon-station",
+      "evidence": "observed",
+      "participants": [
+        "thor-hammer-clerk",
+        "thor-hammer-robber-1",
+        "thor-hammer-robber-2"
+      ]
+    },
+    {
+      "id": "osh-hammer-keys",
+      "type": "interaction",
+      "name": "Coulson identifies himself as the car's driver",
+      "description": "When the robbers ask about the vehicle outside, he responds and relinquishes his keys.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "thor-hammer-roxxon-station",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson",
+        "thor-hammer-robber-1",
+        "thor-hammer-robber-2"
+      ],
+      "follows": [
+        "osh-hammer-robbery"
+      ]
+    },
+    {
+      "id": "osh-hammer-combat",
+      "type": "combat",
+      "name": "Coulson subdues both robbers",
+      "description": "He intervenes and incapacitates the pair before they can complete the robbery.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "thor-hammer-roxxon-station",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson",
+        "thor-hammer-robber-1",
+        "thor-hammer-robber-2"
+      ],
+      "follows": [
+        "osh-hammer-keys"
+      ],
+      "partOf": [
+        "im2-coulson-new-mexico-journey"
+      ]
+    },
+    {
+      "id": "osh-hammer-payment",
+      "type": "purchase",
+      "name": "Coulson pays for his snacks",
+      "description": "He pays the clerk and asks her not to identify him to the police.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "thor-hammer-roxxon-station",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson",
+        "thor-hammer-clerk"
+      ],
+      "follows": [
+        "osh-hammer-combat"
+      ],
+      "partOf": [
+        "im2-coulson-new-mexico-journey"
+      ]
+    },
+    {
+      "id": "osh-hammer-departure",
+      "type": "departure",
+      "name": "Coulson resumes his journey",
+      "description": "He leaves the service station to continue to his assignment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "thor-hammer-roxxon-station",
+      "evidence": "observed",
+      "participants": [
+        "phil-coulson"
+      ],
+      "follows": [
+        "osh-hammer-payment"
+      ],
+      "partOf": [
+        "im2-coulson-new-mexico-journey"
+      ]
+    }
+  ]
+}

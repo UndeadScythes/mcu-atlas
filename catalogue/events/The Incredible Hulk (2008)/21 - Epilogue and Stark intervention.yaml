@@ -67,7 +67,7 @@
     {
       "id": "hulk-stark-ross-encounter",
       "type": "encounter",
-      "description": "Tony Stark approaches Ross at the bar.",
+      "description": "Stark approaches Ross in the bar. The Consultant supplies the context: Coulson and Sitwell send Stark to undermine the Council's requested release of Blonsky. Ross's rejection is subsequently reported by Coulson.",
       "participants": [
         "tony-stark",
         "thaddeus-ross"
@@ -75,8 +75,10 @@
       "evidence": "observed",
       "location": "ross-epilogue-bar",
       "follows": [
-        "hulk-ross-bar-visit"
-      ]
+        "hulk-ross-bar-visit",
+        "osh-consultant-stark-selection"
+      ],
+      "name": "Stark approaches Ross as S.H.I.E.L.D.'s consultant"
     },
     {
       "id": "hulk-stark-super-soldier-criticism",
@@ -107,7 +109,7 @@
       "partOf": [
         "hulk-stark-ross-encounter"
       ],
-      "notes": "No recruitment of Ross or Blonsky is established."
+      "notes": "No successful recruitment of Ross or Blonsky is established. The Consultant reveals that the approach was designed to frustrate the Council's request."
     }
   ]
 }

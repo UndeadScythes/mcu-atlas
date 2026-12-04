@@ -1,0 +1,211 @@
+{
+  "events": [
+    {
+      "id": "osh-ahk-incarceration",
+      "type": "detention",
+      "name": "Slattery is incarcerated at Seagate",
+      "description": "Following his arrest, Slattery is held at Seagate and acquires notoriety among fellow inmates.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery"
+      ],
+      "follows": [
+        "im3-trevor-arrest"
+      ]
+    },
+    {
+      "id": "osh-ahk-dave",
+      "type": "encounter",
+      "name": "Dave confronts Slattery",
+      "description": "Slattery encounters hostility from Dave but is protected by Herman and other inmates.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "ahk-dave",
+        "ahk-herman",
+        "ahk-fletcher"
+      ]
+    },
+    {
+      "id": "osh-ahk-entourage",
+      "type": "activity",
+      "name": "Slattery enjoys his prison celebrity",
+      "description": "Herman attends to Slattery while other inmates seek his attention and his performance as the Mandarin.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "ahk-herman",
+        "ahk-fletcher"
+      ]
+    },
+    {
+      "id": "osh-ahk-interview",
+      "type": "interview",
+      "name": "Norriss interviews Slattery",
+      "description": "Posing as a filmmaker, Norriss conducts an interview about the actor's life and his role in the Mandarin deception.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "jackson-norriss",
+        "trevor-slattery"
+      ]
+    },
+    {
+      "id": "osh-ahk-child-casting",
+      "type": "casting",
+      "name": "Slattery receives an early acting role",
+      "description": "The interview recalls Slattery's childhood casting experience.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "trevor-slattery"
+      ]
+    },
+    {
+      "id": "osh-ahk-caged-heat",
+      "type": "performance",
+      "name": "Slattery performs in Caged Heat",
+      "description": "Slattery stars in a television pilot, an excerpt of which is shown during the interview.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "trevor-slattery",
+        "ahk-caged-heat"
+      ],
+      "notes": "Secondary accounts place the pilot in the 1980s; precise year unverified."
+    },
+    {
+      "id": "osh-ahk-pilot-failure",
+      "type": "rejection",
+      "name": "Caged Heat does not proceed as a series",
+      "description": "The unsuccessful pilot fails to give Slattery the career breakthrough he sought.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "ahk-caged-heat"
+      ],
+      "follows": [
+        "osh-ahk-caged-heat"
+      ]
+    },
+    {
+      "id": "osh-ahk-ten-rings-account",
+      "type": "conversation",
+      "name": "Norriss describes the Ten Rings' grievance",
+      "description": "Norriss informs Slattery that the actual organisation objects to his impersonation and relates its claimed history. His assertions about the Mandarin title are not treated as verified historical fact.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "jackson-norriss",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "osh-ahk-interview"
+      ]
+    },
+    {
+      "id": "osh-ahk-disclosure",
+      "type": "disclosure",
+      "name": "Norriss reveals his true affiliation",
+      "description": "Norriss reveals that he is a Ten Rings operative rather than merely a filmmaker.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "jackson-norriss",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "osh-ahk-ten-rings-account"
+      ]
+    },
+    {
+      "id": "osh-ahk-attack",
+      "type": "attack",
+      "name": "Norriss attacks the prison personnel and Herman",
+      "description": "Norriss shoots the guards and Herman during the extraction operation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "jackson-norriss",
+        "ahk-herman",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "osh-ahk-disclosure"
+      ]
+    },
+    {
+      "id": "osh-ahk-herman-death",
+      "type": "death",
+      "name": "Herman is killed",
+      "description": "Herman is killed during Norriss's attack.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "ahk-herman",
+        "jackson-norriss"
+      ],
+      "partOf": [
+        "osh-ahk-attack"
+      ]
+    },
+    {
+      "id": "osh-ahk-extraction",
+      "type": "disclosure",
+      "name": "Norriss declares his intention to take Slattery to the Ten Rings leader",
+      "description": "Norriss informs Slattery that he is arranging his removal from prison to meet the organisation's leader. The later transfer is already recorded from Slattery's account.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "jackson-norriss",
+        "trevor-slattery"
+      ],
+      "follows": [
+        "osh-ahk-attack"
+      ],
+      "partOf": [
+        "sc-trevor-abduction"
+      ]
+    },
+    {
+      "id": "osh-ahk-hammer",
+      "type": "activity",
+      "name": "Hammer complains about Slattery's popularity",
+      "description": "During the prison meal, fellow inmate Justin Hammer expresses resentment at the attention Slattery receives.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "justin-hammer"
+      ]
+    }
+  ]
+}

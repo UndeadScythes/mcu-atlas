@@ -11,10 +11,10 @@ Scope: production-level approval through Wonder Man in MCU viewing order, includ
 | Eyes of Wakanda | Absent; four episodes — coarse pass added in this audit batch |
 | Agent Carter One-Shot | Absent at baseline; initial pass now added |
 | Agent Carter season 2 | Absent at baseline; 10/10 episodes now added |
-| A Funny Thing Happened on the Way to Thor's Hammer | Absent |
-| The Consultant | Absent |
-| Item 47 | Absent |
-| All Hail the King | Absent |
+| A Funny Thing Happened on the Way to Thor's Hammer | Absent at baseline; initial pass now added |
+| The Consultant | Absent at baseline; initial pass now added |
+| Item 47 | Absent at baseline; initial pass now added |
+| All Hail the King | Absent at baseline; initial pass now added |
 | I Am Groot seasons 1–2 | Absent; five shorts each |
 | Daredevil seasons 1–3 | Absent; 39 episodes |
 | Jessica Jones seasons 1–3 | Absent; 39 episodes |
@@ -50,3 +50,7 @@ Validation: pre-commit structural/reference checks against authored IDs and know
 ## Agent Carter coverage update
 
 Commit batch: One-Shot (8 events), season two (114 events, ten episode files), 34 new entities. Eyes of Wakanda validation passed before this batch. See CONTRIBUTING for retrospective. Next cursor: early remaining One-Shots.
+
+## Remaining principal One-Shots coverage update
+
+Four coarse passes completed: A Funny Thing Happened on the Way to Thor's Hammer (7 new events); The Consultant (7 new events); Item 47 (13 new events); All Hail the King (13 new events). 17 new entities; existing shared film records enriched. Next chronological gap: Daredevil season 1, followed by Jessica Jones season 1 and other Defenders Saga seasons in viewing order. I Am Groot placement overlaps Guardians Vol. 2; review its shorts before later mainline productions when continuing chronological coverage. No peripheral production scope expansion.

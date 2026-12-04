@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "id": "nwh-bugle-aftermath",
+      "type": "publication",
+      "name": "Jameson blames Spider-Man",
+      "description": "Jameson reports the apartment destruction and blames Spider-Man.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "ffh-jameson",
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "nwh-ned-portal",
+      "type": "magic",
+      "name": "Ned opens a portal seeking Peter",
+      "description": "Ned uses the sling ring to reach a different Peter Parker.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "ned-leeds",
+        "michelle-jones",
+        "ds-strange-sling-ring",
+        "nwh-peter-three"
+      ]
+    },
+    {
+      "id": "nwh-three-introduction",
+      "type": "meeting",
+      "name": "MJ and Ned meet Peter Three",
+      "description": "The visitor demonstrates his Spider-Man abilities to the sceptical friends.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "michelle-jones",
+        "ned-leeds",
+        "nwh-peter-three"
+      ]
+    },
+    {
+      "id": "nwh-two-portal",
+      "type": "magic",
+      "name": "Ned opens another portal",
+      "description": "A second visiting Peter arrives through the portal.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "ned-leeds",
+        "nwh-peter-two",
+        "ds-strange-sling-ring"
+      ]
+    },
+    {
+      "id": "nwh-rooftop-meeting",
+      "type": "meeting",
+      "name": "The visiting Peters meet the local Peter",
+      "description": "MJ and Ned find their grieving friend on the school rooftop with the two visitors.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-peter-three",
+        "michelle-jones",
+        "ned-leeds"
+      ]
+    },
+    {
+      "id": "nwh-loss-accounts",
+      "type": "account",
+      "name": "The Peters share experiences of loss",
+      "description": "The visitors describe their own grief and mistakes, encouraging Peter not to pursue revenge.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-peter-three"
+      ]
+    },
+    {
+      "id": "nwh-cure-agreement",
+      "type": "decision",
+      "name": "The three Peters agree to finish the cures",
+      "description": "Peter chooses to continue May's effort to help the visitors.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-peter-three"
+      ]
+    },
+    {
+      "id": "nwh-lab-work",
+      "type": "activity",
+      "name": "The Peters prepare treatments",
+      "description": "The three work together in the school laboratory to develop treatments for the remaining visitors.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-peter-three",
+        "michelle-jones",
+        "ned-leeds"
+      ]
+    },
+    {
+      "id": "nwh-ned-promise",
+      "type": "conversation",
+      "name": "Ned reassures Peter",
+      "description": "After hearing about a visiting Peter's friend, Ned promises not to turn against his friend.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "ned-leeds",
+        "peter-parker",
+        "nwh-peter-two"
+      ]
+    },
+    {
+      "id": "nwh-challenge",
+      "type": "publication",
+      "name": "Peter announces his location to Jameson",
+      "description": "Peter attracts the visitors to the Statue of Liberty through the public broadcast.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ffh-jameson"
+      ]
+    }
+  ]
+}

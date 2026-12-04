@@ -1,0 +1,184 @@
+{
+  "events": [
+    {
+      "id": "nwh-otto-recognition",
+      "type": "conversation",
+      "name": "Octavius recognises Osborn",
+      "description": "Octavius expresses surprise at seeing Norman alive.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-otto",
+        "nwh-norman"
+      ]
+    },
+    {
+      "id": "nwh-raimi-accounts",
+      "type": "account",
+      "name": "Visitors discuss their home histories",
+      "description": "Marko and Octavius describe reported deaths in their home world; the accounts do not establish the visitors' later fates.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-flint",
+        "nwh-otto",
+        "nwh-norman"
+      ]
+    },
+    {
+      "id": "nwh-dillon-account",
+      "type": "account",
+      "name": "Dillon describes his last remembered experience",
+      "description": "Dillon recalls absorbing electricity before his displacement.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-max",
+        "nwh-connors"
+      ]
+    },
+    {
+      "id": "nwh-return-plan",
+      "type": "proposal",
+      "name": "Strange prepares to send visitors home",
+      "description": "Strange intends to activate the contained spell to return the visitors.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "nwh-spell-box"
+      ]
+    },
+    {
+      "id": "nwh-peter-objection",
+      "type": "decision",
+      "name": "Peter objects to returning visitors untreated",
+      "description": "Peter fears returning the visitors to fatal situations and proposes helping them instead.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "nwh-box-seizure",
+      "type": "activity",
+      "name": "Peter takes the spell box",
+      "description": "Peter interferes with Strange's attempt to activate the return mechanism.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange",
+        "nwh-spell-box"
+      ]
+    },
+    {
+      "id": "nwh-astral-separation",
+      "type": "magic",
+      "name": "Strange separates Peter's astral form",
+      "description": "Peter's body continues resisting Strange's attempts to retrieve the box.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "peter-parker",
+        "nwh-spell-box"
+      ]
+    },
+    {
+      "id": "nwh-astral-return",
+      "type": "magic",
+      "name": "Peter reunites with his body",
+      "description": "Peter regains bodily control and continues resisting Strange.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "nwh-mirror-fight",
+      "type": "combat",
+      "name": "Peter confronts Strange in the Mirror Dimension",
+      "description": "Peter and Strange struggle over the box in the altered environment.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange",
+        "nwh-spell-box"
+      ]
+    },
+    {
+      "id": "nwh-mirror-restraint",
+      "type": "activity",
+      "name": "Peter restrains Strange",
+      "description": "Peter exploits geometry to immobilise Strange and takes his sling ring.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange",
+        "ds-strange-sling-ring"
+      ]
+    },
+    {
+      "id": "nwh-box-mj",
+      "type": "transfer",
+      "name": "Peter entrusts the box to MJ",
+      "description": "Peter leaves the return mechanism with MJ as a fallback.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "nwh-spell-box"
+      ]
+    },
+    {
+      "id": "nwh-ring-ned",
+      "type": "transfer",
+      "name": "Ned receives Strange's sling ring",
+      "description": "The ring taken from Strange becomes available to Ned.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "ned-leeds",
+        "ds-strange-sling-ring"
+      ]
+    },
+    {
+      "id": "nwh-visitor-release",
+      "type": "activity",
+      "name": "Peter releases the visitors",
+      "description": "Peter offers treatment before the visitors return home.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-otto",
+        "nwh-norman",
+        "nwh-flint",
+        "nwh-max",
+        "nwh-connors"
+      ]
+    }
+  ]
+}

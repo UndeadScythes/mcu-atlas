@@ -1,0 +1,209 @@
+{
+  "events": [
+    {
+      "id": "nwh-apartment-arrival",
+      "type": "journey",
+      "name": "Peter brings visitors to Happy's residence",
+      "description": "Peter uses Happy's home and equipment as a temporary workshop.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "may-parker",
+        "nwh-otto",
+        "nwh-norman",
+        "nwh-flint",
+        "nwh-max",
+        "nwh-connors"
+      ]
+    },
+    {
+      "id": "nwh-fabricator-use",
+      "type": "activity",
+      "name": "Peter uses Stark fabrication technology",
+      "description": "Peter and Osborn work on treatments for the visitors.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-norman",
+        "nwh-fabricator"
+      ]
+    },
+    {
+      "id": "nwh-chip-fabrication",
+      "type": "creation",
+      "name": "Peter fabricates a replacement chip",
+      "description": "Peter prepares a device to restore Octavius's control of his arms.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-otto-chip",
+        "nwh-fabricator"
+      ]
+    },
+    {
+      "id": "nwh-otto-treatment",
+      "type": "treatment",
+      "name": "Octavius regains control of his arms",
+      "description": "Peter installs the chip and Octavius expresses relief at the cessation of the arms' influence.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-otto",
+        "nwh-otto-arms",
+        "nwh-otto-chip"
+      ]
+    },
+    {
+      "id": "nwh-dillon-device",
+      "type": "treatment",
+      "name": "Peter attempts to drain Dillon's excess energy",
+      "description": "Peter equips Dillon with a device intended to remove his powers.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-max"
+      ]
+    },
+    {
+      "id": "nwh-danger-sense",
+      "type": "discovery",
+      "name": "Peter senses danger",
+      "description": "Peter detects a threat and identifies Osborn as its source.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-norman"
+      ]
+    },
+    {
+      "id": "nwh-goblin-reassertion",
+      "type": "activity",
+      "name": "Osborn's Goblin behaviour reasserts itself",
+      "description": "Osborn challenges Peter's attempts to cure the visitors.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-norman",
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "nwh-dillon-revolt",
+      "type": "activity",
+      "name": "Dillon rejects treatment",
+      "description": "Dillon removes the treatment device and takes the reactor powering the fabricator.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-max",
+        "nwh-fabricator"
+      ]
+    },
+    {
+      "id": "nwh-apartment-fight",
+      "type": "combat",
+      "name": "Peter fights Osborn",
+      "description": "The treatment attempt collapses amid Osborn's attack and the visitors disperse.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-norman"
+      ]
+    },
+    {
+      "id": "nwh-connors-escape",
+      "type": "journey",
+      "name": "Connors leaves the vehicle",
+      "description": "Connors escapes from the vehicle where he had been waiting.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-connors"
+      ]
+    },
+    {
+      "id": "nwh-may-injury",
+      "type": "injury",
+      "name": "May is injured in the Goblin attack",
+      "description": "May is injured during the confrontation involving Osborn's glider.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "may-parker",
+        "nwh-norman",
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "nwh-may-advice",
+      "type": "conversation",
+      "name": "May affirms Peter's responsibility",
+      "description": "Despite her injuries May reassures Peter about his choice to help others.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "may-parker",
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "nwh-may-death",
+      "type": "death",
+      "name": "May Parker dies",
+      "description": "May collapses and dies while Peter attempts to help her.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "may-parker",
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "nwh-happy-arrival",
+      "type": "encounter",
+      "name": "Happy arrives at the damaged building",
+      "description": "Happy reaches the scene as Peter grieves and authorities approach.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "happy-hogan",
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "nwh-peter-flight",
+      "type": "journey",
+      "name": "Peter leaves the scene",
+      "description": "Peter flees while Happy and authorities are present.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "happy-hogan",
+        "damage-control"
+      ]
+    }
+  ]
+}

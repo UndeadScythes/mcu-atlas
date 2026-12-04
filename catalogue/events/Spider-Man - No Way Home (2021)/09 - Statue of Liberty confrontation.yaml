@@ -1,0 +1,374 @@
+{
+  "events": [
+    {
+      "id": "nwh-liberty-preparations",
+      "type": "activity",
+      "name": "The Spider-Men prepare at the monument",
+      "description": "The Peters arrange their treatments and prepare for the visitors' arrival.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-peter-three"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-visitor-attack",
+      "type": "combat",
+      "name": "Dillon, Marko and Connors confront the Peters",
+      "description": "The visitors fight the three Spider-Men at the monument.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-peter-three",
+        "nwh-max",
+        "nwh-flint",
+        "nwh-connors"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-teamwork",
+      "type": "decision",
+      "name": "The Spider-Men coordinate their efforts",
+      "description": "The Peters change tactics after struggling to fight effectively together.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-peter-three"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-flint-cure",
+      "type": "treatment",
+      "name": "Marko returns to human form",
+      "description": "The Peters administer the treatment and Marko loses his sand form.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-flint",
+        "nwh-peter-two",
+        "peter-parker",
+        "nwh-peter-three"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-ned-portal-battle",
+      "type": "magic",
+      "name": "Ned struggles to close a portal",
+      "description": "Ned and MJ become exposed to the confrontation through the open portal.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "ned-leeds",
+        "michelle-jones",
+        "ds-strange-sling-ring"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-connors-cure",
+      "type": "treatment",
+      "name": "Connors returns to human form",
+      "description": "Peter administers the treatment reversing Connors's reptilian transformation.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-connors"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-otto-assistance",
+      "type": "combat",
+      "name": "Octavius intervenes against Dillon",
+      "description": "The treated Octavius helps the Peters by restraining Dillon.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-otto",
+        "nwh-max"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-dillon-cure",
+      "type": "treatment",
+      "name": "Dillon loses his electrical powers",
+      "description": "Octavius assists in applying the treatment that removes Dillon's powers.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-otto",
+        "nwh-max",
+        "nwh-peter-three"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-dillon-peter",
+      "type": "conversation",
+      "name": "Dillon speaks with Peter Three",
+      "description": "Dillon and the visiting Peter discuss his appearance and their former relationship.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-max",
+        "nwh-peter-three"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-otto-peter",
+      "type": "meeting",
+      "name": "Octavius reunites with Peter Two",
+      "description": "Octavius recognises the older Peter and speaks warmly with him.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-otto",
+        "nwh-peter-two"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-strange-return",
+      "type": "journey",
+      "name": "Strange returns from the Mirror Dimension",
+      "description": "Strange reaches the monument through Ned's portal and recovers the box.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "ned-leeds",
+        "nwh-spell-box"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-goblin-arrival",
+      "type": "combat",
+      "name": "Osborn attacks the gathering",
+      "description": "Osborn arrives and attacks the people assembled at the monument.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-norman",
+        "peter-parker",
+        "stephen-strange"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-box-destruction",
+      "type": "destruction",
+      "name": "Goblin attack destroys the spell box",
+      "description": "An explosive attack ruptures the device containing the disrupted spell.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-norman",
+        "nwh-spell-box"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-shield-fall",
+      "type": "collapse",
+      "name": "The monument's shield falls",
+      "description": "The construction is damaged and the large decorative shield falls.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-norman"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-mj-rescue",
+      "type": "rescue",
+      "name": "Peter Three catches MJ",
+      "description": "The visiting Peter saves MJ after she falls from the damaged structure.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-peter-three",
+        "michelle-jones",
+        "peter-parker"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-goblin-fight",
+      "type": "combat",
+      "name": "Peter fights Osborn in anger",
+      "description": "Peter confronts Osborn on the fallen shield while grieving May.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-norman"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-two-intervention",
+      "type": "rescue",
+      "name": "Peter Two prevents Peter killing Osborn",
+      "description": "The older Peter intervenes when the local Peter attempts a fatal strike.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-norman"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-two-injury",
+      "type": "injury",
+      "name": "Osborn wounds Peter Two",
+      "description": "Osborn stabs the visiting Peter after his intervention.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-norman",
+        "nwh-peter-two"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-osborn-cure",
+      "type": "treatment",
+      "name": "Peter administers Osborn's cure",
+      "description": "Peter uses the prepared treatment and Osborn's hostile Goblin behaviour subsides.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-norman",
+        "nwh-peter-three"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-rifts",
+      "type": "magic",
+      "name": "Multiversal rifts appear",
+      "description": "Strange struggles to contain the released magic as silhouettes appear beyond the rifts.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-final-proposal",
+      "type": "proposal",
+      "name": "Peter proposes that everyone forget Peter Parker",
+      "description": "Peter suggests a new spell targeting knowledge of his personal identity rather than merely his association with Spider-Man.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-farewell-visitors",
+      "type": "conversation",
+      "name": "Peter thanks the visiting Spider-Men",
+      "description": "The three Peters say goodbye before the new spell is completed.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-peter-two",
+        "nwh-peter-three"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-farewell-friends",
+      "type": "conversation",
+      "name": "Peter says goodbye to MJ and Ned",
+      "description": "Peter promises to seek his friends out after the spell, and they express their affection.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ned-leeds"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-final-spell",
+      "type": "magic",
+      "name": "Strange casts the final forgetting spell",
+      "description": "Strange completes the revised spell; the rifts close and the displaced visitors disappear.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "stephen-strange",
+        "peter-parker"
+      ],
+      "location": "nwh-statue-liberty"
+    },
+    {
+      "id": "nwh-visitors-depart",
+      "type": "journey",
+      "name": "The visiting Spider-Men and antagonists disappear",
+      "description": "The visitors depart during the final spell; their destination histories and arrival circumstances are not depicted.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-peter-two",
+        "nwh-peter-three",
+        "nwh-otto",
+        "nwh-norman",
+        "nwh-max",
+        "nwh-flint",
+        "nwh-connors"
+      ],
+      "location": "nwh-statue-liberty"
+    }
+  ]
+}

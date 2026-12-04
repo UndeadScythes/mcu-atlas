@@ -1,0 +1,150 @@
+{
+  "events": [
+    {
+      "id": "nwh-mission",
+      "type": "assignment",
+      "name": "Strange assigns Peter to retrieve visitors",
+      "description": "Strange equips Peter with magic to transport displaced individuals to the Sanctum.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "stephen-strange"
+      ]
+    },
+    {
+      "id": "nwh-friends-help",
+      "type": "activity",
+      "name": "MJ and Ned help locate visitors",
+      "description": "Peter recruits his friends to investigate reports of unusual activity.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ned-leeds"
+      ]
+    },
+    {
+      "id": "nwh-power-lines",
+      "type": "encounter",
+      "name": "Peter encounters Dillon",
+      "description": "Peter investigates electrical disturbances and encounters a displaced man absorbing energy.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-max"
+      ]
+    },
+    {
+      "id": "nwh-marko-help",
+      "type": "combat",
+      "name": "Marko helps Peter subdue Dillon",
+      "description": "Marko initially assists Peter before questioning his identity and intentions.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-max",
+        "nwh-flint"
+      ]
+    },
+    {
+      "id": "nwh-dillon-body",
+      "type": "transformation",
+      "name": "Dillon assumes human appearance",
+      "description": "Dillon appears in human form and remarks on the unfamiliar energy.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-max"
+      ]
+    },
+    {
+      "id": "nwh-dillon-capture",
+      "type": "transport",
+      "name": "Peter sends Dillon to confinement",
+      "description": "Peter uses Strange's magic to transport Dillon to the Sanctum.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-max"
+      ]
+    },
+    {
+      "id": "nwh-marko-capture",
+      "type": "transport",
+      "name": "Peter sends Marko to confinement",
+      "description": "Peter transports Marko to the Sanctum.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-flint"
+      ]
+    },
+    {
+      "id": "nwh-osborn-mask",
+      "type": "destruction",
+      "name": "Osborn breaks his Goblin mask",
+      "description": "Osborn struggles against the Goblin influence and breaks the mask.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-norman"
+      ]
+    },
+    {
+      "id": "nwh-osborn-feast",
+      "type": "meeting",
+      "name": "Osborn seeks help at F.E.A.S.T.",
+      "description": "May encounters the distressed visitor and contacts Peter.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-norman",
+        "may-parker",
+        "nwh-feast"
+      ]
+    },
+    {
+      "id": "nwh-may-appeal",
+      "type": "conversation",
+      "name": "May urges Peter to help Osborn",
+      "description": "May encourages Peter to treat the visitor as someone in need.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "may-parker",
+        "peter-parker",
+        "nwh-norman"
+      ]
+    },
+    {
+      "id": "nwh-osborn-sanctum",
+      "type": "journey",
+      "name": "Peter brings Osborn to the Sanctum",
+      "description": "Peter reunites Osborn with other visitors.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-norman",
+        "nwh-otto"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "events": [
+    {
+      "id": "nwh-bugle-epilogue",
+      "type": "publication",
+      "name": "Jameson continues criticising Spider-Man",
+      "description": "Weeks after the monument incident, Jameson continues his campaign against the masked hero.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "ffh-jameson"
+      ]
+    },
+    {
+      "id": "nwh-coffee-visit",
+      "type": "meeting",
+      "name": "Peter visits MJ at work",
+      "description": "Peter encounters MJ and Ned in the coffee shop; neither recognises him, and he hears of their MIT admission.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ned-leeds"
+      ]
+    },
+    {
+      "id": "nwh-reintroduction-deferred",
+      "type": "decision",
+      "name": "Peter chooses not to reintroduce himself",
+      "description": "Seeing MJ's injury and his friends' prospects, Peter leaves without explaining their shared history.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "michelle-jones",
+        "ned-leeds"
+      ]
+    },
+    {
+      "id": "nwh-grave-visit",
+      "type": "activity",
+      "name": "Peter visits May's grave",
+      "description": "Peter pays respects and encounters Happy, who does not recognise him.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "may-parker",
+        "happy-hogan"
+      ]
+    },
+    {
+      "id": "nwh-happy-account",
+      "type": "conversation",
+      "name": "Happy and Peter discuss May",
+      "description": "Happy remembers May through Spider-Man without recognising Peter as her nephew.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "happy-hogan",
+        "may-parker"
+      ]
+    },
+    {
+      "id": "nwh-apartment-move",
+      "type": "journey",
+      "name": "Peter establishes an independent home",
+      "description": "Peter moves into a modest apartment with study materials and few possessions.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker"
+      ]
+    },
+    {
+      "id": "nwh-new-suit",
+      "type": "creation",
+      "name": "Peter prepares a new Spider-Man suit",
+      "description": "Peter is shown with a newly made red and blue suit; precise fabrication circumstances are not established.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "inferred",
+      "participants": [
+        "peter-parker",
+        "nwh-new-suit"
+      ]
+    },
+    {
+      "id": "nwh-patrol",
+      "type": "activity",
+      "name": "Peter resumes activity as Spider-Man",
+      "description": "Peter leaves his apartment in the new suit and swings through New York.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "peter-parker",
+        "nwh-new-suit"
+      ]
+    },
+    {
+      "id": "nwh-eddie-bar",
+      "type": "conversation",
+      "name": "Eddie learns about the local heroes",
+      "description": "At a bar Eddie hears about the Avengers and the population disappearances and considers seeking Spider-Man.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-eddie",
+        "nwh-venom"
+      ]
+    },
+    {
+      "id": "nwh-eddie-departure",
+      "type": "journey",
+      "name": "Eddie and Venom disappear",
+      "description": "The visitors disappear while at the bar; the precise destination and mechanism are not directly depicted.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-eddie",
+        "nwh-venom"
+      ]
+    },
+    {
+      "id": "nwh-symbiote-remnant",
+      "type": "observation",
+      "name": "Symbiote material remains behind",
+      "description": "A small moving portion of symbiote material is visible on the bar after Eddie and Venom disappear; its identity status remains unresolved.",
+      "universe": "sacred",
+      "time": "2024",
+      "evidence": "observed",
+      "participants": [
+        "nwh-venom"
+      ]
+    }
+  ]
+}

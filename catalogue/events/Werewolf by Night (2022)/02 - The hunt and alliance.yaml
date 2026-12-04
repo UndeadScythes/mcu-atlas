@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "wwbn-evt-jack-elsa-encounter",
+      "type": "encounter",
+      "name": "Jack proposes avoiding a fight with Elsa",
+      "description": "Jack encounters Elsa in the maze and suggests that they go their separate ways.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-hunt-start"
+      ]
+    },
+    {
+      "id": "wwbn-evt-jovan-elsa-fight",
+      "type": "combat",
+      "name": "Jovan attacks Elsa",
+      "description": "The competing hunters clash during the pursuit of the relic.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jovan",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-hunt-start"
+      ]
+    },
+    {
+      "id": "wwbn-evt-liorn-death",
+      "type": "death",
+      "name": "Elsa kills Liorn",
+      "description": "Elsa defeats the rival hunter during their confrontation in the maze.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-liorn"
+      ],
+      "follows": [
+        "wwbn-evt-hunt-start"
+      ]
+    },
+    {
+      "id": "wwbn-evt-jack-finds-ted",
+      "type": "encounter",
+      "name": "Jack locates Ted",
+      "description": "Jack greets the captive creature as a friend and explains that he intends to get him out alive.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-ted",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-hunt-start"
+      ]
+    },
+    {
+      "id": "wwbn-evt-ted-weakened",
+      "type": "observation",
+      "name": "Jack examines Ted's condition",
+      "description": "Jack notices that the relic attached to Ted is weakening him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-ted",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-jack-finds-ted"
+      ]
+    },
+    {
+      "id": "wwbn-evt-tomb-trap",
+      "type": "captivity",
+      "name": "Jack and Elsa become trapped in a tomb",
+      "description": "Jack follows Elsa into the mausoleum and the door closes, leaving them looking for an exit.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-mausoleum",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-jack-finds-ted"
+      ]
+    },
+    {
+      "id": "wwbn-evt-alliance",
+      "type": "agreement",
+      "name": "Jack and Elsa agree to free Ted",
+      "description": "They agree that Jack will arrange Ted's escape while Elsa obtains the relic, rather than killing Ted for the prize.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-mausoleum",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone",
+        "wwbn-ted",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-tomb-trap"
+      ]
+    },
+    {
+      "id": "wwbn-evt-tomb-exit",
+      "type": "escape",
+      "name": "Elsa opens the tomb's concealed exit",
+      "description": "Remembering a family story, Elsa finds an escape mechanism, allowing both hunters to leave.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-mausoleum",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-jack-russell"
+      ],
+      "follows": [
+        "wwbn-evt-tomb-trap"
+      ]
+    },
+    {
+      "id": "wwbn-evt-escape-plan",
+      "type": "planning",
+      "name": "Jack and Elsa divide the escape tasks",
+      "description": "Elsa agrees to lead Ted toward the perimeter while Jack opens an exit. Jack tells her the creature's name.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-mausoleum",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-ted"
+      ],
+      "follows": [
+        "wwbn-evt-alliance"
+      ]
+    }
+  ]
+}

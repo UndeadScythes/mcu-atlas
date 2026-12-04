@@ -1,0 +1,170 @@
+{
+  "events": [
+    {
+      "id": "wwbn-evt-ulysses-death",
+      "type": "death",
+      "name": "Ulysses Bloodstone dies",
+      "description": "The opening account announces the death of the former keeper of the Bloodstone; the circumstances of his death are not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wwbn-ulysses-bloodstone"
+      ]
+    },
+    {
+      "id": "wwbn-evt-assembly",
+      "type": "gathering",
+      "name": "Hunters gather for Ulysses's funeral",
+      "description": "Verussa hosts a gathering to determine who will succeed Ulysses as keeper of the relic.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-verussa-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-jovan",
+        "wwbn-liorn",
+        "wwbn-barasso",
+        "wwbn-azarel",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-ulysses-death"
+      ]
+    },
+    {
+      "id": "wwbn-evt-elsa-return",
+      "type": "journey",
+      "name": "Elsa returns to the Bloodstone estate",
+      "description": "After years away from her family, Elsa arrives seeking the Bloodstone.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone"
+      ]
+    },
+    {
+      "id": "wwbn-evt-jovan-conversation",
+      "type": "conversation",
+      "name": "Jovan speaks with Jack",
+      "description": "The hunters discuss their histories and Jack's face markings while awaiting the ceremony.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-jovan"
+      ]
+    },
+    {
+      "id": "wwbn-evt-inheritance-dispute",
+      "type": "conversation",
+      "name": "Elsa challenges Verussa over her inheritance",
+      "description": "Verussa questions Elsa's entitlement and training; Elsa insists on earning the relic and leaving.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-verussa-bloodstone",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-elsa-return"
+      ]
+    },
+    {
+      "id": "wwbn-evt-message",
+      "type": "announcement",
+      "name": "Ulysses's posthumous message sets the succession contest",
+      "description": "A mechanically animated presentation of Ulysses's corpse communicates his instructions for choosing a successor. It does not establish that he has returned to life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-ulysses-bloodstone",
+        "wwbn-verussa-bloodstone",
+        "wwbn-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone",
+        "wwbn-jovan",
+        "wwbn-liorn",
+        "wwbn-barasso",
+        "wwbn-azarel"
+      ],
+      "follows": [
+        "wwbn-evt-ulysses-death",
+        "wwbn-evt-assembly"
+      ]
+    },
+    {
+      "id": "wwbn-evt-rules",
+      "type": "announcement",
+      "name": "Verussa explains the hunt's rules",
+      "description": "The hunters must compete using weapons provided on the grounds; the Bloodstone is to weaken the quarry. Elsa is permitted to participate.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-verussa-bloodstone",
+        "wwbn-elsa-bloodstone",
+        "wwbn-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-jovan",
+        "wwbn-liorn",
+        "wwbn-barasso",
+        "wwbn-azarel"
+      ],
+      "follows": [
+        "wwbn-evt-message"
+      ]
+    },
+    {
+      "id": "wwbn-evt-ted-quarry",
+      "type": "captivity",
+      "name": "Ted is held as the quarry",
+      "description": "Ted is placed in the hunting grounds with the relic affixed to him. The actual attachment procedure and prior capture are not independently established here.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-ted",
+        "wwbn-bloodstone"
+      ]
+    },
+    {
+      "id": "wwbn-evt-hunt-start",
+      "type": "hunt",
+      "name": "The ceremonial hunt begins",
+      "description": "Jack receives the first opportunity to enter and the other hunters follow.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone",
+        "wwbn-jovan",
+        "wwbn-liorn",
+        "wwbn-barasso",
+        "wwbn-azarel",
+        "wwbn-ted",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-rules",
+        "wwbn-evt-ted-quarry"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "events": [
+    {
+      "id": "wwbn-evt-condition-account",
+      "type": "conversation",
+      "name": "Jack explains his werewolf condition to Elsa",
+      "description": "Jack describes his monthly precautions and says that the next full moon is five days away; Elsa explains that the Bloodstone can trigger a transformation sooner.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-capture"
+      ]
+    },
+    {
+      "id": "wwbn-evt-recognition-preparation",
+      "type": "preparation",
+      "name": "Jack tries to memorise Elsa",
+      "description": "Jack attempts to retain recognition of Elsa before the expected transformation, using her scent and eye contact.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-condition-account"
+      ]
+    },
+    {
+      "id": "wwbn-evt-plea",
+      "type": "conversation",
+      "name": "Jack pleads with Verussa",
+      "description": "Jack asks to be killed in his present form rather than forced to transform, but Verussa rejects his request.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-verussa-bloodstone",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-capture"
+      ]
+    },
+    {
+      "id": "wwbn-evt-forced-transformation",
+      "type": "transformation",
+      "name": "Verussa forces Jack's werewolf transformation",
+      "description": "Verussa uses the Bloodstone to induce Jack's transformation while Elsa shares his cage.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-verussa-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-recognition-preparation",
+        "wwbn-evt-plea"
+      ]
+    },
+    {
+      "id": "wwbn-evt-cage-escape",
+      "type": "escape",
+      "name": "Jack breaks out of the cage",
+      "description": "The transformed Jack escapes confinement instead of killing Elsa.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone",
+        "wwbn-guards"
+      ],
+      "follows": [
+        "wwbn-evt-forced-transformation"
+      ]
+    },
+    {
+      "id": "wwbn-evt-guard-fight",
+      "type": "combat",
+      "name": "Jack fights the manor guards",
+      "description": "The transformed Jack confronts the personnel attempting to contain him; individual guard identities and outcomes are not enumerated.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-guards"
+      ],
+      "follows": [
+        "wwbn-evt-cage-escape"
+      ]
+    },
+    {
+      "id": "wwbn-evt-elsa-freed",
+      "type": "escape",
+      "name": "Elsa escapes confinement",
+      "description": "Elsa leaves the cage during the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-cage-escape"
+      ]
+    },
+    {
+      "id": "wwbn-evt-barasso-death",
+      "type": "death",
+      "name": "Elsa kills Barasso",
+      "description": "Elsa defeats Barasso after he participates in the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-barasso"
+      ],
+      "follows": [
+        "wwbn-evt-elsa-freed"
+      ]
+    },
+    {
+      "id": "wwbn-evt-azarel-death",
+      "type": "death",
+      "name": "Elsa kills Azarel",
+      "description": "Elsa defeats the remaining rival hunter during the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-azarel"
+      ],
+      "follows": [
+        "wwbn-evt-elsa-freed"
+      ]
+    },
+    {
+      "id": "wwbn-evt-jack-subdued",
+      "type": "attack",
+      "name": "Verussa subdues Jack with the Bloodstone",
+      "description": "Verussa turns the relic against the transformed Jack.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-verussa-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-forced-transformation"
+      ]
+    },
+    {
+      "id": "wwbn-evt-elsa-intervenes",
+      "type": "rescue",
+      "name": "Elsa stops Verussa from killing Jack",
+      "description": "Elsa intervenes to prevent Verussa from finishing the incapacitated Jack.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-verussa-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-jack-subdued"
+      ]
+    },
+    {
+      "id": "wwbn-evt-jack-spares-elsa",
+      "type": "encounter",
+      "name": "Jack spares Elsa",
+      "description": "The transformed Jack approaches and attacks Elsa but ultimately withdraws without killing her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-elsa-intervenes"
+      ]
+    },
+    {
+      "id": "wwbn-evt-jack-leaves",
+      "type": "escape",
+      "name": "Jack leaves the estate",
+      "description": "Still in werewolf form, Jack departs after sparing Elsa.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell"
+      ],
+      "follows": [
+        "wwbn-evt-jack-spares-elsa"
+      ]
+    },
+    {
+      "id": "wwbn-evt-verussa-attacks-elsa",
+      "type": "attack",
+      "name": "Verussa threatens Elsa",
+      "description": "Verussa prepares to kill Elsa after Jack escapes.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-verussa-bloodstone",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-jack-leaves"
+      ]
+    },
+    {
+      "id": "wwbn-evt-verussa-death",
+      "type": "death",
+      "name": "Ted kills Verussa",
+      "description": "Ted returns to the manor and intervenes against Verussa, killing her and saving Elsa.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-ted",
+        "wwbn-verussa-bloodstone",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-verussa-attacks-elsa"
+      ]
+    }
+  ]
+}

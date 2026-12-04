@@ -1,0 +1,152 @@
+{
+  "events": [
+    {
+      "id": "wwbn-evt-jovan-death",
+      "type": "death",
+      "name": "Ted kills Jovan",
+      "description": "Ted intervenes during the hunt and kills the pursuing monster hunter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-ted",
+        "wwbn-jovan",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-escape-plan"
+      ]
+    },
+    {
+      "id": "wwbn-evt-elsa-gains-trust",
+      "type": "encounter",
+      "name": "Elsa approaches Ted as Jack's friend",
+      "description": "Elsa addresses Ted by name and persuades him to follow her toward the escape route.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-ted",
+        "wwbn-jack-russell"
+      ],
+      "follows": [
+        "wwbn-evt-escape-plan"
+      ]
+    },
+    {
+      "id": "wwbn-evt-wall-breach",
+      "type": "destruction",
+      "name": "Jack breaches the perimeter wall",
+      "description": "Jack opens a way out of the hunting grounds for Ted.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell"
+      ],
+      "follows": [
+        "wwbn-evt-escape-plan"
+      ]
+    },
+    {
+      "id": "wwbn-evt-stone-removal",
+      "type": "decoupling",
+      "name": "Elsa removes the Bloodstone from Ted",
+      "description": "Elsa retrieves the attached relic before Ted leaves the estate.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-ted",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-wall-breach"
+      ],
+      "version": 0
+    },
+    {
+      "id": "wwbn-evt-ted-escape",
+      "type": "escape",
+      "name": "Ted escapes the hunting grounds",
+      "description": "Ted leaves through the opening in the estate boundary, free of the Bloodstone.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-ted",
+        "wwbn-elsa-bloodstone",
+        "wwbn-jack-russell"
+      ],
+      "follows": [
+        "wwbn-evt-stone-removal",
+        "wwbn-evt-wall-breach"
+      ]
+    },
+    {
+      "id": "wwbn-evt-stone-reacts",
+      "type": "interaction",
+      "name": "The Bloodstone repels Jack",
+      "description": "Jack touches the recovered relic and is thrown back by its reaction.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-bloodstone",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-stone-removal"
+      ]
+    },
+    {
+      "id": "wwbn-evt-exposed",
+      "type": "discovery",
+      "name": "Verussa discovers Jack is a monster",
+      "description": "Verussa and the surviving hunters confront the pair after Ted escapes and recognise the significance of the relic's reaction to Jack.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-maze",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-verussa-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone",
+        "wwbn-barasso",
+        "wwbn-azarel",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-stone-reacts",
+        "wwbn-evt-ted-escape"
+      ]
+    },
+    {
+      "id": "wwbn-evt-capture",
+      "type": "capture",
+      "name": "Verussa imprisons Jack and Elsa",
+      "description": "The pair are confined together in a cage after disrupting the ceremony.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-verussa-bloodstone",
+        "wwbn-jack-russell",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-exposed"
+      ]
+    }
+  ]
+}

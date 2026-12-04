@@ -1,0 +1,93 @@
+{
+  "events": [
+    {
+      "id": "wwbn-evt-ted-search",
+      "type": "journey",
+      "name": "Ted leaves to find Jack",
+      "description": "Elsa indicates Jack's direction of departure to Ted, who follows.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-ted",
+        "wwbn-elsa-bloodstone",
+        "wwbn-jack-russell"
+      ],
+      "follows": [
+        "wwbn-evt-verussa-death",
+        "wwbn-evt-jack-leaves"
+      ]
+    },
+    {
+      "id": "wwbn-evt-elsa-possession",
+      "type": "transfer",
+      "name": "Elsa takes possession of the Bloodstone",
+      "description": "With the succession contest over, Elsa remains at the manor and holds the relic.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-elsa-bloodstone",
+        "wwbn-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-verussa-death"
+      ]
+    },
+    {
+      "id": "wwbn-evt-billy-service",
+      "type": "conversation",
+      "name": "Billy offers Elsa his services",
+      "description": "The household servant approaches Elsa, who asks him to clear the aftermath of the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "wwbn-manor",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-billy-swan",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-verussa-death"
+      ]
+    },
+    {
+      "id": "wwbn-evt-jack-awakens",
+      "type": "recovery",
+      "name": "Jack awakens in human form",
+      "description": "Jack regains consciousness in the forest with Ted nearby, having returned to his human appearance. The exact moment of reversion is not depicted.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-ted"
+      ],
+      "follows": [
+        "wwbn-evt-ted-search",
+        "wwbn-evt-forced-transformation"
+      ]
+    },
+    {
+      "id": "wwbn-evt-reunion",
+      "type": "conversation",
+      "name": "Ted reassures Jack about Elsa",
+      "description": "Jack learns from Ted that Elsa is safe, and the pair discuss getting food together.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wwbn-jack-russell",
+        "wwbn-ted",
+        "wwbn-elsa-bloodstone"
+      ],
+      "follows": [
+        "wwbn-evt-jack-awakens"
+      ]
+    }
+  ]
+}

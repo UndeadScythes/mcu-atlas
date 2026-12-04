@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-gang-dispute",
+      "type": "conflict",
+      "name": "Luca and Viktor's gangs clash",
+      "description": "The rival factions dispute control and payments while Fisk holds office.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-luca",
+        "dba-viktor"
+      ]
+    },
+    {
+      "id": "dba-evt-restitution",
+      "type": "decision",
+      "name": "Vanessa demands restitution from Luca",
+      "description": "Vanessa sends Cashman to enforce a payment to Viktor.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-vanessa",
+        "dba-buck",
+        "dba-luca"
+      ],
+      "follows": [
+        "dba-evt-gang-dispute"
+      ]
+    },
+    {
+      "id": "dba-evt-torres-testimony",
+      "type": "testimony",
+      "name": "Torres retracts his account in court",
+      "description": "Intimidated by police, the witness denies the assault that Ayala interrupted.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-torres",
+        "nwh-matt-murdock",
+        "dba-hector",
+        "dba-benjamin-hochberg"
+      ],
+      "follows": [
+        "dba-evt-torres-rescue"
+      ]
+    },
+    {
+      "id": "dba-evt-white-tiger-revelation",
+      "type": "disclosure",
+      "name": "Matt reveals Ayala's White Tiger identity in court",
+      "description": "The defence changes strategy to establish Ayala's history of helping people.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-kirsten",
+        "dba-hector",
+        "dba-benjamin-hochberg"
+      ],
+      "follows": [
+        "dba-evt-torres-testimony"
+      ]
+    },
+    {
+      "id": "dba-evt-ayala-acquittal",
+      "type": "verdict",
+      "name": "The jury acquits Ayala",
+      "description": "Witness evidence about Ayala's actions supports a not-guilty verdict.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-hector",
+        "nwh-matt-murdock",
+        "dba-kirsten",
+        "dba-benjamin-hochberg"
+      ],
+      "follows": [
+        "dba-evt-white-tiger-revelation"
+      ]
+    },
+    {
+      "id": "dba-evt-fisk-condemnation",
+      "type": "announcement",
+      "name": "Fisk condemns Ayala's acquittal",
+      "description": "Fisk reiterates his opposition to vigilantism in an interview with BB.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-bb-urich"
+      ],
+      "follows": [
+        "dba-evt-ayala-acquittal"
+      ]
+    },
+    {
+      "id": "dba-evt-ayala-patrol",
+      "type": "activity",
+      "name": "Ayala resumes his White Tiger activities",
+      "description": "Despite Matt's warning, Ayala returns to patrol.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-hector",
+        "dba-white-tiger-amulet"
+      ],
+      "follows": [
+        "dba-evt-ayala-acquittal"
+      ]
+    },
+    {
+      "id": "dba-evt-ayala-death",
+      "type": "death",
+      "name": "Ayala is killed while on patrol",
+      "description": "A person displaying the Punisher emblem kills Ayala. The perpetrator is identified later in the season.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-hector",
+        "dba-cole-north"
+      ],
+      "follows": [
+        "dba-evt-ayala-patrol"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-angela-statement",
+      "type": "testimony",
+      "name": "Angela identifies Daredevil as her rescuer",
+      "description": "Angela tells police about the rescue and identifies Muse's lair.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-angela",
+        "dba-angie-kim"
+      ],
+      "follows": [
+        "dba-evt-angela-rescue"
+      ]
+    },
+    {
+      "id": "dba-evt-muse-identification",
+      "type": "discovery",
+      "name": "Kim identifies Bastian Cooper as the Muse suspect",
+      "description": "Kim reports her findings to Fisk.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-angie-kim",
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-angela-statement"
+      ]
+    },
+    {
+      "id": "dba-evt-luca-approach",
+      "type": "conversation",
+      "name": "Luca approaches Vanessa behind Fisk's back",
+      "description": "Luca asks Vanessa to resume control of the criminal enterprise.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-luca",
+        "dba-vanessa"
+      ],
+      "follows": [
+        "dba-evt-luca-debt-increase"
+      ]
+    },
+    {
+      "id": "dba-evt-muse-heather-revelation",
+      "type": "disclosure",
+      "name": "Heather discovers her patient is Muse",
+      "description": "During a therapy session Cooper reveals his identity and attacks Glenn.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-heather-office",
+      "evidence": "observed",
+      "participants": [
+        "dba-muse",
+        "dba-heather"
+      ],
+      "follows": [
+        "dba-evt-muse-identification"
+      ]
+    },
+    {
+      "id": "dba-evt-heather-rescue",
+      "type": "combat",
+      "name": "Daredevil intervenes against Muse",
+      "description": "Matt reaches Heather's office and fights Cooper.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-heather-office",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-muse",
+        "dba-heather"
+      ],
+      "follows": [
+        "dba-evt-muse-heather-revelation"
+      ]
+    },
+    {
+      "id": "dba-evt-muse-death",
+      "type": "death",
+      "name": "Heather kills Muse",
+      "description": "Heather fatally wounds Cooper during the confrontation.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-heather-office",
+      "evidence": "observed",
+      "participants": [
+        "dba-heather",
+        "dba-muse",
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-heather-rescue"
+      ]
+    },
+    {
+      "id": "dba-evt-heather-treatment",
+      "type": "rescue",
+      "name": "Matt stabilises Heather",
+      "description": "Matt attends to Heather's injuries before the task force arrives.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-heather-office",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-heather"
+      ],
+      "follows": [
+        "dba-evt-muse-death"
+      ]
+    },
+    {
+      "id": "dba-evt-avtf-credit",
+      "type": "announcement",
+      "name": "Fisk credits the task force with stopping Muse",
+      "description": "Fisk publicly attributes the outcome to his new unit.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-avtf"
+      ],
+      "follows": [
+        "dba-evt-muse-death"
+      ]
+    },
+    {
+      "id": "dba-evt-bb-pressure",
+      "type": "coercion",
+      "name": "Blake pressures BB to omit Daredevil's involvement",
+      "description": "Daniel seeks to suppress accounts contradicting Fisk's official version.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-daniel",
+        "dba-bb-urich"
+      ],
+      "follows": [
+        "dba-evt-avtf-credit"
+      ]
+    },
+    {
+      "id": "dba-evt-heather-account",
+      "type": "conversation",
+      "name": "Heather tells Matt about her rescue",
+      "description": "Heather recalls Daredevil addressing her personally.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-heather",
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-heather-treatment"
+      ]
+    },
+    {
+      "id": "dba-evt-luca-trap",
+      "type": "deception",
+      "name": "Vanessa lures Luca into a trap",
+      "description": "Vanessa apparently offers Luca an opportunity to attack Fisk.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-vanessa",
+        "dba-luca"
+      ],
+      "follows": [
+        "dba-evt-luca-approach"
+      ]
+    },
+    {
+      "id": "dba-evt-luca-death",
+      "type": "death",
+      "name": "Cashman kills Luca",
+      "description": "Cashman kills Luca as the planned attack becomes a trap.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-buck",
+        "dba-luca"
+      ],
+      "follows": [
+        "dba-evt-luca-trap"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-mayor-address",
+      "type": "announcement",
+      "name": "Fisk announces his anti-vigilante stance",
+      "description": "The mayor-elect addresses the city around New Year's Eve.",
+      "universe": "sacred",
+      "time": "2026-12-31",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-fisk-election"
+      ]
+    },
+    {
+      "id": "dba-evt-subway-intervention",
+      "type": "combat",
+      "name": "Ayala intervenes in a subway assault",
+      "description": "Ayala comes to Torres's aid during a confrontation with Powell and Shanahan.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-hector",
+        "dba-torres",
+        "dba-powell",
+        "dba-shanahan"
+      ]
+    },
+    {
+      "id": "dba-evt-shanahan-death",
+      "type": "death",
+      "name": "Shanahan dies during the subway confrontation",
+      "description": "Shanahan falls onto the tracks and is struck by a train.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-shanahan",
+        "dba-hector",
+        "dba-powell"
+      ],
+      "follows": [
+        "dba-evt-subway-intervention"
+      ]
+    },
+    {
+      "id": "dba-evt-ayala-arrest",
+      "type": "arrest",
+      "name": "Powell arrests Hector Ayala",
+      "description": "Powell accuses Ayala of killing his fellow officer.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-powell",
+        "dba-hector"
+      ],
+      "follows": [
+        "dba-evt-shanahan-death"
+      ]
+    },
+    {
+      "id": "dba-evt-ayala-representation",
+      "type": "agreement",
+      "name": "Matt agrees to represent Ayala",
+      "description": "Matt hears Ayala's account and believes him.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-hector"
+      ],
+      "follows": [
+        "dba-evt-ayala-arrest"
+      ]
+    },
+    {
+      "id": "dba-evt-white-tiger-discovery",
+      "type": "discovery",
+      "name": "Cherry identifies Ayala as White Tiger",
+      "description": "The investigator discovers evidence of Ayala's vigilante activities.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-cherry",
+        "dba-white-tiger-amulet"
+      ],
+      "follows": [
+        "dba-evt-ayala-representation"
+      ]
+    },
+    {
+      "id": "dba-evt-identity-withheld",
+      "type": "decision",
+      "name": "The court initially excludes Ayala's masked identity",
+      "description": "The defence persuades the judge not to disclose the vigilante identity at trial.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-kirsten",
+        "dba-hector",
+        "dba-benjamin-hochberg"
+      ],
+      "follows": [
+        "dba-evt-white-tiger-discovery"
+      ]
+    },
+    {
+      "id": "dba-evt-bb-introduction",
+      "type": "meeting",
+      "name": "BB Urich interviews Fisk",
+      "description": "The journalist gains access to Fisk through his administration.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-bb-urich",
+        "hw-fisk",
+        "dba-daniel"
+      ],
+      "follows": [
+        "dba-evt-fisk-election"
+      ]
+    },
+    {
+      "id": "dba-evt-gallo-coercion",
+      "type": "coercion",
+      "name": "Fisk prevents Gallo's resignation",
+      "description": "Fisk uses sensitive personal information to pressure Gallo into remaining commissioner.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-gallo"
+      ],
+      "follows": [
+        "dba-evt-fisk-election"
+      ]
+    },
+    {
+      "id": "dba-evt-couples-therapy",
+      "type": "meeting",
+      "name": "The Fisks begin therapy with Glenn",
+      "description": "Wilson and Vanessa seek counselling from Heather.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-heather-office",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa",
+        "dba-heather"
+      ],
+      "follows": [
+        "dba-evt-affair-disclosure"
+      ]
+    },
+    {
+      "id": "dba-evt-torres-rescue",
+      "type": "rescue",
+      "name": "Matt protects Torres from corrupt officers",
+      "description": "Matt locates the witness and intervenes when officers threaten him.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-torres",
+        "dba-powell"
+      ],
+      "follows": [
+        "dba-evt-ayala-representation"
+      ]
+    }
+  ]
+}

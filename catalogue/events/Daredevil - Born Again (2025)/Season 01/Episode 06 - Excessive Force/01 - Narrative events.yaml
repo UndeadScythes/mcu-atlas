@@ -1,0 +1,160 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-luca-debt-increase",
+      "type": "decision",
+      "name": "Fisk increases Luca's debt",
+      "description": "After the robbery fails Fisk imposes a larger payment demand.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-luca"
+      ],
+      "follows": [
+        "dba-evt-devlin-capture",
+        "dba-evt-restitution"
+      ]
+    },
+    {
+      "id": "dba-evt-muse-discovery",
+      "type": "discovery",
+      "name": "Authorities identify Muse's artwork as evidence of murder",
+      "description": "The city learns that Muse is responsible for a series of killings.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-muse-crime"
+      ]
+    },
+    {
+      "id": "dba-evt-avtf-formation",
+      "type": "formation",
+      "name": "Fisk establishes the Anti-Vigilante Task Force",
+      "description": "Fisk responds to Muse by creating a special unit and recruiting officers including Powell and North.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-avtf",
+        "dba-powell",
+        "dba-cole-north"
+      ],
+      "follows": [
+        "dba-evt-muse-discovery"
+      ]
+    },
+    {
+      "id": "dba-evt-red-hook-opposition",
+      "type": "conversation",
+      "name": "City elites oppose Fisk's port plans",
+      "description": "Fisk encounters resistance from influential New Yorkers including Jack Duquesne.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-jack"
+      ],
+      "follows": [
+        "dba-evt-red-hook-project"
+      ]
+    },
+    {
+      "id": "dba-evt-angela-investigation",
+      "type": "investigation",
+      "name": "Angela searches for Muse",
+      "description": "After Matt declines to take up her lead, Angela investigates independently.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-angela"
+      ],
+      "follows": [
+        "dba-evt-angela-appeal",
+        "dba-evt-muse-discovery"
+      ]
+    },
+    {
+      "id": "dba-evt-angela-capture",
+      "type": "capture",
+      "name": "Muse abducts Angela",
+      "description": "Angela falls into Muse's custody while investigating.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-angela",
+        "dba-muse"
+      ],
+      "follows": [
+        "dba-evt-angela-investigation"
+      ]
+    },
+    {
+      "id": "dba-evt-daredevil-return",
+      "type": "decision",
+      "name": "Matt resumes his Daredevil identity",
+      "description": "Matt puts his costume back on after learning Angela is missing.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-angela-capture",
+        "dba-evt-matt-retirement"
+      ]
+    },
+    {
+      "id": "dba-evt-angela-rescue",
+      "type": "rescue",
+      "name": "Daredevil rescues Angela from Muse",
+      "description": "Matt intervenes in Muse's lair and brings Angela to safety; Muse escapes.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-angela",
+        "dba-muse"
+      ],
+      "follows": [
+        "dba-evt-daredevil-return"
+      ]
+    },
+    {
+      "id": "dba-evt-adam-fight",
+      "type": "combat",
+      "name": "Fisk fights his captive Adam",
+      "description": "Fisk confronts Adam physically and returns him to captivity.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-adam"
+      ],
+      "follows": [
+        "dba-evt-adam-captivity"
+      ]
+    }
+  ]
+}

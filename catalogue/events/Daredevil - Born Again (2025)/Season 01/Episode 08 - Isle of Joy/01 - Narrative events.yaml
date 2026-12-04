@@ -1,0 +1,251 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-dex-transfer",
+      "type": "transfer",
+      "name": "Fisk has Poindexter moved within prison",
+      "description": "Dex is transferred out of solitary confinement under Fisk's orders.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-prison",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex"
+      ],
+      "follows": [
+        "dba-evt-dex-sentence"
+      ]
+    },
+    {
+      "id": "dba-evt-adam-reveal",
+      "type": "disclosure",
+      "name": "Fisk reveals Adam's captivity to Vanessa",
+      "description": "Fisk brings Vanessa to the location where Adam is imprisoned.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa",
+        "dba-adam"
+      ],
+      "follows": [
+        "dba-evt-adam-fight"
+      ]
+    },
+    {
+      "id": "dba-evt-adam-death",
+      "type": "death",
+      "name": "Vanessa kills Adam",
+      "description": "Vanessa kills Adam in Fisk's presence.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-vanessa",
+        "dba-adam",
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-adam-reveal"
+      ]
+    },
+    {
+      "id": "dba-evt-blake-promotion",
+      "type": "appointment",
+      "name": "Fisk promotes Blake",
+      "description": "Daniel is appointed deputy mayor of communications.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-daniel",
+        "hw-fisk",
+        "dba-sheila"
+      ],
+      "follows": [
+        "dba-evt-bb-pressure"
+      ]
+    },
+    {
+      "id": "dba-evt-heather-invitation",
+      "type": "communication",
+      "name": "Cashman invites Heather to the mayoral ball",
+      "description": "Matt learns that Heather is the Fisks' therapist.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-buck",
+        "dba-heather",
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-couples-therapy"
+      ]
+    },
+    {
+      "id": "dba-evt-foggy-case-lead",
+      "type": "discovery",
+      "name": "Matt learns Foggy was anticipating a legal victory",
+      "description": "At Josie's Matt discovers that Foggy's work on a case may explain the attack.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-josies",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-foggy-attack"
+      ]
+    },
+    {
+      "id": "dba-evt-dex-questioning",
+      "type": "interrogation",
+      "name": "Matt questions Poindexter about Foggy",
+      "description": "Matt confronts Dex about the identity of his employer and injures him during the encounter.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-prison",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-dex"
+      ],
+      "follows": [
+        "dba-evt-foggy-case-lead",
+        "dba-evt-dex-transfer"
+      ]
+    },
+    {
+      "id": "dba-evt-dex-escape",
+      "type": "escape",
+      "name": "Poindexter escapes prison",
+      "description": "Dex kills prison personnel and escapes custody.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-prison",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex"
+      ],
+      "follows": [
+        "dba-evt-dex-questioning"
+      ]
+    },
+    {
+      "id": "dba-evt-ball",
+      "type": "gathering",
+      "name": "Fisk holds the Black and White Ball",
+      "description": "The mayor gathers influential guests to consolidate support for his administration.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-ball-venue",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa",
+        "dba-heather",
+        "nwh-matt-murdock",
+        "hw-jack",
+        "dba-daniel",
+        "dba-bb-urich",
+        "dba-gallo"
+      ],
+      "follows": [
+        "dba-evt-red-hook-project"
+      ]
+    },
+    {
+      "id": "dba-evt-jack-coercion",
+      "type": "coercion",
+      "name": "Fisk pressures Jack Duquesne to support Red Hook",
+      "description": "Fisk uses knowledge of Jack's Swordsman identity as leverage.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-ball-venue",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "hw-jack"
+      ],
+      "follows": [
+        "dba-evt-ball"
+      ]
+    },
+    {
+      "id": "dba-evt-gallo-bb-agreement",
+      "type": "agreement",
+      "name": "BB and Gallo discuss exposing Fisk's task force",
+      "description": "The journalist seeks evidence of corruption from Gallo.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-ball-venue",
+      "evidence": "observed",
+      "participants": [
+        "dba-bb-urich",
+        "dba-gallo"
+      ],
+      "follows": [
+        "dba-evt-ball"
+      ]
+    },
+    {
+      "id": "dba-evt-vanessa-hiring",
+      "type": "agreement",
+      "name": "Vanessa commissions the attack on Foggy",
+      "description": "Matt deduces Vanessa arranged the killing to protect her interests. Exact commissioning details are not depicted.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "dba-vanessa",
+        "dba-dex"
+      ]
+    },
+    {
+      "id": "dba-evt-vanessa-confrontation",
+      "type": "conversation",
+      "name": "Matt confronts Vanessa about Foggy's death",
+      "description": "At the ball Matt identifies Vanessa as the person behind the attack.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-ball-venue",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-vanessa"
+      ],
+      "follows": [
+        "dba-evt-foggy-case-lead",
+        "dba-evt-vanessa-hiring",
+        "dba-evt-ball"
+      ]
+    },
+    {
+      "id": "dba-evt-fisk-shot-interception",
+      "type": "rescue",
+      "name": "Matt intercepts an attack on Fisk",
+      "description": "Poindexter attempts to kill Fisk, but Matt intervenes and is injured.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-ball-venue",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "hw-fisk",
+        "dba-dex"
+      ],
+      "follows": [
+        "dba-evt-dex-escape",
+        "dba-evt-vanessa-confrontation"
+      ]
+    }
+  ]
+}

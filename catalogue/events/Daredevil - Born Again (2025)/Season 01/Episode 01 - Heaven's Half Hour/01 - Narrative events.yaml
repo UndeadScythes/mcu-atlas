@@ -1,0 +1,237 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-cherry-retirement",
+      "type": "celebration",
+      "name": "Friends celebrate Cherry's retirement",
+      "description": "Matt, Foggy and Karen gather with Cherry at Josie's.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "dba-josies",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen",
+        "dba-cherry"
+      ]
+    },
+    {
+      "id": "dba-evt-foggy-attack",
+      "type": "attack",
+      "name": "Poindexter attacks Foggy and his friends",
+      "description": "Dex targets the group outside the bar; Foggy suffers a fatal injury.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "dba-josies",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dba-foggy",
+        "nwh-matt-murdock",
+        "dba-karen"
+      ],
+      "follows": [
+        "dba-evt-cherry-retirement"
+      ]
+    },
+    {
+      "id": "dba-evt-foggy-apparent-death",
+      "type": "death",
+      "name": "Foggy apparently dies following the attack",
+      "description": "Foggy's heartbeat ceases as perceived by Matt. The record describes the apparent death established by this season, not an irreversible identity boundary.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "dba-josies",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "nwh-matt-murdock",
+        "dba-karen"
+      ],
+      "follows": [
+        "dba-evt-foggy-attack"
+      ]
+    },
+    {
+      "id": "dba-evt-dex-fight",
+      "type": "combat",
+      "name": "Daredevil confronts Poindexter",
+      "description": "Matt fights Dex in anger and throws him from a rooftop; Dex survives.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-dex"
+      ],
+      "follows": [
+        "dba-evt-foggy-attack"
+      ]
+    },
+    {
+      "id": "dba-evt-cherry-discovery",
+      "type": "discovery",
+      "name": "Cherry discovers Matt is Daredevil",
+      "description": "Cherry witnesses Matt following the rooftop confrontation.",
+      "universe": "sacred",
+      "time": "2025",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-cherry"
+      ],
+      "follows": [
+        "dba-evt-dex-fight"
+      ]
+    },
+    {
+      "id": "dba-evt-matt-retirement",
+      "type": "decision",
+      "name": "Matt gives up vigilantism",
+      "description": "After the attack Matt stops acting as Daredevil and concentrates on his legal work.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-dex-fight"
+      ]
+    },
+    {
+      "id": "dba-evt-karen-moves",
+      "type": "journey",
+      "name": "Karen relocates to San Francisco",
+      "description": "Karen leaves New York after the loss of Foggy.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "dba-karen"
+      ],
+      "follows": [
+        "dba-evt-foggy-apparent-death"
+      ]
+    },
+    {
+      "id": "dba-evt-law-firm",
+      "type": "formation",
+      "name": "Matt and Kirsten establish their legal practice",
+      "description": "By the following year Matt and Kirsten work together at a new firm.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "inferred",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-kirsten",
+        "dba-murdock-mcduffie"
+      ],
+      "follows": [
+        "dba-evt-foggy-attack"
+      ]
+    },
+    {
+      "id": "dba-evt-dex-sentence",
+      "type": "sentencing",
+      "name": "Poindexter receives a life sentence",
+      "description": "Dex is sentenced for his crimes.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex"
+      ],
+      "follows": [
+        "dba-evt-dex-fight"
+      ]
+    },
+    {
+      "id": "dba-evt-heather-introduction",
+      "type": "meeting",
+      "name": "Matt meets Heather Glenn",
+      "description": "Kirsten introduces the pair, who begin dating.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-heather",
+        "dba-kirsten"
+      ]
+    },
+    {
+      "id": "dba-evt-fisk-campaign",
+      "type": "announcement",
+      "name": "Fisk runs for mayor",
+      "description": "Fisk seeks election on a platform opposing costumed vigilantism.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-sheila",
+        "dba-daniel"
+      ]
+    },
+    {
+      "id": "dba-evt-diner-meeting",
+      "type": "meeting",
+      "name": "Matt and Fisk warn one another",
+      "description": "Matt questions Fisk's intentions and Fisk warns against a return to vigilantism.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-fisk-campaign"
+      ]
+    },
+    {
+      "id": "dba-evt-fisk-election",
+      "type": "election",
+      "name": "Fisk wins the mayoral election",
+      "description": "Fisk is elected mayor of New York City.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-fisk-campaign"
+      ]
+    },
+    {
+      "id": "dba-evt-affair-disclosure",
+      "type": "conversation",
+      "name": "Fisk confronts Vanessa about Adam",
+      "description": "After the victory Fisk reveals his knowledge of Vanessa's affair.",
+      "universe": "sacred",
+      "time": "2026",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa"
+      ],
+      "follows": [
+        "dba-evt-fisk-election"
+      ]
+    }
+  ]
+}

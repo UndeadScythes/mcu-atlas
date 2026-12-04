@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-loan-refusal",
+      "type": "decision",
+      "name": "Yusuf Khan denies Matt's loan request",
+      "description": "The law firm's finances lead the bank to reject the application.",
+      "universe": "sacred",
+      "time": "2027-03-17",
+      "location": "dba-bank",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "mm-yusuf"
+      ]
+    },
+    {
+      "id": "dba-evt-bank-hostages",
+      "type": "capture",
+      "name": "Devlin's group takes bank customers hostage",
+      "description": "The group attempts to steal a valuable diamond to settle Luca's financial obligation.",
+      "universe": "sacred",
+      "time": "2027-03-17",
+      "location": "dba-bank",
+      "evidence": "observed",
+      "participants": [
+        "dba-devlin",
+        "mm-yusuf",
+        "dba-diamond"
+      ]
+    },
+    {
+      "id": "dba-evt-matt-return-bank",
+      "type": "intervention",
+      "name": "Matt returns to help the bank hostages",
+      "description": "Matt hears the disturbance and returns to protect the people inside.",
+      "universe": "sacred",
+      "time": "2027-03-17",
+      "location": "dba-bank",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-bank-hostages",
+        "dba-evt-loan-refusal"
+      ]
+    },
+    {
+      "id": "dba-evt-kim-negotiation",
+      "type": "negotiation",
+      "name": "Detective Kim negotiates with the robbers",
+      "description": "Police respond to the hostage crisis.",
+      "universe": "sacred",
+      "time": "2027-03-17",
+      "location": "dba-bank",
+      "evidence": "observed",
+      "participants": [
+        "dba-angie-kim",
+        "dba-devlin"
+      ],
+      "follows": [
+        "dba-evt-bank-hostages"
+      ]
+    },
+    {
+      "id": "dba-evt-diamond-deception",
+      "type": "deception",
+      "name": "Matt prevents the robbers obtaining the diamond",
+      "description": "Matt and Yusuf cooperate to frustrate the theft while the police intervene.",
+      "universe": "sacred",
+      "time": "2027-03-17",
+      "location": "dba-bank",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "mm-yusuf",
+        "dba-devlin",
+        "dba-diamond"
+      ],
+      "follows": [
+        "dba-evt-matt-return-bank"
+      ]
+    },
+    {
+      "id": "dba-evt-devlin-capture",
+      "type": "capture",
+      "name": "Matt stops Devlin's escape",
+      "description": "Matt apprehends the fleeing robber.",
+      "universe": "sacred",
+      "time": "2027-03-17",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-devlin"
+      ],
+      "follows": [
+        "dba-evt-diamond-deception"
+      ]
+    },
+    {
+      "id": "dba-evt-diamond-return",
+      "type": "transfer",
+      "name": "Matt returns the diamond",
+      "description": "Matt secretly returns the recovered property and accepts Yusuf's dinner invitation.",
+      "universe": "sacred",
+      "time": "2027-03-17",
+      "location": "dba-bank",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "mm-yusuf",
+        "dba-diamond"
+      ],
+      "follows": [
+        "dba-evt-devlin-capture"
+      ]
+    }
+  ]
+}

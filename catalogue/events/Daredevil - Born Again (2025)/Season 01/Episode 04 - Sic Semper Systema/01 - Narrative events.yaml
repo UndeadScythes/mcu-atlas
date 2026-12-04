@@ -1,0 +1,165 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-angela-appeal",
+      "type": "conversation",
+      "name": "Angela asks Matt to pursue Ayala's killer",
+      "description": "Ayala's niece suspects police involvement and seeks justice.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-angela",
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-ayala-death"
+      ]
+    },
+    {
+      "id": "dba-evt-therapy-adam",
+      "type": "conversation",
+      "name": "The Fisks discuss Vanessa's affair in therapy",
+      "description": "Heather questions Vanessa about her safety in the marriage.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-heather-office",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa",
+        "dba-heather"
+      ],
+      "follows": [
+        "dba-evt-couples-therapy"
+      ]
+    },
+    {
+      "id": "dba-evt-red-hook-project",
+      "type": "planning",
+      "name": "Fisk pursues redevelopment of Red Hook",
+      "description": "Fisk seeks political and financial support for his port project.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-red-hook",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-fisk-election"
+      ]
+    },
+    {
+      "id": "dba-evt-blake-leak",
+      "type": "disclosure",
+      "name": "Blake leaks information to BB",
+      "description": "Daniel's disclosures lead to damaging reporting on Fisk's plans.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-daniel",
+        "dba-bb-urich"
+      ],
+      "follows": [
+        "dba-evt-red-hook-project"
+      ]
+    },
+    {
+      "id": "dba-evt-blake-retained",
+      "type": "decision",
+      "name": "Fisk retains Blake despite the leak",
+      "description": "Fisk accepts Daniel's expression of loyalty rather than dismissing him.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-daniel"
+      ],
+      "follows": [
+        "dba-evt-blake-leak"
+      ]
+    },
+    {
+      "id": "dba-evt-casing-discovery",
+      "type": "discovery",
+      "name": "Matt discovers a clue to Ayala's killing",
+      "description": "Evidence left at the site connects the attack to the misuse of Castle's emblem.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-ayala-death"
+      ]
+    },
+    {
+      "id": "dba-evt-castle-meeting",
+      "type": "meeting",
+      "name": "Matt confronts Frank Castle about the emblem",
+      "description": "Matt seeks Castle's help; Castle challenges Matt's response to Foggy's loss.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "dba-evt-casing-discovery"
+      ]
+    },
+    {
+      "id": "dba-evt-adam-captivity",
+      "type": "captivity",
+      "name": "Fisk holds Adam captive",
+      "description": "Adam is shown imprisoned by Fisk; the precise start of captivity remains unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-adam",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dba-evt-matt-training",
+      "type": "training",
+      "name": "Matt resumes practice with his clubs",
+      "description": "Matt rehearses his former vigilante skills.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-castle-meeting"
+      ]
+    },
+    {
+      "id": "dba-evt-muse-crime",
+      "type": "attack",
+      "name": "Muse attacks a victim",
+      "description": "Muse is depicted exploiting victims for his artwork.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-muse"
+      ]
+    }
+  ]
+}

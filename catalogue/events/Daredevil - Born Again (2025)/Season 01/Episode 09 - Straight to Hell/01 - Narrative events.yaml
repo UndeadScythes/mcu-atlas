@@ -1,0 +1,281 @@
+{
+  "events": [
+    {
+      "id": "dba-evt-matt-hospital",
+      "type": "treatment",
+      "name": "Matt receives treatment after the ball",
+      "description": "Matt is hospitalised following his intervention.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-fisk-shot-interception"
+      ]
+    },
+    {
+      "id": "dba-evt-blackout",
+      "type": "intervention",
+      "name": "Fisk cuts power to New York City",
+      "description": "Fisk uses the citywide emergency to consolidate control.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-fisk-shot-interception"
+      ]
+    },
+    {
+      "id": "dba-evt-matt-target",
+      "type": "order",
+      "name": "Fisk orders Cashman to eliminate Matt",
+      "description": "Fisk directs his aide to act against the injured Murdock.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-buck"
+      ],
+      "follows": [
+        "dba-evt-matt-hospital"
+      ]
+    },
+    {
+      "id": "dba-evt-matt-escape",
+      "type": "escape",
+      "name": "Matt leaves hospital and returns home",
+      "description": "Matt evades danger at the hospital and reaches his apartment.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "dba-evt-matt-target"
+      ]
+    },
+    {
+      "id": "dba-evt-castle-intervention",
+      "type": "rescue",
+      "name": "Castle arrives to help Matt",
+      "description": "Frank responds to Karen's request and joins Matt in resisting the task force.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle",
+        "dba-avtf"
+      ],
+      "follows": [
+        "dba-evt-matt-escape"
+      ]
+    },
+    {
+      "id": "dba-evt-north-reveal",
+      "type": "disclosure",
+      "name": "Cole North is revealed as Ayala's killer",
+      "description": "The confrontation exposes North's responsibility for the earlier killing.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-cole-north",
+        "nwh-matt-murdock",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "dba-evt-castle-intervention",
+        "dba-evt-ayala-death"
+      ]
+    },
+    {
+      "id": "dba-evt-karen-reunion",
+      "type": "meeting",
+      "name": "Matt and Frank reunite with Karen",
+      "description": "Karen returns to New York and meets the pair after the attack.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle",
+        "dba-karen"
+      ],
+      "follows": [
+        "dba-evt-castle-intervention"
+      ]
+    },
+    {
+      "id": "dba-evt-case-files",
+      "type": "discovery",
+      "name": "Matt and Karen uncover the Red Hook plan",
+      "description": "The pair examines Foggy's case records and discovers the significance of the port's free-port status.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dba-foggy-case-files"
+      ],
+      "follows": [
+        "dba-evt-karen-reunion",
+        "dba-evt-foggy-case-lead"
+      ]
+    },
+    {
+      "id": "dba-evt-castle-red-hook",
+      "type": "combat",
+      "name": "Castle confronts the task force at Red Hook",
+      "description": "Frank opposes the officers who use his emblem.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-red-hook",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-avtf"
+      ],
+      "follows": [
+        "dba-evt-castle-intervention"
+      ]
+    },
+    {
+      "id": "dba-evt-castle-capture",
+      "type": "capture",
+      "name": "The task force imprisons Castle",
+      "description": "Frank is held at the port after his confrontation with the officers.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-red-hook",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-avtf"
+      ],
+      "follows": [
+        "dba-evt-castle-red-hook"
+      ]
+    },
+    {
+      "id": "dba-evt-gallo-death",
+      "type": "death",
+      "name": "Fisk kills Commissioner Gallo",
+      "description": "Fisk acts against Gallo after discovering his opposition.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-gallo"
+      ],
+      "follows": [
+        "dba-evt-gallo-bb-agreement"
+      ]
+    },
+    {
+      "id": "dba-evt-martial-law",
+      "type": "announcement",
+      "name": "Fisk declares martial law",
+      "description": "Fisk restores power and announces emergency restrictions and a ban on vigilantism.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ],
+      "follows": [
+        "dba-evt-blackout",
+        "dba-evt-gallo-death"
+      ]
+    },
+    {
+      "id": "dba-evt-red-hook-detention",
+      "type": "captivity",
+      "name": "Fisk's forces detain vigilantes and dissidents",
+      "description": "Jack and other detainees are shown held at Red Hook.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "dba-red-hook",
+      "evidence": "observed",
+      "participants": [
+        "hw-jack",
+        "dba-avtf"
+      ],
+      "follows": [
+        "dba-evt-martial-law"
+      ]
+    },
+    {
+      "id": "dba-evt-heather-appointment",
+      "type": "appointment",
+      "name": "Heather accepts a position in Fisk's administration",
+      "description": "Fisk offers Glenn the role of mental health commissioner and she accepts.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-heather"
+      ],
+      "follows": [
+        "dba-evt-martial-law"
+      ]
+    },
+    {
+      "id": "dba-evt-resistance-recruitment",
+      "type": "agreement",
+      "name": "Matt gathers allies to oppose Fisk",
+      "description": "Matt and Karen seek cooperation from Cherry, Kim and other officers.",
+      "universe": "sacred",
+      "time": "2027",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dba-cherry",
+        "dba-angie-kim"
+      ],
+      "follows": [
+        "dba-evt-case-files",
+        "dba-evt-martial-law"
+      ]
+    },
+    {
+      "id": "dba-evt-castle-escape-attempt",
+      "type": "escape",
+      "name": "Castle overpowers a guard while detained",
+      "description": "The credits scene depicts Frank creating an opportunity to escape; his subsequent journey is not asserted.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dba-red-hook",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "dba-evt-castle-capture"
+      ]
+    }
+  ]
+}

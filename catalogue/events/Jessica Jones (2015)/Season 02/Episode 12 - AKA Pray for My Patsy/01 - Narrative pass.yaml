@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "id": "jj2e12-studio",
+      "type": "attack",
+      "name": "Alisa searches for Trish at the radio studio",
+      "description": "She blames Trish for the loss of Malus.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa"
+      ]
+    },
+    {
+      "id": "jj2e12-hospital",
+      "type": "combat",
+      "name": "Alisa confronts Trish at the hospital",
+      "description": "Jessica intervenes in her attempt to harm Trish.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj-trish",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e12-sunday-death",
+      "type": "death",
+      "name": "Alisa kills Detective Sunday",
+      "description": "The attempt to apprehend Alisa results in Sunday's death.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj2-sunday"
+      ]
+    },
+    {
+      "id": "jj2e12-warning",
+      "type": "communication",
+      "name": "Costa tells Jessica to leave the case to police",
+      "description": "Jessica continues trying to reach her mother.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-costa",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e12-convulsions",
+      "type": "medical-event",
+      "name": "Trish suffers convulsions",
+      "description": "The delayed consequences of the interrupted treatment become apparent.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e12-revenge",
+      "type": "deception",
+      "name": "Hogarth manipulates Green into confronting Ryback",
+      "description": "Hogarth fabricates an account intended to turn the pair against each other.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj2-inez"
+      ]
+    },
+    {
+      "id": "jj2e12-ryback",
+      "type": "attack",
+      "name": "Green shoots Ryback",
+      "description": "Hogarth summons police after the confrontation; the precise medical outcome is unconfirmed here.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-inez",
+        "jj2-ryback",
+        "jj-jeri"
+      ]
+    },
+    {
+      "id": "jj2e12-meeting",
+      "type": "encounter",
+      "name": "Jessica confronts Alisa at Trish's apartment",
+      "description": "Jessica cannot bring herself to kill her mother.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj-trish-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-alisa"
+      ]
+    },
+    {
+      "id": "jj2e12-abduction",
+      "type": "abduction",
+      "name": "Alisa takes Jessica away",
+      "description": "She incapacitates Jessica before leaving.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj-trish-home",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj-jessica"
+      ]
+    }
+  ]
+}

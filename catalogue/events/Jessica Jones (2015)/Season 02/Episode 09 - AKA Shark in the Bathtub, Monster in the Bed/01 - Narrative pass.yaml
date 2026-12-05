@@ -1,0 +1,116 @@
+{
+  "events": [
+    {
+      "id": "jj2e09-pursuit",
+      "type": "combat",
+      "name": "Alisa pursues Cheng",
+      "description": "Jessica stops her from killing him and restrains Cheng.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj-jessica",
+        "jj2-cheng"
+      ]
+    },
+    {
+      "id": "jj2e09-healing",
+      "type": "deception",
+      "name": "Ryback pretends to treat Hogarth",
+      "description": "Hogarth believes the attempted treatment may help; no actual cure is established.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-ryback",
+        "jj-jeri"
+      ]
+    },
+    {
+      "id": "jj2e09-quit",
+      "type": "resignation",
+      "name": "Trish quits her radio show during a broadcast",
+      "description": "She criticises its direction and subsequently receives a television opportunity.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e09-depletion",
+      "type": "discovery",
+      "name": "Trish discovers her enhancer is depleted",
+      "description": "She can no longer rely on the inhaler.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-inhaler"
+      ]
+    },
+    {
+      "id": "jj2e09-vido",
+      "type": "request",
+      "name": "Oscar asks Jessica to help recover Vido",
+      "description": "He reports that Vido's mother has taken him away.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-oscar",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e09-rescue",
+      "type": "rescue",
+      "name": "Jessica and Alisa help recover Vido",
+      "description": "Their cooperation enables them to return the child to Oscar.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-alisa",
+        "jj2-vido"
+      ]
+    },
+    {
+      "id": "jj2e09-cheng",
+      "type": "release",
+      "name": "Jessica frees Cheng",
+      "description": "She refuses Alisa's proposal to kill him.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-cheng"
+      ]
+    },
+    {
+      "id": "jj2e09-arrest",
+      "type": "arrest",
+      "name": "Alisa surrenders to police",
+      "description": "She is confronted while pursuing Cheng.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa"
+      ]
+    }
+  ]
+}

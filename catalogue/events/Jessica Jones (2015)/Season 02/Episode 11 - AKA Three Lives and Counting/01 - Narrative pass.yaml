@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "jj2e11-concealment",
+      "type": "deception",
+      "name": "Jessica conceals the circumstances of Holiday's death",
+      "description": "She leaves the scene in a manner intended to mislead investigators.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e11-visions",
+      "type": "experience",
+      "name": "Jessica experiences hallucinations of Kilgrave",
+      "description": "The subjective episodes reflect her response to recent deaths; Kilgrave's physical presence is not established.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e11-malcolm",
+      "type": "attack",
+      "name": "Trish restrains Malcolm",
+      "description": "She takes control of their investigation and pursues Malus.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-malcolm"
+      ]
+    },
+    {
+      "id": "jj2e11-request",
+      "type": "coercion",
+      "name": "Trish demands experimental treatment from Malus",
+      "description": "She wants abilities comparable to Jessica's.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-malus"
+      ]
+    },
+    {
+      "id": "jj2e11-split",
+      "type": "separation",
+      "name": "Jessica and Malcolm end their working arrangement",
+      "description": "Their disagreement follows his involvement in Trish's actions.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm"
+      ]
+    },
+    {
+      "id": "jj2e11-procedure",
+      "type": "experiment",
+      "name": "Malus begins treating Trish at IGH",
+      "description": "He attempts to induce physical enhancement.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj2-malus",
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e11-interrupt",
+      "type": "rescue",
+      "name": "Jessica interrupts Trish's procedure",
+      "description": "She removes Trish and refuses to kill Malus.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj2-malus"
+      ]
+    },
+    {
+      "id": "jj2e11-malus-death",
+      "type": "death",
+      "name": "Malus dies at the laboratory",
+      "description": "The scientist destroys the facility with himself inside.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj2-malus"
+      ]
+    },
+    {
+      "id": "jj2e11-hospital",
+      "type": "treatment",
+      "name": "Trish is hospitalised",
+      "description": "Jessica seeks medical treatment for the effects of the experiment.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e11-escape",
+      "type": "escape",
+      "name": "Alisa escapes confinement after learning of Malus's death",
+      "description": "She kills a guard and leaves custody.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "events": [
+    {
+      "id": "jj2e02-koz-death",
+      "type": "death",
+      "name": "Kozlov has died",
+      "description": "Jessica learns of his reported accidental death while investigating IGH.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "jj-kozlov"
+      ]
+    },
+    {
+      "id": "jj2e02-visit",
+      "type": "investigation",
+      "name": "Jessica visits Kozlov's home",
+      "description": "She hears suspicions concerning Simpson's involvement.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e02-malcolm",
+      "type": "agreement",
+      "name": "Trish enlists Malcolm's help",
+      "description": "She seeks to investigate IGH without relying on Jessica.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-malcolm"
+      ]
+    },
+    {
+      "id": "jj2e02-tatum",
+      "type": "confrontation",
+      "name": "Trish confronts Tatum over his conduct during her childhood",
+      "description": "She seeks access to hospital records and threatens to disclose his earlier abuse.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-tatum"
+      ]
+    },
+    {
+      "id": "jj2e02-simpson",
+      "type": "encounter",
+      "name": "Simpson explains why he is following Trish",
+      "description": "He claims another IGH patient is killing people connected with the experiments.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-simpson",
+        "jj-trish",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e02-simpson-death",
+      "type": "death",
+      "name": "Simpson is killed during the confrontation",
+      "description": "Jessica and Trish survive the attack; Alisa is subsequently identified as the assailant.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-simpson",
+        "jj2-alisa"
+      ]
+    },
+    {
+      "id": "jj2e02-inhaler",
+      "type": "retrieval",
+      "name": "Trish retains Simpson's inhaler",
+      "description": "She obtains the performance-enhancing device following his death.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-inhaler"
+      ]
+    }
+  ]
+}

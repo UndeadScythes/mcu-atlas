@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "jj2e10-deal",
+      "type": "agreement",
+      "name": "Hogarth negotiates a proposed plea arrangement for Alisa",
+      "description": "Alisa agrees to provide information about Malus if Jessica can ensure his safety.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj2-alisa",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e10-withdrawal",
+      "type": "experience",
+      "name": "Trish experiences withdrawal during a television audition",
+      "description": "Her search for an alternative way to gain abilities intensifies.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e10-disclosure",
+      "type": "disclosure",
+      "name": "Jessica tells Trish and Malcolm about Malus",
+      "description": "She asks them not to interfere.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj-malcolm"
+      ]
+    },
+    {
+      "id": "jj2e10-malus",
+      "type": "agreement",
+      "name": "Jessica arranges for Malus to leave the country",
+      "description": "Oscar assists with obtaining new documents.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-malus",
+        "jj2-oscar"
+      ]
+    },
+    {
+      "id": "jj2e10-fraud",
+      "type": "disclosure",
+      "name": "Malus denies ever treating Ryback",
+      "description": "Jessica passes the information on to Hogarth.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-malus",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e10-robbery",
+      "type": "theft",
+      "name": "Green and Ryback steal Hogarth's property",
+      "description": "Hogarth discovers that the supposed treatment was part of a deception.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-inez",
+        "jj2-ryback"
+      ]
+    },
+    {
+      "id": "jj2e10-guard",
+      "type": "investigation",
+      "name": "Jessica investigates Holiday's abuse of inmates",
+      "description": "She obtains evidence of earlier deaths and his mistreatment of Alisa.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-holiday"
+      ]
+    },
+    {
+      "id": "jj2e10-holiday-death",
+      "type": "death",
+      "name": "Jessica accidentally kills Holiday",
+      "description": "She defends herself when Holiday attacks.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-holiday"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "events": [
+    {
+      "id": "jj2e07-crash",
+      "type": "accident",
+      "name": "The Jones family suffers a road accident",
+      "description": "Jessica and Alisa survive the initial accident while Brian and Phillip are killed.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-alisa",
+        "jj2-brian",
+        "jj2-phillip"
+      ]
+    },
+    {
+      "id": "jj2e07-brian-death",
+      "type": "death",
+      "name": "Brian Jones dies in the accident",
+      "description": "Jessica's father does not survive the crash.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj2-brian"
+      ],
+      "partOf": [
+        "jj2e07-crash"
+      ]
+    },
+    {
+      "id": "jj2e07-phillip-death",
+      "type": "death",
+      "name": "Phillip Jones dies in the accident",
+      "description": "Jessica's brother does not survive the crash.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj2-phillip"
+      ],
+      "partOf": [
+        "jj2e07-crash"
+      ]
+    },
+    {
+      "id": "jj2e07-transfer",
+      "type": "transfer",
+      "name": "Hansen transfers Jessica and Alisa to IGH",
+      "description": "They are taken for experimental medical intervention.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj2-hansen",
+        "jj-jessica",
+        "jj2-alisa"
+      ],
+      "follows": [
+        "jj2e07-crash"
+      ]
+    },
+    {
+      "id": "jj2e07-j-treatment",
+      "type": "treatment",
+      "name": "Jessica receives experimental treatment",
+      "description": "The procedure saves her and she is later returned to the hospital.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-malus"
+      ],
+      "follows": [
+        "jj2e07-transfer"
+      ]
+    },
+    {
+      "id": "jj2e07-a-treatment",
+      "type": "treatment",
+      "name": "Alisa undergoes prolonged treatment",
+      "description": "Her recovery is accompanied by changes in appearance, strength and emotional regulation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj2-malus"
+      ],
+      "follows": [
+        "jj2e07-transfer"
+      ]
+    },
+    {
+      "id": "jj2e07-pop-career",
+      "type": "performance",
+      "name": "Trish pursues a pop music career",
+      "description": "Her performances include I Want Your Cray Cray during a difficult period in her life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-cray-cray"
+      ]
+    },
+    {
+      "id": "jj2e07-escape",
+      "type": "escape",
+      "name": "Alisa escapes the laboratory",
+      "description": "She kills a nurse and injures Green while attempting to find Jessica.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj2-inez"
+      ]
+    },
+    {
+      "id": "jj2e07-stirling-death",
+      "type": "death",
+      "name": "Alisa kills Stirling Adams",
+      "description": "She interprets his conduct towards Jessica as exploitative and attacks him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj2-stirling"
+      ]
+    },
+    {
+      "id": "jj2e07-return",
+      "type": "return",
+      "name": "Alisa returns to Malus",
+      "description": "He promises to help her manage the effects of the procedure.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj2-malus"
+      ]
+    },
+    {
+      "id": "jj2e07-reconnect",
+      "type": "assistance",
+      "name": "Jessica reconnects with Trish",
+      "description": "Following Stirling's death she helps her foster sister address her substance use.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e07-sedation",
+      "type": "confrontation",
+      "name": "Jessica confronts Alisa about her past",
+      "description": "The present-day confrontation ends when Malus sedates Jessica.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-malus-house",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-alisa",
+        "jj2-malus"
+      ]
+    }
+  ]
+}

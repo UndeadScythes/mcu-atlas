@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "id": "jj2e06-vigilante",
+      "type": "activity",
+      "name": "Trish seeks out confrontations while using the enhancer",
+      "description": "Her drug use begins interfering with ordinary life.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-inhaler"
+      ]
+    },
+    {
+      "id": "jj2e06-footage",
+      "type": "discovery",
+      "name": "Jessica reviews footage of Malus and Alisa",
+      "description": "The recording reveals Malus sedating his companion.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e06-university",
+      "type": "investigation",
+      "name": "Malcolm investigates Malus's university connections",
+      "description": "The inquiry identifies the financial support of Ambrose.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm"
+      ]
+    },
+    {
+      "id": "jj2e06-account",
+      "type": "disclosure",
+      "name": "Ambrose describes Malus's treatment of Eric",
+      "description": "He reports that the experimental procedure saved his son's life.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-justis",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e06-location",
+      "type": "disclosure",
+      "name": "Jessica obtains Malus's address",
+      "description": "She uses the Ambrose connection to identify his whereabouts.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-justis",
+        "jj2-eric"
+      ]
+    },
+    {
+      "id": "jj2e06-healing-claim",
+      "type": "disclosure",
+      "name": "Green claims Ryback can heal people",
+      "description": "Hogarth sees a possible treatment for her illness; the claim is not established.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-inez",
+        "jj-jeri"
+      ]
+    },
+    {
+      "id": "jj2e06-mother",
+      "type": "disclosure",
+      "name": "Alisa identifies herself as Jessica's mother",
+      "description": "Jessica locates the pair and learns that the woman claims to be Alisa Jones.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-malus-house",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj-jessica",
+        "jj2-malus"
+      ]
+    }
+  ]
+}

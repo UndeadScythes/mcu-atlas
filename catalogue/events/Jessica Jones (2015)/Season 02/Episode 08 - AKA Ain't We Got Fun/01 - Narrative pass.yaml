@@ -1,0 +1,119 @@
+{
+  "events": [
+    {
+      "id": "jj2e08-relationship",
+      "type": "encounter",
+      "name": "Trish and Malcolm become intimate",
+      "description": "Malcolm recognises that Trish's use of the enhancer has become problematic.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-malcolm"
+      ]
+    },
+    {
+      "id": "jj2e08-blackmail",
+      "type": "investigation",
+      "name": "Malcolm obtains leverage against Hogarth's partners",
+      "description": "He investigates Benowitz and Chao and obtains incriminating material.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj2-benowitz",
+        "jj2-board-evidence"
+      ]
+    },
+    {
+      "id": "jj2e08-assault",
+      "type": "attack",
+      "name": "Malcolm is assaulted",
+      "description": "Trish intervenes to help him.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e08-drug",
+      "type": "administration",
+      "name": "Trish gives Malcolm the enhancer",
+      "description": "The effects distress him and he leaves.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-malcolm",
+        "jj2-inhaler"
+      ]
+    },
+    {
+      "id": "jj2e08-ryback",
+      "type": "agreement",
+      "name": "Hogarth takes Ryback as a client",
+      "description": "She hopes his claimed ability will treat her illness.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj2-ryback"
+      ]
+    },
+    {
+      "id": "jj2e08-flight",
+      "type": "escape",
+      "name": "Malus flees his home",
+      "description": "Jessica contacts the authorities.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-malus-house",
+      "evidence": "observed",
+      "participants": [
+        "jj2-malus",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e08-stay",
+      "type": "decision",
+      "name": "Alisa chooses to remain with Jessica",
+      "description": "She hopes to restore their relationship.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-malus-house",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e08-attack",
+      "type": "attack",
+      "name": "Cheng attacks Jessica's apartment",
+      "description": "Jessica is injured while Alisa is present.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj2-cheng",
+        "jj-jessica",
+        "jj2-alisa"
+      ]
+    }
+  ]
+}

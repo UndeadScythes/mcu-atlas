@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "id": "jj2e03-diagnosis",
+      "type": "diagnosis",
+      "name": "Hogarth learns she has ALS",
+      "description": "The diagnosis affects her plans and relationship with the firm.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri"
+      ]
+    },
+    {
+      "id": "jj2e03-buyout",
+      "type": "proposal",
+      "name": "Hogarth's partners seek to buy her out",
+      "description": "Benowitz and Chao invoke their contractual arrangement.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj2-benowitz",
+        "jj2-chao"
+      ]
+    },
+    {
+      "id": "jj2e03-retainer",
+      "type": "agreement",
+      "name": "Hogarth hires Jessica to investigate her partners",
+      "description": "She seeks leverage to protect her position.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e03-eviction",
+      "type": "notice",
+      "name": "Oscar serves Jessica with an eviction notice",
+      "description": "He objects to the risks associated with her activities.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj2-oscar",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e03-hansen-lead",
+      "type": "discovery",
+      "name": "Jessica identifies Leslie Hansen's connection to IGH",
+      "description": "The abandoned laboratory supplies a lead to the physician.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-igh-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e03-remains",
+      "type": "discovery",
+      "name": "Jessica and Trish discover human remains",
+      "description": "They investigate Hansen's former residence.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e03-appeal",
+      "type": "communication",
+      "name": "Trish appeals for information about Hansen",
+      "description": "A woman responds claiming Hansen's identity.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj2e03-false-name",
+      "type": "deception",
+      "name": "Alisa poses as Leslie Hansen",
+      "description": "She tells Jessica about IGH's intervention after the accident, then escapes using enhanced strength.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e03-identify",
+      "type": "identification",
+      "name": "Testing identifies the remains as Hansen",
+      "description": "The finding disproves the woman's claimed identity.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed"
+    }
+  ]
+}

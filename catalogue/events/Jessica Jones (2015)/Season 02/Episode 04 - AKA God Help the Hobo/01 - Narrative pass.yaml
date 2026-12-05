@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "id": "jj2e04-cheng-break",
+      "type": "separation",
+      "name": "Cheng dismisses Hogarth as his lawyer",
+      "description": "He seeks to pursue his dispute with Jessica independently.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-cheng",
+        "jj-jeri"
+      ]
+    },
+    {
+      "id": "jj2e04-offer",
+      "type": "offer",
+      "name": "Cheng offers Malcolm employment",
+      "description": "Malcolm initially chooses to remain with Jessica.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-cheng",
+        "jj-malcolm"
+      ]
+    },
+    {
+      "id": "jj2e04-files",
+      "type": "retrieval",
+      "name": "Jessica obtains IGH patient records",
+      "description": "Pressure on Tatum yields information connecting Coleman, Jessica and Green.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj2-igh-files"
+      ]
+    },
+    {
+      "id": "jj2e04-inez",
+      "type": "encounter",
+      "name": "Jessica and Trish locate Green",
+      "description": "Green describes her former nursing work and an attack by an enhanced woman.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj2-inez"
+      ]
+    },
+    {
+      "id": "jj2e04-theft",
+      "type": "attempt",
+      "name": "Cheng sends Spanos to steal Jessica's research",
+      "description": "Spanos enters her office without authorisation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj2-nick"
+      ]
+    },
+    {
+      "id": "jj2e04-nick-death",
+      "type": "death",
+      "name": "Alisa kills Spanos",
+      "description": "Jessica subsequently discovers the killing at her office.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj2-nick"
+      ]
+    },
+    {
+      "id": "jj2e04-arrest",
+      "type": "arrest",
+      "name": "Police arrest Jessica",
+      "description": "She is suspected of the investigator's death.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj2e04-trish",
+      "type": "arrest",
+      "name": "Trish is arrested while trying to intervene",
+      "description": "Her use of the inhaler contributes to her behaviour.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-inhaler"
+      ]
+    },
+    {
+      "id": "jj2e04-protect",
+      "type": "rescue",
+      "name": "Malcolm takes Green to safety",
+      "description": "He helps her avoid the person pursuing IGH witnesses.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj2-inez"
+      ]
+    }
+  ]
+}

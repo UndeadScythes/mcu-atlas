@@ -4,14 +4,17 @@
       "id": "jj1e11-hospital",
       "type": "recovery",
       "name": "Jessica awakens after the childhood crash",
-      "description": "She is told that her family did not survive; this is her knowledge at the time, not verified death records for each family member.",
+      "description": "Jessica awakens in hospital and is told that her family did not survive. Season two establishes that Brian and Phillip died but Alisa survived and was receiving extensive IGH treatment. This occurrence preserves Jessica's earlier understanding.",
       "participants": [
         "jj-jessica"
       ],
       "universe": "sacred",
       "location": "unknown",
       "time": "unknown",
-      "evidence": "observed"
+      "evidence": "observed",
+      "follows": [
+        "jj2e07-j-treatment"
+      ]
     },
     {
       "id": "jj1e11-foster",

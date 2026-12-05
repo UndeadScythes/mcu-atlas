@@ -86,3 +86,7 @@ Initial pass: 92 events, 21 new entities, 8/8 episodes; four existing records en
 ## The Punisher season 1 coverage update
 
 Initial pass: 124 events, 42 entities, 13/13 episodes; three existing records enriched. Next: Jessica Jones season 2. No scope extension.
+
+## Jessica Jones season 2 coverage update
+
+Initial pass: 112 events, 35 entities, 13/13 episodes. Three existing records enriched. Next: Luke Cage season 2. No scope extension.

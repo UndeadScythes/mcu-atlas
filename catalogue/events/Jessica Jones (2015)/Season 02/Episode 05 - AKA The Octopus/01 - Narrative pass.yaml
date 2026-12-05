@@ -1,0 +1,106 @@
+{
+  "events": [
+    {
+      "id": "jj2e05-release",
+      "type": "release",
+      "name": "Costa releases Jessica",
+      "description": "Jessica gives an account of her investigation and agrees to keep him informed.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-costa",
+        "jj-jeri"
+      ]
+    },
+    {
+      "id": "jj2e05-proposal",
+      "type": "proposal",
+      "name": "Griffin proposes to Trish",
+      "description": "Trish declines despite her mother's encouragement.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-griffin",
+        "jj-trish",
+        "jj-dorothy"
+      ]
+    },
+    {
+      "id": "jj2e05-drug",
+      "type": "administration",
+      "name": "Trish uses the inhaler again",
+      "description": "She returns to the drug despite experiencing adverse effects.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-inhaler"
+      ]
+    },
+    {
+      "id": "jj2e05-shelter",
+      "type": "agreement",
+      "name": "Hogarth provides shelter to Green",
+      "description": "Malcolm brings Green to Hogarth for protection.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jeri",
+        "jj2-inez"
+      ]
+    },
+    {
+      "id": "jj2e05-kawecki",
+      "type": "interview",
+      "name": "Jessica interviews Kawecki",
+      "description": "His recollections help her identify an IGH physician with an interest in octopuses.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-kawecki"
+      ]
+    },
+    {
+      "id": "jj2e05-recognition",
+      "type": "discovery",
+      "name": "Jessica recognises Malus at the aquarium",
+      "description": "Seeing him evokes a recollection from her treatment.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-aquarium",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-malus"
+      ]
+    },
+    {
+      "id": "jj2e05-escape",
+      "type": "escape",
+      "name": "Alisa and Malus evade Jessica",
+      "description": "Alisa damages the aquarium enclosure to interrupt the pursuit.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "jj2-aquarium",
+      "evidence": "observed",
+      "participants": [
+        "jj2-alisa",
+        "jj2-malus",
+        "jj-jessica"
+      ]
+    }
+  ]
+}

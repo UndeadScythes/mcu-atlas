@@ -1,0 +1,128 @@
+{
+  "events": [
+    {
+      "id": "lc2e08-precinct",
+      "type": "journey",
+      "name": "Luke brings Mariah and Tilda to the precinct",
+      "description": "Misty is acting in command because her resignation was not finalised.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-mariah",
+        "lc2-t",
+        "lc-misty"
+      ]
+    },
+    {
+      "id": "lc2e08-suspicion",
+      "type": "inference",
+      "name": "Misty suspects Shades in the deaths",
+      "description": "She has not yet established evidence sufficient to prove his responsibility.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "reported",
+      "participants": [
+        "lc-misty",
+        "lc-shades",
+        "lc2-cj",
+        "lc2-r"
+      ]
+    },
+    {
+      "id": "lc2e08-escape",
+      "type": "rescue",
+      "name": "Luke protects Mariah and Tilda outside the precinct",
+      "description": "McIver's associates attack them and Luke helps them get away.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-mariah",
+        "lc2-t"
+      ]
+    },
+    {
+      "id": "lc2e08-warrant",
+      "type": "investigation",
+      "name": "Police search Harlem's Paradise",
+      "description": "Misty obtains a warrant but does not uncover incriminating material.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc-paradise",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "lc-paradise"
+      ]
+    },
+    {
+      "id": "lc2e08-church",
+      "type": "rescue",
+      "name": "Luke protects his father at church",
+      "description": "McIver's associates threaten the congregation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-church",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-j",
+        "lc2-church"
+      ]
+    },
+    {
+      "id": "lc2e08-adoption",
+      "type": "account",
+      "name": "Mariah explains Tilda's separation from her",
+      "description": "She recounts Mabel's role in arranging for Tilda to be raised by relatives.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-t",
+        "lc-mabel"
+      ]
+    },
+    {
+      "id": "lc2e08-attack",
+      "type": "rescue",
+      "name": "Misty and Tyler intervene in an attack",
+      "description": "Luke and James arrive and the group seeks further assistance.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "lc2-ty",
+        "lc-mariah",
+        "lc2-t",
+        "jj-luke",
+        "lc2-j"
+      ]
+    },
+    {
+      "id": "lc2e08-rand",
+      "type": "request",
+      "name": "Luke asks Misty to contact Danny Rand",
+      "description": "He seeks additional protection for the group.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-misty",
+        "if-danny"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "events": [
+    {
+      "id": "lc2e10-team",
+      "type": "agreement",
+      "name": "Danny joins Luke's investigation",
+      "description": "They work together to find McIver and Tilda.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "lc2e10-lead",
+      "type": "communication",
+      "name": "Turk provides a lead",
+      "description": "His information directs Luke and Danny to a cultivation facility.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-turk",
+        "jj-luke",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "lc2e10-warehouse",
+      "type": "combat",
+      "name": "Luke and Danny raid the nightshade facility",
+      "description": "They confront McIver's associates and destroy the facility without locating him or Tilda.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "if-danny",
+        "lc2-lab"
+      ]
+    },
+    {
+      "id": "lc2e10-arrest",
+      "type": "arrest",
+      "name": "Police arrest Tyler",
+      "description": "Misty and Ridley uncover her disclosure of the group's location.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "lc-ridley",
+        "lc2-ty"
+      ]
+    },
+    {
+      "id": "lc2e10-return-assets",
+      "type": "transfer",
+      "name": "Mariah regains her financial holdings",
+      "description": "The coerced transfer is reversed and she retakes the nightclub.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-pir",
+        "lc2-bm",
+        "lc-paradise"
+      ]
+    },
+    {
+      "id": "lc2e10-restaurant",
+      "type": "attack",
+      "name": "Mariah orders violence at the Mackintosh restaurant",
+      "description": "The attack targets McIver's relatives and associates.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-rest",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-an",
+        "lc2-ing",
+        "lc2-rest"
+      ]
+    },
+    {
+      "id": "lc2e10-anansi",
+      "type": "death",
+      "name": "Mariah kills Anansi",
+      "description": "The killing is intended as a message to McIver.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-rest",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-an",
+        "lc2-rest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "id": "lc2e12-coalition",
+      "type": "agreement",
+      "name": "Mariah leads a coalition of criminal leaders",
+      "description": "She promises to neutralise McIver.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e12-refinery",
+      "type": "attack",
+      "name": "McIver and Luke stop drug production",
+      "description": "McIver wants the evidence destroyed, but Luke refuses.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "lc2e12-withdraw",
+      "type": "decision",
+      "name": "Luke withdraws his protection of Mariah",
+      "description": "He tells her he will no longer act as her protector.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e12-concert",
+      "type": "planning",
+      "name": "Mariah announces a free concert",
+      "description": "She anticipates that Luke will intervene to protect the attendees.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc-paradise",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "lc2e12-alliance",
+      "type": "agreement",
+      "name": "Tilda offers to assist McIver",
+      "description": "She provides access information and a final nightshade preparation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-t",
+        "lc2-bm",
+        "lc-paradise"
+      ]
+    },
+    {
+      "id": "lc2e12-testimony",
+      "type": "account",
+      "name": "Shades provides information to police",
+      "description": "Investigators still require evidence linking Mariah to Anansi's killing.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc-misty",
+        "lc-mariah",
+        "lc2-an"
+      ]
+    },
+    {
+      "id": "lc2e12-concert-fight",
+      "type": "combat",
+      "name": "Luke and Misty stop McIver at the concert",
+      "description": "Luke refuses to kill McIver, who escapes.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc-paradise",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-misty",
+        "lc2-bm",
+        "lc-mariah",
+        "lc-shades",
+        "lc-paradise"
+      ]
+    },
+    {
+      "id": "lc2e12-mariah-arrest",
+      "type": "arrest",
+      "name": "Mariah is taken into custody",
+      "description": "The confrontation at the nightclub ends with her arrest.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc-misty"
+      ]
+    }
+  ]
+}

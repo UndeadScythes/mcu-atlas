@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "id": "lc2e06-refusal",
+      "type": "refusal",
+      "name": "Mariah declines to assist Ridenhour",
+      "description": "She does not cooperate with his investigation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-r"
+      ]
+    },
+    {
+      "id": "lc2e06-confession",
+      "type": "account",
+      "name": "Misty admits contemplating a false accusation",
+      "description": "She tells Ridenhour about her intention to frame Hamilton.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "lc2-r",
+        "lc2-ham"
+      ]
+    },
+    {
+      "id": "lc2e06-resign",
+      "type": "resignation",
+      "name": "Misty attempts to resign",
+      "description": "Ridenhour declines to punish her, but she decides to leave; resignation is not yet final.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "lc2-r"
+      ]
+    },
+    {
+      "id": "lc2e06-hide",
+      "type": "concealment",
+      "name": "Luke hides with Piranha",
+      "description": "He protects the broker while McIver's associates search for him.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-pir"
+      ]
+    },
+    {
+      "id": "lc2e06-church",
+      "type": "journey",
+      "name": "Luke brings Piranha to his father's church",
+      "description": "He seeks sanctuary for the broker.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-church",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-pir",
+        "lc2-j",
+        "lc2-church"
+      ]
+    },
+    {
+      "id": "lc2e06-prison",
+      "type": "recollection",
+      "name": "Shades and Comanche recall their prison relationship",
+      "description": "They discuss their past and Comanche advocates replacing Mariah.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc2-cj",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e06-revenge",
+      "type": "planning",
+      "name": "Mariah and Shades discuss retaliation",
+      "description": "They consider targeting McIver's associates at the restaurant.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc-mariah",
+        "lc2-rest"
+      ]
+    },
+    {
+      "id": "lc2e06-river",
+      "type": "combat",
+      "name": "McIver incapacitates Luke and throws him into water",
+      "description": "Luke is temporarily unable to move.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "jj-luke"
+      ]
+    }
+  ]
+}

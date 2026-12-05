@@ -1,0 +1,187 @@
+{
+  "events": [
+    {
+      "id": "lc2e07-recovery",
+      "type": "recovery",
+      "name": "Luke survives the river encounter",
+      "description": "His paralysis subsides and he returns to the church.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke"
+      ],
+      "follows": [
+        "lc2e06-river"
+      ]
+    },
+    {
+      "id": "lc2e07-missing",
+      "type": "discovery",
+      "name": "Luke finds Piranha missing",
+      "description": "The broker is no longer at the church.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-church",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-pir",
+        "lc2-church"
+      ]
+    },
+    {
+      "id": "lc2e07-informant",
+      "type": "disclosure",
+      "name": "Ridenhour tells Misty about his informant",
+      "description": "He tries to persuade her to return to duty.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-r",
+        "lc-misty"
+      ]
+    },
+    {
+      "id": "lc2e07-assets",
+      "type": "coercion",
+      "name": "McIver obtains control of Mariah's assets",
+      "description": "He forces Piranha to transfer control of the financial holdings.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc2-pir",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e07-piranha",
+      "type": "death",
+      "name": "McIver kills Piranha",
+      "description": "The broker is killed after the coerced transfer.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc2-pir"
+      ],
+      "follows": [
+        "lc2e07-assets"
+      ]
+    },
+    {
+      "id": "lc2e07-find",
+      "type": "discovery",
+      "name": "Luke and Misty locate Piranha's remains",
+      "description": "Their search confirms the broker's fate.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-misty",
+        "lc2-pir"
+      ]
+    },
+    {
+      "id": "lc2e07-ridenhour",
+      "type": "death",
+      "name": "Comanche kills Ridenhour",
+      "description": "The informant's secret relationship with the captain is exposed to Shades.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-cj",
+        "lc2-r",
+        "lc-shades"
+      ]
+    },
+    {
+      "id": "lc2e07-comanche",
+      "type": "death",
+      "name": "Shades kills Comanche",
+      "description": "He then presents a misleading account of the confrontation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc2-cj"
+      ]
+    },
+    {
+      "id": "lc2e07-cover",
+      "type": "deception",
+      "name": "Shades stages the aftermath",
+      "description": "He attempts to attribute Comanche's death to Ridenhour.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc2-cj",
+        "lc2-r"
+      ]
+    },
+    {
+      "id": "lc2e07-fire",
+      "type": "attack",
+      "name": "McIver traps Mariah and Tilda in a burning house",
+      "description": "He seeks revenge for his mother's death.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc-mariah",
+        "lc2-t"
+      ]
+    },
+    {
+      "id": "lc2e07-club",
+      "type": "acquisition",
+      "name": "McIver takes control of Harlem's Paradise",
+      "description": "He asserts his family's claim over the nightclub.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc-paradise",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc-paradise"
+      ]
+    },
+    {
+      "id": "lc2e07-rescue",
+      "type": "rescue",
+      "name": "Luke saves Mariah and Tilda",
+      "description": "He removes them from the fire.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-mariah",
+        "lc2-t"
+      ],
+      "follows": [
+        "lc2e07-fire"
+      ]
+    }
+  ]
+}

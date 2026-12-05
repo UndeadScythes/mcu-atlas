@@ -1,0 +1,134 @@
+{
+  "events": [
+    {
+      "id": "lc2e03-treatment",
+      "type": "treatment",
+      "name": "Claire attends to the injured Hamilton",
+      "description": "She responds to Luke's call and objects to the severity of his actions.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "lc2-ham",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "lc2e03-departure",
+      "type": "release",
+      "name": "Misty permits Luke to leave the apartment",
+      "description": "Other detectives question her handling of the incident.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "jj-luke",
+        "lc2-ty",
+        "lc2-ba"
+      ]
+    },
+    {
+      "id": "lc2e03-reprimand",
+      "type": "discussion",
+      "name": "Ridenhour reprimands Misty",
+      "description": "Her handling of the incident attracts criticism within the department.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-r",
+        "lc-misty"
+      ]
+    },
+    {
+      "id": "lc2e03-training",
+      "type": "training",
+      "name": "Misty trains with Colleen",
+      "description": "She practises fighting following the loss of her arm.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "lc2e03-offer",
+      "type": "negotiation",
+      "name": "McIver offers to purchase Mariah's business",
+      "description": "Shades encounters him while seeking Garrison.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc-shades",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e03-fight-recording",
+      "type": "combat",
+      "name": "Luke confronts McIver's associates",
+      "description": "McIver records the confrontation to study Luke's abilities.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e03-father",
+      "type": "encounter",
+      "name": "Claire visits James Lucas",
+      "description": "She seeks help addressing Luke's increasingly aggressive behaviour.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "lc2-j"
+      ]
+    },
+    {
+      "id": "lc2e03-break",
+      "type": "separation",
+      "name": "Claire asks Luke to leave",
+      "description": "Their dispute over his conduct escalates.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "lc2e03-ambush",
+      "type": "attack",
+      "name": "McIver ambushes Luke",
+      "description": "He confronts Luke after the dispute with Claire.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "jj-luke"
+      ]
+    }
+  ]
+}

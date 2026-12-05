@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "id": "lc2e02-ingredients",
+      "type": "acquisition",
+      "name": "McIver obtains ingredients from Tilda",
+      "description": "He seeks materials for a preparation supporting his recovery and strength.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-shop",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc2-t",
+        "lc2-shop"
+      ]
+    },
+    {
+      "id": "lc2e02-reunion",
+      "type": "proposal",
+      "name": "Mariah approaches her daughter",
+      "description": "She seeks a public reconciliation as part of her move toward legitimate business.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-t"
+      ]
+    },
+    {
+      "id": "lc2e02-bail",
+      "type": "release",
+      "name": "Gomez is released on bail",
+      "description": "Mariah arranges his release to facilitate negotiations.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-g",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e02-gomez-death",
+      "type": "death",
+      "name": "Shades kills Gomez",
+      "description": "Their business negotiations fail.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc2-g"
+      ]
+    },
+    {
+      "id": "lc2e02-shoulder",
+      "type": "injury",
+      "name": "Hamilton injures Luke's shoulder",
+      "description": "Luke's resistant skin does not prevent injury from the impact.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-ham"
+      ]
+    },
+    {
+      "id": "lc2e02-reconnect",
+      "type": "agreement",
+      "name": "Tilda gives Mariah another chance",
+      "description": "She agrees to renew contact with her mother.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-t"
+      ]
+    },
+    {
+      "id": "lc2e02-beating",
+      "type": "combat",
+      "name": "Luke intervenes in domestic abuse",
+      "description": "He discovers Hamilton assaulting his family and inflicts severe injuries on him.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-ham"
+      ]
+    }
+  ]
+}

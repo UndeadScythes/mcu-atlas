@@ -90,3 +90,7 @@ Initial pass: 124 events, 42 entities, 13/13 episodes; three existing records en
 ## Jessica Jones season 2 coverage update
 
 Initial pass: 112 events, 35 entities, 13/13 episodes. Three existing records enriched. Next: Luke Cage season 2. No scope extension.
+
+## Luke Cage season 2 coverage update
+
+Initial coarse pass: 121 events, 30 new entities, all 13 episodes; three existing characters enriched. Next: Iron Fist season 2. No scope extension.

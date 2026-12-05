@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "id": "lc2e05-settlement",
+      "type": "agreement",
+      "name": "Luke agrees to settle Hamilton's claim",
+      "description": "He seeks to avoid litigation and needs money for the settlement.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-ham"
+      ]
+    },
+    {
+      "id": "lc2e05-investment",
+      "type": "transaction",
+      "name": "Piranha invests Mariah's proceeds",
+      "description": "Funds from the sale are invested in Higgins's company.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-pir",
+        "lc-mariah",
+        "lc2-hig"
+      ]
+    },
+    {
+      "id": "lc2e05-merger",
+      "type": "coercion",
+      "name": "Mariah pressures Higgins into a merger",
+      "description": "The transaction increases the value of her investment.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-hig"
+      ]
+    },
+    {
+      "id": "lc2e05-center",
+      "type": "opening",
+      "name": "Mariah opens the Family First centre",
+      "description": "She invites Tilda to participate in the legitimate venture.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-center",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-t",
+        "lc2-center"
+      ]
+    },
+    {
+      "id": "lc2e05-party",
+      "type": "employment",
+      "name": "Piranha hires Luke for a party",
+      "description": "Luke accepts the paid appearance to address his financial obligations.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-pir",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "lc2e05-rescue",
+      "type": "rescue",
+      "name": "Luke protects Piranha from abduction",
+      "description": "McIver's associates try to seize the broker.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-pir"
+      ]
+    },
+    {
+      "id": "lc2e05-arm",
+      "type": "acquisition",
+      "name": "Misty receives a prosthetic arm",
+      "description": "Colleen and Danny facilitate the provision of the powered prosthesis.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if-colleen",
+        "if-danny",
+        "lc2-arm"
+      ]
+    },
+    {
+      "id": "lc2e05-body",
+      "type": "discovery",
+      "name": "Misty discovers Hamilton's body",
+      "description": "Her contemplated scheme to frame him is overtaken by his death.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "lc2-ham"
+      ]
+    },
+    {
+      "id": "lc2e05-heads",
+      "type": "discovery",
+      "name": "Mariah finds evidence of three killings at her centre",
+      "description": "The remains of Hamilton, Higgins and Jackson are presented as a threat.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-center",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-ham",
+        "lc2-hig",
+        "lc2-ray",
+        "lc2-center"
+      ]
+    }
+  ]
+}

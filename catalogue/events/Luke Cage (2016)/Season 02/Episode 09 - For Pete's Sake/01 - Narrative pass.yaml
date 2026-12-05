@@ -1,0 +1,157 @@
+{
+  "events": [
+    {
+      "id": "lc2e09-shelter",
+      "type": "journey",
+      "name": "The group shelters in an unfinished Rand property",
+      "description": "Misty arranges protection for Luke, James, Mariah and Tilda.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-safe",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "jj-luke",
+        "lc2-j",
+        "lc-mariah",
+        "lc2-t",
+        "lc2-safe"
+      ]
+    },
+    {
+      "id": "lc2e09-immunity",
+      "type": "agreement",
+      "name": "Mariah offers testimony against McIver",
+      "description": "She seeks immunity in return for cooperating with police.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc-misty",
+        "jj-luke",
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e09-command",
+      "type": "appointment",
+      "name": "Ridley assumes command of the precinct",
+      "description": "Misty returns to find Ridley in charge.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-ridley",
+        "lc-misty"
+      ]
+    },
+    {
+      "id": "lc2e09-murder-admission",
+      "type": "account",
+      "name": "Mariah admits killing Cornell",
+      "description": "Tilda confronts her after Luke tells her about the killing.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-t",
+        "lc-cornell",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "lc2e09-paternity",
+      "type": "account",
+      "name": "Mariah tells Tilda about her conception",
+      "description": "She identifies Pete Stokes as Tilda's biological father and describes his abuse.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-t",
+        "lc-pete"
+      ]
+    },
+    {
+      "id": "lc2e09-betrayal",
+      "type": "communication",
+      "name": "Tyler reveals the group's location",
+      "description": "She provides McIver with information about the refuge.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-ty",
+        "lc2-bm",
+        "lc2-safe"
+      ]
+    },
+    {
+      "id": "lc2e09-fight",
+      "type": "combat",
+      "name": "Luke defeats McIver at the refuge",
+      "description": "The shelter is compromised and Mariah escapes.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-safe",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-bm",
+        "lc-mariah",
+        "lc2-safe"
+      ]
+    },
+    {
+      "id": "lc2e09-capture",
+      "type": "capture",
+      "name": "Shades captures Anansi",
+      "description": "Mariah reunites with Shades following her escape.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc2-an",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e09-escape",
+      "type": "escape",
+      "name": "McIver escapes police custody",
+      "description": "He seeks out Tilda to treat his injuries.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc2-t"
+      ]
+    },
+    {
+      "id": "lc2e09-reconcile",
+      "type": "reconciliation",
+      "name": "Luke begins reconciling with James",
+      "description": "The immediate crisis brings father and son closer.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-j"
+      ]
+    }
+  ]
+}

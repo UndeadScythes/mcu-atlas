@@ -1,0 +1,105 @@
+{
+  "events": [
+    {
+      "id": "lc2e01-celebrity",
+      "type": "activity",
+      "name": "Griffith commercialises Luke's public profile",
+      "description": "Merchandise and a tracking application exploit Luke's growing fame.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-dw",
+        "jj-luke",
+        "lc2-app"
+      ]
+    },
+    {
+      "id": "lc2e01-drugs",
+      "type": "investigation",
+      "name": "Luke investigates drugs marketed in his name",
+      "description": "He seeks to stop distributors capitalising on his reputation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "lc2e01-release",
+      "type": "discovery",
+      "name": "Misty learns about overturned convictions",
+      "description": "Scarfe's corruption has resulted in former prisoners being released, motivating her return.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "lc-scarfe"
+      ]
+    },
+    {
+      "id": "lc2e01-buyers",
+      "type": "negotiation",
+      "name": "Potential buyers pursue Mariah's business",
+      "description": "Hamilton, Gomez and Garrison are competing prospective purchasers.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "lc2-ham",
+        "lc2-g",
+        "lc2-ng"
+      ]
+    },
+    {
+      "id": "lc2e01-gomez",
+      "type": "capture",
+      "name": "Luke delivers Gomez to Ridenhour",
+      "description": "Griffith helps connect Gomez to the drug distribution.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-g",
+        "lc2-r",
+        "lc2-dw"
+      ]
+    },
+    {
+      "id": "lc2e01-arrival",
+      "type": "journey",
+      "name": "McIver comes to Harlem",
+      "description": "He arrives from Jamaica to confront the Stokes family.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e01-garrison",
+      "type": "death",
+      "name": "McIver kills Garrison",
+      "description": "McIver displaces the existing gang leader and survives being shot.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc2-ng"
+      ]
+    }
+  ]
+}

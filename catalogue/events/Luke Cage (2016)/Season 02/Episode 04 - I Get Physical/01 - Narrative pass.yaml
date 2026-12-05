@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "id": "lc2e04-defeat",
+      "type": "combat",
+      "name": "McIver defeats Luke",
+      "description": "Luke loses consciousness during the confrontation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "jj-luke"
+      ],
+      "follows": [
+        "lc2e03-ambush"
+      ]
+    },
+    {
+      "id": "lc2e04-viral",
+      "type": "publication",
+      "name": "The recording of Luke's defeat circulates",
+      "description": "The video reaches Tilda, who recognises McIver.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-vid",
+        "lc2-t",
+        "jj-luke",
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e04-body",
+      "type": "discovery",
+      "name": "Luke and Misty discover Garrison's remains",
+      "description": "Their inquiry leads to information about McIver's family grievance.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-misty",
+        "lc2-ng"
+      ]
+    },
+    {
+      "id": "lc2e04-concussion",
+      "type": "treatment",
+      "name": "Tilda treats Luke's concussion",
+      "description": "Luke visits her shop during his investigation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-shop",
+      "evidence": "observed",
+      "participants": [
+        "lc2-t",
+        "jj-luke",
+        "lc2-shop"
+      ]
+    },
+    {
+      "id": "lc2e04-history",
+      "type": "account",
+      "name": "McIver tells Mariah about their families",
+      "description": "He connects his grievance to their predecessors' business relationship.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e04-restaurant",
+      "type": "investigation",
+      "name": "Shades follows McIver to a restaurant",
+      "description": "He identifies a location associated with McIver's allies.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc2-rest",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc2-bm",
+        "lc2-rest"
+      ]
+    },
+    {
+      "id": "lc2e04-informant",
+      "type": "communication",
+      "name": "Comanche secretly reports to Ridenhour",
+      "description": "His cooperation is concealed from Mariah and Shades.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-cj",
+        "lc2-r"
+      ]
+    },
+    {
+      "id": "lc2e04-donor",
+      "type": "journey",
+      "name": "Bobby leaves Harlem to help his daughter",
+      "description": "He intends to provide an organ donation; the outcome is not established here.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-bobby"
+      ]
+    },
+    {
+      "id": "lc2e04-lawsuit",
+      "type": "notification",
+      "name": "Luke is served legal papers",
+      "description": "The action follows his assault on Hamilton.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-ham"
+      ]
+    }
+  ]
+}

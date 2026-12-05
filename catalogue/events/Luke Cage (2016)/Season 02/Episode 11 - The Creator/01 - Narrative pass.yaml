@@ -1,0 +1,219 @@
+{
+  "events": [
+    {
+      "id": "lc2e11-vaccination",
+      "type": "experience",
+      "name": "Young McIver survives a harmful vaccination",
+      "description": "He is described as the only survivor among the affected children.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e11-business",
+      "type": "agreement",
+      "name": "Quincy McIver and Samuel Stokes enter business together",
+      "description": "The partnership precedes the family feud.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc2-q",
+        "lc2-bug"
+      ]
+    },
+    {
+      "id": "lc2e11-quincy",
+      "type": "death",
+      "name": "Quincy McIver dies after the partnership breaks down",
+      "description": "His death is connected to the dispute; exact circumstances require review.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc2-q",
+        "lc2-bug"
+      ]
+    },
+    {
+      "id": "lc2e11-buggy",
+      "type": "death",
+      "name": "Samuel Stokes dies during the family dispute",
+      "description": "The partnership's collapse is associated with both men's deaths.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bug",
+        "lc2-q"
+      ]
+    },
+    {
+      "id": "lc2e11-lawsuit",
+      "type": "legal-action",
+      "name": "Gwen pursues a claim against the Stokes family",
+      "description": "She seeks redress following Quincy's death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc2-gw",
+        "lc2-q",
+        "lc-mabel"
+      ]
+    },
+    {
+      "id": "lc2e11-fire",
+      "type": "attack",
+      "name": "Mabel retaliates against Gwen",
+      "description": "Gwen's home is burned in response to her legal action.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc-mabel",
+        "lc2-gw",
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e11-gwen",
+      "type": "death",
+      "name": "Gwen dies in the fire",
+      "description": "McIver survives the attack that kills his mother.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc2-gw",
+        "lc2-bm"
+      ],
+      "follows": [
+        "lc2e11-fire"
+      ]
+    },
+    {
+      "id": "lc2e11-pete",
+      "type": "injury",
+      "name": "Pete shoots young McIver",
+      "description": "McIver survives and receives a nightshade treatment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc-pete",
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e11-nightshade",
+      "type": "treatment",
+      "name": "Young McIver is treated with nightshade",
+      "description": "The intervention is credited with saving him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e11-treatment",
+      "type": "treatment",
+      "name": "Tilda treats McIver",
+      "description": "She warns that continued use is damaging his organs; he lets her go.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-t",
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e11-survivor",
+      "type": "discovery",
+      "name": "Luke finds Ingrid alive",
+      "description": "She declines to testify against Mariah.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-ing",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e11-morgue",
+      "type": "encounter",
+      "name": "Luke and McIver encounter one another at Anansi's remains",
+      "description": "They agree to resolve their conflict in a final confrontation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-bm",
+        "lc2-ing",
+        "lc2-an"
+      ]
+    },
+    {
+      "id": "lc2e11-heroin",
+      "type": "agreement",
+      "name": "Mariah enters the heroin trade",
+      "description": "She abandons an earlier Stokes family prohibition.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e11-break",
+      "type": "separation",
+      "name": "Shades ends his relationship with Mariah",
+      "description": "He confronts her over the killings and her changing conduct.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e11-surrender",
+      "type": "surrender",
+      "name": "Shades turns himself in to Misty",
+      "description": "He elects to cooperate with police.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc-misty"
+      ]
+    }
+  ]
+}

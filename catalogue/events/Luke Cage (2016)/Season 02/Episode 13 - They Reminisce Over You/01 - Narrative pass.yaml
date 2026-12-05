@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "id": "lc2e13-war",
+      "type": "conflict",
+      "name": "Rival criminal groups fight for Harlem",
+      "description": "Mariah's incarceration creates a power vacuum.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e13-suggestion",
+      "type": "proposal",
+      "name": "Shades suggests Luke replace Mariah",
+      "description": "He argues that taking control would prevent another crime boss doing so.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "jj-luke",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e13-carbone",
+      "type": "negotiation",
+      "name": "Luke confronts Carbone",
+      "description": "He pressures her to keep her criminal interests out of Harlem.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc2-car"
+      ]
+    },
+    {
+      "id": "lc2e13-orders",
+      "type": "order",
+      "name": "Mariah orders killings from prison",
+      "description": "She seeks to consolidate power and remove former associates.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e13-recovery",
+      "type": "treatment",
+      "name": "Tilda assists McIver's recovery",
+      "description": "He decides to return to Jamaica after his extensive use of nightshade.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-t",
+        "lc2-bm"
+      ]
+    },
+    {
+      "id": "lc2e13-visit",
+      "type": "encounter",
+      "name": "Tilda visits Mariah in prison",
+      "description": "Mariah tells Tilda that the nightclub belongs to her family.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-t",
+        "lc-mariah",
+        "lc-paradise"
+      ]
+    },
+    {
+      "id": "lc2e13-poison",
+      "type": "poisoning",
+      "name": "Tilda poisons Mariah",
+      "description": "She administers a slow-acting poison during their encounter.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-t",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e13-death",
+      "type": "death",
+      "name": "Mariah dies during Luke's visit",
+      "description": "The poisoning takes effect while Luke is with her.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-mariah",
+        "jj-luke"
+      ],
+      "follows": [
+        "lc2e13-poison"
+      ]
+    },
+    {
+      "id": "lc2e13-cremation",
+      "type": "cremation",
+      "name": "Tilda arranges Mariah's cremation",
+      "description": "She disposes of her mother's remains.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-t",
+        "lc-mariah"
+      ],
+      "follows": [
+        "lc2e13-death"
+      ]
+    },
+    {
+      "id": "lc2e13-shades",
+      "type": "arrest",
+      "name": "Shades is arrested",
+      "description": "His cooperation agreement no longer protects him following Mariah's death.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-shades",
+        "lc-mariah"
+      ]
+    },
+    {
+      "id": "lc2e13-will",
+      "type": "disclosure",
+      "name": "Mariah's will leaves Harlem's Paradise to Luke",
+      "description": "Tilda and Misty object to the implications of the bequest.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc2-will",
+        "lc-mariah",
+        "jj-luke",
+        "lc2-t",
+        "lc-misty",
+        "lc-paradise"
+      ]
+    },
+    {
+      "id": "lc2e13-ownership",
+      "type": "acquisition",
+      "name": "Luke accepts Harlem's Paradise",
+      "description": "He establishes himself as an authority over Harlem, despite Misty's concerns.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "lc-paradise",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "lc-paradise",
+        "lc-misty"
+      ],
+      "follows": [
+        "lc2e13-will"
+      ]
+    }
+  ]
+}

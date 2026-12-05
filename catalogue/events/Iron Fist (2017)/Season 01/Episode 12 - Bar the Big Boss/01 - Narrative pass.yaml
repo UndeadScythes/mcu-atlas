@@ -1,0 +1,134 @@
+{
+  "events": [
+    {
+      "id": "if1e12-ward-escape",
+      "type": "escape",
+      "name": "Ward escapes the hospital",
+      "description": "He tries to persuade Joy to leave Harold.",
+      "participants": [
+        "if-ward",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e12-joy-injury",
+      "type": "attack",
+      "name": "Bakuto wounds Joy and threatens Harold",
+      "description": "Bakuto uses the Meachums to draw Danny to him.",
+      "participants": [
+        "if-bakuto",
+        "if-joy",
+        "if-harold",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e12-rescue",
+      "type": "combat",
+      "name": "Danny intervenes to protect the Meachums",
+      "description": "Colleen and Davos join the fight.",
+      "participants": [
+        "if-danny",
+        "if-davos",
+        "if-colleen",
+        "if-bakuto"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e12-bakuto",
+      "type": "combat",
+      "name": "Colleen defeats Bakuto",
+      "description": "She refuses to kill her former mentor.",
+      "participants": [
+        "if-colleen",
+        "if-bakuto"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e12-bakuto-death",
+      "type": "death",
+      "name": "Davos kills Bakuto",
+      "description": "Davos acts after Danny and Colleen refuse to kill him.",
+      "participants": [
+        "if-davos",
+        "if-bakuto"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e12-duel",
+      "type": "combat",
+      "name": "Danny defeats Davos",
+      "description": "Davos explains his resentment about Danny's selection as Iron Fist.",
+      "participants": [
+        "if-danny",
+        "if-davos"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e12-body",
+      "type": "discovery",
+      "name": "Danny and Colleen discover Bakuto's body is missing",
+      "description": "The disappearance does not independently establish revival.",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e12-frame",
+      "type": "disclosure",
+      "name": "Ward warns Danny of Harold's deception",
+      "description": "Authorities arrive to detain Danny on drug-related allegations.",
+      "participants": [
+        "if-ward",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e12-escape",
+      "type": "escape",
+      "name": "Danny and Colleen evade arrest",
+      "description": "They escape the agents and seek evidence of Harold's actions.",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

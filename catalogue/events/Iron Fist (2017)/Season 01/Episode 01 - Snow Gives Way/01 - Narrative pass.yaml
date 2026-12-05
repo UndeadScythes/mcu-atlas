@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "id": "if1e01-crash",
+      "type": "accident",
+      "name": "The Rand aircraft crashes in the Himalayas",
+      "description": "Danny survives the crash that kills his parents; the cause is investigated later.",
+      "participants": [
+        "if-danny",
+        "if-wendell",
+        "if-heather",
+        "if-plane"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e01-return",
+      "type": "arrival",
+      "name": "Danny returns to New York",
+      "description": "After years away, he seeks access to his family's company.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e01-rejection",
+      "type": "encounter",
+      "name": "The Meachums reject Danny's claim",
+      "description": "Ward and Joy do not accept that the returning man is their childhood acquaintance.",
+      "participants": [
+        "if-danny",
+        "if-ward",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e01-dojo",
+      "type": "encounter",
+      "name": "Danny meets Colleen Wing",
+      "description": "He seeks work at her martial arts school.",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e01-attack",
+      "type": "combat",
+      "name": "Danny repels Ward's hired attackers",
+      "description": "Colleen witnesses his martial arts abilities.",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e01-harold",
+      "type": "meeting",
+      "name": "Ward consults the concealed Harold",
+      "description": "Harold considers whether Danny survived.",
+      "participants": [
+        "if-ward",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e01-sedation",
+      "type": "detention",
+      "name": "Joy has Danny institutionalised",
+      "description": "Danny loses consciousness and is taken for psychiatric assessment.",
+      "participants": [
+        "if-danny",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-hospital",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

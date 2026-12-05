@@ -1,0 +1,184 @@
+{
+  "events": [
+    {
+      "id": "if1e13-control",
+      "type": "appointment",
+      "name": "Harold takes control of Rand Enterprises",
+      "description": "He returns to public corporate life.",
+      "participants": [
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-crash-account",
+      "type": "disclosure",
+      "name": "Gao identifies Harold as responsible for the crash",
+      "description": "She tells Danny that Harold arranged the death of his parents; her account is recorded separately from the crash.",
+      "participants": [
+        "dd-gao",
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-joy",
+      "type": "separation",
+      "name": "Joy leaves Harold",
+      "description": "She confronts him after Ward reveals his actions.",
+      "participants": [
+        "if-joy",
+        "if-harold",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-alliance",
+      "type": "agreement",
+      "name": "Ward allies with Danny, Colleen and Claire",
+      "description": "They cooperate to obtain evidence against Harold.",
+      "participants": [
+        "if-ward",
+        "if-danny",
+        "if-colleen",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-evidence",
+      "type": "retrieval",
+      "name": "Ward retrieves evidence of Danny's innocence",
+      "description": "Harold injures him during the confrontation.",
+      "participants": [
+        "if-ward",
+        "if-harold",
+        "if-frame-evidence"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-entry",
+      "type": "infiltration",
+      "name": "Claire helps Danny and Colleen enter the building",
+      "description": "Her distraction enables the pair to confront Harold's operatives.",
+      "participants": [
+        "dd-claire",
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-fight",
+      "type": "combat",
+      "name": "Danny confronts Harold on the roof",
+      "description": "Their confrontation ends when Ward intervenes.",
+      "participants": [
+        "if-danny",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-harold-death",
+      "type": "death",
+      "name": "Ward kills Harold again",
+      "description": "Harold falls from the building after Ward's intervention.",
+      "participants": [
+        "if-harold",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-cremation",
+      "type": "cremation",
+      "name": "Ward arranges Harold's cremation",
+      "description": "Ward intends to prevent another return; no universal lifecycle rule is inferred.",
+      "participants": [
+        "if-ward",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed",
+      "follows": [
+        "if1e13-harold-death"
+      ]
+    },
+    {
+      "id": "if1e13-joy-davos",
+      "type": "meeting",
+      "name": "Davos proposes killing Danny to Joy",
+      "description": "Gao overhears their conversation.",
+      "participants": [
+        "if-davos",
+        "if-joy",
+        "dd-gao"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-journey",
+      "type": "journey",
+      "name": "Danny and Colleen travel towards K'un-Lun",
+      "description": "Danny intends to introduce Colleen to the place he trained.",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-gate",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e13-gate",
+      "type": "discovery",
+      "name": "Danny finds K'un-Lun inaccessible",
+      "description": "The approach is surrounded by dead Hand members and no passage is visible; neither destruction of K'un-Lun nor a new universe is established.",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-gate",
+      "time": "2016",
+      "evidence": "observed",
+      "follows": [
+        "if1e13-journey"
+      ]
+    }
+  ]
+}

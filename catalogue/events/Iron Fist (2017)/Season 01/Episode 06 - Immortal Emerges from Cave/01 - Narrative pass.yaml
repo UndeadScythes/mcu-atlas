@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "if1e06-ward",
+      "type": "assistance",
+      "name": "Joy persuades Ward to relinquish the drugs",
+      "description": "She tries to help him manage his dependence.",
+      "participants": [
+        "if-joy",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e06-challenge",
+      "type": "discovery",
+      "name": "Danny and Ward find Gao's challenge",
+      "description": "A message at the company's warehouse directs Danny to a contest.",
+      "participants": [
+        "if-danny",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e06-terms",
+      "type": "agreement",
+      "name": "Danny accepts Gao's challenge for Sabina",
+      "description": "He risks his company's interests to secure her release.",
+      "participants": [
+        "if-danny",
+        "dd-gao"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e06-veznikovs",
+      "type": "combat",
+      "name": "Danny defeats the Veznikov brothers",
+      "description": "He overcomes Andrei and Grigori in the challenge.",
+      "participants": [
+        "if-danny",
+        "if-andrei",
+        "if-grigori"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e06-bride",
+      "type": "combat",
+      "name": "Danny defeats the Bride of Nine Spiders",
+      "description": "He continues the contest despite her attacks.",
+      "participants": [
+        "if-danny",
+        "if-bride"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e06-scythe",
+      "type": "combat",
+      "name": "Danny defeats Scythe but spares him",
+      "description": "He declines to kill his opponent despite his experience of Lei Kung's instruction.",
+      "participants": [
+        "if-danny",
+        "if-scythe"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e06-sabina",
+      "type": "release",
+      "name": "Gao frees Sabina",
+      "description": "Gao reveals her familiarity with K'un-Lun and Wendell.",
+      "participants": [
+        "dd-gao",
+        "if-sabina",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e06-gao",
+      "type": "combat",
+      "name": "Gao overpowers Danny",
+      "description": "Gao demonstrates an unusual ability to repel him.",
+      "participants": [
+        "dd-gao",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e06-abduction",
+      "type": "abduction",
+      "name": "The Hand takes Bernivig from hospital",
+      "description": "Claire and Colleen cannot prevent the chemist's recapture.",
+      "participants": [
+        "if-bernivig"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

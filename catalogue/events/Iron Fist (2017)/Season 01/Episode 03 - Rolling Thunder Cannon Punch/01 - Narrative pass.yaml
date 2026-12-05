@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "id": "if1e03-punish",
+      "type": "coercion",
+      "name": "Gao disciplines Harold",
+      "description": "Gao confronts Harold over his unauthorised departure from the penthouse.",
+      "participants": [
+        "dd-gao",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e03-shelter",
+      "type": "assistance",
+      "name": "Colleen shelters Danny",
+      "description": "She confronts Ward's security personnel and allows Danny to stay.",
+      "participants": [
+        "if-colleen",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e03-buyout",
+      "type": "offer",
+      "name": "Joy offers Danny money to leave",
+      "description": "He refuses the proposed arrangement.",
+      "participants": [
+        "if-joy",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e03-lawyer",
+      "type": "agreement",
+      "name": "Danny enlists Hogarth",
+      "description": "Hogarth agrees to establish his identity and restore his stake in the company.",
+      "participants": [
+        "if-danny",
+        "jj-jeri"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e03-fingerprints",
+      "type": "identification",
+      "name": "Hogarth presents fingerprint evidence",
+      "description": "The evidence supports Danny's claim to his identity.",
+      "participants": [
+        "jj-jeri",
+        "if-joy",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e03-pier",
+      "type": "purchase",
+      "name": "Ward and Joy arrange acquisition of a pier",
+      "description": "Harold requires Ward to complete the purchase.",
+      "participants": [
+        "if-ward",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e03-fall",
+      "type": "injury",
+      "name": "Danny falls while investigating Harold's penthouse",
+      "description": "He follows Ward and loses consciousness after the fall.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

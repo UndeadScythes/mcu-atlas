@@ -1,0 +1,156 @@
+{
+  "events": [
+    {
+      "id": "if1e10-academy",
+      "type": "arrival",
+      "name": "Danny awakens at Bakuto's academy",
+      "description": "Bakuto instructs him in replenishing his chi.",
+      "participants": [
+        "if-danny",
+        "if-bakuto"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-discovery",
+      "type": "discovery",
+      "name": "Danny learns Bakuto leads a Hand faction",
+      "description": "Imprisoned Gao discloses Bakuto's affiliation.",
+      "participants": [
+        "if-danny",
+        "dd-gao"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-colleen",
+      "type": "disclosure",
+      "name": "Colleen explains her allegiance",
+      "description": "She argues that Bakuto's faction differs from Gao's.",
+      "participants": [
+        "if-colleen",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-partnership",
+      "type": "proposal",
+      "name": "Bakuto approaches Harold",
+      "description": "He offers an arrangement with his faction.",
+      "participants": [
+        "if-bakuto",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-surveillance",
+      "type": "discovery",
+      "name": "Danny finds evidence of extensive surveillance",
+      "description": "The academy's operations lead him to attempt escape.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-davos",
+      "type": "encounter",
+      "name": "Davos helps Danny escape",
+      "description": "His former companion intervenes during the confrontation.",
+      "participants": [
+        "if-danny",
+        "if-davos"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-injury",
+      "type": "injury",
+      "name": "Bakuto wounds Danny",
+      "description": "Danny subsequently struggles to summon the Iron Fist.",
+      "participants": [
+        "if-bakuto",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-escape",
+      "type": "escape",
+      "name": "Colleen enables Danny and Davos to leave",
+      "description": "She opens the gate and distracts their pursuers.",
+      "participants": [
+        "if-colleen",
+        "if-danny",
+        "if-davos"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-return-demand",
+      "type": "conversation",
+      "name": "Davos urges Danny to return to K'un-Lun",
+      "description": "Davos objects to Danny's continued absence.",
+      "participants": [
+        "if-davos",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-board-death",
+      "type": "death",
+      "name": "Harold kills a board member",
+      "description": "He conceals the killing and denies responsibility to Joy.",
+      "participants": [
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e10-reinstatement",
+      "type": "appointment",
+      "name": "Joy secures reinstatement of the executives",
+      "description": "The board restores Joy, Ward and Danny to their roles.",
+      "participants": [
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

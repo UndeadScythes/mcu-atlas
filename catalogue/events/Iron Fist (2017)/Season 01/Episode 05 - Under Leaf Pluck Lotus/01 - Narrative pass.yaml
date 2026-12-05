@@ -1,0 +1,116 @@
+{
+  "events": [
+    {
+      "id": "if1e05-drug",
+      "type": "investigation",
+      "name": "Danny connects a new drug to the Hand",
+      "description": "He investigates the distribution of synthetic heroin.",
+      "participants": [
+        "if-danny",
+        "if-heroin"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e05-apology",
+      "type": "communication",
+      "name": "Danny apologises to a resident affected by the plant",
+      "description": "A recording of his apology becomes public.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e05-board",
+      "type": "decision",
+      "name": "Ward persuades the board to contest liability",
+      "description": "The board opposes the allegations against the company.",
+      "participants": [
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e05-ward-drugs",
+      "type": "activity",
+      "name": "Ward uses the Hand's drug",
+      "description": "His situation under Harold contributes to his drug use.",
+      "participants": [
+        "if-ward",
+        "if-heroin"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e05-pier",
+      "type": "infiltration",
+      "name": "Danny and Colleen search the pier",
+      "description": "They discover Bernivig concealed among the shipments.",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if-bernivig"
+      ],
+      "universe": "sacred",
+      "location": "if-pier",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e05-injury",
+      "type": "injury",
+      "name": "Bernivig is wounded during the rescue",
+      "description": "The chemist is injured by a guard.",
+      "participants": [
+        "if-danny",
+        "if-bernivig"
+      ],
+      "universe": "sacred",
+      "location": "if-pier",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e05-claire",
+      "type": "treatment",
+      "name": "Claire treats Bernivig at the dojo",
+      "description": "She attempts to stabilise the injured chemist.",
+      "participants": [
+        "dd-claire",
+        "if-bernivig",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e05-alliance",
+      "type": "agreement",
+      "name": "Colleen agrees to help Danny fight the Hand",
+      "description": "They commit to continuing the investigation.",
+      "participants": [
+        "if-colleen",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

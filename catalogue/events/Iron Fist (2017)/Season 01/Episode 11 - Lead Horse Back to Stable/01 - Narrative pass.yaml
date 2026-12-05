@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "id": "if1e11-refusal",
+      "type": "decision",
+      "name": "Danny refuses to return to K'un-Lun",
+      "description": "He prioritises the conflict with the Hand over Davos's demand.",
+      "participants": [
+        "if-danny",
+        "if-davos"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e11-treatment",
+      "type": "treatment",
+      "name": "Claire removes material from Danny's wound",
+      "description": "She identifies a need for further medical treatment.",
+      "participants": [
+        "dd-claire",
+        "if-danny",
+        "if-davos"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e11-antibiotics",
+      "type": "retrieval",
+      "name": "Colleen obtains antibiotics for Danny",
+      "description": "She uses a contact to obtain treatment.",
+      "participants": [
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e11-funds",
+      "type": "discovery",
+      "name": "Joy identifies transfers to Bakuto",
+      "description": "She discovers that Rand Enterprises funds have been diverted.",
+      "participants": [
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e11-plan",
+      "type": "planning",
+      "name": "Harold proposes freezing Bakuto's accounts",
+      "description": "Danny agrees to help confront Bakuto, despite Joy's opposition.",
+      "participants": [
+        "if-harold",
+        "if-joy",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e11-capture",
+      "type": "capture",
+      "name": "The Hand takes Colleen captive",
+      "description": "She is returned to Bakuto's compound.",
+      "participants": [
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e11-escape",
+      "type": "escape",
+      "name": "Colleen frees herself",
+      "description": "Danny abandons his planned ambush to help her.",
+      "participants": [
+        "if-colleen",
+        "if-danny",
+        "if-davos"
+      ],
+      "universe": "sacred",
+      "location": "if-academy",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

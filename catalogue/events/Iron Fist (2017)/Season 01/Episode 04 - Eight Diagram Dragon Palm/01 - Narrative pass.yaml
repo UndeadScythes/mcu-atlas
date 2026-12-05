@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "id": "if1e04-account",
+      "type": "disclosure",
+      "name": "Harold explains his arrangement with the Hand",
+      "description": "He describes his illness, return to life and enforced concealment.",
+      "participants": [
+        "if-harold",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e04-request",
+      "type": "proposal",
+      "name": "Harold asks Danny to destroy the Hand",
+      "description": "Harold hopes to free himself from their control.",
+      "participants": [
+        "if-harold",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e04-reinstatement",
+      "type": "announcement",
+      "name": "Rand Enterprises announces Danny's return",
+      "description": "Danny resumes his position in the company.",
+      "participants": [
+        "if-danny",
+        "if-ward",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e04-drug-price",
+      "type": "decision",
+      "name": "Danny insists on affordable medicine",
+      "description": "He uses his shareholder influence to oppose a higher price.",
+      "participants": [
+        "if-danny",
+        "if-ward",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e04-joy-attack",
+      "type": "rescue",
+      "name": "Danny protects Joy from Triad attackers",
+      "description": "He takes the injured Joy to Colleen's dojo.",
+      "participants": [
+        "if-danny",
+        "if-joy",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e04-yang",
+      "type": "agreement",
+      "name": "Yang stands down after speaking to Danny",
+      "description": "Danny explains the Hand's involvement in the pier acquisition.",
+      "participants": [
+        "if-danny",
+        "if-yang"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e04-harold-revenge",
+      "type": "death",
+      "name": "Harold kills the attacker responsible for Joy's injury",
+      "description": "He retaliates after learning of the attack.",
+      "participants": [
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

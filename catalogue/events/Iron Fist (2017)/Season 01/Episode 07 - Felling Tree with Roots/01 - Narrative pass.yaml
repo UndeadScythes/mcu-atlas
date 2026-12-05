@@ -1,0 +1,145 @@
+{
+  "events": [
+    {
+      "id": "if1e07-penthouse",
+      "type": "combat",
+      "name": "Danny helps Harold repel Hand operatives",
+      "description": "Harold kills the operatives following the confrontation.",
+      "participants": [
+        "if-danny",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-disposal",
+      "type": "activity",
+      "name": "Ward disposes of the bodies",
+      "description": "Harold instructs him to conceal the killings.",
+      "participants": [
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-relationship",
+      "type": "activity",
+      "name": "Danny and Colleen become romantically involved",
+      "description": "Their partnership becomes more personal.",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-gao",
+      "type": "encounter",
+      "name": "Danny sees Gao dealing with a Rand employee",
+      "description": "He obtains access information from the employee after the meeting.",
+      "participants": [
+        "if-danny",
+        "dd-gao"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-yang",
+      "type": "agreement",
+      "name": "Danny and Colleen recruit Yang's assistance",
+      "description": "Yang agrees to act against the Hand.",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if-yang"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-plant",
+      "type": "decision",
+      "name": "Danny announces closure of the chemical plant",
+      "description": "He seeks to retain the workers' pay despite closure.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-ouster",
+      "type": "dismissal",
+      "name": "The board removes Danny, Ward and Joy",
+      "description": "The three lose their executive positions.",
+      "participants": [
+        "if-danny",
+        "if-ward",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-rand-hq",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-bernivig",
+      "type": "discovery",
+      "name": "The allies find the dying Bernivig",
+      "description": "He identifies Anzhou as Gao's destination and a connection to the Rand family's journey.",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if-bernivig"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-harold-death",
+      "type": "death",
+      "name": "Ward kills Harold",
+      "description": "Ward confronts his father after Harold takes his money.",
+      "participants": [
+        "if-ward",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e07-body",
+      "type": "concealment",
+      "name": "Ward disposes of Harold's body",
+      "description": "He attempts to conceal the killing.",
+      "participants": [
+        "if-ward",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

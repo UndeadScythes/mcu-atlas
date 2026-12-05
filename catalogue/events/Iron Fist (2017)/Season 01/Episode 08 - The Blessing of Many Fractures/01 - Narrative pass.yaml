@@ -1,0 +1,105 @@
+{
+  "events": [
+    {
+      "id": "if1e08-hypothesis",
+      "type": "inference",
+      "name": "Danny suspects the Hand caused the crash",
+      "description": "He interprets the Anzhou connection as evidence of deliberate sabotage.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "inferred"
+    },
+    {
+      "id": "if1e08-journey",
+      "type": "journey",
+      "name": "Danny, Colleen and Claire travel to Anzhou",
+      "description": "They seek the Hand's facility.",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "if-anzhou",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e08-zhou",
+      "type": "combat",
+      "name": "Danny confronts Zhou Cheng",
+      "description": "Claire and Colleen stop Danny from continuing the attack after Zhou is defeated.",
+      "participants": [
+        "if-danny",
+        "if-zhou",
+        "if-colleen",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "if-anzhou-facility",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e08-capture",
+      "type": "capture",
+      "name": "Danny captures Gao",
+      "description": "The three escape the confrontation with Gao in custody.",
+      "participants": [
+        "if-danny",
+        "dd-gao",
+        "if-colleen",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "if-anzhou-facility",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e08-severance",
+      "type": "offer",
+      "name": "The board offers the Meachums severance",
+      "description": "Joy refuses to accept the arrangement.",
+      "participants": [
+        "if-joy",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e08-investigation",
+      "type": "agreement",
+      "name": "Joy commissions an investigation of the board",
+      "description": "She seeks leverage against its members.",
+      "participants": [
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e08-conceal",
+      "type": "decision",
+      "name": "Ward decides not to disclose Harold's history",
+      "description": "He takes Joy towards the penthouse but changes his mind.",
+      "participants": [
+        "if-ward",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

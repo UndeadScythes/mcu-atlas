@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "if1e02-assessment",
+      "type": "consultation",
+      "name": "Edmonds assesses Danny",
+      "description": "Danny insists on his identity despite the doctor's doubts.",
+      "participants": [
+        "if-danny",
+        "if-edmonds"
+      ],
+      "universe": "sacred",
+      "location": "if-hospital",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e02-offer",
+      "type": "offer",
+      "name": "Ward tries to obtain Colleen's testimony",
+      "description": "Colleen refuses to support his claim against Danny.",
+      "participants": [
+        "if-ward",
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e02-rescue-history",
+      "type": "rescue",
+      "name": "Monks rescue Danny after the crash",
+      "description": "Danny recounts being brought to K'un-Lun after surviving the crash.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "reported"
+    },
+    {
+      "id": "if1e02-training-history",
+      "type": "training",
+      "name": "Danny trains in K'un-Lun",
+      "description": "Danny recounts his training and acquisition of the Iron Fist.",
+      "participants": [
+        "if-danny",
+        "if-lei-kung"
+      ],
+      "universe": "unknown",
+      "location": "eow-kun-lun",
+      "time": "unknown",
+      "evidence": "reported"
+    },
+    {
+      "id": "if1e02-visit",
+      "type": "encounter",
+      "name": "Harold visits Danny in secret",
+      "description": "Danny identifies himself as the Iron Fist and enemy of the Hand.",
+      "participants": [
+        "if-harold",
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-hospital",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e02-proof",
+      "type": "identification",
+      "name": "Danny convinces Joy of his identity",
+      "description": "Their shared recollections persuade her that he is Danny.",
+      "participants": [
+        "if-danny",
+        "if-joy"
+      ],
+      "universe": "sacred",
+      "location": "if-hospital",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e02-attack",
+      "type": "combat",
+      "name": "Danny survives an attempt on his life",
+      "description": "Ward's men attack Danny during his detention.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-hospital",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e02-escape",
+      "type": "escape",
+      "name": "Danny escapes the hospital",
+      "description": "He uses the Iron Fist during his escape.",
+      "participants": [
+        "if-danny"
+      ],
+      "universe": "sacred",
+      "location": "if-hospital",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

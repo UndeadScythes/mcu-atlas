@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "id": "if1e09-interrogate",
+      "type": "interrogation",
+      "name": "Danny questions Gao",
+      "description": "Gao frustrates the attempt to obtain reliable answers about his parents.",
+      "participants": [
+        "if-danny",
+        "dd-gao"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-poison",
+      "type": "disclosure",
+      "name": "Colleen reveals her poisoning",
+      "description": "She contacts her former teacher Bakuto for help.",
+      "participants": [
+        "if-colleen"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-attack",
+      "type": "combat",
+      "name": "Gao's operatives attack the dojo",
+      "description": "The allies defend themselves and Bakuto arrives.",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "dd-claire",
+        "if-bakuto"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-heal",
+      "type": "treatment",
+      "name": "Danny heals Colleen using the Iron Fist",
+      "description": "Bakuto instructs Danny in applying his ability to her condition.",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if-bakuto"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-departure",
+      "type": "departure",
+      "name": "Bakuto takes Danny, Colleen and Gao away",
+      "description": "They leave the dojo together.",
+      "participants": [
+        "if-bakuto",
+        "if-danny",
+        "if-colleen",
+        "dd-gao"
+      ],
+      "universe": "sacred",
+      "location": "if-dojo",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-return",
+      "type": "resurrection",
+      "name": "Harold returns from death",
+      "description": "Harold awakens and recovers cognitive function following Ward's killing.",
+      "participants": [
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2016",
+      "evidence": "observed",
+      "follows": [
+        "if1e07-harold-death"
+      ]
+    },
+    {
+      "id": "if1e09-forgive",
+      "type": "deception",
+      "name": "Harold pretends to forgive Ward",
+      "description": "Harold conceals his intentions during their reunion.",
+      "participants": [
+        "if-harold",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-warning",
+      "type": "disclosure",
+      "name": "Yang warns Ward about Hand revivals",
+      "description": "Yang claims repeated revivals can alter behaviour; the claim is not a general verified rule.",
+      "participants": [
+        "if-yang",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-kyle-death",
+      "type": "death",
+      "name": "Harold kills Kyle",
+      "description": "Harold reacts violently towards his assistant.",
+      "participants": [
+        "if-harold",
+        "if-kyle"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-frame",
+      "type": "deception",
+      "name": "Harold frames Ward for drug possession",
+      "description": "Ward is detained and placed under Edmonds's care.",
+      "participants": [
+        "if-harold",
+        "if-ward"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2016",
+      "evidence": "observed"
+    },
+    {
+      "id": "if1e09-joy",
+      "type": "encounter",
+      "name": "Joy reunites with Harold",
+      "description": "She learns that her father is alive.",
+      "participants": [
+        "if-joy",
+        "if-harold"
+      ],
+      "universe": "sacred",
+      "location": "if-penthouse",
+      "time": "2016",
+      "evidence": "observed"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "id": "def1e07-question",
+      "type": "investigation",
+      "name": "Knight questions Matt, Luke and Jessica",
+      "description": "The three are suspects in the deaths of Stick and Sowande and explain the Hand's involvement.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-precinct",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "nwh-matt-murdock",
+        "jj-luke",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "def1e07-accord",
+      "type": "agreement",
+      "name": "The remaining Hand leaders cooperate with Elektra",
+      "description": "They hope to obtain the remaining source of resurrection material.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "dd-gao",
+        "if-bakuto",
+        "def-murakami",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e07-door",
+      "type": "journey",
+      "name": "Elektra takes Danny to the sealed doorway",
+      "description": "She attempts to induce him to open it.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "dd2-excavation",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "if-danny",
+        "def-seal"
+      ]
+    },
+    {
+      "id": "def1e07-escape",
+      "type": "escape",
+      "name": "Matt, Luke and Jessica leave the precinct",
+      "description": "They evade the authorities and return to Midland Circle.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-precinct",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-luke",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "def1e07-combat",
+      "type": "combat",
+      "name": "The protagonists confront the Hand's leaders",
+      "description": "Gao, Bakuto and Murakami oppose them at the building.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-luke",
+        "jj-jessica",
+        "dd-gao",
+        "if-bakuto",
+        "def-murakami"
+      ]
+    },
+    {
+      "id": "def1e07-supplies",
+      "type": "arrival",
+      "name": "Colleen arrives with Raymond's demolition materials",
+      "description": "She assists the others during the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "def-explosives"
+      ]
+    },
+    {
+      "id": "def1e07-support",
+      "type": "agreement",
+      "name": "Knight and Claire join the operation",
+      "description": "Knight undertakes to delay the police while the others seek Danny.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "dd-claire",
+        "if-colleen",
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "def1e07-opening",
+      "type": "opening",
+      "name": "Danny opens the sealed doorway",
+      "description": "Elektra provokes Danny into using the Iron Fist against the barrier.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "dd2-excavation",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "dd2-elektra",
+        "def-seal"
+      ]
+    },
+    {
+      "id": "def1e07-outage",
+      "type": "disruption",
+      "name": "New York loses power",
+      "description": "The opening produces a shock that disrupts the city's power supply.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "def1e07-dragon",
+      "type": "discovery",
+      "name": "Danny encounters the dragon skeleton",
+      "description": "He awakens beneath the skeletal remains.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-cavern",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "def-dragon-remains"
+      ]
+    }
+  ]
+}

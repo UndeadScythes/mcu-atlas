@@ -1,0 +1,182 @@
+{
+  "events": [
+    {
+      "id": "def1e04-retreat",
+      "type": "escape",
+      "name": "The four protagonists retreat to the restaurant",
+      "description": "They seek temporary shelter after the Midland Circle confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e04-introductions",
+      "type": "meeting",
+      "name": "The four exchange identities and accounts",
+      "description": "They begin to understand the common threat.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e04-team",
+      "type": "proposal",
+      "name": "Danny proposes cooperation",
+      "description": "Matt is reluctant to resume vigilantism and Jessica leaves.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e04-stick-escape",
+      "type": "escape",
+      "name": "Stick escapes Hand custody",
+      "description": "He frees himself at the cost of a hand.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "def1e04-stick-arrival",
+      "type": "arrival",
+      "name": "Stick joins the group at the restaurant",
+      "description": "He brings information about the organisation they face.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock",
+        "jj-luke",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e04-banishment",
+      "type": "expulsion",
+      "name": "Five elders are reportedly expelled from K'un-Lun",
+      "description": "According to Stick, five sought to use chi to avoid death and were cast out.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "eow-kun-lun",
+      "evidence": "reported",
+      "participants": [
+        "def-alexandra",
+        "dd-gao",
+        "def-sowande",
+        "def-murakami",
+        "if-bakuto"
+      ]
+    },
+    {
+      "id": "def1e04-hand-origin",
+      "type": "formation",
+      "name": "The exiled elders reportedly establish the Hand",
+      "description": "Stick identifies the five as its founding leaders; the date remains unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "def-alexandra",
+        "dd-gao",
+        "def-sowande",
+        "def-murakami",
+        "if-bakuto"
+      ],
+      "follows": [
+        "def1e04-banishment"
+      ]
+    },
+    {
+      "id": "def1e04-account",
+      "type": "disclosure",
+      "name": "Stick recounts the Hand's origins",
+      "description": "He explains his account of K'un-Lun, the five leaders and their opposition to the Iron Fist.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock",
+        "jj-luke",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e04-offer",
+      "type": "offer",
+      "name": "Alexandra seeks Danny's cooperation",
+      "description": "She offers to spare New York if he accompanies her; Danny refuses.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "def-alexandra",
+        "if-danny",
+        "nwh-matt-murdock",
+        "jj-luke",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "def1e04-jessica-return",
+      "type": "arrival",
+      "name": "Jessica returns to assist the group",
+      "description": "She recognises that the Raymond family remains in danger.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "def1e04-attack",
+      "type": "combat",
+      "name": "Elektra attacks the group at the restaurant",
+      "description": "The Hand closes in on the assembled opponents.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny",
+        "dd-stick"
+      ]
+    }
+  ]
+}

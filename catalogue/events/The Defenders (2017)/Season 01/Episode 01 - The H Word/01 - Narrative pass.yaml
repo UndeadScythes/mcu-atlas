@@ -1,0 +1,174 @@
+{
+  "events": [
+    {
+      "id": "def1e01-cambodia",
+      "type": "combat",
+      "name": "Danny and Colleen pursue the Hand in Cambodia",
+      "description": "Their confrontation ends with a wounded member of the Chaste directing them towards New York.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-cambodia",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "def-shaft",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e01-shaft-death",
+      "type": "death",
+      "name": "Shaft dies after warning Danny",
+      "description": "He succumbs to his injuries.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-cambodia",
+      "evidence": "observed",
+      "participants": [
+        "def-shaft",
+        "if-danny",
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "def1e01-law",
+      "type": "activity",
+      "name": "Matt resumes legal work without vigilantism",
+      "description": "He represents a client and struggles with the loss of Elektra.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "def1e01-release",
+      "type": "release",
+      "name": "Luke is released from Seagate",
+      "description": "Foggy's legal work clears Luke's name and he leaves prison.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "seagate-prison",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "def1e01-reunion",
+      "type": "encounter",
+      "name": "Luke reunites with Claire",
+      "description": "They resume their relationship following his release.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "harlem",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "dd-claire"
+      ]
+    },
+    {
+      "id": "def1e01-misty",
+      "type": "disclosure",
+      "name": "Knight tells Luke about the deaths of local youths",
+      "description": "She explains the pattern of deaths connected to mysterious employment.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "harlem",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "def1e01-case",
+      "type": "agreement",
+      "name": "Michelle Raymond seeks Jessica's help",
+      "description": "Michelle and Lexi ask Jessica to find John.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "def-michelle",
+        "def-lexi"
+      ]
+    },
+    {
+      "id": "def1e01-diagnosis",
+      "type": "disclosure",
+      "name": "Alexandra learns her organs are failing",
+      "description": "Her physician tells her that her remaining lifespan is limited.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "def-alexandra"
+      ]
+    },
+    {
+      "id": "def1e01-acceleration",
+      "type": "decision",
+      "name": "Alexandra orders the Hand to accelerate its plans",
+      "description": "She presses Gao to shorten the schedule.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "def-alexandra",
+        "dd-gao"
+      ]
+    },
+    {
+      "id": "def1e01-stockpile",
+      "type": "discovery",
+      "name": "Jessica discovers Raymond's demolition materials",
+      "description": "Her search reveals a concealed stockpile.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "def-explosives"
+      ]
+    },
+    {
+      "id": "def1e01-quake",
+      "type": "earthquake",
+      "name": "An earthquake shakes New York",
+      "description": "The protagonists experience the disturbance; Alexandra and Elektra observe its effects.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "def-alexandra",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e01-return",
+      "type": "arrival",
+      "name": "Danny and Colleen return to New York",
+      "description": "The pair pursue the lead from Cambodia.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ]
+    }
+  ]
+}

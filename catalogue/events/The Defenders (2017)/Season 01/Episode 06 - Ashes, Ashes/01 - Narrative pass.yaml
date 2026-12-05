@@ -1,0 +1,171 @@
+{
+  "events": [
+    {
+      "id": "def1e06-key",
+      "type": "discovery",
+      "name": "The group recognises that the Hand needs the Iron Fist",
+      "description": "They conclude Danny can open the underground barrier.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "def1e06-restraint",
+      "type": "detention",
+      "name": "The others restrain Danny",
+      "description": "He resists their plan to conceal him and Luke and Stick remain to guard him.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "def1e06-memory",
+      "type": "experience",
+      "name": "Elektra begins recovering memories of her previous life",
+      "description": "Her recollections lead her to places associated with Matt.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e06-denial",
+      "type": "conversation",
+      "name": "Alexandra disputes Elektra's former identity",
+      "description": "She seeks to maintain control over Elektra's sense of self.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "def-alexandra",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e06-dissent",
+      "type": "meeting",
+      "name": "The remaining Hand leaders learn of Sowande's death",
+      "description": "Their confidence in Alexandra continues to erode.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "def-alexandra",
+        "dd-gao",
+        "if-bakuto",
+        "def-murakami"
+      ]
+    },
+    {
+      "id": "def1e06-plans",
+      "type": "investigation",
+      "name": "Matt and Jessica investigate Raymond's architectural records",
+      "description": "They identify the excavation beneath Midland Circle as the site Matt previously encountered.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "def-plans"
+      ]
+    },
+    {
+      "id": "def1e06-attempt",
+      "type": "attempt",
+      "name": "Stick attempts to kill Danny",
+      "description": "He seeks to prevent the Hand from gaining access to the sealed cavern.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "if-danny",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "def1e06-stick-death",
+      "type": "death",
+      "name": "Elektra kills Stick",
+      "description": "She interrupts his attempt and kills her former mentor.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "dd-stick",
+        "if-danny",
+        "jj-luke"
+      ]
+    },
+    {
+      "id": "def1e06-abduction",
+      "type": "abduction",
+      "name": "Elektra takes Danny to the Hand",
+      "description": "The others fail to prevent Danny's removal.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e06-alexandra-death",
+      "type": "death",
+      "name": "Elektra kills Alexandra",
+      "description": "She turns against Alexandra following Danny's capture.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "def-alexandra"
+      ]
+    },
+    {
+      "id": "def1e06-leadership",
+      "type": "claim",
+      "name": "Elektra claims leadership of the Hand",
+      "description": "She asserts control over the remaining leaders.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "dd-gao",
+        "if-bakuto",
+        "def-murakami"
+      ]
+    }
+  ]
+}

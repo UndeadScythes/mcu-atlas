@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "id": "def1e05-restaurant",
+      "type": "combat",
+      "name": "The group fights the Hand at Royal Dragon",
+      "description": "They seek to escape the attackers.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-royal-dragon",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "def1e05-elektra",
+      "type": "encounter",
+      "name": "Matt appeals to Elektra's former identity",
+      "description": "She prevents Murakami from killing Matt and leaves.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "def-murakami"
+      ]
+    },
+    {
+      "id": "def1e05-capture",
+      "type": "capture",
+      "name": "Luke captures Sowande",
+      "description": "The group obtains a captive Hand leader.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "def-sowande"
+      ]
+    },
+    {
+      "id": "def1e05-warning",
+      "type": "disclosure",
+      "name": "Sowande warns that the Hand will target their allies",
+      "description": "The protagonists decide to seek protection for their friends.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "def-sowande",
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "def1e05-protection",
+      "type": "operation",
+      "name": "Knight shelters the protagonists' allies",
+      "description": "The friends gather in protective custody.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-precinct",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "dba-karen",
+        "dba-foggy",
+        "jj-trish",
+        "jj-malcolm",
+        "dd-claire"
+      ]
+    },
+    {
+      "id": "def1e05-bakuto",
+      "type": "encounter",
+      "name": "Colleen encounters Bakuto alive again",
+      "description": "Bakuto attempts to persuade her to rejoin his faction after his earlier death.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if-bakuto"
+      ],
+      "follows": [
+        "if1e12-body"
+      ]
+    },
+    {
+      "id": "def1e05-return",
+      "type": "decision",
+      "name": "Matt resumes operating as Daredevil",
+      "description": "He chooses to use his masked identity against the Hand again.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-red-suit"
+      ]
+    },
+    {
+      "id": "def1e05-dissent",
+      "type": "conflict",
+      "name": "Murakami challenges Alexandra's leadership",
+      "description": "He argues that Elektra's revival has depleted their resources.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "def-murakami",
+        "def-alexandra",
+        "dd-gao",
+        "if-bakuto"
+      ]
+    },
+    {
+      "id": "def1e05-sowande-death",
+      "type": "death",
+      "name": "Stick kills Sowande",
+      "description": "Stick kills the captive as he attempts to escape.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "def-sowande"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "events": [
+    {
+      "id": "def1e08-source",
+      "type": "disclosure",
+      "name": "Gao explains the source of the revival substance",
+      "description": "She tells Danny that the Hand harvests material from dragon bones and links his abilities to a dragon.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-cavern",
+      "evidence": "observed",
+      "participants": [
+        "dd-gao",
+        "if-danny",
+        "def-dragon-remains"
+      ]
+    },
+    {
+      "id": "def1e08-harvest",
+      "type": "retrieval",
+      "name": "The Hand begins harvesting dragon remains",
+      "description": "The operation threatens the structural stability of the city above.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-cavern",
+      "evidence": "observed",
+      "participants": [
+        "def-dragon-remains"
+      ]
+    },
+    {
+      "id": "def1e08-demolition",
+      "type": "preparation",
+      "name": "Colleen and Claire prepare to demolish Midland Circle",
+      "description": "They arrange for the building to be destroyed after the others escape.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "dd-claire",
+        "def-explosives"
+      ]
+    },
+    {
+      "id": "def1e08-bakuto",
+      "type": "combat",
+      "name": "Bakuto confronts Colleen and Claire",
+      "description": "Knight joins the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "if-bakuto",
+        "if-colleen",
+        "dd-claire",
+        "lc-misty"
+      ]
+    },
+    {
+      "id": "def1e08-misty-injury",
+      "type": "injury",
+      "name": "Knight loses her right arm",
+      "description": "Bakuto severely injures Knight during the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if-bakuto"
+      ]
+    },
+    {
+      "id": "def1e08-bakuto-death",
+      "type": "death",
+      "name": "Colleen kills Bakuto",
+      "description": "She defeats her former mentor and ends the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if-bakuto"
+      ]
+    },
+    {
+      "id": "def1e08-timer",
+      "type": "activation",
+      "name": "The demolition timer activates",
+      "description": "Bakuto's fall causes the demolition sequence to begin earlier than intended.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "if-bakuto",
+        "def-explosives"
+      ]
+    },
+    {
+      "id": "def1e08-reunion",
+      "type": "rescue",
+      "name": "Matt, Jessica and Luke reach Danny",
+      "description": "The four fight the Hand's remaining members together.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-cavern",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny",
+        "dd-gao",
+        "def-murakami",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e08-evacuation",
+      "type": "escape",
+      "name": "Matt persuades the others to leave",
+      "description": "He remains behind to appeal to Elektra while the others escape.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-cavern",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e08-collapse",
+      "type": "destruction",
+      "name": "Midland Circle collapses",
+      "description": "Matt, Elektra, Gao and Murakami remain below as the building collapses; their individual fates are not established by the collapse.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "dd-gao",
+        "def-murakami"
+      ]
+    },
+    {
+      "id": "def1e08-cover",
+      "type": "concealment",
+      "name": "Authorities conceal the details of the incident",
+      "description": "The public account does not reveal the Hand's underground activities.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "def1e08-grief",
+      "type": "activity",
+      "name": "Matt's allies mourn his apparent loss",
+      "description": "Karen and Foggy await his return and confront the belief that he did not escape.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "def1e08-promise",
+      "type": "decision",
+      "name": "Danny takes responsibility for protecting the city",
+      "description": "He acts on Matt's request to defend New York.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e08-return",
+      "type": "activity",
+      "name": "Jessica resumes her investigations",
+      "description": "She returns to her office and begins restoring her working life.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm"
+      ]
+    },
+    {
+      "id": "def1e08-luke",
+      "type": "conversation",
+      "name": "Luke and Jessica discuss their relationship",
+      "description": "They acknowledge their shared history and the possibility of future contact.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "def1e08-misty-care",
+      "type": "treatment",
+      "name": "Knight receives hospital care",
+      "description": "Colleen offers assistance through Danny's resources.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "def1e08-matt-alive",
+      "type": "recovery",
+      "name": "Matt awakens in a bed attended by a nun",
+      "description": "The scene establishes Matt's survival of the collapse without explaining his escape or recovery journey.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "def-maggie"
+      ],
+      "follows": [
+        "def1e08-collapse"
+      ]
+    }
+  ]
+}

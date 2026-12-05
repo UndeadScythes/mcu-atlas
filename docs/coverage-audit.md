@@ -20,7 +20,7 @@ Scope: production-level approval through Wonder Man in MCU viewing order, includ
 | Jessica Jones seasons 1–3 | S1 initial pass added (13/39); S2–3 absent |
 | Luke Cage seasons 1–2 | S1 initial pass added (13/26); S2 absent |
 | Iron Fist seasons 1–2 | S1 initial pass added (13/23); S2 absent |
-| The Defenders | Absent; eight episodes |
+| The Defenders | Initial pass added (8/8 episodes) |
 | The Punisher seasons 1–2 | Absent; 26 episodes |
 | What If...? seasons 1–3 | Targeted/partial: S01E01 nexus file, S03E06 Hood files; remaining 24 episodes absent; both present episodes need general passes |
 | Marvel Zombies | Absent; four episodes |
@@ -78,3 +78,7 @@ Initial pass: 133 events, 48 entities, 13/13 episodes; Luke and Reva enriched. N
 ## Iron Fist season 1 coverage update
 
 Initial pass: 113 events, 41 entities, 13/13 episodes; K'un-Lun, Gao and Hand descriptions enriched. Next: The Defenders (8 episodes). No scope extension.
+
+## The Defenders coverage update
+
+Initial pass: 92 events, 21 new entities, 8/8 episodes; four existing records enriched. Next: The Punisher season 1. No scope extension.

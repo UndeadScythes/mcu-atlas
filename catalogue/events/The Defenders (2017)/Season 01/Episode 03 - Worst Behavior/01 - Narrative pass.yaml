@@ -1,0 +1,167 @@
+{
+  "events": [
+    {
+      "id": "def1e03-revival",
+      "type": "resurrection",
+      "name": "The Hand restores Elektra to life",
+      "description": "The earlier procedure uses the remaining supply of resurrection material to revive Elektra.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "def-alexandra",
+        "dd2-sarcophagus",
+        "def-revival-supply"
+      ],
+      "follows": [
+        "dd2e13-device"
+      ]
+    },
+    {
+      "id": "def1e03-training",
+      "type": "training",
+      "name": "Alexandra trains the revived Elektra",
+      "description": "Elektra has impaired memories and Alexandra directs her to act as the Black Sky.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "def-alexandra"
+      ],
+      "follows": [
+        "def1e03-revival"
+      ]
+    },
+    {
+      "id": "def1e03-lawyer",
+      "type": "conversation",
+      "name": "Jessica dismisses Matt's assistance",
+      "description": "Matt nevertheless continues investigating her case.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-precinct",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "def1e03-introduce",
+      "type": "meeting",
+      "name": "Claire introduces Luke to Danny",
+      "description": "She hopes that the two can work together, but their approaches conflict.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "jj-luke",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e03-influence",
+      "type": "investigation",
+      "name": "Danny uses Rand's resources to investigate the Hand",
+      "description": "His inquiry leads him to the Midland Circle development.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e03-delores",
+      "type": "meeting",
+      "name": "Luke visits Cole's mother",
+      "description": "The conversation supplies further information about the Hand's recruitment.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "harlem",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "def-delores"
+      ]
+    },
+    {
+      "id": "def1e03-architect",
+      "type": "investigation",
+      "name": "Jessica investigates Raymond's architectural work",
+      "description": "She identifies his connection to Midland Circle.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "def1e03-confront",
+      "type": "encounter",
+      "name": "Danny confronts Alexandra at Midland Circle",
+      "description": "He attempts to use corporate influence against the Hand.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "def-alexandra"
+      ]
+    },
+    {
+      "id": "def1e03-join",
+      "type": "combat",
+      "name": "Luke, Jessica and Matt join Danny's fight",
+      "description": "The four protagonists converge at the building and fight the Hand together.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica",
+        "jj-luke",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "def1e03-recognition",
+      "type": "encounter",
+      "name": "Matt encounters the revived Elektra",
+      "description": "He recognises her during the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e03-repel",
+      "type": "combat",
+      "name": "Danny repels Elektra",
+      "description": "His intervention allows the group to escape the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "dd2-elektra"
+      ]
+    }
+  ]
+}

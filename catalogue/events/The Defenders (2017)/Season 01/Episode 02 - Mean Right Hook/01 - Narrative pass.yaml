@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "id": "def1e02-evidence",
+      "type": "retrieval",
+      "name": "Jessica takes evidence from Raymond's property",
+      "description": "Knight notices Jessica removing material during the police investigation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "lc-misty"
+      ]
+    },
+    {
+      "id": "def1e02-cole",
+      "type": "investigation",
+      "name": "Luke follows the Hand's recruitment of Harlem youths",
+      "description": "His search leads him to Cole Miller.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "harlem",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "def-cole"
+      ]
+    },
+    {
+      "id": "def1e02-workshop",
+      "type": "discovery",
+      "name": "Danny and Colleen investigate a workshop",
+      "description": "They discover the aftermath of a Hand attack on its adversaries.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "def1e02-collision",
+      "type": "combat",
+      "name": "Luke and Danny confront each other",
+      "description": "Their investigations converge and they fight before the police arrive.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "if-danny",
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "def1e02-barrier",
+      "type": "disclosure",
+      "name": "Alexandra learns that the excavation has encountered a barrier",
+      "description": "She suspects that it is a doorway rather than an ordinary wall.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-midland",
+      "evidence": "observed",
+      "participants": [
+        "def-alexandra",
+        "def-seal"
+      ]
+    },
+    {
+      "id": "def1e02-stick",
+      "type": "interrogation",
+      "name": "Alexandra questions the captive Stick",
+      "description": "She seeks information about the barrier and the Iron Fist.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "def-alexandra",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "def1e02-warning",
+      "type": "conversation",
+      "name": "Hogarth warns Jessica away from the case",
+      "description": "She asks Foggy to protect the law firm from consequences of the investigation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "def1e02-john",
+      "type": "encounter",
+      "name": "Raymond appears at Jessica's apartment",
+      "description": "He tries to explain his situation before Elektra arrives.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "def-john",
+        "jj-jessica",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e02-john-death",
+      "type": "death",
+      "name": "Raymond kills himself",
+      "description": "He dies during Elektra's confrontation with Jessica.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "def-john",
+        "jj-jessica",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "def1e02-arrest",
+      "type": "arrest",
+      "name": "Knight detains Jessica",
+      "description": "Jessica pursues Elektra but is apprehended.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "lc-misty"
+      ]
+    },
+    {
+      "id": "def1e02-counsel",
+      "type": "encounter",
+      "name": "Matt arrives as Jessica's lawyer",
+      "description": "Foggy arranges for Matt to take on the case.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "def-precinct",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "jj-jessica"
+      ]
+    }
+  ]
+}

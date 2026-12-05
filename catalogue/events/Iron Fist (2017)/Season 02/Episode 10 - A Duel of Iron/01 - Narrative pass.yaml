@@ -1,0 +1,195 @@
+{
+  "events": [
+    {
+      "id": "if2e10-flight",
+      "type": "escape",
+      "name": "Davos flees the interrupted ceremony",
+      "description": "Colleen and Danny pursue him as the incomplete transfer causes pain.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "if-colleen",
+        "if-danny"
+      ],
+      "follows": [
+        "if2e09-ritual"
+      ]
+    },
+    {
+      "id": "if2e10-ambush",
+      "type": "attack",
+      "name": "Walker attempts to kill Davos",
+      "description": "Danny intervenes because he believes Davos's death could also kill Colleen during the incomplete ritual.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "if-davos",
+        "if-danny",
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "if2e10-switch",
+      "type": "experience",
+      "name": "Misty induces a switch to Mary",
+      "description": "She helps Danny prevent Walker from killing Davos.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if2-mary",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "if2e10-completion",
+      "type": "ritual",
+      "name": "Colleen completes the Iron Fist transfer",
+      "description": "Colleen overcomes Davos and draws the remaining power from him.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if-davos"
+      ],
+      "follows": [
+        "if2e09-ritual"
+      ]
+    },
+    {
+      "id": "if2e10-arrest",
+      "type": "arrest",
+      "name": "Davos is arrested",
+      "description": "He is taken into police custody following the completion of the transfer.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "lc-misty"
+      ],
+      "follows": [
+        "if2e10-completion"
+      ]
+    },
+    {
+      "id": "if2e10-protector",
+      "type": "activity",
+      "name": "Colleen assumes responsibility for protecting Chinatown",
+      "description": "She uses the Iron Fist while retaining her personal identity.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "if2e10-walker-joy",
+      "type": "agreement",
+      "name": "Walker seeks to maintain her association with Joy",
+      "description": "The possibility of an unrecognised alter remains unresolved.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "if-joy"
+      ]
+    },
+    {
+      "id": "if2e10-bethany",
+      "type": "conversation",
+      "name": "Bethany rejects immediate reconciliation with Ward",
+      "description": "She intends to raise their child independently unless he addresses his difficulties.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-beth",
+        "if-ward"
+      ]
+    },
+    {
+      "id": "if2e10-letter",
+      "type": "communication",
+      "name": "Danny leaves Colleen a letter",
+      "description": "He connects her family's emblem with the Iron Fist and plans to investigate its history.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if2-box"
+      ]
+    },
+    {
+      "id": "if2e10-departure",
+      "type": "journey",
+      "name": "Danny and Ward leave to seek Orson Randall",
+      "description": "Danny pursues the lead concerning the previous Iron Fist's remains; Ward accompanies him.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-ward",
+        "if2-orson"
+      ]
+    },
+    {
+      "id": "if2e10-guns",
+      "type": "acquisition",
+      "name": "Danny obtains Randall's pistols",
+      "description": "Months later Danny is shown using the pistols to channel chi. Their acquisition is recounted, not directly shown here.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "if-danny",
+        "if-ward",
+        "if2-orson",
+        "if2-guns"
+      ],
+      "follows": [
+        "if2e10-departure"
+      ]
+    },
+    {
+      "id": "if2e10-manifestation",
+      "type": "manifestation",
+      "name": "Danny channels the Iron Fist through the pistols",
+      "description": "The later encounter demonstrates renewed abilities without establishing their source or whether a further transfer occurred.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-ward",
+        "if2-guns"
+      ],
+      "follows": [
+        "if2e10-guns"
+      ]
+    }
+  ]
+}

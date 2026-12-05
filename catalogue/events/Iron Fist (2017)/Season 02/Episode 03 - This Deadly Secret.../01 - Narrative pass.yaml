@@ -1,0 +1,117 @@
+{
+  "events": [
+    {
+      "id": "if2e03-dinner-plan",
+      "type": "proposal",
+      "name": "Ward requests a meeting with Joy and Davos",
+      "description": "Danny and Colleen agree to host them.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-ward",
+        "if-danny",
+        "if-colleen",
+        "if-joy",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e03-photos",
+      "type": "discovery",
+      "name": "Danny finds surveillance photographs",
+      "description": "Mary leaves evidence of surveillance at the dojo.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "if-dojo",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if2-mary",
+        "if2-photos",
+        "if-dojo"
+      ]
+    },
+    {
+      "id": "if2e03-warning",
+      "type": "communication",
+      "name": "Mary warns Danny about Walker",
+      "description": "She attributes the surveillance to Walker without explaining their shared identity.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "if-danny",
+        "if2-photos"
+      ]
+    },
+    {
+      "id": "if2e03-dinner",
+      "type": "encounter",
+      "name": "Joy and Davos attend dinner at the dojo",
+      "description": "Ward stays away, and the meeting fails to resolve the guests' grievances.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "if-dojo",
+      "evidence": "observed",
+      "participants": [
+        "if-joy",
+        "if-davos",
+        "if-danny",
+        "if-colleen",
+        "if-dojo"
+      ]
+    },
+    {
+      "id": "if2e03-discover-photos",
+      "type": "discovery",
+      "name": "Davos finds the photographs",
+      "description": "The evidence compromises the surveillance assignment arranged with Joy.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "if-joy",
+        "if2-photos"
+      ]
+    },
+    {
+      "id": "if2e03-parlay",
+      "type": "negotiation",
+      "name": "Sherry represents the Hatchets in peace talks",
+      "description": "Danny and Colleen intervene when the negotiations become violent.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-sherry",
+        "if-danny",
+        "if-colleen",
+        "if-triad",
+        "if2-tigers"
+      ]
+    },
+    {
+      "id": "if2e03-confrontation",
+      "type": "confrontation",
+      "name": "Joy and Davos confront Walker over the photographs",
+      "description": "The discovery threatens their clandestine plans.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-joy",
+        "if-davos",
+        "if2-mary",
+        "if2-photos"
+      ]
+    }
+  ]
+}

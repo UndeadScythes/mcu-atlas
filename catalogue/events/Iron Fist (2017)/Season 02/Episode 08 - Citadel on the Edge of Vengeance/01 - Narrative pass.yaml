@@ -1,0 +1,136 @@
+{
+  "events": [
+    {
+      "id": "if2e08-captivity",
+      "type": "captivity",
+      "name": "Mary Walker is held prisoner in Sokovia",
+      "description": "Her recorded account describes prolonged captivity while serving in the military; precise dates are unresolved.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "sokovia",
+      "evidence": "reported",
+      "participants": [
+        "if2-mary"
+      ]
+    },
+    {
+      "id": "if2e08-escape-history",
+      "type": "escape",
+      "name": "Mary Walker escapes captivity in Sokovia",
+      "description": "Mary credits Walker, while Walker believed Mary was responsible. The actual circumstances and responsible alter remain uncertain.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "sokovia",
+      "evidence": "reported",
+      "participants": [
+        "if2-mary"
+      ],
+      "follows": [
+        "if2e08-captivity"
+      ]
+    },
+    {
+      "id": "if2e08-message",
+      "type": "discovery",
+      "name": "Walker reviews Mary's account of their escape",
+      "description": "The incompatible recollections challenge her understanding of their past.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary"
+      ]
+    },
+    {
+      "id": "if2e08-psychiatrist",
+      "type": "consultation",
+      "name": "Walker consults Edmonds",
+      "description": "He suggests another alter may account for the discrepancy; no additional identity is confirmed.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "if-edmonds"
+      ]
+    },
+    {
+      "id": "if2e08-business",
+      "type": "proposal",
+      "name": "Joy asks Ward to take over her business project",
+      "description": "The venture commemorates their mother and Ward fears for Joy's safety.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-joy",
+        "if-ward"
+      ]
+    },
+    {
+      "id": "if2e08-contract",
+      "type": "agreement",
+      "name": "Ward obtains Walker's help against Davos",
+      "description": "He seeks protection for Joy.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-ward",
+        "if2-mary",
+        "if-joy",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e08-bowl",
+      "type": "theft",
+      "name": "BB helps Joy remove the ritual bowl",
+      "description": "They undermine Davos's control of the means of reversing the ceremony.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-bb",
+        "if-joy",
+        "if2-bowl",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e08-opposition",
+      "type": "agreement",
+      "name": "Rival criminal groups unite against Davos",
+      "description": "His campaign prompts their collective resistance.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-triad",
+        "if2-tigers",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e08-proposal",
+      "type": "proposal",
+      "name": "Danny asks Colleen to become the next Iron Fist",
+      "description": "He recognises his problematic reliance on the ability during training.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if-davos"
+      ]
+    }
+  ]
+}

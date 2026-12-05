@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "id": "if2e06-artists",
+      "type": "disclosure",
+      "name": "Joy identifies the Crane Sisters",
+      "description": "She provides the lead needed to investigate reversing the ritual.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-joy",
+        "if-colleen",
+        "lc-misty",
+        "if2-cranes"
+      ]
+    },
+    {
+      "id": "if2e06-reverse",
+      "type": "agreement",
+      "name": "Misty secures the artists' cooperation",
+      "description": "The Crane Sisters agree to undertake a reversal of the power transfer.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if-colleen",
+        "if2-cranes"
+      ]
+    },
+    {
+      "id": "if2e06-ward-joy",
+      "type": "conversation",
+      "name": "Ward fails to reconcile with Joy",
+      "description": "She refuses to forgive his earlier conduct.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-ward",
+        "if-joy"
+      ]
+    },
+    {
+      "id": "if2e06-plan",
+      "type": "agreement",
+      "name": "Danny persuades Walker to capture Davos alive",
+      "description": "Walker had intended to kill him and withdraw from her existing life.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if2-mary",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e06-fight",
+      "type": "combat",
+      "name": "Danny and Walker confront Davos",
+      "description": "They manage to incapacitate Davos but Danny sustains a severe leg injury.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if2-mary",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e06-ambulance",
+      "type": "request",
+      "name": "Walker summons medical assistance",
+      "description": "Her call brings an ambulance for Danny.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "if2e06-switch",
+      "type": "experience",
+      "name": "Mary emerges during the rescue",
+      "description": "Environmental stimuli prompt a switch from Walker to Mary; Davos is left behind.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "if-danny",
+        "if-davos"
+      ],
+      "follows": [
+        "if2e06-ambulance"
+      ]
+    }
+  ]
+}

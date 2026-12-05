@@ -1,0 +1,179 @@
+{
+  "events": [
+    {
+      "id": "if2e09-refusal",
+      "type": "refusal",
+      "name": "Colleen initially refuses Danny's proposal",
+      "description": "She is reluctant to assume the Iron Fist's responsibilities.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if-danny"
+      ]
+    },
+    {
+      "id": "if2e09-taskforce",
+      "type": "deployment",
+      "name": "Misty returns with police support and Choi",
+      "description": "Choi's cooperation provides a lead on the Golden Tigers.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if2-choi",
+        "if2-tigers"
+      ]
+    },
+    {
+      "id": "if2e09-mother",
+      "type": "discovery",
+      "name": "Colleen learns more about her mother",
+      "description": "Choi's information suggests she came to New York; her ultimate fate is unresolved.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if2-choi",
+        "if2-box"
+      ]
+    },
+    {
+      "id": "if2e09-joy",
+      "type": "injury",
+      "name": "Davos severely injures Joy",
+      "description": "He discovers the loss of the bowl and pushes Joy from a balcony.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "if-joy",
+        "if2-bowl"
+      ]
+    },
+    {
+      "id": "if2e09-betrayal",
+      "type": "communication",
+      "name": "BB's gang discloses his whereabouts",
+      "description": "His attempt to persuade his former associates to reconsider exposes the centre.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-bb",
+        "if2-youth",
+        "if-davos",
+        "if2-centre"
+      ]
+    },
+    {
+      "id": "if2e09-centre",
+      "type": "combat",
+      "name": "Danny and Colleen intervene at the community centre",
+      "description": "Davos's recruits and the assembled gang members confront one another.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "if2-centre",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if-davos",
+        "if2-youth",
+        "if-triad",
+        "if2-tigers",
+        "if2-centre"
+      ]
+    },
+    {
+      "id": "if2e09-bb",
+      "type": "death",
+      "name": "BB is killed by Crank",
+      "description": "Colleen's young acquaintance dies during the confrontation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "if2-centre",
+      "evidence": "observed",
+      "participants": [
+        "if2-bb",
+        "if2-crank",
+        "if2-centre"
+      ]
+    },
+    {
+      "id": "if2e09-capture",
+      "type": "capture",
+      "name": "Danny and Colleen subdue Davos",
+      "description": "They bring him to the dojo to reverse the earlier ceremony.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e09-joy-rescue",
+      "type": "rescue",
+      "name": "Ward, Misty and Walker find Joy",
+      "description": "Ward takes his injured sister to safety.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-ward",
+        "lc-misty",
+        "if2-mary",
+        "if-joy"
+      ]
+    },
+    {
+      "id": "if2e09-misty",
+      "type": "attack",
+      "name": "Walker incapacitates Misty",
+      "description": "Walker pursues her own objective against Davos.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "lc-misty"
+      ]
+    },
+    {
+      "id": "if2e09-ritual",
+      "type": "ritual",
+      "name": "The Crane Sisters begin transferring the power to Colleen",
+      "description": "Colleen changes her decision after BB's death. Davos wakes before the ceremony is finished, leaving both bearers able to summon the Iron Fist.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "if-dojo",
+      "evidence": "observed",
+      "participants": [
+        "if2-cranes",
+        "if-colleen",
+        "if-davos",
+        "if-danny",
+        "if2-bowl",
+        "if-dojo"
+      ],
+      "follows": [
+        "if2e09-capture"
+      ]
+    }
+  ]
+}

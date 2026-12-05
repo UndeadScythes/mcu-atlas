@@ -1,0 +1,97 @@
+{
+  "events": [
+    {
+      "id": "if2e02-duel",
+      "type": "combat",
+      "name": "Danny and Davos compete for the right to face Shou-Lao",
+      "description": "Lei Kung awards Danny victory without Davos conceding. This precedes Danny's acquisition of the Iron Fist.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "eow-kun-lun",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-davos",
+        "if-lei-kung"
+      ],
+      "partOf": [
+        "if1e02-training-history"
+      ]
+    },
+    {
+      "id": "if2e02-peace",
+      "type": "negotiation",
+      "name": "Danny urges Yang to settle the conflict",
+      "description": "He seeks a peaceful solution to the fighting with the Golden Tigers.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-yang",
+        "if-triad",
+        "if2-tigers"
+      ]
+    },
+    {
+      "id": "if2e02-mary",
+      "type": "encounter",
+      "name": "Danny meets Mary",
+      "description": "He helps the newcomer navigate the neighbourhood.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if2-mary"
+      ]
+    },
+    {
+      "id": "if2e02-bowl",
+      "type": "acquisition",
+      "name": "Joy and Davos obtain Prada's bowl",
+      "description": "They use leverage against Prada to secure an object needed for their planned ritual.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-joy",
+        "if-davos",
+        "if2-prada",
+        "if2-bowl"
+      ]
+    },
+    {
+      "id": "if2e02-sherry",
+      "type": "negotiation",
+      "name": "Colleen persuades Sherry to support a truce",
+      "description": "Sherry is asked to influence her husband.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if2-sherry",
+        "if-yang"
+      ]
+    },
+    {
+      "id": "if2e02-stroke",
+      "type": "injury",
+      "name": "Davos causes Yang to suffer a stroke",
+      "description": "Yang's change in shipping arrangements threatens Davos's plans.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "if-yang"
+      ]
+    }
+  ]
+}

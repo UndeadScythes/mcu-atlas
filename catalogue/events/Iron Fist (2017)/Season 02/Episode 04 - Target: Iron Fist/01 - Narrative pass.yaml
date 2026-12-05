@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "id": "if2e04-disclosure",
+      "type": "disclosure",
+      "name": "Joy learns about Mary's dissociative identities",
+      "description": "Walker explains her relationship to Mary and claims control over their switching.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-joy",
+        "if2-mary"
+      ]
+    },
+    {
+      "id": "if2e04-docks",
+      "type": "conflict",
+      "name": "The Golden Tigers seize the docks",
+      "description": "The Hatchets prepare to retaliate, thwarting Danny's effort at reconciliation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "if2-docks",
+      "evidence": "observed",
+      "participants": [
+        "if-triad",
+        "if2-tigers",
+        "if2-docks"
+      ]
+    },
+    {
+      "id": "if2e04-yang",
+      "type": "investigation",
+      "name": "Danny visits the incapacitated Yang",
+      "description": "Danny recognises evidence of Davos's attack and receives a shipping clue.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-yang",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e04-police",
+      "type": "conversation",
+      "name": "Misty asks Danny to leave the gang investigation to police",
+      "description": "She explains that officers had been observing the attempted truce.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if-danny",
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "if2e04-shipment",
+      "type": "acquisition",
+      "name": "Davos retrieves the earlier Iron Fist's remains",
+      "description": "He obtains tattooed material from an imported corpse. The deceased person's identity is not established here.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "if2-docks",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "if2-docks"
+      ]
+    },
+    {
+      "id": "if2e04-capture",
+      "type": "capture",
+      "name": "Walker abducts Danny",
+      "description": "She incapacitates him and delivers him to Davos.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "if-danny",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e04-ritual",
+      "type": "ritual",
+      "name": "The Crane Sisters perform the transfer ceremony",
+      "description": "Davos acquires Iron Fist abilities using the bowl, material from an earlier bearer and Danny's blood; Danny loses the ability he previously wielded.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "if-danny",
+        "if2-cranes",
+        "if2-bowl"
+      ],
+      "follows": [
+        "if2e04-capture"
+      ]
+    }
+  ]
+}

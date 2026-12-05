@@ -94,3 +94,7 @@ Initial pass: 112 events, 35 entities, 13/13 episodes. Three existing records en
 ## Luke Cage season 2 coverage update
 
 Initial coarse pass: 121 events, 30 new entities, all 13 episodes; three existing characters enriched. Next: Iron Fist season 2. No scope extension.
+
+## Iron Fist season 2 coverage update
+
+Initial coarse pass: 82 events, 22 new entities, 10/10 episodes; five existing records enriched. Next: Daredevil season 3, then The Punisher season 2 and Jessica Jones season 3. No scope extension.

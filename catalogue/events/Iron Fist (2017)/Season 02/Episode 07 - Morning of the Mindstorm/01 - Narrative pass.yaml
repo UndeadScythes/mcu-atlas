@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "id": "if2e07-brace",
+      "type": "treatment",
+      "name": "Danny begins rehabilitation using a powered brace",
+      "description": "The device aids recovery but does not immediately restore combat readiness.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if2-brace"
+      ]
+    },
+    {
+      "id": "if2e07-pike",
+      "type": "refusal",
+      "name": "Pike declines Misty's request for assistance",
+      "description": "He considers Davos's campaign against criminals a reason not to intervene.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if2-pike",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e07-recruit",
+      "type": "recruitment",
+      "name": "Davos recruits Rhyno's gang",
+      "description": "He seeks to train the youths for his campaign.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "if2-rhyno",
+        "if2-bb",
+        "if2-youth"
+      ]
+    },
+    {
+      "id": "if2e07-training",
+      "type": "training",
+      "name": "Colleen agrees to train Danny",
+      "description": "He must adapt his fighting to his injury and lack of the Iron Fist.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if-danny",
+        "if2-brace"
+      ]
+    },
+    {
+      "id": "if2e07-prada",
+      "type": "investigation",
+      "name": "Misty obtains ritual information from Prada",
+      "description": "She learns more about the items needed for the reversal.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "lc-misty",
+        "if2-prada",
+        "if2-bowl"
+      ]
+    },
+    {
+      "id": "if2e07-relapse",
+      "type": "activity",
+      "name": "Ward drinks again",
+      "description": "His distress about Joy damages his relationship with Bethany.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-ward",
+        "if2-beth"
+      ]
+    },
+    {
+      "id": "if2e07-pregnancy",
+      "type": "disclosure",
+      "name": "Bethany reveals her pregnancy",
+      "description": "Ward overhears the disclosure during a recovery meeting.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-beth",
+        "if-ward"
+      ]
+    },
+    {
+      "id": "if2e07-message",
+      "type": "communication",
+      "name": "Mary records a message for Walker",
+      "description": "After meeting Joy, Mary expresses appreciation for Walker's protection.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-mary",
+        "if-joy"
+      ]
+    }
+  ]
+}

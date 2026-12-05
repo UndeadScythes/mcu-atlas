@@ -1,0 +1,106 @@
+{
+  "events": [
+    {
+      "id": "if2e01-patrol",
+      "type": "combat",
+      "name": "Danny interrupts a Golden Tigers robbery",
+      "description": "His intervention leaves substantial damage and highlights Chinatown's developing gang conflict.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if2-tigers"
+      ]
+    },
+    {
+      "id": "if2e01-home",
+      "type": "activity",
+      "name": "Danny and Colleen share the dojo as a home",
+      "description": "Danny continues his vigilante work while Colleen volunteers in the neighbourhood.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "if-dojo",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-colleen",
+        "if-dojo"
+      ]
+    },
+    {
+      "id": "if2e01-box",
+      "type": "discovery",
+      "name": "Colleen finds a box with her family emblem",
+      "description": "The emblem prompts her to investigate its provenance.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if2-box"
+      ]
+    },
+    {
+      "id": "if2e01-choi",
+      "type": "investigation",
+      "name": "Colleen seeks information from Choi",
+      "description": "His disappearance frustrates her inquiry into the box.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "if2-choi",
+        "if2-box"
+      ]
+    },
+    {
+      "id": "if2e01-buyout",
+      "type": "agreement",
+      "name": "Danny agrees to Joy's proposed separation from Rand Enterprises",
+      "description": "Ward opposes her proposal, but Danny supports her departure.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-joy",
+        "if-ward",
+        "if-rand"
+      ]
+    },
+    {
+      "id": "if2e01-sponsor",
+      "type": "encounter",
+      "name": "Ward turns to Bethany for support",
+      "description": "His dispute with Joy creates problems in his recovery.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-ward",
+        "if2-beth"
+      ]
+    },
+    {
+      "id": "if2e01-demand",
+      "type": "conversation",
+      "name": "Davos challenges Danny's right to the Iron Fist",
+      "description": "Danny refuses to relinquish his abilities.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if-davos"
+      ]
+    }
+  ]
+}

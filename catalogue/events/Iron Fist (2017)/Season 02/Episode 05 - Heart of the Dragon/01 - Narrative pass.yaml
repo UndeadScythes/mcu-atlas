@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "if2e05-abandonment",
+      "type": "abandonment",
+      "name": "Danny is left injured after the ritual",
+      "description": "Rhyno's gang discovers him and hopes to claim a reward.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-danny",
+        "if2-rhyno",
+        "if2-youth"
+      ]
+    },
+    {
+      "id": "if2e05-fingerprints",
+      "type": "investigation",
+      "name": "Colleen and Misty trace the surveillance",
+      "description": "Ward helps obtain information about Walker from the photographs.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "lc-misty",
+        "if-ward",
+        "if2-mary",
+        "if2-photos"
+      ]
+    },
+    {
+      "id": "if2e05-killings",
+      "type": "attack",
+      "name": "Davos attacks Golden Tigers leadership",
+      "description": "He uses his newly acquired power to pursue his own campaign against organised crime.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-davos",
+        "if2-tigers"
+      ]
+    },
+    {
+      "id": "if2e05-protection",
+      "type": "agreement",
+      "name": "Joy hires Walker to protect her",
+      "description": "She fears that Davos may turn on her.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-joy",
+        "if2-mary",
+        "if-davos"
+      ]
+    },
+    {
+      "id": "if2e05-call",
+      "type": "communication",
+      "name": "BB contacts Colleen",
+      "description": "Danny persuades BB to help him obtain assistance.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-bb",
+        "if-danny",
+        "if-colleen"
+      ]
+    },
+    {
+      "id": "if2e05-rescue",
+      "type": "rescue",
+      "name": "Colleen and Misty recover Danny",
+      "description": "They remove him from the gang's custody.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "lc-misty",
+        "if-danny",
+        "if2-bb",
+        "if2-youth"
+      ]
+    },
+    {
+      "id": "if2e05-treatment",
+      "type": "treatment",
+      "name": "Bethany treats Danny's wounds",
+      "description": "Ward arranges medical assistance through his sponsor.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if2-beth",
+        "if-danny",
+        "if-ward"
+      ]
+    },
+    {
+      "id": "if2e05-detention",
+      "type": "capture",
+      "name": "Colleen and Misty detain Joy and Walker",
+      "description": "Joy's involvement in Davos's scheme becomes explicit at the dojo.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "if-colleen",
+        "lc-misty",
+        "if-joy",
+        "if2-mary",
+        "if-dojo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "events": [
+    {
+      "id": "jj1e07-wendy",
+      "type": "coercion",
+      "name": "Jessica pressures Wendy over the divorce",
+      "description": "The confrontation fails to obtain Wendy's signature.",
+      "participants": [
+        "jj-jessica",
+        "jj-wendy"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e07-ruben-death",
+      "type": "death",
+      "name": "Ruben dies in Jessica's apartment",
+      "description": "Jessica attributes his death to Kilgrave's control; the precise circumstances require verification.",
+      "participants": [
+        "jj-ruben"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "inferred"
+    },
+    {
+      "id": "jj1e07-body",
+      "type": "discovery",
+      "name": "Jessica and Malcolm discover Ruben's body",
+      "description": "The discovery prompts Jessica to devise a new plan.",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm",
+        "jj-ruben"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e07-plan",
+      "type": "planning",
+      "name": "Jessica plans to enter high-security custody",
+      "description": "She hopes Kilgrave will expose his powers in attempting to free her.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e07-house",
+      "type": "investigation",
+      "name": "Simpson locates Kilgrave's house",
+      "description": "Following the guards leads him to Jessica's former home.",
+      "participants": [
+        "jj-simpson"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e07-disposal",
+      "type": "activity",
+      "name": "Malcolm removes Ruben's body",
+      "description": "He attempts to protect Jessica from the consequences of the discovery.",
+      "participants": [
+        "jj-malcolm",
+        "jj-ruben"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e07-confession",
+      "type": "deception",
+      "name": "Jessica falsely confesses to Ruben's murder",
+      "description": "She attempts to secure imprisonment as part of her plan.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e07-station",
+      "type": "coercion",
+      "name": "Kilgrave takes control of the police station",
+      "description": "He prevents Jessica's plan from proceeding and tells her to join him.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e07-arrival",
+      "type": "arrival",
+      "name": "Jessica enters her childhood house",
+      "description": "She accompanies Kilgrave without an established renewed compulsion, seeking a way to free Hope.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

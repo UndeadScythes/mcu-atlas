@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "jj1e09-hospital",
+      "type": "treatment",
+      "name": "Kozlov treats Simpson",
+      "description": "Simpson requests the doctor and receives drugs that accelerate his recovery.",
+      "participants": [
+        "jj-simpson",
+        "jj-kozlov",
+        "jj-simpson-drugs"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-detention",
+      "type": "detention",
+      "name": "Jessica confines Kilgrave",
+      "description": "The sealed room is used to limit his ability to influence others.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-record",
+      "type": "attempt",
+      "name": "Jessica tries to record evidence of Kilgrave's abilities",
+      "description": "Her coercive interrogation fails to produce legally useful evidence.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-plea",
+      "type": "offer",
+      "name": "Hope receives a plea offer",
+      "description": "Hogarth explains the proposed sentence and Jessica encourages Hope to refuse.",
+      "participants": [
+        "jj-jeri",
+        "jj-hope",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-parents",
+      "type": "identification",
+      "name": "Jessica identifies Kilgrave's parents",
+      "description": "The medical recordings and support group lead to Louise and Albert.",
+      "participants": [
+        "jj-jessica",
+        "jj-reva-drive"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-witness",
+      "type": "agreement",
+      "name": "The Thompsons agree to confront their son",
+      "description": "Jessica brings the parents and Detective Clemons to the detention facility.",
+      "participants": [
+        "jj-jessica",
+        "jj-albert",
+        "jj-louise",
+        "jj-clemons"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-attack",
+      "type": "attack",
+      "name": "Louise attempts to stop Kilgrave",
+      "description": "The reunion ends in a confrontation when Louise attacks her son.",
+      "participants": [
+        "jj-louise",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-louise-death",
+      "type": "death",
+      "name": "Kilgrave compels Louise to kill herself",
+      "description": "Louise dies during the attempted confrontation.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-louise"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-escape",
+      "type": "escape",
+      "name": "Kilgrave escapes detention",
+      "description": "Jessica protects Albert but cannot prevent Kilgrave's escape.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave",
+        "jj-albert"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e09-immunity",
+      "type": "discovery",
+      "name": "Jessica recognises her resistance to Kilgrave",
+      "description": "His commands fail to compel her during the escape.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

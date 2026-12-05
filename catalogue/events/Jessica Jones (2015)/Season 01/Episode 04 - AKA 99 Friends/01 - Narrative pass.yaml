@@ -1,0 +1,90 @@
+{
+  "events": [
+    {
+      "id": "jj1e04-audrey-case",
+      "type": "agreement",
+      "name": "Audrey hires Jessica",
+      "description": "The proposed investigation concerns Audrey's husband's supposed infidelity.",
+      "participants": [
+        "jj-audrey",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e04-trap",
+      "type": "attack",
+      "name": "The Eastmans trap Jessica",
+      "description": "Audrey links her hostility to the loss of her mother during the New York invasion.",
+      "participants": [
+        "jj-jessica",
+        "jj-audrey",
+        "jj-audrey-husband"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e04-escape",
+      "type": "escape",
+      "name": "Jessica overcomes the Eastmans' trap",
+      "description": "She uses her strength to dissuade them from further interference.",
+      "participants": [
+        "jj-jessica",
+        "jj-audrey",
+        "jj-audrey-husband"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e04-group",
+      "type": "formation",
+      "name": "Kilgrave's victims form a support group",
+      "description": "Jessica and Hogarth identify people with credible experiences of his coercion.",
+      "participants": [
+        "jj-jessica",
+        "jj-jeri",
+        "jj-support"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e04-apology",
+      "type": "conversation",
+      "name": "Simpson apologises to Trish",
+      "description": "He attempts to make amends for the attack committed under control.",
+      "participants": [
+        "jj-simpson",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "jj-trish-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e04-spy",
+      "type": "discovery",
+      "name": "Jessica identifies Malcolm as the photographer",
+      "description": "Surveillance evidence and accounts from survivors reveal his involvement.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "events": [
+    {
+      "id": "jj1e11-hospital",
+      "type": "recovery",
+      "name": "Jessica awakens after the childhood crash",
+      "description": "She is told that her family did not survive; this is her knowledge at the time, not verified death records for each family member.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-foster",
+      "type": "activity",
+      "name": "Dorothy takes Jessica into her household",
+      "description": "Jessica becomes part of Trish's household following the crash.",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj-dorothy"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-strength",
+      "type": "discovery",
+      "name": "Young Jessica discovers her enhanced strength",
+      "description": "Her new abilities become apparent after her hospitalisation.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-search",
+      "type": "investigation",
+      "name": "Jessica searches for Albert",
+      "description": "She checks morgues for information that could lead her to Kilgrave.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-accident",
+      "type": "injury",
+      "name": "Jessica is injured in an accident",
+      "description": "Exhaustion contributes to an injury during the investigation.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-clemons",
+      "type": "discovery",
+      "name": "Jessica identifies Clemons's body",
+      "description": "She concludes that Simpson rather than Kilgrave is responsible.",
+      "participants": [
+        "jj-jessica",
+        "jj-clemons"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-fight",
+      "type": "combat",
+      "name": "Simpson attacks Jessica",
+      "description": "The enhanced Simpson overpowers the injured investigator until Trish intervenes.",
+      "participants": [
+        "jj-simpson",
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-trish-drug",
+      "type": "administration",
+      "name": "Trish uses Simpson's enhancement drug",
+      "description": "The drug helps her confront Simpson but has dangerous consequences.",
+      "participants": [
+        "jj-trish",
+        "jj-simpson-drugs"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-treatment",
+      "type": "treatment",
+      "name": "Trish receives emergency care",
+      "description": "Jessica seeks medical assistance after Trish's reaction to the drug.",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-retrieval",
+      "type": "retrieval",
+      "name": "Kozlov removes the unconscious Simpson",
+      "description": "Kozlov's group takes Simpson away from Jessica's apartment.",
+      "participants": [
+        "jj-kozlov",
+        "jj-simpson"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e11-bar",
+      "type": "destruction",
+      "name": "Luke's bar explodes",
+      "description": "Jessica arrives to find Luke caught in the destruction.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "jj-bar",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

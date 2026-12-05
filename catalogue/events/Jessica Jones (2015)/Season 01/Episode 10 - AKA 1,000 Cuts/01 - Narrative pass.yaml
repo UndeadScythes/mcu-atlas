@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "jj1e10-jeri",
+      "type": "coercion",
+      "name": "Kilgrave compels Hogarth to assist him",
+      "description": "He uses her to obtain medical treatment.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-jeri"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-wendy",
+      "type": "coercion",
+      "name": "Kilgrave orders Wendy to attack Hogarth",
+      "description": "Jeri's plan to obtain a divorce through Kilgrave ends in violence against her.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-wendy",
+        "jj-jeri"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-wendy-death",
+      "type": "death",
+      "name": "Pam kills Wendy while protecting Jeri",
+      "description": "Pam intervenes in the assault with fatal consequences for Wendy.",
+      "participants": [
+        "jj-pam",
+        "jj-wendy",
+        "jj-jeri"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-virus",
+      "type": "disclosure",
+      "name": "Albert proposes a biological explanation of Kilgrave's power",
+      "description": "He describes a transmissible agent and suggests that Jessica's immunity may aid a vaccine.",
+      "participants": [
+        "jj-albert",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "reported"
+    },
+    {
+      "id": "jj1e10-clemons-death",
+      "type": "death",
+      "name": "Simpson kills Clemons",
+      "description": "Simpson eliminates the detective guarding the evidence while pursuing his own objective.",
+      "participants": [
+        "jj-simpson",
+        "jj-clemons"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-evidence",
+      "type": "destruction",
+      "name": "Simpson destroys the detention evidence",
+      "description": "The records intended to support Hope's defence are lost.",
+      "participants": [
+        "jj-simpson"
+      ],
+      "universe": "sacred",
+      "location": "jj-cell",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-vaccine",
+      "type": "experiment",
+      "name": "Albert attempts to develop a vaccine",
+      "description": "His work does not establish an effective protective treatment.",
+      "participants": [
+        "jj-albert"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-pills",
+      "type": "retrieval",
+      "name": "Trish obtains some of Simpson's pills",
+      "description": "She sends Simpson away while retaining part of his supply.",
+      "participants": [
+        "jj-trish",
+        "jj-simpson",
+        "jj-simpson-drugs"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-release",
+      "type": "release",
+      "name": "Kilgrave secures Hope's release",
+      "description": "Hope is removed from prison through Kilgrave's interference.",
+      "participants": [
+        "jj-hope",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-exchange",
+      "type": "exchange",
+      "name": "Kilgrave demands Albert in exchange for Hope",
+      "description": "Jessica faces a choice between the captives.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-hope",
+        "jj-albert",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e10-hope-death",
+      "type": "death",
+      "name": "Hope takes her own life",
+      "description": "Her death removes the leverage Kilgrave held over Jessica's effort to exonerate her.",
+      "participants": [
+        "jj-hope",
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

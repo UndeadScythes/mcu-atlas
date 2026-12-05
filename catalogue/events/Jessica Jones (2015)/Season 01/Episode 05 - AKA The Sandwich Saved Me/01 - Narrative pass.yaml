@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "id": "jj1e05-hero",
+      "type": "activity",
+      "name": "Jessica tries helping people using her abilities",
+      "description": "A flashback depicts her earlier attempt at heroic work.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-malcolm-rescue",
+      "type": "rescue",
+      "name": "Jessica rescues Malcolm",
+      "description": "She intervenes when Malcolm is attacked, before Kilgrave approaches her.",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-first-control",
+      "type": "coercion",
+      "name": "Kilgrave first controls Jessica",
+      "description": "He compels her to accompany him after witnessing her intervention.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-relationship",
+      "type": "activity",
+      "name": "Trish and Simpson begin a relationship",
+      "description": "Their growing trust accompanies their cooperation with Jessica.",
+      "participants": [
+        "jj-trish",
+        "jj-simpson"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-plan",
+      "type": "planning",
+      "name": "The allies prepare to capture Kilgrave",
+      "description": "Simpson offers access to a sealed holding facility.",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj-simpson"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-exchange",
+      "type": "discovery",
+      "name": "Jessica observes Malcolm's exchanges with Kilgrave",
+      "description": "The meetings reveal the surveillance arrangement maintained through Malcolm's addiction.",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-capture",
+      "type": "capture",
+      "name": "The allies incapacitate Kilgrave",
+      "description": "Jessica prevents Simpson from killing the man they need as evidence.",
+      "participants": [
+        "jj-jessica",
+        "jj-simpson",
+        "jj-kilgrave",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-escape",
+      "type": "rescue",
+      "name": "Kilgrave's hired guards recover him",
+      "description": "The attempted detention fails when the guards intervene.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-recovery",
+      "type": "assistance",
+      "name": "Jessica helps Malcolm begin recovery",
+      "description": "She chooses to assist Malcolm instead of using him as bait.",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e05-deal",
+      "type": "agreement",
+      "name": "Jessica agrees to send Kilgrave photographs",
+      "description": "He offers to leave Malcolm alone in return for daily images.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

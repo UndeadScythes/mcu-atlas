@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "id": "jj1e03-powers",
+      "type": "conversation",
+      "name": "Jessica and Luke discuss their abilities",
+      "description": "The pair share knowledge of their enhanced capabilities.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e03-anaesthetic",
+      "type": "retrieval",
+      "name": "Jessica obtains anaesthetic",
+      "description": "She seeks a way to incapacitate Kilgrave.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e03-divorce",
+      "type": "separation",
+      "name": "Hogarth seeks a divorce",
+      "description": "Wendy's discovery of Jeri's affair brings their marriage into crisis.",
+      "participants": [
+        "jj-jeri",
+        "jj-wendy"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e03-broadcast",
+      "type": "interview",
+      "name": "Trish interviews Hope on air",
+      "description": "The broadcast invites other affected people to come forward and condemns Kilgrave.",
+      "participants": [
+        "jj-trish",
+        "jj-hope"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e03-simpson-order",
+      "type": "coercion",
+      "name": "Kilgrave sends Simpson against Trish",
+      "description": "Simpson acts under Kilgrave's instruction.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-simpson"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e03-attack",
+      "type": "attack",
+      "name": "Simpson attacks Trish",
+      "description": "Jessica intervenes and makes Simpson believe his assignment is complete.",
+      "participants": [
+        "jj-simpson",
+        "jj-trish",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "jj-trish-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e03-balcony",
+      "type": "coercion",
+      "name": "Kilgrave orders Simpson to die",
+      "description": "Jessica prevents Simpson from carrying out the instruction and convinces him that it has been fulfilled.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-simpson",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e03-photos",
+      "type": "discovery",
+      "name": "Jessica finds photographs of herself",
+      "description": "The collection exposes the extent of Kilgrave's surveillance.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e03-breakup",
+      "type": "separation",
+      "name": "Jessica ends her relationship with Luke",
+      "description": "Her knowledge of Reva's death makes continuing the relationship intolerable to her.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

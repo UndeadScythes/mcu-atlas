@@ -1,0 +1,158 @@
+{
+  "events": [
+    {
+      "id": "jj1e13-claire",
+      "type": "treatment",
+      "name": "Claire assists Luke's emergency treatment",
+      "description": "She helps manage the difficulties posed by Luke's resistant skin.",
+      "participants": [
+        "dd-claire",
+        "jj-luke",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-enhancement",
+      "type": "experiment",
+      "name": "Albert works to increase Kilgrave's abilities",
+      "description": "Under coercion he develops a preparation intended to overcome Jessica's immunity.",
+      "participants": [
+        "jj-albert",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-tracking",
+      "type": "investigation",
+      "name": "Jessica uses Luke's phone to locate Kilgrave",
+      "description": "The lead directs her to the home of people under Kilgrave's control.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-albert-death",
+      "type": "death",
+      "name": "Albert dies after Kilgrave's experiments",
+      "description": "Jessica arrives as Albert is dying.",
+      "participants": [
+        "jj-albert",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-luke",
+      "type": "recovery",
+      "name": "Luke regains consciousness",
+      "description": "He recovers sufficiently to leave Claire's care.",
+      "participants": [
+        "jj-luke",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-dock",
+      "type": "encounter",
+      "name": "Jessica confronts Kilgrave at the dock",
+      "description": "Kilgrave uses Trish as leverage during the confrontation.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "jj-dock",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-test",
+      "type": "deception",
+      "name": "Jessica pretends to obey Kilgrave",
+      "description": "Her apparent compliance encourages him to approach, but she addresses Trish rather than him.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "jj-dock",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-kilgrave-death",
+      "type": "death",
+      "name": "Jessica kills Kilgrave",
+      "description": "She ends the confrontation by killing him; no general existence-boundary semantics are asserted.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-dock",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-arrest",
+      "type": "arrest",
+      "name": "Jessica is arrested after Kilgrave's death",
+      "description": "Authorities take her into custody for the killing.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-release",
+      "type": "release",
+      "name": "Hogarth secures Jessica's release",
+      "description": "Jeri intervenes on Jessica's behalf.",
+      "participants": [
+        "jj-jeri",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e13-calls",
+      "type": "activity",
+      "name": "Alias receives requests for assistance",
+      "description": "People seek Jessica's help after learning of her actions.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

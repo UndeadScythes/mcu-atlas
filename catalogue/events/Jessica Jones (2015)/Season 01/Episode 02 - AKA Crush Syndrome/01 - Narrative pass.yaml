@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "jj1e02-questioning",
+      "type": "investigation",
+      "name": "Clemons questions Jessica",
+      "description": "The detective examines Hope's case and Jessica's surveillance of Luke.",
+      "participants": [
+        "jj-jessica",
+        "jj-clemons"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e02-cover",
+      "type": "deception",
+      "name": "Jessica gives Luke a false reason for watching him",
+      "description": "She attributes her interest to a supposed client's marital dispute.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "jj-bar",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e02-fight",
+      "type": "combat",
+      "name": "Jessica and Luke repel attackers",
+      "description": "Jessica discovers Luke's resistance to injury during the confrontation.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "jj-bar",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e02-legal",
+      "type": "agreement",
+      "name": "Hogarth offers conditional representation",
+      "description": "Jeri requires evidence that Kilgrave can control others before taking Hope's defence.",
+      "participants": [
+        "jj-jeri",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e02-bus",
+      "type": "accident",
+      "name": "Kilgrave is struck by a bus",
+      "description": "Jessica recalls the collision and leaving him behind.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e02-donation",
+      "type": "medical-procedure",
+      "name": "Kilgrave obtains the driver's kidneys",
+      "description": "The driver's subsequent testimony establishes involuntary organ donation.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-ambulance-driver",
+        "jj-kurata"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "reported"
+    },
+    {
+      "id": "jj1e02-driver",
+      "type": "interview",
+      "name": "Jessica locates the ambulance driver",
+      "description": "His condition helps her establish Kilgrave's survival.",
+      "participants": [
+        "jj-jessica",
+        "jj-ambulance-driver"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e02-surgeon",
+      "type": "disclosure",
+      "name": "Kurata describes Kilgrave's treatment",
+      "description": "He reports the lack of anaesthesia and agrees to provide testimony.",
+      "participants": [
+        "jj-jessica",
+        "jj-kurata"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e02-hope",
+      "type": "disclosure",
+      "name": "Hope identifies Jessica as a former victim",
+      "description": "During their consultation Hope informs Hogarth about Jessica's captivity.",
+      "participants": [
+        "jj-hope",
+        "jj-jeri"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

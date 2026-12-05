@@ -1,0 +1,117 @@
+{
+  "events": [
+    {
+      "id": "jj1e12-survival",
+      "type": "discovery",
+      "name": "Jessica finds Luke alive",
+      "description": "Luke survives the destruction of his bar and says Kilgrave ordered it.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "jj-bar",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e12-igh",
+      "type": "disclosure",
+      "name": "Dorothy gives Trish information about IGH",
+      "description": "The documents link Kozlov to IGH and show the organisation's involvement in Jessica's medical expenses.",
+      "participants": [
+        "jj-dorothy",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e12-control",
+      "type": "account",
+      "name": "Luke recounts his encounter with Kilgrave",
+      "description": "His account helps Jessica infer that Albert is being used to enhance Kilgrave's powers.",
+      "participants": [
+        "jj-luke",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e12-forgiveness",
+      "type": "deception",
+      "name": "Luke appears to forgive Jessica",
+      "description": "The apparent reconciliation is later revealed to have been directed by Kilgrave.",
+      "participants": [
+        "jj-luke",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e12-club",
+      "type": "investigation",
+      "name": "Jessica and Luke trace Kilgrave to a nightclub",
+      "description": "They investigate indications of his increased reach.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e12-reveal",
+      "type": "disclosure",
+      "name": "Kilgrave reveals his continued control of Luke",
+      "description": "He exposes the deception behind Luke's recent behaviour.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e12-fight",
+      "type": "combat",
+      "name": "Luke attacks Jessica under compulsion",
+      "description": "Kilgrave orders Luke to attack while he escapes.",
+      "participants": [
+        "jj-luke",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e12-injury",
+      "type": "injury",
+      "name": "Jessica incapacitates Luke",
+      "description": "She uses a police weapon to stop Luke; his subsequent unconsciousness requires treatment.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

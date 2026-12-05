@@ -17,7 +17,7 @@ Scope: production-level approval through Wonder Man in MCU viewing order, includ
 | All Hail the King | Absent at baseline; initial pass now added |
 | I Am Groot seasons 1–2 | Initial pass added (10/10 shorts) |
 | Daredevil seasons 1–3 | S1 initial pass added (13/39); S2–3 absent |
-| Jessica Jones seasons 1–3 | Absent; 39 episodes |
+| Jessica Jones seasons 1–3 | S1 initial pass added (13/39); S2–3 absent |
 | Luke Cage seasons 1–2 | Absent; 26 episodes |
 | Iron Fist seasons 1–2 | Absent; 23 episodes |
 | The Defenders | Absent; eight episodes |
@@ -62,3 +62,7 @@ Initial pass completed for all 13 episodes: 155 events, 52 entities; four existi
 ## I Am Groot coverage update
 
 Both seasons (10/10 shorts): 63 events, 19 new entities. Reuse the existing young Groot identity. Sacred Timeline placement provisional due to conflicting creator statements; documented in CONTRIBUTING. Next: Jessica Jones season 1.
+
+## Jessica Jones season 1 coverage update
+
+Initial pass: 124 events, 40 new entities, 13/13 episodes. Next: Daredevil season 2, then Luke Cage season 1 in the selected viewing order. No expansion of approved scope.

@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "jj1e08-stay",
+      "type": "activity",
+      "name": "Jessica stays at her childhood home",
+      "description": "Kilgrave recreates aspects of her former home while maintaining leverage over others there.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e08-phone",
+      "type": "retrieval",
+      "name": "Jessica obtains Simpson's phone",
+      "description": "She gains a means of recording after Kilgrave removes her own phone.",
+      "participants": [
+        "jj-jessica",
+        "jj-simpson"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e08-bomb",
+      "type": "discovery",
+      "name": "Jessica discovers Simpson's sabotage plan",
+      "description": "She warns Kilgrave because she needs him alive for Hope's case.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e08-recordings",
+      "type": "disclosure",
+      "name": "Kilgrave shows Jessica his childhood recordings",
+      "description": "The recovered drive contains medical footage he uses to justify his behaviour.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-jessica",
+        "jj-reva-drive"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e08-experiments",
+      "type": "experiment",
+      "name": "The Thompsons experiment on their son",
+      "description": "Archival footage depicts childhood medical procedures and Kevin's emerging control.",
+      "participants": [
+        "jj-kilgrave",
+        "jj-albert",
+        "jj-louise"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e08-rescue",
+      "type": "rescue",
+      "name": "Jessica persuades Kilgrave to help hostages",
+      "description": "She demonstrates a possible beneficial use of his powers.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e08-consult",
+      "type": "conversation",
+      "name": "Jessica discusses the situation with Trish",
+      "description": "She considers whether Kilgrave can be persuaded to help others.",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "jj-trish-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e08-capture",
+      "type": "capture",
+      "name": "Jessica incapacitates and removes Kilgrave",
+      "description": "She exploits a distraction to secure him for detention.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e08-simpson-injury",
+      "type": "injury",
+      "name": "Simpson is injured by an explosion",
+      "description": "Kilgrave's interference leaves Simpson seriously wounded.",
+      "participants": [
+        "jj-simpson"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

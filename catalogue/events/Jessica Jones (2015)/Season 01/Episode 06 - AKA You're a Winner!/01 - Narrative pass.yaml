@@ -1,0 +1,158 @@
+{
+  "events": [
+    {
+      "id": "jj1e06-poker",
+      "type": "activity",
+      "name": "Kilgrave wins money through coercion",
+      "description": "He uses his abilities during a poker game.",
+      "participants": [
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-house",
+      "type": "purchase",
+      "name": "Kilgrave buys Jessica's childhood home",
+      "description": "He acquires the former Jones residence.",
+      "participants": [
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "jj-childhood-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-pregnancy",
+      "type": "disclosure",
+      "name": "Hope tells Jessica about her pregnancy",
+      "description": "Hope explains the consequences of Kilgrave's abuse and her efforts to end the pregnancy.",
+      "participants": [
+        "jj-hope",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-abortion",
+      "type": "treatment",
+      "name": "Hope receives medication to end her pregnancy",
+      "description": "Jessica provides the requested medication.",
+      "participants": [
+        "jj-jessica",
+        "jj-hope"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-sample",
+      "type": "decision",
+      "name": "Hogarth arranges to retain biological material",
+      "description": "Jeri seeks access to material associated with Hope's pregnancy.",
+      "participants": [
+        "jj-jeri"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-case",
+      "type": "agreement",
+      "name": "Luke hires Jessica to find a missing man",
+      "description": "The search is connected to records concerning Reva's death.",
+      "participants": [
+        "jj-luke",
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "jj-bar",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-box",
+      "type": "retrieval",
+      "name": "Jessica retrieves Reva's hidden box",
+      "description": "A flashback shows the earlier compelled recovery of the container.",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave",
+        "jj-reva",
+        "jj-reva-box"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-reva-death",
+      "type": "death",
+      "name": "Jessica kills Reva under Kilgrave's control",
+      "description": "The recalled encounter establishes Jessica's role in Reva's death, without voluntary intent.",
+      "participants": [
+        "jj-jessica",
+        "jj-reva",
+        "jj-kilgrave"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-file",
+      "type": "retrieval",
+      "name": "Jessica and Luke obtain the bus driver's records",
+      "description": "Their investigation leads Luke to the driver he believes responsible for Reva's death.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-confession",
+      "type": "disclosure",
+      "name": "Jessica tells Luke how Reva died",
+      "description": "She intervenes before Luke retaliates and reveals her own coerced actions.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e06-departure",
+      "type": "separation",
+      "name": "Luke leaves Jessica",
+      "description": "He is distressed by her concealment of the circumstances.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

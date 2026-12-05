@@ -1,0 +1,142 @@
+{
+  "events": [
+    {
+      "id": "jj1e01-subpoena",
+      "type": "activity",
+      "name": "Jessica serves Spheeris",
+      "description": "She delivers legal papers on Hogarth's behalf, revealing her strength.",
+      "participants": [
+        "jj-jessica",
+        "jj-spheeris"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-surveillance",
+      "type": "investigation",
+      "name": "Jessica watches Luke's bar",
+      "description": "Her interest in the proprietor prompts repeated surveillance.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-meeting",
+      "type": "encounter",
+      "name": "Luke meets Jessica",
+      "description": "Luke invites Jessica into his bar and they become intimate.",
+      "participants": [
+        "jj-jessica",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "jj-bar",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-photo",
+      "type": "observation",
+      "name": "Jessica sees Reva's photograph",
+      "description": "The image unsettles Jessica and she leaves.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-case",
+      "type": "agreement",
+      "name": "The Shlottmans hire Jessica",
+      "description": "Hope's parents seek help locating their missing daughter.",
+      "participants": [
+        "jj-jessica",
+        "jj-bob",
+        "jj-barbara"
+      ],
+      "universe": "sacred",
+      "location": "jj-apartment",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-lead",
+      "type": "discovery",
+      "name": "Jessica connects Hope's disappearance to Kilgrave",
+      "description": "The investigation convinces her that the man she thought dead is alive.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-decision",
+      "type": "conversation",
+      "name": "Trish urges Jessica to help Hope",
+      "description": "Jessica considers fleeing but remains to investigate.",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "universe": "sacred",
+      "location": "jj-trish-home",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-rescue",
+      "type": "rescue",
+      "name": "Jessica retrieves Hope",
+      "description": "She finds the student in a hotel and brings her to her parents.",
+      "participants": [
+        "jj-jessica",
+        "jj-hope"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-murders",
+      "type": "death",
+      "name": "Hope kills her parents under compulsion",
+      "description": "Kilgrave's prior instructions result in the deaths of Bob and Barbara.",
+      "participants": [
+        "jj-hope",
+        "jj-bob",
+        "jj-barbara"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "jj1e01-return",
+      "type": "decision",
+      "name": "Jessica commits to helping Hope",
+      "description": "Rather than flee, Jessica returns to confront the consequences of the killings.",
+      "participants": [
+        "jj-jessica"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

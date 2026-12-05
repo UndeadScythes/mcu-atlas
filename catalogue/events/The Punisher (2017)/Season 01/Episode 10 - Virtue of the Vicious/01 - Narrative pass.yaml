@@ -1,0 +1,150 @@
+{
+  "events": [
+    {
+      "id": "pun1e10-fundraiser",
+      "type": "agreement",
+      "name": "Ori hires Anvil for his fundraiser",
+      "description": "Russo's company provides security for the event.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun-ori",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e10-lange-death",
+      "type": "death",
+      "name": "Wilson kills Lange",
+      "description": "Lange's death is connected to Wilson's subsequent attack.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "pun-lange"
+      ]
+    },
+    {
+      "id": "pun1e10-anvil",
+      "type": "disclosure",
+      "name": "Hernandez identifies former Anvil personnel",
+      "description": "He informs Madani about the mercenaries involved in Stein's death.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-hernandez",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e10-interviews",
+      "type": "meeting",
+      "name": "Madani questions Russo and Karen interviews Ori",
+      "description": "Their inquiries converge at the fundraiser venue.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-russo",
+        "dba-karen",
+        "pun-ori"
+      ]
+    },
+    {
+      "id": "pun1e10-attack",
+      "type": "attack",
+      "name": "Wilson attacks the fundraiser",
+      "description": "Castle intervenes to protect the people threatened.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "dba-frank-castle",
+        "pun-ori"
+      ]
+    },
+    {
+      "id": "pun1e10-hostage",
+      "type": "abduction",
+      "name": "Wilson takes Karen hostage",
+      "description": "Castle attempts to free her.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "pun1e10-betrayal",
+      "type": "discovery",
+      "name": "Castle and Madani recognise Russo's betrayal",
+      "description": "Russo's conduct exposes his opposition to Castle and raises suspicion concerning Stein.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-hotel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-madani",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e10-rescue",
+      "type": "rescue",
+      "name": "Castle helps Karen escape",
+      "description": "Karen survives the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-hotel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "pun1e10-lewis-death",
+      "type": "death",
+      "name": "Wilson dies during the hostage incident",
+      "description": "Wilson's own actions cause his death after Karen escapes.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis"
+      ]
+    },
+    {
+      "id": "pun1e10-inquiry",
+      "type": "investigation",
+      "name": "Mahoney interviews the survivors",
+      "description": "He gathers their differing accounts of the incident.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-mahoney",
+        "pun-madani",
+        "pun-russo",
+        "pun-ori",
+        "dba-karen"
+      ]
+    }
+  ]
+}

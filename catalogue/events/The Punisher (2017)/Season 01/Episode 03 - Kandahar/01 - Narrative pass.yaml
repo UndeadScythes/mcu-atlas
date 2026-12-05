@@ -1,0 +1,175 @@
+{
+  "events": [
+    {
+      "id": "pun1e03-unit",
+      "type": "formation",
+      "name": "Cerberus operates in Kandahar",
+      "description": "Castle and Russo are selected to lead teams within the covert unit.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun-kandahar",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo",
+        "pun-rawlins",
+        "dd2-schoonover"
+      ]
+    },
+    {
+      "id": "pun1e03-zubair",
+      "type": "death",
+      "name": "Cerberus kills Ahmad Zubair",
+      "description": "Castle's unit participates in the killing, which is recorded.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun-kandahar",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-zubair"
+      ]
+    },
+    {
+      "id": "pun1e03-record",
+      "type": "recording",
+      "name": "Henderson records the Zubair killing",
+      "description": "The footage later provides evidence of Cerberus's conduct.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun-kandahar",
+      "evidence": "observed",
+      "participants": [
+        "pun-gunner",
+        "pun-zubair-video"
+      ]
+    },
+    {
+      "id": "pun1e03-leak",
+      "type": "disclosure",
+      "name": "Lieberman leaks the footage to Madani",
+      "description": "He decides the recording should reach an investigator.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro",
+        "pun-zubair-video"
+      ]
+    },
+    {
+      "id": "pun1e03-wolf-attack",
+      "type": "attack",
+      "name": "Wolf attempts to kill Lieberman",
+      "description": "Lieberman survives and disappears from his family.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-wolf",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e03-ambush",
+      "type": "combat",
+      "name": "Cerberus suffers an ambush",
+      "description": "Castle saves fellow members during a dangerous operation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun-kandahar",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo",
+        "dd2-schoonover"
+      ]
+    },
+    {
+      "id": "pun1e03-rawlins",
+      "type": "attack",
+      "name": "Castle injures Agent Orange",
+      "description": "Castle confronts the official over the operation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun-kandahar",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-rawlins"
+      ]
+    },
+    {
+      "id": "pun1e03-departure",
+      "type": "departure",
+      "name": "Castle and Russo leave Cerberus",
+      "description": "Their involvement in the unit ends.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun-kandahar",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e03-interrogate",
+      "type": "interrogation",
+      "name": "Castle questions Lieberman",
+      "description": "Lieberman explains his survival and the purpose of the leaked footage.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e03-alliance",
+      "type": "agreement",
+      "name": "Castle and Lieberman agree to cooperate",
+      "description": "They decide to identify those responsible for the conspiracy.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e03-grave",
+      "type": "visit",
+      "name": "Hoyle and Russo visit Castle's grave",
+      "description": "Hoyle does not disclose Castle's survival.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-castle-grave",
+      "evidence": "observed",
+      "participants": [
+        "pun-curtis",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e03-clay",
+      "type": "accident",
+      "name": "Wilson endangers his father",
+      "description": "Wilson's struggle to adjust to civilian life causes an alarming incident.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "pun-clay"
+      ]
+    }
+  ]
+}

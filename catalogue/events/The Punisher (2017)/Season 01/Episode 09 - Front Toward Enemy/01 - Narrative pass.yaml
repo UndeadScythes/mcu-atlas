@@ -1,0 +1,126 @@
+{
+  "events": [
+    {
+      "id": "pun1e09-attacks",
+      "type": "attack",
+      "name": "Wilson carries out attacks in New York",
+      "description": "The attacks cause deaths and lead to a public investigation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis"
+      ]
+    },
+    {
+      "id": "pun1e09-letter",
+      "type": "communication",
+      "name": "Wilson contacts Karen",
+      "description": "He claims responsibility and seeks public endorsement.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "pun1e09-publication",
+      "type": "publication",
+      "name": "Karen publishes a rebuttal",
+      "description": "She publicly rejects Wilson's justification.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "pun1e09-radio",
+      "type": "discussion",
+      "name": "Karen debates Senator Ori on air",
+      "description": "Wilson contacts the programme and Castle and Hoyle recognise him.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "pun-ori"
+      ]
+    },
+    {
+      "id": "pun1e09-funeral",
+      "type": "decision",
+      "name": "Madani prepares to reveal her investigation",
+      "description": "She intends to act following Stein's death.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e09-curtis",
+      "type": "attack",
+      "name": "Wilson attacks Hoyle",
+      "description": "Hoyle's attempt to intervene puts his life in danger.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "pun-curtis"
+      ]
+    },
+    {
+      "id": "pun1e09-rescue",
+      "type": "rescue",
+      "name": "Castle saves Hoyle",
+      "description": "Castle intervenes and Hoyle survives.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis"
+      ]
+    },
+    {
+      "id": "pun1e09-disclosure",
+      "type": "disclosure",
+      "name": "Lieberman informs Madani about Rawlins",
+      "description": "He provides information about their investigation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e09-exposure",
+      "type": "publication",
+      "name": "Castle's survival becomes public",
+      "description": "Media coverage identifies him after the incident involving Hoyle.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    }
+  ]
+}

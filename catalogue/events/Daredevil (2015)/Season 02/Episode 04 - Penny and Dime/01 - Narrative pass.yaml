@@ -30,7 +30,7 @@
       "id": "dd2e04-family",
       "type": "attack",
       "name": "The Castle family is caught in a failed criminal transaction",
-      "description": "The earlier shooting kills Frank's wife and children and severely injures Frank; circumstances remain under investigation.",
+      "description": "Frank Castle's family is killed and Frank gravely injured at the carousel. Initially investigated as a failed criminal transaction; subsequent testimony links their targeting to the Cerberus conspiracy. Preserve uncertainty over the precise responsibilities of individual participants.",
       "universe": "sacred",
       "time": "unknown",
       "location": "dd2-carousel",
@@ -40,7 +40,8 @@
         "dd2-maria",
         "dd2-lisa",
         "dd2-frank-jr"
-      ]
+      ],
+      "notes": "The Punisher S1 expands the context through testimony and recollections; no duplicate attack or independent deaths inferred from repeated dreams."
     },
     {
       "id": "dd2e04-capture",

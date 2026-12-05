@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "id": "pun1e01-revenge",
+      "type": "attack",
+      "name": "Castle concludes his pursuit of the gangs",
+      "description": "Castle targets remaining individuals he believes responsible for his family's deaths.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e01-work",
+      "type": "employment",
+      "name": "Castle takes demolition work under an assumed identity",
+      "description": "Months later he lives apart from his earlier associates and works at the construction site.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-worksite",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e01-nightmares",
+      "type": "experience",
+      "name": "Castle experiences recurring nightmares",
+      "description": "His recollections of his family disturb his sleep; they are not new historical killings.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e01-support",
+      "type": "encounter",
+      "name": "Castle visits Hoyle",
+      "description": "Hoyle offers support while Castle remains reluctant to discuss his service.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis"
+      ]
+    },
+    {
+      "id": "pun1e01-donny",
+      "type": "encounter",
+      "name": "Chavez attempts to befriend Castle",
+      "description": "They meet through their employment.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-worksite",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-donny"
+      ]
+    },
+    {
+      "id": "pun1e01-robbery",
+      "type": "robbery",
+      "name": "Chavez joins a failed robbery",
+      "description": "His participation exposes him to retaliation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-donny"
+      ]
+    },
+    {
+      "id": "pun1e01-rescue",
+      "type": "rescue",
+      "name": "Castle saves Chavez",
+      "description": "Castle intervenes when Chavez's colleagues turn against him.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-worksite",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-donny"
+      ]
+    },
+    {
+      "id": "pun1e01-retaliation",
+      "type": "attack",
+      "name": "Castle stops the Gnucci family's pursuit of Chavez",
+      "description": "Castle confronts the criminals threatening the worker.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e01-investigation",
+      "type": "investigation",
+      "name": "Madani investigates Zubair's killing",
+      "description": "She seeks evidence connecting Castle's former unit to the death.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-madani-office",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani"
+      ]
+    }
+  ]
+}

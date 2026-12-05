@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "id": "pun1e02-track",
+      "type": "investigation",
+      "name": "Lieberman identifies Castle",
+      "description": "Surveillance reveals that Castle is alive.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e02-contact",
+      "type": "communication",
+      "name": "Micro contacts Castle",
+      "description": "He directs Castle's attention to the disc recovered from his former home.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e02-view",
+      "type": "discovery",
+      "name": "Castle reviews the Zubair recording",
+      "description": "The disc provides evidence of his former unit's conduct.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-micro-disc",
+        "pun-zubair-video"
+      ],
+      "follows": [
+        "dd2e13-micro"
+      ]
+    },
+    {
+      "id": "pun1e02-order",
+      "type": "order",
+      "name": "Wolf orders Madani to abandon her investigation",
+      "description": "Madani seeks an alternative means of questioning Russo.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-madani-office",
+      "evidence": "observed",
+      "participants": [
+        "pun-wolf",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e02-anvil",
+      "type": "meeting",
+      "name": "Madani consults Russo through Anvil",
+      "description": "The company's work offers her access to Castle's former colleague.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e02-identity",
+      "type": "identification",
+      "name": "Karen identifies Micro as Lieberman",
+      "description": "Her investigation establishes his former employment and reported death.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e02-wolf",
+      "type": "interrogation",
+      "name": "Castle questions Wolf",
+      "description": "Wolf links the pursuit of Castle and his family to the leaked evidence.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-wolf"
+      ]
+    },
+    {
+      "id": "pun1e02-wolf-death",
+      "type": "death",
+      "name": "Castle kills Wolf",
+      "description": "The confrontation ends in Wolf's death.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-wolf"
+      ]
+    },
+    {
+      "id": "pun1e02-sarah",
+      "type": "encounter",
+      "name": "Castle makes contact with Sarah",
+      "description": "He approaches Lieberman's family to draw him out.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-sarah"
+      ]
+    },
+    {
+      "id": "pun1e02-base",
+      "type": "infiltration",
+      "name": "Castle locates Lieberman's hideout",
+      "description": "Hoyle helps Castle reach the facility.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis"
+      ]
+    }
+  ]
+}

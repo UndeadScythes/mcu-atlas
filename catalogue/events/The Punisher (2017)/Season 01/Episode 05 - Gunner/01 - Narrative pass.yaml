@@ -1,0 +1,114 @@
+{
+  "events": [
+    {
+      "id": "pun1e05-dinner",
+      "type": "agreement",
+      "name": "Sarah invites Castle to dinner",
+      "description": "Castle accepts but later misses the appointment.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-sarah",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e05-karen",
+      "type": "interview",
+      "name": "Madani questions Karen",
+      "description": "She seeks information about Castle.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "pun1e05-surveillance",
+      "type": "surveillance",
+      "name": "Rawlins monitors Madani's investigation",
+      "description": "He learns that she is looking for former Cerberus members.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-rawlins"
+      ]
+    },
+    {
+      "id": "pun1e05-promotion",
+      "type": "offer",
+      "name": "James discusses a future appointment with Rawlins",
+      "description": "She seeks his support as she advances within the CIA.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-james",
+        "pun-rawlins"
+      ]
+    },
+    {
+      "id": "pun1e05-gunner",
+      "type": "encounter",
+      "name": "Castle finds Henderson",
+      "description": "Henderson describes the operation's alleged drug trafficking and his role in exposing it.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-gunner-cabin",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-gunner"
+      ]
+    },
+    {
+      "id": "pun1e05-attack",
+      "type": "attack",
+      "name": "Rawlins's operation targets Henderson",
+      "description": "Castle and Henderson are injured during the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-gunner-cabin",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-gunner"
+      ]
+    },
+    {
+      "id": "pun1e05-gunner-death",
+      "type": "death",
+      "name": "Henderson dies",
+      "description": "Lieberman helps Castle survive but Henderson succumbs to his injuries.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-gunner-cabin",
+      "evidence": "observed",
+      "participants": [
+        "pun-gunner"
+      ]
+    },
+    {
+      "id": "pun1e05-relationship",
+      "type": "encounter",
+      "name": "Madani and Russo become intimate",
+      "description": "Their relationship develops while she investigates his former unit.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-russo"
+      ]
+    }
+  ]
+}

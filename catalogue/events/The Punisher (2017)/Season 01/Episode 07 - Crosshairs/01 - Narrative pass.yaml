@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "pun1e07-bug",
+      "type": "discovery",
+      "name": "Madani and Stein discover surveillance of their office",
+      "description": "They realise their discussion of Henderson may have exposed him.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-madani-office",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-stein"
+      ]
+    },
+    {
+      "id": "pun1e07-target",
+      "type": "planning",
+      "name": "Castle and Lieberman pursue Bennett",
+      "description": "They hope to identify the official known as Agent Orange.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e07-trap",
+      "type": "deception",
+      "name": "Rawlins and Russo prepare to counter Castle",
+      "description": "Their cooperation remains concealed from Castle.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-rawlins",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e07-base",
+      "type": "combat",
+      "name": "Castle encounters concealed opponents while pursuing Bennett",
+      "description": "He survives the encounter and continues the investigation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e07-bennett",
+      "type": "encounter",
+      "name": "Bennett meets Rawlins and Russo",
+      "description": "They discuss his departure from the country.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-bennett",
+        "pun-rawlins",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e07-bennett-death",
+      "type": "death",
+      "name": "Russo kills Bennett",
+      "description": "Rawlins directs Russo to eliminate Bennett.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-bennett",
+        "pun-rawlins"
+      ]
+    },
+    {
+      "id": "pun1e07-identification",
+      "type": "identification",
+      "name": "Castle identifies Agent Orange as Rawlins",
+      "description": "The encounter confirms the official's identity.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-rawlins"
+      ]
+    },
+    {
+      "id": "pun1e07-attempt",
+      "type": "attempt",
+      "name": "Castle fails to kill Rawlins",
+      "description": "Rawlins survives the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-rawlins"
+      ]
+    }
+  ]
+}

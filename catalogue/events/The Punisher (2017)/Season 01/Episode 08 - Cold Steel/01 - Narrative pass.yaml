@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "id": "pun1e08-mother",
+      "type": "visit",
+      "name": "Russo visits his institutionalised mother",
+      "description": "The visit reveals a history he conceals from Madani.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-russo-mother"
+      ]
+    },
+    {
+      "id": "pun1e08-cameras",
+      "type": "disruption",
+      "name": "Lieberman's view of his home is interrupted",
+      "description": "Sarah disconnects internet access after a dispute with Zach.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-sarah",
+        "pun-zach"
+      ]
+    },
+    {
+      "id": "pun1e08-repair",
+      "type": "repair",
+      "name": "Castle restores the family's internet connection",
+      "description": "He spends time with Sarah and learns of Zach's difficulties.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-sarah"
+      ]
+    },
+    {
+      "id": "pun1e08-kiss",
+      "type": "encounter",
+      "name": "Sarah kisses Castle",
+      "description": "She subsequently regrets the encounter.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-sarah",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e08-decision",
+      "type": "decision",
+      "name": "Lieberman seeks to involve Madani",
+      "description": "He wants to bring the investigation to an end and return to his family.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e08-operation",
+      "type": "deception",
+      "name": "Madani and Stein exploit the surveillance device",
+      "description": "They plan an operation to identify the people monitoring them.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-madani-office",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-stein"
+      ]
+    },
+    {
+      "id": "pun1e08-attack",
+      "type": "combat",
+      "name": "Homeland Security confronts Russo's mercenaries",
+      "description": "The operation exposes their involvement.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-stein"
+      ]
+    },
+    {
+      "id": "pun1e08-stein-death",
+      "type": "death",
+      "name": "Russo kills Stein",
+      "description": "Russo escapes the operation and conceals his responsibility.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-stein"
+      ]
+    },
+    {
+      "id": "pun1e08-grief",
+      "type": "conversation",
+      "name": "Russo consoles Madani",
+      "description": "She is unaware that he killed her partner.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-madani"
+      ]
+    }
+  ]
+}

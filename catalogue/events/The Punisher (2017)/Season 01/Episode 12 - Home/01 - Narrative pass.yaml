@@ -1,0 +1,168 @@
+{
+  "events": [
+    {
+      "id": "pun1e12-deal",
+      "type": "agreement",
+      "name": "Castle arranges an exchange with Russo",
+      "description": "Castle and Lieberman offer themselves for Sarah and Zach.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e12-testimony",
+      "type": "recording",
+      "name": "Madani records Castle's testimony",
+      "description": "His account supplies evidence of Cerberus's conduct.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dba-frank-castle",
+        "pun-testimony"
+      ]
+    },
+    {
+      "id": "pun1e12-fake",
+      "type": "agreement",
+      "name": "Lieberman arranges a staged death with Homeland Security",
+      "description": "He seeks protection and the opportunity to return to his family.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e12-exchange",
+      "type": "exchange",
+      "name": "Sarah and Zach are freed during the exchange",
+      "description": "Castle is taken captive and Lieberman's apparent death is staged.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-micro",
+        "pun-sarah",
+        "pun-zach",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e12-reunion",
+      "type": "encounter",
+      "name": "Lieberman reunites with his family",
+      "description": "He attempts to explain his disappearance.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro",
+        "pun-sarah",
+        "pun-zach",
+        "pun-leo"
+      ]
+    },
+    {
+      "id": "pun1e12-captivity",
+      "type": "detention",
+      "name": "Rawlins and Russo hold Castle at the power station",
+      "description": "Castle suffers severe injuries while their conduct is recorded.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-rawlins",
+        "pun-russo",
+        "pun-surveillance-record"
+      ]
+    },
+    {
+      "id": "pun1e12-vision",
+      "type": "experience",
+      "name": "Castle experiences visions of Maria",
+      "description": "The experience reflects his struggle to continue living and does not establish Maria's physical presence.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e12-lead",
+      "type": "disclosure",
+      "name": "Lieberman tells Madani where Castle is held",
+      "description": "He abandons his earlier agreement to leave Castle to finish the confrontation alone.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e12-turn",
+      "type": "intervention",
+      "name": "Russo turns against Rawlins",
+      "description": "He enables Castle to break free.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "dba-frank-castle",
+        "pun-rawlins"
+      ]
+    },
+    {
+      "id": "pun1e12-rawlins-death",
+      "type": "death",
+      "name": "Castle kills Rawlins",
+      "description": "The confrontation ends Rawlins's involvement in the conspiracy.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-rawlins"
+      ]
+    },
+    {
+      "id": "pun1e12-rescue",
+      "type": "rescue",
+      "name": "Madani intervenes to save Castle",
+      "description": "She prevents Russo from killing him.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    }
+  ]
+}

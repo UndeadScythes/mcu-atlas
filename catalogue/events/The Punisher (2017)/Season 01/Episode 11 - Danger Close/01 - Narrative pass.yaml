@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "pun1e11-disavow",
+      "type": "communication",
+      "name": "Russo publicly distances himself from Castle",
+      "description": "He denies allegiance to his former friend.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e11-tip",
+      "type": "communication",
+      "name": "Zach reports Castle to police",
+      "description": "His report exposes the family's connection to Castle.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-zach"
+      ]
+    },
+    {
+      "id": "pun1e11-abduction",
+      "type": "abduction",
+      "name": "Rawlins's associates seize Sarah and Zach",
+      "description": "Leo escapes capture.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-sarah",
+        "pun-zach"
+      ]
+    },
+    {
+      "id": "pun1e11-reconcile",
+      "type": "agreement",
+      "name": "Castle and Lieberman continue cooperating",
+      "description": "Their disagreement gives way to an effort to protect the family.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e11-leo",
+      "type": "rescue",
+      "name": "Lieberman reaches Leo",
+      "description": "He brings his daughter to safety.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro",
+        "pun-leo"
+      ]
+    },
+    {
+      "id": "pun1e11-confront",
+      "type": "conversation",
+      "name": "Madani confronts Russo over Stein's death",
+      "description": "Russo denies responsibility.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e11-cia",
+      "type": "disclosure",
+      "name": "Madani and Hernandez approach James",
+      "description": "They provide evidence concerning Rawlins.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-hernandez",
+        "pun-james"
+      ]
+    },
+    {
+      "id": "pun1e11-attack",
+      "type": "combat",
+      "name": "Castle survives an attack at the power station",
+      "description": "Russo's associates fail to eliminate him.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e11-scapegoat",
+      "type": "agreement",
+      "name": "Rawlins proposes shifting blame to Russo",
+      "description": "James demands his resignation as part of their arrangement.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-rawlins",
+        "pun-james"
+      ]
+    },
+    {
+      "id": "pun1e11-reunion",
+      "type": "meeting",
+      "name": "Castle and Madani meet Lieberman and Leo",
+      "description": "The allies prepare to recover the captives.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-madani",
+        "pun-micro",
+        "pun-leo"
+      ]
+    }
+  ]
+}

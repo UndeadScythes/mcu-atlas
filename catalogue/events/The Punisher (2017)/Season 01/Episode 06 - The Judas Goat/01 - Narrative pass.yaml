@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "pun1e06-care",
+      "type": "treatment",
+      "name": "Hoyle treats Castle",
+      "description": "Lieberman asks Hoyle to help the injured man.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-power-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-micro",
+        "pun-curtis"
+      ]
+    },
+    {
+      "id": "pun1e06-body",
+      "type": "investigation",
+      "name": "Madani investigates Henderson's death",
+      "description": "Evidence at the site confirms Castle was there.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-gunner-cabin",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e06-protest",
+      "type": "arrest",
+      "name": "Wilson is arrested during a protest",
+      "description": "Hoyle assists him after O'Connor leaves him behind.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "pun-oconnor",
+        "pun-curtis"
+      ]
+    },
+    {
+      "id": "pun1e06-lie",
+      "type": "disclosure",
+      "name": "Hoyle exposes O'Connor's false service claims",
+      "description": "Wilson learns that the man he admired misrepresented his history.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-curtis",
+        "pun-lewis"
+      ]
+    },
+    {
+      "id": "pun1e06-reveal",
+      "type": "disclosure",
+      "name": "Madani tells Russo that Castle survived",
+      "description": "Russo attempts to contact his old friend.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e06-reunion",
+      "type": "encounter",
+      "name": "Castle reunites with Russo",
+      "description": "Castle describes his investigation and reasons for staying hidden.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e06-offer",
+      "type": "offer",
+      "name": "Russo offers Castle a new life overseas",
+      "description": "Castle declines and continues investigating.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e06-oconnor-death",
+      "type": "death",
+      "name": "Wilson kills O'Connor",
+      "description": "Their confrontation over O'Connor's false claims ends in his death.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "pun-oconnor"
+      ]
+    },
+    {
+      "id": "pun1e06-apology",
+      "type": "conversation",
+      "name": "Castle apologises to Sarah",
+      "description": "He returns after missing the dinner.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-sarah"
+      ]
+    }
+  ]
+}

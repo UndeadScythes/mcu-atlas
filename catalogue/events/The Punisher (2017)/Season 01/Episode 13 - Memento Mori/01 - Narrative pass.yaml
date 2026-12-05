@@ -1,0 +1,163 @@
+{
+  "events": [
+    {
+      "id": "pun1e13-care",
+      "type": "treatment",
+      "name": "Madani's father treats Castle",
+      "description": "Madani takes the severely injured Castle to her father for care.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-father",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e13-stand-down",
+      "type": "order",
+      "name": "Madani is instructed to stop pursuing the case",
+      "description": "She withholds Castle's location.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e13-hoyle",
+      "type": "abduction",
+      "name": "Russo takes Hoyle hostage",
+      "description": "He forces a renewed confrontation with Castle.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-curtis"
+      ]
+    },
+    {
+      "id": "pun1e13-carousel",
+      "type": "encounter",
+      "name": "Castle confronts Russo at the carousel",
+      "description": "The two meet at the site of the Castle family's deaths.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "dd2-carousel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo"
+      ],
+      "follows": [
+        "dd2e04-family"
+      ]
+    },
+    {
+      "id": "pun1e13-madani-injury",
+      "type": "injury",
+      "name": "Russo critically injures Madani",
+      "description": "Madani intervenes and is severely wounded.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "dd2-carousel",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun1e13-russo-injury",
+      "type": "injury",
+      "name": "Castle defeats and disfigures Russo",
+      "description": "Castle leaves Russo alive.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "dd2-carousel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e13-custody",
+      "type": "arrest",
+      "name": "Authorities take Castle into custody",
+      "description": "Madani and Russo receive hospital treatment.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun1e13-survival",
+      "type": "recovery",
+      "name": "Madani and Russo survive their injuries",
+      "description": "Their subsequent hospitalisation establishes continued survival.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e13-release",
+      "type": "release",
+      "name": "Castle receives a clean slate",
+      "description": "Hernandez and James release him following Madani's intervention.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-hernandez",
+        "pun-james"
+      ]
+    },
+    {
+      "id": "pun1e13-family",
+      "type": "return",
+      "name": "Lieberman returns home",
+      "description": "Following testimony he resumes life with his family.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-micro",
+        "pun-sarah",
+        "pun-leo",
+        "pun-zach"
+      ]
+    },
+    {
+      "id": "pun1e13-group",
+      "type": "activity",
+      "name": "Castle joins Hoyle's support group",
+      "description": "He begins speaking about the difficulty of living without his campaign.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "events": [
+    {
+      "id": "pun1e04-apply",
+      "type": "application",
+      "name": "Wilson seeks employment with Anvil",
+      "description": "Hoyle advises Russo against hiring him.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-lewis",
+        "pun-curtis",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun1e04-shipment",
+      "type": "investigation",
+      "name": "Castle obtains a lead from Barrett",
+      "description": "The lead concerns a shipment also under investigation by Homeland Security.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd-turk"
+      ]
+    },
+    {
+      "id": "pun1e04-insurance",
+      "type": "assistance",
+      "name": "Castle assists Sarah with her insurance claim",
+      "description": "He continues to support Lieberman's family without revealing his identity.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-lieberman-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-sarah"
+      ]
+    },
+    {
+      "id": "pun1e04-wolf-case",
+      "type": "decision",
+      "name": "Hernandez restricts the Wolf investigation",
+      "description": "Madani seeks another avenue to pursue the conspiracy.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "pun-madani-office",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-hernandez"
+      ]
+    },
+    {
+      "id": "pun1e04-operation",
+      "type": "operation",
+      "name": "Madani and Stein organise an interception",
+      "description": "Their investigation intersects with Castle and Lieberman's plans.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-stein"
+      ]
+    },
+    {
+      "id": "pun1e04-intercept",
+      "type": "retrieval",
+      "name": "Castle and Lieberman intercept the consignment",
+      "description": "The Homeland Security operation is disrupted.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e04-collision",
+      "type": "accident",
+      "name": "Madani is injured during the pursuit",
+      "description": "Her vehicle crashes during the confrontation.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-micro"
+      ]
+    },
+    {
+      "id": "pun1e04-rescue",
+      "type": "rescue",
+      "name": "Castle rescues Madani",
+      "description": "He reveals his survival and acknowledges his involvement in Wolf's death.",
+      "universe": "sacred",
+      "time": "2016",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-madani"
+      ]
+    }
+  ]
+}

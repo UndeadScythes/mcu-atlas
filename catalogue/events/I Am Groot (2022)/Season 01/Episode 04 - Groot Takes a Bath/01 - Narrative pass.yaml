@@ -1,0 +1,71 @@
+{
+  "events": [
+    {
+      "id": "iag1e04-bath",
+      "type": "activity",
+      "name": "Groot bathes in mud",
+      "description": "Groot discovers a pool and covers himself in its contents.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e04-growth",
+      "type": "transformation",
+      "name": "The mud stimulates leaf growth",
+      "description": "Leaves rapidly sprout over Groot's body following exposure to the mud.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e04-styling",
+      "type": "activity",
+      "name": "Groot experiments with leaf styles",
+      "description": "He repeatedly grows and trims his leaves, disturbing a nearby animal.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-squirrel-bird"
+      ]
+    },
+    {
+      "id": "iag1e04-depletion",
+      "type": "activity",
+      "name": "Groot exhausts the mud pool",
+      "description": "He uses up the available mud and can no longer reproduce the leaf growth.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e04-scarf",
+      "type": "activity",
+      "name": "Groot makes a scarf from the bird's covering",
+      "description": "When the bird mocks him, Groot trims its covering to create an accessory; the animal's later fate is not asserted.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-squirrel-bird"
+      ]
+    }
+  ]
+}

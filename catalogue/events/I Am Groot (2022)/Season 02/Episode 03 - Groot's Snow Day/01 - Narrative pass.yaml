@@ -1,0 +1,88 @@
+{
+  "events": [
+    {
+      "id": "iag2e03-arrival",
+      "type": "arrival",
+      "name": "Groot visits snowy Falligar",
+      "description": "The ship lands on the icy world and Groot goes outside to play.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-falligar",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iw-benatar"
+      ]
+    },
+    {
+      "id": "iag2e03-build",
+      "type": "creation",
+      "name": "Groot builds a snowman",
+      "description": "He assembles a snow figure and incorporates technological parts taken from the ship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-falligar",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-snowman"
+      ]
+    },
+    {
+      "id": "iag2e03-activation",
+      "type": "activation",
+      "name": "The snowman becomes active",
+      "description": "The assembled construct unexpectedly animates and starts threatening Groot.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-falligar",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-snowman"
+      ]
+    },
+    {
+      "id": "iag2e03-attack",
+      "type": "attack",
+      "name": "The snowman attacks Groot and threatens the ship",
+      "description": "The construct pursues Groot towards the vessel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-falligar",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-snowman",
+        "iw-benatar"
+      ]
+    },
+    {
+      "id": "iag2e03-break",
+      "type": "destruction",
+      "name": "Groot destroys most of the snowman",
+      "description": "A thrown snowball triggers a failure in the construct, breaking it apart.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-falligar",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-snowman"
+      ]
+    },
+    {
+      "id": "iag2e03-remnant",
+      "type": "activity",
+      "name": "A remnant of the snowman remains active",
+      "description": "One eye continues to show activity after the body is destroyed; total cessation is not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-falligar",
+      "evidence": "observed",
+      "participants": [
+        "iag-snowman"
+      ]
+    }
+  ]
+}

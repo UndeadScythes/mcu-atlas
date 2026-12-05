@@ -1,0 +1,72 @@
+{
+  "events": [
+    {
+      "id": "iag1e03-noise",
+      "type": "activity",
+      "name": "A noise wakes Groot",
+      "description": "He investigates a disturbance aboard the Eclector's detached quadrant.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e03-trail",
+      "type": "discovery",
+      "name": "Groot discovers a broken container and traces of fluid",
+      "description": "He follows the unusual material through the ship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e03-mimic",
+      "type": "transformation",
+      "name": "Iwua mimics Groot",
+      "description": "The shapeshifting alien adopts Groot's appearance during their encounter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-iwua"
+      ]
+    },
+    {
+      "id": "iag1e03-dance",
+      "type": "activity",
+      "name": "Groot and Iwua dance",
+      "description": "The alien demonstrates dance movements and Groot joins in.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-iwua"
+      ]
+    },
+    {
+      "id": "iag1e03-airlock",
+      "type": "expulsion",
+      "name": "Groot ejects Iwua into space",
+      "description": "Groot tricks the alien into the airlock and sends it outside the vessel; its subsequent fate is not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-iwua"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "events": [
+    {
+      "id": "iag1e01-care",
+      "type": "activity",
+      "name": "Robots tend Groot and the bonsai",
+      "description": "Mechanical attendants maintain both plants aboard the Milano.",
+      "universe": "sacred",
+      "time": "2014",
+      "location": "milano",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-bonsai",
+        "iag-robots",
+        "iag-pot"
+      ],
+      "follows": [
+        "gotg-fragment-planting"
+      ]
+    },
+    {
+      "id": "iag1e01-crack",
+      "type": "damage",
+      "name": "Groot's pot develops a crack",
+      "description": "The damaged container prompts the attendants to move Groot away.",
+      "universe": "sacred",
+      "time": "2014",
+      "location": "milano",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-pot"
+      ]
+    },
+    {
+      "id": "iag1e01-replacement",
+      "type": "activity",
+      "name": "The robots give the bonsai Groot's place",
+      "description": "Groot sees the other plant receiving attention and becomes jealous.",
+      "universe": "sacred",
+      "time": "2014",
+      "location": "milano",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-bonsai",
+        "iag-robots"
+      ]
+    },
+    {
+      "id": "iag1e01-scuffle",
+      "type": "combat",
+      "name": "Groot confronts the bonsai",
+      "description": "The tussle sends both plants and their containers falling.",
+      "universe": "sacred",
+      "time": "2014",
+      "location": "milano",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-bonsai",
+        "iag-pot"
+      ]
+    },
+    {
+      "id": "iag1e01-pot-break",
+      "type": "destruction",
+      "name": "The plant pots break",
+      "description": "Groot's container shatters during the fall, leaving him free of the pot.",
+      "universe": "sacred",
+      "time": "2014",
+      "location": "milano",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-pot"
+      ],
+      "follows": [
+        "iag1e01-scuffle"
+      ]
+    },
+    {
+      "id": "iag1e01-walk",
+      "type": "development",
+      "name": "Groot takes his first steps",
+      "description": "The sapling discovers that he can move independently without his container.",
+      "universe": "sacred",
+      "time": "2014",
+      "location": "milano",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ],
+      "follows": [
+        "iag1e01-pot-break"
+      ]
+    }
+  ]
+}

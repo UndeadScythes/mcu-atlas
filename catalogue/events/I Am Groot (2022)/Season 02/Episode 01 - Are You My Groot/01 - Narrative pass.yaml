@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": "iag2e01-egg",
+      "type": "discovery",
+      "name": "Groot finds an egg on Terma",
+      "description": "He comes across a nest while exploring the planet.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-terma",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag2e01-hatching",
+      "type": "birth",
+      "name": "A Terma bird hatches",
+      "description": "The egg opens in Groot's presence, revealing a young bird.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-terma",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-terma-baby"
+      ]
+    },
+    {
+      "id": "iag2e01-feeding",
+      "type": "activity",
+      "name": "Groot feeds the baby bird",
+      "description": "He shares his candy with the hungry hatchling.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-terma",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-terma-baby"
+      ]
+    },
+    {
+      "id": "iag2e01-care",
+      "type": "activity",
+      "name": "Groot cares for the young bird",
+      "description": "Groot feeds and cleans the bird, becoming increasingly tired by its demands.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-terma",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-terma-baby"
+      ]
+    },
+    {
+      "id": "iag2e01-flock",
+      "type": "encounter",
+      "name": "The young birds reunite with their mother",
+      "description": "Other hatchlings hurry towards the adult bird, followed by Groot's companion.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-terma",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-terma-baby",
+        "iag-terma-mother"
+      ]
+    },
+    {
+      "id": "iag2e01-farewell",
+      "type": "departure",
+      "name": "The mother bird carries the young away",
+      "description": "Groot watches the birds depart and says goodbye to his companion.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-terma",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-terma-baby",
+        "iag-terma-mother"
+      ]
+    }
+  ]
+}

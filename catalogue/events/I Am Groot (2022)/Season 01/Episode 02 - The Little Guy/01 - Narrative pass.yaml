@@ -1,0 +1,87 @@
+{
+  "events": [
+    {
+      "id": "iag1e02-discover",
+      "type": "discovery",
+      "name": "Groot uncovers the Grunds",
+      "description": "Moving a rock reveals a community of tiny blue aliens.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-grunds"
+      ]
+    },
+    {
+      "id": "iag1e02-play",
+      "type": "interaction",
+      "name": "Groot interacts with the Grunds",
+      "description": "His attempts to play are perceived as threatening by the miniature inhabitants.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-grunds"
+      ]
+    },
+    {
+      "id": "iag1e02-defend",
+      "type": "combat",
+      "name": "The Grunds fight back",
+      "description": "The community attacks Groot in response to his actions.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-grunds"
+      ]
+    },
+    {
+      "id": "iag1e02-leaf",
+      "type": "activity",
+      "name": "Groot produces a leaf",
+      "description": "A leaf expelled by the startled Groot becomes food for the Grunds.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-grunds"
+      ]
+    },
+    {
+      "id": "iag1e02-food",
+      "type": "activity",
+      "name": "Groot gathers more leaves",
+      "description": "After seeing the aliens eat the leaf, Groot seeks additional food for them.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e02-step",
+      "type": "accident",
+      "name": "Groot steps on the Grunds' settlement",
+      "description": "He inadvertently treads on the community when he returns; its inhabitants' individual fates remain unverified.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-grunds"
+      ]
+    }
+  ]
+}

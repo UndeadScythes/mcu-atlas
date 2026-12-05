@@ -1,0 +1,99 @@
+{
+  "events": [
+    {
+      "id": "iag2e04-sighting",
+      "type": "observation",
+      "name": "Groot sees an intergalactic ice cream vendor",
+      "description": "Groot spots the passing ice cream spacecraft and wants to buy a treat.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-ice-cream-ship"
+      ]
+    },
+    {
+      "id": "iag2e04-coins",
+      "type": "activity",
+      "name": "Groot searches for money",
+      "description": "He searches through the Guardians' vessel for coins to pay the vendor.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag2e04-machine",
+      "type": "damage",
+      "name": "Groot breaks a claw machine to obtain money",
+      "description": "He obtains coins by damaging the machine.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag2e04-departure",
+      "type": "departure",
+      "name": "The ice cream ship moves away",
+      "description": "The vendor leaves before Groot can make his purchase.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "iag-ice-cream-ship"
+      ]
+    },
+    {
+      "id": "iag2e04-chase",
+      "type": "journey",
+      "name": "Groot chases the ice cream ship",
+      "description": "Groot takes a capsule to pursue the departing vendor.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-capsule"
+      ]
+    },
+    {
+      "id": "iag2e04-crash",
+      "type": "collision",
+      "name": "Groot crashes into the vendor's ship",
+      "description": "The pursuit ends in a collision that wrecks the two craft.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-capsule",
+        "iag-ice-cream-ship"
+      ]
+    },
+    {
+      "id": "iag2e04-patrol",
+      "type": "encounter",
+      "name": "Nova Corps patrol craft surround Groot",
+      "description": "Groot eats the surviving frozen treats as patrol craft converge on the wreckage; subsequent custody is not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    }
+  ]
+}

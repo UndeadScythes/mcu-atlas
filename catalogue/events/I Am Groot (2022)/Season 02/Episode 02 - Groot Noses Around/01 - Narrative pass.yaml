@@ -1,0 +1,73 @@
+{
+  "events": [
+    {
+      "id": "iag2e02-search",
+      "type": "activity",
+      "name": "Groot searches for batteries",
+      "description": "His game controller needs power, so he looks among the ship's belongings.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag2e02-nose",
+      "type": "discovery",
+      "name": "Groot finds a prosthetic nose",
+      "description": "The device attaches to his face and enables him to detect smells.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-nose"
+      ]
+    },
+    {
+      "id": "iag2e02-smells",
+      "type": "experience",
+      "name": "Groot explores his new sense",
+      "description": "He experiments with the unfamiliar sensations available through the device.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-nose"
+      ]
+    },
+    {
+      "id": "iag2e02-mess",
+      "type": "discovery",
+      "name": "Groot notices his room's unpleasant smell",
+      "description": "After finding the batteries, Groot returns to his untidy living space and detects its odour.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-nose"
+      ]
+    },
+    {
+      "id": "iag2e02-removal",
+      "type": "activity",
+      "name": "Groot removes the nose",
+      "description": "Rather than clean his surroundings, he relinquishes the device and resumes his game.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-nose"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "events": [
+    {
+      "id": "iag1e05-materials",
+      "type": "activity",
+      "name": "Groot gathers artwork materials",
+      "description": "He collects assorted items aboard the ship, including material from Rocket.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e05-explosion",
+      "type": "accident",
+      "name": "Groot causes an explosion while making glitter",
+      "description": "His improvised art materials cause an explosion that damages the hull.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e05-repair",
+      "type": "attempt",
+      "name": "Groot attempts to repair the hull breach",
+      "description": "He tries to cover the opening before Rocket arrives.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag1e05-rocket",
+      "type": "encounter",
+      "name": "Rocket discovers the damage",
+      "description": "Rocket confronts Groot over the disruption and the danger aboard the vessel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "rocket"
+      ]
+    },
+    {
+      "id": "iag1e05-gift",
+      "type": "gift",
+      "name": "Groot presents his Guardians drawing",
+      "description": "The image of his family softens Rocket's reaction.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "rocket",
+        "iag-drawing"
+      ]
+    },
+    {
+      "id": "iag1e05-rescue",
+      "type": "rescue",
+      "name": "Groot saves Rocket from the breach",
+      "description": "Groot extends his limbs to catch Rocket as the pressure difference pulls him towards the opening.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "gotg2-eclector-quadrant",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "rocket"
+      ]
+    }
+  ]
+}

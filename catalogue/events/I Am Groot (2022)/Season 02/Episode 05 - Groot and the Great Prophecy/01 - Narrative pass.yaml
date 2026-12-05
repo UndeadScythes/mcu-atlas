@@ -1,0 +1,160 @@
+{
+  "events": [
+    {
+      "id": "iag2e05-account",
+      "type": "account",
+      "name": "The Watcher recounts the Drez-Lar prophecy",
+      "description": "The Watcher explains the legend that the last seed will herald a new age with the help of a hero; this is an account, not confirmation of future events.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu"
+      ]
+    },
+    {
+      "id": "iag2e05-entry",
+      "type": "arrival",
+      "name": "Groot enters the ancient temple",
+      "description": "Groot explores the ruins while playing with a ball.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-temple",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag2e05-observe",
+      "type": "observation",
+      "name": "The Watcher observes Groot's exploration",
+      "description": "The Watcher follows Groot's actions and comments on their possible significance; his physical presence in the temple is not asserted.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu"
+      ]
+    },
+    {
+      "id": "iag2e05-traps",
+      "type": "activity",
+      "name": "Groot triggers the temple's traps",
+      "description": "He moves through the mechanisms without sustaining an established injury.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-temple",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag2e05-lava",
+      "type": "activation",
+      "name": "Groot triggers the flow of lava",
+      "description": "The temple mechanism sends lava towards the area containing the seed.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-temple",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag2e05-mural",
+      "type": "activity",
+      "name": "Groot marks the prophetic mural",
+      "description": "Distracted by the mural, Groot makes his own addition to it.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-temple",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    },
+    {
+      "id": "iag2e05-seed",
+      "type": "destruction",
+      "name": "Lava consumes the last seed",
+      "description": "Groot retrieves his ball rather than the seed before lava reaches it.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-temple",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling",
+        "iag-seed"
+      ],
+      "follows": [
+        "iag2e05-lava"
+      ]
+    },
+    {
+      "id": "iag2e05-collapse",
+      "type": "destruction",
+      "name": "The temple collapses",
+      "description": "The structure collapses as lava spreads and Groot seeks to escape.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-temple",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ],
+      "follows": [
+        "iag2e05-seed"
+      ]
+    },
+    {
+      "id": "iag2e05-escape",
+      "type": "escape",
+      "name": "Groot emerges from the rubble",
+      "description": "He survives the collapse with fresh leaves visible.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iag-temple",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ],
+      "follows": [
+        "iag2e05-collapse"
+      ]
+    },
+    {
+      "id": "iag2e05-interpretation",
+      "type": "realisation",
+      "name": "The Watcher interprets the prophecy metaphorically",
+      "description": "He understands Groot's emergence as the seed metaphor; the promised age is not established as an occurrence.",
+      "universe": "unknown",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu"
+      ],
+      "follows": [
+        "iag2e05-escape"
+      ]
+    },
+    {
+      "id": "iag2e05-wave",
+      "type": "interaction",
+      "name": "Groot waves towards the Watcher",
+      "description": "From the Benatar, Groot waves in a direction that surprises the Watcher; no new power or physical co-location is inferred.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "iw-benatar",
+      "evidence": "observed",
+      "participants": [
+        "gotg-potted-sapling"
+      ]
+    }
+  ]
+}

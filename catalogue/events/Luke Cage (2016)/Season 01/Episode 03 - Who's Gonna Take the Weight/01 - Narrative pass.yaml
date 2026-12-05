@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "id": "lc1e03-funeral-offer",
+      "type": "offer",
+      "name": "Stokes offers to fund Pop's funeral",
+      "description": "He denies authorising the attack on the shop.",
+      "participants": [
+        "lc-cornell",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e03-debt",
+      "type": "disclosure",
+      "name": "Bobby explains the shop's financial difficulty",
+      "description": "Cage learns that the barbershop may close.",
+      "participants": [
+        "lc-bobby",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e03-chico-lead",
+      "type": "disclosure",
+      "name": "Chico tells Cage where Stokes hides funds",
+      "description": "The information identifies the Attucks Complex.",
+      "participants": [
+        "lc-chico",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e03-pressure",
+      "type": "attack",
+      "name": "Cage disrupts Stokes's businesses",
+      "description": "Cage forces the organisation to consolidate its funds.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e03-consolidate",
+      "type": "transfer",
+      "name": "Stokes moves cash to the complex",
+      "description": "The funds are gathered in one place.",
+      "participants": [
+        "lc-cornell",
+        "lc-cash"
+      ],
+      "universe": "sacred",
+      "location": "lc-attucks",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e03-raid",
+      "type": "retrieval",
+      "name": "Cage takes part of the concealed money",
+      "description": "He overcomes the guards and obtains money to save the barbershop.",
+      "participants": [
+        "jj-luke",
+        "lc-cash"
+      ],
+      "universe": "sacred",
+      "location": "lc-attucks",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e03-impound",
+      "type": "retrieval",
+      "name": "Police recover the remaining funds",
+      "description": "Knight and Scarfe arrive after Cage leaves.",
+      "participants": [
+        "lc-misty",
+        "lc-scarfe",
+        "lc-cash"
+      ],
+      "universe": "sacred",
+      "location": "lc-attucks",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e03-chico-death",
+      "type": "death",
+      "name": "Scarfe kills Chico",
+      "description": "Chico's attempt to offer evidence exposes Scarfe's corruption.",
+      "participants": [
+        "lc-scarfe",
+        "lc-chico"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e03-restaurant",
+      "type": "attack",
+      "name": "Stokes attacks Cage's residence",
+      "description": "The restaurant building is severely damaged.",
+      "participants": [
+        "lc-cornell",
+        "jj-luke",
+        "lc-connie"
+      ],
+      "universe": "sacred",
+      "location": "lc-lin-restaurant",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

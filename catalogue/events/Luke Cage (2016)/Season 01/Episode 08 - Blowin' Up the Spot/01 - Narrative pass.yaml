@@ -1,0 +1,133 @@
+{
+  "events": [
+    {
+      "id": "lc1e08-ambulance",
+      "type": "rescue",
+      "name": "Claire takes wounded Cage towards hospital",
+      "description": "Stryker interrupts their journey.",
+      "participants": [
+        "dd-claire",
+        "jj-luke",
+        "lc-stryker"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e08-clinic",
+      "type": "treatment",
+      "name": "Claire examines Cage at a clinic",
+      "description": "His skin prevents ordinary removal of embedded material.",
+      "participants": [
+        "dd-claire",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-clinic",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e08-testimony",
+      "type": "deception",
+      "name": "Candace identifies Cage as Cornell's killer",
+      "description": "The accusation makes Knight suspicious.",
+      "participants": [
+        "lc-candace",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e08-locate",
+      "type": "investigation",
+      "name": "Knight locates Cage at the clinic",
+      "description": "She attempts to arrest him before Stryker intervenes.",
+      "participants": [
+        "lc-misty",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-clinic",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e08-recognise",
+      "type": "identification",
+      "name": "Cage recognises Stryker",
+      "description": "He identifies his childhood friend as the attacker.",
+      "participants": [
+        "jj-luke",
+        "lc-stryker"
+      ],
+      "universe": "sacred",
+      "location": "lc-clinic",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e08-pay",
+      "type": "transfer",
+      "name": "Dillard pays Candace for false testimony",
+      "description": "The payment is concealed from the investigators.",
+      "participants": [
+        "lc-mariah",
+        "lc-candace"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e08-assault",
+      "type": "attack",
+      "name": "Knight assaults Claire during questioning",
+      "description": "Ridley intervenes and Claire is released.",
+      "participants": [
+        "lc-misty",
+        "dd-claire",
+        "lc-ridley"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e08-brother",
+      "type": "disclosure",
+      "name": "Stryker identifies himself as Cage's brother",
+      "description": "He reveals a family connection previously unknown to Cage.",
+      "participants": [
+        "lc-stryker",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e08-second-wound",
+      "type": "injury",
+      "name": "Stryker wounds Cage again",
+      "description": "The second confrontation worsens Cage's condition.",
+      "participants": [
+        "lc-stryker",
+        "jj-luke",
+        "lc-judas-rounds"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

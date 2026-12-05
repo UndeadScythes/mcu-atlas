@@ -1,0 +1,115 @@
+{
+  "events": [
+    {
+      "id": "lc1e05-claire",
+      "type": "arrival",
+      "name": "Claire visits her mother in Harlem",
+      "description": "She describes her experiences treating enhanced people.",
+      "participants": [
+        "dd-claire",
+        "lc-soledad"
+      ],
+      "universe": "sacred",
+      "location": "lc-soledad-restaurant",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e05-extortion",
+      "type": "coercion",
+      "name": "Stokes extorts Harlem businesses",
+      "description": "He seeks to make residents blame Cage for his losses.",
+      "participants": [
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e05-restitution",
+      "type": "assistance",
+      "name": "Cage returns stolen property",
+      "description": "He intervenes on behalf of affected residents.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e05-recognition",
+      "type": "identification",
+      "name": "Alvarez recognises Cage as Carl Lucas",
+      "description": "Cage confronts Stokes and encounters his former fellow inmate.",
+      "participants": [
+        "jj-luke",
+        "lc-shades",
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e05-judas",
+      "type": "disclosure",
+      "name": "Alvarez introduces the Judas ammunition",
+      "description": "He describes its reported origin in alien material and a Hammer prototype.",
+      "participants": [
+        "lc-shades",
+        "lc-cornell",
+        "lc-judas-rounds"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e05-plan",
+      "type": "decision",
+      "name": "Stokes seeks to recover the seized weapons",
+      "description": "He intends to sell them to fund his response to Cage.",
+      "participants": [
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e05-scarfe",
+      "type": "theft",
+      "name": "Scarfe removes weapons from evidence",
+      "description": "He withholds the recovered consignment from Stokes.",
+      "participants": [
+        "lc-scarfe",
+        "lc-arms"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e05-investigation",
+      "type": "disclosure",
+      "name": "Audrey tells Knight about the Scarfe investigation",
+      "description": "Knight learns of suspicions concerning her partner.",
+      "participants": [
+        "lc-audrey",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

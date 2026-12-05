@@ -1,0 +1,186 @@
+{
+  "events": [
+    {
+      "id": "lc1e13-boxing",
+      "type": "training",
+      "name": "Stryker helps young Lucas develop as a boxer",
+      "description": "Their earlier friendship includes training and a boxing victory.",
+      "participants": [
+        "lc-stryker",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-fight",
+      "type": "combat",
+      "name": "Cage fights Stryker in Harlem",
+      "description": "The powered suit allows Stryker to contend with Cage.",
+      "participants": [
+        "jj-luke",
+        "lc-stryker",
+        "lc-stryker-suit"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-defeat",
+      "type": "combat",
+      "name": "Cage defeats Stryker",
+      "description": "Stryker is incapacitated after his suit fails.",
+      "participants": [
+        "jj-luke",
+        "lc-stryker",
+        "lc-stryker-suit"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-exposure",
+      "type": "disclosure",
+      "name": "Dillard publicly identifies Cage as Lucas",
+      "description": "His former identity is exposed.",
+      "participants": [
+        "lc-mariah",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-arrest",
+      "type": "arrest",
+      "name": "Dillard is arrested",
+      "description": "The police act on the investigation.",
+      "participants": [
+        "lc-mariah"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-candace-death",
+      "type": "death",
+      "name": "Alvarez kills Candace",
+      "description": "He uses Knight's lost phone to draw Candace out of hiding.",
+      "participants": [
+        "lc-shades",
+        "lc-candace"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-release",
+      "type": "release",
+      "name": "Dillard is released",
+      "description": "The prosecution loses its essential witness.",
+      "participants": [
+        "lc-mariah"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-reprimand",
+      "type": "conversation",
+      "name": "Ridley reprimands Knight",
+      "description": "She challenges Knight's decision to keep the witness outside formal protection.",
+      "participants": [
+        "lc-ridley",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-cage-arrest",
+      "type": "arrest",
+      "name": "Federal marshals arrest Cage",
+      "description": "Cage is taken back into custody for the Seagate escape.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-farewell",
+      "type": "conversation",
+      "name": "Claire says goodbye to Cage",
+      "description": "She promises to seek assistance from a lawyer she knows.",
+      "participants": [
+        "dd-claire",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-files",
+      "type": "discovery",
+      "name": "Bobby discovers Cage's exonerating evidence",
+      "description": "He finds the documents in the barbershop.",
+      "participants": [
+        "lc-bobby",
+        "lc-exoneration-files"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-reopen",
+      "type": "activity",
+      "name": "Dillard reopens Harlem's Paradise",
+      "description": "Alvarez remains at her side as Knight watches.",
+      "participants": [
+        "lc-mariah",
+        "lc-shades",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e13-visit",
+      "type": "encounter",
+      "name": "Burstein visits Stryker in hospital",
+      "description": "The scientist's intentions are not established by the visit alone.",
+      "participants": [
+        "lc-burstein",
+        "lc-stryker"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

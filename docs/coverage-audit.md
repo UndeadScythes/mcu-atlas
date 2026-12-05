@@ -18,7 +18,7 @@ Scope: production-level approval through Wonder Man in MCU viewing order, includ
 | I Am Groot seasons 1–2 | Initial pass added (10/10 shorts) |
 | Daredevil seasons 1–3 | S1–2 initial passes added (26/39); S3 absent |
 | Jessica Jones seasons 1–3 | S1 initial pass added (13/39); S2–3 absent |
-| Luke Cage seasons 1–2 | Absent; 26 episodes |
+| Luke Cage seasons 1–2 | S1 initial pass added (13/26); S2 absent |
 | Iron Fist seasons 1–2 | Absent; 23 episodes |
 | The Defenders | Absent; eight episodes |
 | The Punisher seasons 1–2 | Absent; 26 episodes |
@@ -70,3 +70,7 @@ Initial pass: 124 events, 40 new entities, 13/13 episodes. Next: Daredevil seaso
 ## Daredevil season 2 coverage update
 
 Initial pass: 111 events, 32 new entities, 13/13 episodes. Frank and Nobu character descriptions enriched. Next: Luke Cage season 1. No scope extension.
+
+## Luke Cage season 1 coverage update
+
+Initial pass: 133 events, 48 entities, 13/13 episodes; Luke and Reva enriched. Next: Iron Fist season 1. No scope extension.

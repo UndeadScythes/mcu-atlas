@@ -1,0 +1,145 @@
+{
+  "events": [
+    {
+      "id": "lc1e06-blackmail",
+      "type": "coercion",
+      "name": "Scarfe attempts to extort Stokes",
+      "description": "He uses the weapons as leverage.",
+      "participants": [
+        "lc-scarfe",
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-shooting",
+      "type": "injury",
+      "name": "Stokes wounds Scarfe",
+      "description": "Scarfe escapes and takes refuge at Pop's.",
+      "participants": [
+        "lc-cornell",
+        "lc-scarfe"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-meeting",
+      "type": "encounter",
+      "name": "Claire reunites with Cage",
+      "description": "They meet at Soledad's restaurant.",
+      "participants": [
+        "dd-claire",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-soledad-restaurant",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-treat",
+      "type": "treatment",
+      "name": "Claire treats Scarfe",
+      "description": "Claire and Cage discover him at the shop.",
+      "participants": [
+        "dd-claire",
+        "jj-luke",
+        "lc-scarfe"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-perez",
+      "type": "arrest",
+      "name": "Knight exposes Perez's corruption",
+      "description": "She obtains evidence of his involvement and arrests him.",
+      "participants": [
+        "lc-misty",
+        "lc-perez"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-ledger",
+      "type": "retrieval",
+      "name": "Cage retrieves Scarfe's ledger",
+      "description": "The record may substantiate the detective's claims.",
+      "participants": [
+        "jj-luke",
+        "lc-scarfe-ledger"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-ambush",
+      "type": "attack",
+      "name": "Stokes's men intercept the group",
+      "description": "Cage protects Claire and the wounded detective during their attempt to reach police.",
+      "participants": [
+        "jj-luke",
+        "dd-claire",
+        "lc-scarfe"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-scarfe-death",
+      "type": "death",
+      "name": "Scarfe dies from his injuries",
+      "description": "The attempted delivery of the witness fails.",
+      "participants": [
+        "lc-scarfe",
+        "jj-luke",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-stokes-arrest",
+      "type": "arrest",
+      "name": "Police arrest Stokes",
+      "description": "Scarfe's information provides grounds for the arrest.",
+      "participants": [
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e06-interview",
+      "type": "interview",
+      "name": "A reporter challenges Dillard on air",
+      "description": "Her links to her cousin's business are questioned publicly.",
+      "participants": [
+        "lc-mariah"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

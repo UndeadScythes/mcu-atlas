@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "id": "lc1e11-shelter",
+      "type": "rescue",
+      "name": "Cage shelters wounded Knight",
+      "description": "He takes her to the club's kitchen.",
+      "participants": [
+        "jj-luke",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-hostages",
+      "type": "abduction",
+      "name": "Stryker takes the club's civilians hostage",
+      "description": "Claire and Candace are among those held.",
+      "participants": [
+        "lc-stryker",
+        "dd-claire",
+        "lc-candace"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-siege",
+      "type": "operation",
+      "name": "Police surround the nightclub",
+      "description": "Tower joins the response outside.",
+      "participants": [
+        "dd2-tower"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-basement",
+      "type": "escape",
+      "name": "Cage and Knight reach the basement",
+      "description": "They escape the advancing men through a concealed entrance.",
+      "participants": [
+        "jj-luke",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-account",
+      "type": "disclosure",
+      "name": "Cage tells Knight his history",
+      "description": "He explains the circumstances he previously concealed.",
+      "participants": [
+        "jj-luke",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-candace",
+      "type": "disclosure",
+      "name": "Candace tells Claire about Dillard's payment",
+      "description": "Claire treats her wound and learns about the false accusation.",
+      "participants": [
+        "dd-claire",
+        "lc-candace"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-join",
+      "type": "treatment",
+      "name": "Claire joins Cage and Knight",
+      "description": "She tends to Knight's injury.",
+      "participants": [
+        "dd-claire",
+        "jj-luke",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-shades",
+      "type": "combat",
+      "name": "Claire and Knight overpower Alvarez",
+      "description": "Alvarez discovers their hiding place.",
+      "participants": [
+        "dd-claire",
+        "lc-misty",
+        "lc-shades"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-boone-death",
+      "type": "death",
+      "name": "Stryker kills Boone",
+      "description": "Boone dies during the hostage incident.",
+      "participants": [
+        "lc-stryker",
+        "lc-boone"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-escape",
+      "type": "escape",
+      "name": "Stryker escapes with Candace as cover",
+      "description": "Cage frees other hostages.",
+      "participants": [
+        "lc-stryker",
+        "lc-candace",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e11-arrest",
+      "type": "arrest",
+      "name": "Police take Cage and Alvarez into custody",
+      "description": "Cage surrenders after the police intervene.",
+      "participants": [
+        "jj-luke",
+        "lc-shades"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

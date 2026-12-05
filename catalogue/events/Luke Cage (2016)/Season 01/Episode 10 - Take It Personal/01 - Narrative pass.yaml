@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "lc1e10-revive",
+      "type": "resuscitation",
+      "name": "Claire and Burstein resuscitate Cage",
+      "description": "Cage survives the treatment and the embedded material is removed.",
+      "participants": [
+        "dd-claire",
+        "lc-burstein",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-burstein-lab",
+      "time": "2015",
+      "evidence": "observed",
+      "follows": [
+        "lc1e09-arrest-heart"
+      ]
+    },
+    {
+      "id": "lc1e10-files",
+      "type": "discovery",
+      "name": "Cage learns about Connors's involvement",
+      "description": "Burstein's records show she assessed Cage for the earlier experiment.",
+      "participants": [
+        "jj-luke",
+        "dd-claire",
+        "lc-burstein-files"
+      ],
+      "universe": "sacred",
+      "location": "lc-burstein-lab",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e10-take",
+      "type": "retrieval",
+      "name": "Cage takes the research files",
+      "description": "He insists Burstein not reproduce the procedure.",
+      "participants": [
+        "jj-luke",
+        "lc-burstein",
+        "lc-burstein-files"
+      ],
+      "universe": "sacred",
+      "location": "lc-burstein-lab",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e10-copy",
+      "type": "concealment",
+      "name": "Burstein retains a copy of his records",
+      "description": "Cage does not know that the scientist still has the data.",
+      "participants": [
+        "lc-burstein",
+        "lc-burstein-files"
+      ],
+      "universe": "sacred",
+      "location": "lc-burstein-lab",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e10-home",
+      "type": "journey",
+      "name": "Cage and Claire visit Savannah",
+      "description": "Cage revisits his family history and recognises the truth of Stryker's claim.",
+      "participants": [
+        "jj-luke",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "lc-savannah",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e10-frame",
+      "type": "deception",
+      "name": "Stryker frames Cage for an officer's killing",
+      "description": "He uses the incident to provoke the police against Cage.",
+      "participants": [
+        "lc-stryker"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e10-lonnie",
+      "type": "attack",
+      "name": "Police assault Lonnie during the search",
+      "description": "The incident fuels local anger.",
+      "participants": [
+        "lc-lonnie"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e10-rally",
+      "type": "activity",
+      "name": "Dillard holds a public rally",
+      "description": "She exploits the incident to promote specialised ammunition for police.",
+      "participants": [
+        "lc-mariah"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e10-boone",
+      "type": "conversation",
+      "name": "Boone challenges Dillard",
+      "description": "He claims knowledge of her involvement.",
+      "participants": [
+        "lc-boone",
+        "lc-mariah"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e10-confrontation",
+      "type": "combat",
+      "name": "Stryker injures Knight at Harlem's Paradise",
+      "description": "Cage and Claire arrive as Knight attempts to arrest him.",
+      "participants": [
+        "lc-stryker",
+        "lc-misty",
+        "jj-luke",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

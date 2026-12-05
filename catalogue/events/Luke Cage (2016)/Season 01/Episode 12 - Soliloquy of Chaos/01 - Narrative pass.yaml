@@ -1,0 +1,145 @@
+{
+  "events": [
+    {
+      "id": "lc1e12-escape",
+      "type": "escape",
+      "name": "Cage escapes police custody",
+      "description": "He continues searching for Stryker.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-bail",
+      "type": "release",
+      "name": "Alvarez is released on bail",
+      "description": "Stryker arranges his release.",
+      "participants": [
+        "lc-shades"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-zip-death",
+      "type": "death",
+      "name": "Alvarez kills Zip",
+      "description": "Alvarez survives the attempt on his life ordered by Stryker.",
+      "participants": [
+        "lc-shades",
+        "lc-zip"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-method",
+      "type": "rescue",
+      "name": "Cage helps Method Man during a robbery",
+      "description": "The musician later speaks publicly about Cage.",
+      "participants": [
+        "jj-luke",
+        "lc-method-man"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-song",
+      "type": "performance",
+      "name": "Method Man performs a song supporting Cage",
+      "description": "The performance contributes to public support for Cage.",
+      "participants": [
+        "lc-method-man"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-witness",
+      "type": "agreement",
+      "name": "Candace agrees to testify against Dillard",
+      "description": "Knight arranges for her to hide at Soledad's restaurant.",
+      "participants": [
+        "lc-candace",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "lc-soledad-restaurant",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-plan",
+      "type": "proposal",
+      "name": "Alvarez proposes giving Cage exonerating evidence",
+      "description": "He hopes Cage and Stryker will eliminate one another.",
+      "participants": [
+        "lc-shades",
+        "lc-mariah",
+        "lc-exoneration-files"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-turk",
+      "type": "disclosure",
+      "name": "Turk supplies a lead to Stryker",
+      "description": "Cage follows it to a location where Colon and his men are found dead.",
+      "participants": [
+        "dd-turk",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-colon",
+      "type": "discovery",
+      "name": "Cage discovers Colon's body",
+      "description": "The aftermath establishes that Colon has been killed.",
+      "participants": [
+        "jj-luke",
+        "lc-domingo"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e12-parley",
+      "type": "meeting",
+      "name": "The opposing parties converge on Pop's",
+      "description": "The meeting is interrupted by Stryker in powered armour.",
+      "participants": [
+        "jj-luke",
+        "lc-mariah",
+        "lc-shades",
+        "lc-stryker",
+        "lc-stryker-suit"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

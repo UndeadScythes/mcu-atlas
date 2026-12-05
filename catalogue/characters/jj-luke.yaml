@@ -2,6 +2,9 @@
   "id": "jj-luke",
   "type": "character",
   "name": "Luke Cage",
-  "description": "Bar proprietor with enhanced strength and unusually resistant skin.",
-  "universe": "sacred"
+  "description": "Former police officer incarcerated at Seagate under the name Carl Lucas; gains enhanced strength and resistant skin during an experimental procedure, escapes and adopts the name Luke Cage.",
+  "universe": "sacred",
+  "aliases": [
+    "Carl Lucas"
+  ]
 }

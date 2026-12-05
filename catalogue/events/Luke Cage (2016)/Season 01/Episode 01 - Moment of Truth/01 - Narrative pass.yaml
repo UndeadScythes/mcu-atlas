@@ -1,0 +1,135 @@
+{
+  "events": [
+    {
+      "id": "lc1e01-work",
+      "type": "employment",
+      "name": "Cage works at Pop's and Harlem's Paradise",
+      "description": "He maintains a low profile through his two jobs.",
+      "participants": [
+        "jj-luke",
+        "lc-pop",
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e01-cover",
+      "type": "activity",
+      "name": "Cage covers Dante's nightclub shift",
+      "description": "Dante's absence leads Cage to work behind the bar.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e01-deal",
+      "type": "transaction",
+      "name": "Stokes's men arrange a weapons sale",
+      "description": "A transaction with Colon is interrupted.",
+      "participants": [
+        "lc-domingo",
+        "lc-dante",
+        "lc-arms"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e01-theft",
+      "type": "theft",
+      "name": "Chico and Shameek take the sale proceeds",
+      "description": "Their attempt to steal the money turns violent.",
+      "participants": [
+        "lc-chico",
+        "lc-shameek",
+        "lc-dante"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e01-dante-death",
+      "type": "death",
+      "name": "Shameek kills Dante",
+      "description": "Dante dies during the failed robbery.",
+      "participants": [
+        "lc-shameek",
+        "lc-dante"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e01-seizure",
+      "type": "retrieval",
+      "name": "Knight and Scarfe seize the weapons",
+      "description": "The detectives recover the abandoned consignment.",
+      "participants": [
+        "lc-misty",
+        "lc-scarfe",
+        "lc-arms"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e01-shameek-death",
+      "type": "death",
+      "name": "Stokes kills Shameek",
+      "description": "Stokes recovers part of the missing money with assistance from Alvarez.",
+      "participants": [
+        "lc-cornell",
+        "lc-shameek",
+        "lc-shades"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e01-extortion",
+      "type": "coercion",
+      "name": "Stokes's men demand money from the Lins",
+      "description": "The demand is associated with Dillard's political campaign.",
+      "participants": [
+        "lc-connie",
+        "lc-jin"
+      ],
+      "universe": "sacred",
+      "location": "lc-lin-restaurant",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e01-defence",
+      "type": "combat",
+      "name": "Cage defends the Lins",
+      "description": "He intervenes without accepting payment.",
+      "participants": [
+        "jj-luke",
+        "lc-connie",
+        "lc-jin"
+      ],
+      "universe": "sacred",
+      "location": "lc-lin-restaurant",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "events": [
+    {
+      "id": "lc1e04-incarceration",
+      "type": "detention",
+      "name": "Carl Lucas is incarcerated at Seagate",
+      "description": "Lucas is imprisoned after being framed for a crime.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-friendship",
+      "type": "encounter",
+      "name": "Lucas befriends Squabbles",
+      "description": "The inmates develop a friendship.",
+      "participants": [
+        "jj-luke",
+        "lc-squabbles"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-reva",
+      "type": "encounter",
+      "name": "Lucas meets Reva Connors",
+      "description": "The psychologist develops a relationship with Lucas.",
+      "participants": [
+        "jj-luke",
+        "jj-reva"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-fights",
+      "type": "coercion",
+      "name": "Rackham forces Lucas into prison fights",
+      "description": "Rackham exploits Lucas for illicit contests.",
+      "participants": [
+        "lc-rackham",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-shades",
+      "type": "encounter",
+      "name": "Lucas encounters Alvarez at Seagate",
+      "description": "The two share a history as inmates.",
+      "participants": [
+        "jj-luke",
+        "lc-shades"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-plan",
+      "type": "agreement",
+      "name": "Lucas and Connors plan to expose Rackham",
+      "description": "They seek to reveal the guard's activities.",
+      "participants": [
+        "jj-luke",
+        "jj-reva"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-squabbles-death",
+      "type": "death",
+      "name": "Rackham kills Squabbles",
+      "description": "Rackham obtains information through violence against Lucas's friend.",
+      "participants": [
+        "lc-rackham",
+        "lc-squabbles"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-beating",
+      "type": "attack",
+      "name": "Lucas is gravely injured",
+      "description": "Rackham arranges for inmates to assault Lucas.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-procedure",
+      "type": "experiment",
+      "name": "Burstein treats Lucas experimentally",
+      "description": "Connors seeks Burstein's intervention to save Lucas.",
+      "participants": [
+        "jj-luke",
+        "jj-reva",
+        "lc-burstein",
+        "lc-seagate-apparatus"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-sabotage",
+      "type": "accident",
+      "name": "Rackham interferes with the procedure",
+      "description": "The apparatus fails during Rackham's intervention.",
+      "participants": [
+        "lc-rackham",
+        "jj-luke",
+        "lc-seagate-apparatus"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-abilities",
+      "type": "transformation",
+      "name": "Lucas develops enhanced physical abilities",
+      "description": "The experimental incident leaves him with unusual strength and resilient skin.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed",
+      "follows": [
+        "lc1e04-sabotage"
+      ]
+    },
+    {
+      "id": "lc1e04-escape",
+      "type": "escape",
+      "name": "Lucas escapes Seagate",
+      "description": "His altered condition enables him to leave the prison.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "seagate-prison",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-alias",
+      "type": "naming",
+      "name": "Lucas adopts the name Luke Cage",
+      "description": "Reunited with Connors, he begins living under a new name.",
+      "participants": [
+        "jj-luke",
+        "jj-reva"
+      ],
+      "universe": "sacred",
+      "location": "unknown",
+      "time": "unknown",
+      "evidence": "observed",
+      "follows": [
+        "lc1e04-escape"
+      ]
+    },
+    {
+      "id": "lc1e04-rescue",
+      "type": "rescue",
+      "name": "Cage rescues Connie from the rubble",
+      "description": "He escapes the collapsed building with his landlady.",
+      "participants": [
+        "jj-luke",
+        "lc-connie"
+      ],
+      "universe": "sacred",
+      "location": "lc-lin-restaurant",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e04-public",
+      "type": "disclosure",
+      "name": "Cage identifies himself to reporters",
+      "description": "His abilities and adopted name become public.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

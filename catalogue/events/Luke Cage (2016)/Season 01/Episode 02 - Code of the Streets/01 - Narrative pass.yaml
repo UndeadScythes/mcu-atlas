@@ -1,0 +1,132 @@
+{
+  "events": [
+    {
+      "id": "lc1e02-request",
+      "type": "request",
+      "name": "Pop asks Cage to find Chico",
+      "description": "Pop wants to protect Chico in his shop.",
+      "participants": [
+        "lc-pop",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e02-cash",
+      "type": "transfer",
+      "name": "Stokes delivers money to the Attucks Complex",
+      "description": "The transfer is connected to Dillard's earlier financial assistance.",
+      "participants": [
+        "lc-cornell",
+        "lc-cash"
+      ],
+      "universe": "sacred",
+      "location": "lc-attucks",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e02-chico",
+      "type": "rescue",
+      "name": "Cage brings Chico to Pop",
+      "description": "Chico agrees to shelter at the shop.",
+      "participants": [
+        "jj-luke",
+        "lc-chico"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e02-detectives",
+      "type": "investigation",
+      "name": "Detectives seek Chico at the barbershop",
+      "description": "Pop conceals Chico's presence.",
+      "participants": [
+        "lc-misty",
+        "lc-scarfe",
+        "lc-pop"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e02-parley",
+      "type": "agreement",
+      "name": "Cage negotiates with Stokes on Pop's behalf",
+      "description": "Stokes agrees to discuss the situation rather than attack.",
+      "participants": [
+        "jj-luke",
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e02-tip",
+      "type": "disclosure",
+      "name": "Turk identifies Chico's hiding place",
+      "description": "Tone learns where Chico is staying.",
+      "participants": [
+        "dd-turk",
+        "lc-tone"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e02-attack",
+      "type": "attack",
+      "name": "Tone attacks the barbershop",
+      "description": "Chico is wounded and the shop is damaged.",
+      "participants": [
+        "lc-tone",
+        "lc-chico",
+        "lc-pop"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e02-pop-death",
+      "type": "death",
+      "name": "Pop dies in the attack",
+      "description": "Cage is present when his friend dies.",
+      "participants": [
+        "lc-pop",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "lc-barbershop",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e02-tone-death",
+      "type": "death",
+      "name": "Stokes kills Tone",
+      "description": "Stokes retaliates against his subordinate for killing Pop.",
+      "participants": [
+        "lc-cornell",
+        "lc-tone"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

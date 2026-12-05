@@ -1,0 +1,135 @@
+{
+  "events": [
+    {
+      "id": "lc1e09-suspend",
+      "type": "suspension",
+      "name": "Ridley suspends Knight",
+      "description": "Knight must attend a psychological assessment before returning.",
+      "participants": [
+        "lc-ridley",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e09-assessment",
+      "type": "consultation",
+      "name": "Knight discusses her loss of control",
+      "description": "She acknowledges difficulty coping with recent events.",
+      "participants": [
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e09-police",
+      "type": "combat",
+      "name": "Cage flees police officers",
+      "description": "A recording of his confrontation later circulates publicly.",
+      "participants": [
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e09-meeting",
+      "type": "meeting",
+      "name": "Dillard convenes the local criminal leaders",
+      "description": "She hopes to sell the criminal business.",
+      "participants": [
+        "lc-mariah",
+        "lc-domingo"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e09-stryker",
+      "type": "attack",
+      "name": "Stryker attacks the assembled leaders",
+      "description": "Dillard and Colon survive the meeting.",
+      "participants": [
+        "lc-stryker",
+        "lc-mariah",
+        "lc-domingo"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e09-proposal",
+      "type": "proposal",
+      "name": "Dillard proposes selling Judas ammunition to police",
+      "description": "She uses the circulating recording to justify arming police against Cage.",
+      "participants": [
+        "lc-mariah",
+        "lc-stryker"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e09-burstein",
+      "type": "encounter",
+      "name": "Claire brings Cage to Burstein",
+      "description": "They seek assistance removing the embedded material.",
+      "participants": [
+        "dd-claire",
+        "jj-luke",
+        "lc-burstein"
+      ],
+      "universe": "sacred",
+      "location": "lc-burstein-lab",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e09-treatment",
+      "type": "treatment",
+      "name": "Burstein attempts to treat Cage's wounds",
+      "description": "The procedure is intended to make removal possible.",
+      "participants": [
+        "jj-luke",
+        "dd-claire",
+        "lc-burstein"
+      ],
+      "universe": "sacred",
+      "location": "lc-burstein-lab",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e09-arrest-heart",
+      "type": "medical-event",
+      "name": "Cage experiences cardiac arrest",
+      "description": "The treatment leaves him in a critical condition.",
+      "participants": [
+        "jj-luke",
+        "dd-claire",
+        "lc-burstein"
+      ],
+      "universe": "sacred",
+      "location": "lc-burstein-lab",
+      "time": "2015",
+      "evidence": "observed",
+      "follows": [
+        "lc1e09-treatment"
+      ]
+    }
+  ]
+}

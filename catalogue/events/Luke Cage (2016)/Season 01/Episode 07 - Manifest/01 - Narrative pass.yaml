@@ -1,0 +1,160 @@
+{
+  "events": [
+    {
+      "id": "lc1e07-release",
+      "type": "release",
+      "name": "Stokes is released",
+      "description": "The ledger is ruled inadmissible.",
+      "participants": [
+        "lc-cornell",
+        "lc-scarfe-ledger"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-threat",
+      "type": "coercion",
+      "name": "Stokes threatens to expose Cage's past",
+      "description": "He threatens to return Cage to prison.",
+      "participants": [
+        "lc-cornell",
+        "jj-luke"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-stay",
+      "type": "decision",
+      "name": "Claire persuades Cage to remain",
+      "description": "Cage considers leaving but decides to resist Stokes.",
+      "participants": [
+        "jj-luke",
+        "dd-claire"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-music",
+      "type": "training",
+      "name": "Pete encourages young Cornell's musical interests",
+      "description": "The earlier family history reveals Cornell's musical ambitions.",
+      "participants": [
+        "lc-pete",
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-pete-death",
+      "type": "death",
+      "name": "Mabel compels Cornell to kill Pete",
+      "description": "Cornell kills his uncle during the earlier family conflict.",
+      "participants": [
+        "lc-mabel",
+        "lc-cornell",
+        "lc-pete"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "unknown",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-ridley",
+      "type": "appointment",
+      "name": "Ridley replaces Audrey",
+      "description": "The corruption investigation leads to a change in police leadership.",
+      "participants": [
+        "lc-ridley",
+        "lc-audrey"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-weapons",
+      "type": "transfer",
+      "name": "Cage returns the stolen weapons",
+      "description": "He recovers the consignment from Colon.",
+      "participants": [
+        "jj-luke",
+        "lc-arms",
+        "lc-misty"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-resign",
+      "type": "resignation",
+      "name": "Dillard leaves her council position",
+      "description": "Public exposure of the scandal undermines her position.",
+      "participants": [
+        "lc-mariah"
+      ],
+      "universe": "sacred",
+      "location": "new-york-city",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-cornell-death",
+      "type": "death",
+      "name": "Dillard kills Cornell",
+      "description": "Their argument over the family's past ends in Cornell's death.",
+      "participants": [
+        "lc-mariah",
+        "lc-cornell"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-frame",
+      "type": "deception",
+      "name": "Alvarez helps Dillard frame Cage",
+      "description": "They arrange for suspicion to fall on Cage.",
+      "participants": [
+        "lc-shades",
+        "lc-mariah"
+      ],
+      "universe": "sacred",
+      "location": "lc-paradise",
+      "time": "2015",
+      "evidence": "observed"
+    },
+    {
+      "id": "lc1e07-wound",
+      "type": "injury",
+      "name": "Stryker wounds Cage",
+      "description": "Cage's usual resistance does not protect him from the specialised ammunition.",
+      "participants": [
+        "lc-stryker",
+        "jj-luke",
+        "lc-judas-rounds"
+      ],
+      "universe": "sacred",
+      "location": "harlem",
+      "time": "2015",
+      "evidence": "observed"
+    }
+  ]
+}

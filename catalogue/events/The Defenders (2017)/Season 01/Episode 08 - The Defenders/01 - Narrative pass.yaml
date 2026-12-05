@@ -236,17 +236,18 @@
       "id": "def1e08-matt-alive",
       "type": "recovery",
       "name": "Matt awakens in a bed attended by a nun",
-      "description": "The scene establishes Matt's survival of the collapse without explaining his escape or recovery journey.",
+      "description": "Matt awakens during his recovery under Sister Maggie's care. Daredevil season three supplies the preceding escape and rescue, and identifies Maggie as his mother.",
       "universe": "sacred",
       "time": "2016",
-      "location": "unknown",
+      "location": "dd-st-agnes",
       "evidence": "observed",
       "participants": [
         "nwh-matt-murdock",
         "def-maggie"
       ],
       "follows": [
-        "def1e08-collapse"
+        "def1e08-collapse",
+        "dd3e01-rescue"
       ]
     }
   ]

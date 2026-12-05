@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "id": "dd3e01-escape",
+      "type": "escape",
+      "name": "Matt survives the Midland Circle collapse",
+      "description": "He is carried through the underground water system and emerges severely injured.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ],
+      "follows": [
+        "def1e08-collapse"
+      ]
+    },
+    {
+      "id": "dd3e01-rescue",
+      "type": "rescue",
+      "name": "A taxi driver brings Matt to Lantom",
+      "description": "Lantom arranges medical care with the nuns who raised Matt.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-lantom",
+        "def-maggie"
+      ],
+      "follows": [
+        "dd3e01-escape"
+      ]
+    },
+    {
+      "id": "dd3e01-rehab",
+      "type": "recovery",
+      "name": "Matt recuperates under Maggie's care",
+      "description": "His senses and physical condition are initially impaired; he gradually resumes training.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd-st-agnes",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "def-maggie",
+        "dd-st-agnes"
+      ],
+      "follows": [
+        "def1e08-matt-alive"
+      ]
+    },
+    {
+      "id": "dd3e01-faith",
+      "type": "decision",
+      "name": "Matt rejects returning to his previous civilian life",
+      "description": "His injuries and loss of Elektra precipitate a crisis of faith.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-lantom"
+      ]
+    },
+    {
+      "id": "dd3e01-training",
+      "type": "training",
+      "name": "Matt resumes fighting practice",
+      "description": "He works to regain his abilities during his recovery.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd-st-agnes",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "def-maggie",
+        "dd-st-agnes"
+      ]
+    },
+    {
+      "id": "dd3e01-rescue-neda",
+      "type": "rescue",
+      "name": "Matt intervenes in an attempted abduction",
+      "description": "He saves Neda despite suffering serious injuries.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-neda",
+        "dd-black-mask"
+      ]
+    },
+    {
+      "id": "dd3e01-nadeem",
+      "type": "conversation",
+      "name": "Nadeem seeks career advancement",
+      "description": "His financial obligations prevent approval of his promotion.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "dd3-hatt"
+      ]
+    },
+    {
+      "id": "dd3e01-deal",
+      "type": "agreement",
+      "name": "Fisk offers to cooperate with the FBI",
+      "description": "He seeks to protect Vanessa from prosecution and Nadeem takes responsibility for the case.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd3-ray",
+        "dba-vanessa"
+      ]
+    }
+  ]
+}

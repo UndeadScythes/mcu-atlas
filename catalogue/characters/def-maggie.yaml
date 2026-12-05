@@ -2,6 +2,9 @@
   "id": "def-maggie",
   "type": "character",
   "name": "Sister Maggie",
-  "description": "Nun who attends the injured Matt after the collapse; family relationship deferred to later evidence.",
-  "universe": "sacred"
+  "description": "Maggie Grace, a nun who helps Matt recover after the Midland Circle collapse. Biological mother of Matt Murdock; her relationship to him was concealed during his upbringing.",
+  "universe": "sacred",
+  "aliases": [
+    "Maggie Grace"
+  ]
 }

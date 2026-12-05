@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "id": "dd3e11-search",
+      "type": "investigation",
+      "name": "Fisk's agents search Clinton Church",
+      "description": "Maggie conceals Matt and Karen from the agents.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-church",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "dba-dex",
+        "def-maggie",
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dd3-church"
+      ]
+    },
+    {
+      "id": "dd3e11-charges",
+      "type": "release",
+      "name": "Federal charges against Fisk are dropped",
+      "description": "He publicly presents himself as vindicated and denounces Daredevil.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd3e11-painting",
+      "type": "encounter",
+      "name": "Fisk visits Esther Falb regarding the painting",
+      "description": "Learning her family's ownership history, he decides to leave it with her.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd3-falb",
+        "dd-rabbit-painting"
+      ]
+    },
+    {
+      "id": "dd3e11-rescue",
+      "type": "rescue",
+      "name": "Foggy arranges Karen's surrender to local police",
+      "description": "Nadeem allows the handover, enabling Matt to escape the federal search.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dba-karen",
+        "dd3-ray",
+        "nwh-matt-murdock",
+        "dd-mahoney"
+      ]
+    },
+    {
+      "id": "dd3e11-reunion",
+      "type": "meeting",
+      "name": "Matt, Foggy and Karen reunite to plan their response",
+      "description": "They decide they need a witness against Fisk.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd3e11-attack",
+      "type": "attack",
+      "name": "Compromised federal agents target Nadeem's family",
+      "description": "Matt intervenes to protect them.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-ray",
+        "dd3-seema",
+        "dd3-sami"
+      ]
+    },
+    {
+      "id": "dd3e11-identity",
+      "type": "disclosure",
+      "name": "Matt reveals his identity to Nadeem",
+      "description": "He gains Nadeem's trust following the attack on his family.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-ray"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "events": [
+    {
+      "id": "dd3e13-manning",
+      "type": "interrogation",
+      "name": "Matt interrogates Manning",
+      "description": "He learns Vanessa authorised Nadeem's killing and Fisk arranged Julie's death.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-manning",
+        "dba-vanessa",
+        "dd3-ray",
+        "hw-fisk",
+        "dd3-julie"
+      ]
+    },
+    {
+      "id": "dd3e13-video",
+      "type": "discovery",
+      "name": "Foggy learns about Nadeem's declaration",
+      "description": "Seema provides the recording, which can be used as evidence.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd3-seema",
+        "dd3-video"
+      ]
+    },
+    {
+      "id": "dd3e13-julie",
+      "type": "disclosure",
+      "name": "Matt tells Poindexter about Julie's death",
+      "description": "Poindexter investigates and finds her remains.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-dex",
+        "dd3-julie"
+      ]
+    },
+    {
+      "id": "dd3e13-wedding",
+      "type": "marriage",
+      "name": "Fisk and Vanessa marry",
+      "description": "Their wedding takes place at the Presidential Hotel.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-hotel",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa",
+        "dd3-hotel"
+      ]
+    },
+    {
+      "id": "dd3e13-publish",
+      "type": "publication",
+      "name": "Karen distributes Nadeem's declaration",
+      "description": "The recording exposes Fisk's crimes and undermines the accusation against Daredevil.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-video",
+        "hw-fisk",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd3e13-fight",
+      "type": "combat",
+      "name": "Matt and Poindexter confront Fisk at his wedding",
+      "description": "Poindexter attacks the couple and Matt intervenes; Fisk severely injures Poindexter's spine.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-hotel",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-dex",
+        "hw-fisk",
+        "dba-vanessa",
+        "dd3-hotel"
+      ]
+    },
+    {
+      "id": "dd3e13-deal",
+      "type": "agreement",
+      "name": "Matt refuses to kill Fisk and negotiates his return to prison",
+      "description": "Fisk agrees to leave Karen and Foggy alone in exchange for Matt withholding evidence against Vanessa.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "hw-fisk",
+        "dba-vanessa",
+        "dba-karen",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd3e13-arrest",
+      "type": "arrest",
+      "name": "Fisk is returned to custody",
+      "description": "The collapse of his arrangement with the FBI results in his arrest.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "dd3e13-deal"
+      ]
+    },
+    {
+      "id": "dd3e13-funeral",
+      "type": "funeral",
+      "name": "Lantom's funeral is held",
+      "description": "Matt delivers a eulogy and reconciles with his friends.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-lantom",
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dba-foggy",
+        "def-maggie"
+      ]
+    },
+    {
+      "id": "dd3e13-firm",
+      "type": "proposal",
+      "name": "Foggy proposes Nelson, Murdock & Page",
+      "description": "The friends agree to pursue a new legal practice together.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dba-nelson-murdock-page"
+      ]
+    },
+    {
+      "id": "dd3e13-surgery",
+      "type": "treatment",
+      "name": "Poindexter undergoes experimental spinal surgery",
+      "description": "Oyama and his team attempt to repair the injuries sustained in the confrontation; the material is not identified here as adamantium.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-oyama"
+      ],
+      "follows": [
+        "dd3e13-fight"
+      ]
+    }
+  ]
+}

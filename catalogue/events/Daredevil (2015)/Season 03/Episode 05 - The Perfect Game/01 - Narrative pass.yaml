@@ -1,0 +1,149 @@
+{
+  "events": [
+    {
+      "id": "dd3e05-false",
+      "type": "deception",
+      "name": "Fisk identifies Matt as his criminal fixer",
+      "description": "He directs investigators towards Matt after learning of his survival.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "nwh-matt-murdock",
+        "dd3-ray"
+      ]
+    },
+    {
+      "id": "dd3e05-manning",
+      "type": "confrontation",
+      "name": "Karen confronts Manning",
+      "description": "He attempts to intimidate her with details of her family's history.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-manning"
+      ]
+    },
+    {
+      "id": "dd3e05-interviews",
+      "type": "investigation",
+      "name": "Nadeem interviews Karen and Foggy",
+      "description": "Both redirect his attention toward Fisk.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "dba-karen",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd3e05-coach",
+      "type": "death",
+      "name": "Young Poindexter kills his baseball coach",
+      "description": "The incident is disclosed through records of his childhood.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-coach"
+      ]
+    },
+    {
+      "id": "dd3e05-therapy",
+      "type": "treatment",
+      "name": "Mercer treats young Poindexter",
+      "description": "She works to help him manage his behaviour and establish routines.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-mercer"
+      ]
+    },
+    {
+      "id": "dd3e05-mercer",
+      "type": "death",
+      "name": "Mercer dies",
+      "description": "Poindexter loses a significant source of emotional stability.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "dba-dex",
+        "dd3-mercer"
+      ]
+    },
+    {
+      "id": "dd3e05-hotline",
+      "type": "employment",
+      "name": "Poindexter works at a crisis helpline",
+      "description": "He meets Julie while working there; the later records reveal misconduct.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-julie"
+      ]
+    },
+    {
+      "id": "dd3e05-julie",
+      "type": "encounter",
+      "name": "Poindexter encounters Julie at the hotel",
+      "description": "He unintentionally reveals how closely he has monitored her, frightening her.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-hotel",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-julie",
+        "dd3-hotel"
+      ]
+    },
+    {
+      "id": "dd3e05-scheme",
+      "type": "planning",
+      "name": "Fisk identifies Poindexter as a means of discrediting Daredevil",
+      "description": "He sees an opportunity to redirect public hostility.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-dex",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd3e05-wesley",
+      "type": "disclosure",
+      "name": "Karen tells Foggy she killed Wesley",
+      "description": "Her confession concerns the existing death in season one.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-foggy",
+        "dd-wesley"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "events": [
+    {
+      "id": "dd3e02-arrests",
+      "type": "arrest",
+      "name": "Fisk's information leads to Albanian syndicate arrests",
+      "description": "Nadeem's success gives him leverage to continue the operation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd3-ray",
+        "dd3-alb"
+      ]
+    },
+    {
+      "id": "dd3e02-prison-attack",
+      "type": "attack",
+      "name": "Evans attacks Fisk in prison",
+      "description": "The staged nature of this incident is only established during Matt's later inquiry.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "dd3-evans",
+        "hw-fisk",
+        "dd2-rykers"
+      ]
+    },
+    {
+      "id": "dd3e02-transfer",
+      "type": "journey",
+      "name": "Fisk is transferred out of prison",
+      "description": "Nadeem arranges supervised detention after the attack.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd3-ray"
+      ]
+    },
+    {
+      "id": "dd3e02-convoy",
+      "type": "attack",
+      "name": "The Albanian syndicate attacks Fisk's transport",
+      "description": "Poindexter protects Fisk and kills attackers who have surrendered.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-alb",
+        "hw-fisk",
+        "dd3-ray",
+        "dba-dex"
+      ]
+    },
+    {
+      "id": "dd3e02-retaliation",
+      "type": "combat",
+      "name": "Matt apprehends the men involved in Neda's abduction",
+      "description": "He leaves them for police rather than killing them.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-neda"
+      ]
+    },
+    {
+      "id": "dd3e02-interview",
+      "type": "conversation",
+      "name": "Karen interviews Neda",
+      "description": "The description of her rescuer gives Karen reason to believe Matt survived.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-neda"
+      ]
+    },
+    {
+      "id": "dd3e02-family",
+      "type": "conversation",
+      "name": "Foggy considers joining the Nelson family business",
+      "description": "Theo discusses the possibility of working together.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd3-theo"
+      ]
+    }
+  ]
+}

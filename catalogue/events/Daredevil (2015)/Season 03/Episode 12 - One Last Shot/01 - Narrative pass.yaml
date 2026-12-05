@@ -1,0 +1,175 @@
+{
+  "events": [
+    {
+      "id": "dd3e12-vanessa",
+      "type": "reunion",
+      "name": "Vanessa returns to Fisk",
+      "description": "She asks to participate in his criminal affairs rather than remain protected from them.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-vanessa",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd3e12-falb",
+      "type": "death",
+      "name": "Poindexter kills Esther Falb",
+      "description": "He takes the painting without Fisk's authorisation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-falb",
+        "dd-rabbit-painting"
+      ]
+    },
+    {
+      "id": "dd3e12-return",
+      "type": "transfer",
+      "name": "Poindexter returns the painting to Fisk",
+      "description": "Vanessa notices evidence of violence on the frame.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "hw-fisk",
+        "dba-vanessa",
+        "dd-rabbit-painting"
+      ]
+    },
+    {
+      "id": "dd3e12-client",
+      "type": "agreement",
+      "name": "Matt and Foggy represent Nadeem",
+      "description": "They arrange for him to testify before a grand jury.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dd3-ray",
+        "dd2-tower"
+      ]
+    },
+    {
+      "id": "dd3e12-safe",
+      "type": "journey",
+      "name": "Nadeem's family is moved to safety",
+      "description": "Foggy offers to withdraw his candidacy to secure cooperation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "dd3-seema",
+        "dd3-sami",
+        "dba-foggy",
+        "dd2-tower"
+      ]
+    },
+    {
+      "id": "dd3e12-press",
+      "type": "announcement",
+      "name": "Karen publicly announces Nadeem's testimony",
+      "description": "She seeks accountability despite the confidential hearing.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-ray"
+      ]
+    },
+    {
+      "id": "dd3e12-hearing",
+      "type": "testimony",
+      "name": "Nadeem testifies before the grand jury",
+      "description": "He recounts Fisk's manipulation of the FBI.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "hw-fisk",
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd3e12-failure",
+      "type": "decision",
+      "name": "The compromised grand jury declines to indict Fisk",
+      "description": "Nadeem loses confidence in the legal process.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd3e12-order",
+      "type": "order",
+      "name": "Vanessa persuades Fisk to authorise Nadeem's death",
+      "description": "She participates directly in determining the response to his testimony.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-vanessa",
+        "hw-fisk",
+        "dd3-ray",
+        "dba-dex"
+      ]
+    },
+    {
+      "id": "dd3e12-declaration",
+      "type": "recording",
+      "name": "Nadeem records a declaration exposing Fisk",
+      "description": "He sends the recording to Seema before his death.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "dd3-seema",
+        "dd3-video"
+      ]
+    },
+    {
+      "id": "dd3e12-nadeem",
+      "type": "death",
+      "name": "Poindexter kills Nadeem",
+      "description": "Nadeem is killed following the failure of the grand jury proceedings.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-ray"
+      ],
+      "follows": [
+        "dd3e12-declaration",
+        "dd3e12-order"
+      ]
+    }
+  ]
+}

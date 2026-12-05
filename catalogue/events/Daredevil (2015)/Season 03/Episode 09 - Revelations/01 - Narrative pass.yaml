@@ -1,0 +1,174 @@
+{
+  "events": [
+    {
+      "id": "dd3e09-history",
+      "type": "encounter",
+      "name": "Maggie and Jack begin a relationship",
+      "description": "Their earlier relationship precedes Matt's birth; its precise dating is unresolved.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "def-maggie",
+        "dd-jack"
+      ]
+    },
+    {
+      "id": "dd3e09-separation",
+      "type": "separation",
+      "name": "Maggie leaves her family after Matt's birth",
+      "description": "Her account and flashbacks establish her difficulties following childbirth and her return to religious life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "def-maggie",
+        "dd-jack",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd3e09-withdraw",
+      "type": "journey",
+      "name": "Matt retreats to Fogwell's Gym",
+      "description": "He struggles with the revelation that Maggie and Lantom withheld the truth.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-gym",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "def-maggie",
+        "dd-lantom",
+        "dd3-gym"
+      ]
+    },
+    {
+      "id": "dd3e09-threat",
+      "type": "coercion",
+      "name": "Manning threatens the Nelson family",
+      "description": "He seeks a public retraction from Foggy.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-manning",
+        "dba-foggy",
+        "dd3-theo"
+      ]
+    },
+    {
+      "id": "dd3e09-shelter",
+      "type": "concealment",
+      "name": "Maggie shelters Karen at Clinton Church",
+      "description": "Karen is endangered by her confrontation with Fisk.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-church",
+      "evidence": "observed",
+      "participants": [
+        "def-maggie",
+        "dba-karen",
+        "dd3-church"
+      ]
+    },
+    {
+      "id": "dd3e09-report",
+      "type": "disclosure",
+      "name": "Nadeem informs his superiors about Fisk and Poindexter",
+      "description": "He seeks help exposing the compromised operation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "dd3-hatt",
+        "dd3-winn",
+        "dba-dex",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd3e09-winn",
+      "type": "death",
+      "name": "Hattley kills Winn",
+      "description": "Her action exposes her participation in Fisk's conspiracy.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-hatt",
+        "dd3-winn",
+        "dd3-ray"
+      ]
+    },
+    {
+      "id": "dd3e09-coercion",
+      "type": "coercion",
+      "name": "Hattley and Manning force Nadeem to cooperate",
+      "description": "Nadeem learns that Fisk manipulated his family's financial difficulties.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-hatt",
+        "dd3-manning",
+        "dd3-ray",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd3e09-meeting",
+      "type": "meeting",
+      "name": "Fisk imposes protection payments on criminal leaders",
+      "description": "He offers immunity from federal prosecution in return for payments; Carbone is among the assembled leaders.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd3-ray",
+        "dba-dex",
+        "lc2-car"
+      ]
+    },
+    {
+      "id": "dd3e09-trap",
+      "type": "deception",
+      "name": "Fisk attempts to lure Matt through Nadeem",
+      "description": "Matt recognises the trap and waits at the hotel instead.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd3-ray",
+        "nwh-matt-murdock",
+        "dd3-hotel"
+      ]
+    },
+    {
+      "id": "dd3e09-church-lead",
+      "type": "discovery",
+      "name": "Matt learns Karen's hiding place has been exposed",
+      "description": "He overhears agents loyal to Fisk discussing the church.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dd3-church"
+      ]
+    }
+  ]
+}

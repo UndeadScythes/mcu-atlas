@@ -1,0 +1,123 @@
+{
+  "events": [
+    {
+      "id": "dd3e07-backlash",
+      "type": "publication",
+      "name": "The Bulletin attack damages Daredevil's reputation",
+      "description": "Public accounts attribute Poindexter's actions to the genuine vigilante.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-dex",
+        "dd-bulletin"
+      ]
+    },
+    {
+      "id": "dd3e07-ultimatum",
+      "type": "ultimatum",
+      "name": "Ellison demands Daredevil's identity from Karen",
+      "description": "She refuses to compromise Matt's identity.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-ellison",
+        "dba-karen",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd3e07-father",
+      "type": "communication",
+      "name": "Karen asks Paxton if she can return home",
+      "description": "Her father declines her request.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-paxton"
+      ]
+    },
+    {
+      "id": "dd3e07-copy",
+      "type": "creation",
+      "name": "Potter makes a replica Daredevil suit under coercion",
+      "description": "Fisk requires Potter to produce the costume before the attack on the Bulletin; Matt learns this later.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "reported",
+      "participants": [
+        "dd-potter",
+        "hw-fisk",
+        "dd3-suit"
+      ]
+    },
+    {
+      "id": "dd3e07-potter",
+      "type": "disclosure",
+      "name": "Potter tells Matt about the counterfeit suit",
+      "description": "He identifies the wearer as an FBI agent.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-potter",
+        "dd3-suit"
+      ]
+    },
+    {
+      "id": "dd3e07-trap",
+      "type": "attack",
+      "name": "Potter attempts to implicate Matt",
+      "description": "Under pressure from Fisk, he helps arrange a trap; Matt escapes federal agents.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-potter",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd3e07-nadeem",
+      "type": "investigation",
+      "name": "Nadeem investigates Evans's involvement",
+      "description": "He starts to suspect that Fisk is manipulating the FBI.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "dd3-evans",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd3e07-warning",
+      "type": "disclosure",
+      "name": "Matt tells Nadeem the attacker was an FBI agent",
+      "description": "He explains that the genuine Daredevil did not commit the attack.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-ray",
+        "dba-dex"
+      ]
+    }
+  ]
+}

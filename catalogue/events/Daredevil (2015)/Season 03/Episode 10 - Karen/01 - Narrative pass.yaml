@@ -1,0 +1,202 @@
+{
+  "events": [
+    {
+      "id": "dd3e10-mother",
+      "type": "death",
+      "name": "Karen's mother dies of cancer",
+      "description": "Her death precedes Karen's decision to remain in Vermont.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-fagan",
+      "evidence": "reported",
+      "participants": [
+        "dba-karen",
+        "dd3-paxton",
+        "dd3-kevin"
+      ]
+    },
+    {
+      "id": "dd3e10-college",
+      "type": "decision",
+      "name": "Karen postpones college to support her family",
+      "description": "She remains to help operate the family diner.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-diner",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-paxton",
+        "dd3-kevin",
+        "dd3-diner"
+      ]
+    },
+    {
+      "id": "dd3e10-drugs",
+      "type": "activity",
+      "name": "Karen and Todd sell and use drugs",
+      "description": "Their relationship develops during her time in Fagan Corners.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-fagan",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-todd"
+      ]
+    },
+    {
+      "id": "dd3e10-enrol",
+      "type": "action",
+      "name": "Kevin re-enrols Karen in college",
+      "description": "He seeks to give his sister an opportunity to leave the town.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-fagan",
+      "evidence": "observed",
+      "participants": [
+        "dd3-kevin",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd3e10-argument",
+      "type": "conversation",
+      "name": "Karen argues with her family",
+      "description": "She leaves a celebratory dinner with Todd.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-diner",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-paxton",
+        "dd3-kevin",
+        "dd3-todd"
+      ]
+    },
+    {
+      "id": "dd3e10-trailer",
+      "type": "destruction",
+      "name": "Kevin burns Todd's trailer",
+      "description": "He intends to separate Karen from Todd.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-fagan",
+      "evidence": "observed",
+      "participants": [
+        "dd3-kevin",
+        "dd3-todd"
+      ]
+    },
+    {
+      "id": "dd3e10-fight",
+      "type": "combat",
+      "name": "Karen intervenes when Todd attacks Kevin",
+      "description": "She injures Todd and leaves with her brother.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-fagan",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-todd",
+        "dd3-kevin"
+      ]
+    },
+    {
+      "id": "dd3e10-crash",
+      "type": "accident",
+      "name": "Karen crashes the car while driving Kevin away",
+      "description": "Kevin dies in the accident.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-fagan",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-kevin"
+      ]
+    },
+    {
+      "id": "dd3e10-kevin",
+      "type": "death",
+      "name": "Kevin dies following the crash",
+      "description": "Karen's later guilt relates to this occurrence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-fagan",
+      "evidence": "observed",
+      "participants": [
+        "dd3-kevin",
+        "dba-karen"
+      ],
+      "follows": [
+        "dd3e10-crash"
+      ]
+    },
+    {
+      "id": "dd3e10-departure",
+      "type": "journey",
+      "name": "Paxton asks Karen to leave Fagan Corners",
+      "description": "The local sheriff conceals Karen's responsibility for the accident.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd3-fagan",
+      "evidence": "observed",
+      "participants": [
+        "dd3-paxton",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd3e10-church",
+      "type": "attack",
+      "name": "Poindexter attacks Karen at Clinton Church",
+      "description": "Lantom intervenes to protect her.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-church",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dba-karen",
+        "dd-lantom",
+        "dd3-suit",
+        "dd3-church"
+      ]
+    },
+    {
+      "id": "dd3e10-lantom",
+      "type": "death",
+      "name": "Lantom dies protecting Karen",
+      "description": "Poindexter kills the priest during the confrontation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-church",
+      "evidence": "observed",
+      "participants": [
+        "dd-lantom",
+        "dba-dex",
+        "dba-karen",
+        "dd3-church"
+      ]
+    },
+    {
+      "id": "dd3e10-rescue",
+      "type": "combat",
+      "name": "Matt abandons his plan against Fisk to help Karen",
+      "description": "Karen assists Matt in repelling Poindexter, who escapes.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-church",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dba-dex",
+        "dd3-church"
+      ]
+    }
+  ]
+}

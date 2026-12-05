@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "dd3e08-deduction",
+      "type": "discovery",
+      "name": "Nadeem identifies Poindexter as the suspect",
+      "description": "He connects the impersonation to his colleague.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-ray",
+        "dba-dex"
+      ]
+    },
+    {
+      "id": "dd3e08-reconcile",
+      "type": "agreement",
+      "name": "Julie agrees to speak with Poindexter again",
+      "description": "He seeks her support following the loss of his therapist.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-julie"
+      ]
+    },
+    {
+      "id": "dd3e08-julie-order",
+      "type": "order",
+      "name": "Fisk arranges Julie's killing",
+      "description": "He seeks to isolate Poindexter from her influence.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd3-julie",
+        "dd3-manning"
+      ]
+    },
+    {
+      "id": "dd3e08-julie-death",
+      "type": "death",
+      "name": "Julie is killed on Fisk's orders",
+      "description": "Poindexter is misled into believing she has rejected him.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd3-julie",
+        "hw-fisk"
+      ],
+      "follows": [
+        "dd3e08-julie-order"
+      ]
+    },
+    {
+      "id": "dd3e08-search",
+      "type": "investigation",
+      "name": "Matt and Nadeem search Poindexter's apartment",
+      "description": "They find recordings of his childhood therapy but no decisive proof of the attack.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-ray",
+        "dba-dex",
+        "dd3-tapes"
+      ]
+    },
+    {
+      "id": "dd3e08-fight",
+      "type": "combat",
+      "name": "Poindexter confronts Matt and Nadeem",
+      "description": "Nadeem is injured before the pair escape.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "nwh-matt-murdock",
+        "dd3-ray"
+      ]
+    },
+    {
+      "id": "dd3e08-debate",
+      "type": "planning",
+      "name": "Foggy prepares to expose Fisk during the debate",
+      "description": "He asks Karen to assist with publicising his findings.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dba-karen",
+        "hw-fisk",
+        "dd2-tower"
+      ]
+    },
+    {
+      "id": "dd3e08-confront",
+      "type": "disclosure",
+      "name": "Karen confronts Fisk with his past",
+      "description": "She reveals her role in Wesley's death and inadvertently confirms Matt's identity.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "hw-fisk",
+        "dd-wesley",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd3e08-mother",
+      "type": "discovery",
+      "name": "Matt overhears Maggie identify herself as his mother",
+      "description": "Her prayer reveals the family relationship withheld from him.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "def-maggie"
+      ]
+    }
+  ]
+}

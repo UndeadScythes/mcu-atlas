@@ -1,0 +1,136 @@
+{
+  "events": [
+    {
+      "id": "dd3e04-alibi",
+      "type": "deception",
+      "name": "Fisk supports Poindexter's false account",
+      "description": "He conceals Poindexter's unlawful killings during the transport attack.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-dex"
+      ]
+    },
+    {
+      "id": "dd3e04-disclosure",
+      "type": "communication",
+      "name": "Foggy tells Karen that Matt is alive",
+      "description": "He disregards Matt's demand that they stay away.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dba-karen",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd3e04-campaign",
+      "type": "decision",
+      "name": "Foggy decides to run for district attorney",
+      "description": "Marci encourages him to challenge Tower on Fisk's release.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd-marci",
+        "dd2-tower"
+      ]
+    },
+    {
+      "id": "dd3e04-support",
+      "type": "agreement",
+      "name": "Police officers support Foggy's candidacy",
+      "description": "He gains backing from officers opposed to Fisk.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd-mahoney"
+      ]
+    },
+    {
+      "id": "dd3e04-company",
+      "type": "investigation",
+      "name": "Karen links Manning to the hotel's purchaser",
+      "description": "Her inquiry identifies Fisk's concealed associate.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-manning",
+        "dd3-hotel"
+      ]
+    },
+    {
+      "id": "dd3e04-prison",
+      "type": "impersonation",
+      "name": "Matt enters the prison using Foggy's identity",
+      "description": "He seeks Evans and discovers that Fisk arranged the earlier assault.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dd3-evans",
+        "dd2-rykers"
+      ]
+    },
+    {
+      "id": "dd3e04-evans-account",
+      "type": "disclosure",
+      "name": "Evans admits Fisk arranged the prison attack",
+      "description": "The account reveals Fisk's motive for engineering his own transfer.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-evans",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd3e04-escape",
+      "type": "escape",
+      "name": "Matt escapes the prison",
+      "description": "He survives a confrontation with guards and prisoners acting for Fisk.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-rykers",
+        "dd3-alb"
+      ]
+    },
+    {
+      "id": "dd3e04-taxi",
+      "type": "attack",
+      "name": "Matt is driven into the water in a taxi",
+      "description": "He survives the attempt on his life.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    }
+  ]
+}

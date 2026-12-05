@@ -1,0 +1,136 @@
+{
+  "events": [
+    {
+      "id": "dd3e03-hotel",
+      "type": "arrival",
+      "name": "Fisk is placed under supervision at the Presidential Hotel",
+      "description": "Fisk's accommodation is arranged through the FBI; news of his release triggers protests.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "dd3-hotel",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd3-ray",
+        "dd3-hotel"
+      ]
+    },
+    {
+      "id": "dd3e03-sale",
+      "type": "transaction",
+      "name": "Kazemi sells the Presidential Hotel",
+      "description": "A company represented by Donovan acquires the property before Fisk's occupation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "reported",
+      "participants": [
+        "dd3-rostom",
+        "dd3-donovan",
+        "dd3-hotel"
+      ]
+    },
+    {
+      "id": "dd3e03-investigation",
+      "type": "investigation",
+      "name": "Karen traces the hotel's ownership",
+      "description": "She discovers the link between Kazemi and Donovan.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd3-rostom",
+        "dd3-donovan",
+        "dd3-hotel"
+      ]
+    },
+    {
+      "id": "dd3e03-tower",
+      "type": "proposal",
+      "name": "Foggy offers to help Tower return Fisk to prison",
+      "description": "Tower is reluctant to oppose the federal investigation.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd2-tower"
+      ]
+    },
+    {
+      "id": "dd3e03-visions",
+      "type": "experience",
+      "name": "Matt imagines Fisk taunting him",
+      "description": "The experience represents Matt's internal conflict, not Fisk's physical presence.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd3e03-donovan",
+      "type": "interrogation",
+      "name": "Matt questions Donovan",
+      "description": "He learns that Fisk's arrangement is intended to protect Vanessa.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd3-donovan",
+        "dba-vanessa"
+      ]
+    },
+    {
+      "id": "dd3e03-reveal",
+      "type": "disclosure",
+      "name": "Matt reveals his survival to Foggy",
+      "description": "He asks Foggy and Karen to avoid Fisk.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd3e03-evaluation",
+      "type": "assessment",
+      "name": "Poindexter undergoes a fitness evaluation",
+      "description": "He describes Julie as a source of stability while misrepresenting their relationship.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-julie"
+      ]
+    },
+    {
+      "id": "dd3e03-stalk",
+      "type": "surveillance",
+      "name": "Poindexter observes Julie without her knowledge",
+      "description": "Their relationship is not the romantic partnership he describes.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-julie"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "events": [
+    {
+      "id": "dd3e06-reassure",
+      "type": "conversation",
+      "name": "Foggy reassures Karen following her confession",
+      "description": "He does not condemn her for defending herself.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd3e06-manipulation",
+      "type": "conversation",
+      "name": "Fisk exploits Poindexter's isolation",
+      "description": "He admits arranging Julie's hotel employment and compares their histories.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-dex",
+        "dd3-julie"
+      ]
+    },
+    {
+      "id": "dd3e06-evans",
+      "type": "request",
+      "name": "Matt asks Karen to locate Evans",
+      "description": "He intends to use Evans's testimony to expose Fisk.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dd3-evans"
+      ]
+    },
+    {
+      "id": "dd3e06-agreement",
+      "type": "agreement",
+      "name": "Foggy arranges a meeting with Nadeem",
+      "description": "Matt offers to surrender in return for consideration of Evans's account.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd3-ray",
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dd3-evans"
+      ]
+    },
+    {
+      "id": "dd3e06-recruit",
+      "type": "recruitment",
+      "name": "Fisk intervenes in Poindexter's crisis",
+      "description": "He offers Poindexter a role in his scheme.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-dex"
+      ]
+    },
+    {
+      "id": "dd3e06-impersonation",
+      "type": "impersonation",
+      "name": "Poindexter appears in a replica Daredevil suit",
+      "description": "He adopts Matt's public vigilante appearance for Fisk's deception.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-suit",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd3e06-bulletin",
+      "type": "attack",
+      "name": "Poindexter attacks the New York Bulletin",
+      "description": "Matt confronts him but cannot prevent the killing of Evans.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "nwh-matt-murdock",
+        "dd3-evans",
+        "dba-karen",
+        "dd-ellison",
+        "dd3-suit",
+        "dd-bulletin"
+      ]
+    },
+    {
+      "id": "dd3e06-evans-death",
+      "type": "death",
+      "name": "Poindexter kills Evans",
+      "description": "The prospective witness is silenced before he can give his evidence.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-evans"
+      ],
+      "follows": [
+        "dd3e06-agreement"
+      ]
+    },
+    {
+      "id": "dd3e06-escape",
+      "type": "escape",
+      "name": "Poindexter evades the responding FBI agents",
+      "description": "Nadeem believes the attacker to have been Daredevil.",
+      "universe": "sacred",
+      "time": "2017",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-dex",
+        "dd3-ray",
+        "dd3-suit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "events": [
+    {
+      "id": "dd2e01-gang",
+      "type": "conflict",
+      "name": "Rival groups compete after Fisk's downfall",
+      "description": "The collapse of Fisk's network leaves criminal groups competing for territory.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd-hells-kitchen",
+      "evidence": "reported",
+      "participants": [
+        "dd2-irish",
+        "dd2-dogs",
+        "dd2-cartel"
+      ]
+    },
+    {
+      "id": "dd2e01-irish",
+      "type": "attack",
+      "name": "Castle attacks the Kitchen Irish",
+      "description": "Grote survives and seeks assistance.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-hells-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-grotto"
+      ]
+    },
+    {
+      "id": "dd2e01-client",
+      "type": "agreement",
+      "name": "Grote seeks legal protection",
+      "description": "The firm accepts his case and Karen helps him obtain treatment.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-law-office",
+      "evidence": "observed",
+      "participants": [
+        "dd2-grotto",
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e01-bikers",
+      "type": "investigation",
+      "name": "Foggy learns of attacks on the Dogs of Hell",
+      "description": "The gang's account provides another lead about the assailant.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-hells-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd2e01-cartel",
+      "type": "investigation",
+      "name": "Matt investigates the cartel's losses",
+      "description": "He discovers that a single attacker has taken weapons from the group.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-hells-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e01-hospital",
+      "type": "attack",
+      "name": "Castle pursues Grote at the hospital",
+      "description": "Karen and Grote escape.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-karen",
+        "dd2-grotto"
+      ]
+    },
+    {
+      "id": "dd2e01-roof",
+      "type": "combat",
+      "name": "Matt confronts Castle",
+      "description": "Castle injures Matt and damages his protective helmet.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle",
+        "dd-red-suit"
+      ]
+    }
+  ]
+}

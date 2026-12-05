@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": "dd2e07-opening",
+      "type": "trial",
+      "name": "Foggy makes Castle's opening defence",
+      "description": "Matt's absence leaves Foggy to present the argument.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e07-defence",
+      "type": "conversation",
+      "name": "Castle rejects the proposed PTSD defence",
+      "description": "He refuses a defence he considers disrespectful to veterans who experience PTSD.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd2e07-examiner",
+      "type": "disclosure",
+      "name": "The medical examiner admits falsifying evidence",
+      "description": "The witness reveals interference with death certificates after being coerced.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-foggy",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e07-elektra",
+      "type": "disclosure",
+      "name": "Matt identifies Elektra's interference with the trial",
+      "description": "He tells Foggy about her involvement, damaging their trust.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd2e07-confront",
+      "type": "conversation",
+      "name": "Matt confronts Elektra over the interference",
+      "description": "He demands that she stop interfering with the trial.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e07-shaft",
+      "type": "discovery",
+      "name": "Matt and Elektra discover a deep excavation",
+      "description": "The ledger leads them to the unusual construction site.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-excavation",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    }
+  ]
+}

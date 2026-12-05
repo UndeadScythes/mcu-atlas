@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "dd2e08-attack",
+      "type": "combat",
+      "name": "The Hand's fighters attack Matt and Elektra",
+      "description": "Stick intervenes and helps them escape.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-excavation",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "dd2e08-account",
+      "type": "disclosure",
+      "name": "Stick explains the Hand and the Chaste",
+      "description": "He describes the conflict and Elektra's earlier assignment to recruit Matt.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e08-renounce",
+      "type": "agreement",
+      "name": "Elektra agrees to leave Stick's service",
+      "description": "Matt offers to help her fight the Hand without accepting Stick's methods.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e08-testimony",
+      "type": "trial",
+      "name": "Castle deliberately undermines his defence",
+      "description": "His courtroom declaration destroys the prospect of the defence succeeding.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd2e08-fracture",
+      "type": "conflict",
+      "name": "Karen and Foggy confront Matt over the trial",
+      "description": "Matt's concealed work damages his relationships.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-foggy",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e08-assailant",
+      "type": "death",
+      "name": "Elektra kills a young attacker",
+      "description": "She kills the subdued teenager despite Matt's objections.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e08-prison",
+      "type": "detention",
+      "name": "Castle enters Ryker's Island prison",
+      "description": "He is taken into custody following the trial.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e08-fisk",
+      "type": "encounter",
+      "name": "Castle meets Fisk in prison",
+      "description": "A guard brings Castle to Fisk.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "hw-fisk"
+      ]
+    }
+  ]
+}

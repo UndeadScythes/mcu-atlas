@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "id": "dd2e02-rescue",
+      "type": "rescue",
+      "name": "Foggy finds wounded Matt",
+      "description": "Matt's injuries temporarily impair his senses.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e02-deal",
+      "type": "agreement",
+      "name": "Reyes conditions Grote's protection on cooperation",
+      "description": "Grote agrees to participate in a law-enforcement operation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-reyes",
+        "dd2-grotto",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd2e02-helmet",
+      "type": "acquisition",
+      "name": "Potter supplies an improved helmet",
+      "description": "Matt seeks better protection after the previous confrontation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-potter",
+        "dd2-mask"
+      ]
+    },
+    {
+      "id": "dd2e02-dog",
+      "type": "investigation",
+      "name": "Matt tracks a missing dog",
+      "description": "The lead takes him to Castle's accommodation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-max"
+      ]
+    },
+    {
+      "id": "dd2e02-trap",
+      "type": "deception",
+      "name": "Reyes uses Grote as bait",
+      "description": "The operation is intended to draw out Castle.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-reyes",
+        "dd2-grotto"
+      ]
+    },
+    {
+      "id": "dd2e02-escape",
+      "type": "escape",
+      "name": "Grote escapes the disrupted operation",
+      "description": "Castle's intervention causes the operation to break down.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-grotto",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e02-capture",
+      "type": "capture",
+      "name": "Castle takes unconscious Matt captive",
+      "description": "Matt is incapacitated during their renewed confrontation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "nwh-matt-murdock"
+      ]
+    }
+  ]
+}

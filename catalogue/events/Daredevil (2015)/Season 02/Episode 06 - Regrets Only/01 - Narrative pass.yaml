@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "id": "dd2e06-fight",
+      "type": "combat",
+      "name": "Matt and Elektra repel their attackers",
+      "description": "They survive the confrontation at Elektra's apartment.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-elektra-home",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e06-agreement",
+      "type": "agreement",
+      "name": "Matt agrees to assist Elektra",
+      "description": "He imposes conditions including refraining from killing.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-elektra-home",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e06-defence",
+      "type": "agreement",
+      "name": "The law firm takes Castle's defence",
+      "description": "The lawyers seek to protect Castle from capital charges outside New York.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e06-gala",
+      "type": "infiltration",
+      "name": "Matt and Elektra infiltrate the Roxxon gala",
+      "description": "They obtain a ledger useful to their investigation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "dd2-ledger"
+      ]
+    },
+    {
+      "id": "dd2e06-trust",
+      "type": "conversation",
+      "name": "Karen earns Castle's cooperation",
+      "description": "She demonstrates knowledge of his family and history.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e06-plea",
+      "type": "plea",
+      "name": "Castle rejects the negotiated plea",
+      "description": "He pleads not guilty instead of accepting the proposed sentence.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-reyes"
+      ]
+    },
+    {
+      "id": "dd2e06-trial",
+      "type": "decision",
+      "name": "Reyes moves to expedite the trial",
+      "description": "She arranges for the case to proceed rapidly.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-reyes"
+      ]
+    }
+  ]
+}

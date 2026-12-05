@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "id": "dd2e05-meet",
+      "type": "encounter",
+      "name": "Matt meets Elektra in his earlier life",
+      "description": "The two meet socially and develop a relationship about a decade before her return.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e05-abilities",
+      "type": "disclosure",
+      "name": "Matt reveals his abilities to Elektra",
+      "description": "He discloses his heightened senses and his father's history.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e05-sweeney",
+      "type": "encounter",
+      "name": "Elektra brings Matt to Sweeney",
+      "description": "She urges him to avenge Jack's murder; he refuses to kill Sweeney.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "dd2-sweeney"
+      ]
+    },
+    {
+      "id": "dd2e05-split",
+      "type": "separation",
+      "name": "Elektra leaves Matt",
+      "description": "Their relationship ends following his refusal.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e05-request",
+      "type": "proposal",
+      "name": "Elektra seeks Matt's help with Roxxon",
+      "description": "She requests assistance investigating its Japanese operation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e05-bug",
+      "type": "infiltration",
+      "name": "Elektra plants a surveillance device during a Roxxon meeting",
+      "description": "Matt observes the business encounter and her investigation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e05-suit",
+      "type": "disclosure",
+      "name": "Elektra reveals that she has Matt's suit",
+      "description": "She reveals her knowledge of Matt's activities as attackers approach.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-elektra-home",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "dd-red-suit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": "dd2e03-restraint",
+      "type": "detention",
+      "name": "Castle restrains Matt",
+      "description": "Matt awakens in Castle's custody.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e03-debate",
+      "type": "conversation",
+      "name": "Matt and Castle debate their methods",
+      "description": "Matt rejects killing as the inevitable response to criminal activity.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e03-choice",
+      "type": "coercion",
+      "name": "Castle confronts Matt with a forced choice",
+      "description": "Castle presents Grote as a test of Matt's refusal to kill.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle",
+        "dd2-grotto"
+      ]
+    },
+    {
+      "id": "dd2e03-grotto-death",
+      "type": "death",
+      "name": "Castle kills Grote",
+      "description": "Matt frees himself but cannot prevent Grote's death.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-grotto",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e03-bikers",
+      "type": "combat",
+      "name": "Castle provokes the Dogs of Hell",
+      "description": "The gang converges on the confrontation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e03-escape",
+      "type": "rescue",
+      "name": "Matt takes Castle away from the gang",
+      "description": "Matt incapacitates Castle and fights through the pursuing gang to safety.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle"
+      ]
+    }
+  ]
+}

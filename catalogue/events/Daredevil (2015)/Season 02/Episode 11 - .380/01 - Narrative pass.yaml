@@ -1,0 +1,141 @@
+{
+  "events": [
+    {
+      "id": "dd2e11-hospital",
+      "type": "combat",
+      "name": "Matt protects Claire from the Hand",
+      "description": "He intervenes during the attack on the hospital.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-claire"
+      ]
+    },
+    {
+      "id": "dd2e11-departure",
+      "type": "departure",
+      "name": "The children depart with the Hand",
+      "description": "They cooperate with the group retrieving them.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-farm-children"
+      ]
+    },
+    {
+      "id": "dd2e11-blood",
+      "type": "activity",
+      "name": "The Hand uses the children's blood in its device",
+      "description": "The children supply blood to the apparatus; the mechanism remains unresolved.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd2-farm-children",
+        "dd2-sarcophagus"
+      ]
+    },
+    {
+      "id": "dd2e11-autopsy",
+      "type": "discovery",
+      "name": "An autopsy reveals earlier surgical evidence",
+      "description": "Medical staff find indications that a deceased attacker previously underwent an autopsy.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire"
+      ]
+    },
+    {
+      "id": "dd2e11-resign",
+      "type": "resignation",
+      "name": "Claire leaves the hospital",
+      "description": "The administration's decision to suppress the findings prompts her resignation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "dd2-benson"
+      ]
+    },
+    {
+      "id": "dd2e11-diner",
+      "type": "combat",
+      "name": "Castle confronts the Blacksmith's men",
+      "description": "He obtains a lead to the trafficking operation and kills his attackers.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e11-tower",
+      "type": "disclosure",
+      "name": "Tower supplies Matt with a lead",
+      "description": "The information directs him towards Chinatown.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-tower",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e11-gao",
+      "type": "conversation",
+      "name": "Gao directs Matt towards the pier",
+      "description": "Her information leads to the trafficking vessel.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-gao",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e11-boat",
+      "type": "combat",
+      "name": "Matt intervenes in Castle's attack on the vessel",
+      "description": "He stops Castle killing a man claiming to be the Blacksmith.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e11-explosion",
+      "type": "destruction",
+      "name": "The vessel is attacked and destroyed",
+      "description": "Castle remains aboard during the confrontation; death is not established.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    }
+  ]
+}

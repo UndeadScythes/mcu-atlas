@@ -1,0 +1,212 @@
+{
+  "events": [
+    {
+      "id": "dd2e13-job",
+      "type": "employment",
+      "name": "Foggy accepts Hogarth's offer",
+      "description": "He joins her legal practice after leaving his partnership.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "jj-jeri"
+      ]
+    },
+    {
+      "id": "dd2e13-hostages",
+      "type": "abduction",
+      "name": "The Hand takes people associated with Daredevil hostage",
+      "description": "Karen and Turk are among those captured.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd-turk"
+      ]
+    },
+    {
+      "id": "dd2e13-rescue",
+      "type": "rescue",
+      "name": "Matt and Elektra free the hostages",
+      "description": "They intervene to protect the captives.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "dba-karen",
+        "dd-turk"
+      ]
+    },
+    {
+      "id": "dd2e13-battle",
+      "type": "combat",
+      "name": "Matt and Elektra confront Nobu and the Hand",
+      "description": "Both defenders are placed in danger.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "dd-nobu"
+      ]
+    },
+    {
+      "id": "dd2e13-elektra-death",
+      "type": "death",
+      "name": "Elektra dies protecting Matt",
+      "description": "She intercepts Nobu's attack intended for Matt and dies of her injury.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "nwh-matt-murdock",
+        "dd-nobu"
+      ]
+    },
+    {
+      "id": "dd2e13-castle",
+      "type": "intervention",
+      "name": "Castle aids Matt against the Hand",
+      "description": "He intervenes in the ongoing confrontation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e13-nobu-fall",
+      "type": "injury",
+      "name": "Matt defeats Nobu",
+      "description": "Nobu falls from the rooftop during the fight.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-nobu"
+      ]
+    },
+    {
+      "id": "dd2e13-nobu-death",
+      "type": "death",
+      "name": "Stick kills Nobu",
+      "description": "Stick kills Nobu after the fall; no permanent existence boundary is inferred.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "dd-nobu"
+      ],
+      "follows": [
+        "dd2e13-nobu-fall"
+      ]
+    },
+    {
+      "id": "dd2e13-funeral",
+      "type": "burial",
+      "name": "Matt and Stick bury Elektra",
+      "description": "They mourn Elektra and reflect on their relationship with her.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-stick",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e13-micro",
+      "type": "retrieval",
+      "name": "Castle retrieves the Micro disc",
+      "description": "He retrieves the item from his former home.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-castle-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-micro-disc"
+      ]
+    },
+    {
+      "id": "dd2e13-home",
+      "type": "destruction",
+      "name": "Castle burns his family home",
+      "description": "He destroys the residence as he prepares to move on.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-castle-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e13-identity",
+      "type": "disclosure",
+      "name": "Matt reveals his identity to Karen",
+      "description": "He tells her that he is Daredevil.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e13-exhume",
+      "type": "retrieval",
+      "name": "The Hand exhumes Elektra's remains",
+      "description": "Her body is retrieved after burial.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra"
+      ],
+      "follows": [
+        "dd2e13-funeral"
+      ]
+    },
+    {
+      "id": "dd2e13-device",
+      "type": "activity",
+      "name": "The Hand places Elektra in the sarcophagus",
+      "description": "Her remains are placed in the device; no revival is depicted in this season.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "dd2-sarcophagus"
+      ],
+      "follows": [
+        "dd2e13-exhume"
+      ]
+    }
+  ]
+}

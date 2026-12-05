@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "dd2e12-child",
+      "type": "death",
+      "name": "Stick kills Star to protect young Elektra",
+      "description": "An earlier training episode shows Stick intervening against his colleague.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "dd2-star",
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e12-fight",
+      "type": "combat",
+      "name": "Stick and Elektra confront each other",
+      "description": "Matt intervenes to prevent them from killing each other.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "dd2-elektra",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e12-abduct",
+      "type": "abduction",
+      "name": "The Hand captures Stick",
+      "description": "The confrontation ends with Stick being taken away.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "dd2e12-belief",
+      "type": "belief",
+      "name": "Police believe Castle died in the vessel's destruction",
+      "description": "The assessment does not establish a death occurrence.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed"
+    },
+    {
+      "id": "dd2e12-interview",
+      "type": "interview",
+      "name": "Karen interviews Schoonover",
+      "description": "She investigates Castle's military history.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd2-schoonover"
+      ]
+    },
+    {
+      "id": "dd2e12-reveal",
+      "type": "discovery",
+      "name": "Karen identifies Schoonover as the Blacksmith",
+      "description": "She discovers his connection to the trafficking operation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd2-schoonover"
+      ]
+    },
+    {
+      "id": "dd2e12-schoonover-death",
+      "type": "death",
+      "name": "Castle kills Schoonover",
+      "description": "He refuses Karen's plea to spare his former commander.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-schoonover"
+      ]
+    },
+    {
+      "id": "dd2e12-rescue",
+      "type": "rescue",
+      "name": "Matt and Elektra reach Stick",
+      "description": "They confront the Hand while attempting to recover him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-elektra",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "dd2e12-black-sky",
+      "type": "disclosure",
+      "name": "Nobu identifies Elektra as Black Sky",
+      "description": "Nobu presents her as a figure of special importance to the Hand; his explanation is a claim, not a new personal identity.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-nobu",
+        "dd2-elektra",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e12-choice",
+      "type": "decision",
+      "name": "Elektra rejects the Hand's claim on her",
+      "description": "Matt encourages her to choose independently, and she helps free Stick.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "nwh-matt-murdock",
+        "dd-stick"
+      ]
+    }
+  ]
+}

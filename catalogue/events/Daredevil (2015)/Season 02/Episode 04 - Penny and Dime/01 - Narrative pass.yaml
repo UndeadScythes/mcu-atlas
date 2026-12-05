@@ -1,0 +1,160 @@
+{
+  "events": [
+    {
+      "id": "dd2e04-cooley",
+      "type": "arrival",
+      "name": "Cooley arrives to pursue Castle",
+      "description": "The Irish leader seeks revenge for his son's death.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-cooley"
+      ]
+    },
+    {
+      "id": "dd2e04-records",
+      "type": "identification",
+      "name": "Karen identifies the Punisher as Frank Castle",
+      "description": "The records reveal his military service and family history.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e04-family",
+      "type": "attack",
+      "name": "The Castle family is caught in a failed criminal transaction",
+      "description": "The earlier shooting kills Frank's wife and children and severely injures Frank; circumstances remain under investigation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd2-carousel",
+      "evidence": "reported",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-maria",
+        "dd2-lisa",
+        "dd2-frank-jr"
+      ]
+    },
+    {
+      "id": "dd2e04-capture",
+      "type": "capture",
+      "name": "Cooley's men take Castle captive",
+      "description": "Castle is seized near the carousel.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-carousel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-cooley"
+      ]
+    },
+    {
+      "id": "dd2e04-interrogate",
+      "type": "interrogation",
+      "name": "Cooley interrogates Castle",
+      "description": "Cooley seeks revenge and information, threatening Castle's dog.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-cooley",
+        "dd2-max"
+      ]
+    },
+    {
+      "id": "dd2e04-cooley-death",
+      "type": "death",
+      "name": "Castle kills Cooley",
+      "description": "Castle escapes captivity and retaliates against his captors.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-cooley"
+      ]
+    },
+    {
+      "id": "dd2e04-rescue",
+      "type": "rescue",
+      "name": "Matt intervenes in Castle's escape",
+      "description": "Matt prevents further killings and helps Castle get away.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e04-account",
+      "type": "conversation",
+      "name": "Castle tells Matt about his family",
+      "description": "Frank describes his daughter and his grief.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e04-arrest",
+      "type": "arrest",
+      "name": "Castle submits to Mahoney's custody",
+      "description": "Matt lets the police receive credit for the capture.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd-mahoney",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd2e04-date",
+      "type": "encounter",
+      "name": "Matt and Karen share a romantic moment",
+      "description": "Their relationship becomes more intimate.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e04-return",
+      "type": "encounter",
+      "name": "Elektra returns to Matt's apartment",
+      "description": "Matt finds his former partner waiting for him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra",
+        "nwh-matt-murdock"
+      ]
+    }
+  ]
+}

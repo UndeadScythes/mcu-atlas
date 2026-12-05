@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "dd2e09-deal",
+      "type": "agreement",
+      "name": "Fisk directs Castle towards Dutton",
+      "description": "Fisk offers information connected to Castle's family's deaths.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e09-dutton",
+      "type": "attack",
+      "name": "Castle mortally wounds Dutton",
+      "description": "Dutton identifies the Blacksmith as the drug dealer.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd2-dutton"
+      ]
+    },
+    {
+      "id": "dd2e09-dutton-death",
+      "type": "death",
+      "name": "Dutton dies after Castle's attack",
+      "description": "The outcome removes an obstacle to Fisk's control.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "dd2-dutton"
+      ]
+    },
+    {
+      "id": "dd2e09-betray",
+      "type": "attack",
+      "name": "Fisk exposes Castle to Dutton's supporters",
+      "description": "Castle survives the attack by the other inmates.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e09-release",
+      "type": "escape",
+      "name": "Fisk arranges Castle's escape",
+      "description": "Fisk intends Castle to act against competitors outside prison.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "dd2e09-threat",
+      "type": "conversation",
+      "name": "Castle warns Fisk against a future encounter",
+      "description": "He does not accept lasting allegiance.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd2e09-split",
+      "type": "separation",
+      "name": "Matt and Foggy end their working partnership",
+      "description": "Their dispute over Matt's activities and failed defence breaks up the practice.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-law-office",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd2e09-sting",
+      "type": "discovery",
+      "name": "Karen learns of the undercover officer's death",
+      "description": "The medical examiner's information connects the family killings to a sting.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e09-farm",
+      "type": "discovery",
+      "name": "Matt discovers the Farm",
+      "description": "He finds children subjected to unusual procedures.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-farm",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd2-farm-children"
+      ]
+    },
+    {
+      "id": "dd2e09-nobu",
+      "type": "encounter",
+      "name": "Matt encounters Nobu alive again",
+      "description": "Nobu appears despite the earlier fire injury; the restoration process is not shown.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-farm",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-nobu"
+      ],
+      "follows": [
+        "dd1e09-fire"
+      ]
+    }
+  ]
+}

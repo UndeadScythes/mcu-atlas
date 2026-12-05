@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "dd2e10-children-rescue",
+      "type": "rescue",
+      "name": "Matt arranges medical assistance for the children",
+      "description": "Mahoney helps transfer them to Claire's hospital.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-mahoney",
+        "dd2-farm-children"
+      ]
+    },
+    {
+      "id": "dd2e10-reyes-account",
+      "type": "disclosure",
+      "name": "Reyes admits organising the failed sting",
+      "description": "She explains her decision not to clear the area beforehand.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-reyes",
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e10-reyes-death",
+      "type": "death",
+      "name": "Reyes is killed during the meeting",
+      "description": "The attack kills Reyes and injures Foggy; the perpetrator is not identified at this point.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-reyes",
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e10-foggy-care",
+      "type": "treatment",
+      "name": "Foggy receives treatment",
+      "description": "His injury requires medical attention.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd2e10-fisk",
+      "type": "conversation",
+      "name": "Matt confronts Fisk in prison",
+      "description": "The encounter confirms Matt's suspicions about Fisk's influence.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd2-rykers",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd2e10-elektra",
+      "type": "attack",
+      "name": "Elektra kills an assassin sent by Stick",
+      "description": "She survives an attempt on her life.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-elektra"
+      ]
+    },
+    {
+      "id": "dd2e10-karen",
+      "type": "rescue",
+      "name": "Castle protects Karen during an attack",
+      "description": "He intervenes to prevent her from being killed.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd2e10-children-awaken",
+      "type": "activity",
+      "name": "The rescued children awaken",
+      "description": "Their behaviour precedes the Hand's arrival at the hospital.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd2-farm-children"
+      ]
+    }
+  ]
+}

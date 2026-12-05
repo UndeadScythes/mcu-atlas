@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "dd1e03-healy-killing",
+      "type": "death",
+      "name": "Healy kills a man at a bowling alley",
+      "description": "Healy's violent assignment results in a murder charge.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-healy"
+      ]
+    },
+    {
+      "id": "dd1e03-hire",
+      "type": "agreement",
+      "name": "Wesley hires Nelson and Murdock",
+      "description": "He retains the firm to defend Healy and seeks discretion concerning the client.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-law-office",
+      "evidence": "observed",
+      "participants": [
+        "dd-wesley",
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dd-healy"
+      ]
+    },
+    {
+      "id": "dd1e03-nda",
+      "type": "offer",
+      "name": "Union Allied seeks Karen's silence",
+      "description": "Karen receives a settlement proposal with conditions restricting disclosure.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e03-urich",
+      "type": "meeting",
+      "name": "Karen approaches Urich",
+      "description": "She offers further information about the corporate scandal.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-ben-urich"
+      ]
+    },
+    {
+      "id": "dd1e03-trial",
+      "type": "trial",
+      "name": "Matt and Foggy defend Healy",
+      "description": "The prosecution fails to secure a conviction.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dd-healy"
+      ]
+    },
+    {
+      "id": "dd1e03-fisk-name",
+      "type": "disclosure",
+      "name": "Healy reveals Fisk's name",
+      "description": "Matt confronts Healy after the trial and obtains the identity of Wesley's employer.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-healy"
+      ]
+    },
+    {
+      "id": "dd1e03-healy-death",
+      "type": "death",
+      "name": "Healy takes his own life",
+      "description": "Healy dies rather than face the anticipated consequences of revealing Fisk.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-healy",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e03-gallery",
+      "type": "encounter",
+      "name": "Fisk meets Vanessa at her gallery",
+      "description": "Fisk discusses and acquires the painting that attracts his attention.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-gallery",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa",
+        "dd-rabbit-painting"
+      ]
+    }
+  ]
+}

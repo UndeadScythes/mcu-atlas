@@ -1,0 +1,171 @@
+{
+  "events": [
+    {
+      "id": "dd1e10-care",
+      "type": "treatment",
+      "name": "Claire treats Matt after the warehouse fight",
+      "description": "Claire provides care while Foggy learns what Matt has concealed.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e10-college",
+      "type": "encounter",
+      "name": "Matt and Foggy meet at university",
+      "description": "A flashback depicts the beginning of their friendship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e10-internship",
+      "type": "employment",
+      "name": "Matt and Foggy work at Landman and Zack",
+      "description": "Their experience of the firm's priorities contributes to their decision to leave.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e10-abuse",
+      "type": "discovery",
+      "name": "Matt learns of an abusive father",
+      "description": "Matt's senses reveal abuse that he cannot prove through legal means.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e10-first-fight",
+      "type": "combat",
+      "name": "Matt confronts the abusive father",
+      "description": "He intervenes outside the legal system, an early step towards vigilantism.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e10-explanation",
+      "type": "disclosure",
+      "name": "Matt explains his abilities and activities to Foggy",
+      "description": "Foggy learns the extent of Matt's senses and the history of his vigilantism.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e10-split",
+      "type": "separation",
+      "name": "Foggy withdraws from their partnership",
+      "description": "He leaves after confronting Matt about years of deception.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e10-doris",
+      "type": "decision",
+      "name": "Urich considers abandoning the investigation",
+      "description": "Pressure concerning his wife's care and his employment makes him reconsider his work.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-ben-urich",
+        "dd-doris"
+      ]
+    },
+    {
+      "id": "dd1e10-carehome",
+      "type": "journey",
+      "name": "Karen takes Urich to Fisk's mother's care home",
+      "description": "Karen seeks direct evidence about Fisk's past.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-rest-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-ben-urich"
+      ]
+    },
+    {
+      "id": "dd1e10-mother",
+      "type": "disclosure",
+      "name": "Marlene tells Karen and Urich about Bill's death",
+      "description": "Fisk's mother recounts her son's childhood killing.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-rest-home",
+      "evidence": "observed",
+      "participants": [
+        "echo-fisk-mother",
+        "dba-karen",
+        "dba-ben-urich"
+      ]
+    },
+    {
+      "id": "dd1e10-gala",
+      "type": "activity",
+      "name": "Fisk hosts a charity gala",
+      "description": "Fisk raises funds publicly for those affected by the bombings.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa"
+      ]
+    },
+    {
+      "id": "dd1e10-poison",
+      "type": "poisoning",
+      "name": "Vanessa and other gala attendees are poisoned",
+      "description": "Several guests collapse during the event.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-vanessa"
+      ]
+    }
+  ]
+}

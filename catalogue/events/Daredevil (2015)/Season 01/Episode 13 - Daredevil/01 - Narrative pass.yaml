@@ -1,0 +1,236 @@
+{
+  "events": [
+    {
+      "id": "dd1e13-funeral",
+      "type": "funeral",
+      "name": "Urich's funeral takes place",
+      "description": "Matt and Karen attend the funeral following the journalist's death.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen",
+        "dd-doris"
+      ]
+    },
+    {
+      "id": "dd1e13-poison-account",
+      "type": "disclosure",
+      "name": "Owlsley reveals the poisoning conspiracy",
+      "description": "He explains that he and Gao sought to remove Vanessa as a distraction.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-owlsley",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e13-hoffman-account",
+      "type": "disclosure",
+      "name": "Owlsley reveals his protection of Hoffman",
+      "description": "He attempts to use the detective as leverage against Fisk.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-owlsley",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e13-owlsley-death",
+      "type": "death",
+      "name": "Fisk kills Owlsley",
+      "description": "Fisk retaliates against the accountant following his disclosures.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-owlsley"
+      ]
+    },
+    {
+      "id": "dd1e13-reconcile",
+      "type": "agreement",
+      "name": "Matt and Foggy reconcile",
+      "description": "The two friends resume cooperation and work towards a legal case.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e13-evidence",
+      "type": "transfer",
+      "name": "Marci supplies evidence of Fisk's network",
+      "description": "The evidence provides a way to locate Hoffman and establish the case.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-marci",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e13-hoffman",
+      "type": "rescue",
+      "name": "Matt finds Hoffman",
+      "description": "Matt intervenes to protect the detective from those seeking to silence him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-hoffman"
+      ]
+    },
+    {
+      "id": "dd1e13-testimony",
+      "type": "disclosure",
+      "name": "Hoffman cooperates with federal authorities",
+      "description": "His testimony supports arrests of Fisk's associates.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-hoffman"
+      ]
+    },
+    {
+      "id": "dd1e13-arrests",
+      "type": "arrest",
+      "name": "Federal agents arrest Fisk and his associates",
+      "description": "The investigation leads to coordinated arrests.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e13-proposal",
+      "type": "proposal",
+      "name": "Fisk proposes to Vanessa",
+      "description": "Fisk asks Vanessa to marry him as he is taken into custody.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa"
+      ]
+    },
+    {
+      "id": "dd1e13-escape",
+      "type": "escape",
+      "name": "Fisk's associates break him out of custody",
+      "description": "Fisk is freed during a transfer and attempts to flee.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e13-suit",
+      "type": "acquisition",
+      "name": "Matt obtains Potter's armoured suit",
+      "description": "Matt uses the newly made red suit to confront Fisk.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-red-suit"
+      ]
+    },
+    {
+      "id": "dd1e13-fight",
+      "type": "combat",
+      "name": "Matt defeats Fisk in the street",
+      "description": "Matt overcomes Fisk and leaves him for the authorities.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "hw-fisk",
+        "dd-red-suit"
+      ]
+    },
+    {
+      "id": "dd1e13-rearrest",
+      "type": "arrest",
+      "name": "Police take Fisk back into custody",
+      "description": "The defeated Fisk is returned to custody.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e13-vanessa",
+      "type": "departure",
+      "name": "Vanessa leaves New York",
+      "description": "Vanessa departs after Fisk's arrest.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-vanessa"
+      ]
+    },
+    {
+      "id": "dd1e13-practice",
+      "type": "activity",
+      "name": "Matt, Foggy and Karen resume their practice",
+      "description": "The partners celebrate the outcome and continue their legal work.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-law-office",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e13-name",
+      "type": "naming",
+      "name": "The press calls the vigilante Daredevil",
+      "description": "The new name appears in reporting about the masked hero.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed"
+    }
+  ]
+}

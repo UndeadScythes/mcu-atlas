@@ -1,0 +1,188 @@
+{
+  "events": [
+    {
+      "id": "dd1e08-routine",
+      "type": "activity",
+      "name": "Fisk begins his day",
+      "description": "His routine includes contemplating the painting acquired from Vanessa.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-fisk-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-rabbit-painting"
+      ]
+    },
+    {
+      "id": "dd1e08-childhood",
+      "type": "attack",
+      "name": "Bill Fisk abuses his family",
+      "description": "A childhood flashback shows violence directed at Wilson and his mother.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "echo-fisk-father",
+        "echo-fisk-mother"
+      ]
+    },
+    {
+      "id": "dd1e08-father-death",
+      "type": "death",
+      "name": "Young Wilson kills his father",
+      "description": "Wilson intervenes in his father's assault on his mother and kills him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "echo-fisk-father",
+        "echo-fisk-mother"
+      ]
+    },
+    {
+      "id": "dd1e08-conceal",
+      "type": "concealment",
+      "name": "Wilson's mother helps conceal the death",
+      "description": "Mother and son dispose of the evidence of Bill's killing.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "echo-fisk-mother"
+      ]
+    },
+    {
+      "id": "dd1e08-team",
+      "type": "agreement",
+      "name": "Matt joins the Union Allied investigation",
+      "description": "Foggy and Karen bring Matt into their work; he urges them to rely on legal methods.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-law-office",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e08-partners",
+      "type": "meeting",
+      "name": "Fisk's partners express dissatisfaction",
+      "description": "Nobu and Owlsley challenge Fisk over recent setbacks.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-nobu",
+        "dd-owlsley"
+      ]
+    },
+    {
+      "id": "dd1e08-blake",
+      "type": "coercion",
+      "name": "Fisk pressures Hoffman to silence Blake",
+      "description": "Fisk seeks to prevent the wounded detective from disclosing their arrangement.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-hoffman"
+      ]
+    },
+    {
+      "id": "dd1e08-poison",
+      "type": "attack",
+      "name": "Hoffman administers poison to Blake",
+      "description": "Hoffman attempts to kill his colleague in hospital.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-hoffman",
+        "dd-blake"
+      ]
+    },
+    {
+      "id": "dd1e08-blake-disclosure",
+      "type": "disclosure",
+      "name": "Blake gives Matt information about Fisk",
+      "description": "Matt intervenes and obtains information before Blake dies.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-blake"
+      ]
+    },
+    {
+      "id": "dd1e08-blake-death",
+      "type": "death",
+      "name": "Blake dies from the poisoning",
+      "description": "The detective dies despite Matt's intervention.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-blake"
+      ]
+    },
+    {
+      "id": "dd1e08-gao-warning",
+      "type": "conversation",
+      "name": "Gao warns Fisk about his position",
+      "description": "Gao challenges Fisk to regain control of his organisation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-fisk-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-gao",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e08-confession",
+      "type": "disclosure",
+      "name": "Fisk tells Vanessa about his father",
+      "description": "Fisk recounts the childhood killing and Vanessa encourages him to step into public view.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-fisk-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa"
+      ]
+    },
+    {
+      "id": "dd1e08-public",
+      "type": "announcement",
+      "name": "Fisk publicly presents his redevelopment ambitions",
+      "description": "His announcement deprives Urich's planned exposure of its central revelation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ]
+    }
+  ]
+}

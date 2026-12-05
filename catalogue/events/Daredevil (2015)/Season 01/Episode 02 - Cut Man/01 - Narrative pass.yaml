@@ -1,0 +1,153 @@
+{
+  "events": [
+    {
+      "id": "dd1e02-jack-training",
+      "type": "activity",
+      "name": "Jack supports Matt after his accident",
+      "description": "Jack encourages his son to persist with his studies while Matt adjusts to blindness.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-jack",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e02-fix",
+      "type": "agreement",
+      "name": "Jack is instructed to lose a boxing match",
+      "description": "Jack is pressured to throw his fight against Creel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-jack"
+      ]
+    },
+    {
+      "id": "dd1e02-win",
+      "type": "competition",
+      "name": "Jack wins his last boxing match",
+      "description": "He deliberately refuses to lose and wins the bout.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-jack"
+      ]
+    },
+    {
+      "id": "dd1e02-jack-death",
+      "type": "death",
+      "name": "Jack is murdered after the bout",
+      "description": "Jack is killed after defying the people who arranged the fix.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-jack"
+      ]
+    },
+    {
+      "id": "dd1e02-trap",
+      "type": "attack",
+      "name": "Matt is injured trying to find the kidnapped child",
+      "description": "The Russians' trap leaves the vigilante seriously wounded.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e02-discovery",
+      "type": "discovery",
+      "name": "Claire finds the wounded vigilante",
+      "description": "Claire discovers Matt in a refuse container and brings him to safety.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e02-treatment",
+      "type": "treatment",
+      "name": "Claire treats Matt's injuries",
+      "description": "She removes his mask, discovers his blindness and provides emergency care.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-claire-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e02-comfort",
+      "type": "activity",
+      "name": "Foggy comforts Karen",
+      "description": "The pair spend time together while Karen struggles with her recent experiences.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dba-josies",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e02-search",
+      "type": "encounter",
+      "name": "A Russian operative searches Claire's building",
+      "description": "Matt detects the searcher and Claire conceals him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-claire-home",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-claire"
+      ]
+    },
+    {
+      "id": "dd1e02-interrogation",
+      "type": "interrogation",
+      "name": "Matt extracts the child's location",
+      "description": "Matt captures and questions the searcher with Claire's assistance.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-claire-home",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-claire"
+      ]
+    },
+    {
+      "id": "dd1e02-rescue",
+      "type": "rescue",
+      "name": "Matt rescues the abducted child",
+      "description": "Matt defeats the child's guards and carries him out of captivity.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    }
+  ]
+}

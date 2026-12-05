@@ -1,0 +1,183 @@
+{
+  "events": [
+    {
+      "id": "dd1e12-trauma",
+      "type": "experience",
+      "name": "Karen struggles with the killing",
+      "description": "Karen experiences distress after her confrontation with Wesley.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e12-factory-lead",
+      "type": "disclosure",
+      "name": "Urich provides a lead to Gao's operation",
+      "description": "Matt uses the information to find the distribution facility.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-ben-urich",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e12-factory",
+      "type": "attack",
+      "name": "Matt disrupts Gao's heroin operation",
+      "description": "Matt confronts the workers and Gao at the facility.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-gao-factory",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-gao"
+      ]
+    },
+    {
+      "id": "dd1e12-gao",
+      "type": "departure",
+      "name": "Gao decides to leave New York",
+      "description": "After the confrontation she announces her intention to return to her homeland; arrival is not established.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-gao"
+      ]
+    },
+    {
+      "id": "dd1e12-wesley",
+      "type": "discovery",
+      "name": "Fisk learns that Wesley has been killed",
+      "description": "Fisk's men discover his associate's body.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-francis",
+        "dd-wesley"
+      ]
+    },
+    {
+      "id": "dd1e12-calls",
+      "type": "investigation",
+      "name": "Fisk investigates Wesley's final communications",
+      "description": "He identifies the contact with his mother.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e12-vanessa",
+      "type": "conversation",
+      "name": "Vanessa refuses to leave Fisk",
+      "description": "Fisk seeks to send her to safety but she elects to remain with him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa"
+      ]
+    },
+    {
+      "id": "dd1e12-mother",
+      "type": "journey",
+      "name": "Fisk arranges for his mother to leave",
+      "description": "He tries to protect Marlene after discovering the call.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "echo-fisk-mother"
+      ]
+    },
+    {
+      "id": "dd1e12-marci",
+      "type": "disclosure",
+      "name": "Foggy asks Marci for help",
+      "description": "He shares the investigation and seeks evidence from her firm.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd-marci"
+      ]
+    },
+    {
+      "id": "dd1e12-publish",
+      "type": "agreement",
+      "name": "Karen persuades Urich to continue",
+      "description": "Urich attempts to publish the investigation through the Bulletin.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-ben-urich"
+      ]
+    },
+    {
+      "id": "dd1e12-fired",
+      "type": "dismissal",
+      "name": "Ellison dismisses Urich",
+      "description": "Urich accuses his editor of corruption after the paper declines his story.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-ben-urich",
+        "dd-ellison"
+      ]
+    },
+    {
+      "id": "dd1e12-tip",
+      "type": "communication",
+      "name": "An informant alerts Fisk to Urich's visit",
+      "description": "Fisk learns that Urich has spoken to his mother.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "reported",
+      "participants": [
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e12-urich-death",
+      "type": "death",
+      "name": "Fisk murders Urich",
+      "description": "Fisk confronts the journalist at his home and kills him before the investigation can be published.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-urich-home",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-ben-urich"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "events": [
+    {
+      "id": "dd1e05-allies",
+      "type": "meeting",
+      "name": "Fisk coordinates with his business partners",
+      "description": "He discusses the Russian problem and seeks assistance from Gao.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-gao",
+        "dd-owlsley",
+        "dd-nobu"
+      ]
+    },
+    {
+      "id": "dd1e05-tenant",
+      "type": "agreement",
+      "name": "Cardenas seeks legal assistance",
+      "description": "She asks Matt and Foggy to protect her tenancy against Tulley's actions.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-law-office",
+      "evidence": "observed",
+      "participants": [
+        "dd-cardenas",
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e05-marci",
+      "type": "meeting",
+      "name": "Foggy negotiates with Tulley's lawyers",
+      "description": "Marci explains the settlement and eviction options presented to the tenants.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd-marci"
+      ]
+    },
+    {
+      "id": "dd1e05-damage",
+      "type": "activity",
+      "name": "Foggy and Karen help Cardenas",
+      "description": "They assist her after the damage to her home.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-cardenas-building",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dba-karen",
+        "dd-cardenas"
+      ]
+    },
+    {
+      "id": "dd1e05-police",
+      "type": "discovery",
+      "name": "Matt detects police corruption",
+      "description": "He overhears Blake and Hoffman kill a Russian prisoner.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-blake",
+        "dd-hoffman"
+      ]
+    },
+    {
+      "id": "dd1e05-phone",
+      "type": "retrieval",
+      "name": "Matt obtains Blake's phone",
+      "description": "He incapacitates Blake and uses the phone to locate Vladimir.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-blake"
+      ]
+    },
+    {
+      "id": "dd1e05-turk",
+      "type": "deception",
+      "name": "Fisk uses Turk to inform Vladimir",
+      "description": "Turk reveals Fisk's responsibility for Anatoly's death, prompting the Russians to prepare to retaliate.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-turk",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e05-bombings",
+      "type": "attack",
+      "name": "Fisk's operation destroys Russian strongholds",
+      "description": "Coordinated attacks devastate the Russian organisation and injure residents.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-hells-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e05-vladimir",
+      "type": "encounter",
+      "name": "Matt finds the wounded Vladimir",
+      "description": "Matt reaches Vladimir as police surround the area.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e05-view",
+      "type": "activity",
+      "name": "Fisk and Vanessa witness the attacks",
+      "description": "The pair observe the destruction from a distance.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "events": [
+    {
+      "id": "dd1e11-claire",
+      "type": "departure",
+      "name": "Claire prepares to leave Matt",
+      "description": "She urges him to find better protection before continuing his activities.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e11-turk",
+      "type": "disclosure",
+      "name": "Turk directs Matt to Melvin Potter",
+      "description": "Matt obtains a lead to the maker of Fisk's protective clothing.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-turk",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e11-potter",
+      "type": "combat",
+      "name": "Matt confronts Potter in his workshop",
+      "description": "Matt overcomes Potter and learns about the pressure placed on him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-potter-shop",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-potter"
+      ]
+    },
+    {
+      "id": "dd1e11-armor",
+      "type": "agreement",
+      "name": "Matt commissions protective armour",
+      "description": "He promises to help keep Betsy safe in exchange for a suit.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-potter-shop",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-potter"
+      ]
+    },
+    {
+      "id": "dd1e11-story",
+      "type": "conversation",
+      "name": "Urich questions the reliability of Marlene's account",
+      "description": "He cautions Karen that the account may not be sufficient for publication.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-ben-urich",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e11-hospital",
+      "type": "activity",
+      "name": "Fisk stays with the recovering Vanessa",
+      "description": "Fisk remains at her bedside after the poisoning.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dba-vanessa"
+      ]
+    },
+    {
+      "id": "dd1e11-mother-call",
+      "type": "communication",
+      "name": "Wesley learns of the visit to Marlene",
+      "description": "Marlene's call alerts him to Karen and Urich's investigation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-wesley"
+      ]
+    },
+    {
+      "id": "dd1e11-abduction",
+      "type": "abduction",
+      "name": "Wesley abducts Karen",
+      "description": "He brings her to a secluded location to pressure her into ending the investigation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-wesley",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e11-threat",
+      "type": "coercion",
+      "name": "Wesley threatens Karen's friends",
+      "description": "He attempts to compel her cooperation by threatening those close to her.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-wesley",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e11-wesley-death",
+      "type": "death",
+      "name": "Karen kills Wesley",
+      "description": "Karen takes the opportunity to escape his coercion and kills him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dd-wesley"
+      ]
+    },
+    {
+      "id": "dd1e11-return",
+      "type": "escape",
+      "name": "Karen leaves the confrontation",
+      "description": "She returns to her life without immediately telling her friends what happened.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen"
+      ]
+    }
+  ]
+}

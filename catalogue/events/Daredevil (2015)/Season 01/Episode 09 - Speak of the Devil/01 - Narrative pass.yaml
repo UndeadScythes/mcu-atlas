@@ -1,0 +1,158 @@
+{
+  "events": [
+    {
+      "id": "dd1e09-past",
+      "type": "investigation",
+      "name": "The allies search for evidence against Fisk",
+      "description": "Matt, Foggy, Karen and Urich seek a way to challenge the newly public figure.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen",
+        "dba-ben-urich"
+      ]
+    },
+    {
+      "id": "dd1e09-faith",
+      "type": "conversation",
+      "name": "Matt consults Father Lantom about killing",
+      "description": "The priest challenges Matt to examine his motives.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-lantom"
+      ]
+    },
+    {
+      "id": "dd1e09-gallery",
+      "type": "encounter",
+      "name": "Matt encounters Fisk at Vanessa's gallery",
+      "description": "Matt tries to learn more about Fisk through Vanessa and unexpectedly meets him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-gallery",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-vanessa",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e09-block",
+      "type": "agreement",
+      "name": "Fisk bargains with Nobu over a city block",
+      "description": "Fisk promises the property in exchange for assistance against the vigilante.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-nobu"
+      ]
+    },
+    {
+      "id": "dd1e09-cardenas",
+      "type": "death",
+      "name": "Cardenas is murdered",
+      "description": "Her killing removes a tenant who has resisted displacement.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-cardenas"
+      ]
+    },
+    {
+      "id": "dd1e09-reaction",
+      "type": "investigation",
+      "name": "Matt pursues those responsible for Cardenas's death",
+      "description": "He concludes that the killing is linked to Fisk and follows the lead to the confrontation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e09-nobu",
+      "type": "combat",
+      "name": "Matt confronts Nobu",
+      "description": "Nobu gravely injures Matt during the arranged confrontation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-nobu-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-nobu"
+      ]
+    },
+    {
+      "id": "dd1e09-fire",
+      "type": "injury",
+      "name": "Nobu is engulfed in fire",
+      "description": "The fight causes Nobu to catch fire; no permanent death boundary is inferred.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-nobu-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "dd-nobu",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e09-fisk",
+      "type": "combat",
+      "name": "Fisk attacks the wounded Matt",
+      "description": "Fisk confronts the weakened vigilante and nearly defeats him.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-nobu-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "hw-fisk"
+      ]
+    },
+    {
+      "id": "dd1e09-escape",
+      "type": "escape",
+      "name": "Matt escapes Fisk",
+      "description": "The wounded Matt gets away and returns home.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e09-identity",
+      "type": "discovery",
+      "name": "Foggy discovers Matt's masked identity",
+      "description": "Foggy finds the injured Matt at his apartment and recognises him as the vigilante.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "nwh-matt-murdock"
+      ]
+    }
+  ]
+}

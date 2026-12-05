@@ -1,7 +1,8 @@
 {
   "id": "echo-fisk-father",
   "type": "character",
-  "name": "Fisk's father",
-  "description": "Father whose violence against Fisk's mother is recalled during Fisk's conversations and Maya's later intervention.",
-  "universe": "sacred"
+  "name": "Bill Fisk",
+  "description": "Wilson Fisk's father, killed by his son during childhood after violence against his mother.",
+  "universe": "sacred",
+  "death": "dd1e08-father-death"
 }

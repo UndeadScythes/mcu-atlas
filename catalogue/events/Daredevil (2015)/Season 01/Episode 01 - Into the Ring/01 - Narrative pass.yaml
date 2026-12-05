@@ -1,0 +1,215 @@
+{
+  "events": [
+    {
+      "id": "dd1e01-accident",
+      "type": "accident",
+      "name": "Matt is exposed to chemicals during a road accident",
+      "description": "As a child Matt helps a pedestrian and is exposed to spilled material, losing his sight.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e01-confession",
+      "type": "conversation",
+      "name": "Matt speaks to Father Lantom",
+      "description": "Matt discusses his moral conflict as he begins his work against criminals.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-hells-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-lantom"
+      ]
+    },
+    {
+      "id": "dd1e01-docks",
+      "type": "rescue",
+      "name": "The masked vigilante interrupts human trafficking",
+      "description": "Matt confronts traffickers and helps their intended victims escape.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-turk",
+        "dd-black-mask"
+      ]
+    },
+    {
+      "id": "dd1e01-office",
+      "type": "formation",
+      "name": "Matt and Foggy begin their own law practice",
+      "description": "The two former colleagues establish a practice in Hell's Kitchen.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-law-office",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e01-fisher",
+      "type": "death",
+      "name": "Daniel Fisher is murdered",
+      "description": "Fisher is found dead and Karen is placed at the scene to incriminate her.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "dd-fisher",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e01-arrest",
+      "type": "detention",
+      "name": "Karen is arrested",
+      "description": "Police hold Karen as a suspect in Fisher's death.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e01-client",
+      "type": "agreement",
+      "name": "Matt and Foggy represent Karen",
+      "description": "The lawyers accept the case and investigate her account.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e01-jail-attack",
+      "type": "attack",
+      "name": "Karen survives an attack in custody",
+      "description": "An attempt is made on her life while she is detained.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e01-release",
+      "type": "release",
+      "name": "Karen is released from custody",
+      "description": "The lawyers secure her release as the case becomes harder to sustain.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-foggy",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e01-file",
+      "type": "disclosure",
+      "name": "Karen explains the Union Allied evidence",
+      "description": "Karen describes the suspicious records that made her a target.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "nwh-matt-murdock",
+        "dd-union-file"
+      ]
+    },
+    {
+      "id": "dd1e01-second-attack",
+      "type": "attack",
+      "name": "Matt protects Karen from an assassin",
+      "description": "Matt intervenes when the company seeks to eliminate her and recover the evidence.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dba-karen"
+      ]
+    },
+    {
+      "id": "dd1e01-press",
+      "type": "publication",
+      "name": "The Union Allied scandal reaches the press",
+      "description": "Matt delivers evidence through the Bulletin, exposing the financial wrongdoing.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-union-file"
+      ]
+    },
+    {
+      "id": "dd1e01-employment",
+      "type": "agreement",
+      "name": "Karen joins the law practice",
+      "description": "Karen offers her services to the lawyers after they help her.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-law-office",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "nwh-matt-murdock",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e01-cover",
+      "type": "deception",
+      "name": "Wesley contains the scandal's damage",
+      "description": "Wesley works to conceal the identity of the person behind the company.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-wesley"
+      ]
+    },
+    {
+      "id": "dd1e01-bait",
+      "type": "abduction",
+      "name": "The Russians seize a child as bait",
+      "description": "The criminal operation kidnaps a boy to draw out the masked vigilante.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-anatoly",
+        "dd-vladimir"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "id": "dd1e04-prison",
+      "type": "escape",
+      "name": "The Ranskahov brothers escape imprisonment",
+      "description": "A flashback depicts the brothers' earlier escape from a Russian prison.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-anatoly",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e04-search",
+      "type": "investigation",
+      "name": "Matt searches for information about Fisk",
+      "description": "He attempts to identify the previously concealed criminal leader.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e04-offer",
+      "type": "offer",
+      "name": "Wesley conveys Fisk's offer of assistance",
+      "description": "Wesley approaches the brothers after their repeated setbacks.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-wesley",
+        "dd-anatoly",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e04-hospital",
+      "type": "interrogation",
+      "name": "The brothers question the injured operative",
+      "description": "The interrogation provides a lead to Claire.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-anatoly",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e04-claire-abduct",
+      "type": "abduction",
+      "name": "The Russians abduct Claire",
+      "description": "Claire manages to alert Matt before her captors question her.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-claire"
+      ]
+    },
+    {
+      "id": "dd1e04-claire-rescue",
+      "type": "rescue",
+      "name": "Matt rescues Claire",
+      "description": "He reaches Claire and overcomes the men holding her.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-claire"
+      ]
+    },
+    {
+      "id": "dd1e04-accept",
+      "type": "decision",
+      "name": "The brothers decide to accept Fisk's offer",
+      "description": "Their latest failure convinces them to seek his help.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-anatoly",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e04-date",
+      "type": "encounter",
+      "name": "Anatoly interrupts Fisk and Vanessa's date",
+      "description": "Anatoly arrives unexpectedly to communicate the decision.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-anatoly",
+        "hw-fisk",
+        "dba-vanessa"
+      ]
+    },
+    {
+      "id": "dd1e04-anatoly-death",
+      "type": "death",
+      "name": "Fisk kills Anatoly",
+      "description": "Fisk retaliates against Anatoly following the interruption of his date.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-anatoly"
+      ]
+    },
+    {
+      "id": "dd1e04-frame",
+      "type": "deception",
+      "name": "Fisk orders Wesley to implicate the vigilante",
+      "description": "Fisk arranges for Vladimir to blame the masked man for his brother's death.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "hw-fisk",
+        "dd-wesley"
+      ]
+    }
+  ]
+}

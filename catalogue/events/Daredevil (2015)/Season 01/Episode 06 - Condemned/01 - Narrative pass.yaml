@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "id": "dd1e06-police",
+      "type": "combat",
+      "name": "Matt prevents police from killing Vladimir",
+      "description": "Matt intervenes and removes the injured man from the confrontation.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e06-warehouse",
+      "type": "journey",
+      "name": "Matt takes Vladimir to a warehouse",
+      "description": "He seeks information about Fisk while attempting to keep Vladimir alive.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e06-medical",
+      "type": "treatment",
+      "name": "Matt treats Vladimir with Claire's guidance",
+      "description": "Claire advises Matt remotely on managing Vladimir's injuries.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e06-injured",
+      "type": "treatment",
+      "name": "Foggy and Cardenas receive medical attention",
+      "description": "They are treated following the destruction in the neighbourhood.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-foggy",
+        "dd-cardenas"
+      ]
+    },
+    {
+      "id": "dd1e06-discovery",
+      "type": "discovery",
+      "name": "Police discover the vigilante's location",
+      "description": "An officer reports the presence of Matt and Vladimir.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-vladimir"
+      ]
+    },
+    {
+      "id": "dd1e06-siege",
+      "type": "operation",
+      "name": "Police surround the warehouse",
+      "description": "Blake and Hoffman oversee the response as Fisk's network intervenes.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "dd-blake",
+        "dd-hoffman"
+      ]
+    },
+    {
+      "id": "dd1e06-radio",
+      "type": "communication",
+      "name": "Fisk speaks to Matt by radio",
+      "description": "The two discuss their incompatible visions for the city.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e06-frame",
+      "type": "attack",
+      "name": "Fisk's operation frames the vigilante",
+      "description": "Police are attacked and Blake is wounded, creating a false public impression of the vigilante's responsibility.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "dd-blake"
+      ]
+    },
+    {
+      "id": "dd1e06-owlsley",
+      "type": "disclosure",
+      "name": "Vladimir identifies Owlsley",
+      "description": "Vladimir provides Matt with the accountant's identity.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "dd-vladimir",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e06-escape",
+      "type": "escape",
+      "name": "Vladimir covers Matt's escape",
+      "description": "Vladimir remains behind to confront the approaching police, enabling Matt to flee.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "dd-vladimir",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e06-vladimir-death",
+      "type": "death",
+      "name": "Vladimir is killed after remaining behind",
+      "description": "Vladimir sacrifices himself during the confrontation with the police.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "dd-vladimir"
+      ]
+    }
+  ]
+}

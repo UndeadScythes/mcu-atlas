@@ -1,0 +1,190 @@
+{
+  "events": [
+    {
+      "id": "dd1e07-owlsley",
+      "type": "investigation",
+      "name": "Matt tracks Owlsley",
+      "description": "Matt pursues the financial lead supplied by Vladimir.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "nwh-matt-murdock",
+        "dd-owlsley"
+      ]
+    },
+    {
+      "id": "dd1e07-reunion",
+      "type": "encounter",
+      "name": "Stick returns to Matt's life",
+      "description": "The former mentor seeks Matt's assistance with a mission.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e07-first-meet",
+      "type": "encounter",
+      "name": "Stick meets the young Matt",
+      "description": "Stick encounters Matt after Jack's death and recognises his abilities.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "dd-st-agnes",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e07-training",
+      "type": "training",
+      "name": "Stick trains Matt",
+      "description": "Matt learns to interpret his heightened senses and fight.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e07-bracelet",
+      "type": "gift",
+      "name": "Matt gives Stick a paper bracelet",
+      "description": "The gift reveals Matt's emotional attachment to his mentor.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock",
+        "dd-paper-bracelet"
+      ]
+    },
+    {
+      "id": "dd1e07-departure",
+      "type": "departure",
+      "name": "Stick leaves the young Matt",
+      "description": "Stick abandons his training after Matt becomes attached to him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e07-agreement",
+      "type": "agreement",
+      "name": "Matt agrees to help Stick",
+      "description": "Matt agrees to the Black Sky mission on condition that nobody is killed.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e07-arrival",
+      "type": "arrival",
+      "name": "Nobu's associates bring the child to New York",
+      "description": "Matt discovers that the intended target is a child rather than an ordinary weapon.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-black-sky-boy",
+        "dd-nobu",
+        "nwh-matt-murdock",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "dd1e07-black-sky",
+      "type": "death",
+      "name": "Stick says he killed the Black Sky boy",
+      "description": "Stick reports killing the child despite Matt's prohibition; the death itself is not independently shown.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "dd-black-sky-boy",
+        "dd-stick"
+      ]
+    },
+    {
+      "id": "dd1e07-fight",
+      "type": "combat",
+      "name": "Matt fights Stick over the killing",
+      "description": "Matt defeats his mentor and demands that he leave.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "dd-matt-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "nwh-matt-murdock"
+      ]
+    },
+    {
+      "id": "dd1e07-karen-threat",
+      "type": "attack",
+      "name": "Karen is confronted while investigating Tulley's men",
+      "description": "Foggy helps Karen get away from the men she is following.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e07-reveal",
+      "type": "disclosure",
+      "name": "Karen and Urich explain their investigation to Foggy",
+      "description": "Foggy learns the extent of their investigation into the redevelopment scheme.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-ben-urich",
+        "dba-foggy"
+      ]
+    },
+    {
+      "id": "dd1e07-stone",
+      "type": "meeting",
+      "name": "Stick reports the mission to Stone",
+      "description": "The two discuss the Black Sky and whether Matt will be ready for future events.",
+      "universe": "sacred",
+      "time": "2015",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dd-stick",
+        "dd-stone"
+      ]
+    }
+  ]
+}

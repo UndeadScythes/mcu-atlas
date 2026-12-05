@@ -16,7 +16,7 @@ Scope: production-level approval through Wonder Man in MCU viewing order, includ
 | Item 47 | Absent at baseline; initial pass now added |
 | All Hail the King | Absent at baseline; initial pass now added |
 | I Am Groot seasons 1–2 | Absent; five shorts each |
-| Daredevil seasons 1–3 | Absent; 39 episodes |
+| Daredevil seasons 1–3 | S1 initial pass added (13/39); S2–3 absent |
 | Jessica Jones seasons 1–3 | Absent; 39 episodes |
 | Luke Cage seasons 1–2 | Absent; 26 episodes |
 | Iron Fist seasons 1–2 | Absent; 23 episodes |
@@ -54,3 +54,7 @@ Commit batch: One-Shot (8 events), season two (114 events, ten episode files), 3
 ## Remaining principal One-Shots coverage update
 
 Four coarse passes completed: A Funny Thing Happened on the Way to Thor's Hammer (7 new events); The Consultant (7 new events); Item 47 (13 new events); All Hail the King (13 new events). 17 new entities; existing shared film records enriched. Next chronological gap: Daredevil season 1, followed by Jessica Jones season 1 and other Defenders Saga seasons in viewing order. I Am Groot placement overlaps Guardians Vol. 2; review its shorts before later mainline productions when continuing chronological coverage. No peripheral production scope expansion.
+
+## Daredevil season 1 coverage update
+
+Initial pass completed for all 13 episodes: 155 events, 52 entities; four existing character records enriched. Next Defenders Saga cursor: Jessica Jones season 1. I Am Groot seasons 1–2 are earlier adjacent gaps; prioritise before Jessica Jones if strictly following Disney+ viewing order. No scope extension.

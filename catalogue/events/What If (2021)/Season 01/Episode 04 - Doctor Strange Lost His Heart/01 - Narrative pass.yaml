@@ -1,0 +1,143 @@
+{
+  "events": [
+    {
+      "id": "wi1e04-journey",
+      "type": "journey",
+      "name": "Strange and Palmer travel to an awards dinner",
+      "description": "Palmer accompanies Strange as they travel to celebrate his professional achievements.",
+      "universe": "wi-strange-heart-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-heart-strange",
+        "wi-heart-christine",
+        "wi-heart-car"
+      ]
+    },
+    {
+      "id": "wi1e04-crash",
+      "type": "collision",
+      "name": "Strange's car crashes",
+      "description": "The crash occurs while Palmer accompanies Strange, rather than the accident that injures his Sacred Timeline counterpart's hands.",
+      "universe": "wi-strange-heart-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-heart-strange",
+        "wi-heart-christine",
+        "wi-heart-car"
+      ],
+      "follows": [
+        "wi1e04-journey"
+      ]
+    },
+    {
+      "id": "wi1e04-christine-death",
+      "type": "death",
+      "name": "Christine dies in the crash",
+      "description": "Strange survives but cannot save Palmer.",
+      "universe": "wi-strange-heart-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-heart-strange",
+        "wi-heart-christine"
+      ],
+      "follows": [
+        "wi1e04-crash"
+      ]
+    },
+    {
+      "id": "wi1e04-search",
+      "type": "journey",
+      "name": "Strange seeks answers through the mystic arts",
+      "description": "Grief motivates his search for knowledge and training in sorcery.",
+      "universe": "wi-strange-heart-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-heart-strange",
+        "wi-heart-ancient"
+      ],
+      "follows": [
+        "wi1e04-christine-death"
+      ]
+    },
+    {
+      "id": "wi1e04-study",
+      "type": "research",
+      "name": "Strange studies temporal manipulation",
+      "description": "Strange learns about the Eye of Agamotto and Wong warns him of the risks of manipulating time.",
+      "universe": "wi-strange-heart-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-heart-strange",
+        "wi-heart-wong",
+        "wi-heart-eye",
+        "wi-heart-stone"
+      ],
+      "follows": [
+        "wi1e04-search"
+      ]
+    },
+    {
+      "id": "wi1e04-ancient-death",
+      "type": "death",
+      "name": "The Ancient One dies",
+      "description": "The narration establishes the Ancient One's death during the conflict preceding Strange's bargain with Dormammu.",
+      "universe": "wi-strange-heart-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-heart-ancient",
+        "wi-heart-strange"
+      ],
+      "follows": [
+        "wi1e04-study"
+      ]
+    },
+    {
+      "id": "wi1e04-bargain",
+      "type": "agreement",
+      "name": "Strange confronts Dormammu and bargains with him",
+      "description": "The narration establishes that Strange becomes a defender of reality and bargains with Dormammu.",
+      "universe": "wi-strange-heart-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-heart-strange",
+        "wi-heart-eye",
+        "wi-heart-stone"
+      ],
+      "follows": [
+        "wi1e04-ancient-death"
+      ]
+    },
+    {
+      "id": "wi1e04-anniversary",
+      "type": "discussion",
+      "name": "Strange reflects on the anniversary of Christine's death",
+      "description": "Two years after the accident, Wong urges Strange not to act recklessly.",
+      "universe": "wi-strange-heart-universe",
+      "time": "unknown",
+      "location": "wi-heart-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "wi-heart-strange",
+        "wi-heart-wong",
+        "wi-heart-christine"
+      ],
+      "follows": [
+        "wi1e04-bargain"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "events": [
+    {
+      "id": "wi1e03-recruit",
+      "type": "recruitment",
+      "name": "Fury recruits Hope van Dyne",
+      "description": "Hope joins SHIELD in this alternative history.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-hope",
+        "wi-lost-shield"
+      ]
+    },
+    {
+      "id": "wi1e03-hope-death",
+      "type": "death",
+      "name": "Hope dies on a SHIELD mission",
+      "description": "Her death is subsequently described by Fury and Pym; exact date remains unknown.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-lost-hope",
+        "wi-lost-shield"
+      ],
+      "follows": [
+        "wi1e03-recruit"
+      ]
+    },
+    {
+      "id": "wi1e03-stark-treatment",
+      "type": "treatment",
+      "name": "Romanoff administers Stark's treatment",
+      "description": "Fury and Romanoff meet Stark to address his poisoning and discuss recruitment.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-nat",
+        "wi-lost-tony",
+        "wi-lost-initiative"
+      ]
+    },
+    {
+      "id": "wi1e03-stark-death",
+      "type": "killing",
+      "name": "Pym kills Stark",
+      "description": "Stark dies during treatment; Pym's responsibility is revealed later.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-hank",
+        "wi-lost-tony",
+        "wi-lost-nat",
+        "wi-lost-suit"
+      ],
+      "follows": [
+        "wi1e03-stark-treatment"
+      ]
+    },
+    {
+      "id": "wi1e03-detention",
+      "type": "detention",
+      "name": "SHIELD detains Romanoff",
+      "description": "Romanoff is blamed for Stark's death and detained.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-nat",
+        "wi-lost-shield",
+        "wi-lost-tony"
+      ],
+      "follows": [
+        "wi1e03-stark-death"
+      ]
+    },
+    {
+      "id": "wi1e03-escape",
+      "type": "escape",
+      "name": "Romanoff escapes custody",
+      "description": "Fury enables Romanoff to pursue the real killer.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-nat",
+        "wi-lost-fury",
+        "wi-lost-shield"
+      ],
+      "follows": [
+        "wi1e03-detention"
+      ]
+    },
+    {
+      "id": "wi1e03-thor-arrival",
+      "type": "arrival",
+      "name": "Thor reaches the Mjolnir facility",
+      "description": "Thor enters the containment site to reclaim his hammer.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-containment",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-thor",
+        "wi-lost-hammer",
+        "wi-lost-coulson",
+        "wi-lost-shield"
+      ]
+    },
+    {
+      "id": "wi1e03-thor-death",
+      "type": "killing",
+      "name": "Thor is killed at the facility",
+      "description": "Barton unintentionally releases his arrow under Pym's interference; Thor dies.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-containment",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-thor",
+        "wi-lost-clint",
+        "wi-lost-hank",
+        "wi-lost-suit"
+      ],
+      "follows": [
+        "wi1e03-thor-arrival"
+      ]
+    },
+    {
+      "id": "wi1e03-barton-detain",
+      "type": "detention",
+      "name": "SHIELD detains Barton",
+      "description": "Barton denies intentionally firing; Fury seeks an explanation.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-containment",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-clint",
+        "wi-lost-fury",
+        "wi-lost-shield"
+      ],
+      "follows": [
+        "wi1e03-thor-death"
+      ]
+    },
+    {
+      "id": "wi1e03-barton-death",
+      "type": "killing",
+      "name": "Pym kills Barton in custody",
+      "description": "Fury discovers Barton dead; Pym's responsibility is subsequently revealed.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-containment",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-hank",
+        "wi-lost-clint",
+        "wi-lost-fury"
+      ],
+      "follows": [
+        "wi1e03-barton-detain"
+      ]
+    },
+    {
+      "id": "wi1e03-analysis",
+      "type": "investigation",
+      "name": "Betty examines the evidence from Stark's death",
+      "description": "Betty finds that a foreign projectile was involved rather than the intended treatment.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-culver",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-betty",
+        "wi-lost-nat",
+        "wi-lost-tony"
+      ],
+      "follows": [
+        "wi1e03-escape"
+      ]
+    },
+    {
+      "id": "wi1e03-pattern",
+      "type": "discovery",
+      "name": "Fury identifies the targets as prospective Avengers",
+      "description": "The deaths prompt Fury to warn Romanoff and prioritise finding Banner.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-nat",
+        "wi-lost-initiative",
+        "wi-lost-bruce"
+      ],
+      "follows": [
+        "wi1e03-barton-death"
+      ]
+    },
+    {
+      "id": "wi1e03-banner",
+      "type": "discovery",
+      "name": "Romanoff discovers Banner hiding with Betty",
+      "description": "Romanoff finds Banner and attempts to protect him.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-culver",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-nat",
+        "wi-lost-betty",
+        "wi-lost-bruce"
+      ],
+      "follows": [
+        "wi1e03-analysis"
+      ]
+    },
+    {
+      "id": "wi1e03-ross",
+      "type": "encounter",
+      "name": "Ross arrives to apprehend Banner",
+      "description": "Ross's troops confront Banner and Romanoff.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-culver",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-ross",
+        "wi-lost-bruce",
+        "wi-lost-nat"
+      ],
+      "follows": [
+        "wi1e03-banner"
+      ]
+    },
+    {
+      "id": "wi1e03-hulk",
+      "type": "transformation",
+      "name": "Banner transforms into Hulk",
+      "description": "Banner transforms during the confrontation.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-culver",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-bruce",
+        "wi-lost-ross"
+      ],
+      "follows": [
+        "wi1e03-ross"
+      ]
+    },
+    {
+      "id": "wi1e03-banner-death",
+      "type": "killing",
+      "name": "Pym kills Banner",
+      "description": "Banner dies while transformed; the assassination is subsequently attributed to Pym.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-culver",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-hank",
+        "wi-lost-bruce",
+        "wi-lost-suit"
+      ],
+      "follows": [
+        "wi1e03-hulk"
+      ]
+    },
+    {
+      "id": "wi1e03-asgard",
+      "type": "arrival",
+      "name": "Loki arrives with Asgardian forces",
+      "description": "Loki demands accountability for Thor's death.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-loki",
+        "wi-lost-army",
+        "wi-lost-fury",
+        "wi-lost-thor"
+      ],
+      "follows": [
+        "wi1e03-thor-death"
+      ]
+    },
+    {
+      "id": "wi1e03-truce",
+      "type": "agreement",
+      "name": "Fury obtains a temporary truce",
+      "description": "Fury persuades Loki to allow time to identify Thor's killer.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-loki"
+      ],
+      "follows": [
+        "wi1e03-asgard"
+      ]
+    },
+    {
+      "id": "wi1e03-access",
+      "type": "investigation",
+      "name": "Romanoff investigates SHIELD network access",
+      "description": "She discovers that a deceased agent's credentials were used.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-nat",
+        "wi-lost-shield",
+        "wi-lost-hope"
+      ],
+      "follows": [
+        "wi1e03-banner-death"
+      ]
+    },
+    {
+      "id": "wi1e03-message",
+      "type": "communication",
+      "name": "Romanoff sends Fury her final message",
+      "description": "During the attack she communicates a clue pointing to Hope.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-nat",
+        "wi-lost-fury",
+        "wi-lost-hope"
+      ],
+      "follows": [
+        "wi1e03-access"
+      ]
+    },
+    {
+      "id": "wi1e03-nat-death",
+      "type": "killing",
+      "name": "Pym kills Romanoff",
+      "description": "Romanoff dies after sending her clue to Fury.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-hank",
+        "wi-lost-nat",
+        "wi-lost-suit"
+      ],
+      "follows": [
+        "wi1e03-message"
+      ]
+    },
+    {
+      "id": "wi1e03-deduction",
+      "type": "discovery",
+      "name": "Fury identifies Hope as the connection",
+      "description": "Fury interprets Romanoff's message and connects the deaths to Hope and Hank Pym.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-hope",
+        "wi-lost-hank"
+      ],
+      "follows": [
+        "wi1e03-message"
+      ]
+    },
+    {
+      "id": "wi1e03-alliance",
+      "type": "agreement",
+      "name": "Fury enlists Loki's help",
+      "description": "Fury proposes a joint effort to apprehend the killer.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-loki"
+      ],
+      "follows": [
+        "wi1e03-deduction"
+      ]
+    },
+    {
+      "id": "wi1e03-confrontation",
+      "type": "encounter",
+      "name": "Pym confronts Loki disguised as Fury",
+      "description": "At Hope's grave Pym explains his motive and confronts the apparent Fury.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-grave",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-hank",
+        "wi-lost-loki",
+        "wi-lost-hope",
+        "wi-lost-fury"
+      ],
+      "follows": [
+        "wi1e03-alliance"
+      ]
+    },
+    {
+      "id": "wi1e03-defeat",
+      "type": "battle",
+      "name": "Loki defeats Pym",
+      "description": "Loki uses his powers to overcome Pym and reveals his disguise.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-grave",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-loki",
+        "wi-lost-hank",
+        "wi-lost-suit"
+      ],
+      "follows": [
+        "wi1e03-confrontation"
+      ]
+    },
+    {
+      "id": "wi1e03-custody",
+      "type": "arrest",
+      "name": "Asgardians take Pym into custody",
+      "description": "Asgardian soldiers take Pym away following his defeat.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-grave",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-hank",
+        "wi-lost-army",
+        "wi-lost-loki"
+      ],
+      "follows": [
+        "wi1e03-defeat"
+      ]
+    },
+    {
+      "id": "wi1e03-stay",
+      "type": "decision",
+      "name": "Loki decides to remain on Earth",
+      "description": "Loki decides against departing immediately after resolving Thor's killing.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-grave",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-loki",
+        "wi-lost-fury"
+      ],
+      "follows": [
+        "wi1e03-custody"
+      ]
+    },
+    {
+      "id": "wi1e03-rule",
+      "type": "conquest",
+      "name": "Loki subjugates Earth",
+      "description": "Loki takes power and addresses humanity at the United Nations.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "wi-lost-un",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-loki",
+        "wi-lost-army"
+      ],
+      "follows": [
+        "wi1e03-stay"
+      ]
+    },
+    {
+      "id": "wi1e03-fallen",
+      "type": "activity",
+      "name": "Fury and Coulson mourn the fallen recruits",
+      "description": "They examine the coffins of the deceased heroes and consider their next steps.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-coulson",
+        "wi-lost-tony",
+        "wi-lost-thor",
+        "wi-lost-clint",
+        "wi-lost-bruce",
+        "wi-lost-nat"
+      ],
+      "follows": [
+        "wi1e03-nat-death"
+      ]
+    },
+    {
+      "id": "wi1e03-summon",
+      "type": "communication",
+      "name": "Fury summons Danvers",
+      "description": "Fury uses his pager to seek Danvers's help.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-carol",
+        "wi-lost-pager"
+      ],
+      "follows": [
+        "wi1e03-deduction"
+      ]
+    },
+    {
+      "id": "wi1e03-ice",
+      "type": "discovery",
+      "name": "Fury locates Rogers in the ice",
+      "description": "Fury's team finds Captain America's shield and the frozen Rogers.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-steve",
+        "wi-lost-capshield"
+      ],
+      "follows": [
+        "wi1e03-rule"
+      ]
+    },
+    {
+      "id": "wi1e03-danvers",
+      "type": "arrival",
+      "name": "Danvers returns to assist Fury",
+      "description": "Danvers appears and asks where she is needed.",
+      "universe": "wi-avengers-lost-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-lost-fury",
+        "wi-lost-carol"
+      ],
+      "follows": [
+        "wi1e03-summon"
+      ]
+    }
+  ]
+}

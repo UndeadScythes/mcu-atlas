@@ -1,0 +1,326 @@
+{
+  "events": [
+    {
+      "id": "jj3e05-stakeout",
+      "type": "investigation",
+      "name": "Jessica and Trish watch Sallinger's apartment",
+      "description": "The sisters cooperate to gather evidence rather than apprehend him immediately.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e04-team"
+      ]
+    },
+    {
+      "id": "jj3e05-album",
+      "type": "discovery",
+      "name": "Trish discovers Sallinger's photographs",
+      "description": "Trish enters the apartment and finds the hidden album depicting distressed people.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-album",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e05-stakeout"
+      ]
+    },
+    {
+      "id": "jj3e05-threat",
+      "type": "encounter",
+      "name": "Sallinger threatens Erik's sister",
+      "description": "Jessica observes Sallinger confronting Erik and learns that Brianna is in danger.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger",
+        "jj3-erik",
+        "jj3-brianna"
+      ],
+      "follows": [
+        "jj3e05-stakeout"
+      ]
+    },
+    {
+      "id": "jj3e05-sister",
+      "type": "disclosure",
+      "name": "Erik introduces Brianna to Jessica",
+      "description": "Erik explains his relationship to Brianna and the threat against her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj3-brianna"
+      ],
+      "follows": [
+        "jj3e05-threat"
+      ]
+    },
+    {
+      "id": "jj3e05-shelter",
+      "type": "arrangement",
+      "name": "Malcolm provides temporary shelter for Brianna",
+      "description": "Jessica asks Malcolm to help protect Brianna.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm",
+        "jj3-brianna"
+      ],
+      "follows": [
+        "jj3e05-sister"
+      ]
+    },
+    {
+      "id": "jj3e05-recognition",
+      "type": "discovery",
+      "name": "Trish identifies a pattern among Sallinger's targets",
+      "description": "The photographs and research lead the sisters to suspect a series of killings.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-gillian",
+        "jj3-album",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e05-album"
+      ]
+    },
+    {
+      "id": "jj3e05-release-info",
+      "type": "publication",
+      "name": "Malcolm releases evidence against Peter",
+      "description": "The information gathered for Hogarth becomes public.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jeri",
+        "jj3-peter"
+      ],
+      "follows": [
+        "jj3e04-expose"
+      ]
+    },
+    {
+      "id": "jj3e05-confrontation",
+      "type": "encounter",
+      "name": "Peter confronts Hogarth",
+      "description": "Peter holds Hogarth responsible for the exposure of his conduct.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-peter",
+        "jj-jeri"
+      ],
+      "follows": [
+        "jj3e05-release-info"
+      ]
+    },
+    {
+      "id": "jj3e05-video",
+      "type": "publication",
+      "name": "Peter publishes accusations against Hogarth",
+      "description": "Peter releases a recording condemning Hogarth and her firm before his death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj3-peter",
+        "jj-jeri",
+        "jj2-hogarth-associates",
+        "jj3-peter-video"
+      ],
+      "follows": [
+        "jj3e05-confrontation"
+      ]
+    },
+    {
+      "id": "jj3e05-death",
+      "type": "death",
+      "name": "Peter Lyonne dies by suicide",
+      "description": "Peter dies following the public exposure and recording.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj3-peter"
+      ],
+      "follows": [
+        "jj3e05-video"
+      ]
+    },
+    {
+      "id": "jj3e05-rejection",
+      "type": "communication",
+      "name": "Kith rejects Hogarth's support",
+      "description": "Hogarth attempts to contact Kith after Peter's death, but Kith tells her to stay away.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj3-kith",
+        "jj3-peter"
+      ],
+      "follows": [
+        "jj3e05-death"
+      ]
+    },
+    {
+      "id": "jj3e05-pimp",
+      "type": "encounter",
+      "name": "Brianna leaves Malcolm's protection",
+      "description": "Brianna contacts her pimp, who confronts Malcolm and takes her away.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-brianna",
+        "jj3-brianna-pimp",
+        "jj-malcolm"
+      ],
+      "follows": [
+        "jj3e05-shelter"
+      ]
+    },
+    {
+      "id": "jj3e05-argument",
+      "type": "discussion",
+      "name": "Jessica and Trish dispute their partnership",
+      "description": "Their disagreement revives the conflict over Alisa's death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj2-alisa"
+      ],
+      "follows": [
+        "jj3e05-recognition"
+      ]
+    },
+    {
+      "id": "jj3e05-test",
+      "type": "investigation",
+      "name": "Jessica and Trish test their suspicion about Sallinger",
+      "description": "The sisters arrange a test using human remains to identify where Sallinger disposes of evidence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e05-recognition"
+      ]
+    },
+    {
+      "id": "jj3e05-tanker",
+      "type": "discovery",
+      "name": "Jessica discovers remains in a rail tanker",
+      "description": "The sisters follow Sallinger to a rail yard and Jessica discovers the remains of several people.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-rail-yard",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-sallinger",
+        "jj3-tanker",
+        "jj3-victims"
+      ],
+      "follows": [
+        "jj3e05-test"
+      ]
+    },
+    {
+      "id": "jj3e05-trapped",
+      "type": "encounter",
+      "name": "Jessica becomes trapped in the tanker",
+      "description": "Jessica is endangered by the tanker contents while investigating the remains.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-rail-yard",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-tanker"
+      ],
+      "follows": [
+        "jj3e05-tanker"
+      ]
+    },
+    {
+      "id": "jj3e05-rescue",
+      "type": "rescue",
+      "name": "Trish saves Jessica",
+      "description": "Trish abandons pursuit of Sallinger to rescue Jessica and apologises for killing Alisa.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-rail-yard",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-jessica",
+        "jj2-alisa"
+      ],
+      "follows": [
+        "jj3e05-trapped"
+      ]
+    },
+    {
+      "id": "jj3e05-kidnap",
+      "type": "abduction",
+      "name": "Sallinger abducts Erik",
+      "description": "Sallinger attacks Erik at his hotel and takes him captive.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj3-erik"
+      ]
+    }
+  ]
+}

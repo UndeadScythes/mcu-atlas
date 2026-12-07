@@ -1,0 +1,297 @@
+{
+  "events": [
+    {
+      "id": "jj3e06-captivity",
+      "type": "detention",
+      "name": "Sallinger holds Erik captive",
+      "description": "Sallinger questions Erik about how he discovered his crimes and expresses hostility towards people with powers.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-casper-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e05-kidnap"
+      ]
+    },
+    {
+      "id": "jj3e06-brother",
+      "type": "disclosure",
+      "name": "Sallinger describes his childhood and brother",
+      "description": "Sallinger recounts family resentment and his brother Donny's death; the circumstances of the death are not established by the account.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-casper-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj3-erik",
+        "jj3-donny"
+      ]
+    },
+    {
+      "id": "jj3e06-power",
+      "type": "discovery",
+      "name": "Sallinger discovers Erik's sensitivity",
+      "description": "Erik experiences severe pain in Sallinger's presence and reveals his ability during captivity.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-casper-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e06-captivity"
+      ]
+    },
+    {
+      "id": "jj3e06-crisis",
+      "type": "meeting",
+      "name": "Hogarth convenes a crisis meeting",
+      "description": "The firm loses clients in the aftermath of Peter's public accusations.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj2-hogarth-associates",
+        "jj3-peter-video"
+      ],
+      "follows": [
+        "jj3e05-video"
+      ]
+    },
+    {
+      "id": "jj3e06-rescue-brianna",
+      "type": "encounter",
+      "name": "Malcolm confronts Brianna's pimp",
+      "description": "Malcolm finds Brianna and intervenes against the man controlling her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj3-brianna",
+        "jj3-brianna-pimp"
+      ],
+      "follows": [
+        "jj3e05-pimp"
+      ]
+    },
+    {
+      "id": "jj3e06-laurent",
+      "type": "encounter",
+      "name": "Laurent confronts Hogarth",
+      "description": "Kith's son prevents Hogarth from visiting and she injures her wrist during the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj3-laurent",
+        "jj3-kith"
+      ]
+    },
+    {
+      "id": "jj3e06-clients",
+      "type": "discovery",
+      "name": "Hogarth learns of further client losses",
+      "description": "The firm suffers further losses including the Rand account.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj2-hogarth-associates"
+      ],
+      "follows": [
+        "jj3e06-crisis"
+      ]
+    },
+    {
+      "id": "jj3e06-dorothy",
+      "type": "disclosure",
+      "name": "Dorothy learns about Trish's enhanced abilities",
+      "description": "Jessica and Trish demonstrate the abilities to Dorothy, who expresses concern about Trish's activities.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj-dorothy"
+      ]
+    },
+    {
+      "id": "jj3e06-missing",
+      "type": "discovery",
+      "name": "Jessica learns Erik is missing",
+      "description": "Jessica and Trish seek to find Erik before Sallinger can kill him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-erik",
+        "jj3-sallinger"
+      ]
+    },
+    {
+      "id": "jj3e06-count",
+      "type": "investigation",
+      "name": "Jessica and Costa compare the photographs and recovered remains",
+      "description": "The police report fewer deceased victims than the number of people photographed, suggesting one target survived.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-costa",
+        "jj3-album",
+        "jj3-victims"
+      ],
+      "follows": [
+        "jj3e05-tanker"
+      ]
+    },
+    {
+      "id": "jj3e06-casper",
+      "type": "interrogation",
+      "name": "Jessica interviews Casper Marx",
+      "description": "Jessica identifies Marx as the surviving target and learns information that leads to the place Erik is held.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-casper",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e06-count"
+      ]
+    },
+    {
+      "id": "jj3e06-escape",
+      "type": "escape",
+      "name": "Erik attempts to free himself",
+      "description": "Erik resists his captor as Jessica reaches the premises.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-casper-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "jj3-erik",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e06-power"
+      ]
+    },
+    {
+      "id": "jj3e06-rescue",
+      "type": "rescue",
+      "name": "Jessica and Trish rescue Erik",
+      "description": "The sisters overpower Sallinger and remove Erik from danger.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-casper-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-erik",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e06-escape"
+      ]
+    },
+    {
+      "id": "jj3e06-arrest",
+      "type": "arrest",
+      "name": "Police arrest Sallinger",
+      "description": "Police take Sallinger into custody following the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-casper-kitchen",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj2-costa"
+      ],
+      "follows": [
+        "jj3e06-rescue"
+      ]
+    },
+    {
+      "id": "jj3e06-evidence",
+      "type": "disclosure",
+      "name": "Jessica learns the forensic evidence is insufficient",
+      "description": "The investigation has not established a sufficient forensic link between Sallinger and the tanker remains.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-costa",
+        "jj3-sallinger",
+        "jj3-victims"
+      ],
+      "follows": [
+        "jj3e06-arrest"
+      ]
+    },
+    {
+      "id": "jj3e06-legal",
+      "type": "consultation",
+      "name": "Jessica consults Hogarth about Erik's testimony",
+      "description": "Hogarth warns that Erik may face prosecution for blackmail even if he helps the investigation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-jeri",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e06-evidence"
+      ]
+    },
+    {
+      "id": "jj3e06-risk",
+      "type": "discussion",
+      "name": "Erik and the sisters discuss the risks of testimony",
+      "description": "Erik explains that incarceration could expose him to intolerable pain; they do not resolve how to proceed.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e06-legal"
+      ]
+    }
+  ]
+}

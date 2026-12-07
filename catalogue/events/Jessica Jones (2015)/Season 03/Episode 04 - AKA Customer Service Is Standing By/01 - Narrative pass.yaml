@@ -1,0 +1,290 @@
+{
+  "events": [
+    {
+      "id": "jj3e04-ability",
+      "type": "disclosure",
+      "name": "Erik explains his unusual sensitivity",
+      "description": "Erik tells Jessica that proximity to people he perceives as dangerous or immoral causes painful headaches; he has used the response to identify blackmail targets.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj3-erik",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e03-realisation"
+      ]
+    },
+    {
+      "id": "jj3e04-debt",
+      "type": "disclosure",
+      "name": "Erik explains his debt to Sal",
+      "description": "He explains why he sought payments from three people and why any one of them might have targeted him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj3-erik",
+        "jj-jessica",
+        "jj3-sal"
+      ]
+    },
+    {
+      "id": "jj3e04-reject",
+      "type": "decision",
+      "name": "Jessica declines Trish's help",
+      "description": "Jessica chooses to pursue the leads with Erik instead of Trish.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-erik"
+      ]
+    },
+    {
+      "id": "jj3e04-first",
+      "type": "investigation",
+      "name": "Jessica and Erik identify the first blackmail target",
+      "description": "They find evidence of the man's crimes and obtain the first payment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e04-debt"
+      ]
+    },
+    {
+      "id": "jj3e04-second",
+      "type": "investigation",
+      "name": "Jessica and Erik identify the second blackmail target",
+      "description": "They discover financial misconduct by a woman and collect the second payment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e04-first"
+      ]
+    },
+    {
+      "id": "jj3e04-third",
+      "type": "discovery",
+      "name": "The third blackmail payment is absent",
+      "description": "Erik has enough to repay Sal and withdraws, while Jessica continues investigating the final target.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e04-second"
+      ]
+    },
+    {
+      "id": "jj3e04-contract",
+      "type": "agreement",
+      "name": "Malcolm negotiates improved employment terms",
+      "description": "Malcolm uses his investigative work as leverage for improved terms with Hogarth.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jeri",
+        "jj2-hogarth-associates"
+      ]
+    },
+    {
+      "id": "jj3e04-scholarship",
+      "type": "disclosure",
+      "name": "Malcolm reveals Peter's financial misconduct",
+      "description": "He reports that Peter has withdrawn money from a scholarship fund established in memory of his daughter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jeri",
+        "jj3-peter",
+        "jj3-kith"
+      ],
+      "follows": [
+        "jj3e04-contract"
+      ]
+    },
+    {
+      "id": "jj3e04-concert",
+      "type": "encounter",
+      "name": "Hogarth attends a concert with Kith",
+      "description": "Their renewed relationship continues while Hogarth considers using the information about Peter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj3-kith"
+      ]
+    },
+    {
+      "id": "jj3e04-expose",
+      "type": "order",
+      "name": "Hogarth orders Malcolm to expose Peter",
+      "description": "Hogarth decides to release the incriminating information despite the consequences for Kith's marriage.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-malcolm",
+        "jj3-peter"
+      ],
+      "follows": [
+        "jj3e04-scholarship"
+      ]
+    },
+    {
+      "id": "jj3e04-sal",
+      "type": "encounter",
+      "name": "Sal detains and endangers Erik",
+      "description": "Erik arrives late with the repayment and Sal's associates threaten his life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-erik",
+        "jj3-sal"
+      ],
+      "follows": [
+        "jj3e04-third"
+      ]
+    },
+    {
+      "id": "jj3e04-rescue",
+      "type": "rescue",
+      "name": "Trish rescues Erik from Sal",
+      "description": "Trish intervenes and Erik escapes.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-erik",
+        "jj3-sal"
+      ],
+      "follows": [
+        "jj3e04-sal"
+      ]
+    },
+    {
+      "id": "jj3e04-sal-injury",
+      "type": "injury",
+      "name": "Sal is critically injured during the confrontation",
+      "description": "Sal falls during her confrontation with Trish and sustains a severe injury; the precise outcome is deferred for verification.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sal",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e04-rescue"
+      ]
+    },
+    {
+      "id": "jj3e04-sallinger",
+      "type": "investigation",
+      "name": "Jessica identifies Sallinger as the third target",
+      "description": "Jessica follows the remaining lead to his apartment and discovers evidence connecting him to her stabbing.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e04-third"
+      ]
+    },
+    {
+      "id": "jj3e04-recording",
+      "type": "encounter",
+      "name": "Sallinger records Jessica's threats",
+      "description": "Sallinger threatens to involve the police, forcing Jessica to leave without apprehending him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e04-sallinger"
+      ]
+    },
+    {
+      "id": "jj3e04-money",
+      "type": "discovery",
+      "name": "Jessica and Erik discover bloodstained money",
+      "description": "The money left at Jessica's apartment strengthens Jessica's suspicion that Sallinger has killed someone.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj3-blood-money",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e04-recording"
+      ]
+    },
+    {
+      "id": "jj3e04-team",
+      "type": "request",
+      "name": "Jessica asks Trish for help",
+      "description": "Jessica contacts Trish and decides to work with her against Sallinger.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e04-money"
+      ]
+    }
+  ]
+}

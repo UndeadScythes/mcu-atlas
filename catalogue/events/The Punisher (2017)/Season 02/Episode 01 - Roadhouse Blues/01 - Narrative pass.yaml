@@ -1,0 +1,323 @@
+{
+  "events": [
+    {
+      "id": "pun2e01-pursuit",
+      "type": "encounter",
+      "name": "Castle and Bendix flee their pursuers",
+      "description": "A flash-forward depicts their flight after the confrontation at the bar; the later narrative returns to this same occurrence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-beth"
+      ],
+      "follows": [
+        "pun2e01-beth-injury"
+      ]
+    },
+    {
+      "id": "pun2e01-harassment",
+      "type": "intervention",
+      "name": "Castle intervenes at Lola's Roadhouse",
+      "description": "Castle helps defuse a customer's harassment of bartender Beth Quinn.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-beth",
+        "pun2-ringo"
+      ]
+    },
+    {
+      "id": "pun2e01-call",
+      "type": "communication",
+      "name": "Bendix contacts Konchevsky",
+      "description": "Bendix seeks a meeting to exchange the photographs, unaware that Konchevsky is being held by Pilgrim.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun2-konchevsky",
+        "pun2-pilgrim"
+      ]
+    },
+    {
+      "id": "pun2e01-konchevsky-death",
+      "type": "killing",
+      "name": "Pilgrim kills Konchevsky",
+      "description": "Pilgrim learns where Bendix intends to meet and kills her contact.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-konchevsky"
+      ],
+      "follows": [
+        "pun2e01-call"
+      ]
+    },
+    {
+      "id": "pun2e01-night",
+      "type": "encounter",
+      "name": "Castle visits Beth at home",
+      "description": "Beth invites Castle home and they become intimate.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-beth"
+      ]
+    },
+    {
+      "id": "pun2e01-identity",
+      "type": "disclosure",
+      "name": "Castle tells Beth his real name",
+      "description": "Castle explains his identity and the loss of his family.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-beth"
+      ],
+      "follows": [
+        "pun2e01-night"
+      ]
+    },
+    {
+      "id": "pun2e01-rex",
+      "type": "encounter",
+      "name": "Castle meets Rex",
+      "description": "Castle meets Beth's son and takes them both for breakfast.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-beth",
+        "pun2-rex"
+      ],
+      "follows": [
+        "pun2e01-night"
+      ]
+    },
+    {
+      "id": "pun2e01-return",
+      "type": "journey",
+      "name": "Castle returns to Lola's Roadhouse",
+      "description": "Castle decides against continuing his travels and returns to see Beth.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-beth"
+      ],
+      "follows": [
+        "pun2e01-rex"
+      ]
+    },
+    {
+      "id": "pun2e01-capture",
+      "type": "encounter",
+      "name": "Mercenaries try to seize Bendix",
+      "description": "The people pursuing Bendix find her at the roadhouse.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun2-marlena"
+      ]
+    },
+    {
+      "id": "pun2e01-rescue",
+      "type": "rescue",
+      "name": "Castle protects Bendix",
+      "description": "Castle intervenes against the pursuers rather than allowing them to take Bendix.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-marlena"
+      ],
+      "follows": [
+        "pun2e01-capture"
+      ]
+    },
+    {
+      "id": "pun2e01-fight",
+      "type": "battle",
+      "name": "Violence spreads through the roadhouse",
+      "description": "The confrontation expands into the bar, endangering staff and patrons.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-beth",
+        "pun2-ringo",
+        "pun2-marlena"
+      ],
+      "follows": [
+        "pun2e01-rescue"
+      ]
+    },
+    {
+      "id": "pun2e01-ringo-death",
+      "type": "death",
+      "name": "Ringo dies in the roadhouse fight",
+      "description": "Ringo is among those killed during the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "pun2-ringo"
+      ],
+      "follows": [
+        "pun2e01-fight"
+      ]
+    },
+    {
+      "id": "pun2e01-beth-injury",
+      "type": "injury",
+      "name": "Beth is wounded",
+      "description": "Beth suffers a gunshot wound during the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "pun2-beth"
+      ],
+      "follows": [
+        "pun2e01-fight"
+      ]
+    },
+    {
+      "id": "pun2e01-ring-loss",
+      "type": "loss",
+      "name": "Castle loses his wedding ring",
+      "description": "The wedding band Castle carries is left behind at the bar.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-ring"
+      ],
+      "follows": [
+        "pun2e01-fight"
+      ]
+    },
+    {
+      "id": "pun2e01-hospital",
+      "type": "journey",
+      "name": "Castle takes Beth to hospital",
+      "description": "After escaping the bar and pursuers, Castle delivers Beth for medical care.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-beth",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e01-pursuit"
+      ]
+    },
+    {
+      "id": "pun2e01-departure",
+      "type": "journey",
+      "name": "Castle leaves with Bendix",
+      "description": "Castle continues travelling with Bendix after leaving Beth in medical care.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e01-hospital"
+      ]
+    },
+    {
+      "id": "pun2e01-ring-recovery",
+      "type": "acquisition",
+      "name": "Pilgrim finds Castle's wedding ring",
+      "description": "Pilgrim recovers the band left at the roadhouse.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-ring"
+      ],
+      "follows": [
+        "pun2e01-ring-loss"
+      ]
+    },
+    {
+      "id": "pun2e01-surveillance",
+      "type": "investigation",
+      "name": "Pilgrim examines the roadhouse footage",
+      "description": "The footage provides Pilgrim with a lead to Castle and thus Bendix.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-roadhouse",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e01-fight"
+      ]
+    },
+    {
+      "id": "pun2e01-visit",
+      "type": "encounter",
+      "name": "Madani visits Russo during his recovery",
+      "description": "Madani continues visiting Russo in hospital following their injuries at the carousel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun1e13-survival"
+      ]
+    }
+  ]
+}

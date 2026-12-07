@@ -135,3 +135,7 @@ Initial coarse pass: 82 events, 22 new entities, 10/10 episodes; five existing r
 ## Daredevil season 3 coverage update
 
 Initial coarse pass: 122 events, 28 new entities, 13/13 episodes; six existing characters and one shared event enriched. Next: The Punisher season 2, followed by Jessica Jones season 3. No scope extension.
+
+## The Punisher season 2 — partial coverage update
+
+Episodes 1–3: 46 events, 19 new entities. Next: episode 4 (Scar Tissue); season remains partial. Sources: https://www.comingsoon.net/tv/features/1029287-the-punisher-season-2-episode-1-recap ; https://readysteadycut.com/2019/01/18/the-punisher-s2e1-recap/ ; https://netflixlife.com/2019/01/31/the-punisher-season-2-recap-netflix-binges/2/ ; https://readysteadycut.com/2019/01/18/the-punisher-s2e3-recap/ ; https://en.wikipedia.org/wiki/The_Punisher_season_2 . Secondary recap evidence only; footage and exact dates not verified. The opening flash-forward is a single occurrence with a relative link to Beth's injury. Russo retains his prior identity; amnesia is his reported account rather than an established diagnosis. Reuse Castle, Madani, Hernandez, Russo, Mahoney and Ohio. Rachel is Bendix's alias. Preserve unknown absolute chronology and verify the flashback ordering, the pursuit's exact participants, film handling and the chronology of Russo's hospitalisation in retrospective review. No new semantic contracts or scope expansion. The production source field remains pending implementation.

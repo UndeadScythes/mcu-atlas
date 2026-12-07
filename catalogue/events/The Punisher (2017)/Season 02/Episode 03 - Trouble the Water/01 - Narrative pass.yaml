@@ -1,0 +1,247 @@
+{
+  "events": [
+    {
+      "id": "pun2e03-commission",
+      "type": "commission",
+      "name": "The Schultzes send Pilgrim on his mission",
+      "description": "A flashback establishes the patrons' commission and Pilgrim's obligation to them in the context of his family's circumstances.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-anderson",
+        "pun2-eliza"
+      ]
+    },
+    {
+      "id": "pun2e03-family",
+      "type": "encounter",
+      "name": "Pilgrim spends time with his family",
+      "description": "The flashback establishes his ill wife and children before his departure.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-rebecca",
+        "pun2-lemuel"
+      ]
+    },
+    {
+      "id": "pun2e03-request",
+      "type": "request",
+      "name": "Pilgrim seeks custody of the detainees",
+      "description": "Hardin refuses Pilgrim's request to take the people being held at the station.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-hardin",
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-marlena"
+      ],
+      "follows": [
+        "pun2e02-processing"
+      ]
+    },
+    {
+      "id": "pun2e03-aliases",
+      "type": "discovery",
+      "name": "Hardin discovers Bendix's aliases",
+      "description": "The sheriff's investigation establishes that Rachel is not her only assumed name.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "pun2-hardin",
+        "pun2-amy"
+      ]
+    },
+    {
+      "id": "pun2e03-escape",
+      "type": "escape",
+      "name": "Russo escapes from hospital",
+      "description": "Russo turns on his guards and coerces Dumont into helping him leave.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e02-therapy"
+      ]
+    },
+    {
+      "id": "pun2e03-investigation",
+      "type": "investigation",
+      "name": "Madani investigates Russo's escape",
+      "description": "Mahoney resists Madani's involvement in the investigation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dd-mahoney",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e03-escape"
+      ]
+    },
+    {
+      "id": "pun2e03-siege",
+      "type": "battle",
+      "name": "Pilgrim's group attacks the station",
+      "description": "The assault places the officers and detainees in danger.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-marlena",
+        "pun2-hardin",
+        "pun2-ogden"
+      ],
+      "follows": [
+        "pun2e03-request"
+      ]
+    },
+    {
+      "id": "pun2e03-ogden-injury",
+      "type": "injury",
+      "name": "Ogden is wounded",
+      "description": "The deputy is injured during the assault on the station.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "pun2-ogden"
+      ],
+      "follows": [
+        "pun2e03-siege"
+      ]
+    },
+    {
+      "id": "pun2e03-marlena-free",
+      "type": "release",
+      "name": "Marlena is freed",
+      "description": "Marlena gains her freedom during Pilgrim's attack.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "pun2-marlena",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e03-siege"
+      ]
+    },
+    {
+      "id": "pun2e03-marlena-death",
+      "type": "killing",
+      "name": "Pilgrim kills Marlena",
+      "description": "Pilgrim kills his subordinate after she asks to deal with Castle herself.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-marlena"
+      ],
+      "follows": [
+        "pun2e03-marlena-free"
+      ]
+    },
+    {
+      "id": "pun2e03-castle-free",
+      "type": "release",
+      "name": "Bendix assists Castle's release",
+      "description": "Castle is freed and Hardin permits him to help defend the station.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-hardin"
+      ],
+      "follows": [
+        "pun2e03-siege"
+      ]
+    },
+    {
+      "id": "pun2e03-defence",
+      "type": "battle",
+      "name": "Castle helps defend the station",
+      "description": "Castle's intervention defeats Pilgrim's attacking group, but Pilgrim survives.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-pilgrim",
+        "pun2-hardin",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e03-castle-free"
+      ]
+    },
+    {
+      "id": "pun2e03-arrival",
+      "type": "arrival",
+      "name": "Madani arrives to collect Castle",
+      "description": "Having learned of Russo's escape, Madani seeks Castle's help.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e03-escape"
+      ]
+    },
+    {
+      "id": "pun2e03-evacuation",
+      "type": "journey",
+      "name": "Castle and Bendix leave with Madani",
+      "description": "Castle insists that Bendix accompany them when Madani takes him away.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun-madani"
+      ],
+      "follows": [
+        "pun2e03-arrival"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "events": [
+    {
+      "id": "pun2e02-motel",
+      "type": "journey",
+      "name": "Castle and Bendix reach Larkville",
+      "description": "They stop at an Ohio motel, using the names Pete and Rachel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-motel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e01-departure"
+      ]
+    },
+    {
+      "id": "pun2e02-treatment",
+      "type": "treatment",
+      "name": "Bendix treats Castle's wound",
+      "description": "Bendix assists Castle with his injury from the previous encounter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-motel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ]
+    },
+    {
+      "id": "pun2e02-questioning",
+      "type": "interrogation",
+      "name": "Castle questions Bendix",
+      "description": "Castle tries to establish why she is being hunted, but she does not disclose the full story.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-motel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e02-treatment"
+      ]
+    },
+    {
+      "id": "pun2e02-film",
+      "type": "discovery",
+      "name": "Castle finds Bendix's film",
+      "description": "Castle discovers film canisters concealed by Bendix.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-motel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-film"
+      ],
+      "follows": [
+        "pun2e02-questioning"
+      ]
+    },
+    {
+      "id": "pun2e02-beth-threat",
+      "type": "coercion",
+      "name": "Pilgrim threatens Beth",
+      "description": "Pilgrim visits Beth in hospital and pressures her into identifying the man she knows as Pete.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-beth",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e01-hospital"
+      ]
+    },
+    {
+      "id": "pun2e02-warning",
+      "type": "order",
+      "name": "Hernandez warns Madani",
+      "description": "Her superior objects to her continuing hospital visits to Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-hernandez",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e02-therapy",
+      "type": "treatment",
+      "name": "Dumont treats Russo",
+      "description": "Dumont helps Russo explore his fragmented memories and recurring disturbing dreams.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-dumont",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e02-amnesia",
+      "type": "disclosure",
+      "name": "Russo describes his memory loss",
+      "description": "Russo says he cannot recall the period following his military service, including the events leading to his injuries.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "reported",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ]
+    },
+    {
+      "id": "pun2e02-attack",
+      "type": "battle",
+      "name": "Pursuers confront Castle at the motel",
+      "description": "Mercenaries find the pair and Castle defends them.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-motel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-marlena"
+      ]
+    },
+    {
+      "id": "pun2e02-arrest",
+      "type": "arrest",
+      "name": "Hardin's officers arrest Castle, Bendix and Marlena",
+      "description": "Local police intervene after the confrontation and take all three into custody.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-motel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-marlena",
+        "pun2-hardin"
+      ],
+      "follows": [
+        "pun2e02-attack"
+      ]
+    },
+    {
+      "id": "pun2e02-processing",
+      "type": "detention",
+      "name": "The three detainees are processed",
+      "description": "Castle, Bendix and Marlena are held at the local sheriff's station.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-marlena",
+        "pun2-hardin"
+      ],
+      "follows": [
+        "pun2e02-arrest"
+      ]
+    },
+    {
+      "id": "pun2e02-call-madani",
+      "type": "communication",
+      "name": "Castle calls Madani for help",
+      "description": "Castle contacts Madani from custody, but she declines to intervene.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-madani"
+      ],
+      "follows": [
+        "pun2e02-processing"
+      ]
+    },
+    {
+      "id": "pun2e02-locate",
+      "type": "investigation",
+      "name": "Pilgrim learns where the detainees are held",
+      "description": "Pilgrim traces Castle and Bendix to the sheriff's station.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-station",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e02-processing"
+      ]
+    }
+  ]
+}

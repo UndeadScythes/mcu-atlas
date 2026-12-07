@@ -1,0 +1,310 @@
+{
+  "events": [
+    {
+      "id": "jj3e13-cage",
+      "type": "consultation",
+      "name": "Luke Cage advises Jessica about Trish",
+      "description": "Luke describes his earlier decision to send his brother to the Raft, encouraging Jessica to act despite their family relationship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-luke",
+        "jj-jessica",
+        "jj-trish",
+        "the-raft"
+      ],
+      "follows": [
+        "jj3e12-discovery"
+      ]
+    },
+    {
+      "id": "jj3e13-decision",
+      "type": "decision",
+      "name": "Jessica decides to apprehend Trish",
+      "description": "Jessica accepts that she must prevent Trish from killing again.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e13-cage"
+      ]
+    },
+    {
+      "id": "jj3e13-patseras",
+      "type": "encounter",
+      "name": "Trish confronts Patseras",
+      "description": "Trish attacks Patseras but stops when his frightened daughter intervenes.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-patseras",
+        "jj3-patseras-daughter"
+      ]
+    },
+    {
+      "id": "jj3e13-lure",
+      "type": "arrangement",
+      "name": "Hogarth arranges to meet Trish",
+      "description": "Hogarth helps Jessica attempt to apprehend Trish.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e13-decision"
+      ]
+    },
+    {
+      "id": "jj3e13-hostage",
+      "type": "coercion",
+      "name": "Trish threatens Kith",
+      "description": "Trish uses Kith as leverage to force Hogarth to help her leave the country.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-jeri",
+        "jj3-kith"
+      ],
+      "follows": [
+        "jj3e13-lure"
+      ]
+    },
+    {
+      "id": "jj3e13-identity",
+      "type": "publication",
+      "name": "Jessica reveals Trish's identity to the media",
+      "description": "Jessica publicly identifies her sister as the masked vigilante.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e13-hostage"
+      ]
+    },
+    {
+      "id": "jj3e13-flight",
+      "type": "preparation",
+      "name": "Hogarth arranges Trish's escape",
+      "description": "Hogarth helps arrange covert travel to Thailand; Trish does not complete the journey.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-airport",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e13-hostage"
+      ]
+    },
+    {
+      "id": "jj3e13-confrontation",
+      "type": "encounter",
+      "name": "Jessica confronts Trish at the airport",
+      "description": "Jessica intercepts Trish before her departure and tries to persuade her to stop.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-airport",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e13-flight"
+      ]
+    },
+    {
+      "id": "jj3e13-injury",
+      "type": "injury",
+      "name": "Trish injures Jessica during their confrontation",
+      "description": "Trish attacks Jessica, injuring her hand; Jessica ultimately incapacitates her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-airport",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e13-confrontation"
+      ]
+    },
+    {
+      "id": "jj3e13-custody",
+      "type": "arrest",
+      "name": "Jessica delivers Trish to police",
+      "description": "Costa processes Trish and informs her of the charges against her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj2-costa"
+      ],
+      "follows": [
+        "jj3e13-injury"
+      ]
+    },
+    {
+      "id": "jj3e13-recognition",
+      "type": "realisation",
+      "name": "Trish recognises her culpability",
+      "description": "Hearing the charges, Trish expresses recognition that she has become the person she intended to oppose.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj2-costa"
+      ],
+      "follows": [
+        "jj3e13-custody"
+      ]
+    },
+    {
+      "id": "jj3e13-kith",
+      "type": "separation",
+      "name": "Kith ends her relationship with Hogarth",
+      "description": "Kith chooses to leave rather than continue their relationship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-kith",
+        "jj-jeri"
+      ],
+      "follows": [
+        "jj3e13-hostage"
+      ]
+    },
+    {
+      "id": "jj3e13-erik",
+      "type": "offer",
+      "name": "Costa offers Erik a chance to assist police",
+      "description": "Costa approaches Erik with an opportunity to apply his abilities to investigations.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-costa",
+        "jj3-erik"
+      ]
+    },
+    {
+      "id": "jj3e13-keys",
+      "type": "transfer",
+      "name": "Jessica hands Malcolm the keys to Alias Investigations",
+      "description": "Planning to leave New York, Jessica entrusts the agency to Malcolm.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm",
+        "jj-alias"
+      ],
+      "follows": [
+        "jj3e13-custody"
+      ]
+    },
+    {
+      "id": "jj3e13-transfer",
+      "type": "journey",
+      "name": "Trish is transported towards the Raft",
+      "description": "Jessica watches Trish being loaded onto a helicopter for transfer to the prison; arrival is not independently shown here.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "the-raft"
+      ],
+      "follows": [
+        "jj3e13-custody"
+      ]
+    },
+    {
+      "id": "jj3e13-ticket",
+      "type": "attempt",
+      "name": "Jessica attempts to buy a ticket out of New York",
+      "description": "She requests travel towards Mexico and is offered a ticket to El Paso.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e13-keys"
+      ]
+    },
+    {
+      "id": "jj3e13-voice",
+      "type": "experience",
+      "name": "Jessica hears Kilgrave's voice in her mind",
+      "description": "Jessica experiences a remembered or imagined voice urging her to abandon her responsibilities; no physical return is established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-kilgrave"
+      ],
+      "follows": [
+        "jj3e13-ticket"
+      ]
+    },
+    {
+      "id": "jj3e13-stay",
+      "type": "decision",
+      "name": "Jessica decides to remain in New York",
+      "description": "Jessica abandons her intended departure and leaves the station.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e13-voice"
+      ]
+    }
+  ]
+}

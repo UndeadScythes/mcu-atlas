@@ -292,7 +292,7 @@
       "id": "jj3e09-death-discovery",
       "type": "investigation",
       "name": "Police investigate Nussbaumer's death",
-      "description": "Investigators approach Jessica as a suspect in the officer's killing; the actual killing will be catalogued with its later depiction.",
+      "description": "Investigators approach Jessica as a suspect in the officer's killing, depicted retrospectively in episode 11.",
       "universe": "sacred",
       "time": "unknown",
       "location": "jj-apartment",
@@ -302,7 +302,8 @@
         "jj3-nussbaumer"
       ],
       "follows": [
-        "jj3e09-nussbaumer"
+        "jj3e09-nussbaumer",
+        "jj3e11-nussbaumer-death"
       ]
     }
   ]

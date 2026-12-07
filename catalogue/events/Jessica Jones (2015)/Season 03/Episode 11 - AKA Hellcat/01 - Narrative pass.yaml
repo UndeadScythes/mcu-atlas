@@ -1,0 +1,338 @@
+{
+  "events": [
+    {
+      "id": "jj3e11-audition",
+      "type": "audition",
+      "name": "Dorothy takes young Trish to an audition",
+      "description": "A childhood flashback depicts Dorothy pressuring Trish to secure an acting role.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-dorothy"
+      ]
+    },
+    {
+      "id": "jj3e11-supporting",
+      "type": "employment",
+      "name": "Trish earns a supporting role",
+      "description": "Trish gains a part in the television production; Dorothy demands a more prominent role.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-dorothy",
+        "jj-patsy-show"
+      ],
+      "follows": [
+        "jj3e11-audition"
+      ]
+    },
+    {
+      "id": "jj3e11-lead",
+      "type": "employment",
+      "name": "Trish obtains the leading role",
+      "description": "Dorothy encourages Trish to use deception to displace the original lead.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-dorothy",
+        "jj-patsy-show",
+        "jj-patsy"
+      ],
+      "follows": [
+        "jj3e11-supporting"
+      ]
+    },
+    {
+      "id": "jj3e11-abuse",
+      "type": "abuse",
+      "name": "Dorothy pressures and mistreats Trish",
+      "description": "Childhood recollections depict Dorothy's controlling conduct and physical mistreatment during Trish's career.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-dorothy"
+      ],
+      "follows": [
+        "jj3e11-lead"
+      ]
+    },
+    {
+      "id": "jj3e11-rename",
+      "type": "modification",
+      "name": "The programme becomes It's Patsy",
+      "description": "Dorothy persuades the producer to centre the programme on Trish's character.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-dorothy",
+        "jj-patsy-show",
+        "jj-patsy"
+      ],
+      "follows": [
+        "jj3e11-lead"
+      ]
+    },
+    {
+      "id": "jj3e11-neighbor",
+      "type": "encounter",
+      "name": "Trish confronts an abusive hotel neighbour",
+      "description": "After Dorothy's death Trish intervenes against an abusive man at the hotel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-stakeout",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e09-intervention"
+      ]
+    },
+    {
+      "id": "jj3e11-hospital",
+      "type": "encounter",
+      "name": "Trish visits Sallinger in hospital",
+      "description": "Sallinger reveals that he left a photograph of Dorothy for Trish to find.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-sallinger",
+        "jj-dorothy",
+        "jj3-dorothy-photo"
+      ],
+      "follows": [
+        "jj3e08-attack"
+      ]
+    },
+    {
+      "id": "jj3e11-photo",
+      "type": "discovery",
+      "name": "Trish discovers Dorothy's photograph",
+      "description": "Trish finds the image at Dorothy's apartment, prompting renewed anger and grief.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-dorothy",
+        "jj3-dorothy-photo"
+      ],
+      "follows": [
+        "jj3e11-hospital"
+      ]
+    },
+    {
+      "id": "jj3e11-recruit",
+      "type": "agreement",
+      "name": "Trish recruits Erik to identify criminals",
+      "description": "Trish seeks Erik's assistance in pursuing people he has identified through his sensitivity.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e11-photo"
+      ]
+    },
+    {
+      "id": "jj3e11-nussbaumer",
+      "type": "encounter",
+      "name": "Trish and Erik confront Nussbaumer",
+      "description": "They seek to obtain a confession about his crimes.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-erik",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e11-recruit"
+      ]
+    },
+    {
+      "id": "jj3e11-nussbaumer-death",
+      "type": "killing",
+      "name": "Trish kills Nussbaumer",
+      "description": "Trish fatally injures the officer during the confrontation; the episode depicts the death retrospectively.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-nussbaumer",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e11-nussbaumer",
+        "jj3e09-nussbaumer"
+      ]
+    },
+    {
+      "id": "jj3e11-badge",
+      "type": "acquisition",
+      "name": "Trish takes Nussbaumer's badge",
+      "description": "Trish removes the badge following his death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-badge",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e11-nussbaumer-death"
+      ]
+    },
+    {
+      "id": "jj3e11-relief",
+      "type": "experience",
+      "name": "Erik's headache subsides",
+      "description": "Erik experiences relief after the officer's death, without establishing a general semantic rule.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-erik",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e11-nussbaumer-death"
+      ]
+    },
+    {
+      "id": "jj3e11-plan",
+      "type": "planning",
+      "name": "Trish and Erik plan to divert suspicion from Jessica",
+      "description": "They decide to confront Montero so Jessica will not be blamed for Nussbaumer's death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-erik",
+        "jj-jessica",
+        "jj3-montero"
+      ],
+      "follows": [
+        "jj3e10-suspect"
+      ]
+    },
+    {
+      "id": "jj3e11-deal",
+      "type": "agreement",
+      "name": "Hogarth seeks Trish's help against Patseras",
+      "description": "Hogarth offers to suppress evidence of Trish's identity in exchange for assistance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-trish",
+        "jj3-patseras",
+        "jj3-security-footage"
+      ]
+    },
+    {
+      "id": "jj3e11-tip",
+      "type": "communication",
+      "name": "Erik informs police of Jessica's whereabouts",
+      "description": "Erik deliberately enables Jessica's arrest to establish an alibi for the subsequent confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj3-erik",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e11-plan"
+      ]
+    },
+    {
+      "id": "jj3e11-confess",
+      "type": "coercion",
+      "name": "Trish and Erik confront Montero",
+      "description": "They demand that Montero confess to wrongdoing; the encounter culminates in the killing already depicted in episode 10.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-montero-office",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-erik",
+        "jj3-montero"
+      ],
+      "follows": [
+        "jj3e11-tip"
+      ]
+    },
+    {
+      "id": "jj3e11-plant",
+      "type": "placement",
+      "name": "Trish leaves Nussbaumer's badge with Montero",
+      "description": "Trish uses the badge to connect the two deaths.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-montero-office",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-badge",
+        "jj3-montero"
+      ],
+      "follows": [
+        "jj3e10-montero-death"
+      ]
+    },
+    {
+      "id": "jj3e11-end",
+      "type": "separation",
+      "name": "Erik ends his partnership with Trish",
+      "description": "Erik rejects Trish's escalating violence and his headaches return in her presence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-montero-office",
+      "evidence": "observed",
+      "participants": [
+        "jj3-erik",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e11-plant"
+      ]
+    }
+  ]
+}

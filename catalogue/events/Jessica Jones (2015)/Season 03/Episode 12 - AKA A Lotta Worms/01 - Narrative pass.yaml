@@ -1,0 +1,343 @@
+{
+  "events": [
+    {
+      "id": "jj3e12-release",
+      "type": "release",
+      "name": "Jessica is released from custody",
+      "description": "Montero's death and the evidence connecting the cases undermine the case against Jessica.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e11-plant"
+      ]
+    },
+    {
+      "id": "jj3e12-account",
+      "type": "disclosure",
+      "name": "Erik tells Jessica about Trish's killings",
+      "description": "Erik explains what occurred during their partnership; Jessica decides to protect Sallinger from Trish.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj-trish",
+        "jj3-montero",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e12-release"
+      ]
+    },
+    {
+      "id": "jj3e12-discharge",
+      "type": "departure",
+      "name": "Sallinger leaves hospital",
+      "description": "Sallinger leaves after his police protection ends and Jessica intervenes to protect him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger",
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj3e12-roof",
+      "type": "encounter",
+      "name": "Jessica stops Trish pursuing Sallinger",
+      "description": "Jessica separates Trish from Sallinger during a rooftop confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e12-discharge"
+      ]
+    },
+    {
+      "id": "jj3e12-hogarth",
+      "type": "encounter",
+      "name": "Jessica takes Sallinger to Hogarth",
+      "description": "Hogarth reveals that she knows Trish's identity; Sallinger refuses to remain with her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-jeri",
+        "jj3-sallinger",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e12-roof"
+      ]
+    },
+    {
+      "id": "jj3e12-trap",
+      "type": "planning",
+      "name": "Jessica stages a confrontation at Sallinger's apartment",
+      "description": "Jessica pretends to kill Sallinger in view of Trish, intending to stop Trish and find evidence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e12-hogarth"
+      ]
+    },
+    {
+      "id": "jj3e12-camera",
+      "type": "discovery",
+      "name": "Jessica discovers Sallinger's concealed camera",
+      "description": "She identifies a potential source of evidence stored on his server.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger",
+        "jj3-server"
+      ],
+      "follows": [
+        "jj3e12-trap"
+      ]
+    },
+    {
+      "id": "jj3e12-restrain",
+      "type": "detention",
+      "name": "Malcolm and Erik incapacitate and restrain Trish",
+      "description": "Trish is taken to her loft where Malcolm watches her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-loft",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj3-erik",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e12-trap"
+      ]
+    },
+    {
+      "id": "jj3e12-discussion",
+      "type": "discussion",
+      "name": "Malcolm questions Trish's actions",
+      "description": "Trish attempts to justify her conduct while Malcolm challenges her view of herself.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-loft",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e12-restrain"
+      ]
+    },
+    {
+      "id": "jj3e12-capture",
+      "type": "abduction",
+      "name": "Sallinger restrains Jessica",
+      "description": "Sallinger enters Jessica's apartment after attempting to incapacitate her and tries to force a confession.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e12-camera"
+      ]
+    },
+    {
+      "id": "jj3e12-admission",
+      "type": "disclosure",
+      "name": "Sallinger admits killing Dorothy",
+      "description": "Jessica provokes Sallinger into admitting responsibility for Dorothy's death and records his confession.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger",
+        "jj-dorothy",
+        "jj3-confession"
+      ],
+      "follows": [
+        "jj3e12-capture"
+      ]
+    },
+    {
+      "id": "jj3e12-subdue",
+      "type": "encounter",
+      "name": "Jessica subdues Sallinger",
+      "description": "Jessica reveals that she has recorded his admission and overpowers him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger",
+        "jj3-confession"
+      ],
+      "follows": [
+        "jj3e12-admission"
+      ]
+    },
+    {
+      "id": "jj3e12-server",
+      "type": "acquisition",
+      "name": "Jessica and Erik recover Sallinger's server",
+      "description": "They secure further evidence of his crimes.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj3-server",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e12-subdue"
+      ]
+    },
+    {
+      "id": "jj3e12-arrest",
+      "type": "arrest",
+      "name": "Costa takes Sallinger into custody",
+      "description": "Police arrest Sallinger following the confession and recovery of evidence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj2-costa",
+        "jj3-sallinger",
+        "jj3-confession",
+        "jj3-server"
+      ],
+      "follows": [
+        "jj3e12-server"
+      ]
+    },
+    {
+      "id": "jj3e12-free",
+      "type": "release",
+      "name": "Jessica frees Trish",
+      "description": "Jessica informs Trish that Sallinger is in custody and shows her the photograph identifying her as his attacker.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-loft",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-attack-photo"
+      ],
+      "follows": [
+        "jj3e12-arrest"
+      ]
+    },
+    {
+      "id": "jj3e12-return",
+      "type": "activity",
+      "name": "Trish returns to her presenting job",
+      "description": "Trish appears to resume ordinary life after her release.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e12-free"
+      ]
+    },
+    {
+      "id": "jj3e12-call",
+      "type": "communication",
+      "name": "Sallinger contacts Jessica from custody",
+      "description": "Sallinger questions Jessica about the evidence of Trish's identity.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e12-arrest"
+      ]
+    },
+    {
+      "id": "jj3e12-sallinger-death",
+      "type": "killing",
+      "name": "Trish kills Sallinger during his court transfer",
+      "description": "Trish intercepts Sallinger while he is being transported to court and kills him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-courthouse",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e12-call"
+      ]
+    },
+    {
+      "id": "jj3e12-discovery",
+      "type": "discovery",
+      "name": "Jessica and others discover Sallinger's body",
+      "description": "Jessica, Hogarth and Costa see the result of the killing.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-courthouse",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-jeri",
+        "jj2-costa",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e12-sallinger-death"
+      ]
+    }
+  ]
+}

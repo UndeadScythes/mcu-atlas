@@ -1,0 +1,282 @@
+{
+  "events": [
+    {
+      "id": "jj3e10-search",
+      "type": "investigation",
+      "name": "Police search Jessica's office",
+      "description": "Investigators obtain her file on Nussbaumer as they investigate his death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e09-death-discovery"
+      ]
+    },
+    {
+      "id": "jj3e10-funeral-plan",
+      "type": "meeting",
+      "name": "Jessica and Trish arrange Dorothy's funeral",
+      "description": "Dorothy's instructions for her funeral are reviewed, and police question Trish.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj-dorothy"
+      ],
+      "follows": [
+        "jj3e10-search"
+      ]
+    },
+    {
+      "id": "jj3e10-suspect",
+      "type": "discussion",
+      "name": "Jessica questions Erik about Nussbaumer",
+      "description": "Erik denies killing the officer; Jessica remains uncertain about his involvement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e10-search"
+      ]
+    },
+    {
+      "id": "jj3e10-files",
+      "type": "investigation",
+      "name": "Jessica examines Erik's files",
+      "description": "Jessica discovers material on his previous blackmail targets and seeks help investigating them.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj3-montero"
+      ],
+      "follows": [
+        "jj3e10-suspect"
+      ]
+    },
+    {
+      "id": "jj3e10-rehire",
+      "type": "employment",
+      "name": "Malcolm returns to Alias Investigations",
+      "description": "Jessica accepts Malcolm's request to work with her again and assigns him to investigate Montero.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-malcolm",
+        "jj-alias",
+        "jj3-montero"
+      ],
+      "follows": [
+        "jj3e10-files"
+      ]
+    },
+    {
+      "id": "jj3e10-badge",
+      "type": "discovery",
+      "name": "Malcolm identifies the missing police badge",
+      "description": "He informs Jessica of the missing badge and Montero's suspected crimes.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jessica",
+        "jj3-badge",
+        "jj3-nussbaumer",
+        "jj3-montero"
+      ],
+      "follows": [
+        "jj3e10-rehire"
+      ]
+    },
+    {
+      "id": "jj3e10-will",
+      "type": "meeting",
+      "name": "Jessica attends Dorothy's will reading",
+      "description": "Jessica learns Dorothy left her a chair associated with her childhood and dismisses Hogarth as her lawyer.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-jeri",
+        "jj-dorothy"
+      ],
+      "follows": [
+        "jj3e10-funeral-plan"
+      ]
+    },
+    {
+      "id": "jj3e10-kith",
+      "type": "agreement",
+      "name": "Kith authorises Hogarth to pursue Patseras",
+      "description": "After Patseras threatens legal consequences, Kith agrees to Hogarth's proposed response despite her reservations.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-kith",
+        "jj-jeri",
+        "jj3-patseras"
+      ]
+    },
+    {
+      "id": "jj3e10-breakup",
+      "type": "separation",
+      "name": "Malcolm and Zaya separate",
+      "description": "Their differing views of Hogarth's work undermine their relationship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj3-zaya"
+      ]
+    },
+    {
+      "id": "jj3e10-brianna",
+      "type": "arrival",
+      "name": "Brianna returns to Malcolm",
+      "description": "Brianna seeks temporary accommodation as she attempts to rebuild her life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj3-brianna"
+      ]
+    },
+    {
+      "id": "jj3e10-relationship",
+      "type": "encounter",
+      "name": "Malcolm and Brianna become intimate",
+      "description": "Their developing relationship becomes romantic.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj3-brianna"
+      ],
+      "follows": [
+        "jj3e10-brianna"
+      ]
+    },
+    {
+      "id": "jj3e10-funeral",
+      "type": "ceremony",
+      "name": "Jessica and Trish attend Dorothy's funeral",
+      "description": "The sisters mourn their mother and Trish delivers a eulogy.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-funeral",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj-dorothy"
+      ],
+      "follows": [
+        "jj3e10-funeral-plan"
+      ]
+    },
+    {
+      "id": "jj3e10-warrant",
+      "type": "communication",
+      "name": "Gillian warns Jessica of an arrest warrant",
+      "description": "Gillian calls Jessica during the funeral to warn her that police intend to arrest her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-funeral",
+      "evidence": "observed",
+      "participants": [
+        "jj3-gillian",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e10-funeral"
+      ]
+    },
+    {
+      "id": "jj3e10-realisation",
+      "type": "discovery",
+      "name": "Jessica suspects Trish killed Nussbaumer",
+      "description": "Jessica notices Trish's injuries during the funeral and reinterprets the evidence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-funeral",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e10-warrant"
+      ]
+    },
+    {
+      "id": "jj3e10-arrest",
+      "type": "arrest",
+      "name": "Police arrest Jessica",
+      "description": "Jessica attempts to follow Trish but is detained in connection with Nussbaumer's death.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e10-realisation",
+        "jj3e11-tip"
+      ]
+    },
+    {
+      "id": "jj3e10-montero-death",
+      "type": "killing",
+      "name": "Trish kills Montero",
+      "description": "Erik witnesses Trish killing Montero. The same occurrence is revisited in episode 11.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-montero-office",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-erik",
+        "jj3-montero"
+      ],
+      "follows": [
+        "jj3e10-arrest",
+        "jj3e11-confess"
+      ]
+    }
+  ]
+}

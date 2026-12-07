@@ -37,7 +37,40 @@ Eyes of Wakanda is earliest in the selected viewing-order baseline; its coarse f
 
 ## Scope decisions still needed
 
-Agents of S.H.I.E.L.D. (including Slingshot), Inhumans, Runaways, Cloak & Dagger, Helstrom, promotional/web shorts (WHIH, Daily Bugle, Peter's To-Do List), Team Thor/Darryl, X-Men '97 and Your Friendly Neighborhood Spider-Man are candidates for separate scope classification, not silently assigned Sacred Timeline status. Fox and Sony legacy film backlogs remain deferred. No post-Wonder Man titles approved. Do not confuse archive/recap material with new historical occurrences.
+Agents of S.H.I.E.L.D. (including Slingshot), Inhumans, Runaways, Cloak & Dagger, Helstrom, promotional/web shorts (WHIH, Daily Bugle, Peter's To-Do List), Team Thor/Darryl, X-Men '97 and Your Friendly Neighborhood Spider-Man are candidates for separate scope classification, not silently assigned Sacred Timeline status. The connected legacy backlog is now explicitly scoped below. No post-Wonder Man core MCU titles approved. Do not confuse archive/recap material with new historical occurrences.
+
+## Connected legacy production backlog — 2026-12-07
+
+Approved for future cataloguing, separate from the core MCU coverage cursor. A fictional continuity referenced by an MCU production is eligible for coverage, including productions establishing its history. Inclusion does not establish official MCU status, Sacred Timeline membership, exact returning-character identity or shared universe membership. Actor continuity is evidence to assess, not proof. Record originating universes, branches, contradictions and uncertainty independently; distinguish narrative retcons from in-universe alterations. The existing engine and catalogue remain shared.
+
+The following 31 films are in the planned backlog (release order within each group, not a claim about fictional chronology). Complete narrative passes are intended; reconcile existing targeted coverage before adding records.
+
+| Group | Productions | Connection / rationale |
+|---|---|---|
+| Original Fantastic Four | Fantastic Four (2005); Fantastic Four: Rise of the Silver Surfer (2007) | Johnny Storm in Deadpool & Wolverine |
+| Blade | Blade (1998); Blade II (2002); Blade: Trinity (2004) | Blade in Deadpool & Wolverine |
+| Fox X-Men | X-Men (2000); X2 (2003); X-Men: The Last Stand (2006); X-Men Origins: Wolverine (2009); X-Men: First Class (2011); The Wolverine (2013); X-Men: Days of Future Past (2014); Deadpool (2016); X-Men: Apocalypse (2016); Logan (2017); Deadpool 2 (2018); Dark Phoenix (2019); The New Mutants (2020) | Fox franchise connections through Deadpool & Wolverine and related MCU multiversal appearances; individual continuity links require evidence |
+| Daredevil / Elektra | Daredevil (2003); Elektra (2005) | Elektra in Deadpool & Wolverine |
+| Raimi Spider-Man | Spider-Man (2002); Spider-Man 2 (2004); Spider-Man 3 (2007) | Spider-Man: No Way Home |
+| Amazing Spider-Man | The Amazing Spider-Man (2012); The Amazing Spider-Man 2 (2014) | Spider-Man: No Way Home |
+| Sony Spider-Man Universe | Venom (2018); Venom: Let There Be Carnage (2021); Morbius (2022); Madame Web (2024); Venom: The Last Dance (2024); Kraven the Hunter (2024) | Venom crossover and associated franchise; do not presume every title shares a single continuity |
+
+### Additional scope dispositions
+
+| Production | Status |
+|---|---|
+| Blade: The Series (2006) | Planned; continuation of Blade film continuity |
+| The Punisher (2004) | Review indirect Deadpool & Wolverine reference; identity/continuity unconfirmed |
+| The Fantastic Four (1994) | Deferred; no established narrative connection |
+| Fantastic Four (2015) | Deferred; separate from the original film continuity |
+| The Punisher (1989); Punisher: War Zone (2008) | Deferred; separate continuities |
+| Hulk (2003) | Deferred pending established connection |
+| Ghost Rider (2007); Ghost Rider: Spirit of Vengeance (2011) | Deferred pending established connection |
+| Legion (2017–2019); The Gifted (2017–2019) | Review associated X-Men television continuities |
+| Spider-Man: Into the Spider-Verse (2018); Spider-Man: Across the Spider-Verse (2023) | Candidates for review of explicit multiversal references and crossovers; not yet full-pass commitments |
+| Once Upon a Deadpool (2018) | Review unique narrative material; alternate presentation of Deadpool 2, avoid duplicate occurrences |
+
+These statuses are editorial planning metadata, not fictional facts or completed coverage. Preserve the existing core MCU spoiler boundary of Wonder Man; legacy backlog inclusion does not authorise research into later core MCU productions. Verify specific connection evidence during cataloguing and escalate ambiguous identities or ontology changes.
 
 ## Eyes of Wakanda retrospective
 

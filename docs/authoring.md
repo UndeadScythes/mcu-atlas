@@ -121,3 +121,19 @@ events:
 These do not assert identity merger or ownership. Do not manufacture start/end occurrences for a known relationship with unknown boundaries. Existing catalogue migrations require editorial approval.
 
 Use quoted whole-event time values `"-infinity"` or `"+infinity"` only when the lower or upper ordering boundary is warranted. Neither asserts a literal date, eternal existence, or internal order among events at the same boundary. Replace with better evidence when available. Unknown time remains distinct. Do not fabricate an occurrence to supply a boundary.
+
+## Planned production source attribution (not yet implemented)
+
+Both entity and event records may optionally declare `source` as a non-empty string or a list of non-empty strings, using consistent production titles and season/episode identifiers where useful. For example (illustrative syntax only):
+
+```yaml
+source: "Captain America: The First Avenger"
+```
+
+```yaml
+source:
+  - "Captain America: The First Avenger"
+  - "The Avengers"
+```
+
+The target normalised representation is a list. Applicable contextual defaults may supply source attribution, including production-level defaults and generated events; explicit record declarations override inherited values. Include all warranted sources when overriding with multiple productions. Do not infer that unrelated or relocated records originate in a production merely from filesystem placement. Independent entity records generally need explicit attribution. Omission without an applicable default means not recorded. Keep source distinct from evidence classification, research URLs, source paths and fictional entity references. Do not invent attribution to fill gaps or assume a source establishes every property of a record. Browser detail views should expose available sources; production filtering is a later consumer enhancement. Existing schema and authoring behaviour remain unchanged until implementation. See [ontology](ontology.md#production-source-attribution--agreed-revision-implementation-pending).

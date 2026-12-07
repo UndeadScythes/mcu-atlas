@@ -56,3 +56,15 @@ Future work:
 
 Cursor: not started; first pilot production and implementation order to be agreed when work resumes. This is a documentation-only decision; no schema, engine, reporting or catalogue changes are made now.
 
+## Production source attribution backfill — pending
+
+Decision date: 2026-12-07. See the [agreed common record contract](docs/ontology.md#production-source-attribution--agreed-revision-implementation-pending) and [authoring conventions](docs/authoring.md#planned-production-source-attribution-not-yet-implemented). Status: not started; no schema, engine, browser, script or catalogue changes made.
+
+Future work:
+
+1. Implement optional source attribution in both common schemas, contextual inheritance and normalisation (string or list to list), including generated records. Preserve existing records, stable IDs, evidence and event-type versions. Test absent, single, multiple, inherited and overridden sources.
+2. Develop a read-only engine-backed editorial diagnostic script. Report record ID/kind, name, source path, existing effective attribution and candidate sources with their basis and ambiguity. Use production directories and metadata as strong event attribution leads, existing evidence annotations for further leads, and sourced event associations as candidates for entity attribution. Legacy participants are broad associations; references and participation do not automatically establish a source. Support production/path filters, concise machine-readable output and manageable review batches.
+3. Pilot and review candidate attribution, especially shared occurrences, cross-production references, independent entities, generated lifecycle events and uncertain identities. Use contextual defaults where justified; preserve all warranted explicit sources and do not manufacture provenance or treat heuristics as proof. Migrate reviewed batches under existing editorial approval and spoiler boundaries.
+4. Expose source attribution in browser entity/event detail views; consider later production filtering. Validate normalisation and consumer regression behaviour. Track reviewed scope, unresolved cases and exact next cursor separately from coverage and coherence.
+
+Cursor: not started. Implementation and retrospective backfill are deferred; documentation only.

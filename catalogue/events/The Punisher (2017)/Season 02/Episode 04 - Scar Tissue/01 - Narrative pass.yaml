@@ -1,0 +1,353 @@
+{
+  "events": [
+    {
+      "id": "pun2e04-bus",
+      "type": "encounter",
+      "name": "Russo encounters a hostile bus passenger",
+      "description": "A passenger taunts Russo about his appearance following his escape from hospital.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e03-escape"
+      ]
+    },
+    {
+      "id": "pun2e04-clothes",
+      "type": "acquisition",
+      "name": "Russo obtains the passenger's clothes",
+      "description": "Russo is subsequently seen wearing the passenger's clothes; the intervening encounter and the passenger's fate are not shown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e04-bus"
+      ]
+    },
+    {
+      "id": "pun2e04-shelter",
+      "type": "arrival",
+      "name": "Madani shelters Castle and Bendix",
+      "description": "Madani brings both to her apartment after their departure from Ohio.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e03-evacuation"
+      ]
+    },
+    {
+      "id": "pun2e04-cover",
+      "type": "deception",
+      "name": "Madani conceals Castle's whereabouts",
+      "description": "Madani tells Hernandez she released Castle outside the city rather than admitting he is staying with her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-hernandez",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e04-shelter"
+      ]
+    },
+    {
+      "id": "pun2e04-funeral",
+      "type": "assignment",
+      "name": "Fiona's group photographs funeral attendees",
+      "description": "A historical account establishes the Chicago assignment for which the grifters were paid.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "pun2-fiona",
+        "pun2-amy"
+      ]
+    },
+    {
+      "id": "pun2e04-friends-dead",
+      "type": "discovery",
+      "name": "Bendix discovers her friends have been killed",
+      "description": "A flashback reveals Bendix returning to the group's accommodation and finding the others dead.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun2-fiona"
+      ],
+      "follows": [
+        "pun2e04-funeral"
+      ]
+    },
+    {
+      "id": "pun2e04-hide",
+      "type": "concealment",
+      "name": "Bendix hides from Pilgrim",
+      "description": "Bendix remains out of sight when Pilgrim is in the room.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e04-friends-dead"
+      ]
+    },
+    {
+      "id": "pun2e04-nightmare",
+      "type": "experience",
+      "name": "Bendix struggles to sleep",
+      "description": "At Madani's apartment Bendix seeks refuge under the bed, distressed by her friends' deaths.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e04-shelter"
+      ]
+    },
+    {
+      "id": "pun2e04-journal",
+      "type": "disclosure",
+      "name": "Madani shows Castle Russo's journal",
+      "description": "Madani shares the journal's troubling imagery and seeks Castle's help locating Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e04-hoyle",
+      "type": "consultation",
+      "name": "Castle consults Hoyle about Russo",
+      "description": "Hoyle believes Russo's memory difficulties are genuine and suggests considering his earlier memories.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e04-journal"
+      ]
+    },
+    {
+      "id": "pun2e04-childhood",
+      "type": "abuse",
+      "name": "Walsh abuses Russo during childhood",
+      "description": "Russo later recounts mistreatment at the group home, including his resistance to Walsh.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "pun-russo",
+        "pun2-walsh"
+      ]
+    },
+    {
+      "id": "pun2e04-recollection",
+      "type": "disclosure",
+      "name": "Russo tells Castle about his childhood",
+      "description": "A recalled earlier conversation establishes that Castle learned of Walsh's abuse from Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "dba-frank-castle",
+        "pun2-walsh"
+      ],
+      "follows": [
+        "pun2e04-childhood"
+      ]
+    },
+    {
+      "id": "pun2e04-walsh-death",
+      "type": "killing",
+      "name": "Russo kills Walsh",
+      "description": "Russo visits his former caregiver and kills him during their confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-walsh"
+      ],
+      "follows": [
+        "pun2e04-childhood"
+      ]
+    },
+    {
+      "id": "pun2e04-mask",
+      "type": "creation",
+      "name": "Russo decorates a therapy mask",
+      "description": "A recollection establishes the mask's origin as an exercise during Dumont's treatment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont",
+        "pun2-mask"
+      ]
+    },
+    {
+      "id": "pun2e04-dumont-help",
+      "type": "request",
+      "name": "Russo asks Dumont for refuge",
+      "description": "Dumont decides to help Russo rather than report him to the police.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e04-walsh-death"
+      ]
+    },
+    {
+      "id": "pun2e04-mahoney-warning",
+      "type": "order",
+      "name": "Mahoney warns Madani against interference",
+      "description": "Mahoney asserts the police investigation's jurisdiction while Castle and Bendix remain concealed.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-mahoney",
+        "pun-madani",
+        "dba-frank-castle",
+        "pun2-amy"
+      ]
+    },
+    {
+      "id": "pun2e04-body",
+      "type": "discovery",
+      "name": "Madani discovers Walsh's body",
+      "description": "Following the lead concerning Russo's childhood, Madani finds Walsh dead.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun2-walsh"
+      ],
+      "follows": [
+        "pun2e04-walsh-death"
+      ]
+    },
+    {
+      "id": "pun2e04-mahoney-shot",
+      "type": "encounter",
+      "name": "Madani accidentally shoots Mahoney",
+      "description": "Startled by Mahoney at the scene, Madani strikes his protective vest; Mahoney survives.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e04-body"
+      ]
+    },
+    {
+      "id": "pun2e04-research",
+      "type": "investigation",
+      "name": "Bendix investigates Castle's identity",
+      "description": "Bendix researches Castle and learns of his history as the Punisher.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e04-mahoney-warning"
+      ]
+    },
+    {
+      "id": "pun2e04-disclosure",
+      "type": "disclosure",
+      "name": "Bendix reveals her name and history",
+      "description": "Returning to the apartment, Bendix identifies herself as Amy and explains the photographic assignment and her group's fate.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "dba-frank-castle",
+        "pun2-fiona",
+        "pun2-film"
+      ],
+      "follows": [
+        "pun2e04-research"
+      ]
+    },
+    {
+      "id": "pun2e04-decision",
+      "type": "decision",
+      "name": "Castle decides to confront Bendix's pursuers",
+      "description": "Castle proposes pursuing the people behind the attacks rather than continuing to flee.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e04-disclosure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "events": [
+    {
+      "id": "pun2e05-cards",
+      "type": "activity",
+      "name": "Bendix demonstrates a rigged card game",
+      "description": "Bendix uses the game to explain why avoiding an opponent's trap is sometimes preferable to engaging.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "dba-frank-castle"
+      ]
+    },
+    {
+      "id": "pun2e05-commission",
+      "type": "commission",
+      "name": "The Schultzes renew Pilgrim's assignment",
+      "description": "The Schultzes direct Pilgrim to continue his search in New York.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-anderson",
+        "pun2-eliza",
+        "pun2-pilgrim"
+      ]
+    },
+    {
+      "id": "pun2e05-rebecca",
+      "type": "encounter",
+      "name": "Rebecca urges Pilgrim to return to her",
+      "description": "Facing her illness, Rebecca asks Pilgrim to complete his work and come home.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-rebecca",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e05-commission"
+      ]
+    },
+    {
+      "id": "pun2e05-jake-therapy",
+      "type": "treatment",
+      "name": "Dumont counsels Nelson",
+      "description": "Russo overhears a therapy session involving fellow veteran Jake Nelson.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-dumont",
+        "pun2-jake",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e05-group",
+      "type": "activity",
+      "name": "Madani joins Hoyle's veterans' meeting",
+      "description": "Madani attends the group and speaks about her own trauma.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-curtis",
+        "pun2-jake"
+      ]
+    },
+    {
+      "id": "pun2e05-bar",
+      "type": "encounter",
+      "name": "Russo befriends Nelson",
+      "description": "Russo meets Nelson socially after the support group and bonds with him over military experiences.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-jake"
+      ],
+      "follows": [
+        "pun2e05-group"
+      ]
+    },
+    {
+      "id": "pun2e05-turk",
+      "type": "coercion",
+      "name": "Castle recruits Barrett as an intermediary",
+      "description": "Castle presses Barrett into making contact with Konchevsky's associates.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd-turk"
+      ]
+    },
+    {
+      "id": "pun2e05-hostage",
+      "type": "detention",
+      "name": "Kazan's associates detain Barrett",
+      "description": "Barrett learns Konchevsky is dead and is pressured to arrange a meeting with Castle.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-gym",
+      "evidence": "observed",
+      "participants": [
+        "dd-turk",
+        "pun2-kazan"
+      ],
+      "follows": [
+        "pun2e05-turk"
+      ]
+    },
+    {
+      "id": "pun2e05-gym",
+      "type": "encounter",
+      "name": "Castle confronts the Russian associates",
+      "description": "Castle meets the associates at their gym and overcomes their resistance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-gym",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-kazan",
+        "dd-turk"
+      ],
+      "follows": [
+        "pun2e05-hostage"
+      ]
+    },
+    {
+      "id": "pun2e05-lead",
+      "type": "disclosure",
+      "name": "Kazan identifies Poloznev",
+      "description": "Kazan reveals the businessman behind the photographs, providing Castle a new lead.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-gym",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-kazan",
+        "pun2-poloznev"
+      ],
+      "follows": [
+        "pun2e05-gym"
+      ]
+    },
+    {
+      "id": "pun2e05-poloznev",
+      "type": "investigation",
+      "name": "Bendix researches Poloznev",
+      "description": "Bendix identifies Poloznev as a wealthy Russian with a background in intelligence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun2-poloznev"
+      ],
+      "follows": [
+        "pun2e05-lead"
+      ]
+    },
+    {
+      "id": "pun2e05-shopping",
+      "type": "activity",
+      "name": "Bendix uses Madani's credit card",
+      "description": "Bendix makes purchases using Madani's card while staying in her apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun2e05-move",
+      "type": "journey",
+      "name": "Castle and Bendix relocate to Hoyle's trailer",
+      "description": "Hoyle arranges an alternative place for them to stay, ending their stay at Madani's apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun-curtis"
+      ],
+      "follows": [
+        "pun2e05-poloznev"
+      ]
+    },
+    {
+      "id": "pun2e05-pilgrim",
+      "type": "killing",
+      "name": "Pilgrim kills Kazan and his associates",
+      "description": "Pilgrim reaches New York and eliminates the criminal associates connected to the assignment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-gym",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-kazan"
+      ],
+      "follows": [
+        "pun2e05-lead"
+      ]
+    }
+  ]
+}

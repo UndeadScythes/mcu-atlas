@@ -1,0 +1,321 @@
+{
+  "events": [
+    {
+      "id": "pun2e06-develop",
+      "type": "creation",
+      "name": "Bendix develops the photographs",
+      "description": "Bendix develops her film at a photographic studio, revealing images of two men kissing.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-studio",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "dba-frank-castle",
+        "pun2-film"
+      ]
+    },
+    {
+      "id": "pun2e06-owner",
+      "type": "encounter",
+      "name": "Castle confronts the studio owner",
+      "description": "Castle reacts to the owner's conduct; Bendix persuades him to leave the owner alive.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-studio",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ]
+    },
+    {
+      "id": "pun2e06-fire",
+      "type": "destruction",
+      "name": "Castle burns the studio",
+      "description": "The premises are set on fire as Castle and Bendix leave; the extent of damage is not established.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-studio",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e06-develop"
+      ]
+    },
+    {
+      "id": "pun2e06-threat",
+      "type": "coercion",
+      "name": "Pilgrim pressures Madani",
+      "description": "Pilgrim confronts Madani seeking the whereabouts of Castle and Bendix.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun-madani",
+        "dba-frank-castle",
+        "pun2-amy"
+      ]
+    },
+    {
+      "id": "pun2e06-report",
+      "type": "interrogation",
+      "name": "Mahoney questions Madani's carousel account",
+      "description": "Mahoney challenges the official account of Russo's injuries and asks about another person at the scene.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dd-mahoney",
+        "pun-madani",
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e06-hoyle",
+      "type": "encounter",
+      "name": "Russo asks Hoyle about his injuries",
+      "description": "Russo seeks information about the past but Hoyle refuses to explain.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-curtis"
+      ]
+    },
+    {
+      "id": "pun2e06-veterans",
+      "type": "encounter",
+      "name": "Nelson introduces Russo to other veterans",
+      "description": "Russo meets more of Hoyle's group, including Jimbo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-jake",
+        "pun2-jimbo"
+      ]
+    },
+    {
+      "id": "pun2e06-car",
+      "type": "encounter",
+      "name": "Russo's group recovers Jimbo's car",
+      "description": "The veterans intervene when Jimbo's car is being towed; the confrontation becomes violent.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-jake",
+        "pun2-jimbo",
+        "pun2-mask"
+      ],
+      "follows": [
+        "pun2e06-veterans"
+      ]
+    },
+    {
+      "id": "pun2e06-plan",
+      "type": "agreement",
+      "name": "Russo's associates agree to pursue robberies",
+      "description": "The group considers further criminal activity after recovering Jimbo's car.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-jake",
+        "pun2-jimbo"
+      ],
+      "follows": [
+        "pun2e06-car"
+      ]
+    },
+    {
+      "id": "pun2e06-arrest",
+      "type": "arrest",
+      "name": "Police arrest Jimbo",
+      "description": "Jimbo subsequently contacts Hoyle and reveals Russo's involvement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-jimbo",
+        "pun-curtis",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e06-car"
+      ]
+    },
+    {
+      "id": "pun2e06-subpoena",
+      "type": "disclosure",
+      "name": "Mahoney obtains some of Dumont's records",
+      "description": "Dumont complies in part with a subpoena while withholding other notes about Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-mahoney",
+        "pun2-dumont",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e06-confrontation",
+      "type": "encounter",
+      "name": "Russo confronts Dumont about her notes",
+      "description": "The dispute turns violent and ends in an intimate encounter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e06-subpoena"
+      ]
+    },
+    {
+      "id": "pun2e06-daughter",
+      "type": "observation",
+      "name": "Castle and Bendix observe Poloznev with his daughter",
+      "description": "They identify Poloznev's family circumstances while investigating him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-poloznev",
+        "pun2-poloznev-daughter"
+      ]
+    },
+    {
+      "id": "pun2e06-training",
+      "type": "training",
+      "name": "Castle teaches Bendix self-defence",
+      "description": "Castle instructs Bendix, prompting a difficult conversation about his late daughter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ]
+    },
+    {
+      "id": "pun2e06-capture",
+      "type": "detention",
+      "name": "Castle confronts Poloznev privately",
+      "description": "Castle questions the businessman about the photographs and their intended use.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-poloznev",
+        "pun2-film"
+      ],
+      "follows": [
+        "pun2e06-daughter"
+      ]
+    },
+    {
+      "id": "pun2e06-blackmail",
+      "type": "disclosure",
+      "name": "Poloznev explains the photographs",
+      "description": "Poloznev identifies Senator David Schultz as a subject and explains the intended political leverage against him and his family.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-poloznev",
+        "pun2-david",
+        "pun2-anderson",
+        "pun2-eliza",
+        "pun2-film"
+      ],
+      "follows": [
+        "pun2e06-capture"
+      ]
+    },
+    {
+      "id": "pun2e06-release",
+      "type": "release",
+      "name": "Castle spares Poloznev",
+      "description": "Thinking of Poloznev's daughter, Castle releases him and directs him to leave with his family.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-poloznev",
+        "pun2-poloznev-daughter"
+      ],
+      "follows": [
+        "pun2e06-blackmail"
+      ]
+    },
+    {
+      "id": "pun2e06-death",
+      "type": "killing",
+      "name": "Pilgrim kills Poloznev",
+      "description": "Pilgrim finds and kills Poloznev after Castle lets him go.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-poloznev"
+      ],
+      "follows": [
+        "pun2e06-release"
+      ]
+    },
+    {
+      "id": "pun2e06-priority",
+      "type": "agreement",
+      "name": "Castle, Madani and Hoyle prioritise Russo",
+      "description": "They agree to address Russo's threat first; Castle states that he intends to kill Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-madani",
+        "pun-curtis",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e06-arrest"
+      ]
+    }
+  ]
+}

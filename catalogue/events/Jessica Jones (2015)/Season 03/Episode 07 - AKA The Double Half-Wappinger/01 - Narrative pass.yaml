@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "id": "jj3e07-release",
+      "type": "release",
+      "name": "Police release Sallinger",
+      "description": "Insufficient evidence prevents continued detention; Hogarth represents him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj-jeri",
+        "jj2-costa"
+      ],
+      "follows": [
+        "jj3e06-evidence"
+      ]
+    },
+    {
+      "id": "jj3e07-press",
+      "type": "communication",
+      "name": "Sallinger publicly criticises Jessica",
+      "description": "Sallinger draws attention to Jessica and her unidentified masked companion.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj-jessica",
+        "jj-jeri",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e07-release"
+      ]
+    },
+    {
+      "id": "jj3e07-client-pattern",
+      "type": "discovery",
+      "name": "Hogarth's firm identifies a pattern of vigilante activity",
+      "description": "Zaya links reports from several clients to a masked woman.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj3-zaya",
+        "jj2-hogarth-associates",
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj3e07-investigate",
+      "type": "decision",
+      "name": "Malcolm investigates Sallinger independently",
+      "description": "Malcolm objects to the firm's decision to represent Sallinger and pursues information about his past.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jeri",
+        "jj3-zaya",
+        "jj3-sallinger"
+      ]
+    },
+    {
+      "id": "jj3e07-road-trip",
+      "type": "journey",
+      "name": "Jessica and Trish travel to Wappinger Falls",
+      "description": "They investigate Sallinger's childhood, suspecting his brother's death may be relevant.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-wappinger",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-sallinger",
+        "jj3-donny"
+      ]
+    },
+    {
+      "id": "jj3e07-files",
+      "type": "acquisition",
+      "name": "Jessica obtains police files",
+      "description": "After Velasco refuses cooperation, Jessica and Trish obtain historical case records without permission.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-wappinger",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-velasco"
+      ],
+      "follows": [
+        "jj3e07-road-trip"
+      ]
+    },
+    {
+      "id": "jj3e07-donny",
+      "type": "discovery",
+      "name": "Jessica and Trish conclude Donny died accidentally",
+      "description": "The historical records do not support their initial suspicion of murder.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-wappinger",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-donny"
+      ],
+      "follows": [
+        "jj3e07-files"
+      ]
+    },
+    {
+      "id": "jj3e07-missing",
+      "type": "discovery",
+      "name": "Trish identifies Nathan Silva's disappearance",
+      "description": "Research reveals that Sallinger's former teammate vanished years earlier.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-wappinger",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-nathan",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e07-donny"
+      ]
+    },
+    {
+      "id": "jj3e07-visit",
+      "type": "interrogation",
+      "name": "Jessica questions Nathan's family",
+      "description": "His mother provides information about a falling-out between the two boys over a scholarship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-silva-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-nathan-mother",
+        "jj3-nathan",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e07-missing"
+      ]
+    },
+    {
+      "id": "jj3e07-death",
+      "type": "killing",
+      "name": "Sallinger kills Nathan Silva",
+      "description": "Subsequent discovery and the narrative establish Sallinger's responsibility for his former teammate's death; precise timing and circumstances remain unrecorded.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "jj3-sallinger",
+        "jj3-nathan"
+      ]
+    },
+    {
+      "id": "jj3e07-remains",
+      "type": "discovery",
+      "name": "Jessica discovers Nathan's remains",
+      "description": "A photograph leads Jessica to find Nathan's buried remains on the Silva property.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-silva-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-nathan",
+        "jj3-velasco",
+        "jj3-nathan-evidence"
+      ],
+      "follows": [
+        "jj3e07-visit",
+        "jj3e07-death"
+      ]
+    },
+    {
+      "id": "jj3e07-publicity",
+      "type": "publication",
+      "name": "Trish arranges publicity for her masked activities",
+      "description": "Trish provides a newspaper with a lead and is photographed demonstrating her abilities.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj3e07-wrestling",
+      "type": "encounter",
+      "name": "Jessica challenges Sallinger at wrestling practice",
+      "description": "Jessica accepts his challenge and reveals her discovery about Nathan, defeating him in front of his students.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-wrestling",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger",
+        "jj-malcolm"
+      ],
+      "follows": [
+        "jj3e07-remains"
+      ]
+    }
+  ]
+}

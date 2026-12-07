@@ -1,0 +1,286 @@
+{
+  "events": [
+    {
+      "id": "jj3e08-threat",
+      "type": "communication",
+      "name": "Sallinger sends Jessica a threatening video",
+      "description": "The video suggests another prospective victim and prompts Jessica to investigate.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e07-wrestling"
+      ]
+    },
+    {
+      "id": "jj3e08-decoy",
+      "type": "discovery",
+      "name": "Jessica and Costa discover a decoy",
+      "description": "Joby is at Sallinger's apartment instead of Sallinger, undermining police surveillance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj2-costa",
+        "jj3-joby",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e08-threat"
+      ]
+    },
+    {
+      "id": "jj3e08-awards",
+      "type": "destruction",
+      "name": "Jessica destroys Sallinger's awards",
+      "description": "Jessica sends him footage of the destruction in an attempt to provoke a response.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e08-decoy"
+      ]
+    },
+    {
+      "id": "jj3e08-reply",
+      "type": "communication",
+      "name": "Sallinger sends another video",
+      "description": "He continues threatening a woman and alludes to Jessica's history.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e08-awards"
+      ]
+    },
+    {
+      "id": "jj3e08-edited",
+      "type": "modification",
+      "name": "Zaya edits the security footage",
+      "description": "She removes material implicating Malcolm in the masked woman's activities before showing it to Hogarth.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-zaya",
+        "jj-malcolm",
+        "jj-jeri",
+        "jj-trish",
+        "jj3-security-footage"
+      ]
+    },
+    {
+      "id": "jj3e08-demand",
+      "type": "order",
+      "name": "Hogarth directs Malcolm to identify the vigilante",
+      "description": "Malcolm resists the firm's pursuit of Jessica's companion.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-malcolm",
+        "jj-trish",
+        "jj2-hogarth-associates"
+      ],
+      "follows": [
+        "jj3e08-edited"
+      ]
+    },
+    {
+      "id": "jj3e08-interview",
+      "type": "communication",
+      "name": "Jessica gives a televised interview",
+      "description": "Dorothy helps Jessica appeal to the public to warn the possible victim.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-dorothy",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e08-reply"
+      ]
+    },
+    {
+      "id": "jj3e08-lead",
+      "type": "investigation",
+      "name": "Jessica and Trish identify GT Agrochemical",
+      "description": "They interpret Sallinger's clues in light of Jessica's family accident.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e08-interview"
+      ]
+    },
+    {
+      "id": "jj3e08-mona",
+      "type": "rescue",
+      "name": "Jessica and Trish locate Mona Lee",
+      "description": "They find the employee and secure her safety, but Sallinger is absent.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-agrochemical",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-mona"
+      ],
+      "follows": [
+        "jj3e08-lead"
+      ]
+    },
+    {
+      "id": "jj3e08-forensics",
+      "type": "investigation",
+      "name": "Police examine Nathan's remains",
+      "description": "Costa informs Jessica that evidence from the remains has reached the laboratory.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-crime-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj2-costa",
+        "jj3-nathan",
+        "jj3-nathan-evidence"
+      ],
+      "follows": [
+        "jj3e07-remains"
+      ]
+    },
+    {
+      "id": "jj3e08-press-escape",
+      "type": "rescue",
+      "name": "Trish extracts Jessica from the press crowd",
+      "description": "Trish helps Jessica leave as reporters surround her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-agrochemical",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e08-mona"
+      ]
+    },
+    {
+      "id": "jj3e08-campaign",
+      "type": "communication",
+      "name": "Hogarth publicly opposes powered vigilantes",
+      "description": "Hogarth criticises Jessica and the masked woman in the press.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e08-demand"
+      ]
+    },
+    {
+      "id": "jj3e08-realisation",
+      "type": "discovery",
+      "name": "Jessica identifies Dorothy as a possible target",
+      "description": "Jessica realises Sallinger may be targeting her family rather than Mona.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-dorothy",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e08-mona"
+      ]
+    },
+    {
+      "id": "jj3e08-dorothy-death",
+      "type": "killing",
+      "name": "Sallinger kills Dorothy Walker",
+      "description": "Dorothy is murdered as part of Sallinger's campaign against Jessica; the killing precedes Trish's discovery.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "jj3-sallinger",
+        "jj-dorothy"
+      ],
+      "follows": [
+        "jj3e07-wrestling"
+      ]
+    },
+    {
+      "id": "jj3e08-body",
+      "type": "discovery",
+      "name": "Trish discovers Dorothy's body",
+      "description": "Trish finds her mother dead and becomes intent on revenge.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-dorothy"
+      ],
+      "follows": [
+        "jj3e08-dorothy-death"
+      ]
+    },
+    {
+      "id": "jj3e08-attack",
+      "type": "injury",
+      "name": "Trish attacks Sallinger",
+      "description": "Trish severely injures Sallinger in retaliation for her mother's death; Jessica intervenes in the continuing encounter.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-sallinger",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e08-body"
+      ]
+    }
+  ]
+}

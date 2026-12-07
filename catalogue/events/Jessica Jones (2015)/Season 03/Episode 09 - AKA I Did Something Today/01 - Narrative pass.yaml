@@ -1,0 +1,309 @@
+{
+  "events": [
+    {
+      "id": "jj3e09-intervention",
+      "type": "rescue",
+      "name": "Jessica prevents Trish from killing Sallinger",
+      "description": "Jessica restrains Trish and removes her from the apartment; this continues the confrontation begun in the preceding episode.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-sallinger-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e08-attack"
+      ]
+    },
+    {
+      "id": "jj3e09-grief",
+      "type": "encounter",
+      "name": "Jessica comforts Trish",
+      "description": "The sisters retreat to the hotel as Trish grieves for Dorothy.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-stakeout",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj-dorothy"
+      ],
+      "follows": [
+        "jj3e09-intervention"
+      ]
+    },
+    {
+      "id": "jj3e09-reward",
+      "type": "offer",
+      "name": "Hogarth offers a reward for identifying the masked vigilante",
+      "description": "Hogarth announces a public reward for information identifying Jessica's companion.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e08-campaign"
+      ]
+    },
+    {
+      "id": "jj3e09-photo",
+      "type": "disclosure",
+      "name": "Sallinger sends Jessica photographic evidence",
+      "description": "The image establishes that Sallinger can identify Trish as his attacker.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj3-sallinger",
+        "jj-jessica",
+        "jj-trish",
+        "jj3-attack-photo"
+      ],
+      "follows": [
+        "jj3e09-intervention"
+      ]
+    },
+    {
+      "id": "jj3e09-ultimatum",
+      "type": "coercion",
+      "name": "Sallinger demands destruction of the forensic evidence",
+      "description": "Jessica meets the injured Sallinger at hospital and he threatens to expose Trish unless the evidence is destroyed.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger",
+        "jj-trish",
+        "jj3-attack-photo",
+        "jj3-nathan-evidence"
+      ],
+      "follows": [
+        "jj3e09-photo"
+      ]
+    },
+    {
+      "id": "jj3e09-choice",
+      "type": "discussion",
+      "name": "Jessica and Trish disagree over Sallinger's ultimatum",
+      "description": "Trish is prepared to face prosecution rather than allow Sallinger to evade justice.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e09-ultimatum"
+      ]
+    },
+    {
+      "id": "jj3e09-nussbaumer",
+      "type": "coercion",
+      "name": "Jessica and Erik pressure Nussbaumer",
+      "description": "They seek the corrupt officer's assistance in accessing the forensic laboratory.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e09-ultimatum"
+      ]
+    },
+    {
+      "id": "jj3e09-laurent",
+      "type": "request",
+      "name": "Laurent asks Hogarth to help Kith",
+      "description": "He seeks assistance with legal action connected to Peter's misconduct.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-laurent",
+        "jj-jeri",
+        "jj3-kith",
+        "jj3-patseras"
+      ]
+    },
+    {
+      "id": "jj3e09-confession",
+      "type": "disclosure",
+      "name": "Hogarth admits her role in exposing Peter",
+      "description": "Hogarth explains her actions and offers Kith assistance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj3-kith",
+        "jj3-peter"
+      ],
+      "follows": [
+        "jj3e09-laurent"
+      ]
+    },
+    {
+      "id": "jj3e09-accept",
+      "type": "agreement",
+      "name": "Kith accepts Hogarth's legal help",
+      "description": "Kith provides financial records so Hogarth can assist her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj3-kith",
+        "jj-jeri"
+      ],
+      "follows": [
+        "jj3e09-confession"
+      ]
+    },
+    {
+      "id": "jj3e09-quit",
+      "type": "resignation",
+      "name": "Malcolm resigns from Hogarth's firm",
+      "description": "Malcolm supplies the unedited recording and refuses to continue protecting Sallinger.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jeri",
+        "jj3-zaya",
+        "jj2-hogarth-associates",
+        "jj3-security-footage"
+      ],
+      "follows": [
+        "jj3e08-edited"
+      ]
+    },
+    {
+      "id": "jj3e09-identity",
+      "type": "discovery",
+      "name": "Hogarth identifies Trish in the recording",
+      "description": "A reflection in the original security recording reveals the masked vigilante's identity.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-trish",
+        "jj3-security-footage"
+      ],
+      "follows": [
+        "jj3e09-quit"
+      ]
+    },
+    {
+      "id": "jj3e09-evidence",
+      "type": "destruction",
+      "name": "Jessica destroys evidence from Nathan's remains",
+      "description": "Jessica enters the forensic laboratory and compromises the material linking Sallinger to Nathan's murder.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-crime-lab",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj3-nathan-evidence",
+        "jj2-costa"
+      ],
+      "follows": [
+        "jj3e09-nussbaumer"
+      ]
+    },
+    {
+      "id": "jj3e09-deal",
+      "type": "communication",
+      "name": "Jessica informs Sallinger she has complied",
+      "description": "Jessica tells Sallinger that she has destroyed the evidence, fulfilling his demand.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e09-evidence"
+      ]
+    },
+    {
+      "id": "jj3e09-break",
+      "type": "encounter",
+      "name": "Trish rejects Jessica's decision",
+      "description": "Trish is angry that Jessica sacrificed evidence against Sallinger to protect her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-sallinger"
+      ],
+      "follows": [
+        "jj3e09-deal"
+      ]
+    },
+    {
+      "id": "jj3e09-leave",
+      "type": "disclosure",
+      "name": "Costa tells Jessica he has been placed on leave",
+      "description": "Costa reports the evidence loss and its professional consequences.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj2-costa",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e09-evidence"
+      ]
+    },
+    {
+      "id": "jj3e09-death-discovery",
+      "type": "investigation",
+      "name": "Police investigate Nussbaumer's death",
+      "description": "Investigators approach Jessica as a suspect in the officer's killing; the actual killing will be catalogued with its later depiction.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-nussbaumer"
+      ],
+      "follows": [
+        "jj3e09-nussbaumer"
+      ]
+    }
+  ]
+}

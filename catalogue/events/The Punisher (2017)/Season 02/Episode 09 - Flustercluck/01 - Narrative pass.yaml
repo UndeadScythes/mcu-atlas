@@ -1,0 +1,337 @@
+{
+  "events": [
+    {
+      "id": "pun2e09-return",
+      "type": "arrival",
+      "name": "Castle returns to the trailer",
+      "description": "After visiting his family's graves, Castle explains that he intends to finish both conflicts.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun-curtis",
+        "pun-madani"
+      ],
+      "follows": [
+        "pun2e08-graves"
+      ]
+    },
+    {
+      "id": "pun2e09-crime-spree",
+      "type": "criminal-activity",
+      "name": "Russo's expanded gang commits further robberies",
+      "description": "Russo's masked recruits obtain money and supplies through a series of crimes.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e08-expansion"
+      ]
+    },
+    {
+      "id": "pun2e09-future",
+      "type": "proposal",
+      "name": "Dumont proposes leaving New York",
+      "description": "Dumont proposes escaping with Russo, but he remains determined to understand Castle's hostility.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ]
+    },
+    {
+      "id": "pun2e09-bounty-order",
+      "type": "order",
+      "name": "Anderson Schultz orders a bounty",
+      "description": "Schultz directs Pilgrim to seek outside help in capturing Castle and Bendix.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-anderson",
+        "pun2-pilgrim",
+        "dba-frank-castle",
+        "pun2-amy"
+      ]
+    },
+    {
+      "id": "pun2e09-david",
+      "type": "encounter",
+      "name": "Anderson urges his son to leave the city",
+      "description": "Anderson advises David to go away temporarily while the crisis continues.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-anderson",
+        "pun2-david"
+      ]
+    },
+    {
+      "id": "pun2e09-bounty",
+      "type": "offer",
+      "name": "Pilgrim circulates a bounty on Castle and Bendix",
+      "description": "Pilgrim offers a five-million-dollar reward through his former criminal contacts.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-pilgrim-former-gang"
+      ],
+      "follows": [
+        "pun2e09-bounty-order"
+      ]
+    },
+    {
+      "id": "pun2e09-veterans",
+      "type": "request",
+      "name": "Hoyle seeks help from his support group",
+      "description": "Hoyle asks veterans he trusts to help locate Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-curtis",
+        "pun-russo",
+        "pun2-gang"
+      ]
+    },
+    {
+      "id": "pun2e09-departure",
+      "type": "journey",
+      "name": "Bendix leaves the trailer",
+      "description": "Frustrated with waiting, Bendix goes to Shantel seeking a way out of New York.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-shantel-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun2-shantel"
+      ],
+      "follows": [
+        "pun2e09-veterans"
+      ]
+    },
+    {
+      "id": "pun2e09-valhalla",
+      "type": "discovery",
+      "name": "Castle discovers the gang's new hideout",
+      "description": "Castle obtains information connecting Russo's group to the Valhalla warehouse in Queens.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo",
+        "pun2-gang",
+        "pun2-valhalla"
+      ]
+    },
+    {
+      "id": "pun2e09-bounty-discovery",
+      "type": "discovery",
+      "name": "Castle learns of the bounty",
+      "description": "Castle encounters people seeking the reward and learns that both he and Bendix are targets.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e09-bounty"
+      ]
+    },
+    {
+      "id": "pun2e09-betrayal",
+      "type": "betrayal",
+      "name": "Shantel betrays Bendix",
+      "description": "Shantel contacts people seeking the bounty while Bendix is at her apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-shantel-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-shantel",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e09-departure"
+      ]
+    },
+    {
+      "id": "pun2e09-warning",
+      "type": "communication",
+      "name": "Castle warns Bendix about the bounty",
+      "description": "Castle reaches Bendix by phone and she provides her whereabouts.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e09-bounty-discovery"
+      ]
+    },
+    {
+      "id": "pun2e09-rescue",
+      "type": "rescue",
+      "name": "Castle intervenes to protect Bendix",
+      "description": "Castle reaches the building as the bounty seekers try to capture Bendix.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-shantel-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e09-warning"
+      ]
+    },
+    {
+      "id": "pun2e09-defence",
+      "type": "self-defence",
+      "name": "Bendix defends herself against an attacker",
+      "description": "Bendix uses the skills Castle taught her; Castle subsequently kills the wounded attacker.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-shantel-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e09-rescue"
+      ]
+    },
+    {
+      "id": "pun2e09-return-trailer",
+      "type": "journey",
+      "name": "Castle takes Bendix back to the trailer",
+      "description": "Castle reassures Bendix and promises to help her start a new life after resolving their situation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e09-defence"
+      ]
+    },
+    {
+      "id": "pun2e09-intrusion",
+      "type": "intrusion",
+      "name": "Russo enters Madani's apartment",
+      "description": "Russo waits for Madani to return so he can question her about Castle.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun2e09-account",
+      "type": "disclosure",
+      "name": "Madani explains Castle's motive to Russo",
+      "description": "Madani recounts Russo's complicity in the deaths of Castle's family and Castle's decision to leave Russo alive with his injuries.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-russo",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e09-intrusion"
+      ]
+    },
+    {
+      "id": "pun2e09-reaction",
+      "type": "disclosure",
+      "name": "Russo tells Dumont what he learned",
+      "description": "Russo returns to Dumont and expresses his reaction to Madani's account.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e09-account"
+      ]
+    },
+    {
+      "id": "pun2e09-invitation",
+      "type": "communication",
+      "name": "Dumont invites Madani to visit",
+      "description": "After learning of Russo's confrontation with Madani, Dumont contacts Madani and proposes a meeting.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-dumont",
+        "pun-madani",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e09-reaction"
+      ]
+    },
+    {
+      "id": "pun2e09-old-gang",
+      "type": "encounter",
+      "name": "Pilgrim confronts his former criminal associates",
+      "description": "Former associates demand the money they claim Pilgrim took years earlier; Pilgrim describes his departure from that life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-pilgrim-former-gang"
+      ],
+      "follows": [
+        "pun2e09-bounty"
+      ]
+    }
+  ]
+}

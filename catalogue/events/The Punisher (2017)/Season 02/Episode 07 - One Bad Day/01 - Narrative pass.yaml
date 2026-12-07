@@ -1,0 +1,213 @@
+{
+  "events": [
+    {
+      "id": "pun2e07-coverup",
+      "type": "deception",
+      "name": "Madani gives the official account of the carousel incident",
+      "description": "During her hospital recovery Madani takes responsibility for Russo's injuries, omitting Castle at James's urging to protect the CIA and Castle's release.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-james",
+        "pun-cia",
+        "pun-russo",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun1e13-madani-injury"
+      ]
+    },
+    {
+      "id": "pun2e07-advice",
+      "type": "consultation",
+      "name": "Madani seeks advice from James",
+      "description": "Madani consults James about Castle's renewed pursuit of Russo; James advises her against intervening.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-james",
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e07-relationship",
+      "type": "discussion",
+      "name": "Russo discusses his recovery with Dumont",
+      "description": "Russo credits their relationship with easing his nightmares but resists remaining confined in her apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ]
+    },
+    {
+      "id": "pun2e07-rehearsal",
+      "type": "preparation",
+      "name": "Russo prepares his associates for a robbery",
+      "description": "Russo's recruits prepare for a robbery and agree to remain together beforehand.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-jake",
+        "pun2-gang"
+      ]
+    },
+    {
+      "id": "pun2e07-departure",
+      "type": "departure",
+      "name": "Nelson leaves the group",
+      "description": "Nelson leaves despite Russo's instruction to remain with the others.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-jake",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e07-rehearsal"
+      ]
+    },
+    {
+      "id": "pun2e07-capture",
+      "type": "detention",
+      "name": "Castle and Hoyle apprehend Nelson",
+      "description": "Castle and Hoyle take Nelson to his apartment to question him about Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis",
+        "pun2-jake",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e07-departure"
+      ]
+    },
+    {
+      "id": "pun2e07-interrogation",
+      "type": "interrogation",
+      "name": "Castle violently questions Nelson",
+      "description": "Madani intervenes when Castle injures Nelson while demanding Russo's location.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-madani",
+        "pun2-jake"
+      ],
+      "follows": [
+        "pun2e07-capture"
+      ]
+    },
+    {
+      "id": "pun2e07-address",
+      "type": "disclosure",
+      "name": "Nelson identifies Russo's hideout",
+      "description": "Hoyle persuades Nelson to reveal the location of the gang's warehouse.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-curtis",
+        "pun2-jake",
+        "dba-frank-castle",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e07-interrogation"
+      ]
+    },
+    {
+      "id": "pun2e07-police",
+      "type": "decision",
+      "name": "Madani decides to contact Mahoney",
+      "description": "Madani seeks a police response rather than relying on Castle to resolve the situation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e07-address"
+      ]
+    },
+    {
+      "id": "pun2e07-robbery",
+      "type": "robbery",
+      "name": "Russo's gang robs a payday loan business",
+      "description": "Russo and his associates take money from the business and depart.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-loan-office",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e07-rehearsal"
+      ]
+    },
+    {
+      "id": "pun2e07-confrontation",
+      "type": "encounter",
+      "name": "Castle confronts Russo's gang",
+      "description": "Castle and Hoyle intervene as the robbers leave. Russo recognises Castle's skull insignia from his recurring nightmares.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-loan-office",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis",
+        "pun-russo",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e07-robbery"
+      ]
+    },
+    {
+      "id": "pun2e07-pursuit",
+      "type": "pursuit",
+      "name": "Castle pursues the departing gang",
+      "description": "Russo's associates remove him from the confrontation and Castle follows.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e07-confrontation"
+      ]
+    }
+  ]
+}

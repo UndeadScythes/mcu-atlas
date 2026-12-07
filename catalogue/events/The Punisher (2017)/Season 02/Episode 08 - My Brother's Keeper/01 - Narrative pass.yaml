@@ -1,0 +1,266 @@
+{
+  "events": [
+    {
+      "id": "pun2e08-recognition",
+      "type": "discovery",
+      "name": "Russo identifies Castle as his assailant",
+      "description": "After recognising Castle's emblem, Russo confronts Castle and receives confirmation that Castle caused his facial injuries.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e07-pursuit"
+      ]
+    },
+    {
+      "id": "pun2e08-clash",
+      "type": "battle",
+      "name": "Russo and Castle renew their confrontation",
+      "description": "The pursuit turns into an armed confrontation involving both men and their associates.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "dba-frank-castle",
+        "pun-curtis",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e08-recognition"
+      ]
+    },
+    {
+      "id": "pun2e08-flight",
+      "type": "escape",
+      "name": "Russo's gang escapes the police",
+      "description": "Police intervention interrupts the confrontation and Russo leaves with his associates.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-gang",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e08-clash"
+      ]
+    },
+    {
+      "id": "pun2e08-mahoney",
+      "type": "escape",
+      "name": "Castle and Hoyle evade Mahoney",
+      "description": "Mahoney intercepts Castle but Hoyle assists Castle in escaping custody.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e08-flight"
+      ]
+    },
+    {
+      "id": "pun2e08-killings",
+      "type": "killing",
+      "name": "Russo kills dissenting associates",
+      "description": "Back with his group, Russo kills two associates during a dispute over the robbery proceeds.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e08-flight"
+      ]
+    },
+    {
+      "id": "pun2e08-return",
+      "type": "arrival",
+      "name": "Russo returns to Dumont",
+      "description": "Russo seeks reassurance from Dumont after learning Castle is responsible for his injuries.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e08-killings"
+      ]
+    },
+    {
+      "id": "pun2e08-accusation",
+      "type": "encounter",
+      "name": "Russo accuses Dumont of deceiving him",
+      "description": "Russo damages her apartment and threatens her, suspecting she concealed his history from him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e08-return"
+      ]
+    },
+    {
+      "id": "pun2e08-reassurance",
+      "type": "discussion",
+      "name": "Dumont expresses support for Russo",
+      "description": "Dumont professes affection and encourages Russo to make a choice about his future.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e08-accusation"
+      ]
+    },
+    {
+      "id": "pun2e08-expansion",
+      "type": "proposal",
+      "name": "Russo proposes expanding his gang",
+      "description": "Russo offers his remaining associates a choice between taking the proceeds and reinvesting in a larger group.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e08-killings"
+      ]
+    },
+    {
+      "id": "pun2e08-mahoney-question",
+      "type": "interrogation",
+      "name": "Mahoney confronts Madani",
+      "description": "Mahoney questions her links to Castle and his companion following the robbery.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-madani-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-mahoney",
+        "pun-madani",
+        "dba-frank-castle",
+        "pun-curtis"
+      ],
+      "follows": [
+        "pun2e08-mahoney"
+      ]
+    },
+    {
+      "id": "pun2e08-warehouse",
+      "type": "investigation",
+      "name": "Castle revisits the gang's former hideout",
+      "description": "Castle investigates the warehouse while police examine the scene.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis",
+        "pun2-gang"
+      ]
+    },
+    {
+      "id": "pun2e08-nelson",
+      "type": "interrogation",
+      "name": "Castle questions Nelson again",
+      "description": "Castle seeks Russo's new whereabouts; Hoyle intervenes and challenges Castle's behaviour.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis",
+        "pun2-jake",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e07-interrogation"
+      ]
+    },
+    {
+      "id": "pun2e08-amy",
+      "type": "encounter",
+      "name": "Castle reacts angrily to Bendix's practice",
+      "description": "Bendix tries to demonstrate her training and Castle responds with anger, distressing her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun-curtis"
+      ]
+    },
+    {
+      "id": "pun2e08-graves",
+      "type": "visit",
+      "name": "Castle visits his family's graves",
+      "description": "Castle retreats to the cemetery to reflect on his actions and his relationship with Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun-castle-grave",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e08-amy"
+      ]
+    },
+    {
+      "id": "pun2e08-trailer",
+      "type": "discussion",
+      "name": "Madani and Hoyle discuss their situation with Bendix",
+      "description": "They consider police pressure, Pilgrim's pursuit and Castle's behaviour while he is absent.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun-curtis",
+        "pun2-amy",
+        "dba-frank-castle",
+        "pun2-pilgrim",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e08-mahoney-question"
+      ]
+    }
+  ]
+}

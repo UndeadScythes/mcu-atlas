@@ -1,0 +1,276 @@
+{
+  "events": [
+    {
+      "id": "pun2e11-hospital",
+      "type": "journey",
+      "name": "Castle is taken to hospital",
+      "description": "Mahoney accompanies Castle for medical treatment following his arrest.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-hospital",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e10-arrest"
+      ]
+    },
+    {
+      "id": "pun2e11-hoyle",
+      "type": "disclosure",
+      "name": "Hoyle tells Bendix of Castle's arrest",
+      "description": "At the trailer Hoyle explains what happened and declines to continue fighting.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "pun-curtis",
+        "pun2-amy",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e10-arrest"
+      ]
+    },
+    {
+      "id": "pun2e11-karen",
+      "type": "encounter",
+      "name": "Page visits Castle in hospital",
+      "description": "Page attempts to help Castle despite his guilt and reluctance to leave.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-hospital",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e11-hospital"
+      ]
+    },
+    {
+      "id": "pun2e11-family-history",
+      "type": "disclosure",
+      "name": "Dumont recounts her childhood trauma",
+      "description": "Dumont tells Russo how her father's actions caused his death and her lasting injuries.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-dumont",
+        "pun-russo",
+        "pun2-dumont-father",
+        "pun2-dumont-mother"
+      ]
+    },
+    {
+      "id": "pun2e11-fall",
+      "type": "injury",
+      "name": "Dumont survives a childhood fall",
+      "description": "According to Dumont, her father took her with him when he fell from a window during a family dispute.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "pun2-dumont",
+        "pun2-dumont-father",
+        "pun2-dumont-mother"
+      ]
+    },
+    {
+      "id": "pun2e11-father-death",
+      "type": "death",
+      "name": "Dumont's father dies",
+      "description": "Dumont reports that her father did not survive the fall.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "pun2-dumont-father"
+      ],
+      "follows": [
+        "pun2e11-fall"
+      ]
+    },
+    {
+      "id": "pun2e11-rebecca-death",
+      "type": "death",
+      "name": "Rebecca Pilgrim dies",
+      "description": "Eliza later informs Pilgrim that his wife has died; the circumstances and exact time are not established here.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "pun2-rebecca"
+      ]
+    },
+    {
+      "id": "pun2e11-notification",
+      "type": "disclosure",
+      "name": "Eliza informs Pilgrim of Rebecca's death",
+      "description": "Eliza presses Pilgrim to continue his assignment despite his bereavement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-pilgrim-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun2-eliza",
+        "pun2-pilgrim",
+        "pun2-rebecca"
+      ],
+      "follows": [
+        "pun2e11-rebecca-death"
+      ]
+    },
+    {
+      "id": "pun2e11-amy-visit",
+      "type": "encounter",
+      "name": "Bendix joins Castle at the hospital",
+      "description": "Bendix disguises herself to enter the hospital, seeking to help Castle.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-hospital",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e11-hospital"
+      ]
+    },
+    {
+      "id": "pun2e11-call",
+      "type": "communication",
+      "name": "Russo taunts Castle by telephone",
+      "description": "Russo challenges Castle's belief in his own moral distinction after the warehouse confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-hospital",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "dba-frank-castle",
+        "pun-madani"
+      ],
+      "follows": [
+        "pun2e10-discovery"
+      ]
+    },
+    {
+      "id": "pun2e11-morgue",
+      "type": "investigation",
+      "name": "Page and Madani examine the Valhalla victims",
+      "description": "Forensic information contradicts Castle's belief that he killed the women in the warehouse confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-morgue",
+      "evidence": "observed",
+      "participants": [
+        "dba-karen",
+        "pun-madani",
+        "pun2-women"
+      ],
+      "follows": [
+        "pun2e10-discovery"
+      ]
+    },
+    {
+      "id": "pun2e11-murders",
+      "type": "killing",
+      "name": "Russo murders the Valhalla women",
+      "description": "A flashback establishes that Russo killed the women before Castle found their bodies, in furtherance of the deception.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-women"
+      ],
+      "follows": [
+        "pun2e10-plot"
+      ]
+    },
+    {
+      "id": "pun2e11-guard",
+      "type": "encounter",
+      "name": "A police guard attempts to kill Castle",
+      "description": "The guard seeks the bounty; Bendix and Madani intervene to protect Castle.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-hospital",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun-madani"
+      ]
+    },
+    {
+      "id": "pun2e11-truth",
+      "type": "disclosure",
+      "name": "Castle learns he was framed",
+      "description": "The investigation establishes that Russo was responsible, and Castle agrees to leave the hospital.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-hospital",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-karen",
+        "pun-madani",
+        "pun2-amy",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e11-morgue"
+      ]
+    },
+    {
+      "id": "pun2e11-exit",
+      "type": "escape",
+      "name": "Castle leaves the hospital",
+      "description": "Page and Madani assist Castle's escape while Bendix changes out of her disguise.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-hospital",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dba-karen",
+        "pun-madani",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e11-truth"
+      ]
+    },
+    {
+      "id": "pun2e11-recapture",
+      "type": "detention",
+      "name": "Mahoney intercepts Castle",
+      "description": "Mahoney apprehends Castle and takes him away in an ambulance.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-hospital",
+      "evidence": "observed",
+      "participants": [
+        "dd-mahoney",
+        "dba-frank-castle",
+        "pun2-ambulance"
+      ],
+      "follows": [
+        "pun2e11-exit"
+      ]
+    }
+  ]
+}

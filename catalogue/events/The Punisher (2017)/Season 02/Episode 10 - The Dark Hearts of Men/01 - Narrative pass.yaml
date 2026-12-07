@@ -1,0 +1,228 @@
+{
+  "events": [
+    {
+      "id": "pun2e10-initiation",
+      "type": "training",
+      "name": "Castle and Russo undergo Marine initiation",
+      "description": "A flashback depicts the two enduring a group initiation ritual and affirming their friendship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e10-conversation",
+      "type": "discussion",
+      "name": "Dumont questions Madani about Castle",
+      "description": "During their meeting Dumont learns that Castle distinguishes his actions from harm to innocent people.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-dumont",
+        "pun-madani",
+        "dba-frank-castle",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e09-invitation"
+      ]
+    },
+    {
+      "id": "pun2e10-plot",
+      "type": "planning",
+      "name": "Dumont and Russo plan to break Castle psychologically",
+      "description": "The information from Madani informs a plan to make Castle believe he has killed innocents.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-dumont",
+        "pun-russo",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e10-conversation"
+      ]
+    },
+    {
+      "id": "pun2e10-observation",
+      "type": "investigation",
+      "name": "Castle and Hoyle observe Valhalla",
+      "description": "The two assess Russo's headquarters and discuss their history with him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis",
+        "pun-russo",
+        "pun2-gang"
+      ]
+    },
+    {
+      "id": "pun2e10-gang-fight",
+      "type": "battle",
+      "name": "Pilgrim defeats his former associates",
+      "description": "Pilgrim survives the violent confrontation with his former gang.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-pilgrim-former-gang"
+      ],
+      "follows": [
+        "pun2e09-old-gang"
+      ]
+    },
+    {
+      "id": "pun2e10-relapse",
+      "type": "activity",
+      "name": "Pilgrim returns to his hotel in distress",
+      "description": "Following the confrontation he drinks and uses drugs, departing from his religious discipline.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-pilgrim-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e10-gang-fight"
+      ]
+    },
+    {
+      "id": "pun2e10-vision",
+      "type": "experience",
+      "name": "Pilgrim experiences a vision of Rebecca",
+      "description": "While distressed, Pilgrim experiences an image of Rebecca encouraging him to return home; this does not establish her physical presence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-pilgrim-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-rebecca"
+      ],
+      "follows": [
+        "pun2e10-relapse"
+      ]
+    },
+    {
+      "id": "pun2e10-warehouse",
+      "type": "encounter",
+      "name": "Castle enters the gang's headquarters",
+      "description": "Castle attempts to confront Russo while Hoyle assists from outside.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-curtis",
+        "pun2-gang",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e10-observation"
+      ]
+    },
+    {
+      "id": "pun2e10-ambush",
+      "type": "battle",
+      "name": "Russo's gang overwhelms Castle",
+      "description": "The gang ambushes Castle and severely injures him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e10-warehouse"
+      ]
+    },
+    {
+      "id": "pun2e10-hoyle",
+      "type": "injury",
+      "name": "Hoyle wounds one of Russo's men",
+      "description": "Hoyle's efforts to restrain the gang lead to a man's fatal injury despite his efforts to avoid killing.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "pun-curtis",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e10-warehouse"
+      ]
+    },
+    {
+      "id": "pun2e10-counterattack",
+      "type": "battle",
+      "name": "Castle fights back against Russo's gang",
+      "description": "Castle survives and pursues Russo within the warehouse.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo",
+        "pun2-gang"
+      ],
+      "follows": [
+        "pun2e10-ambush"
+      ]
+    },
+    {
+      "id": "pun2e10-discovery",
+      "type": "discovery",
+      "name": "Castle finds the murdered women",
+      "description": "Castle discovers the bodies and believes he caused their deaths; the later investigation establishes that Russo killed them.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-women"
+      ],
+      "follows": [
+        "pun2e10-counterattack",
+        "pun2e11-murders"
+      ]
+    },
+    {
+      "id": "pun2e10-arrest",
+      "type": "arrest",
+      "name": "Police take Castle into custody",
+      "description": "Castle is overwhelmed by his belief that he harmed innocent people and does not resist arrest.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-valhalla",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e10-discovery"
+      ]
+    }
+  ]
+}

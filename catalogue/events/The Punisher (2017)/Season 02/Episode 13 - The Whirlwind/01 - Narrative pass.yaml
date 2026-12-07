@@ -1,0 +1,448 @@
+{
+  "events": [
+    {
+      "id": "pun2e13-fight",
+      "type": "encounter",
+      "name": "Russo attacks Madani",
+      "description": "Russo confronts Madani following Dumont's fall; both are injured and Madani loses consciousness.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-madani"
+      ],
+      "follows": [
+        "pun2e12-arrival"
+      ]
+    },
+    {
+      "id": "pun2e13-recovery",
+      "type": "rescue",
+      "name": "Mahoney finds Madani",
+      "description": "Mahoney arrives following the confrontation; Russo has fled.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "dd-mahoney",
+        "pun-madani"
+      ],
+      "follows": [
+        "pun2e13-fight"
+      ]
+    },
+    {
+      "id": "pun2e13-dumont-care",
+      "type": "treatment",
+      "name": "Dumont receives medical treatment",
+      "description": "Dumont survives her fall and is taken to hospital.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e12-fall"
+      ]
+    },
+    {
+      "id": "pun2e13-sons",
+      "type": "coercion",
+      "name": "The Schultzes use Pilgrim's sons as leverage",
+      "description": "The Schultzes threaten the boys' safety unless Pilgrim secures David's return.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-schultz-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-anderson",
+        "pun2-eliza",
+        "pun2-pilgrim",
+        "pun2-lemuel",
+        "pun2-pilgrim-son",
+        "pun2-david"
+      ]
+    },
+    {
+      "id": "pun2e13-exchange",
+      "type": "agreement",
+      "name": "Castle proposes exchanging David for Bendix",
+      "description": "Castle demands Bendix's return in negotiations with the Schultzes, who relay the demand to Pilgrim.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-david",
+        "pun2-amy",
+        "pun2-anderson",
+        "pun2-eliza",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e12-call"
+      ]
+    },
+    {
+      "id": "pun2e13-amy-call",
+      "type": "communication",
+      "name": "Bendix contacts Castle from the hotel",
+      "description": "Bendix reports Pilgrim's whereabouts and asks Castle for help.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-pilgrim-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "dba-frank-castle",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e12-hotel"
+      ]
+    },
+    {
+      "id": "pun2e13-hotel-fight",
+      "type": "encounter",
+      "name": "Castle confronts Pilgrim at the hotel",
+      "description": "The confrontation ends with Pilgrim holding Bendix hostage.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-pilgrim-hotel",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-pilgrim",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e13-amy-call"
+      ]
+    },
+    {
+      "id": "pun2e13-handover",
+      "type": "release",
+      "name": "Hoyle hands David over to Mahoney",
+      "description": "Hoyle arranges David's release into police protection while Castle is away.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-curtis",
+        "pun2-david",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e12-david"
+      ]
+    },
+    {
+      "id": "pun2e13-exchange-arrival",
+      "type": "encounter",
+      "name": "Pilgrim brings Bendix to the trailer",
+      "description": "Castle agrees to meet Pilgrim, although David has already been released.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-pilgrim",
+        "pun2-amy",
+        "pun2-david"
+      ],
+      "follows": [
+        "pun2e13-hotel-fight"
+      ]
+    },
+    {
+      "id": "pun2e13-amy-release",
+      "type": "release",
+      "name": "Pilgrim releases Bendix",
+      "description": "Castle persuades Pilgrim to let Bendix go before their confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-pilgrim",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e13-exchange-arrival"
+      ]
+    },
+    {
+      "id": "pun2e13-duel",
+      "type": "battle",
+      "name": "Castle defeats Pilgrim",
+      "description": "The two fight until Castle overpowers Pilgrim.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e13-amy-release"
+      ]
+    },
+    {
+      "id": "pun2e13-mercy",
+      "type": "decision",
+      "name": "Castle spares Pilgrim",
+      "description": "Pilgrim asks Castle to protect his sons from the Schultzes; Castle leaves him alive.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-pilgrim",
+        "pun2-lemuel",
+        "pun2-pilgrim-son"
+      ],
+      "follows": [
+        "pun2e13-duel"
+      ]
+    },
+    {
+      "id": "pun2e13-doctor",
+      "type": "treatment",
+      "name": "Russo seeks medical help",
+      "description": "Severely wounded, Russo pays an unlicensed practitioner for treatment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-doctor"
+      ],
+      "follows": [
+        "pun2e13-fight"
+      ]
+    },
+    {
+      "id": "pun2e13-abandonment",
+      "type": "theft",
+      "name": "The practitioner abandons Russo and takes his money",
+      "description": "Russo is left without completed treatment and subsequently regains consciousness.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-doctor"
+      ],
+      "follows": [
+        "pun2e13-doctor"
+      ]
+    },
+    {
+      "id": "pun2e13-call-hoyle",
+      "type": "communication",
+      "name": "Russo calls Hoyle from the support centre",
+      "description": "Russo asks Hoyle to accompany him as he believes he is dying.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-support-centre",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun-curtis"
+      ],
+      "follows": [
+        "pun2e13-abandonment"
+      ]
+    },
+    {
+      "id": "pun2e13-russo-death",
+      "type": "killing",
+      "name": "Castle kills Russo",
+      "description": "Castle arrives instead of Hoyle and ends their conflict by killing Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-support-centre",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e13-call-hoyle"
+      ]
+    },
+    {
+      "id": "pun2e13-cover",
+      "type": "agreement",
+      "name": "Mahoney, Madani and Hoyle agree on an account of Russo's death",
+      "description": "They agree to an account that omits Castle's involvement.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-support-centre",
+      "evidence": "observed",
+      "participants": [
+        "dd-mahoney",
+        "pun-madani",
+        "pun-curtis",
+        "pun-russo",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e13-russo-death"
+      ]
+    },
+    {
+      "id": "pun2e13-schultz",
+      "type": "encounter",
+      "name": "Castle and Bendix confront the Schultzes",
+      "description": "Castle demands an end to the campaign and protection for Pilgrim's children.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-schultz-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-anderson",
+        "pun2-eliza",
+        "pun2-lemuel",
+        "pun2-pilgrim-son"
+      ],
+      "follows": [
+        "pun2e13-mercy"
+      ]
+    },
+    {
+      "id": "pun2e13-eliza",
+      "type": "killing",
+      "name": "Castle kills Eliza Schultz",
+      "description": "Eliza attacks Bendix during the confrontation and Castle kills her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-schultz-home",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy",
+        "pun2-eliza"
+      ],
+      "follows": [
+        "pun2e13-schultz"
+      ]
+    },
+    {
+      "id": "pun2e13-anderson",
+      "type": "death",
+      "name": "Anderson Schultz dies",
+      "description": "Castle threatens to expose the family's actions unless Anderson takes responsibility; Anderson dies by suicide.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-schultz-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-anderson",
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e13-eliza"
+      ]
+    },
+    {
+      "id": "pun2e13-reunion",
+      "type": "reunion",
+      "name": "Pilgrim reunites with his sons",
+      "description": "The children are returned to their father following the confrontation.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-schultz-home",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun2-lemuel",
+        "pun2-pilgrim-son"
+      ],
+      "follows": [
+        "pun2e13-anderson"
+      ]
+    },
+    {
+      "id": "pun2e13-farewell",
+      "type": "departure",
+      "name": "Castle sends Bendix to Florida",
+      "description": "Castle gives Bendix money and arranges an opportunity for her to learn diving, supporting her ambition of a new life.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-amy"
+      ],
+      "follows": [
+        "pun2e13-reunion"
+      ]
+    },
+    {
+      "id": "pun2e13-cia",
+      "type": "employment",
+      "name": "Madani joins the CIA",
+      "description": "By the epilogue Madani reports that she has joined the agency; exact appointment date is unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "pun-madani",
+        "pun-cia"
+      ]
+    },
+    {
+      "id": "pun2e13-offer",
+      "type": "offer",
+      "name": "Madani offers Castle work with the CIA",
+      "description": "Three months after the main narrative, Madani contacts Castle about working for her; Castle declines.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "dba-frank-castle",
+        "pun-cia"
+      ],
+      "follows": [
+        "pun2e13-cia",
+        "pun2e13-farewell"
+      ]
+    },
+    {
+      "id": "pun2e13-punisher",
+      "type": "encounter",
+      "name": "Castle confronts rival criminal gangs",
+      "description": "In the three-months-later epilogue Castle continues acting independently as the Punisher.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle"
+      ],
+      "follows": [
+        "pun2e13-farewell"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "events": [
+    {
+      "id": "pun2e12-attack",
+      "type": "encounter",
+      "name": "Pilgrim attacks Mahoney's ambulance",
+      "description": "Pilgrim intercepts the vehicle transporting Castle and causes it to crash.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "dd-mahoney",
+        "dba-frank-castle",
+        "pun2-ambulance"
+      ],
+      "follows": [
+        "pun2e11-recapture"
+      ]
+    },
+    {
+      "id": "pun2e12-intervention",
+      "type": "encounter",
+      "name": "Madani intervenes at the wreck",
+      "description": "Madani confronts Pilgrim, who escapes with her car.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e12-attack"
+      ]
+    },
+    {
+      "id": "pun2e12-rescue",
+      "type": "rescue",
+      "name": "Castle saves Mahoney from the wreckage",
+      "description": "Castle frees Mahoney before the ambulance is consumed by fire.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd-mahoney",
+        "pun2-ambulance"
+      ],
+      "follows": [
+        "pun2e12-attack"
+      ]
+    },
+    {
+      "id": "pun2e12-release",
+      "type": "release",
+      "name": "Mahoney lets Castle leave",
+      "description": "After Castle saves him, Mahoney does not return him to custody.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "dd-mahoney"
+      ],
+      "follows": [
+        "pun2e12-rescue"
+      ]
+    },
+    {
+      "id": "pun2e12-trailer",
+      "type": "encounter",
+      "name": "Pilgrim confronts Hoyle at the trailer",
+      "description": "Pilgrim finds the hideout using Madani's car and demands information about Castle and Bendix.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "pun2-pilgrim",
+        "pun-curtis"
+      ],
+      "follows": [
+        "pun2e12-intervention"
+      ]
+    },
+    {
+      "id": "pun2e12-amy",
+      "type": "escape",
+      "name": "Bendix escapes Pilgrim at the trailer",
+      "description": "Hoyle resists Pilgrim, allowing Bendix to conceal herself in the departing car.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun-curtis",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e12-trailer"
+      ]
+    },
+    {
+      "id": "pun2e12-hotel",
+      "type": "journey",
+      "name": "Bendix follows Pilgrim to his hotel",
+      "description": "Bendix emerges from concealment and follows Pilgrim into the hotel.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-pilgrim-hotel",
+      "evidence": "observed",
+      "participants": [
+        "pun2-amy",
+        "pun2-pilgrim"
+      ],
+      "follows": [
+        "pun2e12-amy"
+      ]
+    },
+    {
+      "id": "pun2e12-david",
+      "type": "abduction",
+      "name": "Castle takes David Schultz to the trailer",
+      "description": "Castle apprehends David to discover who ordered the killings.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-david"
+      ],
+      "follows": [
+        "pun2e12-release"
+      ]
+    },
+    {
+      "id": "pun2e12-disclosure",
+      "type": "disclosure",
+      "name": "David denies knowledge of his parents' actions",
+      "description": "Castle confronts David with the photographs; David says he was unaware of the campaign.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-david",
+        "pun2-film",
+        "pun2-anderson",
+        "pun2-eliza"
+      ],
+      "follows": [
+        "pun2e12-david"
+      ]
+    },
+    {
+      "id": "pun2e12-call",
+      "type": "communication",
+      "name": "Castle contacts the Schultzes",
+      "description": "Castle uses David's phone to contact his parents.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-trailer",
+      "evidence": "observed",
+      "participants": [
+        "dba-frank-castle",
+        "pun2-david",
+        "pun2-anderson",
+        "pun2-eliza"
+      ],
+      "follows": [
+        "pun2e12-disclosure"
+      ]
+    },
+    {
+      "id": "pun2e12-suspicion",
+      "type": "discovery",
+      "name": "Madani becomes suspicious of Dumont",
+      "description": "A conversation with Dumont recalls Russo's taunts and alerts Madani to their possible collaboration.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun2-dumont",
+        "pun-russo"
+      ]
+    },
+    {
+      "id": "pun2e12-dispersal",
+      "type": "order",
+      "name": "Russo instructs his remaining associates to leave",
+      "description": "Russo distributes false travel documents and the proceeds, planning to depart with Dumont.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-gang",
+        "pun2-dumont"
+      ]
+    },
+    {
+      "id": "pun2e12-proof",
+      "type": "discovery",
+      "name": "Madani finds evidence of Russo's presence",
+      "description": "Madani visits Dumont and discovers material connecting the apartment to Russo.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun2-dumont",
+        "pun-russo"
+      ],
+      "follows": [
+        "pun2e12-suspicion"
+      ]
+    },
+    {
+      "id": "pun2e12-fall",
+      "type": "injury",
+      "name": "Dumont falls from her apartment window",
+      "description": "A confrontation with Madani ends with Dumont falling to the street and sustaining serious injuries.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-madani",
+        "pun2-dumont"
+      ],
+      "follows": [
+        "pun2e12-proof"
+      ]
+    },
+    {
+      "id": "pun2e12-arrival",
+      "type": "discovery",
+      "name": "Russo finds Dumont injured",
+      "description": "Returning to the apartment, Russo discovers Dumont and sees Madani above.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "pun2-dumont-home",
+      "evidence": "observed",
+      "participants": [
+        "pun-russo",
+        "pun2-dumont",
+        "pun-madani"
+      ],
+      "follows": [
+        "pun2e12-fall"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "events": [
+    {
+      "id": "wi1e05-return",
+      "type": "arrival",
+      "name": "Heimdall sends Banner to Earth",
+      "description": "Banner arrives at the Sanctum after the attack on the Asgardians.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-heimdall",
+        "wi-zombie-bruce"
+      ],
+      "follows": [
+        "wi1e05-outbreak"
+      ]
+    },
+    {
+      "id": "wi1e05-attack",
+      "type": "encounter",
+      "name": "Maw and Obsidian confront Banner",
+      "description": "The two arrive seeking the Time Stone while Banner cannot transform.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-ny",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-bruce",
+        "wi-zombie-maw",
+        "wi-zombie-cull"
+      ]
+    },
+    {
+      "id": "wi1e05-infected-heroes",
+      "type": "battle",
+      "name": "Infected heroes attack Thanos's emissaries",
+      "description": "Stark, Strange and Wong overpower the visitors and turn on Banner.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-ny",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-tony",
+        "wi-zombie-strange",
+        "wi-zombie-wong",
+        "wi-zombie-maw",
+        "wi-zombie-cull",
+        "wi-zombie-bruce"
+      ],
+      "follows": [
+        "wi1e05-attack"
+      ]
+    },
+    {
+      "id": "wi1e05-rescue",
+      "type": "rescue",
+      "name": "Hope and Parker rescue Banner",
+      "description": "The Cloak assists Banner before Hope's intervention and Parker takes him to safety.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-ny",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-bruce",
+        "wi-zombie-cloak",
+        "wi-zombie-hope",
+        "wi-zombie-peter"
+      ],
+      "follows": [
+        "wi1e05-infected-heroes"
+      ]
+    },
+    {
+      "id": "wi1e05-janet-infection",
+      "type": "infection",
+      "name": "Janet contracts the quantum virus",
+      "description": "The Watcher's account identifies Janet as infected before Hank's rescue attempt.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-zombie-janet",
+        "wi-zombie-virus"
+      ]
+    },
+    {
+      "id": "wi1e05-hank-infection",
+      "type": "infection",
+      "name": "Janet infects Hank",
+      "description": "Hank encounters the infected Janet while rescuing her.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-janet",
+        "wi-zombie-hank",
+        "wi-zombie-virus"
+      ],
+      "follows": [
+        "wi1e05-janet-infection"
+      ]
+    },
+    {
+      "id": "wi1e05-outbreak",
+      "type": "infection",
+      "name": "The infection spreads on Earth",
+      "description": "Hank and Janet return and transmit the infection, including to Lang.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-janet",
+        "wi-zombie-hank",
+        "wi-zombie-scott",
+        "wi-zombie-virus"
+      ],
+      "follows": [
+        "wi1e05-hank-infection"
+      ]
+    },
+    {
+      "id": "wi1e05-avengers-infection",
+      "type": "infection",
+      "name": "Avengers become infected while responding",
+      "description": "The attempt to contain the outbreak instead introduces infected people with enhanced abilities.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-steve",
+        "wi-zombie-tony",
+        "wi-zombie-clint",
+        "wi-zombie-virus"
+      ],
+      "follows": [
+        "wi1e05-outbreak"
+      ]
+    },
+    {
+      "id": "wi1e05-orientation",
+      "type": "activity",
+      "name": "Parker presents his survival guide",
+      "description": "Parker's video introduces the surviving group and their precautions.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-ny",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-peter",
+        "wi-zombie-happy",
+        "wi-zombie-kurt",
+        "wi-zombie-bucky",
+        "wi-zombie-sharon",
+        "wi-zombie-hope"
+      ]
+    },
+    {
+      "id": "wi1e05-beacon",
+      "type": "communication",
+      "name": "Survivors receive a signal about a potential cure",
+      "description": "The group identifies Camp Lehigh as the source and decides to investigate.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-ny",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-okoye",
+        "wi-zombie-hope",
+        "wi-zombie-bruce",
+        "wi-zombie-peter",
+        "wi-zombie-vision"
+      ]
+    },
+    {
+      "id": "wi1e05-station",
+      "type": "arrival",
+      "name": "Survivors reach the railway station",
+      "description": "They attempt to prepare a train to travel to New Jersey.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-station",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-peter",
+        "wi-zombie-bruce",
+        "wi-zombie-bucky",
+        "wi-zombie-hope",
+        "wi-zombie-sharon",
+        "wi-zombie-okoye",
+        "wi-zombie-happy",
+        "wi-zombie-kurt",
+        "wi-zombie-train"
+      ],
+      "follows": [
+        "wi1e05-beacon"
+      ]
+    },
+    {
+      "id": "wi1e05-station-battle",
+      "type": "battle",
+      "name": "Infected Barton and Wilson attack the survivors",
+      "description": "The group defends itself while preparing to leave.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-station",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-clint",
+        "wi-zombie-sam",
+        "wi-zombie-happy",
+        "wi-zombie-sharon",
+        "wi-zombie-bucky",
+        "wi-zombie-okoye"
+      ],
+      "follows": [
+        "wi1e05-station"
+      ]
+    },
+    {
+      "id": "wi1e05-happy-infection",
+      "type": "infection",
+      "name": "Hogan becomes infected",
+      "description": "Hogan succumbs to the attackers and Sharon stops him from attacking the group.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-station",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-happy",
+        "wi-zombie-sharon",
+        "wi-zombie-virus"
+      ],
+      "follows": [
+        "wi1e05-station-battle"
+      ]
+    },
+    {
+      "id": "wi1e05-sam-defeat",
+      "type": "battle",
+      "name": "Okoye defeats infected Wilson",
+      "description": "Wilson is incapacitated during the station encounter.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-station",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-okoye",
+        "wi-zombie-sam"
+      ],
+      "follows": [
+        "wi1e05-station-battle"
+      ]
+    },
+    {
+      "id": "wi1e05-depart",
+      "type": "journey",
+      "name": "Survivors depart aboard the train",
+      "description": "Parker and the Cloak assist the group's escape.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-station",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-peter",
+        "wi-zombie-cloak",
+        "wi-zombie-bruce",
+        "wi-zombie-bucky",
+        "wi-zombie-hope",
+        "wi-zombie-sharon",
+        "wi-zombie-okoye",
+        "wi-zombie-kurt",
+        "wi-zombie-train"
+      ],
+      "follows": [
+        "wi1e05-station-battle"
+      ]
+    },
+    {
+      "id": "wi1e05-sharon-infection",
+      "type": "infection",
+      "name": "Infected Rogers attacks Sharon",
+      "description": "Sharon is infected aboard the train.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-steve",
+        "wi-zombie-sharon",
+        "wi-zombie-virus"
+      ],
+      "follows": [
+        "wi1e05-depart"
+      ]
+    },
+    {
+      "id": "wi1e05-steve-defeat",
+      "type": "battle",
+      "name": "Barnes defeats infected Rogers",
+      "description": "Barnes stops Rogers and obtains his shield.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-bucky",
+        "wi-zombie-steve",
+        "wi-zombie-shield"
+      ],
+      "follows": [
+        "wi1e05-sharon-infection"
+      ]
+    },
+    {
+      "id": "wi1e05-sharon-defeat",
+      "type": "battle",
+      "name": "Hope defeats infected Sharon",
+      "description": "Hope stops Sharon but is exposed to infection in the encounter.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-hope",
+        "wi-zombie-sharon"
+      ],
+      "follows": [
+        "wi1e05-sharon-infection"
+      ]
+    },
+    {
+      "id": "wi1e05-hope-infection",
+      "type": "infection",
+      "name": "Hope discovers her injury",
+      "description": "The survivors recognise signs of infection but decide against ending Hope's life.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-hope",
+        "wi-zombie-bruce",
+        "wi-zombie-peter",
+        "wi-zombie-okoye",
+        "wi-zombie-virus"
+      ],
+      "follows": [
+        "wi1e05-sharon-defeat"
+      ]
+    },
+    {
+      "id": "wi1e05-train-stop",
+      "type": "breakdown",
+      "name": "The train runs out of fuel",
+      "description": "The survivors must travel the remaining distance on foot.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-train",
+        "wi-zombie-kurt",
+        "wi-zombie-hope",
+        "wi-zombie-peter"
+      ],
+      "follows": [
+        "wi1e05-depart"
+      ]
+    },
+    {
+      "id": "wi1e05-crossing",
+      "type": "rescue",
+      "name": "Hope carries the survivors to Camp Lehigh",
+      "description": "Hope enlarges herself and moves the others through the infected crowd before succumbing to infection.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-hope",
+        "wi-zombie-peter",
+        "wi-zombie-bruce",
+        "wi-zombie-bucky",
+        "wi-zombie-okoye",
+        "wi-zombie-kurt"
+      ],
+      "follows": [
+        "wi1e05-train-stop"
+      ]
+    },
+    {
+      "id": "wi1e05-vision",
+      "type": "encounter",
+      "name": "Vision welcomes the survivors",
+      "description": "The survivors find the infected crowd will not cross into the camp.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-vision",
+        "wi-zombie-peter",
+        "wi-zombie-bruce",
+        "wi-zombie-bucky",
+        "wi-zombie-okoye",
+        "wi-zombie-kurt"
+      ],
+      "follows": [
+        "wi1e05-crossing"
+      ]
+    },
+    {
+      "id": "wi1e05-lang-cure",
+      "type": "treatment",
+      "name": "Vision restores Lang's consciousness",
+      "description": "Vision uses Mind Stone energy to reverse the infection in Lang's surviving head; the treatment predates the group's arrival.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-vision",
+        "wi-zombie-scott",
+        "wi-zombie-mind",
+        "wi-zombie-jar",
+        "wi-zombie-virus"
+      ]
+    },
+    {
+      "id": "wi1e05-cure",
+      "type": "disclosure",
+      "name": "Vision demonstrates his research using Lang",
+      "description": "Vision describes his findings and the group proposes broadcasting the Stone's energy from Wakanda.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-vision",
+        "wi-zombie-scott",
+        "wi-zombie-mind",
+        "wi-zombie-bruce",
+        "wi-zombie-peter"
+      ],
+      "follows": [
+        "wi1e05-vision",
+        "wi1e05-lang-cure"
+      ]
+    },
+    {
+      "id": "wi1e05-tchalla",
+      "type": "discovery",
+      "name": "Barnes discovers T'Challa and infected Wanda",
+      "description": "Barnes finds the injured king and learns Vision has been feeding captives to Wanda.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-bucky",
+        "wi-zombie-tchalla",
+        "wi-zombie-wanda",
+        "wi-zombie-vision"
+      ],
+      "follows": [
+        "wi1e05-vision"
+      ]
+    },
+    {
+      "id": "wi1e05-confession",
+      "type": "disclosure",
+      "name": "Vision explains his actions",
+      "description": "Vision admits his efforts to cure Wanda failed and that he continued to supply her with victims.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-vision",
+        "wi-zombie-wanda",
+        "wi-zombie-tchalla",
+        "wi-zombie-bruce",
+        "wi-zombie-okoye"
+      ],
+      "follows": [
+        "wi1e05-tchalla"
+      ]
+    },
+    {
+      "id": "wi1e05-wanda-escape",
+      "type": "escape",
+      "name": "Wanda breaks free",
+      "description": "Wanda attacks the survivors and Vision helps them flee.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-wanda",
+        "wi-zombie-vision",
+        "wi-zombie-kurt",
+        "wi-zombie-okoye",
+        "wi-zombie-bucky"
+      ],
+      "follows": [
+        "wi1e05-confession"
+      ]
+    },
+    {
+      "id": "wi1e05-kurt-death",
+      "type": "killing",
+      "name": "Wanda kills Kurt",
+      "description": "Kurt is lost during Wanda's attack.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-wanda",
+        "wi-zombie-kurt"
+      ],
+      "follows": [
+        "wi1e05-wanda-escape"
+      ]
+    },
+    {
+      "id": "wi1e05-okoye-death",
+      "type": "killing",
+      "name": "Wanda kills Okoye",
+      "description": "Okoye is lost during the escape from the facility.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-wanda",
+        "wi-zombie-okoye"
+      ],
+      "follows": [
+        "wi1e05-wanda-escape"
+      ]
+    },
+    {
+      "id": "wi1e05-stone-removal",
+      "type": "decoupling",
+      "name": "Vision removes the Mind Stone",
+      "description": "Vision removes the Stone from his body to enable the survivors to use it.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-vision",
+        "wi-zombie-mind"
+      ],
+      "follows": [
+        "wi1e05-wanda-escape"
+      ]
+    },
+    {
+      "id": "wi1e05-vision-death",
+      "type": "death",
+      "name": "Vision dies following the removal",
+      "description": "Vision's removal of the Stone results in his death; no automatic lifecycle effect is implied.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-vision",
+        "wi-zombie-mind"
+      ],
+      "follows": [
+        "wi1e05-stone-removal"
+      ]
+    },
+    {
+      "id": "wi1e05-stone-recovery",
+      "type": "acquisition",
+      "name": "Banner retrieves the Mind Stone",
+      "description": "Banner takes the Stone as Wanda continues her attack.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-bruce",
+        "wi-zombie-mind"
+      ],
+      "follows": [
+        "wi1e05-stone-removal"
+      ]
+    },
+    {
+      "id": "wi1e05-bucky",
+      "type": "battle",
+      "name": "Wanda overpowers Barnes",
+      "description": "Wanda attacks Barnes after seeing Vision; Barnes is thrown away and his precise ultimate fate is left unconfirmed here.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-wanda",
+        "wi-zombie-bucky"
+      ],
+      "follows": [
+        "wi1e05-vision-death"
+      ]
+    },
+    {
+      "id": "wi1e05-hulk",
+      "type": "transformation",
+      "name": "Banner transforms to defend the survivors",
+      "description": "Banner becomes Hulk and confronts Wanda while the others prepare to leave.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-bruce",
+        "wi-zombie-wanda"
+      ],
+      "follows": [
+        "wi1e05-stone-recovery"
+      ]
+    },
+    {
+      "id": "wi1e05-jet",
+      "type": "journey",
+      "name": "Parker, Lang and T'Challa depart by Quadjet",
+      "description": "The surviving trio escapes with the Mind Stone.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-peter",
+        "wi-zombie-scott",
+        "wi-zombie-tchalla",
+        "wi-zombie-mind",
+        "wi-zombie-jet",
+        "wi-zombie-cloak"
+      ],
+      "follows": [
+        "wi1e05-hulk"
+      ]
+    },
+    {
+      "id": "wi1e05-hope-attack",
+      "type": "encounter",
+      "name": "Infected Hope attacks the departing aircraft",
+      "description": "The group evades Hope and continues toward Wakanda.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-lehigh",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-hope",
+        "wi-zombie-jet",
+        "wi-zombie-peter",
+        "wi-zombie-scott",
+        "wi-zombie-tchalla"
+      ],
+      "follows": [
+        "wi1e05-jet"
+      ]
+    },
+    {
+      "id": "wi1e05-thanos",
+      "type": "observation",
+      "name": "Infected Thanos holds five Infinity Stones in Wakanda",
+      "description": "The concluding scene reveals Thanos already infected and possessing a nearly complete gauntlet; acquisition circumstances remain unknown.",
+      "universe": "wi-zombies-universe",
+      "time": "unknown",
+      "location": "wi-zombie-wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-thanos",
+        "wi-zombie-gauntlet",
+        "wi-zombie-space",
+        "wi-zombie-power",
+        "wi-zombie-reality",
+        "wi-zombie-soul",
+        "wi-zombie-time"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "events": [
+    {
+      "id": "wi1e06-ambush",
+      "type": "encounter",
+      "name": "Ten Rings attackers ambush Stark's convoy",
+      "description": "Stark is endangered during his trip in Afghanistan.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-afghanistan",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-tony",
+        "wi-kill-tenrings"
+      ]
+    },
+    {
+      "id": "wi1e06-rescue",
+      "type": "rescue",
+      "name": "Stevens rescues Stark",
+      "description": "Stevens intervenes before Stark is injured or captured.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-afghanistan",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tony"
+      ],
+      "follows": [
+        "wi1e06-ambush"
+      ]
+    },
+    {
+      "id": "wi1e06-appointment",
+      "type": "employment",
+      "name": "Stark appoints Stevens as security chief",
+      "description": "Stark introduces Stevens at a press conference.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-tony",
+        "wi-kill-erik",
+        "wi-kill-happy",
+        "wi-kill-stark",
+        "wi-kill-everhart"
+      ],
+      "follows": [
+        "wi1e06-rescue"
+      ]
+    },
+    {
+      "id": "wi1e06-exposure",
+      "type": "disclosure",
+      "name": "Stevens exposes Stane's involvement",
+      "description": "Stevens presents evidence of Stane's role in the ambush.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-stane",
+        "wi-kill-tony"
+      ],
+      "follows": [
+        "wi1e06-appointment"
+      ]
+    },
+    {
+      "id": "wi1e06-stane-arrest",
+      "type": "arrest",
+      "name": "Authorities take Stane into custody",
+      "description": "Stane is removed following the disclosure.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-stane"
+      ],
+      "follows": [
+        "wi1e06-exposure"
+      ]
+    },
+    {
+      "id": "wi1e06-promotion",
+      "type": "promotion",
+      "name": "Stark promotes Stevens to chief operations officer",
+      "description": "Stevens gains a more influential position within the company.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-tony",
+        "wi-kill-erik",
+        "wi-kill-stark"
+      ],
+      "follows": [
+        "wi1e06-exposure"
+      ]
+    },
+    {
+      "id": "wi1e06-background",
+      "type": "investigation",
+      "name": "Potts seeks information about Stevens",
+      "description": "Rhodes describes Stevens's military background to Potts.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-pepper",
+        "wi-kill-rhodey",
+        "wi-kill-erik"
+      ],
+      "follows": [
+        "wi1e06-promotion"
+      ]
+    },
+    {
+      "id": "wi1e06-proposal",
+      "type": "proposal",
+      "name": "Stevens presents his combat drone concept",
+      "description": "Stark agrees to help develop Stevens's design.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tony",
+        "wi-kill-liberator"
+      ],
+      "follows": [
+        "wi1e06-promotion"
+      ]
+    },
+    {
+      "id": "wi1e06-prototype",
+      "type": "creation",
+      "name": "Stark and Stevens construct a Liberator prototype",
+      "description": "J.A.R.V.I.S. assists their development of the drone.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-tony",
+        "wi-kill-erik",
+        "wi-kill-jarvis",
+        "wi-kill-prototype",
+        "wi-kill-liberator"
+      ],
+      "follows": [
+        "wi1e06-proposal"
+      ]
+    },
+    {
+      "id": "wi1e06-ring",
+      "type": "transfer",
+      "name": "Stevens supplies his vibranium ring",
+      "description": "Stevens provides material that enables the prototype to operate.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tony",
+        "wi-kill-ring",
+        "wi-kill-prototype"
+      ],
+      "follows": [
+        "wi1e06-prototype"
+      ]
+    },
+    {
+      "id": "wi1e06-supply",
+      "type": "agreement",
+      "name": "Stevens proposes obtaining more vibranium from Klaue",
+      "description": "Stark arranges for Rhodes to negotiate the purchase.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tony",
+        "wi-kill-rhodey",
+        "wi-kill-klaue",
+        "wi-kill-vibranium"
+      ],
+      "follows": [
+        "wi1e06-ring"
+      ]
+    },
+    {
+      "id": "wi1e06-leak",
+      "type": "communication",
+      "name": "Klaue leaks information to Wakanda",
+      "description": "At Stevens's direction, information about the transaction reaches Wakanda.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-klaue",
+        "wi-kill-erik",
+        "wi-kill-tchalla"
+      ],
+      "follows": [
+        "wi1e06-supply"
+      ]
+    },
+    {
+      "id": "wi1e06-transaction",
+      "type": "encounter",
+      "name": "Rhodes meets Klaue to obtain vibranium",
+      "description": "Rhodes arrives to negotiate the purchase.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-rhodey",
+        "wi-kill-klaue",
+        "wi-kill-vibranium"
+      ],
+      "follows": [
+        "wi1e06-supply"
+      ]
+    },
+    {
+      "id": "wi1e06-tchalla-arrival",
+      "type": "encounter",
+      "name": "T'Challa intervenes in the transaction",
+      "description": "T'Challa arrives to prevent the illicit sale.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-tchalla",
+        "wi-kill-rhodey",
+        "wi-kill-klaue"
+      ],
+      "follows": [
+        "wi1e06-transaction"
+      ]
+    },
+    {
+      "id": "wi1e06-tchalla-death",
+      "type": "killing",
+      "name": "Stevens kills T'Challa",
+      "description": "Stevens attacks and kills his cousin during the transaction.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tchalla"
+      ],
+      "follows": [
+        "wi1e06-tchalla-arrival"
+      ]
+    },
+    {
+      "id": "wi1e06-rhodes-death",
+      "type": "killing",
+      "name": "Stevens kills Rhodes",
+      "description": "Stevens kills Rhodes and fabricates the appearance of a confrontation between the victims.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-rhodey"
+      ],
+      "follows": [
+        "wi1e06-tchalla-death"
+      ]
+    },
+    {
+      "id": "wi1e06-staging",
+      "type": "deception",
+      "name": "Stevens misrepresents the deaths",
+      "description": "Stevens arranges evidence to blame the deaths on mutual combat.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-warehouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tchalla",
+        "wi-kill-rhodey"
+      ],
+      "follows": [
+        "wi1e06-rhodes-death"
+      ]
+    },
+    {
+      "id": "wi1e06-discovery",
+      "type": "discovery",
+      "name": "Stark discovers Stevens's responsibility",
+      "description": "J.A.R.V.I.S. supplies evidence of the killings and Stark confronts Stevens.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-tony",
+        "wi-kill-erik",
+        "wi-kill-jarvis"
+      ],
+      "follows": [
+        "wi1e06-staging"
+      ]
+    },
+    {
+      "id": "wi1e06-confrontation",
+      "type": "battle",
+      "name": "Stark confronts Stevens with the prototype",
+      "description": "The confrontation escalates as Stark attempts to stop Stevens.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-tony",
+        "wi-kill-erik",
+        "wi-kill-prototype"
+      ],
+      "follows": [
+        "wi1e06-discovery"
+      ]
+    },
+    {
+      "id": "wi1e06-stark-death",
+      "type": "killing",
+      "name": "Stevens kills Stark",
+      "description": "Stevens defeats Stark and frames the killing as a Wakandan attack.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tony"
+      ],
+      "follows": [
+        "wi1e06-confrontation"
+      ]
+    },
+    {
+      "id": "wi1e06-production",
+      "type": "creation",
+      "name": "The Liberator drones are mass-produced",
+      "description": "Production proceeds for the military response to the deaths.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-drones",
+        "wi-kill-stark",
+        "wi-kill-ross",
+        "wi-kill-liberator"
+      ],
+      "follows": [
+        "wi1e06-stark-death"
+      ]
+    },
+    {
+      "id": "wi1e06-klaue-death",
+      "type": "killing",
+      "name": "Stevens kills Klaue",
+      "description": "Stevens eliminates his accomplice and takes his body to Wakanda.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-klaue"
+      ],
+      "follows": [
+        "wi1e06-stark-death"
+      ]
+    },
+    {
+      "id": "wi1e06-arrival",
+      "type": "arrival",
+      "name": "Stevens enters Wakanda with Klaue's body",
+      "description": "Stevens reveals his royal identity and presents Klaue's death as evidence of loyalty.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-klaue",
+        "wi-kill-tchaka",
+        "wi-kill-ramonda",
+        "wi-kill-shuri"
+      ],
+      "follows": [
+        "wi1e06-klaue-death"
+      ]
+    },
+    {
+      "id": "wi1e06-attack",
+      "type": "battle",
+      "name": "Ross deploys Liberator drones against Wakanda",
+      "description": "The American military dispatches the drones to Wakanda.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-ross",
+        "wi-kill-drones"
+      ],
+      "follows": [
+        "wi1e06-production",
+        "wi1e06-arrival"
+      ]
+    },
+    {
+      "id": "wi1e06-defence",
+      "type": "battle",
+      "name": "Stevens assists Wakanda's defence",
+      "description": "Stevens exploits his knowledge of the drones to help the Wakandans defeat them.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-ramonda",
+        "wi-kill-okoye",
+        "wi-kill-drones"
+      ],
+      "follows": [
+        "wi1e06-attack"
+      ]
+    },
+    {
+      "id": "wi1e06-mantle",
+      "type": "appointment",
+      "name": "Stevens becomes Black Panther",
+      "description": "The royal family accepts him as the new holder of the mantle.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "wi-kill-wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tchaka"
+      ],
+      "follows": [
+        "wi1e06-defence"
+      ]
+    },
+    {
+      "id": "wi1e06-ancestral",
+      "type": "experience",
+      "name": "Stevens encounters T'Challa in the ancestral plane",
+      "description": "T'Challa challenges Stevens's actions during the ritual experience; no independent spatial identity is assigned here.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-kill-tchalla"
+      ],
+      "follows": [
+        "wi1e06-mantle"
+      ]
+    },
+    {
+      "id": "wi1e06-response",
+      "type": "planning",
+      "name": "The United States prepares further action",
+      "description": "The failure of the drone attack does not resolve the conflict.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-ross"
+      ],
+      "follows": [
+        "wi1e06-defence"
+      ]
+    },
+    {
+      "id": "wi1e06-alliance",
+      "type": "proposal",
+      "name": "Shuri proposes an alliance with Potts",
+      "description": "Shuri approaches Potts with evidence of Stevens's actions and seeks her cooperation.",
+      "universe": "wi-killmonger-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-shuri",
+        "wi-kill-pepper",
+        "wi-kill-erik"
+      ],
+      "follows": [
+        "wi1e06-mantle"
+      ]
+    }
+  ]
+}

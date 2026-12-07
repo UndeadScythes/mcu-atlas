@@ -1,0 +1,283 @@
+{
+  "events": [
+    {
+      "id": "jj3e03-surgery",
+      "type": "treatment",
+      "name": "Doctors remove Jessica's spleen",
+      "description": "Jessica undergoes surgery following the attack at her apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-hospital",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e01-stab"
+      ]
+    },
+    {
+      "id": "jj3e03-discharge",
+      "type": "departure",
+      "name": "Jessica leaves hospital",
+      "description": "Jessica resumes investigating despite her recovery needs and medical advice.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-hospital",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-gillian"
+      ],
+      "follows": [
+        "jj3e03-surgery"
+      ]
+    },
+    {
+      "id": "jj3e03-knife",
+      "type": "disclosure",
+      "name": "Malcolm returns the recovered knife",
+      "description": "Malcolm tells Jessica that examination of the weapon yielded no useful lead.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jessica",
+        "jj3-knife"
+      ],
+      "follows": [
+        "jj3e03-discharge"
+      ]
+    },
+    {
+      "id": "jj3e03-lunch",
+      "type": "encounter",
+      "name": "Hogarth meets Kith",
+      "description": "They discuss their earlier relationship and its ending.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj3-kith"
+      ]
+    },
+    {
+      "id": "jj3e03-commission",
+      "type": "commission",
+      "name": "Hogarth assigns Malcolm to investigate Peter",
+      "description": "Hogarth seeks information about Kith's husband that might disrupt their marriage.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-malcolm",
+        "jj3-peter",
+        "jj3-kith"
+      ],
+      "follows": [
+        "jj3e03-lunch"
+      ]
+    },
+    {
+      "id": "jj3e03-surveillance",
+      "type": "investigation",
+      "name": "Malcolm investigates Peter at his university",
+      "description": "Malcolm obtains evidence of Peter's relationship with a student.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj3-peter"
+      ],
+      "follows": [
+        "jj3e03-commission"
+      ]
+    },
+    {
+      "id": "jj3e03-relationship",
+      "type": "encounter",
+      "name": "Hogarth and Kith renew their intimacy",
+      "description": "Kith explains that her marriage permits other relationships, undermining Hogarth's strategy.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj3-kith",
+        "jj3-peter"
+      ],
+      "follows": [
+        "jj3e03-lunch"
+      ]
+    },
+    {
+      "id": "jj3e03-further",
+      "type": "order",
+      "name": "Hogarth asks Malcolm to continue investigating",
+      "description": "The initial information is insufficient for her aims, so she requests more damaging evidence.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-malcolm",
+        "jj3-peter"
+      ],
+      "follows": [
+        "jj3e03-relationship"
+      ]
+    },
+    {
+      "id": "jj3e03-brandtapartment",
+      "type": "investigation",
+      "name": "Jessica and Trish independently search Brandt's apartment",
+      "description": "The two disagree over who should pursue him and Jessica obtains a lead on the sculpture's sale.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-brandt-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-brandt",
+        "jj3-statue"
+      ],
+      "follows": [
+        "jj3e03-knife"
+      ]
+    },
+    {
+      "id": "jj3e03-gallerylead",
+      "type": "discovery",
+      "name": "Hogarth helps Jessica locate the gallery",
+      "description": "Jessica learns that the sculpture is associated with Cassaro gallery.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-jessica",
+        "jj3-statue",
+        "jj3-gallery"
+      ],
+      "follows": [
+        "jj3e03-brandtapartment"
+      ]
+    },
+    {
+      "id": "jj3e03-collapse",
+      "type": "collapse",
+      "name": "Jessica collapses during her investigation",
+      "description": "Jessica's recovery is interrupted by illness; Trish summons medical assistance and takes the investigative lead.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e03-gallerylead"
+      ]
+    },
+    {
+      "id": "jj3e03-recovery",
+      "type": "treatment",
+      "name": "Jessica receives further hospital care",
+      "description": "Jessica is treated following her collapse and subsequently resumes investigating.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-hospital",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e03-collapse"
+      ]
+    },
+    {
+      "id": "jj3e03-statue",
+      "type": "acquisition",
+      "name": "Jessica obtains the sculpture",
+      "description": "Jessica retrieves the evidence at Cassaro gallery while Trish pursues Brandt's contact details.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-gallery",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-statue"
+      ],
+      "follows": [
+        "jj3e03-recovery"
+      ]
+    },
+    {
+      "id": "jj3e03-sisters",
+      "type": "encounter",
+      "name": "Jessica confronts Trish outside the gallery",
+      "description": "Their dispute becomes physical and Jessica obtains the means to contact Brandt.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-gallery",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-brandt"
+      ],
+      "follows": [
+        "jj3e03-statue"
+      ]
+    },
+    {
+      "id": "jj3e03-question",
+      "type": "interrogation",
+      "name": "Jessica questions Brandt",
+      "description": "Jessica concludes Brandt was not responsible for the attack on her and leaves him to Trish.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-brandt",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e03-sisters"
+      ]
+    },
+    {
+      "id": "jj3e03-realisation",
+      "type": "discovery",
+      "name": "Jessica suspects Erik was the intended target",
+      "description": "Jessica reconsiders the attack and questions Erik about why someone might want to harm him.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e03-question"
+      ]
+    }
+  ]
+}

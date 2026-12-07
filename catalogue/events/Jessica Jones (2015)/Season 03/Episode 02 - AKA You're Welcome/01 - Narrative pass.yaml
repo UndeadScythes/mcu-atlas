@@ -1,0 +1,224 @@
+{
+  "events": [
+    {
+      "id": "jj3e02-training",
+      "type": "training",
+      "name": "Trish develops her enhanced abilities",
+      "description": "After discovering her altered reflexes, Trish practises movement, strength and combat skills.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ],
+      "follows": [
+        "jj2e13-reflexes"
+      ]
+    },
+    {
+      "id": "jj3e02-research",
+      "type": "investigation",
+      "name": "Trish researches crime fighting",
+      "description": "Trish looks for ways to intervene in criminal activity without Jessica's help.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e02-training"
+      ]
+    },
+    {
+      "id": "jj3e02-call",
+      "type": "communication",
+      "name": "Trish attempts to contact Jessica",
+      "description": "Trish sees Jessica during an investigation and watches her ignore the call.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj3e02-thief",
+      "type": "intervention",
+      "name": "Trish apprehends a phone thief",
+      "description": "Her intervention results in recognition by witnesses and a subsequent legal claim.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj3e02-claim",
+      "type": "litigation",
+      "name": "The injured thief pursues a claim against Trish",
+      "description": "Hogarth represents Trish, and Malcolm negotiates a reduced settlement through leverage.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-jeri",
+        "jj-malcolm"
+      ],
+      "follows": [
+        "jj3e02-thief"
+      ]
+    },
+    {
+      "id": "jj3e02-disguise",
+      "type": "decision",
+      "name": "Trish adopts a disguise",
+      "description": "Trish seeks to avoid being recognised during future interventions.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e02-thief"
+      ]
+    },
+    {
+      "id": "jj3e02-relocation",
+      "type": "journey",
+      "name": "Trish moves into her training loft",
+      "description": "Trish gives up her previous accommodation and establishes a less conspicuous base.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-loft",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj3e02-intervention",
+      "type": "rescue",
+      "name": "Trish intervenes to protect a woman",
+      "description": "Trish prevents an assault while operating independently.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e02-disguise"
+      ]
+    },
+    {
+      "id": "jj3e02-job",
+      "type": "employment",
+      "name": "Trish starts work on a shopping channel",
+      "description": "Trish takes a television presenting role while continuing her investigations.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-dorothy"
+      ]
+    },
+    {
+      "id": "jj3e02-brandtresearch",
+      "type": "investigation",
+      "name": "Trish investigates Brandt's suspected theft",
+      "description": "Trish pursues the sculpture as evidence after the case against Brandt stalls.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-brandt",
+        "jj3-statue"
+      ]
+    },
+    {
+      "id": "jj3e02-hotel",
+      "type": "activity",
+      "name": "Trish watches Brandt from the hotel",
+      "description": "Trish conducts surveillance of the apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-stakeout",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj3-brandt"
+      ],
+      "follows": [
+        "jj3e02-brandtresearch"
+      ]
+    },
+    {
+      "id": "jj3e02-draft",
+      "type": "creation",
+      "name": "Trish drafts a message to Jessica",
+      "description": "Trish writes but does not send a message concerning their strained relationship.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-stakeout",
+      "evidence": "observed",
+      "participants": [
+        "jj-trish",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj3e02-news",
+      "type": "communication",
+      "name": "Malcolm informs Trish of Jessica's injury",
+      "description": "Trish learns that Jessica is in hospital and goes to see her.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-trish",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e01-aid"
+      ]
+    },
+    {
+      "id": "jj3e02-visit",
+      "type": "encounter",
+      "name": "Trish visits Jessica in hospital",
+      "description": "Jessica asks for Brandt's name, suspecting a connection to the stabbing; Trish supplies it.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-hospital",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-brandt"
+      ],
+      "follows": [
+        "jj3e02-news",
+        "jj3e03-surgery"
+      ]
+    }
+  ]
+}

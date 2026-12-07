@@ -1,0 +1,269 @@
+{
+  "events": [
+    {
+      "id": "jj3e01-custody",
+      "type": "abduction",
+      "name": "Mitch takes Cassie to Mexico",
+      "description": "Following a custody dispute, Mitch takes his daughter abroad without the mother's consent.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "jj3-mitch",
+        "jj3-cassie"
+      ]
+    },
+    {
+      "id": "jj3e01-retrieval",
+      "type": "rescue",
+      "name": "Jessica retrieves Cassie",
+      "description": "Jessica tracks down the child and overcomes Mitch's resistance to returning her to her mother.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-cassie",
+        "jj3-mitch"
+      ],
+      "follows": [
+        "jj3e01-custody"
+      ]
+    },
+    {
+      "id": "jj3e01-video",
+      "type": "publication",
+      "name": "Video of Jessica's intervention circulates",
+      "description": "Footage of her confrontation with Mitch spreads online, bringing public scrutiny.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-mitch"
+      ],
+      "follows": [
+        "jj3e01-retrieval"
+      ]
+    },
+    {
+      "id": "jj3e01-assistant",
+      "type": "employment",
+      "name": "Jessica employs Gillian",
+      "description": "Alias Investigations has a new assistant by the opening of the season; the precise hiring date is unknown.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "inferred",
+      "participants": [
+        "jj-jessica",
+        "jj3-gillian",
+        "jj-alias"
+      ]
+    },
+    {
+      "id": "jj3e01-fix",
+      "type": "intervention",
+      "name": "Malcolm shields Cody from consequences",
+      "description": "Working for Hogarth's firm, Malcolm assists a client involved in a drink-driving incident.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj3-cody",
+        "jj2-hogarth-associates"
+      ]
+    },
+    {
+      "id": "jj3e01-collision",
+      "type": "collision",
+      "name": "Malcolm causes a collision with Cody's car",
+      "description": "Frustrated by Cody's repeated conduct, Malcolm intervenes during another incident, injuring Cody and jeopardising his career.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj3-cody"
+      ],
+      "follows": [
+        "jj3e01-fix"
+      ]
+    },
+    {
+      "id": "jj3e01-request",
+      "type": "request",
+      "name": "Hogarth asks Jessica to assist her eventual death",
+      "description": "Concerned about her deteriorating health, Hogarth asks Jessica to end her suffering at a future point; Jessica refuses.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj-jessica"
+      ]
+    },
+    {
+      "id": "jj3e01-dorothy",
+      "type": "request",
+      "name": "Dorothy asks Jessica to find Trish",
+      "description": "Dorothy is concerned because she cannot reach Trish. Jessica initially resists taking the case.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-dorothy",
+        "jj-jessica",
+        "jj-trish"
+      ]
+    },
+    {
+      "id": "jj3e01-loft",
+      "type": "investigation",
+      "name": "Jessica investigates Trish's new loft",
+      "description": "Jessica finds evidence of intensive training, investigations and an unsent message.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-loft",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish"
+      ],
+      "follows": [
+        "jj3e01-dorothy"
+      ]
+    },
+    {
+      "id": "jj3e01-stakeout",
+      "type": "investigation",
+      "name": "Jessica locates Trish's stakeout",
+      "description": "Jessica follows the evidence to a hotel overlooking Brandt's apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-stakeout",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-brandt"
+      ],
+      "follows": [
+        "jj3e01-loft"
+      ]
+    },
+    {
+      "id": "jj3e01-confrontation",
+      "type": "encounter",
+      "name": "Jessica interrupts Trish's confrontation with Brandt",
+      "description": "Jessica intervenes in the apartment, allowing Brandt to escape with the sculpture. Trish's abilities become apparent to Jessica.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-brandt-home",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj3-brandt",
+        "jj3-statue"
+      ],
+      "follows": [
+        "jj3e01-stakeout",
+        "jj3e02-hotel"
+      ]
+    },
+    {
+      "id": "jj3e01-argument",
+      "type": "discussion",
+      "name": "Jessica and Trish argue about vigilantism",
+      "description": "Trish rejects Jessica's intervention and defends her own approach; their estrangement over Alisa remains unresolved.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj3-stakeout",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj-trish",
+        "jj2-alisa"
+      ],
+      "follows": [
+        "jj3e01-confrontation"
+      ]
+    },
+    {
+      "id": "jj3e01-kith",
+      "type": "encounter",
+      "name": "Hogarth reconnects with Kith",
+      "description": "Hogarth makes contact with her former partner.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jeri",
+        "jj3-kith"
+      ]
+    },
+    {
+      "id": "jj3e01-bar",
+      "type": "encounter",
+      "name": "Jessica meets Erik Gelden",
+      "description": "They meet over drinks and agree to continue their evening at Jessica's apartment.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "new-york-city",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik"
+      ],
+      "follows": [
+        "jj3e01-argument"
+      ]
+    },
+    {
+      "id": "jj3e01-stab",
+      "type": "injury",
+      "name": "Sallinger stabs Jessica",
+      "description": "An assailant injures Jessica at her door and flees; his identity is established later in the season.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-jessica",
+        "jj3-erik",
+        "jj3-sallinger",
+        "jj3-knife"
+      ],
+      "follows": [
+        "jj3e01-bar"
+      ]
+    },
+    {
+      "id": "jj3e01-aid",
+      "type": "rescue",
+      "name": "Malcolm assists the injured Jessica",
+      "description": "Malcolm attends to Jessica and summons emergency help.",
+      "universe": "sacred",
+      "time": "unknown",
+      "location": "jj-apartment",
+      "evidence": "observed",
+      "participants": [
+        "jj-malcolm",
+        "jj-jessica"
+      ],
+      "follows": [
+        "jj3e01-stab"
+      ]
+    }
+  ]
+}

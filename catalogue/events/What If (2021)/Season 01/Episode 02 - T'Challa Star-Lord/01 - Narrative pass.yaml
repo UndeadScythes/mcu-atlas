@@ -1,0 +1,524 @@
+{
+  "events": [
+    {
+      "id": "wi1e02-commission",
+      "type": "commission",
+      "name": "Ego commissions retrieval of Peter Quill",
+      "description": "Ego hires Yondu's Ravagers to bring him his son.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "1988",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-tchalla-ego",
+        "wi-tchalla-yondu",
+        "wi-tchalla-quill",
+        "wi-tchalla-ravagers"
+      ]
+    },
+    {
+      "id": "wi1e02-delegation",
+      "type": "decision",
+      "name": "Yondu delegates the Earth retrieval",
+      "description": "Yondu sends his subordinates to retrieve Ego's child rather than carrying out the task himself.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "1988",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-yondu",
+        "wi-tchalla-kraglin",
+        "wi-tchalla-taserface"
+      ],
+      "follows": [
+        "wi1e02-commission"
+      ]
+    },
+    {
+      "id": "wi1e02-branching",
+      "type": "branching",
+      "name": "The Star-Lord history diverges",
+      "description": "The alternative history is identified through the delegated retrieval; the exact earliest physical divergence is not established.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "1988",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "wi-star-lord-tchalla-universe",
+        "sacred"
+      ],
+      "follows": [
+        "wi1e02-delegation"
+      ]
+    },
+    {
+      "id": "wi1e02-abduction",
+      "type": "abduction",
+      "name": "The Ravagers mistakenly take T'Challa",
+      "description": "Kraglin and Taserface take the young Wakandan instead of Quill.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "1988",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-kraglin",
+        "wi-tchalla-taserface",
+        "wi-tchalla-ravagers"
+      ],
+      "follows": [
+        "wi1e02-delegation"
+      ]
+    },
+    {
+      "id": "wi1e02-choice",
+      "type": "decision",
+      "name": "T'Challa chooses to travel with Yondu",
+      "description": "The boy expresses enthusiasm for exploring space and Yondu accepts him.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "1988",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu"
+      ],
+      "follows": [
+        "wi1e02-abduction"
+      ]
+    },
+    {
+      "id": "wi1e02-deception",
+      "type": "deception",
+      "name": "Yondu tells T'Challa Wakanda was destroyed",
+      "description": "Yondu's false account prevents T'Challa from returning home for years.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-tchalla-yondu",
+        "wi-tchalla-tchalla",
+        "wi-tchalla-wakanda"
+      ],
+      "follows": [
+        "wi1e02-choice"
+      ]
+    },
+    {
+      "id": "wi1e02-reform",
+      "type": "reform",
+      "name": "T'Challa influences the Ravagers' activities",
+      "description": "The Ravagers become known for redistributing resources to people in need.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu",
+        "wi-tchalla-ravagers"
+      ],
+      "follows": [
+        "wi1e02-choice"
+      ]
+    },
+    {
+      "id": "wi1e02-thanos",
+      "type": "agreement",
+      "name": "T'Challa persuades Thanos to abandon his plan",
+      "description": "Thanos describes being persuaded to abandon mass extermination and joining the Ravagers.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-thanos",
+        "wi-tchalla-ravagers"
+      ],
+      "follows": [
+        "wi1e02-choice"
+      ]
+    },
+    {
+      "id": "wi1e02-morag",
+      "type": "acquisition",
+      "name": "T'Challa retrieves the Orb on Morag",
+      "description": "T'Challa obtains the artefact containing the Power Stone.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-temple",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-orb",
+        "wi-tchalla-stone"
+      ],
+      "follows": [
+        "wi1e02-choice"
+      ]
+    },
+    {
+      "id": "wi1e02-korath",
+      "type": "recruitment",
+      "name": "Korath joins the Ravagers",
+      "description": "Korath recognises T'Challa and joins his group following their encounter.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-temple",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-korath",
+        "wi-tchalla-tchalla",
+        "wi-tchalla-ravagers"
+      ],
+      "follows": [
+        "wi1e02-morag"
+      ]
+    },
+    {
+      "id": "wi1e02-proposal",
+      "type": "proposal",
+      "name": "Nebula proposes stealing the Embers of Genesis",
+      "description": "Nebula identifies the Collector's material as a potential means of alleviating hunger.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-nebula",
+        "wi-tchalla-tchalla",
+        "wi-tchalla-thanos",
+        "wi-tchalla-yondu",
+        "wi-tchalla-embers",
+        "wi-tchalla-collector"
+      ],
+      "follows": [
+        "wi1e02-korath"
+      ]
+    },
+    {
+      "id": "wi1e02-arrival",
+      "type": "arrival",
+      "name": "The Ravagers arrive on Knowhere",
+      "description": "The team travels to the Collector's stronghold to carry out the heist.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-knowhere",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu",
+        "wi-tchalla-nebula",
+        "wi-tchalla-thanos",
+        "wi-tchalla-korath",
+        "wi-tchalla-ravagers"
+      ],
+      "follows": [
+        "wi1e02-proposal"
+      ]
+    },
+    {
+      "id": "wi1e02-offer",
+      "type": "offer",
+      "name": "Nebula and Yondu offer the Orb to the Collector",
+      "description": "Their apparent transaction provides a distraction for T'Challa.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-nebula",
+        "wi-tchalla-yondu",
+        "wi-tchalla-collector",
+        "wi-tchalla-orb"
+      ],
+      "follows": [
+        "wi1e02-arrival"
+      ]
+    },
+    {
+      "id": "wi1e02-infiltrate",
+      "type": "intrusion",
+      "name": "T'Challa enters the collection",
+      "description": "T'Challa searches for the Embers and obtains assistance from Howard the Duck.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-duck",
+        "wi-tchalla-embers"
+      ],
+      "follows": [
+        "wi1e02-arrival"
+      ]
+    },
+    {
+      "id": "wi1e02-ship",
+      "type": "discovery",
+      "name": "T'Challa discovers a Wakandan spacecraft",
+      "description": "The spacecraft reveals his family had searched for him and contradicts Yondu's account.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-ship",
+        "wi-tchalla-wakanda"
+      ],
+      "follows": [
+        "wi1e02-infiltrate"
+      ]
+    },
+    {
+      "id": "wi1e02-argument",
+      "type": "discussion",
+      "name": "T'Challa confronts Yondu about his deception",
+      "description": "T'Challa rejects Yondu's explanation for keeping him away from home.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu"
+      ],
+      "follows": [
+        "wi1e02-ship"
+      ]
+    },
+    {
+      "id": "wi1e02-capture",
+      "type": "capture",
+      "name": "The Collector captures the Ravagers",
+      "description": "Nebula appears to betray the team as the Collector detains them.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-collector",
+        "wi-tchalla-nebula",
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu",
+        "wi-tchalla-thanos",
+        "wi-tchalla-korath",
+        "wi-tchalla-ravagers"
+      ],
+      "follows": [
+        "wi1e02-argument"
+      ]
+    },
+    {
+      "id": "wi1e02-carina",
+      "type": "release",
+      "name": "Carina frees T'Challa",
+      "description": "T'Challa challenges the Collector's treatment of captives, prompting Carina to release him.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-carina",
+        "wi-tchalla-tchalla",
+        "wi-tchalla-collector"
+      ],
+      "follows": [
+        "wi1e02-capture"
+      ]
+    },
+    {
+      "id": "wi1e02-embers",
+      "type": "acquisition",
+      "name": "Nebula obtains the Embers of Genesis",
+      "description": "The apparent betrayal is revealed as part of the heist.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-nebula",
+        "wi-tchalla-embers"
+      ],
+      "follows": [
+        "wi1e02-capture"
+      ]
+    },
+    {
+      "id": "wi1e02-release",
+      "type": "release",
+      "name": "Nebula frees the detained Ravagers",
+      "description": "Nebula releases her companions following her deception.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-nebula",
+        "wi-tchalla-thanos",
+        "wi-tchalla-korath",
+        "wi-tchalla-ravagers"
+      ],
+      "follows": [
+        "wi1e02-embers"
+      ]
+    },
+    {
+      "id": "wi1e02-black-order",
+      "type": "battle",
+      "name": "The Ravagers fight the Black Order",
+      "description": "Thanos and his allies resist Tivan's enforcers during the escape.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-knowhere",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-thanos",
+        "wi-tchalla-nebula",
+        "wi-tchalla-proxima",
+        "wi-tchalla-cull",
+        "wi-tchalla-maw",
+        "wi-tchalla-corvus",
+        "wi-tchalla-black-order",
+        "wi-tchalla-ravagers"
+      ],
+      "follows": [
+        "wi1e02-release"
+      ]
+    },
+    {
+      "id": "wi1e02-growth",
+      "type": "activation",
+      "name": "Nebula uses the Embers to assist their escape",
+      "description": "The material produces extensive vegetation that helps obstruct their opponents.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-knowhere",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-nebula",
+        "wi-tchalla-embers",
+        "wi-tchalla-thanos"
+      ],
+      "follows": [
+        "wi1e02-black-order"
+      ]
+    },
+    {
+      "id": "wi1e02-collector",
+      "type": "battle",
+      "name": "T'Challa and Yondu defeat the Collector",
+      "description": "The two cooperate to overcome Tivan and confine him.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu",
+        "wi-tchalla-collector"
+      ],
+      "follows": [
+        "wi1e02-carina"
+      ]
+    },
+    {
+      "id": "wi1e02-captives",
+      "type": "release",
+      "name": "Carina frees the Collector's captives",
+      "description": "The Collector is left at the mercy of the people he imprisoned; his subsequent fate is unknown.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-collection",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-carina",
+        "wi-tchalla-collector",
+        "wi-tchalla-cosmo"
+      ],
+      "follows": [
+        "wi1e02-collector"
+      ]
+    },
+    {
+      "id": "wi1e02-escape",
+      "type": "departure",
+      "name": "The Ravagers escape Knowhere",
+      "description": "The team leaves with the Embers and Cosmo.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-knowhere",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu",
+        "wi-tchalla-nebula",
+        "wi-tchalla-thanos",
+        "wi-tchalla-korath",
+        "wi-tchalla-ravagers",
+        "wi-tchalla-embers",
+        "wi-tchalla-cosmo"
+      ],
+      "follows": [
+        "wi1e02-growth"
+      ]
+    },
+    {
+      "id": "wi1e02-forgive",
+      "type": "reconciliation",
+      "name": "T'Challa forgives Yondu",
+      "description": "The two reconcile over Yondu's decision to conceal Wakanda's survival.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu"
+      ],
+      "follows": [
+        "wi1e02-escape"
+      ]
+    },
+    {
+      "id": "wi1e02-return",
+      "type": "arrival",
+      "name": "T'Challa returns to Wakanda",
+      "description": "The Ravagers accompany T'Challa to his home and he reunites with his family.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-yondu",
+        "wi-tchalla-thanos",
+        "wi-tchalla-nebula",
+        "wi-tchalla-ravagers",
+        "wi-tchalla-tchaka",
+        "wi-tchalla-okoye"
+      ],
+      "follows": [
+        "wi1e02-forgive"
+      ]
+    },
+    {
+      "id": "wi1e02-ego",
+      "type": "encounter",
+      "name": "Ego approaches Peter Quill at his workplace",
+      "description": "Ego finds his son working at a Dairy Queen; the outcome is not shown in this episode.",
+      "universe": "wi-star-lord-tchalla-universe",
+      "time": "2008",
+      "location": "wi-tchalla-dairy",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-ego",
+        "wi-tchalla-quill"
+      ]
+    }
+  ]
+}

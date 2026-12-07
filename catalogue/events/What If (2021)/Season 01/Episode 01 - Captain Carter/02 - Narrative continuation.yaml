@@ -1,0 +1,469 @@
+{
+  "events": [
+    {
+      "id": "wi1e01-serum",
+      "type": "transformation",
+      "name": "Carter undergoes the super-soldier procedure",
+      "description": "Stark completes the experiment with Carter as the recipient, enhancing her physical abilities.",
+      "universe": "captain-carter-universe",
+      "time": "1943",
+      "location": "wi-carter-lab",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "howard-stark-carter-branch"
+      ],
+      "follows": [
+        "carter-volunteers-experiment"
+      ]
+    },
+    {
+      "id": "wi1e01-objection",
+      "type": "discussion",
+      "name": "Flynn objects to Carter's role",
+      "description": "Flynn rejects the idea of Carter serving in combat despite the successful experiment.",
+      "universe": "captain-carter-universe",
+      "time": "1943",
+      "location": "wi-carter-lab",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "john-flynn-carter-branch",
+        "howard-stark-carter-branch"
+      ],
+      "follows": [
+        "wi1e01-serum"
+      ]
+    },
+    {
+      "id": "wi1e01-training",
+      "type": "training",
+      "name": "Carter tests her enhanced strength",
+      "description": "Carter practises with gym equipment while Rogers recovers from his injuries.",
+      "universe": "captain-carter-universe",
+      "time": "1943",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch"
+      ]
+    },
+    {
+      "id": "wi1e01-tesseract",
+      "type": "acquisition",
+      "name": "Schmidt obtains the Tesseract",
+      "description": "HYDRA takes the cube in Norway.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-tonsberg",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-schmidt",
+        "wi-carter-tesseract",
+        "wi-carter-hydra"
+      ]
+    },
+    {
+      "id": "wi1e01-equipment",
+      "type": "transfer",
+      "name": "Stark supplies Carter with her equipment",
+      "description": "Stark provides the modified uniform and vibranium shield for Carter's use.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "howard-stark-carter-branch",
+        "peggy-carter-carter-branch",
+        "wi-carter-shield"
+      ]
+    },
+    {
+      "id": "wi1e01-convoy",
+      "type": "encounter",
+      "name": "Carter intercepts HYDRA's transport",
+      "description": "Carter defeats the convoy and takes Zola and the Tesseract into Allied custody.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-zola",
+        "wi-carter-tesseract",
+        "wi-carter-hydra"
+      ],
+      "follows": [
+        "wi1e01-equipment"
+      ]
+    },
+    {
+      "id": "wi1e01-promotion",
+      "type": "promotion",
+      "name": "Flynn gives Carter a combat role",
+      "description": "Following her successful mission Carter obtains the rank of captain.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "john-flynn-carter-branch",
+        "peggy-carter-carter-branch",
+        "wi-carter-ssr"
+      ],
+      "follows": [
+        "wi1e01-convoy"
+      ]
+    },
+    {
+      "id": "wi1e01-stomper",
+      "type": "creation",
+      "name": "Stark builds the HYDRA Stomper",
+      "description": "Stark uses the captured Tesseract to power armour that Rogers can operate.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "howard-stark-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-tesseract"
+      ],
+      "follows": [
+        "wi1e01-convoy"
+      ]
+    },
+    {
+      "id": "wi1e01-capture",
+      "type": "capture",
+      "name": "HYDRA captures Barnes and his unit",
+      "description": "Barnes and fellow soldiers are held at a HYDRA facility.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-prison",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-bucky",
+        "wi-carter-hydra",
+        "wi-carter-commandos"
+      ]
+    },
+    {
+      "id": "wi1e01-rescue",
+      "type": "rescue",
+      "name": "Carter liberates the prisoners",
+      "description": "Carter frees Barnes and the other captives and leads them out.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-prison",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-bucky",
+        "wi-carter-commandos"
+      ],
+      "follows": [
+        "wi1e01-capture"
+      ]
+    },
+    {
+      "id": "wi1e01-support",
+      "type": "rescue",
+      "name": "Rogers assists Carter in the Stomper",
+      "description": "Rogers arrives in Stark's armour to help the escaping soldiers.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-prison",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "peggy-carter-carter-branch",
+        "wi-carter-bucky",
+        "wi-carter-stomper",
+        "wi-carter-commandos"
+      ],
+      "follows": [
+        "wi1e01-rescue"
+      ]
+    },
+    {
+      "id": "wi1e01-campaign",
+      "type": "military-campaign",
+      "name": "Carter and Rogers fight HYDRA",
+      "description": "The pair and their allies carry out a series of wartime operations.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-commandos",
+        "wi-carter-hydra"
+      ],
+      "follows": [
+        "wi1e01-support"
+      ]
+    },
+    {
+      "id": "wi1e01-discussion",
+      "type": "discussion",
+      "name": "Carter and Rogers discuss their relationship",
+      "description": "The two discuss their changed roles and mutual affection.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch"
+      ],
+      "follows": [
+        "wi1e01-campaign"
+      ]
+    },
+    {
+      "id": "wi1e01-train",
+      "type": "encounter",
+      "name": "The Allies intercept a HYDRA train",
+      "description": "Carter, Rogers and the Commandos attempt to intercept the train.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-bucky",
+        "wi-carter-stomper",
+        "wi-carter-commandos"
+      ]
+    },
+    {
+      "id": "wi1e01-barnes",
+      "type": "rescue",
+      "name": "Carter saves Barnes from falling",
+      "description": "Carter catches Barnes during the train operation.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-bucky"
+      ],
+      "follows": [
+        "wi1e01-train"
+      ]
+    },
+    {
+      "id": "wi1e01-explosion",
+      "type": "explosion",
+      "name": "The train explodes with Rogers aboard",
+      "description": "Rogers warns the others to escape; they believe he has died.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "peggy-carter-carter-branch",
+        "wi-carter-bucky",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi1e01-barnes"
+      ]
+    },
+    {
+      "id": "wi1e01-question",
+      "type": "interrogation",
+      "name": "Carter questions Zola",
+      "description": "Zola reveals the location of Schmidt's base and his portal plans.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-zola",
+        "wi-carter-schmidt"
+      ],
+      "follows": [
+        "wi1e01-explosion"
+      ]
+    },
+    {
+      "id": "wi1e01-castle",
+      "type": "battle",
+      "name": "Carter and the Commandos assault Castle de Krake",
+      "description": "The group enters the stronghold to stop Schmidt.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-castle",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "howard-stark-carter-branch",
+        "wi-carter-bucky",
+        "wi-carter-commandos",
+        "wi-carter-hydra"
+      ],
+      "follows": [
+        "wi1e01-question"
+      ]
+    },
+    {
+      "id": "wi1e01-portal",
+      "type": "activation",
+      "name": "Schmidt opens a portal",
+      "description": "Schmidt uses the Tesseract to summon a creature into the castle.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-castle",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-schmidt",
+        "wi-carter-tesseract",
+        "wi-carter-creature"
+      ],
+      "follows": [
+        "wi1e01-castle"
+      ]
+    },
+    {
+      "id": "wi1e01-schmidt-death",
+      "type": "killing",
+      "name": "The summoned creature kills Schmidt",
+      "description": "The creature turns against the HYDRA leader who summoned it.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-castle",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-schmidt",
+        "wi-carter-creature"
+      ],
+      "follows": [
+        "wi1e01-portal"
+      ]
+    },
+    {
+      "id": "wi1e01-steve",
+      "type": "discovery",
+      "name": "The Commandos find Rogers alive",
+      "description": "Barnes and the others find Rogers and the surviving armour inside the stronghold.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-castle",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-bucky",
+        "wi-carter-commandos",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi1e01-castle"
+      ]
+    },
+    {
+      "id": "wi1e01-restart",
+      "type": "repair",
+      "name": "Rogers restores the Stomper's operation",
+      "description": "The armour is supplied with alternative power, enabling Rogers to assist Carter.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-castle",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-bucky"
+      ],
+      "follows": [
+        "wi1e01-steve"
+      ]
+    },
+    {
+      "id": "wi1e01-fight",
+      "type": "battle",
+      "name": "Carter and Rogers confront the creature",
+      "description": "They attempt to repel the creature while Stark operates the portal controls.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-castle",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "howard-stark-carter-branch",
+        "wi-carter-creature",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi1e01-restart"
+      ]
+    },
+    {
+      "id": "wi1e01-departure",
+      "type": "journey",
+      "name": "Carter pushes the creature through the portal",
+      "description": "Carter forces it back through the opening and disappears as Stark closes the portal.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-castle",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "howard-stark-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-creature",
+        "wi-carter-tesseract"
+      ],
+      "follows": [
+        "wi1e01-fight"
+      ]
+    },
+    {
+      "id": "wi1e01-return",
+      "type": "arrival",
+      "name": "Carter emerges at Project PEGASUS",
+      "description": "Decades later Carter appears through another Tesseract portal and meets Fury and Barton.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-fury",
+        "wi-carter-barton",
+        "wi-carter-tesseract"
+      ],
+      "follows": [
+        "wi1e01-departure"
+      ]
+    },
+    {
+      "id": "wi1e01-elapsed",
+      "type": "disclosure",
+      "name": "Fury tells Carter the war ended decades earlier",
+      "description": "Carter learns that roughly seventy years have passed since the war.",
+      "universe": "captain-carter-universe",
+      "time": "unknown",
+      "location": "wi-carter-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-fury",
+        "wi-carter-barton"
+      ],
+      "follows": [
+        "wi1e01-return"
+      ]
+    }
+  ]
+}

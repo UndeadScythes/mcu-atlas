@@ -1107,18 +1107,24 @@
       "id": "wi1e07-portal",
       "type": "arrival",
       "name": "Armoured visitors emerge through a portal",
-      "description": "A group of machines appears before Thor, led by an armoured figure bearing stones. The visitor’s precise identity and origin are deferred for the next episode.",
+      "description": "Ultron, empowered by the Infinity Stones, arrives with machine sentries through a portal before Thor. The subsequent episode establishes the visitor’s identity and origin; the exact ordering relative to the Watcher confrontation is not established.",
       "time": "unknown",
       "location": "wi-party-earth",
       "evidence": "observed",
       "participants": [
-        "wi-party-thor"
+        "wi-party-thor",
+        "wi-ultron-ultron",
+        "wi-ultron-sentries"
       ],
       "follows": [
         "wi1e07-date"
       ],
       "depictedIn": [
         "what-if-s01e07"
+      ],
+      "source": [
+        "what-if-s01e07",
+        "what-if-s01e08"
       ]
     }
   ]

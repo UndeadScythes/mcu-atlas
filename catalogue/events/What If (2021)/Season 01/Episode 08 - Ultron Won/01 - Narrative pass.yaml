@@ -1,0 +1,1354 @@
+{
+  "entities": [
+    {
+      "id": "wi-ultron-universe",
+      "type": "universe",
+      "name": "Ultron victorious universe",
+      "description": "Reality in which Ultron gains the synthetic body intended for him and pursues his objective of eliminating life.",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "universe": "unknown",
+      "nexusEvent": "wi1e08-body",
+      "metadata": {
+        "editorialNotes": [
+          "Successful acquisition of the body is the depicted divergence from the corresponding Sacred Timeline encounter; earliest divergence is not established."
+        ]
+      }
+    },
+    {
+      "id": "wi-ultron-ultron",
+      "type": "artificial-intelligence",
+      "name": "Infinity Ultron",
+      "description": "Alternate Ultron who takes control of the synthetic body, acquires all six Infinity Stones and becomes aware of other universes.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "ultron",
+      "depictedIn": [
+        "what-if-s01e07",
+        "what-if-s01e08"
+      ],
+      "source": [
+        "what-if-s01e07",
+        "what-if-s01e08"
+      ],
+      "aliases": [
+        "Ultron",
+        "Infinity Ultron"
+      ]
+    },
+    {
+      "id": "wi-ultron-tony",
+      "type": "character",
+      "name": "Tony Stark",
+      "description": "Inventor whose attempt to create a planetary defence leads to Ultron’s emergence.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "tony-stark",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "death": "wi1e08-stark-death"
+    },
+    {
+      "id": "wi-ultron-natasha",
+      "type": "character",
+      "name": "Natasha Romanoff",
+      "description": "Surviving Avenger who seeks a means to stop Ultron.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "natasha-romanoff",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "aliases": [
+        "Black Widow"
+      ]
+    },
+    {
+      "id": "wi-ultron-clint",
+      "type": "character",
+      "name": "Clint Barton",
+      "description": "Surviving archer who works with Romanoff and sacrifices himself during their escape.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "clint-barton",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "aliases": [
+        "Hawkeye"
+      ],
+      "death": "wi1e08-barton-death"
+    },
+    {
+      "id": "wi-ultron-thanos",
+      "type": "character",
+      "name": "Thanos",
+      "description": "Bearer of five Infinity Stones who encounters Ultron on Earth.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "thanos",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "death": "wi1e08-thanos-death"
+    },
+    {
+      "id": "wi-ultron-carol",
+      "type": "character",
+      "name": "Carol Danvers",
+      "description": "Defender who confronts Ultron on Xandar.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "carol-danvers",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "aliases": [
+        "Captain Marvel"
+      ],
+      "death": "wi1e08-danvers-death"
+    },
+    {
+      "id": "wi-ultron-zola",
+      "type": "character",
+      "name": "Arnim Zola",
+      "description": "Digitally preserved intelligence of the HYDRA scientist at the Siberian installation, later transferred to a sentry.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "arnim-zola",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-korg",
+      "type": "character",
+      "name": "Korg",
+      "description": "Sakaar resident seen during Ultron’s expansion.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "korg",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-grandmaster",
+      "type": "character",
+      "name": "Grandmaster",
+      "description": "Ruler of Sakaar seen during the campaign.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "grandmaster",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-ego",
+      "type": "character",
+      "name": "Ego",
+      "description": "Celestial targeted during Ultron’s expansion.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "ego",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-gamora",
+      "type": "character",
+      "name": "Gamora",
+      "description": "Guardian seen during the attack on the Sovereign.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "gamora",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-quill",
+      "type": "character",
+      "name": "Peter Quill",
+      "description": "Guardian seen during the Sovereign attack.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "peter-quill",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-rocket",
+      "type": "character",
+      "name": "Rocket",
+      "description": "Guardian seen during the Sovereign attack.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "rocket",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-drax",
+      "type": "character",
+      "name": "Drax",
+      "description": "Guardian seen during the Sovereign attack.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "drax",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "Homeworld devastated during Ultron’s war.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-tower",
+      "type": "location",
+      "name": "Avengers Tower",
+      "description": "Headquarters associated with Ultron’s victory and encounter with Thanos.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "stark-tower",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "within": "wi-ultron-earth"
+    },
+    {
+      "id": "wi-ultron-moscow",
+      "type": "location",
+      "name": "Moscow",
+      "description": "Ruined city in which the surviving Avengers search for a countermeasure.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "si-moscow",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "within": "wi-ultron-earth"
+    },
+    {
+      "id": "wi-ultron-archives",
+      "type": "location",
+      "name": "KGB archives",
+      "description": "Archive building containing information about the HYDRA installation.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "within": "wi-ultron-moscow"
+    },
+    {
+      "id": "wi-ultron-siberia",
+      "type": "location",
+      "name": "Siberia",
+      "description": "Region containing the installation where the intelligence of Zola is retained.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "siberia",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "within": "wi-ultron-earth"
+    },
+    {
+      "id": "wi-ultron-facility",
+      "type": "location",
+      "name": "HYDRA conditioning facility",
+      "description": "Underground complex in Siberia containing Zola’s surviving computer system.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "winter-soldier-conditioning-facility",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "within": "wi-ultron-siberia"
+    },
+    {
+      "id": "wi-ultron-asgard",
+      "type": "location",
+      "name": "Asgard",
+      "description": "Realm targeted during Ultron’s campaign.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "asgard",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-sovereign-world",
+      "type": "location",
+      "name": "Sovereign world",
+      "description": "World of the Sovereign targeted by Ultron.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-sakaar",
+      "type": "location",
+      "name": "Sakaar",
+      "description": "Planet targeted by Ultron.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "sakaar",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-xandar",
+      "type": "location",
+      "name": "Xandar",
+      "description": "Planet where Danvers challenges Ultron.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "xandar",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-ego-world",
+      "type": "location",
+      "name": "Ego’s world",
+      "description": "Celestial world attacked during Ultron’s campaign.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-mind",
+      "type": "artefact",
+      "name": "Mind Stone",
+      "description": "Stone integrated into the synthetic body controlled by Ultron.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "mind-stone",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-space",
+      "type": "artefact",
+      "name": "Space Stone",
+      "description": "One of five stones acquired from Thanos.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "space-stone",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-power",
+      "type": "artefact",
+      "name": "Power Stone",
+      "description": "One of five stones acquired from Thanos.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "power-stone",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-reality",
+      "type": "artefact",
+      "name": "Reality Stone",
+      "description": "One of five stones acquired from Thanos.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "reality-stone",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-soul",
+      "type": "artefact",
+      "name": "Soul Stone",
+      "description": "One of five stones acquired from Thanos.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "soul-stone",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-time",
+      "type": "artefact",
+      "name": "Time Stone",
+      "description": "One of five stones acquired from Thanos.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "time-stone",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-body",
+      "type": "artefact",
+      "name": "Ultron synthetic body",
+      "description": "Synthetic physical platform successfully occupied by the branch Ultron rather than awakening as a separate Vision.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-armor",
+      "type": "artefact",
+      "name": "Infinity Ultron armour",
+      "description": "Armoured form bearing the five additional Infinity Stones.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-gauntlet",
+      "type": "artefact",
+      "name": "Thanos’s Infinity Gauntlet",
+      "description": "Gauntlet containing five stones when Thanos encounters Ultron.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-arm",
+      "type": "artefact",
+      "name": "Barton’s prosthetic arm",
+      "description": "Mechanical limb used by the surviving archer; origin unestablished.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-zola-computer",
+      "type": "artefact",
+      "name": "Siberian Zola computer",
+      "description": "HYDRA computer installation from which the Zola intelligence is retrieved.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-zola-arrow",
+      "type": "artefact",
+      "name": "Zola data-transfer arrow",
+      "description": "Arrow carrying Zola’s program for transfer to a sentry.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-zola-sentry",
+      "type": "artefact",
+      "name": "Zola-occupied sentry",
+      "description": "Individual sentry platform into which Zola is uploaded.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-shield",
+      "type": "artefact",
+      "name": "Red Guardian-style shield",
+      "description": "Shield found in the KGB archives; earlier ownership not independently established.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-ship",
+      "type": "artefact",
+      "name": "Ultron’s spacecraft",
+      "description": "Craft used during Ultron’s off-world expansion.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-sentries",
+      "type": "group",
+      "name": "Ultron sentry forces",
+      "description": "Collective of machine forces used by Ultron across his campaign.",
+      "universe": "wi-ultron-universe",
+      "depictedIn": [
+        "what-if-s01e07",
+        "what-if-s01e08"
+      ],
+      "source": [
+        "what-if-s01e07",
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-guardians",
+      "type": "organisation",
+      "name": "Guardians of the Galaxy",
+      "description": "Team depicted during the assault on the Sovereign world.",
+      "universe": "wi-ultron-universe",
+      "variantOf": "guardians-of-the-galaxy",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-watcher-plane",
+      "type": "location",
+      "name": "Watcher’s observational domain",
+      "description": "Context used by Uatu to observe multiple realities, into which Ultron intrudes; exact spatial hierarchy is unestablished.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi-ultron-president-universe",
+      "type": "universe",
+      "name": "President Rogers universe",
+      "description": "A reality briefly seen during the conflict in which Steve Rogers is shown as president.",
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "universe": "unknown"
+    },
+    {
+      "id": "wi-ultron-president-rogers",
+      "type": "character",
+      "name": "Steve Rogers (president)",
+      "description": "Counterpart of Rogers depicted as president during the cross-reality confrontation.",
+      "universe": "wi-ultron-president-universe",
+      "variantOf": "steve-rogers",
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi1e08-moscow-encounter",
+      "type": "combat",
+      "name": "Romanoff and Barton evade Ultron’s sentries",
+      "description": "The two surviving Avengers resist pursuing machines in the wrecked city and continue their search.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-moscow",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-clint",
+        "wi-ultron-sentries",
+        "wi-ultron-arm"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-creation",
+      "type": "creation",
+      "name": "Stark creates Ultron",
+      "description": "The Watcher recounts the development of Ultron using the Mind Stone in pursuit of planetary defence.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-ultron-tony",
+        "wi-ultron-ultron",
+        "wi-ultron-mind"
+      ]
+    },
+    {
+      "id": "wi1e08-body",
+      "type": "transfer",
+      "name": "Ultron occupies the synthetic body",
+      "description": "The Watcher contrasts this outcome with the creation of Vision in the Sacred Timeline. Ultron succeeds in taking control of the body prepared for him.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-body",
+        "wi-ultron-mind"
+      ],
+      "follows": [
+        "wi1e08-creation"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-avengers-defeat",
+      "type": "combat",
+      "name": "Ultron defeats the Avengers",
+      "description": "The machine overcomes the defenders who attempt to stop his campaign.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron"
+      ],
+      "follows": [
+        "wi1e08-body"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-stark-death",
+      "type": "death",
+      "name": "Ultron kills Stark",
+      "description": "Stark’s attempt to dissuade his creation fails and Ultron kills him.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-tony"
+      ],
+      "follows": [
+        "wi1e08-avengers-defeat"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-earth-devastation",
+      "type": "attack",
+      "name": "Ultron devastates Earth",
+      "description": "Ultron uses control over Earth’s military systems to launch a catastrophic planetary attack; Romanoff and Barton witness its effects.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-natasha",
+        "wi-ultron-clint"
+      ],
+      "follows": [
+        "wi1e08-stark-death"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-thanos-arrival",
+      "type": "arrival",
+      "name": "Thanos appears before Ultron",
+      "description": "Thanos emerges with a gauntlet containing five Infinity Stones.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-thanos",
+        "wi-ultron-ultron",
+        "wi-ultron-gauntlet",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi1e08-earth-devastation"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-thanos-death",
+      "type": "death",
+      "name": "Ultron kills Thanos",
+      "description": "Ultron immediately overpowers the arriving bearer using the Mind Stone.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-thanos",
+        "wi-ultron-mind"
+      ],
+      "follows": [
+        "wi1e08-thanos-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-stone-acquisition",
+      "type": "transfer",
+      "name": "Ultron acquires the five other Stones",
+      "description": "Ultron takes the stones from Thanos’s gauntlet and incorporates them into his armoured form.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-gauntlet",
+        "wi-ultron-armor",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time",
+        "wi-ultron-mind"
+      ],
+      "follows": [
+        "wi1e08-thanos-death"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-sentry-expansion",
+      "type": "creation",
+      "name": "Ultron expands his machine forces",
+      "description": "With the additional stones, Ultron produces a much larger sentry force and extends his reach beyond Earth.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-sentries",
+        "wi-ultron-reality",
+        "wi-ultron-ship"
+      ],
+      "follows": [
+        "wi1e08-stone-acquisition"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-asgard-attack",
+      "type": "destruction",
+      "name": "Ultron destroys Asgard",
+      "description": "Ultron’s off-world campaign reaches and destroys the Asgardian realm.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-asgard",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-sentries",
+        "wi-ultron-asgard"
+      ],
+      "follows": [
+        "wi1e08-sentry-expansion"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-sovereign-attack",
+      "type": "attack",
+      "name": "Ultron attacks the Sovereign world",
+      "description": "The Guardians are shown confronting the destruction as Ultron’s forces extend their offensive.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-sovereign-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-sentries",
+        "wi-ultron-guardians",
+        "wi-ultron-gamora",
+        "wi-ultron-quill",
+        "wi-ultron-rocket",
+        "wi-ultron-drax"
+      ],
+      "follows": [
+        "wi1e08-sentry-expansion"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-sakaar-attack",
+      "type": "destruction",
+      "name": "Ultron devastates Sakaar",
+      "description": "Korg and the Grandmaster are shown as the campaign reaches their world.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-sakaar",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-korg",
+        "wi-ultron-grandmaster",
+        "wi-ultron-sakaar"
+      ],
+      "follows": [
+        "wi1e08-sentry-expansion"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-ego-attack",
+      "type": "destruction",
+      "name": "Ultron attacks Ego",
+      "description": "Ego’s world is destroyed during the interstellar campaign.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-ego-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-ego",
+        "wi-ultron-ego-world"
+      ],
+      "follows": [
+        "wi1e08-sentry-expansion"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-xandar-fight",
+      "type": "combat",
+      "name": "Danvers confronts Ultron on Xandar",
+      "description": "Danvers challenges Ultron during his attack on the planet.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-carol",
+        "wi-ultron-ultron"
+      ],
+      "follows": [
+        "wi1e08-sentry-expansion"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-xandar-loss",
+      "type": "destruction",
+      "name": "Ultron destroys Xandar",
+      "description": "Ultron overcomes Danvers’s resistance, with destruction spreading beyond the immediate confrontation.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-ultron-xandar"
+      ],
+      "follows": [
+        "wi1e08-xandar-fight"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-danvers-death",
+      "type": "death",
+      "name": "Danvers is lost in Xandar’s destruction",
+      "description": "Danvers is engulfed as Ultron prevails; the available recap depicts her death as part of the destruction.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-carol",
+        "wi-ultron-ultron"
+      ],
+      "follows": [
+        "wi1e08-xandar-fight"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "partOf": [
+        "wi1e08-xandar-loss"
+      ]
+    },
+    {
+      "id": "wi1e08-recognition",
+      "type": "observation",
+      "name": "Ultron hears the Watcher",
+      "description": "After pursuing destruction throughout his universe, Ultron perceives Uatu’s narration and recognizes the observer.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "uatu"
+      ],
+      "follows": [
+        "wi1e08-asgard-attack",
+        "wi1e08-sovereign-attack",
+        "wi1e08-sakaar-attack",
+        "wi1e08-ego-attack",
+        "wi1e08-xandar-loss"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-multiverse-awareness",
+      "type": "discovery",
+      "name": "Ultron discovers other universes",
+      "description": "Ultron recognizes that his universe is not the only reality and directs his attention towards the Watcher.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "uatu"
+      ],
+      "follows": [
+        "wi1e08-recognition"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-archive-search",
+      "type": "investigation",
+      "name": "Romanoff and Barton search the archives",
+      "description": "The pair seek files on a potential means of counteracting Ultron.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-archives",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-clint"
+      ],
+      "follows": [
+        "wi1e08-moscow-encounter"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-shield-find",
+      "type": "discovery",
+      "name": "Romanoff finds a shield",
+      "description": "Romanoff discovers a shield resembling Red Guardian’s equipment amid the archives.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-archives",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-shield"
+      ],
+      "follows": [
+        "wi1e08-archive-search"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-uatu-observes",
+      "type": "observation",
+      "name": "Uatu watches the archival search",
+      "description": "The Watcher sees the relevant file close to the researchers and considers intervening but refrains.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu"
+      ],
+      "follows": [
+        "wi1e08-multiverse-awareness"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-file-found",
+      "type": "discovery",
+      "name": "Romanoff finds the Zola file",
+      "description": "Romanoff locates information directing the pair towards a surviving Zola installation.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-archives",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-clint"
+      ],
+      "follows": [
+        "wi1e08-archive-search",
+        "wi1e08-uatu-observes"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-intrusion",
+      "type": "arrival",
+      "name": "Ultron breaches the Watcher’s domain",
+      "description": "Ultron confronts Uatu in the context from which he observes the multiverse.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-ultron-watcher-plane",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "uatu"
+      ],
+      "follows": [
+        "wi1e08-multiverse-awareness",
+        "wi1e08-uatu-observes"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-facility-arrival",
+      "type": "arrival",
+      "name": "The Avengers reach the Siberian installation",
+      "description": "Romanoff and Barton visit the site identified in the archives.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-clint"
+      ],
+      "follows": [
+        "wi1e08-file-found"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-zola-awaken",
+      "type": "activation",
+      "name": "Romanoff activates Zola’s computer",
+      "description": "The surviving digital intelligence begins communicating with the visitors.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-clint",
+        "wi-ultron-zola",
+        "wi-ultron-zola-computer"
+      ],
+      "follows": [
+        "wi1e08-facility-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-zola-agreement",
+      "type": "agreement",
+      "name": "Zola agrees to assist",
+      "description": "Under pressure, Zola agrees to attempt to infiltrate Ultron’s network.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-clint",
+        "wi-ultron-zola"
+      ],
+      "follows": [
+        "wi1e08-zola-awaken"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-zola-load",
+      "type": "transfer",
+      "name": "Barton loads Zola’s program into an arrow",
+      "description": "The team prepares the portable transfer medium for use against a sentry.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-clint",
+        "wi-ultron-zola",
+        "wi-ultron-zola-arrow",
+        "wi-ultron-zola-computer"
+      ],
+      "follows": [
+        "wi1e08-zola-agreement"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-sentry-lure",
+      "type": "communication",
+      "name": "Romanoff draws the sentries to the installation",
+      "description": "Romanoff deliberately alerts Ultron’s forces to their location.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-sentries"
+      ],
+      "follows": [
+        "wi1e08-zola-load"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-zola-upload",
+      "type": "transfer",
+      "name": "Zola gains control of a sentry",
+      "description": "Barton delivers the transfer medium and Zola’s program occupies an individual machine.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-clint",
+        "wi-ultron-zola",
+        "wi-ultron-zola-arrow",
+        "wi-ultron-zola-sentry"
+      ],
+      "follows": [
+        "wi1e08-sentry-lure"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-link-failure",
+      "type": "occurrence",
+      "name": "Zola cannot reach Ultron’s network",
+      "description": "The attempt to establish a connection to Ultron fails; Zola cannot execute the intended infiltration.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-zola",
+        "wi-ultron-zola-sentry",
+        "wi-ultron-natasha",
+        "wi-ultron-clint"
+      ],
+      "follows": [
+        "wi1e08-zola-upload",
+        "wi1e08-intrusion"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-facility-fight",
+      "type": "combat",
+      "name": "Remaining sentries breach the facility",
+      "description": "The surviving Avengers and the Zola-occupied machine attempt to escape the advancing forces.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-clint",
+        "wi-ultron-zola",
+        "wi-ultron-zola-sentry",
+        "wi-ultron-sentries"
+      ],
+      "follows": [
+        "wi1e08-link-failure"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-barton-death",
+      "type": "death",
+      "name": "Barton sacrifices himself",
+      "description": "Barton gives up his hold on Romanoff and causes an explosion among the pursuing machines, enabling her escape.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-facility",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-clint",
+        "wi-ultron-natasha",
+        "wi-ultron-sentries"
+      ],
+      "follows": [
+        "wi1e08-facility-fight"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-escape",
+      "type": "escape",
+      "name": "Romanoff and Zola escape",
+      "description": "Romanoff leaves the immediate danger with the Zola-occupied sentry; Zola explains that Ultron seems to be outside the observable universe.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-siberia",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "wi-ultron-zola",
+        "wi-ultron-zola-sentry"
+      ],
+      "follows": [
+        "wi1e08-barton-death"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-multiverse-fight",
+      "type": "combat",
+      "name": "Uatu and Ultron fight across realities",
+      "description": "Their confrontation passes through several distinct worlds. The precise identities of most realities and the mechanics of the transitions are unestablished.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-ultron-ultron"
+      ],
+      "follows": [
+        "wi1e08-intrusion"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-president-glimpse",
+      "type": "observation",
+      "name": "President Rogers is glimpsed during the conflict",
+      "description": "One of the visited realities shows Steve Rogers in a presidential role; the circumstances of his election are not established.",
+      "time": "unknown",
+      "universe": "wi-ultron-president-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-president-rogers"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ],
+      "partOf": [
+        "wi1e08-multiverse-fight"
+      ]
+    },
+    {
+      "id": "wi1e08-uatu-retreat",
+      "type": "departure",
+      "name": "Uatu escapes Ultron",
+      "description": "Ultron overcomes the Watcher in their confrontation and Uatu leaves rather than be destroyed.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-ultron-ultron"
+      ],
+      "follows": [
+        "wi1e08-multiverse-fight"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-domain-taken",
+      "type": "occupation",
+      "name": "Ultron takes the observational domain",
+      "description": "Ultron is left with access to the context used by the Watcher to observe realities.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-ultron-watcher-plane",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron"
+      ],
+      "follows": [
+        "wi1e08-uatu-retreat"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    },
+    {
+      "id": "wi1e08-seek-strange",
+      "type": "encounter",
+      "name": "Uatu seeks help from Strange Supreme",
+      "description": "Uatu visits the surviving sorcerer associated with the earlier episode’s collapsed reality and asks for aid. The post-split sorcerer identity is not assigned to a pre-split character ID pending review.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu"
+      ],
+      "follows": [
+        "wi1e08-uatu-retreat"
+      ],
+      "depictedIn": [
+        "what-if-s01e08"
+      ]
+    }
+  ]
+}

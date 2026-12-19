@@ -16,3 +16,17 @@ header .settings-trigger{margin-left:auto;font-size:13px}header>a:last-child{mar
 .worldline-universe-heading{font-size:16px;font-weight:600;color:#b8cee5;margin:6px 0 12px}
 
 .record-images{margin:0 0 24px}.record-image-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}.record-image{margin:0;background:#182332;border:1px solid #354052;border-radius:10px;padding:12px;min-width:0}.record-image img{display:block;width:100%;max-height:320px;object-fit:contain;border-radius:6px;background:#10151e}.record-image figcaption{overflow-wrap:anywhere}.record-image figcaption p{margin:8px 0}.record-image figcaption small{display:block;color:#bfcddd;margin-top:4px}.record-image-links{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;margin-top:8px}
+
+/* Keep dense entity histories scannable; the title row is the expansion control. */
+.timeline-event,.density-compact .timeline-event{padding:0;margin:0 0 5px 5px}
+.timeline-toggle{display:flex;width:100%;align-items:center;gap:8px;flex-wrap:wrap;text-align:left;padding:7px 10px;background:transparent;border:0;border-radius:0 6px 6px 0;color:#dbe9fa}
+.timeline-toggle:hover{background:#24354a;filter:none}
+.timeline-toggle:focus-visible{outline:2px solid #8fc9ff;outline-offset:2px}
+.timeline-chevron{flex-shrink:0;color:#8fc9ff;width:12px}
+.timeline-title{font-weight:600;flex:1;min-width:0;overflow-wrap:anywhere}
+.timeline-summary-meta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.timeline-details{border-top:1px solid #354052;padding:5px 12px 12px}
+.timeline-event>.timeline-details,.density-compact .timeline-event>.timeline-details{margin-top:0}
+.timeline-details .record-meta>a{font-size:13px}
+.density-compact .timeline-toggle{padding:4px 8px}
+@media(max-width:700px){.timeline-summary-meta{flex-basis:100%;padding-left:20px}.timeline-event,.density-compact .timeline-event{margin-left:0}}

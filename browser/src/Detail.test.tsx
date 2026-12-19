@@ -15,8 +15,16 @@ describe('record exploration',()=>{
   fireEvent.click(screen.getByRole('button',{name:'History (1)'}));
   expect(screen.getByRole('button',{name:'History (1)'}).getAttribute('aria-pressed')).toBe('true');
   expect(screen.getByText('Unplaced dates')).toBeTruthy();
-  expect(screen.getByRole('link',{name:'Associated event'}).getAttribute('href')).toBe('#a');
+  const toggle=screen.getByRole('button',{name:/Associated event/});
+  expect(toggle.getAttribute('aria-expanded')).toBe('false');
+  expect(screen.queryByText('Recorded time')).toBeNull();
   expect(screen.getByText('depicted')).toBeTruthy();
+  fireEvent.click(toggle);
+  expect(toggle.getAttribute('aria-expanded')).toBe('true');
+  expect(screen.getByRole('link',{name:'Open event'}).getAttribute('href')).toBe('#a');
+  expect(screen.getByText('Recorded time')).toBeTruthy();
+  fireEvent.click(toggle);
+  expect(screen.queryByRole('link',{name:'Open event'})).toBeNull();
  });
  it('groups explicit incoming references and preserves raw provenance',()=>{
   render(<Detail record={entity} c={c} id="e"/>);
@@ -32,6 +40,23 @@ describe('record exploration',()=>{
   expect(screen.getByRole('button',{name:'Overview'}).getAttribute('aria-pressed')).toBe('true');
   expect(screen.queryByRole('button',{name:/History/})).toBeNull();
  });
+});
+
+it('expands timeline entries independently',()=>{
+ const second={...event,id:'b',name:'Second event',description:'Second event details'};
+ const graph=indexCatalogue([entity,event,second]);
+ render(<Detail record={entity} c={graph} id="e"/>);
+ fireEvent.click(screen.getByRole('button',{name:'History (2)'}));
+ const first=screen.getByRole('button',{name:/Associated event/});
+ const next=screen.getByRole('button',{name:/Second event/});
+ fireEvent.click(first);
+ expect(next.getAttribute('aria-expanded')).toBe('false');
+ expect(screen.queryByText('Second event details')).toBeNull();
+ fireEvent.click(next);
+ expect(screen.getByText('Second event details')).toBeTruthy();
+ expect(first.getAttribute('aria-expanded')).toBe('true');
+ fireEvent.click(first);
+ expect(next.getAttribute('aria-expanded')).toBe('true');
 });
 
 describe('constituent event exploration',()=>{
@@ -66,6 +91,7 @@ describe('precision-aware history',()=>{
   render(<Detail record={entity} c={graph} id="e"/>);
   fireEvent.click(screen.getByRole('button',{name:'History (1)'}));
   expect(screen.getByText('Year precision · no month recorded')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:/Parent occurrence/}));
   expect(screen.getByRole('link',{name:'Earlier linked occurrence'}).getAttribute('href')).toBe('#prior');
   expect(screen.queryByRole('link',{name:'Nested occurrence'})).toBeNull();
   fireEvent.click(screen.getByRole('button',{name:'Show constituent events (1)'}));
@@ -92,7 +118,7 @@ it('shows variant navigation with independent identity links',()=>{
   const graph=indexCatalogue([entity,occurrence('later','2008',['earlier']),occurrence('earliest','1945'),occurrence('earlier','2008'),occurrence('latest','2010')]);
   const {container}=render(<Detail record={entity} c={graph} id="e"/>);
   fireEvent.click(screen.getByRole('button',{name:/History/}));
-  expect(Array.from(container.querySelectorAll('.timeline-event > a')).map(a=>a.textContent)).toEqual(['earliest','earlier','later','latest']);
+  expect(Array.from(container.querySelectorAll('.timeline-event .timeline-title')).map(a=>a.textContent)).toEqual(['earliest','earlier','later','latest']);
  });
 
 

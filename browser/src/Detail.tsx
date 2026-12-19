@@ -17,17 +17,21 @@ function Value({value,c,reference=false}:{value:unknown;c:Catalogue;reference?:b
  return <span>{String(value)}</span>;
 }
 function TimelineCard({event:e,entity,c,precision,reason}:{event:RecordData;entity:RecordData;c:Catalogue;precision:string;reason?:string}){
+ const [detailsOpen,setDetailsOpen]=useState(false);
  const [expanded,setExpanded]=useState(false);
  const others=(Array.isArray(e.participants)?e.participants:[]).filter(id=>id!==entity.id);
  const fields:[string,unknown][]=entity.type==='location'?[['Participants',others]]:entity.type==='artefact'?[['Associated participants',others],['Location',e.location]]:[[entity.type==='character'?'With':'Other participants',others],['Location',e.location]];
  const children=constituentEvents(c,e.id);
  const following=(c.reverse.get(e.id)||[]).filter(r=>r._kind==='event'&&asArray(r.follows).includes(e.id));
- return <div className="timeline-event"><RecordLink record={e}/><div className="record-meta"><small>{[e.type,e.calendar].filter(Boolean).join(' · ')}</small><span className="precision-label">{precision}</span><Evidence value={e.evidence}/></div>
+ return <div className="timeline-event">
+ <button type="button" className="timeline-toggle" aria-expanded={detailsOpen} onClick={()=>setDetailsOpen(v=>!v)}><span className="timeline-chevron" aria-hidden="true">{detailsOpen?'▾':'▸'}</span><span className="timeline-title">{title(e)}</span><span className="timeline-summary-meta"><span className="precision-label">{precision}</span><Evidence value={e.evidence}/></span></button>
+ {detailsOpen&&<div className="timeline-details"><div className="record-meta"><RecordLink record={e}>Open event</RecordLink><small>{[e.type,e.calendar].filter(Boolean).join(' · ')}</small></div>
  {detailDescription(e)&&<p>{detailDescription(e)}</p>}{reason&&<p className="empty-note">{reason}</p>}{e.time!==undefined&&<div><small>Recorded time</small><Value value={e.time} c={c}/></div>}
  {fields.filter(([,v])=>v!==undefined&&(!Array.isArray(v)||v.length)).map(([label,v])=><div key={label}><small>{label}</small>{asArray(v).map((x,i)=><React.Fragment key={i}>{i>0?' · ':null}<Value value={x} c={c} reference/></React.Fragment>)}</div>)}
  {Array.isArray(e.follows)&&e.follows.length>0&&<div><small>Recorded as following{e.relationshipEvidence!==undefined?' · relationship evidence: '+String(e.relationshipEvidence):''}</small>{e.follows.map((id,i)=><React.Fragment key={i}>{i>0?' · ':null}<Value value={id} c={c} reference/></React.Fragment>)}</div>}
  {following.length>0&&<div><small>Events explicitly recorded as following this event</small>{following.map((r,i)=><React.Fragment key={r.id}>{i>0?' · ':null}<RecordLink record={r}/></React.Fragment>)}</div>}
  {children.length>0&&<><button className="timeline-expand" type="button" aria-expanded={expanded} onClick={()=>setExpanded(v=>!v)}>{expanded?'Hide':'Show'} constituent events ({children.length})</button>{expanded&&<><p className="empty-note">Containment only; these events may not directly involve the selected entity.</p><ul className="constituent-tree">{children.map(child=><ConstituentBranch key={child.id} record={child} c={c} ancestors={[e.id]}/>)}</ul></>}</>}
+ </div>}
  </div>;
 }
 function RangeDisplay({range}:{range:Range}){

@@ -24,6 +24,14 @@ describe('display preferences',()=>{
   first.unmount();
   expect(renderHook(()=>useStoredPreferences()).result.current.prefs.density).toBe('compact');
  });
+ it('migrates legacy entity defaults to overview while retaining other preferences',()=>{
+  localStorage.setItem('mcu-atlas.preferences.v1',JSON.stringify({...defaults,entityView:'history',density:'compact',timeline:'years',evidence:false}));
+  const first=renderHook(()=>useStoredPreferences());
+  expect(first.result.current.prefs).toEqual({...defaults,density:'compact',timeline:'years',evidence:false});
+  act(()=>first.result.current.setPrefs({...first.result.current.prefs,entityView:'history'}));
+  first.unmount();
+  expect(renderHook(()=>useStoredPreferences()).result.current.prefs.entityView).toBe('history');
+ });
  it('uses initial expansion preferences',()=>{
   render(<PreferencesContext.Provider value={{...defaults,timeline:'years'}}><DateGroup level={0} className="year" label="2008" count={1}><DateGroup level={1} className="month" label="2008-01" count={1}>Event</DateGroup></DateGroup></PreferencesContext.Provider>);
   expect(screen.getByText('2008').closest('details')?.open).toBe(true);

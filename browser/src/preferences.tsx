@@ -1,7 +1,8 @@
 import React,{createContext,useContext,useEffect,useRef,useState} from 'react';
 export type Preferences={density:'comfortable'|'compact';entityView:'history'|'overview';eventView:'overview'|'constituents';timeline:'expanded'|'years'|'collapsed';evidence:boolean};
 export const defaults:Preferences={density:'comfortable',entityView:'overview',eventView:'overview',timeline:'expanded',evidence:true};
-export const storageKey='mcu-atlas.preferences.v1';
+export const storageKey='mcu-atlas.preferences.v2';
+const legacyStorageKey='mcu-atlas.preferences.v1';
 export function readPreferences(raw:string|null):Preferences{
  try{
   const p=JSON.parse(raw??'null');
@@ -12,7 +13,7 @@ export function readPreferences(raw:string|null):Preferences{
 export const PreferencesContext=createContext<Preferences>(defaults);
 export const usePreferences=()=>useContext(PreferencesContext);
 export function useStoredPreferences(){
- const [prefs,setPrefs]=useState<Preferences>(()=>{try{return readPreferences(window.localStorage.getItem(storageKey))}catch{return {...defaults}}});
+ const [prefs,setPrefs]=useState<Preferences>(()=>{try{const saved=window.localStorage.getItem(storageKey);return saved===null?{...readPreferences(window.localStorage.getItem(legacyStorageKey)),entityView:defaults.entityView}:readPreferences(saved)}catch{return {...defaults}}});
  const [persistent,setPersistent]=useState(true);
  useEffect(()=>{try{window.localStorage.setItem(storageKey,JSON.stringify(prefs));setPersistent(true)}catch{setPersistent(false)}},[prefs]);
  return {prefs,setPrefs,persistent};

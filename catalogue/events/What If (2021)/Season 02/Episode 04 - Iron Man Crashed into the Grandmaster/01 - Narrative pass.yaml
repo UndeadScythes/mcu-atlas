@@ -1,0 +1,1600 @@
+{
+  "entities": [
+    {
+      "id": "wi-gamora-victory-grandmaster",
+      "type": "character",
+      "name": "Grandmaster",
+      "description": "Sakaar's ruler, who stages deadly chariot competitions and wagers his rule against Stark's armour.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "grandmaster",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-valkyrie",
+      "type": "character",
+      "name": "Valkyrie",
+      "description": "Experienced Sakaaran racer who joins Stark's effort to depose the Grandmaster and becomes Sakaar's king.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "rag-valkyrie",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-korg",
+      "type": "character",
+      "name": "Korg",
+      "description": "Kronan racer who becomes Stark's ally and accepts an advisory role under Valkyrie.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "korg",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-topaz",
+      "type": "character",
+      "name": "Topaz",
+      "description": "The Grandmaster's enforcer and attendant, who participates in his final race.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "rag-topaz",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-thanos",
+      "type": "character",
+      "name": "Thanos",
+      "description": "Gamora's adoptive father, who seeks retribution against Stark for the defeat of the Chitauri.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "thanos",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-snuffy",
+      "type": "creature",
+      "name": "Snuffy",
+      "description": "Large arena beast used as the Grandmaster's champion; known by Korg.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-beasts",
+      "type": "group",
+      "name": "Snuffy's fellow arena beasts",
+      "description": "Two large creatures released to obstruct competitors in the decisive race; Korg calls them Snuffy's brothers without establishing biological kinship.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-nikos",
+      "type": "creature",
+      "name": "Nikos",
+      "description": "Small animal Korg names while visiting the tavern.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-pepper",
+      "type": "character",
+      "name": "Pepper Potts",
+      "description": "Stark's partner on Earth, whom he hopes to return to.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "pepper-potts"
+    },
+    {
+      "id": "wi-gamora-victory-chitauri",
+      "type": "organisation",
+      "name": "Chitauri army",
+      "description": "Force whose attack on Earth is thwarted by Stark, provoking Thanos's retaliation.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "chitauri-army"
+    },
+    {
+      "id": "wi-gamora-victory-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "Stark's home planet and target of the Chitauri invasion.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "earth"
+    },
+    {
+      "id": "wi-gamora-victory-new-york",
+      "type": "location",
+      "name": "New York City",
+      "description": "City threatened by the Chitauri invasion.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "new-york-city",
+      "within": "wi-gamora-victory-earth"
+    },
+    {
+      "id": "wi-gamora-victory-sakaar",
+      "type": "location",
+      "name": "Sakaar",
+      "description": "Refuse-strewn planet ruled by the Grandmaster until the decisive race; local temporal correspondence with Earth is uncertain.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "sakaar",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-palace",
+      "type": "location",
+      "name": "Grandmaster's palace",
+      "description": "Seat of the Grandmaster's rule and site of Stark's unexpected arrival.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ],
+      "within": "wi-gamora-victory-sakaar"
+    },
+    {
+      "id": "wi-gamora-victory-arena",
+      "type": "location",
+      "name": "Sakaar arena",
+      "description": "Venue for lethal racing competitions and the subsequent contest for rule.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "rag-arena",
+      "depictedIn": [
+        "what-if-s02e04"
+      ],
+      "within": "wi-gamora-victory-sakaar"
+    },
+    {
+      "id": "wi-gamora-victory-cell",
+      "type": "location",
+      "name": "Palace detention cell",
+      "description": "Enclosure where Topaz confines Stark, Korg and Gamora.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ],
+      "within": "wi-gamora-victory-palace"
+    },
+    {
+      "id": "wi-gamora-victory-hangar",
+      "type": "location",
+      "name": "Sakaar spacecraft facility",
+      "description": "Facility where Stark and Korg attempt to secure a way off the planet.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ],
+      "within": "wi-gamora-victory-sakaar"
+    },
+    {
+      "id": "wi-gamora-victory-tavern",
+      "type": "location",
+      "name": "Sakaar tavern",
+      "description": "Drinking establishment where Stark and Korg seek Valkyrie's help.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ],
+      "within": "wi-gamora-victory-sakaar"
+    },
+    {
+      "id": "wi-gamora-victory-workshop",
+      "type": "location",
+      "name": "Sakaar workshop",
+      "description": "Site where Stark develops equipment for his challenge.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ],
+      "within": "wi-gamora-victory-sakaar"
+    },
+    {
+      "id": "wi-gamora-victory-thanos-site",
+      "type": "location",
+      "name": "Thanos's meeting place",
+      "description": "Location where Gamora presents Stark to Thanos; exact identification is not established.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-missile",
+      "type": "artefact",
+      "name": "Nuclear missile",
+      "description": "Earth-launched missile carried through the portal by Stark.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "manhattan-nuclear-missile",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-mothership",
+      "type": "artefact",
+      "name": "Chitauri mothership",
+      "description": "Target of the redirected nuclear missile.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "chitauri-mothership",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-original-armour",
+      "type": "artefact",
+      "name": "Iron Man armour",
+      "description": "Armour worn during the New York intervention, damaged or malfunctioning after Stark reaches Sakaar.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "mark-vii-armour",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-arc-reactor",
+      "type": "artefact",
+      "name": "Stark's arc reactor",
+      "description": "Chest-mounted electrical power source used to disable a restraint.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-shock-restraints",
+      "type": "group",
+      "name": "Sakaar shock restraints",
+      "description": "Remotely activated devices used by the Grandmaster's guards to incapacitate prisoners.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-shock-controller",
+      "type": "artefact",
+      "name": "Shock restraint controller",
+      "description": "Handheld control used to activate Gamora's restraint.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-gamora-gun",
+      "type": "artefact",
+      "name": "Gamora's gun",
+      "description": "Weapon with which Gamora attacks Snuffy and pursues Stark.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-melt-stick",
+      "type": "artefact",
+      "name": "Melt stick",
+      "description": "Topaz's device capable of rendering a target fluid; later used on Thanos.",
+      "universe": "wi-gamora-victory-universe",
+      "variantOf": "rag-melt-stick",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-new-armour",
+      "type": "artefact",
+      "name": "Sakaar Iron Man armour",
+      "description": "Equipment built by Stark from locally available technology that can reconfigure as a racing vehicle.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-stark-chariot",
+      "type": "artefact",
+      "name": "Stark's assigned chariot",
+      "description": "Vehicle provided by the Grandmaster for the race, distinct from Stark's transforming armour.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-grandmaster-chariot",
+      "type": "artefact",
+      "name": "Grandmaster's chariot",
+      "description": "Vehicle driven by the Grandmaster in the race for control.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-val-chariot",
+      "type": "artefact",
+      "name": "Valkyrie and Korg's chariot",
+      "description": "Race vehicle used by the allies during the challenge.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-gamora-chariot",
+      "type": "artefact",
+      "name": "Gamora's chariot",
+      "description": "Vehicle used by Gamora when compelled to contest the race.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-topaz-chariot",
+      "type": "artefact",
+      "name": "Topaz's chariot",
+      "description": "Vehicle used by Topaz, fitted with the melt stick.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-communicator",
+      "type": "artefact",
+      "name": "Gamora's communicator",
+      "description": "Device Stark supplies so that they can speak during the contest.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-guards",
+      "type": "group",
+      "name": "Grandmaster's guards",
+      "description": "Personnel enforcing the Grandmaster's authority.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-escape-ship",
+      "type": "artefact",
+      "name": "Escape spacecraft",
+      "description": "Vessel Stark and Korg attempt to use before Gamora destroys it.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-departure-ship",
+      "type": "artefact",
+      "name": "Stark's departure spacecraft",
+      "description": "Vessel boarded by Stark after the race, aboard which Gamora confronts him.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e04-missile",
+      "type": "combat",
+      "name": "Stark redirects the nuclear missile",
+      "description": "During the Chitauri invasion, Stark carries the nuclear weapon through the portal rather than letting it strike New York.",
+      "time": "2012",
+      "universe": "wi-gamora-victory-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-missile",
+        "wi-gamora-victory-original-armour"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-mothership",
+      "type": "destruction",
+      "name": "The Chitauri mothership is destroyed",
+      "description": "The redirected missile detonates at the invading force's ship, ending its immediate threat.",
+      "time": "2012",
+      "universe": "wi-gamora-victory-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-missile",
+        "wi-gamora-victory-mothership"
+      ],
+      "follows": [
+        "wi2e04-missile"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-portal",
+      "type": "journey",
+      "name": "Stark fails to return through the portal",
+      "description": "The route back to Earth closes before Stark can return, leaving him stranded away from his home world.",
+      "time": "2012",
+      "universe": "wi-gamora-victory-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-original-armour"
+      ],
+      "follows": [
+        "wi2e04-mothership"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-arrival",
+      "type": "arrival",
+      "name": "Stark crashes into the palace on Sakaar",
+      "description": "Stark reaches Sakaar unexpectedly, where the Grandmaster and Topaz encounter him and extinguish his smouldering armour.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-original-armour",
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-topaz"
+      ],
+      "follows": [
+        "wi2e04-portal"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-recognition",
+      "type": "discussion",
+      "name": "Grandmaster recognises the Chitauri's defeater",
+      "description": "The Grandmaster identifies Stark by his widely known exploit and explains that time behaves differently on Sakaar; Tony is reassured that Earth prevailed.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-grandmaster"
+      ],
+      "follows": [
+        "wi2e04-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-stay",
+      "type": "coercion",
+      "name": "Grandmaster insists Stark attend his birthday",
+      "description": "Stark wants transport home, but the ruler makes his attendance at a celebration a condition of assistance, backed by intimidation.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-topaz"
+      ],
+      "follows": [
+        "wi2e04-recognition"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-race-birthday",
+      "type": "competition",
+      "name": "Grandmaster hosts his birthday race",
+      "description": "Stark watches competitors including Valkyrie and Korg navigate a violent public chariot contest.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-korg"
+      ],
+      "follows": [
+        "wi2e04-stay"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-val-crash",
+      "type": "accident",
+      "name": "Valkyrie survives her race crash",
+      "description": "Valkyrie's vehicle is wrecked and spectators jeer and throw objects rather than offering medical assistance.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-valkyrie"
+      ],
+      "follows": [
+        "wi2e04-race-birthday"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-famine",
+      "type": "discussion",
+      "name": "Grandmaster acknowledges Sakaar's food shortage",
+      "description": "The crowd's treatment of losing racers prompts Stark's concern; the ruler explains that food scarcity has changed the audience's customs.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-grandmaster"
+      ],
+      "follows": [
+        "wi2e04-val-crash"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-snuffy-release",
+      "type": "release",
+      "name": "Grandmaster releases Snuffy",
+      "description": "The ruler introduces his arena champion, placing the racers in further danger.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-snuffy",
+        "wi-gamora-victory-korg"
+      ],
+      "follows": [
+        "wi2e04-famine"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-rescue-attempt",
+      "type": "rescue",
+      "name": "Stark attempts to protect Korg",
+      "description": "Stark deploys his damaged armour and enters the arena to aid Korg, but the suit's malfunction frustrates the rescue.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-snuffy",
+        "wi-gamora-victory-original-armour"
+      ],
+      "follows": [
+        "wi2e04-snuffy-release"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-gamora-arrival",
+      "type": "combat",
+      "name": "Gamora intervenes against Snuffy",
+      "description": "Gamora fires on the arena beast, interrupting its attack on Stark and Korg.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-gamora-gun",
+        "wi-gamora-victory-snuffy",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg"
+      ],
+      "follows": [
+        "wi2e04-rescue-attempt"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-attack-stark",
+      "type": "combat",
+      "name": "Gamora attacks Stark",
+      "description": "Gamora turns her weapon on Stark, who does not yet know why she is pursuing him.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-gamora-gun"
+      ],
+      "follows": [
+        "wi2e04-gamora-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-capture",
+      "type": "capture",
+      "name": "Topaz ends the arena confrontation",
+      "description": "The Grandmaster's enforcer has the combatants restrained and confined after the interruption to the celebration.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-shock-restraints"
+      ],
+      "follows": [
+        "wi2e04-attack-stark"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-parentage",
+      "type": "disclosure",
+      "name": "Gamora identifies her father to Stark",
+      "description": "In confinement Gamora identifies herself as Thanos's daughter and describes his stated mission. Stark does not recognise Thanos.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-cell",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg"
+      ],
+      "follows": [
+        "wi2e04-capture"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-disable-restraint",
+      "type": "escape",
+      "name": "Stark disables his restraint",
+      "description": "Stark uses the reactor in his chest to overcome the shock restraint and opens the enclosure with his equipment.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-cell",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-arc-reactor",
+        "wi-gamora-victory-shock-restraints"
+      ],
+      "follows": [
+        "wi2e04-parentage"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-escape-cell",
+      "type": "escape",
+      "name": "Stark leaves with Korg",
+      "description": "The two escape together, leaving Gamora confined.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-cell",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi2e04-disable-restraint"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-guard-fight",
+      "type": "combat",
+      "name": "Korg overpowers guards during the escape",
+      "description": "Korg engages the guards while the pair seek a vessel for leaving Sakaar.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-hangar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-guards"
+      ],
+      "follows": [
+        "wi2e04-escape-cell"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-ship-destroyed",
+      "type": "destruction",
+      "name": "Gamora interrupts the attempted departure",
+      "description": "Gamora has escaped confinement by an unestablished means and destroys the vessel that Stark and Korg intended to use.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-hangar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-gamora-gun",
+        "wi-gamora-victory-escape-ship"
+      ],
+      "follows": [
+        "wi2e04-guard-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-shock-gamora",
+      "type": "combat",
+      "name": "Stark incapacitates Gamora using a controller",
+      "description": "Stark gains control of Gamora's restraint, briefly stopping her pursuit.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-hangar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-shock-controller",
+        "wi-gamora-victory-shock-restraints"
+      ],
+      "follows": [
+        "wi2e04-ship-destroyed"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-manhunt",
+      "type": "order",
+      "name": "Grandmaster orders a search for Stark",
+      "description": "The ruler broadcasts an appeal for the inhabitants to find Stark, diverting attention from their complaints about shortages and local conditions.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-sakaar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster"
+      ],
+      "follows": [
+        "wi2e04-ship-destroyed"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-revenge",
+      "type": "disclosure",
+      "name": "Gamora reveals Thanos's role in the invasion",
+      "description": "Gamora explains that Stark's defeat of the Chitauri brought him to her father's attention; Tony realises who was behind the assault on New York.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-hangar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg"
+      ],
+      "follows": [
+        "wi2e04-shock-gamora"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-save-sakaar",
+      "type": "decision",
+      "name": "Stark resolves to oppose the Grandmaster",
+      "description": "Instead of seeking immediate passage home, Stark decides to aid Sakaar's population and confront Thanos afterward.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-hangar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi2e04-revenge"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-recapture",
+      "type": "capture",
+      "name": "Topaz regains custody of Gamora",
+      "description": "After Stark and Korg depart, Topaz returns Gamora to confinement.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-sakaar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-shock-restraints"
+      ],
+      "follows": [
+        "wi2e04-save-sakaar"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-tavern",
+      "type": "discussion",
+      "name": "Stark seeks Valkyrie's assistance",
+      "description": "Stark and Korg meet the racer at a tavern and argue that they can challenge the Grandmaster using his own contests.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-tavern",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-valkyrie"
+      ],
+      "follows": [
+        "wi2e04-save-sakaar"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-nikos",
+      "type": "naming",
+      "name": "Korg names Nikos",
+      "description": "During the tavern encounter Korg takes an interest in a small creature and names it Nikos.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-tavern",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-nikos"
+      ],
+      "follows": [
+        "wi2e04-tavern"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-alliance",
+      "type": "agreement",
+      "name": "Valkyrie joins Stark and Korg",
+      "description": "Valkyrie agrees to cooperate in their attempt to end the Grandmaster's rule.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-tavern",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg"
+      ],
+      "follows": [
+        "wi2e04-tavern"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-armour-build",
+      "type": "creation",
+      "name": "Stark constructs Sakaar armour",
+      "description": "Stark develops new equipment using available materials as the allies prepare to challenge the ruler.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-new-armour"
+      ],
+      "follows": [
+        "wi2e04-alliance"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-melt-theft",
+      "type": "theft",
+      "name": "Gamora seizes the melt stick",
+      "description": "When Topaz approaches her confinement, Gamora takes the device and overcomes the guards.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-cell",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-guards",
+        "wi-gamora-victory-melt-stick"
+      ],
+      "follows": [
+        "wi2e04-recapture"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-hostage",
+      "type": "confrontation",
+      "name": "Gamora demands Stark from the Grandmaster",
+      "description": "Armed with the stolen device, Gamora threatens the ruler and his enforcer while seeking information about Stark.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-melt-stick"
+      ],
+      "follows": [
+        "wi2e04-melt-theft"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-challenge",
+      "type": "challenge",
+      "name": "Stark challenges the Grandmaster for Sakaar",
+      "description": "Stark hijacks the ruler's communications to issue a public offer: one race to determine who governs the planet.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-sakaar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-new-armour"
+      ],
+      "follows": [
+        "wi2e04-armour-build",
+        "wi2e04-hostage"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-wager",
+      "type": "agreement",
+      "name": "Grandmaster accepts Stark's wager",
+      "description": "Despite advice against it, the ruler agrees to the contest, reserving choice of vehicles and demanding Stark's armour if victorious.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi2e04-challenge"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-forced-race",
+      "type": "coercion",
+      "name": "Grandmaster conscripts Gamora into the race",
+      "description": "The Grandmaster insists Gamora participate, offering her access to Stark while requiring her to compete.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi2e04-wager"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-race-prep",
+      "type": "preparation",
+      "name": "Racers assemble for the contest",
+      "description": "Stark receives the assigned chariot; Korg accompanies Valkyrie, Topaz brings the melt stick and Gamora is placed in a race vehicle.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-stark-chariot",
+        "wi-gamora-victory-val-chariot",
+        "wi-gamora-victory-grandmaster-chariot",
+        "wi-gamora-victory-gamora-chariot",
+        "wi-gamora-victory-topaz-chariot",
+        "wi-gamora-victory-melt-stick"
+      ],
+      "follows": [
+        "wi2e04-forced-race"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-radio",
+      "type": "transfer",
+      "name": "Stark gives Gamora a communicator",
+      "description": "Before the start Stark supplies Gamora with a device for speaking during the race.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-communicator",
+        "wi-gamora-victory-gamora-chariot"
+      ],
+      "follows": [
+        "wi2e04-race-prep"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-race-start",
+      "type": "competition",
+      "name": "The decisive race begins",
+      "description": "The Grandmaster secures an unfair early advantage as the entrants begin competing.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-topaz"
+      ],
+      "follows": [
+        "wi2e04-radio"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-obstacles",
+      "type": "combat",
+      "name": "Grandmaster deploys course hazards",
+      "description": "The ruler manipulates the race to eliminate rivals; Valkyrie and Korg assist Stark as he pursues the leader.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi2e04-race-start"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-radio-advice",
+      "type": "discussion",
+      "name": "Stark questions Gamora's loyalty",
+      "description": "Over the communicator, Stark challenges Gamora to consider an identity independent of her father and his goals.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-communicator"
+      ],
+      "follows": [
+        "wi2e04-race-start"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-chariot-loss",
+      "type": "combat",
+      "name": "Topaz disables Stark's chariot",
+      "description": "Topaz takes Stark's assigned vehicle out of the contest, but he escapes it.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-stark-chariot",
+        "wi-gamora-victory-topaz-chariot"
+      ],
+      "follows": [
+        "wi2e04-obstacles"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-armour-car",
+      "type": "transformation",
+      "name": "Stark races in his reconfigured armour",
+      "description": "The new suit forms a vehicle, enabling Stark to continue the challenge despite losing the assigned chariot.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-new-armour"
+      ],
+      "follows": [
+        "wi2e04-chariot-loss"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-change",
+      "type": "discussion",
+      "name": "Stark describes his own change of direction",
+      "description": "Stark uses his past as an arms inventor and his decision to become Iron Man to argue that Gamora is not obliged to repeat her father's choices.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-communicator"
+      ],
+      "follows": [
+        "wi2e04-radio-advice",
+        "wi2e04-armour-car"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-beasts",
+      "type": "release",
+      "name": "Grandmaster sets two beasts on the racers",
+      "description": "Two creatures resembling Snuffy are released as additional obstacles to Stark's progress.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-beasts",
+        "wi-gamora-victory-tony"
+      ],
+      "follows": [
+        "wi2e04-armour-car"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-gamora-choice",
+      "type": "rescue",
+      "name": "Gamora chooses to help Stark",
+      "description": "Gamora intervenes against the beasts, enabling Stark to continue, and identifies herself by her own name during their exchange.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-beasts",
+        "wi-gamora-victory-gamora-chariot",
+        "wi-gamora-victory-communicator"
+      ],
+      "follows": [
+        "wi2e04-change",
+        "wi2e04-beasts"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-gamora-out",
+      "type": "defeat",
+      "name": "Gamora's vehicle is taken out of the contest",
+      "description": "Following her intervention, Gamora is no longer a contender for victory.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-gamora-chariot"
+      ],
+      "follows": [
+        "wi2e04-gamora-choice"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-val-out",
+      "type": "defeat",
+      "name": "Valkyrie and Korg fall out of contention",
+      "description": "The allies' vehicle no longer contests the lead, leaving Stark to vie with the Grandmaster.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-val-chariot"
+      ],
+      "follows": [
+        "wi2e04-gamora-out"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-finish",
+      "type": "victory",
+      "name": "Stark reaches the finish first",
+      "description": "Stark overtakes the Grandmaster and wins the race despite the ruler's advantages.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-new-armour",
+        "wi-gamora-victory-grandmaster-chariot"
+      ],
+      "follows": [
+        "wi2e04-val-out"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-tie",
+      "type": "dispute",
+      "name": "Grandmaster attempts to retain his throne",
+      "description": "The Grandmaster declares the result a tie and uses his claimed authority to award himself victory; Stark and the crowd reject the decision.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-tony"
+      ],
+      "follows": [
+        "wi2e04-finish"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-topaz-attack",
+      "type": "combat",
+      "name": "Topaz attempts to intervene against Stark",
+      "description": "Topaz approaches with the melt stick and Valkyrie collides with her vehicle, preventing the attack and dislodging the device.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-topaz",
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-melt-stick",
+        "wi-gamora-victory-topaz-chariot",
+        "wi-gamora-victory-val-chariot"
+      ],
+      "follows": [
+        "wi2e04-tie"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-grandmaster-melt",
+      "type": "transformation",
+      "name": "Grandmaster turns into a puddle",
+      "description": "The dislodged melt stick contacts the ruler and changes his physical form; he remains conscious and vocal.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-melt-stick"
+      ],
+      "follows": [
+        "wi2e04-topaz-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-val-king",
+      "type": "accession",
+      "name": "Valkyrie becomes king of Sakaar",
+      "description": "The crowd acclaims Valkyrie and Stark interprets their response as her selection to rule.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-korg"
+      ],
+      "follows": [
+        "wi2e04-grandmaster-melt"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-korg-counsel",
+      "type": "appointment",
+      "name": "Korg accepts a role advising Valkyrie",
+      "description": "Valkyrie offers Korg a position as special counsel to the king, and he agrees.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-arena",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-korg",
+        "wi-gamora-victory-tony"
+      ],
+      "follows": [
+        "wi2e04-val-king"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-farewell",
+      "type": "departure",
+      "name": "Stark declines to remain on Sakaar",
+      "description": "After celebrating with his allies Stark resolves to return to Pepper rather than assist in governing the planet.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-sakaar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-valkyrie",
+        "wi-gamora-victory-korg"
+      ],
+      "follows": [
+        "wi2e04-korg-counsel"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-gamora-ship",
+      "type": "confrontation",
+      "name": "Gamora confronts Stark aboard his spacecraft",
+      "description": "As Stark prepares to return home, Gamora insists she cannot go back to her father without him.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-departure-ship",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-departure-ship"
+      ],
+      "follows": [
+        "wi2e04-farewell"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-thanos-presentation",
+      "type": "encounter",
+      "name": "Gamora presents Stark to Thanos",
+      "description": "Gamora brings Stark before her father under the appearance of having fulfilled her mission; both are cooperating against him.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-thanos-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-thanos"
+      ],
+      "follows": [
+        "wi2e04-gamora-ship"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    },
+    {
+      "id": "wi2e04-thanos-melt",
+      "type": "combat",
+      "name": "Gamora uses the melt stick against Thanos",
+      "description": "Stark supplies the device and Gamora turns it on her father, completing their deception and defeating him.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-thanos-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-thanos",
+        "wi-gamora-victory-melt-stick"
+      ],
+      "follows": [
+        "wi2e04-thanos-presentation"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Secondary summaries describe Thanos as killed; the same device leaves the Grandmaster alive. The Watcher's later account establishes defeat, but verify independent evidence of death before asserting a lifecycle occurrence."
+        ]
+      },
+      "source": [
+        "what-if-s02e04",
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi2e04-puddle",
+      "type": "encounter",
+      "name": "Grandmaster seeks Topaz's help in his fluid form",
+      "description": "Still alive after his defeat, the Grandmaster asks Topaz to collect him with cleaning equipment.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "wi-gamora-victory-sakaar",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-grandmaster",
+        "wi-gamora-victory-topaz"
+      ],
+      "follows": [
+        "wi2e04-grandmaster-melt"
+      ],
+      "depictedIn": [
+        "what-if-s02e04"
+      ]
+    }
+  ]
+}

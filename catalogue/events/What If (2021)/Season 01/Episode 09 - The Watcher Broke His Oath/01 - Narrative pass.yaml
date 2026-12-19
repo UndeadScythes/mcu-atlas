@@ -4,33 +4,53 @@
       "id": "wi-gamora-victory-universe",
       "type": "universe",
       "name": "Gamora victorious universe",
-      "description": "Reality in which Gamora survived Sakaar and defeated Thanos, as described by Uatu. The precise divergence is not established.",
+      "description": "Reality in which Stark is stranded away from Earth following the Chitauri invasion, meets Gamora on Sakaar and helps her overcome Thanos. Its earliest divergence is not established.",
       "universe": "unknown",
       "depictedIn": [
-        "what-if-s01e09"
-      ]
+        "what-if-s01e09",
+        "what-if-s02e04"
+      ],
+      "source": [
+        "what-if-s01e09",
+        "what-if-s02e04"
+      ],
+      "nexusEvent": "wi2e04-portal"
     },
     {
       "id": "wi-gamora-victory-gamora",
       "type": "character",
       "name": "Gamora",
-      "description": "Warrior recruited by Uatu after overcoming Thanos; brings a device intended to destroy Infinity Stones.",
+      "description": "Thanos's adoptive daughter who pursues Stark following the defeat of the Chitauri, changes allegiance on Sakaar and overcomes Thanos with Stark's help before Uatu recruits her.",
       "universe": "wi-gamora-victory-universe",
       "depictedIn": [
-        "what-if-s01e09"
+        "what-if-s01e09",
+        "what-if-s02e04"
       ],
-      "variantOf": "gamora"
+      "variantOf": "gamora",
+      "source": [
+        "what-if-s01e09",
+        "what-if-s02e04"
+      ]
     },
     {
       "id": "wi-gamora-victory-tony",
       "type": "character",
       "name": "Tony Stark",
-      "description": "Armoured inventor working with Gamora before her recruitment.",
+      "description": "Iron Man stranded on Sakaar after the Chitauri invasion, whose intervention against the Grandmaster and partnership with Gamora precede his work with her at Eitri's forge.",
       "universe": "wi-gamora-victory-universe",
       "depictedIn": [
-        "what-if-s01e09"
+        "what-if-s01e09",
+        "what-if-s02e04"
       ],
-      "variantOf": "tony-stark"
+      "variantOf": "tony-stark",
+      "source": [
+        "what-if-s01e09",
+        "what-if-s02e04"
+      ],
+      "aliases": [
+        "Iron Man",
+        "Mr. Metal Mojo Man"
+      ]
     },
     {
       "id": "wi-gamora-victory-eitri",
@@ -259,6 +279,9 @@
       ],
       "depictedIn": [
         "what-if-s01e09"
+      ],
+      "follows": [
+        "wi2e04-thanos-melt"
       ]
     },
     {

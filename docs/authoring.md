@@ -137,3 +137,20 @@ source:
 ```
 
 The target normalised representation is a list. Applicable contextual defaults may supply source attribution, including production-level defaults and generated events; explicit record declarations override inherited values. Include all warranted sources when overriding with multiple productions. Do not infer that unrelated or relocated records originate in a production merely from filesystem placement. Independent entity records generally need explicit attribution. Omission without an applicable default means not recorded. Keep source distinct from evidence classification, research URLs, source paths and references representing fictional presence or interaction. A production entity may also be referenced by fictional events where independently supported. Both records also support optional `depictedIn` as a single production ID or list of IDs, normalised to a list. Author only with affirmative depiction evidence; it does not inherit from contextual defaults, parent events or lifecycle declarations. Never infer an entity's depiction from source attribution alone. Preserve `appearance` for descriptive physical characteristics. Do not invent attribution to fill gaps or assume a source establishes every property of a record. Both fields resolve to production entities and appear as separate browser references. Production-specific filtering and retrospective backfill remain future work. See [ontology](ontology.md#production-source-attribution-and-depiction).
+
+## Illustrative images (optional)
+
+Both entities and events (including production entities) may declare a non-empty `images` list of image annotations. Omit the field when none are recorded. These are descriptive presentation metadata, not fictional references, evidence, a depiction claim, or semantic roles. They do not inherit through context, containment, lifecycle generation or variants and require no event version change.
+
+```yaml
+images:
+  - url: https://example.org/image.png
+    sourceUrl: https://example.org/original-publication
+    caption: Illustrative description
+    credit: Example rights holder
+    license: unknown
+```
+
+The direct image URL and original source-page URL are required HTTPS links. Caption, alternative text (`alt`), credit, license and licenseUrl are optional. Public availability alone is not permission to reproduce a work; only record links to lawfully published material. Default display is link-only. An author may explicitly set `embed: true` only after verifying that the intended publication is permitted, with a non-unknown license or permission statement, credit and HTTPS licenseUrl pointing to the supporting terms/permission. Respect applicable attribution and other conditions; attribution and a report link are not substitutes for permission. Review uncertain, expired or changed terms before embedding. A validator checks structure, not actual rights or availability. No remote image is downloaded into the catalogue, and reporting must remain usable when a link is unavailable.
+
+For every displayed or linked image, consumers should expose the original source and a “Report image” mechanism identifying the record ID, image entry, URL and catalogue provenance. The browser uses the normalised `_path` to link to the GitHub catalogue file and prefill a new issue for removal or correction requests; the visitor chooses whether to submit. The link targets the source file, not an author-guessed line number. No image or issue is created by catalogue normalisation.

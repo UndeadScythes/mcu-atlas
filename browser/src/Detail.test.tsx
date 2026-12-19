@@ -118,3 +118,36 @@ it('links production sources and depictions separately without inferring history
  expect(screen.getByRole('heading',{name:'Source (2)'})).toBeTruthy();
  expect(screen.getByRole('heading',{name:/Depicted in \(1\)/i})).toBeTruthy();
 });
+
+
+it('renders image links with a prefilled removal report but does not embed unverified images',()=>{
+ const picture={url:'https://example.org/image.png',sourceUrl:'https://example.org/page',caption:'Example image',license:'unknown'};
+ const withImage={...entity,_path:'events/Example film/01 - Scene.yaml',images:[picture]};
+ const graph=indexCatalogue([withImage]);
+ render(<Detail record={withImage} c={graph} id="e"/>);
+ expect(screen.queryByRole('img')).toBeNull();
+ expect(screen.getByRole('link',{name:'View source'}).getAttribute('href')).toBe(picture.sourceUrl);
+ const catalogue=screen.getByRole('link',{name:'Catalogue reference'}).getAttribute('href')!;
+ expect(catalogue).toContain('/blob/main/catalogue/events/Example%20film/01%20-%20Scene.yaml');
+ const issue=new URL(screen.getByRole('link',{name:'Report image 1'}).getAttribute('href')!);
+ expect(issue.pathname).toBe('/UndeadScythes/mcu-atlas/issues/new');
+ expect(issue.searchParams.get('body')).toContain(catalogue);
+ expect(issue.searchParams.get('body')).toContain(picture.url);
+ expect(issue.searchParams.get('body')).toContain('Record ID: e');
+});
+
+it('embeds only explicitly permitted images and preserves reporting when loading fails',()=>{
+ const valid={url:'https://example.org/image.png',sourceUrl:'https://example.org/page',caption:'Example image',alt:'An illustrative example',license:'CC BY 4.0',licenseUrl:'https://example.org/license',credit:'Example photographer',embed:true};
+ const invalid={...valid,url:'javascript:alert(1)'};
+ const withImage={...event,images:[valid,invalid]};
+ const graph=indexCatalogue([withImage]);
+ render(<Detail record={withImage} c={graph} id="a"/>);
+ const img=screen.getByRole('img',{name:'An illustrative example'});
+ expect(img.getAttribute('src')).toBe(valid.url);
+ expect(screen.getAllByRole('img')).toHaveLength(1);
+ fireEvent.error(img);
+ expect(screen.queryByRole('img')).toBeNull();
+ expect(screen.getByText('Image unavailable.')).toBeTruthy();
+ expect(screen.getByRole('link',{name:'Report image 1'})).toBeTruthy();
+ expect(screen.getByRole('link',{name:'Report image 2'})).toBeTruthy();
+});

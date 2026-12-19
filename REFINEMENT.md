@@ -68,3 +68,7 @@ Future work:
 4. Expose source attribution in browser entity/event detail views as production links; consider later production filtering. Populate the separate `depictedIn` field only when evidence distinguishes direct depictions from reports, mentions and inference. Do not infer depictions solely from general sources or legacy participants. Keep the existing `appearance` field unchanged. Validate normalisation and consumer regression behaviour. Track reviewed scope, unresolved cases and exact next cursor separately from coverage and coherence.
 
 Retrospective cursor: not started. Continue ordinary catalogue work using production references where evidence permits; reporter and historical backfill deferred.
+
+## Illustrative image curation — optional
+
+The approved image annotations and browser reporting mechanism require no retrospective catalogue backfill. Add only relevant, lawfully published references within approved production scope; default link-only. Verify reuse terms before opting into embedding. Review reported, broken or misattributed links and remove or correct affected entries; never rely on a report link as permission. Existing records have no new mandatory fields. Future report consumers can use the same annotations and source traceability policy.

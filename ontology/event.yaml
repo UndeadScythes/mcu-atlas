@@ -5,6 +5,7 @@ required: [id, type, version]
 properties:
   source: {$ref: '#/$defs/productionReferences'}
   depictedIn: {$ref: '#/$defs/productionReferences'}
+  images: {$ref: '#/$defs/imageReferences'}
   metadata:
     type: object
     additionalProperties: true
@@ -36,6 +37,34 @@ properties:
   causes: false
   enables: false
 $defs:
+  imageReferences:
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items:
+      type: object
+      required: [url, sourceUrl]
+      properties:
+        url: {$ref: '#/$defs/imageUrl'}
+        sourceUrl: {$ref: '#/$defs/imageUrl'}
+        caption: {type: string, minLength: 1, pattern: '\S'}
+        alt: {type: string, minLength: 1, pattern: '\S'}
+        credit: {type: string, minLength: 1, pattern: '\S'}
+        license: {type: string, minLength: 1, pattern: '\S'}
+        licenseUrl: {$ref: '#/$defs/imageUrl'}
+        embed: {type: boolean}
+      if:
+        required: [embed]
+        properties:
+          embed: {const: true}
+      then:
+        required: [credit, license, licenseUrl]
+        properties:
+          license:
+            not: {pattern: '^\s*[Uu][Nn][Kk][Nn][Oo][Ww][Nn]\s*$'}
+  imageUrl:
+    type: string
+    pattern: '^https://[^\s/?#]+[^\s]*$'
   productionReferences:
     type: array
     minItems: 1

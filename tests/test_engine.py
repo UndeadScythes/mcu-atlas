@@ -311,3 +311,55 @@ events:
   {field}: {value}
 """)
     assert any(field in error for error in validate(normalise(tmp_path)))
+
+
+def test_image_annotations_are_optional_and_not_inherited(tmp_path):
+    write(tmp_path, "defaults.yaml", "version: 0\n")
+    write(tmp_path, "records.yaml", """entities:
+- id: person
+  type: character
+  images:
+  - url: https://example.org/image.png
+    sourceUrl: https://example.org/source
+    license: unknown
+  birth: {}
+events:
+- id: scene
+  type: occurrence
+  images:
+  - url: https://example.org/approved.png
+    sourceUrl: https://example.org/source
+    caption: Example
+    credit: Example photographer
+    license: CC BY 4.0
+    licenseUrl: https://example.org/license
+    embed: true
+  events:
+  - id: child
+    type: occurrence
+""")
+    records = normalise(tmp_path)
+    by_id = index(records)
+    assert not validate(records)
+    assert by_id["person"]["images"][0]["license"] == "unknown"
+    assert by_id["scene"]["images"][0]["embed"] is True
+    assert "images" not in by_id["person.birth"]
+    assert "images" not in by_id["child"]
+
+
+@pytest.mark.parametrize("kind", ["entity", "event"])
+@pytest.mark.parametrize("images", [
+    "https://example.org/image.png",
+    "[]",
+    "[{url: 'https://example.org/image.png'}]",
+    "[{url: 'javascript:alert(1)', sourceUrl: 'https://example.org/source'}]",
+    "[{url: 'http://example.org/image.png', sourceUrl: 'https://example.org/source'}]",
+    "[{url: 'https://example.org/image.png', sourceUrl: 'https://example.org/source', embed: true}]",
+    "[{url: 'https://example.org/image.png', sourceUrl: 'https://example.org/source', embed: true, credit: Example, license: unknown, licenseUrl: 'https://example.org/license'}]",
+])
+def test_invalid_image_annotations(tmp_path, kind, images):
+    declaration = f"id: example\ntype: example\nimages: {images}\n"
+    if kind == "event":
+        declaration = "version: 0\nevents:\n- " + declaration.replace("\n", "\n  ").rstrip() + "\n"
+    write(tmp_path, "example.yaml", declaration)
+    assert any("images" in error for error in validate(normalise(tmp_path)))

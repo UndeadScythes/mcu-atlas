@@ -5,6 +5,7 @@ import {projectChronology} from './chronology';
 import {RelativeGroups} from './RelativeGroups';
 import type {Range} from './chronology';
 import {DateGroup,usePreferences} from './preferences';
+import {RecordImages} from './RecordImages';
 const href=(id:string)=>'#'+encodeURIComponent(id);
 function RecordLink({record,children,onSelect}:{record:RecordData;children?:React.ReactNode;onSelect?:()=>void}){
  return <a href={href(record.id)} onClick={()=>onSelect?.()}>{children??title(record)}</a>;
@@ -82,7 +83,7 @@ function RecordView({record,c}:{record:RecordData;c:Catalogue}){
  const [tab,setTab]=useState<Tab>(()=>isEntity?prefs.entityView:prefs.eventView==='constituents'&&constituentEvents(c,id).length?'constituents':'overview');
  const [copy,setCopy]=useState('');
  const tabs:{id:Tab;label:string}[]=[{id:'overview',label:'Overview'},...(isEntity?[{id:'history' as const,label:'History ('+timelineEvents(record,c.records).length+')'}]:[]),...(!isEntity&&constituentEvents(c,id).length?[{id:'constituents' as const,label:'Constituents ('+constituentEvents(c,id).length+')'}]:[]),{id:'references',label:'References ('+incoming.length+')'},{id:'data',label:'Data'}];
- const entries=Object.entries(record).filter(([k])=>k!=='id'&&k!=='description'&&!k.startsWith('_'));
+ const entries=Object.entries(record).filter(([k])=>k!=='id'&&k!=='description'&&k!=='images'&&!k.startsWith('_'));
  const refs=referenceFields(record);
  const variants=isEntity?variantFamily(c,record):[];
  const copyText=async(text:string)=>{try{await navigator.clipboard.writeText(text);setCopy('Copied')}catch{setCopy('Unable to copy; use the browser address bar or select the JSON.')}};
@@ -98,7 +99,7 @@ function RecordView({record,c}:{record:RecordData;c:Catalogue}){
  </div>
  <div className="record-tabs" role="group" aria-label="Record views">{tabs.map(t=><button key={t.id} type="button" aria-pressed={tab===t.id} onClick={()=>{setTab(t.id);setCopy('')}}>{t.label}</button>)}</div>
  <section className="record-panel" aria-label={tabs.find(t=>t.id===tab)?.label}>
- {tab==='overview'&&<>{!isEntity&&constituentEvents(c,id).length>0&&<div className="constituent-callout"><button type="button" onClick={()=>setTab('constituents')}>Explore constituent events ({constituentEvents(c,id).length}) →</button></div>}<h3>Recorded properties</h3><Properties record={record} c={c} entries={entries.filter(([k])=>!refs.includes(k))}/><h3>Outgoing references</h3><Properties record={record} c={c} entries={entries.filter(([k])=>refs.includes(k))}/></>}
+ {tab==='overview'&&<><RecordImages record={record}/>{!isEntity&&constituentEvents(c,id).length>0&&<div className="constituent-callout"><button type="button" onClick={()=>setTab('constituents')}>Explore constituent events ({constituentEvents(c,id).length}) →</button></div>}<h3>Recorded properties</h3><Properties record={record} c={c} entries={entries.filter(([k])=>!refs.includes(k))}/><h3>Outgoing references</h3><Properties record={record} c={c} entries={entries.filter(([k])=>refs.includes(k))}/></>}
  {tab==='history'&&<Timeline entity={record} c={c}/>}
  {tab==='constituents'&&<Constituents record={record} c={c}/>}
  {tab==='references'&&<><h3>Outgoing references</h3><Properties record={record} c={c} entries={entries.filter(([k])=>refs.includes(k))}/><h3>Referenced by ({incoming.length} unique records)</h3><p className="empty-note">Grouped by explicitly recorded reference field. Records can appear in multiple groups.</p>{!incoming.length&&<p>No incoming references recorded.</p>}{incomingGroups.map(group=><section key={group.field} className="reference-group"><h4>{human(group.field)} ({group.records.length})</h4>{group.records.map(r=><div key={r.id} className="ref"><RecordLink record={r}/><small>{summary(r,prefs.evidence)}</small></div>)}</section>)}</>}

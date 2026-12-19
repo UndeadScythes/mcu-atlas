@@ -1,0 +1,1419 @@
+{
+  "entities": [
+    {
+      "id": "wi-nova-nebula-universe",
+      "type": "universe",
+      "name": "Nova Corps Nebula universe",
+      "description": "Reality where Ronan turns against Thanos and Nebula subsequently joins the Nova Corps. The earliest divergence is unknown.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "nexusEvent": "wi2e01-coup"
+    },
+    {
+      "id": "wi-nova-nebula",
+      "type": "character",
+      "name": "Nebula",
+      "description": "Former Black Order member recruited into the Nova Corps after losing her family; investigates Yondu’s death and defends Xandar.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "nebula",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-ronan",
+      "type": "character",
+      "name": "Ronan the Accuser",
+      "description": "Kree military leader who overthrows Thanos and later attempts to conquer Xandar.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "ronan",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "death": "wi2e01-ronan-death"
+    },
+    {
+      "id": "wi-nova-thanos",
+      "type": "character",
+      "name": "Thanos",
+      "description": "Father of Nebula and Gamora, killed in Ronan’s betrayal as recounted by the Watcher.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "thanos",
+      "death": "wi2e01-thanos-death"
+    },
+    {
+      "id": "wi-nova-gamora",
+      "type": "character",
+      "name": "Gamora",
+      "description": "Nebula’s sister, reported lost when Ronan defeats Thanos.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "gamora",
+      "death": "wi2e01-gamora-death"
+    },
+    {
+      "id": "wi-nova-irani",
+      "type": "character",
+      "name": "Irani Rael",
+      "description": "Nova Prime who recruits Nebula and protects Xandar before secretly agreeing to surrender it to Ronan.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "irani-rael",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "aliases": [
+        "Nova Prime"
+      ],
+      "death": "wi2e01-irani-death"
+    },
+    {
+      "id": "wi-nova-yondu",
+      "type": "character",
+      "name": "Yondu Udonta",
+      "description": "Former associate of Nebula whose body she discovers; his arrow contains a crucial clue.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "yondu-udonta",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "death": "wi2e01-yondu-death"
+    },
+    {
+      "id": "wi-nova-saal",
+      "type": "character",
+      "name": "Garthan Saal",
+      "description": "Nova Corps officer who obstructs the investigation and later assists Nova Prime against Nebula.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "garthan-saal",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-yon-rogg",
+      "type": "character",
+      "name": "Yon-Rogg",
+      "description": "Kree agent imprisoned for breaching Xandarian security, recruited by Nebula for the investigation and secretly allied with Nova Prime.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "yon-rogg",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-howard",
+      "type": "character",
+      "name": "Howard the Duck",
+      "description": "Casino proprietor who reluctantly helps Nebula oppose the planned invasion.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "howard-the-duck",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-korg",
+      "type": "character",
+      "name": "Korg",
+      "description": "Bartender who recognises the mainframe schematics and subsequently fights alongside Nebula.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "korg",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-groot",
+      "type": "character",
+      "name": "Groot",
+      "description": "Tree-like resident of Howard's casino who joins the effort to defend Xandar.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "groot",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-miek",
+      "type": "character",
+      "name": "Miek",
+      "description": "Member of Howard's circle who helps Nebula after her escape and joins the confrontation.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "miek",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-drax",
+      "type": "character",
+      "name": "Drax",
+      "description": "Patron seen gambling in Howard's casino.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "drax",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-worldmind",
+      "type": "artificial-intelligence",
+      "name": "Worldmind",
+      "description": "Xandarian intelligence system queried by Nebula during her investigation.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-xandar",
+      "type": "location",
+      "name": "Xandar",
+      "description": "Planet isolated behind a planetary shield following Ronan's first offensive.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "xandar",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-alley",
+      "type": "location",
+      "name": "Yondu’s crime scene",
+      "description": "Xandarian alley where Nebula finds Yondu’s body and later recovers his arrow.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "within": "wi-nova-xandar"
+    },
+    {
+      "id": "wi-nova-casino",
+      "type": "location",
+      "name": "Howard’s casino",
+      "description": "Bar and gambling establishment where Nebula seeks help and later receives repairs.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "within": "wi-nova-xandar"
+    },
+    {
+      "id": "wi-nova-prison",
+      "type": "location",
+      "name": "Xandarian correctional facility",
+      "description": "Prison holding Yon-Rogg prior to Nebula’s intervention.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "within": "wi-nova-xandar"
+    },
+    {
+      "id": "wi-nova-mainframe-site",
+      "type": "location",
+      "name": "Xandarian mainframe complex",
+      "description": "Deep installation containing the B-42 data core which stores shield-generator code.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "within": "wi-nova-xandar"
+    },
+    {
+      "id": "wi-nova-hq",
+      "type": "location",
+      "name": "Nova Corps shield-control facility",
+      "description": "Facility from which Nova Prime directs the attempted surrender of Xandar; precise correspondence to the Sacred Timeline headquarters is unestablished.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "within": "wi-nova-xandar"
+    },
+    {
+      "id": "wi-nova-corps",
+      "type": "organisation",
+      "name": "Nova Corps",
+      "description": "Xandarian defence and law enforcement institution in this reality.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "nova-corps",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-ronan-forces",
+      "type": "organisation",
+      "name": "Ronan’s forces",
+      "description": "Military forces that attack Xandar and later attempt to pass through the shield.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "ronan-forces",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-shield",
+      "type": "artefact",
+      "name": "Xandar planetary shield",
+      "description": "Planetary defensive field activated against Ronan, operated by a generator and its control system.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-shield-generator",
+      "type": "artefact",
+      "name": "Planetary shield generator",
+      "description": "System used to activate and control Xandar’s planetary defences.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-core",
+      "type": "artefact",
+      "name": "B-42 mainframe core",
+      "description": "Data infrastructure holding municipal information and shield-control source files.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-schematics",
+      "type": "information",
+      "name": "Mainframe schematics",
+      "description": "Projection recovered from Yondu's arrow, identified as plans for the city's B-42 mainframe.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-shield-code",
+      "type": "information",
+      "name": "Planetary shield control code",
+      "description": "Source information sought by the conspirators and altered by Nebula; different copies and physical media are not separately identified.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-arrow",
+      "type": "artefact",
+      "name": "Yondu’s Yaka arrow",
+      "description": "Whistle-controlled arrow recovered by Nebula; it provides the schematics and is later used by her.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "yondu-yaka-arrow",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-fin",
+      "type": "artefact",
+      "name": "Yondu’s control fin",
+      "description": "Control device adopted by Nebula to operate the recovered Yaka arrow; precise model unestablished.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-nebula-ship",
+      "type": "artefact",
+      "name": "Nebula’s Nova craft",
+      "description": "Vehicle used by Nebula during her investigation and journey with Yon-Rogg.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-dark-aster",
+      "type": "artefact",
+      "name": "Dark Aster",
+      "description": "Ronan’s flagship, destroyed during the attempted passage through the planetary shield.",
+      "universe": "wi-nova-nebula-universe",
+      "variantOf": "dark-aster",
+      "depictedIn": [
+        "what-if-s02e01"
+      ],
+      "destruction": "wi2e01-fleet-loss"
+    },
+    {
+      "id": "wi-nova-prime-craft",
+      "type": "artefact",
+      "name": "Nova Prime’s escape craft",
+      "description": "Craft used in Rael’s unsuccessful escape from Nebula.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi-nova-data-drive",
+      "type": "artefact",
+      "name": "Yon-Rogg’s data drive",
+      "description": "Device used by Yon-Rogg to extract the downloaded code from Nebula.",
+      "universe": "wi-nova-nebula-universe",
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e01-yondu-found",
+      "type": "discovery",
+      "name": "Nebula finds Yondu’s body",
+      "description": "Nebula encounters Yondu’s body and suspects deliberate killing rather than an ordinary criminal's death.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-alley",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-yondu"
+      ],
+      "follows": [
+        "wi2e01-yondu-death"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-saal-obstruction",
+      "type": "confrontation",
+      "name": "Saal dismisses Nebula’s investigation",
+      "description": "Saal and his officers take control of the crime scene, disparage Nebula's former allegiance and demand that the site be cleared.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-alley",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-saal",
+        "wi-nova-corps",
+        "wi-nova-yondu"
+      ],
+      "follows": [
+        "wi2e01-yondu-found"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-coup",
+      "type": "betrayal",
+      "name": "Ronan turns against Thanos",
+      "description": "The Watcher recounts how Ronan successfully betrayed Thanos and left Nebula without her former family.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-nova-ronan",
+        "wi-nova-thanos"
+      ]
+    },
+    {
+      "id": "wi2e01-thanos-death",
+      "type": "death",
+      "name": "Thanos is killed in Ronan’s coup",
+      "description": "Thanos falls during the successful betrayal as recounted in the episode.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-nova-ronan",
+        "wi-nova-thanos"
+      ],
+      "follows": [
+        "wi2e01-coup"
+      ]
+    },
+    {
+      "id": "wi2e01-gamora-death",
+      "type": "death",
+      "name": "Gamora dies in the overthrow of Thanos",
+      "description": "The Watcher describes Nebula losing her sister as part of Thanos’s fall. The precise individual circumstances are not established.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-nova-gamora"
+      ],
+      "follows": [
+        "wi2e01-coup"
+      ]
+    },
+    {
+      "id": "wi2e01-recruitment",
+      "type": "recruitment",
+      "name": "Nova Prime offers Nebula a new life",
+      "description": "After her losses, Nebula accepts Irani Rael’s support and is recruited into the Nova Corps.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-irani",
+        "wi-nova-corps"
+      ],
+      "follows": [
+        "wi2e01-thanos-death",
+        "wi2e01-gamora-death"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-oath",
+      "type": "agreement",
+      "name": "Nebula takes the Nova Corps oath",
+      "description": "Nebula swears the corps' commitment to defend Xandar and follow its guiding principles.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-corps"
+      ],
+      "follows": [
+        "wi2e01-recruitment"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-first-attack",
+      "type": "attack",
+      "name": "Ronan attacks Xandar",
+      "description": "Ronan's offensive brings Xandar close to destruction and forces its defenders to seek protection.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-ronan",
+        "wi-nova-ronan-forces",
+        "wi-nova-corps"
+      ],
+      "follows": [
+        "wi2e01-oath"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-lockdown",
+      "type": "activation",
+      "name": "Nova Prime activates the planetary shield",
+      "description": "Irani commands the activation of the shield, blocking Ronan's forces but cutting Xandar off from the wider galaxy. The system was designed to last fifty years.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-shield",
+        "wi-nova-shield-generator",
+        "wi-nova-corps"
+      ],
+      "follows": [
+        "wi2e01-first-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-isolation",
+      "type": "social-change",
+      "name": "Xandar deteriorates during five years of isolation",
+      "description": "Nebula recounts the social deterioration and increased disorder following the lockdown; the investigation takes place five years into isolation.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "reported",
+      "participants": [
+        "wi-nova-shield",
+        "wi-nova-corps"
+      ],
+      "follows": [
+        "wi2e01-lockdown"
+      ]
+    },
+    {
+      "id": "wi2e01-yondu-death",
+      "type": "death",
+      "name": "Yondu is killed",
+      "description": "Yondu dies before Nebula discovers his body. She believes he was killed while protecting the information later found in his arrow; the individual killer is not established. The site of death is not established by the discovery site.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "wi-nova-yondu"
+      ],
+      "follows": [
+        "wi2e01-lockdown"
+      ]
+    },
+    {
+      "id": "wi2e01-arrow-recovery",
+      "type": "acquisition",
+      "name": "Nebula retrieves Yondu’s Yaka arrow",
+      "description": "Nebula returns to the scene and uses a recording of Yondu's voice and whistle to locate his arrow.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-alley",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-arrow"
+      ],
+      "follows": [
+        "wi2e01-saal-obstruction"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-projection",
+      "type": "discovery",
+      "name": "Yondu’s arrow reveals schematics",
+      "description": "Nebula observes the arrow projecting unfamiliar technical plans.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-alley",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-arrow",
+        "wi-nova-schematics"
+      ],
+      "follows": [
+        "wi2e01-arrow-recovery"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-worldmind-query",
+      "type": "investigation",
+      "name": "Nebula searches Xandarian archives",
+      "description": "A query to Worldmind, including a request to check unofficial archives, fails to identify the schematics.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-nebula-ship",
+        "wi-nova-worldmind",
+        "wi-nova-schematics"
+      ],
+      "follows": [
+        "wi2e01-projection"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-prime-orders",
+      "type": "communication",
+      "name": "Nova Prime secretly assigns the case to Nebula",
+      "description": "Rael gives Nebula a dawn deadline and tells her to pursue the case without ordinary restrictions, claiming Xandar faces a grave threat.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-nebula",
+        "wi-nova-nebula-ship"
+      ],
+      "follows": [
+        "wi2e01-worldmind-query"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-casino-arrival",
+      "type": "arrival",
+      "name": "Nebula visits Howard’s casino",
+      "description": "Nebula seeks help from Howard, encountering Korg and other patrons; Groot, Miek and Drax are seen in the establishment.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-casino",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-howard",
+        "wi-nova-korg",
+        "wi-nova-groot",
+        "wi-nova-miek",
+        "wi-nova-drax"
+      ],
+      "follows": [
+        "wi2e01-prime-orders"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-schematics-id",
+      "type": "discovery",
+      "name": "Korg identifies the mainframe schematics",
+      "description": "Korg recognises the plans as those of a B-42 citywide mainframe and explains the presence of shield-control code in the system.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-casino",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-howard",
+        "wi-nova-korg",
+        "wi-nova-schematics",
+        "wi-nova-core",
+        "wi-nova-shield-code"
+      ],
+      "follows": [
+        "wi2e01-casino-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-invasion-deduction",
+      "type": "investigation",
+      "name": "Nebula deduces a possible invasion plot",
+      "description": "Nebula concludes the information may enable an attacker to disable Xandar’s defences and decides to destroy the source files.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-casino",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-korg",
+        "wi-nova-howard",
+        "wi-nova-shield-code"
+      ],
+      "follows": [
+        "wi2e01-schematics-id"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-prior-arrest",
+      "type": "arrest",
+      "name": "Nebula previously arrests Yon-Rogg",
+      "description": "Nebula tells Yon-Rogg that she arrested him for infiltrating Xandarian security. The timing, site and details of the arrest remain unspecified.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-yon-rogg"
+      ]
+    },
+    {
+      "id": "wi2e01-prison-visit",
+      "type": "agreement",
+      "name": "Nebula seeks Yon-Rogg’s assistance",
+      "description": "Nebula approaches the imprisoned infiltrator and offers him an opportunity to leave in exchange for helping her enter the mainframe.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-prison",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-yon-rogg"
+      ],
+      "follows": [
+        "wi2e01-invasion-deduction",
+        "wi2e01-prior-arrest"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-prison-escape",
+      "type": "escape",
+      "name": "Nebula and Yon-Rogg leave the prison",
+      "description": "Nebula engineers a containment disruption and escapes with Yon-Rogg.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-prison",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-yon-rogg"
+      ],
+      "follows": [
+        "wi2e01-prison-visit"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-mainframe-journey",
+      "type": "journey",
+      "name": "Nebula and Yon-Rogg travel to the mainframe",
+      "description": "The pair travel together to the restricted installation.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-mainframe-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-yon-rogg"
+      ],
+      "follows": [
+        "wi2e01-prison-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-infiltration",
+      "type": "infiltration",
+      "name": "Yon-Rogg helps Nebula reach the core",
+      "description": "The pair bypass the installation's security and gain access to the submerged mainframe.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-mainframe-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-yon-rogg",
+        "wi-nova-core"
+      ],
+      "follows": [
+        "wi2e01-mainframe-journey"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-interface",
+      "type": "connection",
+      "name": "Nebula connects to the B-42 core",
+      "description": "The mainframe recognises Nebula as compatible and establishes a connection with her cybernetic systems.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-mainframe-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-core"
+      ],
+      "follows": [
+        "wi2e01-infiltration"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-download",
+      "type": "transfer",
+      "name": "Nebula downloads the shield-control code",
+      "description": "Nebula retrieves the protected code through the interface.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-mainframe-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-core",
+        "wi-nova-shield-code"
+      ],
+      "follows": [
+        "wi2e01-interface"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-code-alteration",
+      "type": "modification",
+      "name": "Nebula alters the code before Yon-Rogg takes it",
+      "description": "Nebula later explains that she anticipated the betrayal and modified the codes to close the shield again after opening. The precise point in the download process is unspecified.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-mainframe-site",
+      "evidence": "reported",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-shield-code"
+      ],
+      "follows": [
+        "wi2e01-interface"
+      ]
+    },
+    {
+      "id": "wi2e01-delete",
+      "type": "deletion",
+      "name": "Nebula deletes the mainframe source files",
+      "description": "The interface confirms deletion of the files from the core, without establishing the destruction of all copies of the information.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-mainframe-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-core",
+        "wi-nova-shield-code"
+      ],
+      "follows": [
+        "wi2e01-download"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-betrayal",
+      "type": "betrayal",
+      "name": "Yon-Rogg steals the downloaded code",
+      "description": "Yon-Rogg takes the modified code through a device connected to Nebula, leaving her system compromised.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-mainframe-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-yon-rogg",
+        "wi-nova-data-drive",
+        "wi-nova-shield-code"
+      ],
+      "follows": [
+        "wi2e01-delete",
+        "wi2e01-code-alteration"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-core-escape",
+      "type": "escape",
+      "name": "Nebula escapes the failing mainframe",
+      "description": "The core overheats and the flooding installation explodes; Nebula escapes into a tunnel while badly damaged.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-mainframe-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-core"
+      ],
+      "follows": [
+        "wi2e01-betrayal"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-prime-collusion",
+      "type": "agreement",
+      "name": "Nova Prime agrees to cooperate with Ronan",
+      "description": "Rael subsequently reveals that Ronan promised to leave her in charge in return for her cooperation. The place and date of the agreement are unknown.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-ronan"
+      ]
+    },
+    {
+      "id": "wi2e01-unmasking",
+      "type": "revelation",
+      "name": "Nova Prime reveals the conspiracy",
+      "description": "Rael and Yon-Rogg confront Nebula after her escape. Rael explains that she needed a compatible cyborg to retrieve the shield code and planned to surrender Xandar to Ronan.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-irani",
+        "wi-nova-yon-rogg",
+        "wi-nova-shield-code"
+      ],
+      "follows": [
+        "wi2e01-core-escape",
+        "wi2e01-prime-collusion"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-execution-order",
+      "type": "order",
+      "name": "Nova Prime orders Nebula’s death",
+      "description": "Rael directs Saal and his men to dispose of Nebula rather than leave her as a witness.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-saal",
+        "wi-nova-nebula",
+        "wi-nova-corps"
+      ],
+      "follows": [
+        "wi2e01-unmasking"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-execution-escape",
+      "type": "escape",
+      "name": "Nebula survives Saal’s attack",
+      "description": "Nebula resists the officers and leaps from an elevated location; Saal mistakenly concludes she cannot have survived.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-saal",
+        "wi-nova-corps"
+      ],
+      "follows": [
+        "wi2e01-execution-order"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-riot",
+      "type": "journey",
+      "name": "Nebula struggles through Xandar’s unrest",
+      "description": "Severely damaged, Nebula makes her way through hostile crowds protesting against the Nova Corps.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula"
+      ],
+      "follows": [
+        "wi2e01-execution-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-casino-repair",
+      "type": "repair",
+      "name": "Howard and friends repair Nebula",
+      "description": "Nebula reaches the casino and the group repairs her damaged cybernetic systems, restoring her ability to continue the fight.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-casino",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-howard",
+        "wi-nova-korg",
+        "wi-nova-groot",
+        "wi-nova-miek"
+      ],
+      "follows": [
+        "wi2e01-riot"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-help",
+      "type": "agreement",
+      "name": "Howard agrees to support Nebula",
+      "description": "Nebula exposes the imminent surrender to Ronan; Howard agrees to help after she suggests his business licence is threatened.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-casino",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-howard",
+        "wi-nova-korg",
+        "wi-nova-groot",
+        "wi-nova-miek"
+      ],
+      "follows": [
+        "wi2e01-casino-repair"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-fin-arrow",
+      "type": "equipment",
+      "name": "Nebula adopts Yondu’s fin and arrow",
+      "description": "Nebula equips the control fin and recovered Yaka arrow as the group prepares to confront Nova Prime.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-casino",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-fin",
+        "wi-nova-arrow"
+      ],
+      "follows": [
+        "wi2e01-help"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-hq-approach",
+      "type": "combat",
+      "name": "Nebula’s allies confront the conspirators",
+      "description": "Nebula leads Howard, Korg, Groot and Miek against Nova Corps personnel at the facility from which the invasion is being coordinated.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-hq",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-howard",
+        "wi-nova-korg",
+        "wi-nova-groot",
+        "wi-nova-miek",
+        "wi-nova-corps",
+        "wi-nova-arrow",
+        "wi-nova-fin"
+      ],
+      "follows": [
+        "wi2e01-fin-arrow"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-code-upload",
+      "type": "transfer",
+      "name": "Nova Prime’s forces upload the stolen code",
+      "description": "The conspirators load the compromised code into the shield-control system, believing it will permanently open the way to Ronan.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-hq",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-yon-rogg",
+        "wi-nova-shield-code",
+        "wi-nova-shield-generator"
+      ],
+      "follows": [
+        "wi2e01-betrayal",
+        "wi2e01-prime-collusion"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-shield-open",
+      "type": "deactivation",
+      "name": "Nova Prime opens the planetary shield",
+      "description": "The control system begins opening the protective barrier as Ronan’s fleet enters Xandar’s atmosphere.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-shield",
+        "wi-nova-shield-generator",
+        "wi-nova-ronan-forces",
+        "wi-nova-dark-aster"
+      ],
+      "follows": [
+        "wi2e01-code-upload"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-shield-return",
+      "type": "activation",
+      "name": "Nebula’s altered code closes the shield again",
+      "description": "The unexpected closure catches Ronan’s incoming vessels while they are passing through the barrier.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-shield",
+        "wi-nova-shield-generator",
+        "wi-nova-shield-code",
+        "wi-nova-dark-aster",
+        "wi-nova-ronan-forces"
+      ],
+      "follows": [
+        "wi2e01-shield-open",
+        "wi2e01-code-alteration"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-fleet-loss",
+      "type": "destruction",
+      "name": "Ronan’s incoming fleet is destroyed",
+      "description": "The shield closes across the incoming ships, destroying the Dark Aster and thwarting the attempted invasion.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-ronan-forces",
+        "wi-nova-dark-aster",
+        "wi-nova-shield"
+      ],
+      "follows": [
+        "wi2e01-shield-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-ronan-death",
+      "type": "death",
+      "name": "Ronan dies in the failed invasion",
+      "description": "Ronan is understood to perish in the destruction of his flagship; no separate individual death scene is established here.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "inferred",
+      "participants": [
+        "wi-nova-ronan",
+        "wi-nova-dark-aster"
+      ],
+      "follows": [
+        "wi2e01-fleet-loss"
+      ]
+    },
+    {
+      "id": "wi2e01-expose",
+      "type": "revelation",
+      "name": "Nebula explains the counter-deception",
+      "description": "Nebula reveals that Rael's instruction to disregard the oath alerted her to the betrayal and that the stolen code had been deliberately changed.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-hq",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-irani",
+        "wi-nova-yon-rogg",
+        "wi-nova-shield-code"
+      ],
+      "follows": [
+        "wi2e01-fleet-loss"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-hq-fight",
+      "type": "combat",
+      "name": "Nebula and allies resist Nova Prime’s forces",
+      "description": "The confrontation develops into a fight; Korg helps overcome Yon-Rogg and Saal while Nebula pursues Rael.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-hq",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-howard",
+        "wi-nova-groot",
+        "wi-nova-miek",
+        "wi-nova-korg",
+        "wi-nova-saal",
+        "wi-nova-yon-rogg",
+        "wi-nova-corps"
+      ],
+      "follows": [
+        "wi2e01-expose"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-prime-flight",
+      "type": "escape",
+      "name": "Nova Prime attempts to flee in a craft",
+      "description": "Rael activates an emergency takeoff and Nebula follows, clinging to the craft as it departs.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-hq",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-nebula",
+        "wi-nova-prime-craft"
+      ],
+      "follows": [
+        "wi2e01-hq-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-craft-crash",
+      "type": "crash",
+      "name": "Nova Prime’s craft crashes",
+      "description": "The escape fails and Rael and Nebula end up on a building above Xandar.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-nebula",
+        "wi-nova-prime-craft"
+      ],
+      "follows": [
+        "wi2e01-prime-flight"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-prime-fall",
+      "type": "fall",
+      "name": "Nova Prime falls despite Nebula’s attempt to help",
+      "description": "Nebula offers her hand to Rael, who rejects her commitment to the oath and falls from the building.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-irani",
+        "wi-nova-nebula"
+      ],
+      "follows": [
+        "wi2e01-craft-crash"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-irani-death",
+      "type": "death",
+      "name": "Irani Rael dies following her fall",
+      "description": "The outcome is reported in recaps as fatal; the fall is shown but a separate confirmation of death is not established.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "wi-nova-irani"
+      ],
+      "follows": [
+        "wi2e01-prime-fall"
+      ]
+    },
+    {
+      "id": "wi2e01-shield-lift",
+      "type": "deactivation",
+      "name": "Xandar’s shield opens after the invasion is stopped",
+      "description": "Light returns to Xandar following the defeat of Ronan and the conspirators; the planet is no longer visibly sealed behind the barrier.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-shield",
+        "wi-nova-shield-generator"
+      ],
+      "follows": [
+        "wi2e01-fleet-loss",
+        "wi2e01-prime-fall"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    },
+    {
+      "id": "wi2e01-epilogue",
+      "type": "discussion",
+      "name": "Nebula and Howard acknowledge Xandar’s recovery",
+      "description": "Howard credits Nebula for saving the planet and gives her the Super Nova nickname; she assures him his liquor licence is safe.",
+      "time": "unknown",
+      "universe": "wi-nova-nebula-universe",
+      "location": "wi-nova-xandar",
+      "evidence": "observed",
+      "participants": [
+        "wi-nova-nebula",
+        "wi-nova-howard"
+      ],
+      "follows": [
+        "wi2e01-shield-lift"
+      ],
+      "depictedIn": [
+        "what-if-s02e01"
+      ]
+    }
+  ]
+}

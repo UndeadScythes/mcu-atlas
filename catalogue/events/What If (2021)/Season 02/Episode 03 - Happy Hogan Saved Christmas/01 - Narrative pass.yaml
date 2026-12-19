@@ -1,0 +1,1551 @@
+{
+  "entities": [
+    {
+      "id": "wi-happy-christmas-universe",
+      "type": "universe",
+      "name": "Happy Hogan Christmas universe",
+      "description": "Reality in which Justin Hammer attacks Avengers Tower and Happy Hogan is exposed to an experimental gamma serum. The earliest divergence is not established.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "nexusEvent": "wi2e03-takeover"
+    },
+    {
+      "id": "wi-happy-christmas-happy",
+      "type": "character",
+      "name": "Harold Hogan",
+      "description": "Stark’s security chief, who accidentally injects himself with a gamma-radiated serum and develops a purple Hulk-like appearance while retaining his personal identity.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "happy-hogan",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Happy Hogan",
+        "Freak",
+        "Puffin-2"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-hammer",
+      "type": "character",
+      "name": "Justin Hammer",
+      "description": "Former defence contractor who attacks Avengers Tower to obtain an experimental serum and reclaim his public reputation.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "justin-hammer",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-darcy",
+      "type": "character",
+      "name": "Darcy Lewis",
+      "description": "Intern assisting Hogan with the Avengers’ holiday gala who helps him recover control of the tower.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "darcy-lewis",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Sparrow-1"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-hill",
+      "type": "character",
+      "name": "Maria Hill",
+      "description": "Director coordinating the party’s security, injured while trying to stop Hammer.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "maria-hill",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Eagle-1"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-sergei",
+      "type": "character",
+      "name": "Sergei",
+      "description": "Henchman employed by Hammer during the assault on Avengers Tower.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-rusty",
+      "type": "character",
+      "name": "Rustam Leonid Vyacheslav",
+      "description": "Henchman nicknamed Rusty who accompanies Hammer and Sergei.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Rusty"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-tony",
+      "type": "character",
+      "name": "Tony Stark",
+      "description": "Avenger and owner of the technology targeted by Hammer; ultimately recognises Hogan's efforts.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "tony-stark",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Iron Man"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-bruce",
+      "type": "character",
+      "name": "Bruce Banner",
+      "description": "Avenger whose blood is used in Stark’s experimental gamma serum.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "bruce-banner",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Hulk"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-natasha",
+      "type": "character",
+      "name": "Natasha Romanoff",
+      "description": "Avenger initially occupied by a former HYDRA agent who later helps identify the transformed Hogan.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "natasha-romanoff",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Black Widow"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-steve",
+      "type": "character",
+      "name": "Steve Rogers",
+      "description": "Avenger accompanying Stark during a holiday shopping trip and later returning to the tower.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "steve-rogers",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Captain America"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-clint",
+      "type": "character",
+      "name": "Clint Barton",
+      "description": "Avenger trying to obtain a holiday toy before joining the response.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "clint-barton",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "aliases": [
+        "Hawkeye"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-thor",
+      "type": "character",
+      "name": "Thor Odinson",
+      "description": "Avenger who arrives after the crisis is resolved.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "thor-odinson",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-hydra-agent",
+      "type": "character",
+      "name": "Former HYDRA agent confronting Romanoff",
+      "description": "Unidentified former HYDRA operative confronting Romanoff during Hogan’s call for help.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-avengers",
+      "type": "organisation",
+      "name": "Avengers",
+      "description": "Superhero team using Avengers Tower and holding a Christmas gala.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "avengers",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-iron-legion",
+      "type": "group",
+      "name": "Iron Legion",
+      "description": "Stark’s automated armoured units, temporarily commandeered by Hammer.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "aou-iron-legion",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-jarvis",
+      "type": "character",
+      "name": "J.A.R.V.I.S.",
+      "description": "Stark’s AI assistant controlling the tower’s systems; temporarily offline for maintenance.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "jarvis-ai"
+    },
+    {
+      "id": "wi-happy-christmas-werner",
+      "type": "artificial-intelligence",
+      "name": "W.E.R.N.E.R.",
+      "description": "Backup AI activated by Darcy and Hill; responds to them but refuses the requested assistance.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-friday",
+      "type": "artificial-intelligence",
+      "name": "F.R.I.D.A.Y.",
+      "description": "Backup AI option identified by Darcy during the attempted system recovery; not activated in this episode.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "friday-ai"
+    },
+    {
+      "id": "wi-happy-christmas-wadsworth",
+      "type": "artificial-intelligence",
+      "name": "W.A.D.S.W.O.R.T.H.",
+      "description": "Backup AI option identified by Darcy; its operation and capabilities are not established.",
+      "universe": "wi-happy-christmas-universe"
+    },
+    {
+      "id": "wi-happy-christmas-edith",
+      "type": "artificial-intelligence",
+      "name": "E.D.I.T.H. 1.0",
+      "description": "Named backup AI option identified by Darcy, distinct from the later Sacred Timeline deployment; its capabilities are unestablished.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "ffh-edith"
+    },
+    {
+      "id": "wi-happy-christmas-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "Planet on which the Christmas Eve incident takes place.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-ny",
+      "type": "location",
+      "name": "New York City",
+      "description": "City containing Avengers Tower.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "new-york-city",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "within": "wi-happy-christmas-earth"
+    },
+    {
+      "id": "wi-happy-christmas-tower",
+      "type": "location",
+      "name": "Avengers Tower",
+      "description": "Stark’s headquarters, site of the gala and Hammer’s attack.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "stark-tower",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "within": "wi-happy-christmas-ny"
+    },
+    {
+      "id": "wi-happy-christmas-gala",
+      "type": "location",
+      "name": "Avengers Tower gala area",
+      "description": "Area prepared for the holiday event and occupied by Hammer’s group.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "within": "wi-happy-christmas-tower"
+    },
+    {
+      "id": "wi-happy-christmas-lab",
+      "type": "location",
+      "name": "Stark’s laboratory and serum vault",
+      "description": "Restricted area holding the experimental sample and equipment.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "within": "wi-happy-christmas-tower"
+    },
+    {
+      "id": "wi-happy-christmas-penthouse",
+      "type": "location",
+      "name": "Avengers Tower penthouse",
+      "description": "Upper-floor space used by Hammer to hold Darcy and Hill and later site of the confrontation.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "within": "wi-happy-christmas-tower"
+    },
+    {
+      "id": "wi-happy-christmas-basement",
+      "type": "location",
+      "name": "Avengers Tower sub-basement",
+      "description": "Location of the tower mainframe and alternative AI programs.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "within": "wi-happy-christmas-tower"
+    },
+    {
+      "id": "wi-happy-christmas-armory",
+      "type": "location",
+      "name": "Avengers Tower armoury",
+      "description": "Secure area containing Stark’s equipment including the Hulkbuster armour.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "within": "wi-happy-christmas-tower"
+    },
+    {
+      "id": "wi-happy-christmas-gamma-serum",
+      "type": "substance",
+      "name": "Stark’s experimental gamma serum",
+      "description": "Gamma-radiated antigen derived from Banner’s blood; intended to explore a controllable Hulk-like transformation.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-injector",
+      "type": "artefact",
+      "name": "Gamma serum injector",
+      "description": "Device containing the experimental sample that Hogan accidentally uses on himself.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-tablet",
+      "type": "artefact",
+      "name": "Stark security control tablet",
+      "description": "Control device used by Hammer to change the Iron Legion’s operating instructions.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-confetti-arrow",
+      "type": "artefact",
+      "name": "Confetti arrow",
+      "description": "Arrow found among Stark’s stored equipment and used by Hogan as a distraction.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-hulkbuster",
+      "type": "artefact",
+      "name": "Hulkbuster armour",
+      "description": "Stark’s heavy armour temporarily used by Hammer against transformed Hogan.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "aou-hulkbuster-armour",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-ai-mainframe",
+      "type": "artefact",
+      "name": "Avengers Tower AI mainframe",
+      "description": "Computing infrastructure containing the tower’s AI recovery options and used in the failed attempt to restore control.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-iron-man-suit",
+      "type": "artefact",
+      "name": "Stark’s Iron Man armour",
+      "description": "Armour Stark wears when returning to the tower; model unspecified.",
+      "universe": "wi-happy-christmas-universe",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi-happy-christmas-captain-shield",
+      "type": "artefact",
+      "name": "Captain America’s shield",
+      "description": "Shield used by Rogers during the team’s confrontation with Hogan.",
+      "universe": "wi-happy-christmas-universe",
+      "variantOf": "captain-america-vibranium-shield",
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e03-hammer-arrest",
+      "type": "arrest",
+      "name": "Hammer is imprisoned after the Stark Expo incident",
+      "description": "The Watcher recounts Hammer’s imprisonment following his involvement in the earlier attack at Stark Expo.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-happy-christmas-hammer"
+      ]
+    },
+    {
+      "id": "wi2e03-revenge-plot",
+      "type": "planning",
+      "name": "Hammer plans his return while imprisoned",
+      "description": "The Watcher associates Hammer’s imprisonment with his later scheme to take Stark’s technology; exact arrangements and timing are unestablished.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-happy-christmas-hammer"
+      ],
+      "follows": [
+        "wi2e03-hammer-arrest"
+      ]
+    },
+    {
+      "id": "wi2e03-serum-research",
+      "type": "research",
+      "name": "Stark investigates controlled gamma transformation",
+      "description": "According to Hill, Stark is experimenting with Banner’s blood in pursuit of a Hulk-like transformation without the same problems of anger control.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-lab",
+      "evidence": "reported",
+      "participants": [
+        "wi-happy-christmas-tony",
+        "wi-happy-christmas-gamma-serum"
+      ]
+    },
+    {
+      "id": "wi2e03-jarvis-offline",
+      "type": "maintenance",
+      "name": "J.A.R.V.I.S. is taken offline for maintenance",
+      "description": "The tower’s usual AI is unavailable while maintenance is carried out; staff rely on manual communications.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "reported",
+      "participants": [
+        "wi-happy-christmas-jarvis"
+      ]
+    },
+    {
+      "id": "wi2e03-gala-preparation",
+      "type": "preparation",
+      "name": "Hogan and Lewis prepare the Christmas Eve gala",
+      "description": "Hogan oversees preparations at the tower while Darcy assists with catering and communications; the Watcher places this approximately two hours before the later fight.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-gala",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-avengers"
+      ],
+      "follows": [
+        "wi2e03-jarvis-offline"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hill-instructions",
+      "type": "discussion",
+      "name": "Hill directs Hogan to concentrate on the gala",
+      "description": "Hogan raises concerns about the tower’s security while J.A.R.V.I.S. is offline, but Hill directs him to focus on the celebration.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-hill"
+      ],
+      "follows": [
+        "wi2e03-gala-preparation"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-cherry-errand",
+      "type": "journey",
+      "name": "Hogan sends Darcy to obtain supplies",
+      "description": "Darcy leaves the tower on an errand to obtain cocktail cherries, putting her outside when the takeover begins.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-darcy"
+      ],
+      "follows": [
+        "wi2e03-gala-preparation"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hammer-entry",
+      "type": "arrival",
+      "name": "Hammer and his accomplices enter Avengers Tower",
+      "description": "Hammer, Sergei and Rusty enter the building while the party is being prepared.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty"
+      ],
+      "follows": [
+        "wi2e03-revenge-plot",
+        "wi2e03-cherry-errand"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-takeover",
+      "type": "attack",
+      "name": "Hammer seizes the party venue",
+      "description": "Hammer and his associates threaten the people inside and impose control over the gathering.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-gala",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty"
+      ],
+      "follows": [
+        "wi2e03-hammer-entry"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-legion-hijack",
+      "type": "reprogramming",
+      "name": "Hammer commandeers the Iron Legion",
+      "description": "Hammer uses a control tablet to alter the automated units’ targeting instructions and takes control over the tower’s defensive machines.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-tablet",
+        "wi-happy-christmas-iron-legion"
+      ],
+      "follows": [
+        "wi2e03-takeover"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-target-serum",
+      "type": "discovery",
+      "name": "Hogan learns Hammer is seeking gamma serum",
+      "description": "Hogan overhears Hammer’s plan to use Stark’s experimental sample to transform himself and informs Hill.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-lab",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty",
+        "wi-happy-christmas-gamma-serum"
+      ],
+      "follows": [
+        "wi2e03-legion-hijack",
+        "wi2e03-serum-research"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-vault-attempt",
+      "type": "attack",
+      "name": "Hammer’s accomplices attempt to open the vault",
+      "description": "Sergei and Rusty work to gain access to the sealed laboratory sample while Hammer goes upstairs.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-lab",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty",
+        "wi-happy-christmas-gamma-serum"
+      ],
+      "follows": [
+        "wi2e03-target-serum"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-counter-plan",
+      "type": "agreement",
+      "name": "Hill and Hogan divide the response",
+      "description": "Hill directs Hogan to secure the sample while she attempts to intercept Hammer.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hill",
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-target-serum"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hill-confrontation",
+      "type": "combat",
+      "name": "Hill confronts Hammer",
+      "description": "Hill attempts to apprehend Hammer, who calls on his commandeered Iron Legion to intervene.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hill",
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-iron-legion"
+      ],
+      "follows": [
+        "wi2e03-counter-plan"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hill-injury",
+      "type": "injury",
+      "name": "Hill is injured by the Iron Legion",
+      "description": "An attack by the automated units injures Hill and prevents her from stopping Hammer; she later tells Hogan her leg is broken.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hill",
+        "wi-happy-christmas-iron-legion",
+        "wi-happy-christmas-hammer"
+      ],
+      "follows": [
+        "wi2e03-hill-confrontation"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-vault-entry",
+      "type": "infiltration",
+      "name": "Hogan enters the laboratory to recover the sample",
+      "description": "Hogan reaches the restricted area during the attack and is exposed to Hammer’s accomplices.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-lab",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty"
+      ],
+      "follows": [
+        "wi2e03-counter-plan",
+        "wi2e03-vault-attempt"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-arrow-found",
+      "type": "discovery",
+      "name": "Hogan finds the confetti arrow",
+      "description": "While searching stored equipment for the sample, Hogan discovers an arrow designed to release confetti.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-lab",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-confetti-arrow"
+      ],
+      "follows": [
+        "wi2e03-vault-entry"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-serum-injection",
+      "type": "injection",
+      "name": "Hogan accidentally injects himself with gamma serum",
+      "description": "During the confrontation in the laboratory, Hogan accidentally releases the sample into his own body, initiating an unexpected transformation.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-lab",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-gamma-serum",
+        "wi-happy-christmas-injector"
+      ],
+      "follows": [
+        "wi2e03-vault-entry",
+        "wi2e03-arrow-found"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-leg-change",
+      "type": "transformation",
+      "name": "Hogan’s leg develops Hulk-like properties",
+      "description": "Hogan’s body begins changing, initially developing enlarged purple musculature in one leg.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-lab",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-serum-injection"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-lab-escape",
+      "type": "escape",
+      "name": "Hogan escapes the laboratory",
+      "description": "Hogan escapes Hammer’s men and the Iron Legion using his emerging strength; Hammer realises the intended serum is no longer available to him.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty",
+        "wi-happy-christmas-iron-legion",
+        "wi-happy-christmas-hammer"
+      ],
+      "follows": [
+        "wi2e03-leg-change"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hill-appeal",
+      "type": "communication",
+      "name": "Hill asks Hogan to save the tower",
+      "description": "The injured Hill contacts Hogan and asks him to stop Hammer; she is subsequently taken into custody by Hammer’s men.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hill",
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty"
+      ],
+      "follows": [
+        "wi2e03-hill-injury",
+        "wi2e03-lab-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-natasha-call",
+      "type": "communication",
+      "name": "Hogan tries to reach Romanoff",
+      "description": "Romanoff is dealing with a former HYDRA agent when Hogan calls and cannot immediately respond to his crisis.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-hill-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-natasha-conflict",
+      "type": "confrontation",
+      "name": "Romanoff faces a former HYDRA operative",
+      "description": "Romanoff is shown occupied with a former agent during her call with Hogan; the individual’s identity and ultimate fate are unspecified.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-natasha",
+        "wi-happy-christmas-hydra-agent"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Shown during the call; no relative absolute timing beyond the conversation established."
+        ]
+      }
+    },
+    {
+      "id": "wi2e03-stark-call",
+      "type": "communication",
+      "name": "Hogan attempts to alert Stark and Rogers",
+      "description": "Hogan contacts Stark during a busy shopping outing with Rogers but the call ends before he can secure help.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-natasha-call"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-shopping",
+      "type": "activity",
+      "name": "Stark and Rogers encounter holiday shoppers",
+      "description": "Stark and Rogers are busy with a dispute over a Captain America replica and an enthusiastic crowd during Hogan’s call.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-tony",
+        "wi-happy-christmas-steve"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-banner-call",
+      "type": "communication",
+      "name": "Hogan tries Banner while Barton is shopping",
+      "description": "Hogan calls Banner, but the latter is occupied with Barton’s difficulty obtaining a holiday toy.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-stark-call"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-toy-dispute",
+      "type": "confrontation",
+      "name": "Banner and Barton deal with a toy-shopping dispute",
+      "description": "Banner attempts to restrain escalating frustration as Barton insists on obtaining a toy promised to his family.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-bruce",
+        "wi-happy-christmas-clint"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-darcy-return",
+      "type": "arrival",
+      "name": "Darcy returns from her errand",
+      "description": "Darcy reports that she has obtained the cherries and is unaware of the takeover until Hogan warns her.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-ny",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-cherry-errand",
+        "wi2e03-banner-call"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-reboot-plan",
+      "type": "planning",
+      "name": "Hogan and Darcy plan to restore the tower AI",
+      "description": "Darcy’s suggestion to contact J.A.R.V.I.S. prompts Hogan to propose bringing the mainframe back online and regaining control of the building.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-jarvis",
+        "wi-happy-christmas-ai-mainframe"
+      ],
+      "follows": [
+        "wi2e03-darcy-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-pursuit",
+      "type": "escape",
+      "name": "Hogan evades pursuit using his increasing strength",
+      "description": "Hogan is pursued through the building and discovers that he can survive a fall and break restraints with his new strength.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-iron-legion",
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty"
+      ],
+      "follows": [
+        "wi2e03-lab-escape",
+        "wi2e03-reboot-plan"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-mainframe-search",
+      "type": "discovery",
+      "name": "Darcy locates the backup AI system",
+      "description": "Darcy finds the computing infrastructure in the sub-basement but does not locate a readily usable backup of J.A.R.V.I.S.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-basement",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-ai-mainframe"
+      ],
+      "follows": [
+        "wi2e03-reboot-plan"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-werner-selection",
+      "type": "selection",
+      "name": "Darcy selects W.E.R.N.E.R. as the alternative",
+      "description": "Darcy identifies a number of named backup AI options, including F.R.I.D.A.Y., W.A.D.S.W.O.R.T.H. and E.D.I.T.H. 1.0, and selects W.E.R.N.E.R.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-basement",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-ai-mainframe",
+        "wi-happy-christmas-werner"
+      ],
+      "follows": [
+        "wi2e03-mainframe-search"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-darcy-captured",
+      "type": "capture",
+      "name": "Darcy is captured during the recovery attempt",
+      "description": "Hammer’s controlled machines interrupt Darcy before she can complete the recovery and she is taken to the penthouse.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-basement",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-iron-legion"
+      ],
+      "follows": [
+        "wi2e03-werner-selection"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hostage-demand",
+      "type": "communication",
+      "name": "Hammer demands that Hogan surrender",
+      "description": "Hammer threatens Darcy and tells Hogan to come to the penthouse, intending to recover the serum from Hogan's body.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-penthouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-hill"
+      ],
+      "follows": [
+        "wi2e03-darcy-captured",
+        "wi2e03-hill-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-confetti-decoy",
+      "type": "deception",
+      "name": "Hogan uses the confetti arrow as a distraction",
+      "description": "Hogan sends a decoy ahead of his arrival, distracting Hammer's group and the Iron Legion.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-penthouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-confetti-arrow",
+        "wi-happy-christmas-iron-legion",
+        "wi-happy-christmas-hammer"
+      ],
+      "follows": [
+        "wi2e03-hostage-demand"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-full-transformation",
+      "type": "transformation",
+      "name": "Hogan appears in his fully transformed state",
+      "description": "Hogan emerges as a large purple Hulk-like figure. Darcy recognises him; he retains his identity and ability to act on his own intentions.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-penthouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-hill",
+        "wi-happy-christmas-hammer"
+      ],
+      "follows": [
+        "wi2e03-confetti-decoy",
+        "wi2e03-leg-change"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-henchmen-retreat",
+      "type": "escape",
+      "name": "Sergei and Rusty abandon the fight",
+      "description": "Hammer’s two accomplices retreat in response to the transformed Hogan, leaving Hammer to continue the attack.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-penthouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-sergei",
+        "wi-happy-christmas-rusty",
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-full-transformation"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hostage-release",
+      "type": "rescue",
+      "name": "Hogan frees Hill and Darcy",
+      "description": "Hogan releases the two captives and entrusts them with the AI recovery while he pursues Hammer.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-penthouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-hill",
+        "wi-happy-christmas-darcy"
+      ],
+      "follows": [
+        "wi2e03-full-transformation"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-armory-search",
+      "type": "arrival",
+      "name": "Hammer locates the armoury",
+      "description": "Hammer leaves the penthouse and searches the tower’s systems for the armoury.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-armory",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-tablet"
+      ],
+      "follows": [
+        "wi2e03-henchmen-retreat"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-legion-defeat",
+      "type": "combat",
+      "name": "Hogan overcomes more Iron Legion units",
+      "description": "Hogan uses his transformed strength to disable the controlled machines obstructing his approach to Hammer.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-iron-legion"
+      ],
+      "follows": [
+        "wi2e03-hostage-release"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hulkbuster-takeover",
+      "type": "acquisition",
+      "name": "Hammer takes control of the Hulkbuster armour",
+      "description": "Hammer uses Stark’s heavy armour to confront Hogan and renew his attempt to obtain the experimental serum.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-armory",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-hulkbuster",
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-armory-search",
+        "wi2e03-legion-defeat"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hulkbuster-fight",
+      "type": "combat",
+      "name": "Hogan battles Hammer in the Hulkbuster",
+      "description": "Hogan and Hammer fight through the tower, including the penthouse, damaging both the building and the armour.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-hulkbuster"
+      ],
+      "follows": [
+        "wi2e03-hulkbuster-takeover"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-werner-upload",
+      "type": "activation",
+      "name": "Darcy and Hill activate W.E.R.N.E.R.",
+      "description": "Darcy and Hill restart the computing system and bring the selected AI online, hoping to disengage Hulkbuster control.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-hill",
+        "wi-happy-christmas-werner",
+        "wi-happy-christmas-ai-mainframe"
+      ],
+      "follows": [
+        "wi2e03-hostage-release",
+        "wi2e03-werner-selection"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-werner-refusal",
+      "type": "refusal",
+      "name": "W.E.R.N.E.R. refuses the requested assistance",
+      "description": "The backup AI responds to the women but refuses to contact the Avengers or provide the requested intervention; Hogan must continue unaided.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-werner",
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-hill"
+      ],
+      "follows": [
+        "wi2e03-werner-upload"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-armor-damage",
+      "type": "damage",
+      "name": "Hogan damages the Hulkbuster armour",
+      "description": "Hogan overpowers the armour sufficiently to damage it while Hammer remains inside.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-hulkbuster"
+      ],
+      "follows": [
+        "wi2e03-hulkbuster-fight",
+        "wi2e03-werner-refusal"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-avengers-return",
+      "type": "arrival",
+      "name": "The Avengers return to the burning tower",
+      "description": "Stark, Rogers, Romanoff, Barton and Banner arrive as Hogan and Hammer are fighting; Thor is absent.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-tony",
+        "wi-happy-christmas-steve",
+        "wi-happy-christmas-natasha",
+        "wi-happy-christmas-clint",
+        "wi-happy-christmas-bruce",
+        "wi-happy-christmas-avengers"
+      ],
+      "follows": [
+        "wi2e03-armor-damage"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-friendly-fire",
+      "type": "combat",
+      "name": "The Avengers mistake Hogan for the threat",
+      "description": "The team attacks the unfamiliar transformed figure, not realising that it is their security chief. Banner does not join the physical attack.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-tony",
+        "wi-happy-christmas-steve",
+        "wi-happy-christmas-natasha",
+        "wi-happy-christmas-clint",
+        "wi-happy-christmas-iron-man-suit",
+        "wi-happy-christmas-captain-shield"
+      ],
+      "follows": [
+        "wi2e03-avengers-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-identify-happy",
+      "type": "revelation",
+      "name": "Darcy and Hogan reveal the transformed figure’s identity",
+      "description": "Darcy tells the Avengers that Hogan is on their side, and Hogan identifies himself to Romanoff.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-darcy",
+        "wi-happy-christmas-natasha",
+        "wi-happy-christmas-avengers"
+      ],
+      "follows": [
+        "wi2e03-friendly-fire"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-armor-disabled",
+      "type": "deactivation",
+      "name": "Stark disables the Hulkbuster armour",
+      "description": "Stark takes action against Hammer’s unauthorised use of his armour, leaving him exposed.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-tony",
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-hulkbuster"
+      ],
+      "follows": [
+        "wi2e03-identify-happy"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hammer-fall",
+      "type": "fall",
+      "name": "Hammer falls from the tower",
+      "description": "Hogan’s roar sends Hammer out of the damaged window, leaving him in danger of falling to his death.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-hammer",
+        "wi-happy-christmas-happy"
+      ],
+      "follows": [
+        "wi2e03-armor-disabled"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hammer-rescue",
+      "type": "rescue",
+      "name": "Hogan catches and saves Hammer",
+      "description": "Hogan prevents Hammer from falling to his death and explains his decision to spare him in the spirit of Christmas.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-hammer"
+      ],
+      "follows": [
+        "wi2e03-hammer-fall"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-hammer-custody",
+      "type": "arrest",
+      "name": "Hammer is taken into custody",
+      "description": "The defeated Hammer is secured by Hogan; secondary summaries describe his return to custody, without independently established details of a formal arrest.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "inferred",
+      "participants": [
+        "wi-happy-christmas-hammer"
+      ],
+      "follows": [
+        "wi2e03-hammer-rescue"
+      ]
+    },
+    {
+      "id": "wi2e03-stark-praise",
+      "type": "recognition",
+      "name": "Stark acknowledges Hogan’s service",
+      "description": "Hogan apologises for the damage, but Stark praises his security chief. Hogan asks whether a cure exists, without a confirmed answer.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-tony",
+        "wi-happy-christmas-avengers"
+      ],
+      "follows": [
+        "wi2e03-hammer-rescue"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-party-resumes",
+      "type": "decision",
+      "name": "The Avengers agree to resume their celebration",
+      "description": "With the crisis resolved, Stark suggests getting food and the group departs to celebrate; the subsequent party itself is not shown.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-happy",
+        "wi-happy-christmas-tony",
+        "wi-happy-christmas-steve",
+        "wi-happy-christmas-natasha",
+        "wi-happy-christmas-clint",
+        "wi-happy-christmas-bruce",
+        "wi-happy-christmas-avengers"
+      ],
+      "follows": [
+        "wi2e03-stark-praise"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    },
+    {
+      "id": "wi2e03-thor-late",
+      "type": "arrival",
+      "name": "Thor arrives after the crisis",
+      "description": "Thor reaches the tower too late to participate in the fight and finds that the others have already gone.",
+      "time": "unknown",
+      "universe": "wi-happy-christmas-universe",
+      "location": "wi-happy-christmas-tower",
+      "evidence": "observed",
+      "participants": [
+        "wi-happy-christmas-thor"
+      ],
+      "follows": [
+        "wi2e03-party-resumes"
+      ],
+      "depictedIn": [
+        "what-if-s02e03"
+      ]
+    }
+  ]
+}

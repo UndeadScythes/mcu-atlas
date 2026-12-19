@@ -124,16 +124,16 @@ Use quoted whole-event time values `"-infinity"` or `"+infinity"` only when the 
 
 ## Planned production source attribution (not yet implemented)
 
-Both entity and event records may optionally declare `source` as a non-empty string or a list of non-empty strings, using consistent production titles and season/episode identifiers where useful. For example (illustrative syntax only):
+Both entity and event records may optionally declare `source` as a non-empty string or a list of non-empty strings, using stable IDs of `production` entities (at a granularity supported by the available evidence). For example (illustrative syntax only):
 
 ```yaml
-source: "Captain America: The First Avenger"
+source: captain-america-the-first-avenger-2011
 ```
 
 ```yaml
 source:
-  - "Captain America: The First Avenger"
-  - "The Avengers"
+  - captain-america-the-first-avenger-2011
+  - the-avengers-2012
 ```
 
-The target normalised representation is a list. Applicable contextual defaults may supply source attribution, including production-level defaults and generated events; explicit record declarations override inherited values. Include all warranted sources when overriding with multiple productions. Do not infer that unrelated or relocated records originate in a production merely from filesystem placement. Independent entity records generally need explicit attribution. Omission without an applicable default means not recorded. Keep source distinct from evidence classification, research URLs, source paths and fictional entity references. Do not invent attribution to fill gaps or assume a source establishes every property of a record. Browser detail views should expose available sources; production filtering is a later consumer enhancement. Existing schema and authoring behaviour remain unchanged until implementation. See [ontology](ontology.md#production-source-attribution--agreed-revision-implementation-pending).
+The target normalised representation is a list. Applicable contextual defaults may supply source attribution, including production-level defaults and generated events; explicit record declarations override inherited values. Include all warranted sources when overriding with multiple productions. Do not infer that unrelated or relocated records originate in a production merely from filesystem placement. Independent entity records generally need explicit attribution. Omission without an applicable default means not recorded. Keep source distinct from evidence classification, research URLs, source paths and references representing fictional presence or interaction. A production entity may also be referenced by fictional events where independently supported. Never infer an entity's depiction from source attribution alone; the planned `depictedIn` projection requires affirmative depiction evidence. Preserve `appearance` for descriptive physical characteristics. Do not invent attribution to fill gaps or assume a source establishes every property of a record. Browser detail views should expose available sources as links to their production records; production filtering and the `depictedIn` projection are later consumer enhancements. Existing schema and authoring behaviour remain unchanged until implementation. See [ontology](ontology.md#production-source-attribution--agreed-revision-implementation-pending).

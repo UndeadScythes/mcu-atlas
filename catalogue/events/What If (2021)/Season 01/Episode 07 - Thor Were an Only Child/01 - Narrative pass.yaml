@@ -1,0 +1,1125 @@
+{
+  "entities": [
+    {
+      "id": "wi-party-universe",
+      "type": "universe",
+      "name": "Party Thor universe",
+      "description": "Alternate world in which Odin returned the infant Loki rather than raising him alongside Thor.",
+      "depictedIn": [
+        "what-if-s01e07"
+      ],
+      "nexusEvent": "wi1e07-return-loki"
+    },
+    {
+      "id": "wi-party-thor",
+      "type": "character",
+      "name": "Thor Odinson",
+      "description": "Asgardian prince raised without an adopted brother; travels to Earth to celebrate.",
+      "universe": "wi-party-universe",
+      "variantOf": "thor-odinson",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-odin",
+      "type": "character",
+      "name": "Odin",
+      "description": "Asgardian king who returns Loki to the Frost Giants.",
+      "universe": "wi-party-universe",
+      "variantOf": "odin",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-frigga",
+      "type": "character",
+      "name": "Frigga",
+      "description": "Queen of Asgard and Thor’s mother.",
+      "universe": "wi-party-universe",
+      "variantOf": "frigga",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-loki",
+      "type": "character",
+      "name": "Loki",
+      "description": "Jotun prince raised among the Frost Giants and a friend of Thor.",
+      "universe": "wi-party-universe",
+      "variantOf": "loki",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-jane",
+      "type": "character",
+      "name": "Jane Foster",
+      "description": "Astrophysicist who detects the visitors and seeks to avert a confrontation.",
+      "universe": "wi-party-universe",
+      "variantOf": "jane-foster",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-darcy",
+      "type": "character",
+      "name": "Darcy Lewis",
+      "description": "Foster’s research partner who joins the visitors’ festivities.",
+      "universe": "wi-party-universe",
+      "variantOf": "darcy-lewis",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-carol",
+      "type": "character",
+      "name": "Carol Danvers",
+      "description": "Captain Marvel, summoned by S.H.I.E.L.D. to address the alien gathering.",
+      "universe": "wi-party-universe",
+      "variantOf": "carol-danvers",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-hill",
+      "type": "character",
+      "name": "Maria Hill",
+      "description": "S.H.I.E.L.D. acting director during Fury’s incapacity.",
+      "universe": "wi-party-universe",
+      "variantOf": "maria-hill",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-fury",
+      "type": "character",
+      "name": "Nick Fury",
+      "description": "S.H.I.E.L.D. director injured during the celebrations.",
+      "universe": "wi-party-universe",
+      "variantOf": "nick-fury",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-coulson",
+      "type": "character",
+      "name": "Phil Coulson",
+      "description": "Agent who briefs Hill on the growing disturbance.",
+      "universe": "wi-party-universe",
+      "variantOf": "phil-coulson",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-rumlow",
+      "type": "character",
+      "name": "Brock Rumlow",
+      "description": "Agent involved in the response to Thor’s festivities.",
+      "universe": "wi-party-universe",
+      "variantOf": "brock-rumlow",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-heimdall",
+      "type": "character",
+      "name": "Heimdall",
+      "description": "Asgardian guardian who facilitates Jane’s appeal to Frigga.",
+      "universe": "wi-party-universe",
+      "variantOf": "heimdall",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-sif",
+      "type": "character",
+      "name": "Sif",
+      "description": "Asgardian companion of Thor at the gathering.",
+      "universe": "wi-party-universe",
+      "variantOf": "sif",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-fandral",
+      "type": "character",
+      "name": "Fandral",
+      "description": "Member of Thor’s Asgardian circle.",
+      "universe": "wi-party-universe",
+      "variantOf": "fandral",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-hogun",
+      "type": "character",
+      "name": "Hogun",
+      "description": "Asgardian warrior who voices reservations about the plan.",
+      "universe": "wi-party-universe",
+      "variantOf": "hogun",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-volstagg",
+      "type": "character",
+      "name": "Volstagg",
+      "description": "Asgardian warrior accompanying Thor.",
+      "universe": "wi-party-universe",
+      "variantOf": "volstagg",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-howard",
+      "type": "character",
+      "name": "Howard the Duck",
+      "description": "Alien visitor who marries Darcy during the festivities.",
+      "universe": "wi-party-universe",
+      "variantOf": "howard-the-duck",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-korg",
+      "type": "character",
+      "name": "Korg",
+      "description": "Alien reveler whose pool jump injures Fury.",
+      "universe": "wi-party-universe",
+      "variantOf": "korg",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-nebula",
+      "type": "character",
+      "name": "Nebula",
+      "description": "Alien visitor seen gambling during the festivities.",
+      "universe": "wi-party-universe",
+      "variantOf": "nebula",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-grandmaster",
+      "type": "character",
+      "name": "Grandmaster",
+      "description": "Alien guest who provides music for the party.",
+      "universe": "wi-party-universe",
+      "variantOf": "grandmaster",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-rocket",
+      "type": "character",
+      "name": "Rocket",
+      "description": "Alien visitor found in Jane’s hotel room.",
+      "universe": "wi-party-universe",
+      "variantOf": "rocket",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-surtur",
+      "type": "character",
+      "name": "Surtur",
+      "description": "Fire giant seen damaging the Statue of Liberty.",
+      "universe": "wi-party-universe",
+      "variantOf": "surtur",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-skurge",
+      "type": "character",
+      "name": "Skurge",
+      "description": "Asgardian participant in the gathering.",
+      "universe": "wi-party-universe",
+      "variantOf": "skurge",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "Midgard in the Party Thor universe.",
+      "universe": "wi-party-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-asgard",
+      "type": "location",
+      "name": "Asgard",
+      "description": "Thor’s home realm.",
+      "universe": "wi-party-universe",
+      "variantOf": "asgard",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-palace",
+      "type": "location",
+      "name": "Asgardian royal palace",
+      "description": "Royal residence where Odin enters his restorative sleep.",
+      "universe": "wi-party-universe",
+      "variantOf": "asgard-royal-palace",
+      "depictedIn": [
+        "what-if-s01e07"
+      ],
+      "within": "wi-party-asgard"
+    },
+    {
+      "id": "wi-party-vegas",
+      "type": "location",
+      "name": "Las Vegas",
+      "description": "City hosting the first major alien celebration.",
+      "universe": "wi-party-universe",
+      "variantOf": "las-vegas",
+      "depictedIn": [
+        "what-if-s01e07"
+      ],
+      "within": "wi-party-earth"
+    },
+    {
+      "id": "wi-party-paris",
+      "type": "location",
+      "name": "Paris",
+      "description": "City where Loki joins the festivities and Danvers confronts Thor.",
+      "universe": "wi-party-universe",
+      "depictedIn": [
+        "what-if-s01e07"
+      ],
+      "within": "wi-party-earth"
+    },
+    {
+      "id": "wi-party-stonehenge",
+      "type": "location",
+      "name": "Stonehenge",
+      "description": "Monument disturbed during the confrontation.",
+      "universe": "wi-party-universe",
+      "variantOf": "stonehenge",
+      "depictedIn": [
+        "what-if-s01e07"
+      ],
+      "within": "wi-party-earth"
+    },
+    {
+      "id": "wi-party-siberia",
+      "type": "location",
+      "name": "Siberia",
+      "description": "Remote region selected for the second confrontation.",
+      "universe": "wi-party-universe",
+      "variantOf": "siberia",
+      "depictedIn": [
+        "what-if-s01e07"
+      ],
+      "within": "wi-party-earth"
+    },
+    {
+      "id": "wi-party-sydney",
+      "type": "location",
+      "name": "Sydney",
+      "description": "Australian city hosting a subsequent gathering.",
+      "universe": "wi-party-universe",
+      "depictedIn": [
+        "what-if-s01e07"
+      ],
+      "within": "wi-party-earth"
+    },
+    {
+      "id": "wi-party-solstice",
+      "type": "location",
+      "name": "Frigga’s solstice gathering",
+      "description": "Location of Frigga’s celebration; precise realm not established.",
+      "universe": "wi-party-universe",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-hotel",
+      "type": "location",
+      "name": "Las Vegas hotel",
+      "description": "Hotel room occupied by Jane after the party.",
+      "universe": "wi-party-universe",
+      "depictedIn": [
+        "what-if-s01e07"
+      ],
+      "within": "wi-party-earth"
+    },
+    {
+      "id": "wi-party-shield",
+      "type": "organisation",
+      "name": "S.H.I.E.L.D.",
+      "description": "Earth security organisation responding to Thor’s guests.",
+      "universe": "wi-party-universe",
+      "variantOf": "shield",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-mjolnir",
+      "type": "artefact",
+      "name": "Mjölnir",
+      "description": "Hammer wielded by the Asgardian prince.",
+      "universe": "wi-party-universe",
+      "variantOf": "mjolnir",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-pager",
+      "type": "artefact",
+      "name": "Captain Marvel communicator",
+      "description": "Device used by Hill to summon Danvers.",
+      "universe": "wi-party-universe",
+      "variantOf": "fury-pager",
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi-party-alpha-icarus",
+      "type": "location",
+      "name": "Star Alpha Icarus",
+      "description": "Star whose destruction Jane reports as preceding the party.",
+      "universe": "wi-party-universe"
+    }
+  ],
+  "events": [
+    {
+      "id": "wi1e07-star-loss",
+      "type": "destruction",
+      "name": "Alpha Icarus disappears",
+      "description": "Jane later describes the loss of the star during a similar anomaly approximately two years earlier. Exact cause is unconfirmed.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-party-alpha-icarus"
+      ]
+    },
+    {
+      "id": "wi1e07-detect",
+      "type": "observation",
+      "name": "Foster detects an unusual signal",
+      "description": "Jane and Darcy observe a disturbance and try to alert authorities.",
+      "time": "unknown",
+      "location": "wi-party-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-jane",
+        "wi-party-darcy"
+      ],
+      "follows": [
+        "wi1e07-star-loss"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-arrival",
+      "type": "arrival",
+      "name": "Thor arrives in Las Vegas",
+      "description": "Thor announces a celebration to the assembled residents and visitors.",
+      "time": "unknown",
+      "location": "wi-party-vegas",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-sif",
+        "wi-party-fandral",
+        "wi-party-hogun",
+        "wi-party-volstagg",
+        "wi-party-skurge"
+      ],
+      "follows": [
+        "wi1e07-detect",
+        "wi1e07-party-plan"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-return-loki",
+      "type": "transfer",
+      "name": "Odin returns infant Loki",
+      "description": "The Watcher identifies Odin’s decision to return the Jotun prince rather than adopt him as the divergence described in this episode.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-party-odin",
+        "wi-party-loki"
+      ]
+    },
+    {
+      "id": "wi1e07-odinsleep",
+      "type": "occurrence",
+      "name": "Odin enters the Odinsleep",
+      "description": "Frigga oversees the king’s restorative sleep while Thor watches.",
+      "time": "unknown",
+      "location": "wi-party-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-odin",
+        "wi-party-frigga",
+        "wi-party-thor"
+      ],
+      "follows": [
+        "wi1e07-return-loki"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-frigga-departure",
+      "type": "departure",
+      "name": "Frigga leaves Thor in charge",
+      "description": "Frigga departs for her family celebration after urging Thor to study his future realm.",
+      "time": "unknown",
+      "location": "wi-party-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-frigga",
+        "wi-party-thor"
+      ],
+      "follows": [
+        "wi1e07-odinsleep"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-party-plan",
+      "type": "decision",
+      "name": "Thor plans a celebration on Earth",
+      "description": "Thor and his companions disregard the instruction to remain studious and choose Midgard.",
+      "time": "unknown",
+      "location": "wi-party-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-sif",
+        "wi-party-fandral",
+        "wi-party-hogun",
+        "wi-party-volstagg"
+      ],
+      "follows": [
+        "wi1e07-frigga-departure"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-meeting",
+      "type": "encounter",
+      "name": "Jane meets Thor",
+      "description": "Jane seeks the visitor she detected and the pair become drawn to one another.",
+      "time": "unknown",
+      "location": "wi-party-vegas",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-jane",
+        "wi-party-thor",
+        "wi-party-darcy"
+      ],
+      "follows": [
+        "wi1e07-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-festivities",
+      "type": "celebration",
+      "name": "Alien guests celebrate in Las Vegas",
+      "description": "Visitors and residents gather for music, games and revelry.",
+      "time": "unknown",
+      "location": "wi-party-vegas",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-jane",
+        "wi-party-darcy",
+        "wi-party-nebula",
+        "wi-party-grandmaster",
+        "wi-party-korg",
+        "wi-party-volstagg",
+        "wi-party-howard"
+      ],
+      "follows": [
+        "wi1e07-meeting"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-marriage",
+      "type": "marriage",
+      "name": "Darcy marries Howard",
+      "description": "Darcy and Howard take part in a wedding ceremony during the night.",
+      "time": "unknown",
+      "location": "wi-party-vegas",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-darcy",
+        "wi-party-howard"
+      ],
+      "follows": [
+        "wi1e07-festivities"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-tattoos",
+      "type": "occurrence",
+      "name": "Thor and Jane obtain matching tattoos",
+      "description": "The pair have complementary designs applied during their night together.",
+      "time": "unknown",
+      "location": "wi-party-vegas",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-jane"
+      ],
+      "follows": [
+        "wi1e07-meeting"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-fury-injury",
+      "type": "injury",
+      "name": "Fury is injured at the gathering",
+      "description": "Hill later attributes Fury’s incapacity to an incident involving Korg at the pool.",
+      "time": "unknown",
+      "location": "wi-party-vegas",
+      "evidence": "reported",
+      "participants": [
+        "wi-party-fury",
+        "wi-party-korg"
+      ],
+      "follows": [
+        "wi1e07-festivities"
+      ]
+    },
+    {
+      "id": "wi1e07-hill-act",
+      "type": "appointment",
+      "name": "Hill acts as S.H.I.E.L.D. director",
+      "description": "Hill identifies herself as acting director because Fury is unavailable.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-party-hill",
+        "wi-party-shield",
+        "wi-party-fury"
+      ],
+      "follows": [
+        "wi1e07-fury-injury"
+      ]
+    },
+    {
+      "id": "wi1e07-hotel-meeting",
+      "type": "encounter",
+      "name": "Hill recruits Foster",
+      "description": "Hill and Rumlow approach Jane at her hotel the following morning; Thor remains inside.",
+      "time": "unknown",
+      "location": "wi-party-hotel",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-hill",
+        "wi-party-rumlow",
+        "wi-party-jane",
+        "wi-party-thor",
+        "wi-party-rocket"
+      ],
+      "follows": [
+        "wi1e07-hill-act",
+        "wi1e07-tattoos"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-briefing",
+      "type": "briefing",
+      "name": "Coulson reports the spreading festivities",
+      "description": "S.H.I.E.L.D. evaluates the worsening disruptions; Hill uses the emergency communicator.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-hill",
+        "wi-party-coulson",
+        "wi-party-rumlow",
+        "wi-party-pager",
+        "wi-party-shield"
+      ],
+      "follows": [
+        "wi1e07-hotel-meeting"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-loki-meets",
+      "type": "encounter",
+      "name": "Loki joins Thor in Paris",
+      "description": "The two princes greet one another as friends and Loki’s companions join the gathering.",
+      "time": "unknown",
+      "location": "wi-party-paris",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-loki"
+      ],
+      "follows": [
+        "wi1e07-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-carol-arrives",
+      "type": "arrival",
+      "name": "Danvers confronts Thor",
+      "description": "Captain Marvel demands that the extraterrestrial party end.",
+      "time": "unknown",
+      "location": "wi-party-paris",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-carol",
+        "wi-party-thor",
+        "wi-party-loki"
+      ],
+      "follows": [
+        "wi1e07-briefing",
+        "wi1e07-loki-meets"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-fight",
+      "type": "combat",
+      "name": "Danvers and Thor clash",
+      "description": "Their confrontation extends across multiple locations and causes disruption.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-carol",
+        "wi-party-thor",
+        "wi-party-mjolnir"
+      ],
+      "follows": [
+        "wi1e07-carol-arrives"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-stonehenge",
+      "type": "damage",
+      "name": "Thor disturbs Stonehenge",
+      "description": "During the clash Thor interferes with the standing stones.",
+      "time": "unknown",
+      "location": "wi-party-stonehenge",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-carol"
+      ],
+      "follows": [
+        "wi1e07-carol-arrives"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-pin",
+      "type": "restraint",
+      "name": "Thor restrains Danvers with Mjölnir",
+      "description": "He temporarily prevents her from pursuing him and resumes the festivities.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-carol",
+        "wi-party-mjolnir"
+      ],
+      "follows": [
+        "wi1e07-fight",
+        "wi1e07-stonehenge"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-assessment",
+      "type": "briefing",
+      "name": "Danvers and Hill reassess the response",
+      "description": "Danvers explains the potential collateral damage of a full-force confrontation and a remote site is proposed.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-hill",
+        "wi-party-carol",
+        "wi-party-jane",
+        "wi-party-darcy"
+      ],
+      "follows": [
+        "wi1e07-pin"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-star-account",
+      "type": "communication",
+      "name": "Jane discusses the earlier stellar anomaly with Thor",
+      "description": "Thor’s account does not establish the precise cause of the star’s disappearance.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-jane",
+        "wi-party-thor"
+      ],
+      "follows": [
+        "wi1e07-assessment"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-remove-jane",
+      "type": "occurrence",
+      "name": "Hill removes Jane and Darcy from the operation",
+      "description": "Jane protests the escalated response and the two researchers are excluded.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-hill",
+        "wi-party-jane",
+        "wi-party-darcy"
+      ],
+      "follows": [
+        "wi1e07-assessment"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-phone",
+      "type": "communication",
+      "name": "Jane attempts to warn Thor",
+      "description": "Jane’s call reaches Loki but the phone is broken before she can deliver her warning.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-jane",
+        "wi-party-loki"
+      ],
+      "follows": [
+        "wi1e07-remove-jane"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-get-frigga",
+      "type": "decision",
+      "name": "Darcy suggests contacting Thor’s mother",
+      "description": "Jane decides to seek help from Frigga rather than rely on force.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-jane",
+        "wi-party-darcy"
+      ],
+      "follows": [
+        "wi1e07-phone"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-wider-party",
+      "type": "celebration",
+      "name": "The party spreads across the planet",
+      "description": "Alien festivities continue at several sites while landmarks suffer damage.",
+      "time": "unknown",
+      "location": "wi-party-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-loki",
+        "wi-party-surtur"
+      ],
+      "follows": [
+        "wi1e07-loki-meets"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-heimdall-call",
+      "type": "communication",
+      "name": "Jane reaches Heimdall",
+      "description": "Jane establishes contact and is transported to the queen’s gathering.",
+      "time": "unknown",
+      "location": "wi-party-solstice",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-jane",
+        "wi-party-heimdall"
+      ],
+      "follows": [
+        "wi1e07-get-frigga"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-sydney",
+      "type": "encounter",
+      "name": "Danvers intercepts Thor in Sydney",
+      "description": "Captain Marvel brings the gathering’s leader away from the populated area.",
+      "time": "unknown",
+      "location": "wi-party-sydney",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-carol"
+      ],
+      "follows": [
+        "wi1e07-wider-party",
+        "wi1e07-assessment"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-remote",
+      "type": "arrival",
+      "name": "Danvers brings Thor to Siberia",
+      "description": "They prepare for a renewed confrontation away from population centres while Hill keeps an escalation option available.",
+      "time": "unknown",
+      "location": "wi-party-siberia",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-carol",
+        "wi-party-thor"
+      ],
+      "follows": [
+        "wi1e07-sydney"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-appeal",
+      "type": "communication",
+      "name": "Jane explains Thor’s behaviour to Frigga",
+      "description": "Jane asks the queen to intervene in the dispute.",
+      "time": "unknown",
+      "location": "wi-party-solstice",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-jane",
+        "wi-party-frigga"
+      ],
+      "follows": [
+        "wi1e07-heimdall-call"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-warning",
+      "type": "communication",
+      "name": "Frigga contacts Thor",
+      "description": "Frigga remotely challenges Thor’s account and says she intends to visit him herself.",
+      "time": "unknown",
+      "location": "wi-party-siberia",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-frigga",
+        "wi-party-thor",
+        "wi-party-carol"
+      ],
+      "follows": [
+        "wi1e07-appeal",
+        "wi1e07-remote"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-abort",
+      "type": "decision",
+      "name": "Hill stands down the escalated response",
+      "description": "The intervention ends the immediate confrontation without the planned escalation.",
+      "time": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-hill",
+        "wi-party-rumlow",
+        "wi-party-shield"
+      ],
+      "follows": [
+        "wi1e07-warning"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-cleanup",
+      "type": "restoration",
+      "name": "Thor rallies the guests to repair the damage",
+      "description": "Thor persuades the revelers to help restore the places they disturbed before Frigga arrives.",
+      "time": "unknown",
+      "location": "wi-party-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-loki"
+      ],
+      "follows": [
+        "wi1e07-warning"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-inspection",
+      "type": "encounter",
+      "name": "Frigga inspects Thor’s supposed studies",
+      "description": "Thor attempts to present the gathering as educational and Danvers assists the cover story; the decorated hammer undermines his account.",
+      "time": "unknown",
+      "location": "wi-party-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-frigga",
+        "wi-party-thor",
+        "wi-party-carol",
+        "wi-party-mjolnir"
+      ],
+      "follows": [
+        "wi1e07-cleanup"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-date",
+      "type": "agreement",
+      "name": "Thor asks Jane to meet again",
+      "description": "Jane agrees to see Thor socially.",
+      "time": "unknown",
+      "location": "wi-party-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-jane"
+      ],
+      "follows": [
+        "wi1e07-inspection"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    },
+    {
+      "id": "wi1e07-portal",
+      "type": "arrival",
+      "name": "Armoured visitors emerge through a portal",
+      "description": "A group of machines appears before Thor, led by an armoured figure bearing stones. The visitor’s precise identity and origin are deferred for the next episode.",
+      "time": "unknown",
+      "location": "wi-party-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor"
+      ],
+      "follows": [
+        "wi1e07-date"
+      ],
+      "depictedIn": [
+        "what-if-s01e07"
+      ]
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 import React,{createContext,useContext,useEffect,useRef,useState} from 'react';
 export type Preferences={density:'comfortable'|'compact';entityView:'history'|'overview';eventView:'overview'|'constituents';timeline:'expanded'|'years'|'collapsed';evidence:boolean};
-export const defaults:Preferences={density:'comfortable',entityView:'history',eventView:'overview',timeline:'expanded',evidence:true};
+export const defaults:Preferences={density:'comfortable',entityView:'overview',eventView:'overview',timeline:'expanded',evidence:true};
 export const storageKey='mcu-atlas.preferences.v1';
 export function readPreferences(raw:string|null):Preferences{
  try{
   const p=JSON.parse(raw??'null');
   if(!p||typeof p!=='object')return {...defaults};
-  return {density:p.density==='compact'?'compact':'comfortable',entityView:p.entityView==='overview'?'overview':'history',eventView:p.eventView==='constituents'?'constituents':'overview',timeline:p.timeline==='years'||p.timeline==='collapsed'?p.timeline:'expanded',evidence:typeof p.evidence==='boolean'?p.evidence:true};
+  return {density:p.density==='compact'?'compact':'comfortable',entityView:p.entityView==='history'?'history':'overview',eventView:p.eventView==='constituents'?'constituents':'overview',timeline:p.timeline==='years'||p.timeline==='collapsed'?p.timeline:'expanded',evidence:typeof p.evidence==='boolean'?p.evidence:true};
  }catch{return {...defaults}}
 }
 export const PreferencesContext=createContext<Preferences>(defaults);
@@ -27,7 +27,7 @@ export function Settings({prefs,onChange,persistent}:{prefs:Preferences;onChange
  <div className="settings-content"><div className="settings-heading"><h2 id="settings-title">Display preferences</h2><button type="button" onClick={close} aria-label="Close settings">×</button></div>
  <p className="empty-note">Changes apply immediately. Defaults affect newly opened records and histories.</p>
  <label htmlFor="pref-density">Display density</label><select id="pref-density" value={prefs.density} onChange={e=>update('density',e.target.value as Preferences['density'])}><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select>
- <label htmlFor="pref-entity">Default entity view</label><select id="pref-entity" value={prefs.entityView} onChange={e=>update('entityView',e.target.value as Preferences['entityView'])}><option value="history">History</option><option value="overview">Overview</option></select>
+ <label htmlFor="pref-entity">Default entity view</label><select id="pref-entity" value={prefs.entityView} onChange={e=>update('entityView',e.target.value as Preferences['entityView'])}><option value="overview">Overview</option><option value="history">History</option></select>
  <label htmlFor="pref-event">Default event view</label><select id="pref-event" value={prefs.eventView} onChange={e=>update('eventView',e.target.value as Preferences['eventView'])}><option value="overview">Overview</option><option value="constituents">Constituents when available</option></select>
  <label htmlFor="pref-timeline">Initial timeline expansion</label><select id="pref-timeline" value={prefs.timeline} onChange={e=>update('timeline',e.target.value as Preferences['timeline'])}><option value="expanded">All groups expanded</option><option value="years">Top-level groups expanded</option><option value="collapsed">All groups collapsed</option></select>
  <label className="settings-check"><input type="checkbox" checked={prefs.evidence} onChange={e=>update('evidence',e.target.checked)}/> Show evidence labels in summaries</label>

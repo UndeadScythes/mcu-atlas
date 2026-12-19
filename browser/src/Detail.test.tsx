@@ -9,8 +9,10 @@ const event={id:'a',_kind:'event',type:'new-type',description:'Associated event'
 const c=indexCatalogue([entity,event]);
 afterEach(cleanup);
 describe('record exploration',()=>{
- it('starts on entity history, preserves uncertainty and links',()=>{
+ it('starts on entity overview, preserves uncertainty and history links',()=>{
   render(<Detail record={entity} c={c} id="e"/>);
+  expect(screen.getByRole('button',{name:'Overview'}).getAttribute('aria-pressed')).toBe('true');
+  fireEvent.click(screen.getByRole('button',{name:'History (1)'}));
   expect(screen.getByRole('button',{name:'History (1)'}).getAttribute('aria-pressed')).toBe('true');
   expect(screen.getByText('Unplaced dates')).toBeTruthy();
   expect(screen.getByRole('link',{name:'Associated event'}).getAttribute('href')).toBe('#a');
@@ -62,7 +64,7 @@ describe('precision-aware history',()=>{
   const child={id:'child',_kind:'event',description:'Nested occurrence',partOf:['p'],time:'2008-03'};
   const graph=indexCatalogue([entity,parent,prior,child]);
   render(<Detail record={entity} c={graph} id="e"/>);
-  expect(screen.getByRole('button',{name:'History (1)'})).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:'History (1)'}));
   expect(screen.getByText('Year precision · no month recorded')).toBeTruthy();
   expect(screen.getByRole('link',{name:'Earlier linked occurrence'}).getAttribute('href')).toBe('#prior');
   expect(screen.queryByRole('link',{name:'Nested occurrence'})).toBeNull();
@@ -89,6 +91,7 @@ it('shows variant navigation with independent identity links',()=>{
   const occurrence=(id:string,time:string,follows:string[]=[])=>({id,_kind:'event',description:id,participants:['e'],time,follows});
   const graph=indexCatalogue([entity,occurrence('later','2008',['earlier']),occurrence('earliest','1945'),occurrence('earlier','2008'),occurrence('latest','2010')]);
   const {container}=render(<Detail record={entity} c={graph} id="e"/>);
+  fireEvent.click(screen.getByRole('button',{name:/History/}));
   expect(Array.from(container.querySelectorAll('.timeline-event > a')).map(a=>a.textContent)).toEqual(['earliest','earlier','later','latest']);
  });
 

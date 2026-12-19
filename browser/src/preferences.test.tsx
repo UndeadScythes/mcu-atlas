@@ -11,6 +11,12 @@ describe('display preferences',()=>{
   expect(readPreferences('{')).toEqual(defaults);
   expect(readPreferences(JSON.stringify({density:'compact',timeline:'bad',evidence:false}))).toEqual({...defaults,density:'compact',evidence:false});
  });
+ it('defaults new and invalid entity views to overview but retains saved history',()=>{
+  expect(readPreferences(null).entityView).toBe('overview');
+  expect(readPreferences('{}').entityView).toBe('overview');
+  expect(readPreferences('{"entityView":"invalid"}').entityView).toBe('overview');
+  expect(readPreferences('{"entityView":"history"}').entityView).toBe('history');
+ });
  it('persists changes across remounts',()=>{
   const first=renderHook(()=>useStoredPreferences());
   act(()=>first.result.current.setPrefs({...defaults,density:'compact'}));
@@ -23,12 +29,12 @@ describe('display preferences',()=>{
   expect(screen.getByText('2008').closest('details')?.open).toBe(true);
   expect(screen.getByText('2008-01').closest('details')?.open).toBe(false);
  });
- it('changes default views and retains underlying evidence',()=>{
+ it('honours the history override and retains underlying evidence',()=>{
   const entity={id:'e',_kind:'entity',name:'Example'};
   const event={id:'v',_kind:'event',description:'Event',evidence:'theorised'};
   const c=indexCatalogue([entity,event]);
-  const {rerender}=render(<PreferencesContext.Provider value={{...defaults,entityView:'overview',evidence:false}}><Detail record={entity} c={c} id="e"/></PreferencesContext.Provider>);
-  expect(screen.getByRole('button',{name:'Overview'}).getAttribute('aria-pressed')).toBe('true');
+  const {rerender}=render(<PreferencesContext.Provider value={{...defaults,entityView:'history',evidence:false}}><Detail record={entity} c={c} id="e"/></PreferencesContext.Provider>);
+  expect(screen.getByRole('button',{name:/History/}).getAttribute('aria-pressed')).toBe('true');
   rerender(<PreferencesContext.Provider value={{...defaults,evidence:false}}><Detail record={event} c={c} id="v"/></PreferencesContext.Provider>);
   expect(screen.queryByTitle('Recorded evidence classification')).toBeNull();
   expect(screen.getByText('theorised')).toBeTruthy();

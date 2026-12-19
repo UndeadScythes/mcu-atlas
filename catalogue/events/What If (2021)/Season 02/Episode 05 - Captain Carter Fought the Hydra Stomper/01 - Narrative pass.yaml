@@ -1,0 +1,1614 @@
+{
+  "entities": [
+    {
+      "id": "wi-carter-tony",
+      "type": "character",
+      "name": "Tony Stark",
+      "description": "Iron Man in Carter's reality, member of the Avengers during their defence of New York.",
+      "universe": "captain-carter-universe",
+      "variantOf": "tony-stark",
+      "depictedIn": [
+        "what-if-s02e05"
+      ],
+      "aliases": [
+        "Iron Man"
+      ]
+    },
+    {
+      "id": "wi-carter-thor",
+      "type": "character",
+      "name": "Thor",
+      "description": "Asgardian member of the Avengers in Carter's reality.",
+      "universe": "captain-carter-universe",
+      "variantOf": "thor-odinson",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-hope",
+      "type": "character",
+      "name": "Hope van Dyne",
+      "description": "Wasp who fights with the Avengers in New York; identity confirmed outside the episode by its head writer.",
+      "universe": "captain-carter-universe",
+      "variantOf": "hope-van-dyne",
+      "depictedIn": [
+        "what-if-s02e05"
+      ],
+      "aliases": [
+        "Wasp"
+      ]
+    },
+    {
+      "id": "wi-carter-loki",
+      "type": "character",
+      "name": "Loki",
+      "description": "Opponent of the Avengers during the Chitauri invasion.",
+      "universe": "captain-carter-universe",
+      "variantOf": "loki",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-banner",
+      "type": "character",
+      "name": "Bruce Banner",
+      "description": "Scientist Romanoff suggests consulting about Rogers's dependence on his armour; not shown in this episode.",
+      "universe": "captain-carter-universe",
+      "variantOf": "bruce-banner"
+    },
+    {
+      "id": "wi-carter-rumlow",
+      "type": "character",
+      "name": "Brock Rumlow",
+      "description": "Security operative protecting Secretary Barnes against the Stomper.",
+      "universe": "captain-carter-universe",
+      "variantOf": "brock-rumlow",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-singh",
+      "type": "character",
+      "name": "Singh",
+      "description": "Official discussing a proposed aid package with Secretary Barnes.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-melina",
+      "type": "character",
+      "name": "Melina Vostokoff",
+      "description": "Senior Red Room figure directing Rogers and the Widows, with a maternal role in Romanoff's childhood.",
+      "universe": "captain-carter-universe",
+      "variantOf": "melina-vostokoff",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-ingrid",
+      "type": "character",
+      "name": "Ingrid",
+      "description": "Widow addressed by Melina during the confrontation with Romanoff.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-agnesa",
+      "type": "character",
+      "name": "Agnesa",
+      "description": "Widow instructed by Melina during the battle with Romanoff.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-former-red-room-head",
+      "type": "character",
+      "name": "Former Red Room leader",
+      "description": "Unidentified leader Romanoff reports killing before she joined S.H.I.E.L.D.; identity not established.",
+      "universe": "captain-carter-universe"
+    },
+    {
+      "id": "wi-carter-avengers",
+      "type": "organisation",
+      "name": "Avengers",
+      "description": "Team including Carter, Iron Man, Thor, Wasp, Hawkeye and Black Widow in the depicted New York battle.",
+      "universe": "captain-carter-universe",
+      "variantOf": "avengers",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-shield-org",
+      "type": "organisation",
+      "name": "S.H.I.E.L.D.",
+      "description": "Intelligence organisation employing Carter and Romanoff and investigating the armoured attacker.",
+      "universe": "captain-carter-universe",
+      "variantOf": "shield",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-red-room",
+      "type": "organisation",
+      "name": "Red Room",
+      "description": "Covert programme which manipulates Rogers and trains Widows under Melina's command.",
+      "universe": "captain-carter-universe",
+      "variantOf": "red-room",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-widows",
+      "type": "group",
+      "name": "Red Room Widows",
+      "description": "Operatives deployed by Melina against Carter and Romanoff.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-chitauri",
+      "type": "organisation",
+      "name": "Chitauri invasion force",
+      "description": "Alien forces opposed by Carter's Avengers in New York.",
+      "universe": "captain-carter-universe",
+      "variantOf": "chitauri-army",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-protection-team",
+      "type": "group",
+      "name": "Barnes's security team",
+      "description": "Personnel protecting Secretary Barnes during the attack.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-animatronics",
+      "type": "group",
+      "name": "Sokovian training-town robots",
+      "description": "Artificial inhabitants of the simulated American town, armed to attack intruders.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-new-york",
+      "type": "location",
+      "name": "New York City",
+      "description": "Site of the Avengers' battle against Loki and the Chitauri.",
+      "universe": "captain-carter-universe",
+      "variantOf": "new-york-city",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-washington",
+      "type": "location",
+      "name": "Washington, D.C.",
+      "description": "Seat of the United States government and setting for the attack on Barnes.",
+      "universe": "captain-carter-universe",
+      "variantOf": "washington-dc",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-shield-hq",
+      "type": "location",
+      "name": "S.H.I.E.L.D. headquarters",
+      "description": "Facility where Carter confronts Fury about the reported fate of Rogers.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-secretary-office",
+      "type": "location",
+      "name": "Secretary Barnes's offices",
+      "description": "Government building attacked by Rogers in the Stomper.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ],
+      "within": "wi-carter-washington"
+    },
+    {
+      "id": "wi-carter-argentina-base",
+      "type": "location",
+      "name": "HYDRA base in Argentina",
+      "description": "Location of Rogers and Barnes's reported final joint mission in 1953.",
+      "universe": "captain-carter-universe"
+    },
+    {
+      "id": "wi-carter-st-kilda",
+      "type": "location",
+      "name": "St Kilda",
+      "description": "Remote Scottish island where Romanoff shelters Rogers and Carter from pursuit.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-safehouse",
+      "type": "location",
+      "name": "St Kilda safehouse",
+      "description": "Shelter where Romanoff examines Rogers's life-support equipment.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ],
+      "within": "wi-carter-st-kilda"
+    },
+    {
+      "id": "wi-carter-sokovia",
+      "type": "location",
+      "name": "Sokovia",
+      "description": "Country containing a former KGB training base occupied by the Red Room.",
+      "universe": "captain-carter-universe",
+      "variantOf": "sokovia",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-training-town",
+      "type": "location",
+      "name": "Sokovian training town",
+      "description": "Simulated American settlement formerly used for training Soviet agents, now defended by armed animatronics.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ],
+      "within": "wi-carter-sokovia"
+    },
+    {
+      "id": "wi-carter-hungarian-sewer",
+      "type": "location",
+      "name": "Hungarian sewer",
+      "description": "Site where Romanoff recounts confronting the former Red Room leader.",
+      "universe": "captain-carter-universe"
+    },
+    {
+      "id": "wi-carter-red-room-aircraft",
+      "type": "artefact",
+      "name": "Red Room aerial facility",
+      "description": "Flying installation occupied by Melina and the Widows, attacked by Rogers.",
+      "universe": "captain-carter-universe",
+      "variantOf": "bw-red-room-aerial-facility",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-quinjet",
+      "type": "artefact",
+      "name": "Romanoff's Quinjet",
+      "description": "Aircraft Romanoff uses to intervene in the attack on Barnes and evacuate Rogers and Carter.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-stark-car",
+      "type": "artefact",
+      "name": "Stark's car",
+      "description": "Vehicle Carter uses when preparing to search for Rogers; exact model and earlier vehicle identity unverified.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-stomper-power",
+      "type": "artefact",
+      "name": "HYDRA Stomper postwar power system",
+      "description": "Non-Tesseract power source the Stomper uses in its later configuration; exact composition unknown.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-grappling-device",
+      "type": "artefact",
+      "name": "Romanoff's grappling device",
+      "description": "Equipment Romanoff uses to tether Melina to the departing Stomper.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-water-tower",
+      "type": "artefact",
+      "name": "Sokovian training-town water tower",
+      "description": "Structure brought down during the confrontation with Rogers and the Widows.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi-carter-carter-musical",
+      "type": "production",
+      "name": "Captain Carter musical film",
+      "description": "In-universe musical film about Captain Carter, mentioned by Melina and Romanoff; precise title and contents are not established.",
+      "universe": "captain-carter-universe"
+    },
+    {
+      "id": "wi2e05-other-fury",
+      "type": "character",
+      "name": "Nick Fury",
+      "description": "An apparent counterpart of Fury who encounters Carter after her unexpected removal from her home reality; his origin and role await further evidence.",
+      "universe": "unknown",
+      "variantOf": "nick-fury",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-other-wanda",
+      "type": "character",
+      "name": "Wanda Maximoff",
+      "description": "An apparent counterpart of Wanda who believes Carter can save their world; precise origin and means of summoning Carter not yet established.",
+      "universe": "unknown",
+      "variantOf": "wanda-maximoff",
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e05-new-york-battle",
+      "type": "battle",
+      "name": "Carter's Avengers defend New York",
+      "description": "Carter leads the Avengers against invading Chitauri; Romanoff fights alongside her and Wasp serves on the team.",
+      "time": "2012",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-new-york",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-avengers",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-barton",
+        "wi-carter-hope",
+        "wi-carter-tony",
+        "wi-carter-thor",
+        "wi-carter-chitauri"
+      ],
+      "follows": [
+        "wi1e01-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-orders",
+      "type": "command",
+      "name": "Carter assigns the Avengers' objectives",
+      "description": "Carter assigns aerial observation to Barton and Wasp, ground defence to Stark and Thor, and undertakes a mission with Romanoff.",
+      "time": "2012",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-new-york",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-barton",
+        "wi-carter-hope",
+        "wi-carter-tony",
+        "wi-carter-thor"
+      ],
+      "follows": [
+        "wi2e05-new-york-battle"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-loki",
+      "type": "combat",
+      "name": "Carter and Romanoff confront Loki",
+      "description": "The two allies reach Loki and attack him together during the invasion.",
+      "time": "2012",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-new-york",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-loki",
+        "wi-carter-shield"
+      ],
+      "follows": [
+        "wi2e05-orders"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-postwar-campaign",
+      "type": "campaign",
+      "name": "Rogers and Barnes hunt surviving HYDRA bases",
+      "description": "Fury recounts the friends conducting a joint campaign against surviving HYDRA installations after the war.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-bucky",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi1e01-departure"
+      ]
+    },
+    {
+      "id": "wi2e05-argentina",
+      "type": "mission",
+      "name": "Rogers disappears during the Argentina mission",
+      "description": "Fury describes a final joint operation in 1953 after which Rogers was believed dead. Later events establish his survival.",
+      "time": "1953",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-argentina-base",
+      "evidence": "reported",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-bucky"
+      ],
+      "follows": [
+        "wi2e05-postwar-campaign"
+      ]
+    },
+    {
+      "id": "wi2e05-presumed-dead",
+      "type": "belief",
+      "name": "Rogers is presumed dead",
+      "description": "Rogers's disappearance leads to the belief that he was killed on the mission; this is later contradicted by his reappearance.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "steve-rogers-carter-branch"
+      ],
+      "follows": [
+        "wi2e05-argentina"
+      ],
+      "notes": "Rogers is the subject of a belief, not established physically present; current broad association only."
+    },
+    {
+      "id": "wi2e05-red-room-control",
+      "type": "control",
+      "name": "Red Room acquires control of Rogers and the Stomper",
+      "description": "Romanoff reports rumours that the Red Room recovered the suit; Melina's later actions establish that she is able to command Rogers, but the circumstances and timing of acquisition remain unknown.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-red-room"
+      ],
+      "follows": [
+        "wi2e05-argentina"
+      ]
+    },
+    {
+      "id": "wi2e05-stomper-rumours",
+      "type": "report",
+      "name": "Rumours of a surviving Stomper circulate",
+      "description": "Fury reports accounts beginning in the 1960s associating the armoured figure with deadly attacks; individual incidents and identities are not established.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi2e05-argentina"
+      ],
+      "notes": "Referenced subject of rumours, not physical presence."
+    },
+    {
+      "id": "wi2e05-widow-past",
+      "type": "combat",
+      "name": "Romanoff confronts the former Red Room leader",
+      "description": "Romanoff later recounts that she hunted the former leader in Hungary before joining S.H.I.E.L.D.; despite her claimed success the organisation persisted.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-hungarian-sewer",
+      "evidence": "reported",
+      "participants": [
+        "wi-carter-natasha",
+        "wi-carter-former-red-room-head"
+      ]
+    },
+    {
+      "id": "wi2e05-town-training",
+      "type": "training",
+      "name": "KGB uses the simulated town for training",
+      "description": "Rogers describes the base's earlier use as a simulated American settlement for training agents until the 1990s.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "reported",
+      "participants": []
+    },
+    {
+      "id": "wi2e05-town-occupation",
+      "type": "occupation",
+      "name": "Red Room occupies the abandoned training town",
+      "description": "Rogers says the programme moved into the facility after its former operators left.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "reported",
+      "participants": [
+        "wi-carter-red-room"
+      ],
+      "follows": [
+        "wi2e05-town-training"
+      ]
+    },
+    {
+      "id": "wi2e05-pickup",
+      "type": "encounter",
+      "name": "Carter and Romanoff meet for Fury's assignment",
+      "description": "The two colleagues meet before the mission assigned by Fury; this precedes the Lemurian Star encounter already recorded in the season-one finale.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-loki"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-stomper-activation",
+      "type": "activation",
+      "name": "The HYDRA Stomper activates aboard the ship",
+      "description": "The armour found by Carter and Romanoff powers up and begins attacking them.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-lemurian-star",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi1e09-stomper"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-steve-reveal",
+      "type": "discovery",
+      "name": "Carter recognises Rogers inside the armour",
+      "description": "During their confrontation Carter glimpses Rogers's face and realises he has survived.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-lemurian-star",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi2e05-stomper-activation"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-ship-attack",
+      "type": "combat",
+      "name": "The Stomper attacks the Lemurian Star",
+      "description": "Rogers attacks the vessel from the air, forcing Carter and Romanoff to abandon it.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-lemurian-star",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-lemurian-star",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-steve-reveal"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-water-escape",
+      "type": "escape",
+      "name": "Carter and Romanoff escape the damaged ship",
+      "description": "The women jump into the sea to escape the ensuing destruction; the exact final state of the vessel remains unverified.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-ship-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-fury-dispute",
+      "type": "discussion",
+      "name": "Carter challenges Fury's account of Rogers's death",
+      "description": "Carter reports her encounter and disputes the official belief that Rogers was killed in 1953. Fury discloses earlier rumours about the Stomper.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-shield-hq",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-fury",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-water-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-red-room-suspicion",
+      "type": "disclosure",
+      "name": "Romanoff suggests Red Room control",
+      "description": "Romanoff explains the suspected connection to her former training organisation and why she had not told Carter before.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-shield-hq",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-fury"
+      ],
+      "follows": [
+        "wi2e05-fury-dispute"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-decoded-mission",
+      "type": "discovery",
+      "name": "S.H.I.E.L.D. decodes the ship's transmissions",
+      "description": "Fury reports the agency has identified a lead on the Stomper's next target from intercepted communications.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-shield-hq",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-fury",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-red-room-suspicion"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-medical-plan",
+      "type": "decision",
+      "name": "Carter seeks a medical response",
+      "description": "Carter asks to lead the response with medical support for Rogers rather than treating him solely as an enemy.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-shield-hq",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-fury",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-decoded-mission"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-aid",
+      "type": "discussion",
+      "name": "Barnes requests improved aid for Sokovia",
+      "description": "As Secretary of State, Barnes asks Singh to revise the assistance proposal to better address civilian needs.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-secretary-office",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-bucky",
+        "wi-carter-singh"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-evacuation",
+      "type": "evacuation",
+      "name": "Security personnel attempt to move Barnes",
+      "description": "Rumlow and his team warn the secretary of an imminent threat and attempt to protect him.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-secretary-office",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-bucky",
+        "wi-carter-rumlow",
+        "wi-carter-protection-team"
+      ],
+      "follows": [
+        "wi2e05-aid",
+        "wi2e05-decoded-mission"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-barnes-attack",
+      "type": "combat",
+      "name": "The HYDRA Stomper attacks Barnes's offices",
+      "description": "The armoured Rogers attacks the building; Carter intervenes while the security team tries to move Barnes to safety.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-secretary-office",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-bucky",
+        "peggy-carter-carter-branch",
+        "wi-carter-rumlow",
+        "wi-carter-protection-team"
+      ],
+      "follows": [
+        "wi2e05-evacuation"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-lethal-order",
+      "type": "command",
+      "name": "Fury authorises lethal force against the Stomper",
+      "description": "Fury directs Romanoff to stop the apparent assassination attempt, authorising lethal force if necessary.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-fury",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-barnes-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-barnes-learns",
+      "type": "disclosure",
+      "name": "Carter tells Barnes who is in the suit",
+      "description": "Barnes learns that his old friend is alive and identifies the armour's power source as a postwar Stark development rather than the Tesseract.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-secretary-office",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-bucky"
+      ],
+      "follows": [
+        "wi2e05-barnes-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-roof",
+      "type": "combat",
+      "name": "The Stomper pursues Barnes to the roof",
+      "description": "Rogers overcomes Carter's initial intervention and corners Barnes and his protectors.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-secretary-office",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "peggy-carter-carter-branch",
+        "wi-carter-bucky",
+        "wi-carter-rumlow",
+        "wi-carter-protection-team"
+      ],
+      "follows": [
+        "wi2e05-barnes-learns"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-widow-shot",
+      "type": "intervention",
+      "name": "Romanoff intercepts the Stomper in a Quinjet",
+      "description": "Romanoff arrives in the aircraft and prepares to engage the armoured attacker.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-secretary-office",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-natasha",
+        "wi-carter-quinjet",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi2e05-roof",
+        "wi2e05-lethal-order"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-bucky-protects",
+      "type": "rescue",
+      "name": "Barnes shields Rogers from Romanoff's fire",
+      "description": "Barnes refuses to abandon Rogers, blocking Romanoff's opportunity to fire and trying to reach his friend.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-secretary-office",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-bucky",
+        "steve-rogers-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-quinjet"
+      ],
+      "follows": [
+        "wi2e05-widow-shot"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-carter-rescues",
+      "type": "combat",
+      "name": "Carter prevents Rogers from attacking Barnes",
+      "description": "When the appeal fails to end the confrontation, Carter intervenes again and the Stomper takes flight with her clinging to it.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-secretary-office",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-bucky"
+      ],
+      "follows": [
+        "wi2e05-bucky-protects"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-disable-armour",
+      "type": "combat",
+      "name": "Carter incapacitates Rogers in flight",
+      "description": "Carter disables the Stomper during their airborne struggle, leaving both falling before Romanoff can reach them.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-washington",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-stomper-power"
+      ],
+      "follows": [
+        "wi2e05-carter-rescues"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-quinjet-rescue",
+      "type": "rescue",
+      "name": "Romanoff catches Carter and Rogers",
+      "description": "Romanoff brings the falling pair aboard her aircraft and departs with them rather than completing the lethal mission.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-quinjet",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-natasha",
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-quinjet"
+      ],
+      "follows": [
+        "wi2e05-disable-armour"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-scotland",
+      "type": "journey",
+      "name": "Romanoff takes the pair to St Kilda",
+      "description": "The allies reach a remote island shelter outside the expected S.H.I.E.L.D. search.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-natasha",
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi2e05-quinjet-rescue"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-life-support",
+      "type": "discovery",
+      "name": "Romanoff discovers Rogers's dependence on the armour",
+      "description": "Her examination suggests that the suit preserves Rogers's life and appearance and that removing it would be fatal; repeated activations reduce his prospects.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-natasha",
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi2e05-scotland"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ],
+      "notes": "Physiological dependence is disclosed via diagnostic readouts; the beginning of the dependency and potential endpoint are not established. No spatial combination interval inferred."
+    },
+    {
+      "id": "wi2e05-cure-plan",
+      "type": "decision",
+      "name": "Carter seeks a cure at the Red Room",
+      "description": "Romanoff suggests outside scientific help, but Carter fears capture and chooses to seek answers from the organisation responsible for Rogers's condition.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-life-support"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-past-disclosure",
+      "type": "disclosure",
+      "name": "Romanoff explains why the Red Room remains elusive",
+      "description": "Romanoff recounts her earlier attack on its leadership and says its location remains secret despite the loss of that leader.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-natasha",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e05-cure-plan"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-reboot",
+      "type": "activation",
+      "name": "Rogers awakens apparently himself",
+      "description": "The armour reboots and Rogers speaks familiarly to Carter, offering to lead the women to the Red Room. His apparent recovery is later shown to be deceptive.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-safehouse",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-past-disclosure"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-town-arrival",
+      "type": "arrival",
+      "name": "Rogers leads Carter and Romanoff to Sokovia",
+      "description": "They reach a former Soviet training base built to resemble an American town, populated by artificial inhabitants.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-animatronics"
+      ],
+      "follows": [
+        "wi2e05-reboot"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-signal",
+      "type": "communication",
+      "name": "Rogers requests a Red Room transport",
+      "description": "Rogers says he has contacted the programme under the pretext of mechanical difficulties; the party waits for a response.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-town-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-reunion",
+      "type": "discussion",
+      "name": "Rogers and Carter discuss their lost years",
+      "description": "They speak about their experiences of lost time, his postwar campaign against HYDRA and their interrupted relationship, including the dance they had hoped to share.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e05-signal"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-robots-attack",
+      "type": "combat",
+      "name": "The training-town robots attack",
+      "description": "Armed animatronics turn on Carter and Rogers, and Romanoff joins the defence.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-animatronics"
+      ],
+      "follows": [
+        "wi2e05-reunion"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-stomper-shutdown",
+      "type": "deactivation",
+      "name": "The Stomper shuts down during the ambush",
+      "description": "Rogers's armour powers down while the women are still being attacked.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e05-robots-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-captured",
+      "type": "capture",
+      "name": "The defenders are overwhelmed",
+      "description": "Carter and Romanoff are incapacitated by the town's armed robots.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-animatronics"
+      ],
+      "follows": [
+        "wi2e05-stomper-shutdown"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-red-room-arrival",
+      "type": "arrival",
+      "name": "The Red Room arrives above the town",
+      "description": "The flying facility appears and Melina confronts the captured women with her Widow operatives.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-melina",
+        "wi-carter-widows",
+        "wi-carter-red-room-aircraft",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-captured"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-mission-revealed",
+      "type": "disclosure",
+      "name": "Melina reveals the deception",
+      "description": "Rogers responds to Melina's orders, and she explains that the apparent Barnes assassination and Rogers's recovery were part of a scheme to isolate Carter.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-melina",
+        "steve-rogers-carter-branch",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi2e05-red-room-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-musical-reference",
+      "type": "discussion",
+      "name": "Carter learns a musical film was made about her",
+      "description": "Melina cites Carter's reputation among her trainees; Romanoff confirms the existence of a musical film about Carter, who had not known of it.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-melina",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-carter-musical"
+      ],
+      "follows": [
+        "wi2e05-mission-revealed"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ],
+      "notes": "The musical film is mentioned, not present or shown; participant association uses the current broad v0 contract pending reference separation."
+    },
+    {
+      "id": "wi2e05-refuse",
+      "type": "decision",
+      "name": "Carter and Romanoff resist Melina",
+      "description": "Melina demands their submission, but the women refuse to surrender and the confrontation resumes.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-melina",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-widows",
+        "steve-rogers-carter-branch"
+      ],
+      "follows": [
+        "wi2e05-musical-reference"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-split-fight",
+      "type": "combat",
+      "name": "Rogers attacks Carter while the Widows fight Romanoff",
+      "description": "The women contend separately with Rogers and Melina's operatives.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-natasha",
+        "wi-carter-widows",
+        "wi-carter-melina"
+      ],
+      "follows": [
+        "wi2e05-refuse"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-tower-collapse",
+      "type": "destruction",
+      "name": "The water tower collapses during the fighting",
+      "description": "The damage temporarily separates the combatants and provides an opportunity for Carter and Romanoff to regroup.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-water-tower",
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "steve-rogers-carter-branch",
+        "wi-carter-widows"
+      ],
+      "follows": [
+        "wi2e05-split-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-renewed-fight",
+      "type": "combat",
+      "name": "The women resume their separate confrontations",
+      "description": "Romanoff fights the Widows under Melina's direction, while Carter seeks to reach Rogers through his conditioning.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-natasha",
+        "wi-carter-melina",
+        "wi-carter-widows",
+        "wi-carter-ingrid",
+        "wi-carter-agnesa"
+      ],
+      "follows": [
+        "wi2e05-tower-collapse"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-melina-fight",
+      "type": "combat",
+      "name": "Melina attacks Romanoff directly",
+      "description": "After Romanoff overcomes the Widows' immediate assault, Melina engages her personally.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-natasha",
+        "wi-carter-melina"
+      ],
+      "follows": [
+        "wi2e05-renewed-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-shield-down",
+      "type": "decision",
+      "name": "Carter stops fighting Rogers",
+      "description": "Carter sets aside her shield and appeals to Rogers personally, choosing not to continue attacking him.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-shield"
+      ],
+      "follows": [
+        "wi2e05-renewed-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-self-sacrifice",
+      "type": "decision",
+      "name": "Rogers turns against the Red Room",
+      "description": "Rogers breaks off his attack on Carter and flies toward the Red Room facility, apparently intending to sacrifice himself to stop it.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e05-shield-down"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-grapple",
+      "type": "combat",
+      "name": "Romanoff tethers Melina to the Stomper",
+      "description": "Romanoff uses her grappling equipment to pull Melina away during Rogers's ascent toward the facility.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "wi-carter-natasha",
+        "wi-carter-melina",
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-grappling-device"
+      ],
+      "follows": [
+        "wi2e05-self-sacrifice",
+        "wi2e05-melina-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-facility-explosion",
+      "type": "destruction",
+      "name": "Rogers attacks the aerial Red Room facility",
+      "description": "Rogers's flight ends in an explosion involving the facility and Melina. Neither Rogers's nor Melina's definitive fate is established by the available evidence.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "steve-rogers-carter-branch",
+        "wi-carter-stomper",
+        "wi-carter-melina",
+        "wi-carter-red-room-aircraft"
+      ],
+      "follows": [
+        "wi2e05-grapple"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Do not declare individual deaths, an organisational dissolution, or destruction of the Stomper solely from the explosion. Review visual facility destruction and survival outcomes."
+        ]
+      }
+    },
+    {
+      "id": "wi2e05-debris-escape",
+      "type": "rescue",
+      "name": "Carter shields Romanoff from the debris",
+      "description": "Carter protects her injured friend and both escape the collapsing area.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-training-town",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-shield"
+      ],
+      "follows": [
+        "wi2e05-facility-explosion"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-search-plan",
+      "type": "decision",
+      "name": "Carter decides to search for Rogers",
+      "description": "Unconvinced that Rogers is lost, Carter prepares to leave in Stark's car; Romanoff agrees to help her.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-stark-car"
+      ],
+      "follows": [
+        "wi2e05-debris-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-rift",
+      "type": "journey",
+      "name": "An unexpected rift takes Carter away",
+      "description": "A portal opens beneath Carter and takes her away from Romanoff; Uatu expresses surprise and cannot immediately locate her.",
+      "time": "2014",
+      "universe": "captain-carter-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha"
+      ],
+      "follows": [
+        "wi2e05-search-plan"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    },
+    {
+      "id": "wi2e05-other-world",
+      "type": "arrival",
+      "name": "Carter encounters unfamiliar counterparts",
+      "description": "Carter arrives in an unestablished world where apparent counterparts of Fury and Wanda greet her as someone who may save them. Carter calls for the Watcher; the origin of the rift is not yet established.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi2e05-other-fury",
+        "wi2e05-other-wanda"
+      ],
+      "follows": [
+        "wi2e05-rift"
+      ],
+      "depictedIn": [
+        "what-if-s02e05"
+      ]
+    }
+  ]
+}

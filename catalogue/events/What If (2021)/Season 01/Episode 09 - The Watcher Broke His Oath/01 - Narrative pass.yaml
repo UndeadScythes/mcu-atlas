@@ -87,14 +87,19 @@
       "id": "wi-carter-natasha",
       "type": "character",
       "name": "Natasha Romanoff",
-      "description": "S.H.I.E.L.D. operative and close friend of Captain Carter.",
+      "description": "S.H.I.E.L.D. operative, Avenger and close friend of Carter who helps her investigate Rogers's captivity and confront the Red Room.",
       "universe": "captain-carter-universe",
       "depictedIn": [
-        "what-if-s01e09"
+        "what-if-s01e09",
+        "what-if-s02e05"
       ],
       "variantOf": "natasha-romanoff",
       "aliases": [
         "Black Widow"
+      ],
+      "source": [
+        "what-if-s01e09",
+        "what-if-s02e05"
       ]
     },
     {
@@ -115,9 +120,14 @@
       "description": "Vessel taken by Batroc's pirates in Captain Carter’s reality.",
       "universe": "captain-carter-universe",
       "depictedIn": [
-        "what-if-s01e09"
+        "what-if-s01e09",
+        "what-if-s02e05"
       ],
-      "variantOf": "lemurian-star"
+      "variantOf": "lemurian-star",
+      "source": [
+        "what-if-s01e09",
+        "what-if-s02e05"
+      ]
     },
     {
       "id": "wi-guardians-multiverse",
@@ -178,6 +188,9 @@
       ],
       "depictedIn": [
         "what-if-s01e09"
+      ],
+      "follows": [
+        "wi2e05-pickup"
       ]
     },
     {
@@ -1180,21 +1193,27 @@
       "id": "wi1e09-stomper",
       "type": "discovery",
       "name": "Romanoff shows Carter the HYDRA Stomper",
-      "description": "Romanoff leads Carter to the pirates’ target, a HYDRA Stomper suit, and tells her someone is inside. The occupant's identity is not yet asserted.",
-      "time": "unknown",
+      "description": "Romanoff leads Carter to the pirates' target, the HYDRA Stomper suit, with someone inside. Rogers is subsequently revealed to be its occupant.",
+      "time": "2014",
       "universe": "captain-carter-universe",
       "location": "wi-carter-lemurian-star",
       "evidence": "observed",
       "participants": [
         "peggy-carter-carter-branch",
         "wi-carter-natasha",
-        "wi-carter-stomper"
+        "wi-carter-stomper",
+        "steve-rogers-carter-branch"
       ],
       "follows": [
         "wi1e09-carter-return"
       ],
       "depictedIn": [
-        "what-if-s01e09"
+        "what-if-s01e09",
+        "what-if-s02e05"
+      ],
+      "source": [
+        "what-if-s01e09",
+        "what-if-s02e05"
       ]
     }
   ]

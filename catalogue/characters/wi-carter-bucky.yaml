@@ -2,7 +2,15 @@
   "id": "wi-carter-bucky",
   "type": "character",
   "name": "Bucky Barnes",
-  "description": "Barnes in Captain Carter's history; survives the train mission.",
+  "description": "Wartime companion of Carter and Rogers who survives the train mission, hunts HYDRA with Rogers after the war and becomes United States Secretary of State.",
   "universe": "captain-carter-universe",
-  "variantOf": "bucky-barnes"
+  "variantOf": "bucky-barnes",
+  "source": [
+    "what-if-s01e01",
+    "what-if-s02e05"
+  ],
+  "depictedIn": [
+    "what-if-s01e01",
+    "what-if-s02e05"
+  ]
 }

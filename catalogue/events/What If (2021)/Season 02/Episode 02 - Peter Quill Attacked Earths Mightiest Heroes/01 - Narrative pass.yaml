@@ -1,0 +1,1645 @@
+{
+  "entities": [
+    {
+      "id": "wi-quill-attack-universe",
+      "type": "universe",
+      "name": "Peter Quill raised by Ego universe",
+      "description": "Reality in which Yondu delivers Peter Quill to Ego instead of raising him; the earliest divergence is not established.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "nexusEvent": "wi2e02-delivery"
+    },
+    {
+      "id": "wi-quill-attack-peter",
+      "type": "character",
+      "name": "Peter Quill",
+      "description": "Child of Ego and Meredith Quill, raised by Ego after his abduction and persuaded to oppose the Expansion.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "peter-quill",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "aliases": [
+        "Star-Lord"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-ego",
+      "type": "character",
+      "name": "Ego",
+      "description": "Celestial who enlists his son to fuel the Expansion; his manifested body on Earth is defeated, but his planetary form remains a threat.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "ego",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-yondu",
+      "type": "character",
+      "name": "Yondu Udonta",
+      "description": "Ravager who carries out the delivery of Peter to his father rather than raising him.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "yondu-udonta",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-meredith",
+      "type": "character",
+      "name": "Meredith Quill",
+      "description": "Peter's deceased mother; Ego admits that he caused her death to pursue the Expansion.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "meredith-quill",
+      "death": "wi2e02-meredith-death"
+    },
+    {
+      "id": "wi-quill-attack-hank",
+      "type": "character",
+      "name": "Hank Pym",
+      "description": "Ant-Man, recruited by Stark and Carter, who is raising Hope after the loss of Janet.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "hank-pym",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "aliases": [
+        "Ant-Man"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-hope",
+      "type": "character",
+      "name": "Hope van Dyne",
+      "description": "Hank and Janet's daughter, who befriends Peter and helps him return to Missouri.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "hope-van-dyne",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-janet",
+      "type": "character",
+      "name": "Janet van Dyne",
+      "description": "Hope's mother and Hank's wife, reported lost before the crisis. Her precise fate is not independently established.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "janet-van-dyne"
+    },
+    {
+      "id": "wi-quill-attack-peggy",
+      "type": "character",
+      "name": "Peggy Carter",
+      "description": "Leader involved in assembling a multinational team in response to Peter's arrival.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "peggy-carter",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-howard",
+      "type": "character",
+      "name": "Howard Stark",
+      "description": "Co-organiser of the emergency team who recognises the Winter Soldier and appeals to his memories.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "howard-stark",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-bill",
+      "type": "character",
+      "name": "Bill Foster",
+      "description": "Scientist who uses size-changing technology as Goliath in the emergency team.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "amw-bill-foster",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "aliases": [
+        "Goliath",
+        "Giant Man"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-tchaka",
+      "type": "character",
+      "name": "T’Chaka",
+      "description": "Wakandan king and Black Panther who joins the team to defend Earth.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "tchaka",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "aliases": [
+        "Black Panther"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-bucky",
+      "type": "character",
+      "name": "James Buchanan Barnes",
+      "description": "Conditioned assassin participating in the international response, who refuses to kill Peter after Stark appeals to his memories.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "bucky-barnes",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "aliases": [
+        "Bucky",
+        "Winter Soldier"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-lawson",
+      "type": "character",
+      "name": "Mar-Vell",
+      "description": "Kree scientist working as Wendy Lawson with Project P.E.G.A.S.U.S., coordinating the response and transportation of the heroes.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "mar-vell",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "aliases": [
+        "Wendy Lawson"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-thor",
+      "type": "character",
+      "name": "Thor Odinson",
+      "description": "Asgardian survivor who comes to Earth after the reported destruction of his home realm, seeking to stop Ego.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "thor-odinson",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-goose",
+      "type": "character",
+      "name": "Goose",
+      "description": "Flerken in Lawson’s care, entrusted to Hope and Peter at the celebration.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "goose",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "species": "flerken"
+    },
+    {
+      "id": "wi-quill-attack-karpov",
+      "type": "character",
+      "name": "Vasily Karpov",
+      "description": "Handler who issues instructions to the Winter Soldier during the crisis.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "cw-vasily-karpov",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-steve",
+      "type": "character",
+      "name": "Steve Rogers",
+      "description": "Wartime friend of Barnes invoked by Stark; the shield associated with Rogers was reported lost in the Arctic.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "steve-rogers"
+    },
+    {
+      "id": "wi-quill-attack-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "Peter’s birth world and target of Ego’s planned expansion.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-ny",
+      "type": "location",
+      "name": "New York City",
+      "description": "City where Peter’s returning vessel crashes and the emergency response begins.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "new-york-city",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-earth"
+    },
+    {
+      "id": "wi-quill-attack-crash-site",
+      "type": "location",
+      "name": "Grand Central Station vicinity",
+      "description": "Area in New York where Peter's disabled spacecraft comes down.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-ny"
+    },
+    {
+      "id": "wi-quill-attack-coney",
+      "type": "location",
+      "name": "Coney Island",
+      "description": "New York amusement area where the assembled heroes first confront Peter.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "smh-coney-island",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-ny"
+    },
+    {
+      "id": "wi-quill-attack-pegasus",
+      "type": "location",
+      "name": "Project P.E.G.A.S.U.S. facility",
+      "description": "Mojave Desert research base used to assemble the team, detain Peter and hold the seedling.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "pegasus-facility",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-earth"
+    },
+    {
+      "id": "wi-quill-attack-cell",
+      "type": "location",
+      "name": "P.E.G.A.S.U.S. detainment cell",
+      "description": "Secure room where Peter is held before Hope helps him escape.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-pegasus"
+    },
+    {
+      "id": "wi-quill-attack-desert",
+      "type": "location",
+      "name": "Mojave Desert battlefield",
+      "description": "Area near the research facility where the heroes confront Ego's manifested form.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-earth"
+    },
+    {
+      "id": "wi-quill-attack-missouri",
+      "type": "location",
+      "name": "Missouri",
+      "description": "Region of Earth where Peter grew up, his mother is buried and Ego planted a seedling.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-earth"
+    },
+    {
+      "id": "wi-quill-attack-grave",
+      "type": "location",
+      "name": "Meredith Quill’s grave",
+      "description": "Grave in Missouri where Hank finds Peter.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-missouri"
+    },
+    {
+      "id": "wi-quill-attack-pym-home",
+      "type": "location",
+      "name": "Pym family home",
+      "description": "Residence where Hank cares for Hope and hosts the team's celebration.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "within": "wi-quill-attack-earth"
+    },
+    {
+      "id": "wi-quill-attack-asgard",
+      "type": "location",
+      "name": "Asgard",
+      "description": "Thor’s home realm, reported destroyed during Ego’s Expansion.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "asgard"
+    },
+    {
+      "id": "wi-quill-attack-jotunheim",
+      "type": "location",
+      "name": "Jotunheim",
+      "description": "Realm reported by Thor to be the first of the Nine Realms to fall.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "jotunheim"
+    },
+    {
+      "id": "wi-quill-attack-wakanda",
+      "type": "location",
+      "name": "Wakanda",
+      "description": "T’Chaka's kingdom, whose leadership contributes to the defence of Earth.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "wakanda"
+    },
+    {
+      "id": "wi-quill-attack-ego-world",
+      "type": "location",
+      "name": "Ego’s planetary form",
+      "description": "Planetary manifestation of Ego; the heroes plan to confront it after the defeat of his Earthly body.",
+      "universe": "wi-quill-attack-universe"
+    },
+    {
+      "id": "wi-quill-attack-ravagers",
+      "type": "organisation",
+      "name": "Yondu’s Ravagers",
+      "description": "Group commissioned to retrieve Peter Quill and deliver him to Ego.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "yondu-ravagers"
+    },
+    {
+      "id": "wi-quill-attack-team",
+      "type": "organisation",
+      "name": "1988 Earth defence team",
+      "description": "Multinational emergency team assembled by Carter and Stark; structurally analogous to the Avengers, though that name is not established in the episode.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "formation": "wi2e02-assemble"
+    },
+    {
+      "id": "wi-quill-attack-pegasus-project",
+      "type": "organisation",
+      "name": "Project P.E.G.A.S.U.S.",
+      "description": "Research effort involving Lawson and Stark, whose facility becomes the team’s base.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "project-pegasus",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-expansion",
+      "type": "project",
+      "name": "Ego’s Expansion",
+      "description": "Ego's plan to remake worlds in his image using his seedlings and the power of his son.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "gotg2-expansion-project",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-earth-seed",
+      "type": "creature",
+      "name": "Ego’s Earth seedling",
+      "description": "Celestial seed recovered by Thor from Missouri and later absorbed by Peter.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "gotg2-ego-earth-seed",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-pod",
+      "type": "artefact",
+      "name": "Peter Quill’s spacecraft",
+      "description": "Spacecraft in which Peter returns to Earth; later destroyed during the confrontation on Coney Island.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "destruction": "wi2e02-pod-destroy"
+    },
+    {
+      "id": "wi-quill-attack-ego-craft",
+      "type": "artefact",
+      "name": "Ego’s spacecraft",
+      "description": "Vessel used by Ego to travel to Earth after communication with Peter fails.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-lawson-craft",
+      "type": "artefact",
+      "name": "Lawson’s spacecraft",
+      "description": "Craft used by Lawson to transport members of the emergency team to New York and Missouri.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-mjolnir",
+      "type": "artefact",
+      "name": "Mjölnir",
+      "description": "Thor’s hammer, wielded in the fight with Peter and Ego.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "mjolnir",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-ant-suit",
+      "type": "artefact",
+      "name": "Pym’s Ant-Man suit",
+      "description": "Suit worn by Hank Pym during the operation.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "ant-man-suit",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-particles",
+      "type": "substance",
+      "name": "Pym particles",
+      "description": "Size-changing particles that Hank uses and Hope takes to facilitate Peter’s escape.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "pym-particles",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-hope-walkman",
+      "type": "artefact",
+      "name": "Janet’s Walkman",
+      "description": "Personal cassette player kept by Hope after losing her mother and given to Peter.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-peter-walkman",
+      "type": "artefact",
+      "name": "Peter’s Walkman",
+      "description": "Music player Peter loses when Ego takes charge of him.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "quill-walkman",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi-quill-attack-tesseract",
+      "type": "artefact",
+      "name": "Tesseract",
+      "description": "Object of the joint research described by Stark and Carter; not established as physically present in the episode.",
+      "universe": "wi-quill-attack-universe",
+      "variantOf": "tesseract"
+    },
+    {
+      "id": "wi-quill-attack-ego-army",
+      "type": "group",
+      "name": "Ego’s manifested soldiers",
+      "description": "Army produced by Ego during the confrontation near P.E.G.A.S.U.S.",
+      "universe": "wi-quill-attack-universe",
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e02-intercept",
+      "type": "attack",
+      "name": "Carter orders interception of an unidentified spacecraft",
+      "description": "Carter authorises the military to engage the approaching craft after it is detected near Earth’s airspace.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peggy",
+        "wi-quill-attack-pod"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ],
+      "follows": [
+        "wi2e02-world-losses"
+      ]
+    },
+    {
+      "id": "wi2e02-crash",
+      "type": "crash",
+      "name": "Peter’s spacecraft crashes in New York",
+      "description": "The damaged spacecraft falls near Grand Central Station; emergency responders converge.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-crash-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-pod",
+        "wi-quill-attack-peter"
+      ],
+      "follows": [
+        "wi2e02-intercept"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-emerge",
+      "type": "attack",
+      "name": "Peter repels the responding authorities",
+      "description": "The young passenger emerges and his Celestial powers devastate the police vehicles nearby.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-crash-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter"
+      ],
+      "follows": [
+        "wi2e02-crash"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-meredith-death",
+      "type": "death",
+      "name": "Meredith Quill dies",
+      "description": "Peter loses his mother before his abduction. Ego later admits responsibility for her death; precise medical circumstances are not independently depicted in this episode. The death location is not established in this pass.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-quill-attack-meredith",
+        "wi-quill-attack-ego"
+      ]
+    },
+    {
+      "id": "wi2e02-abduction",
+      "type": "abduction",
+      "name": "The Ravagers abduct Peter Quill",
+      "description": "The Watcher recounts the dispatch of the Ravagers to retrieve Peter from his home world six months before his return.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-earth",
+      "evidence": "reported",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-yondu",
+        "wi-quill-attack-ravagers"
+      ],
+      "follows": [
+        "wi2e02-meredith-death"
+      ]
+    },
+    {
+      "id": "wi2e02-delivery",
+      "type": "transfer",
+      "name": "Yondu delivers Peter to Ego",
+      "description": "Unlike the corresponding Sacred Timeline occurrence, Yondu follows through on his commission and hands Peter over to his father.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-yondu",
+        "wi-quill-attack-ego"
+      ],
+      "follows": [
+        "wi2e02-abduction"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-walkman-loss",
+      "type": "dispossession",
+      "name": "Ego takes away Peter’s music player",
+      "description": "Ego rejects the connection to Peter's former life and removes his Walkman as he introduces him to his new surroundings.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-ego",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-peter-walkman"
+      ],
+      "follows": [
+        "wi2e02-delivery"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-expansion-begins",
+      "type": "activity",
+      "name": "Ego uses Peter to advance the Expansion",
+      "description": "The Watcher explains that Ego now has the power necessary to activate the seeded worlds with his son's help.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-quill-attack-ego",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-expansion"
+      ],
+      "follows": [
+        "wi2e02-delivery"
+      ]
+    },
+    {
+      "id": "wi2e02-world-losses",
+      "type": "destruction",
+      "name": "Multiple worlds are consumed in the Expansion",
+      "description": "Carter later reports that orbital intelligence traced Peter's route across numerous devastated solar systems. Exact planets and dates are unestablished.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-ego",
+        "wi-quill-attack-expansion"
+      ],
+      "follows": [
+        "wi2e02-expansion-begins"
+      ]
+    },
+    {
+      "id": "wi2e02-jotunheim-falls",
+      "type": "destruction",
+      "name": "Jotunheim falls to the Expansion",
+      "description": "Thor later identifies Jotunheim as the first of the Nine Realms to fall. The precise material extent of its destruction is not established.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-jotunheim",
+      "evidence": "reported",
+      "participants": [
+        "wi-quill-attack-jotunheim",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-expansion"
+      ],
+      "follows": [
+        "wi2e02-expansion-begins"
+      ]
+    },
+    {
+      "id": "wi2e02-asgard-falls",
+      "type": "destruction",
+      "name": "Asgard falls to the Expansion",
+      "description": "Thor reports that Asgard fell following Jotunheim. He survives; further individual casualties are not established.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-asgard",
+      "evidence": "reported",
+      "participants": [
+        "wi-quill-attack-asgard",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-expansion"
+      ],
+      "follows": [
+        "wi2e02-jotunheim-falls"
+      ]
+    },
+    {
+      "id": "wi2e02-briefing",
+      "type": "discussion",
+      "name": "Carter proposes assembling a team",
+      "description": "Carter and Stark review the devastation attributed to Peter and decide collective defence is necessary despite Cold War tensions.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peggy",
+        "wi-quill-attack-howard"
+      ],
+      "follows": [
+        "wi2e02-emerge"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-janet-loss",
+      "type": "loss",
+      "name": "Hank and Hope lose Janet",
+      "description": "Hank describes having lost Janet in connection with work at P.E.G.A.S.U.S.; the episode does not establish whether her fate matches the Sacred Timeline disappearance.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-quill-attack-janet",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-hope"
+      ]
+    },
+    {
+      "id": "wi2e02-hank-call",
+      "type": "recruitment",
+      "name": "Stark persuades Hank to join the response",
+      "description": "Hank initially refuses Stark's call; after seeing the crisis on television he agrees to join, bringing Hope with him.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pym-home",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-hank",
+        "wi-quill-attack-hope",
+        "wi-quill-attack-howard"
+      ],
+      "follows": [
+        "wi2e02-briefing",
+        "wi2e02-janet-loss"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-assemble",
+      "type": "formation",
+      "name": "The multinational defence team assembles",
+      "description": "Carter and Stark gather Pym, Bill Foster, T’Chaka and Barnes at the P.E.G.A.S.U.S. base, with Lawson providing assistance. Hope accompanies her father.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-team",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-hope",
+        "wi-quill-attack-bill",
+        "wi-quill-attack-tchaka",
+        "wi-quill-attack-bucky",
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-peggy",
+        "wi-quill-attack-howard"
+      ],
+      "follows": [
+        "wi2e02-hank-call"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-wartime-account",
+      "type": "discussion",
+      "name": "Stark recounts Wakanda’s wartime assistance",
+      "description": "Stark thanks T’Chaka for his father’s wartime contribution and recounts the vibranium shield being lost in the Arctic.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-howard",
+        "wi-quill-attack-tchaka"
+      ],
+      "follows": [
+        "wi2e02-assemble"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-recognise-bucky",
+      "type": "discovery",
+      "name": "Carter recognises the Winter Soldier",
+      "description": "Carter identifies a resemblance to Barnes and Stark acknowledges rumours about his fate; his identity remains the same person.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peggy",
+        "wi-quill-attack-howard",
+        "wi-quill-attack-bucky"
+      ],
+      "follows": [
+        "wi2e02-assemble"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-lawson-brief",
+      "type": "discussion",
+      "name": "Lawson identifies herself and offers transport",
+      "description": "The team learns of Lawson's Kree affiliation and her work on Tesseract research before departing for Coney Island. The Tesseract is mentioned, not established as present.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-team",
+        "wi-quill-attack-howard",
+        "wi-quill-attack-peggy"
+      ],
+      "follows": [
+        "wi2e02-assemble"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-coney-arrival",
+      "type": "journey",
+      "name": "The team travels to Coney Island",
+      "description": "Lawson’s vehicle transports the team from the Mojave Desert toward Peter’s location in New York.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-coney",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-lawson-craft",
+        "wi-quill-attack-team",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-bill",
+        "wi-quill-attack-tchaka",
+        "wi-quill-attack-bucky"
+      ],
+      "follows": [
+        "wi2e02-lawson-brief"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-first-fight",
+      "type": "combat",
+      "name": "The team confronts Peter at Coney Island",
+      "description": "Pym, Foster, T’Chaka and Barnes attempt to contain the child but are overwhelmed by his unusual power.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-coney",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-bill",
+        "wi-quill-attack-tchaka",
+        "wi-quill-attack-bucky",
+        "wi-quill-attack-ant-suit"
+      ],
+      "follows": [
+        "wi2e02-coney-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-pod-seizure",
+      "type": "acquisition",
+      "name": "Lawson secures Peter’s spacecraft",
+      "description": "Lawson retrieves the pod and intervenes during the confrontation to prevent the Winter Soldier from killing Peter.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-coney",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-pod",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-bucky"
+      ],
+      "follows": [
+        "wi2e02-first-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-pod-destroy",
+      "type": "destruction",
+      "name": "Peter destroys the recovered spacecraft",
+      "description": "Peter attacks the pod; Foster saves Lawson from the resulting danger.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-coney",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-pod",
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-bill"
+      ],
+      "follows": [
+        "wi2e02-pod-seizure"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-thor-arrives",
+      "type": "arrival",
+      "name": "Thor intervenes against Peter",
+      "description": "As the team struggles to retreat, Thor arrives and knocks Peter unconscious.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-coney",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-thor",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-mjolnir",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-pod-destroy"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-detention",
+      "type": "detention",
+      "name": "Peter is detained at P.E.G.A.S.U.S.",
+      "description": "The team takes the unconscious child to the Mojave facility and holds him in a secure cell.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-cell",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-thor-arrives"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-seed-recovery",
+      "type": "acquisition",
+      "name": "Thor recovers Ego’s Earth seedling",
+      "description": "Thor tells the others that he removed the seedling from Missouri while travelling to meet them.",
+      "time": "unknown",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-missouri",
+      "evidence": "reported",
+      "participants": [
+        "wi-quill-attack-thor",
+        "wi-quill-attack-earth-seed"
+      ],
+      "follows": [
+        "wi2e02-asgard-falls"
+      ]
+    },
+    {
+      "id": "wi2e02-explain-expansion",
+      "type": "discussion",
+      "name": "Thor explains Ego’s plan",
+      "description": "Thor reveals the losses of the Nine Realms and shows the recovered seedling, explaining that Peter is needed to activate the Expansion and that Celestial power is required to overcome its protection.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-thor",
+        "wi-quill-attack-team",
+        "wi-quill-attack-earth-seed",
+        "wi-quill-attack-expansion"
+      ],
+      "follows": [
+        "wi2e02-detention",
+        "wi2e02-seed-recovery"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-hope-meets-peter",
+      "type": "meeting",
+      "name": "Hope befriends Peter in detention",
+      "description": "The children bond over their mothers and music; Peter explains that he was born in Missouri and wants to return home.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-cell",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-hope",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-hope-walkman"
+      ],
+      "follows": [
+        "wi2e02-detention"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-escape",
+      "type": "escape",
+      "name": "Hope frees Peter from the facility",
+      "description": "Hope uses her father's access card and size-changing particles to help Peter escape detention.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-hope",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-particles"
+      ],
+      "follows": [
+        "wi2e02-hope-meets-peter"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-gift",
+      "type": "transfer",
+      "name": "Hope gives Peter her Walkman",
+      "description": "Before he leaves for Missouri, Hope gives him Janet's treasured music player to take along.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-hope",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-hope-walkman"
+      ],
+      "follows": [
+        "wi2e02-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-hope-defence",
+      "type": "discussion",
+      "name": "Hope persuades Hank to help Peter",
+      "description": "Hope explains that Peter is a child rather than the real threat and asks the adults to promise to help him.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-hope",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-team",
+        "wi-quill-attack-thor",
+        "wi-quill-attack-bucky"
+      ],
+      "follows": [
+        "wi2e02-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-ego-loses-contact",
+      "type": "discovery",
+      "name": "Ego learns Peter’s vessel has been destroyed",
+      "description": "Unable to reach his son, Ego learns from the craft's records that Peter is on Earth and decides to finish the Expansion himself.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-ego",
+        "wi-quill-attack-ego-craft"
+      ],
+      "follows": [
+        "wi2e02-pod-destroy"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-seed-awakens",
+      "type": "activation",
+      "name": "The seedling reacts to Ego’s approach",
+      "description": "The recovered seedling begins to show activity as Ego approaches Earth.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-earth-seed",
+        "wi-quill-attack-thor",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-ego-loses-contact"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-ego-arrives",
+      "type": "arrival",
+      "name": "Ego reaches the vicinity of P.E.G.A.S.U.S.",
+      "description": "An alien vessel approaches the facility and the team identifies the new arrival as Ego.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-ego",
+        "wi-quill-attack-ego-craft",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-seed-awakens"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-two-front",
+      "type": "decision",
+      "name": "T’Chaka proposes turning Peter against Ego",
+      "description": "The leaders conclude that Peter may be the only person able to stop his father and request his return.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-tchaka",
+        "wi-quill-attack-howard",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-ego-arrives",
+        "wi2e02-hope-defence"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-missouri-trip",
+      "type": "journey",
+      "name": "Pym and Lawson travel to locate Peter",
+      "description": "Hank and Lawson search for Peter while the remaining defenders prepare to oppose Ego.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-missouri",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-hank",
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-lawson-craft"
+      ],
+      "follows": [
+        "wi2e02-two-front"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-desert-fight",
+      "type": "combat",
+      "name": "The defenders challenge Ego",
+      "description": "Thor, Foster, T’Chaka and Carter's forces confront Ego near the facility, refusing to give him the seedling.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-thor",
+        "wi-quill-attack-mjolnir",
+        "wi-quill-attack-bill",
+        "wi-quill-attack-tchaka",
+        "wi-quill-attack-peggy",
+        "wi-quill-attack-ego",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-ego-arrives"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-manifest-army",
+      "type": "creation",
+      "name": "Ego manifests an army and a mountainous likeness",
+      "description": "Ego produces soldiers to overwhelm the defenders while demanding the seedling, and expands his manifested form.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-ego",
+        "wi-quill-attack-ego-army",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-desert-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-evacuation-order",
+      "type": "order",
+      "name": "Carter orders evacuation of the seedling",
+      "description": "As the battle deteriorates, Carter directs Stark to remove the seedling from danger; Stark tries to reach Barnes.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pegasus",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peggy",
+        "wi-quill-attack-howard",
+        "wi-quill-attack-earth-seed"
+      ],
+      "follows": [
+        "wi2e02-manifest-army"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-peter-grave",
+      "type": "arrival",
+      "name": "Peter visits his mother’s grave",
+      "description": "Peter arrives in Missouri but finds that revisiting his home cannot relieve his loneliness.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-grave",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-hope-walkman"
+      ],
+      "follows": [
+        "wi2e02-gift"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-bucky-orders",
+      "type": "order",
+      "name": "Barnes is ordered to kill Peter",
+      "description": "The Winter Soldier tracks Peter to Missouri and receives instructions from his handler to kill the child.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-missouri",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-bucky",
+        "wi-quill-attack-karpov"
+      ],
+      "follows": [
+        "wi2e02-peter-grave"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-hank-appeal",
+      "type": "discussion",
+      "name": "Hank connects with Peter through their shared grief",
+      "description": "Hank finds Peter by Meredith's grave and explains his own experience of loss, encouraging him to accept help rather than remain alone.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-grave",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-hank",
+        "wi-quill-attack-peter"
+      ],
+      "follows": [
+        "wi2e02-missouri-trip",
+        "wi2e02-peter-grave"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-stark-appeal",
+      "type": "communication",
+      "name": "Stark appeals to Barnes’s memories of Steve Rogers",
+      "description": "Stark intercepts the handler’s transmission and reminds Barnes of his former friend and of the person he was before conditioning.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-howard",
+        "wi-quill-attack-bucky"
+      ],
+      "follows": [
+        "wi2e02-bucky-orders"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-bucky-refuses",
+      "type": "decision",
+      "name": "Barnes refuses to kill Peter",
+      "description": "Barnes lowers his weapon instead of carrying out the order. This establishes a refusal, not a definitive end of his conditioning.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-missouri",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-bucky"
+      ],
+      "follows": [
+        "wi2e02-stark-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-peter-agrees",
+      "type": "agreement",
+      "name": "Peter agrees to help Hank stop Ego",
+      "description": "Peter accepts Hank’s appeal and agrees to oppose his father and defend his home.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-grave",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-hank"
+      ],
+      "follows": [
+        "wi2e02-hank-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-seed-seizure",
+      "type": "transfer",
+      "name": "Ego attempts to recover the seedling",
+      "description": "Ego pulls the seedling toward his manifested body as the defenders are overwhelmed.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-ego",
+        "wi-quill-attack-earth-seed",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-manifest-army",
+        "wi2e02-evacuation-order"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-return",
+      "type": "arrival",
+      "name": "Lawson, Pym and Peter return to the battlefield",
+      "description": "The three arrive as Ego is about to recover the seedling; Pym and Peter intervene.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-lawson-craft",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-earth-seed"
+      ],
+      "follows": [
+        "wi2e02-peter-agrees",
+        "wi2e02-seed-seizure"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-father-confronted",
+      "type": "confrontation",
+      "name": "Peter challenges Ego inside his manifestation",
+      "description": "Hank brings Peter and the seedling into the manifested form, where Peter rejects Ego's intention to remake Earth.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-ego",
+        "wi-quill-attack-earth-seed"
+      ],
+      "follows": [
+        "wi2e02-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-confession",
+      "type": "revelation",
+      "name": "Ego admits causing Meredith’s death",
+      "description": "Ego tells Peter that keeping Meredith alive would have prevented his Expansion, confirming his responsibility for her loss.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-ego",
+        "wi-quill-attack-peter"
+      ],
+      "follows": [
+        "wi2e02-father-confronted"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-seed-absorption",
+      "type": "absorption",
+      "name": "Peter absorbs the Earth seedling",
+      "description": "Peter incorporates the seedling and turns the power derived from Ego against his father. The exact physical or spatial semantics are not established.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-earth-seed",
+        "wi-quill-attack-ego"
+      ],
+      "follows": [
+        "wi2e02-confession"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-avatar-defeat",
+      "type": "destruction",
+      "name": "Peter destroys Ego’s manifested body",
+      "description": "Peter uses the Celestial power to defeat Ego's Earthly manifestation and end the immediate attack. Ego's planetary form remains a distinct threat; the event is not Ego's death.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-desert",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-ego",
+        "wi-quill-attack-earth-seed"
+      ],
+      "follows": [
+        "wi2e02-seed-absorption"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-celebration",
+      "type": "celebration",
+      "name": "The defenders gather at the Pym household",
+      "description": "The assembled defenders celebrate saving Earth, with Peter welcomed into the gathering alongside Hope.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pym-home",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-peter",
+        "wi-quill-attack-hope",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-howard",
+        "wi-quill-attack-peggy",
+        "wi-quill-attack-bill",
+        "wi-quill-attack-tchaka",
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-thor",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-avatar-defeat"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-goose-gift",
+      "type": "transfer",
+      "name": "Lawson entrusts Goose to Hope and Peter",
+      "description": "Lawson offers Goose to the children, who accept the Flerken into their care.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pym-home",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-lawson",
+        "wi-quill-attack-hope",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-goose"
+      ],
+      "follows": [
+        "wi2e02-celebration"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-bucky-status",
+      "type": "discussion",
+      "name": "Stark reports Barnes has disappeared",
+      "description": "Stark says Barnes is now whereabouts unknown and expresses hope that he reached his former personality; this is not proof of permanent deprogramming.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pym-home",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-howard",
+        "wi-quill-attack-team"
+      ],
+      "follows": [
+        "wi2e02-bucky-refuses",
+        "wi2e02-celebration"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    },
+    {
+      "id": "wi2e02-next-mission",
+      "type": "decision",
+      "name": "The team agrees to pursue Ego’s planetary form",
+      "description": "Thor explains that the underlying Celestial remains. The others resolve to assist him as a team, and ready themselves for the next mission. Its outcome is not depicted.",
+      "time": "1988",
+      "universe": "wi-quill-attack-universe",
+      "location": "wi-quill-attack-pym-home",
+      "evidence": "observed",
+      "participants": [
+        "wi-quill-attack-thor",
+        "wi-quill-attack-team",
+        "wi-quill-attack-hank",
+        "wi-quill-attack-peter",
+        "wi-quill-attack-howard"
+      ],
+      "follows": [
+        "wi2e02-celebration"
+      ],
+      "depictedIn": [
+        "what-if-s02e02"
+      ]
+    }
+  ]
+}

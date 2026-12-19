@@ -257,3 +257,57 @@ events:
     assert any("parent must also be a participant" in error for error in validate(records))
     del e["child"]
     assert any("semantic schema" in error for error in validate(records))
+
+
+def test_production_fields_normalise_and_do_not_infer_depiction(tmp_path):
+    write(tmp_path, "defaults.yaml", "universe: u\nversion: 0\n")
+    write(tmp_path, "u.yaml", "id: u\ntype: universe\n")
+    write(tmp_path, "productions.yaml", "entities:\n- id: film\n  type: production\n- id: other\n  type: production\n")
+    write(tmp_path, "nested/defaults.yaml", "source: film\n")
+    write(tmp_path, "nested/scene.yaml", """entities:
+- id: person
+  type: character
+  depictedIn: film
+  birth: {}
+events:
+- id: event
+  type: occurrence
+  depictedIn: [film, other]
+  events:
+  - id: child
+    type: occurrence
+    source: other
+- id: reported
+  type: occurrence
+  evidence: reported
+""")
+    records = normalise(tmp_path)
+    by_id = index(records)
+    assert not validate(records)
+    assert "universe" not in by_id["film"]
+    assert "source" not in by_id["film"]
+    assert by_id["person"]["depictedIn"] == ["film"]
+    assert by_id["person.birth"]["source"] == ["film"]
+    assert "depictedIn" not in by_id["person.birth"]
+    assert by_id["event"]["depictedIn"] == ["film", "other"]
+    assert by_id["child"]["source"] == ["other"]
+    assert "depictedIn" not in by_id["child"]
+    assert by_id["reported"]["source"] == ["film"]
+    assert "depictedIn" not in by_id["reported"]
+
+
+@pytest.mark.parametrize("field", ["source", "depictedIn"])
+@pytest.mark.parametrize("value", ["missing", "person", "[]", "[film, film]", "''", "null", "42"])
+def test_invalid_production_references(tmp_path, field, value):
+    write(tmp_path, "records.yaml", f"""version: 0
+entities:
+- id: film
+  type: production
+- id: person
+  type: character
+events:
+- id: occurrence
+  type: event
+  {field}: {value}
+""")
+    assert any(field in error for error in validate(normalise(tmp_path)))

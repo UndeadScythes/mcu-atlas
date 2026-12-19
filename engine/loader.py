@@ -2,7 +2,7 @@
 from pathlib import Path
 import yaml
 
-CONTEXT = ("version", "universe", "calendar", "location", "time", "evidence")
+CONTEXT = ("version", "universe", "calendar", "location", "time", "evidence", "source")
 
 class UniqueLoader(yaml.SafeLoader):
     pass

@@ -75,6 +75,10 @@ def validate(records):
         for field, kind, entity_type in (("universe", "entity", "universe"), ("location", "entity", None), ("within", "entity", "location")):
             if field in record:
                 ref(record, field, record[field], kind, entity_type)
+        for field in ("source", "depictedIn"):
+            if isinstance(record.get(field), list):
+                for value in record[field]:
+                    ref(record, field, value, "entity", "production")
         for field in ("participants", "partOf", "follows", "causedBy", "enabledBy"):
             if field not in record:
                 continue

@@ -103,3 +103,18 @@ it('shows a named record with separate explanatory prose',()=>{
  expect(screen.getByRole('heading',{name:named.name})).toBeTruthy();
  expect(screen.getByText(named.description)).toBeTruthy();
 });
+
+
+it('links production sources and depictions separately without inferring history',()=>{
+ const film={id:'film',_kind:'entity',type:'production',name:'Example film'};
+ const depicted={...entity,source:['film'],depictedIn:['film']};
+ const reported={...event,source:['film']};
+ const graph=indexCatalogue([film,depicted,reported]);
+ const {rerender}=render(<Detail record={depicted} c={graph} id="e"/>);
+ expect(screen.getAllByRole('link',{name:'Example film'}).map(a=>a.getAttribute('href'))).toEqual(['#film','#film']);
+ rerender(<Detail record={film} c={graph} id="film"/>);
+ expect(screen.getByRole('button',{name:'History (0)'})).toBeTruthy();
+ fireEvent.click(screen.getByRole('button',{name:'References (2)'}));
+ expect(screen.getByRole('heading',{name:'Source (2)'})).toBeTruthy();
+ expect(screen.getByRole('heading',{name:/Depicted in \(1\)/i})).toBeTruthy();
+});

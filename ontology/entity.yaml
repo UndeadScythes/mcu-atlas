@@ -3,6 +3,8 @@ title: Common entity contract
 type: object
 required: [id, type]
 properties:
+  source: {$ref: '#/$defs/productionReferences'}
+  depictedIn: {$ref: '#/$defs/productionReferences'}
   variantOf: {$ref: '#/$defs/nonempty'}
   nexusEvent: {$ref: '#/$defs/nonempty'}
   birth: {$ref: '#/$defs/nonempty'}
@@ -23,4 +25,9 @@ properties:
     items: {$ref: '#/$defs/nonempty'}
     uniqueItems: true
 $defs:
+  productionReferences:
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items: {$ref: '#/$defs/nonempty'}
   nonempty: {type: string, minLength: 1, pattern: '\S'}

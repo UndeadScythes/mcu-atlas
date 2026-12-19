@@ -17,9 +17,12 @@ def normalise(root):
         if not event:
             for key in ("version", "calendar", "time", "evidence", "location"):
                 applicable.pop(key, None)
-            if raw.get("type") == "universe":
+            if raw.get("type") in ("universe", "production"):
                 applicable.pop("universe", None)
         record = applicable | record
+        for field in ("source", "depictedIn"):
+            if isinstance(record.get(field), str):
+                record[field] = [record[field]]
         record["_kind"] = "event" if event else "entity"
         record["_path"] = path
         if production is not None:

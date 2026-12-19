@@ -1,0 +1,1178 @@
+{
+  "entities": [
+    {
+      "id": "wi-gamora-victory-universe",
+      "type": "universe",
+      "name": "Gamora victorious universe",
+      "description": "Reality in which Gamora survived Sakaar and defeated Thanos, as described by Uatu. The precise divergence is not established.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-gamora",
+      "type": "character",
+      "name": "Gamora",
+      "description": "Warrior recruited by Uatu after overcoming Thanos; brings a device intended to destroy Infinity Stones.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "variantOf": "gamora"
+    },
+    {
+      "id": "wi-gamora-victory-tony",
+      "type": "character",
+      "name": "Tony Stark",
+      "description": "Armoured inventor working with Gamora before her recruitment.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "variantOf": "tony-stark"
+    },
+    {
+      "id": "wi-gamora-victory-eitri",
+      "type": "character",
+      "name": "Eitri",
+      "description": "Forge master working with Gamora and Stark.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "variantOf": "iw-eitri"
+    },
+    {
+      "id": "wi-gamora-victory-gauntlet",
+      "type": "artefact",
+      "name": "Infinity Gauntlet",
+      "description": "Gauntlet being melted down when the Watcher recruits Gamora.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi-gamora-victory-crusher",
+      "type": "artefact",
+      "name": "Infinity Crusher",
+      "description": "Device designed to destroy Infinity Stones from Gamora’s own reality; it proves incompatible with Ultron’s stones.",
+      "universe": "wi-gamora-victory-universe",
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi-carter-natasha",
+      "type": "character",
+      "name": "Natasha Romanoff",
+      "description": "S.H.I.E.L.D. operative and close friend of Captain Carter.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "variantOf": "natasha-romanoff",
+      "aliases": [
+        "Black Widow"
+      ]
+    },
+    {
+      "id": "wi-carter-batroc",
+      "type": "character",
+      "name": "Georges Batroc",
+      "description": "Pirate leader confronted by Captain Carter aboard the Lemurian Star.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "variantOf": "georges-batroc"
+    },
+    {
+      "id": "wi-carter-lemurian-star",
+      "type": "artefact",
+      "name": "Lemurian Star",
+      "description": "Vessel taken by Batroc's pirates in Captain Carter’s reality.",
+      "universe": "captain-carter-universe",
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "variantOf": "lemurian-star"
+    },
+    {
+      "id": "wi-guardians-multiverse",
+      "type": "organisation",
+      "name": "Guardians of the Multiverse",
+      "description": "Team assembled by Uatu to separate Ultron from the Infinity Stones and prevent further destruction across realities.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "formation": "wi1e09-team"
+    },
+    {
+      "id": "wi1e09-pub",
+      "type": "location",
+      "name": "Guardians' pub meeting place",
+      "description": "Pub-like meeting space modelled on a place familiar to Carter; its wider spatial context is unestablished.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-rendezvous-world",
+      "type": "location",
+      "name": "Guardians' rendezvous world",
+      "description": "Unidentified planet selected for its lack of intelligent life to avoid drawing Ultron's attention prematurely.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-pocket-prison",
+      "type": "location",
+      "name": "Pocket dimension imprisoning Killmonger and Zola",
+      "description": "Enclosed space holding the two rivals and the contested stones; classified as a location without asserting a new universe or timeline identity.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi1e09-piracy",
+      "type": "discussion",
+      "name": "Carter and Romanoff prepare to retake the Lemurian Star",
+      "description": "The operatives plan to secure the hijacked vessel and rescue the hostages held by Batroc's pirates.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-lemurian-star",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-lemurian-star"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-batroc",
+      "type": "combat",
+      "name": "Carter confronts Batroc",
+      "description": "Carter engages the pirate leader as the team attempts to recover the vessel.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-lemurian-star",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-batroc",
+        "wi-carter-shield"
+      ],
+      "follows": [
+        "wi1e09-piracy"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-recruit-carter",
+      "type": "recruitment",
+      "name": "Uatu takes Captain Carter from her mission",
+      "description": "Uatu appears to Carter during the confrontation and removes her from her reality to join the multiverse mission.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-lemurian-star",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi1e09-batroc"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-quill-rescue",
+      "type": "combat",
+      "name": "T’Challa intervenes to save Quill from Ego",
+      "description": "T’Challa comes to Quill’s aid as Ego pursues his plan for his son.",
+      "time": "unknown",
+      "universe": "wi-star-lord-tchalla-universe",
+      "location": "wi-tchalla-dairy",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-tchalla-quill",
+        "wi-tchalla-ego"
+      ],
+      "follows": [
+        "wi1e02-ego"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-recruit-tchalla",
+      "type": "recruitment",
+      "name": "Uatu summons Star-Lord T’Challa",
+      "description": "Uatu selects T’Challa while he is assisting Quill.",
+      "time": "unknown",
+      "universe": "wi-star-lord-tchalla-universe",
+      "location": "wi-tchalla-dairy",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-tchalla-tchalla"
+      ],
+      "follows": [
+        "wi1e09-quill-rescue"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-gauntlet-melt",
+      "type": "destruction",
+      "name": "Gamora and her allies melt the gauntlet",
+      "description": "Gamora works with Stark and Eitri at a forge where the gauntlet is being melted; they discuss the need to guard against threats.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony",
+        "wi-gamora-victory-eitri",
+        "wi-gamora-victory-gauntlet"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-recruit-gamora",
+      "type": "recruitment",
+      "name": "Uatu chooses Gamora rather than Stark",
+      "description": "The Watcher chooses the warrior who defeated Thanos and leaves Stark behind.",
+      "time": "unknown",
+      "universe": "wi-gamora-victory-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-tony"
+      ],
+      "follows": [
+        "wi1e09-gauntlet-melt"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-arrest-attempt",
+      "type": "confrontation",
+      "name": "Shuri and Potts pursue Killmonger",
+      "description": "Shuri seeks to have Killmonger face trial under Wakandan law while Potts accompanies the effort.",
+      "time": "unknown",
+      "universe": "wi-killmonger-universe",
+      "location": "wi-kill-wakanda",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-shuri",
+        "wi-kill-pepper",
+        "wi-kill-erik"
+      ],
+      "follows": [
+        "wi1e06-alliance"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-recruit-killmonger",
+      "type": "recruitment",
+      "name": "Uatu removes Killmonger from Wakanda",
+      "description": "The Watcher takes Killmonger away before his pursuers can bring him into custody.",
+      "time": "unknown",
+      "universe": "wi-killmonger-universe",
+      "location": "wi-kill-wakanda",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-kill-erik"
+      ],
+      "follows": [
+        "wi1e09-arrest-attempt"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-vegas-sentries",
+      "type": "combat",
+      "name": "Thor battles sentries in Las Vegas",
+      "description": "Thor is shown opposing Ultron’s forces after the incursion into his universe, with his anticipated date interrupted.",
+      "time": "unknown",
+      "universe": "wi-party-universe",
+      "location": "wi-party-vegas",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-party-mjolnir",
+        "wi-ultron-sentries"
+      ],
+      "follows": [
+        "wi1e07-portal"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-recruit-thor",
+      "type": "recruitment",
+      "name": "Uatu recruits Thor",
+      "description": "Thor is too occupied with the fight to respond immediately, so Uatu takes him to the meeting place.",
+      "time": "unknown",
+      "universe": "wi-party-universe",
+      "location": "wi-party-vegas",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-party-thor"
+      ],
+      "follows": [
+        "wi1e09-vegas-sentries"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-assembly",
+      "type": "arrival",
+      "name": "Five recruits gather in the pub",
+      "description": "The recruited individuals find themselves together in a meeting space whose appearance the sorcerer known as Strange Supreme has modelled after a place familiar to Carter.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-pub",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-kill-erik",
+        "wi-party-thor",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi1e09-recruit-carter",
+        "wi1e09-recruit-tchalla",
+        "wi1e09-recruit-gamora",
+        "wi1e09-recruit-killmonger",
+        "wi1e09-recruit-thor"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-team",
+      "type": "formation",
+      "name": "Uatu forms the Guardians of the Multiverse",
+      "description": "The Watcher explains that a combination of skills is necessary to stop the threat to multiple universes and names the assembled team.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-pub",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-guardians-multiverse",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-kill-erik",
+        "wi-party-thor",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi1e09-assembly"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-briefing",
+      "type": "discussion",
+      "name": "The Guardians agree to separate Ultron from the Stones",
+      "description": "Uatu and Strange Supreme explain the danger. T’Challa offers to obtain the Soul Stone, and Gamora presents the Crusher as the intended means of destroying the stones.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-pub",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-guardians-multiverse",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-kill-erik",
+        "wi-party-thor",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-crusher"
+      ],
+      "follows": [
+        "wi1e09-team"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-rendezvous",
+      "type": "arrival",
+      "name": "The Guardians prepare on a remote world",
+      "description": "The team relocates to a planet chosen to avoid attracting Ultron until they are ready.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-guardians-multiverse",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-kill-erik",
+        "wi-party-thor",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-crusher"
+      ],
+      "follows": [
+        "wi1e09-briefing"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-carter-strange",
+      "type": "discussion",
+      "name": "Carter speaks with Strange Supreme about their losses",
+      "description": "Carter sees the sorcerer struggling with an absorbed creature. They discuss love, tragedy and the differing histories of Steve Rogers.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi1e09-rendezvous"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-helmet",
+      "type": "inspection",
+      "name": "Killmonger studies a sentry helmet",
+      "description": "Gamora notices Killmonger examining a captured machine helmet and questions whether the others can trust him.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi1e09-rendezvous"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-toast",
+      "type": "celebration",
+      "name": "The Guardians share a toast",
+      "description": "The team gathers before the planned confrontation and raises drinks to its mission.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-guardians-multiverse",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-kill-erik",
+        "wi-party-thor",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi1e09-rendezvous"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-attract",
+      "type": "discovery",
+      "name": "Thor inadvertently alerts Ultron",
+      "description": "Thor's exuberance produces a display of lightning that draws Ultron to their location earlier than intended.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-party-thor",
+        "wi-ultron-ultron"
+      ],
+      "follows": [
+        "wi1e09-toast"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-ward",
+      "type": "protection",
+      "name": "Strange Supreme protects the recruits",
+      "description": "The sorcerer casts protective enchantments over the team before they face Ultron.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-guardians-multiverse",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-kill-erik",
+        "wi-party-thor",
+        "wi-gamora-victory-gamora"
+      ],
+      "follows": [
+        "wi1e09-attract"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-advance",
+      "type": "journey",
+      "name": "Gamora and Killmonger depart for the next stage",
+      "description": "The two travel through a portal opened by the Watcher while the remaining team prepares to recover the Soul Stone.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-gamora-victory-gamora",
+        "wi-kill-erik",
+        "wi-gamora-victory-crusher"
+      ],
+      "follows": [
+        "wi1e09-ward"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-first-clash",
+      "type": "combat",
+      "name": "The Guardians withstand Ultron’s first attack",
+      "description": "Thor attacks, and the protective enchantments allow the remaining fighters to endure Ultron’s retaliation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-party-thor",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-guardians-multiverse"
+      ],
+      "follows": [
+        "wi1e09-ward"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-hammers",
+      "type": "combat",
+      "name": "The Guardians combine their abilities",
+      "description": "Strange Supreme multiplies Thor’s hammer attacks and assists Carter and T’Challa as they attempt to distract Ultron.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-party-thor",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-party-mjolnir",
+        "wi-carter-shield"
+      ],
+      "follows": [
+        "wi1e09-first-clash"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-soul-theft",
+      "type": "transfer",
+      "name": "T’Challa steals Ultron’s Soul Stone",
+      "description": "T’Challa removes the stone from Ultron during the coordinated fight.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-tchalla-tchalla",
+        "wi-ultron-ultron",
+        "wi-ultron-soul",
+        "wi-ultron-armor"
+      ],
+      "follows": [
+        "wi1e09-hammers"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-zombie-distraction",
+      "type": "combat",
+      "name": "Strange Supreme distracts Ultron with zombies",
+      "description": "The sorcerer opens a portal and releases infected figures, including the infected Wanda from the zombie reality, to cover the team's retreat.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-rendezvous-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-zombie-wanda",
+        "wi-ultron-ultron"
+      ],
+      "follows": [
+        "wi1e09-soul-theft"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-regroup",
+      "type": "arrival",
+      "name": "The Guardians reunite on devastated Earth",
+      "description": "The team regroup in Ultron's home reality with Gamora and Killmonger, bringing the Soul Stone and the Crusher together.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-guardians-multiverse",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-kill-erik",
+        "wi-party-thor",
+        "wi-gamora-victory-gamora",
+        "wi-ultron-soul",
+        "wi-gamora-victory-crusher"
+      ],
+      "follows": [
+        "wi1e09-advance",
+        "wi1e09-soul-theft",
+        "wi1e09-zombie-distraction"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-widow-intercept",
+      "type": "confrontation",
+      "name": "Romanoff intercepts the Soul Stone",
+      "description": "Romanoff takes the stone during the attempt to pass it to Gamora, confronting the strangers on her ruined world.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "peggy-carter-carter-branch",
+        "wi-gamora-victory-gamora",
+        "wi-ultron-soul"
+      ],
+      "follows": [
+        "wi1e09-regroup"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-widow-ally",
+      "type": "agreement",
+      "name": "Carter gains Romanoff’s trust",
+      "description": "Carter identifies Romanoff and explains her close friendship with Romanoff's counterpart in her own reality. Romanoff joins the fight.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-ultron-natasha",
+        "wi-guardians-multiverse"
+      ],
+      "follows": [
+        "wi1e09-widow-intercept"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-ultron-return",
+      "type": "arrival",
+      "name": "Ultron pursues the team to his Earth",
+      "description": "Ultron arrives to reclaim the stolen stone and attacks the assembled fighters.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-guardians-multiverse",
+        "wi-ultron-natasha",
+        "wi-ultron-soul"
+      ],
+      "follows": [
+        "wi1e09-widow-ally"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-crusher-attempt",
+      "type": "combat",
+      "name": "Gamora deploys the Infinity Crusher",
+      "description": "The fighters momentarily restrain Ultron and use the Crusher with the recovered Soul Stone in an attempt to strip and destroy his remaining stones.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-gamora-victory-gamora",
+        "wi-ultron-ultron",
+        "wi-guardians-multiverse",
+        "wi-gamora-victory-crusher",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi1e09-ultron-return"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-crusher-failure",
+      "type": "discovery",
+      "name": "The Crusher fails against Ultron’s stones",
+      "description": "Ultron survives; Gamora recognises the device is calibrated for the stones of her own reality rather than his. The distinction is presented as an explanation of this failure, not a universal processing rule.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-gamora-victory-gamora",
+        "wi-gamora-victory-crusher",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi1e09-crusher-attempt"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-ultron-focus",
+      "type": "combat",
+      "name": "Ultron targets Strange Supreme",
+      "description": "Ultron recognises that the sorcerer's protection is sustaining his opponents and concentrates his attack on him.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-ultron",
+        "wi-guardians-multiverse"
+      ],
+      "follows": [
+        "wi1e09-crusher-failure"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-zola-plan",
+      "type": "discussion",
+      "name": "Romanoff proposes using Zola against Ultron",
+      "description": "Romanoff asks Carter to expose a target so she can deliver the program carried by the arrow prepared with Barton.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi1e09-ultron-focus"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Physical continuity of the Zola-carrying arrow with the arrow used on a sentry in episode 8 has not been verified."
+        ]
+      }
+    },
+    {
+      "id": "wi1e09-arrow",
+      "type": "attack",
+      "name": "Romanoff delivers the Zola arrow",
+      "description": "Carter exposes Ultron's face and Romanoff launches the data-carrying arrow, allowing its payload to enter the synthetic platform.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha",
+        "peggy-carter-carter-branch",
+        "wi-ultron-ultron",
+        "wi-ultron-body"
+      ],
+      "follows": [
+        "wi1e09-zola-plan"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-zola-override",
+      "type": "transfer",
+      "name": "Zola overrides Ultron’s control",
+      "description": "Zola engages Ultron within the synthetic platform and disables his control. The body collapses; the episode does not establish a general rule about deletion or duplication of digital identities.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-zola",
+        "wi-ultron-ultron",
+        "wi-ultron-body"
+      ],
+      "follows": [
+        "wi1e09-arrow"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-armor-seizure",
+      "type": "transfer",
+      "name": "Killmonger claims Ultron’s armour and Stones",
+      "description": "Killmonger takes control of the armour and offers to use the stones to repair the Guardians' respective lives, rather than surrendering them.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-kill-erik",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi1e09-zola-override"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-zola-rivalry",
+      "type": "confrontation",
+      "name": "Zola contests the Stones with Killmonger",
+      "description": "Zola reactivates the synthetic body and attempts to recover the stones from Killmonger, leaving the two in a struggle over their possession.",
+      "time": "unknown",
+      "universe": "wi-ultron-universe",
+      "location": "wi-ultron-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-zola",
+        "wi-kill-erik",
+        "wi-ultron-body",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi1e09-armor-seizure"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-confinement",
+      "type": "confinement",
+      "name": "The rivals and Stones are sealed in a pocket dimension",
+      "description": "Strange Supreme encloses the ongoing confrontation in a pocket dimension and removes the immediate threat posed by the disputed stones.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-pocket-prison",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-zola",
+        "wi-kill-erik",
+        "wi-ultron-body",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi1e09-zola-rivalry"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-custody",
+      "type": "agreement",
+      "name": "Strange Supreme accepts responsibility for the prison",
+      "description": "Uatu and the sorcerer discuss the outcome and agree that the latter will monitor the pocket dimension for any escape.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi1e09-pocket-prison"
+      ],
+      "follows": [
+        "wi1e09-confinement"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-farewell",
+      "type": "discussion",
+      "name": "Uatu dismisses the Guardians",
+      "description": "The Watcher thanks the team in the familiar meeting space and explains that the returning recruits can resume the moments from which they were taken.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-pub",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-guardians-multiverse",
+        "peggy-carter-carter-branch",
+        "wi-tchalla-tchalla",
+        "wi-party-thor",
+        "wi-gamora-victory-gamora",
+        "wi-ultron-natasha"
+      ],
+      "follows": [
+        "wi1e09-custody"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-carter-choice",
+      "type": "decision",
+      "name": "Carter chooses to return to her own time",
+      "description": "Carter expresses her wish to return to a time with Rogers, but accepts Uatu's argument that her reality needs her where she left it.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-pub",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi1e09-farewell"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-widow-refusal",
+      "type": "decision",
+      "name": "Romanoff refuses to return to devastated Earth",
+      "description": "Romanoff challenges Uatu's earlier non-intervention and refuses to go back to a world where her friends are gone.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi1e09-pub",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-ultron-natasha"
+      ],
+      "follows": [
+        "wi1e09-farewell"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-widow-relocation",
+      "type": "journey",
+      "name": "Uatu takes Romanoff to a world that lost its Widow",
+      "description": "Rather than sending Romanoff back to her ruined Earth, Uatu brings her to a reality where another Natasha died and replacement Avengers are opposing Asgardian forces.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "wi-ultron-natasha"
+      ],
+      "follows": [
+        "wi1e09-widow-refusal"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "The scene strongly resembles the continuation of the episode 3 Avengers-lost reality; destination identity and local counterpart references remain unassigned pending corroboration."
+        ]
+      }
+    },
+    {
+      "id": "wi1e09-widow-joins",
+      "type": "agreement",
+      "name": "Romanoff is welcomed by another Fury",
+      "description": "Romanoff intervenes during a battle aboard a helicarrier and is recognised by the local Fury as a counterpart rather than his original Natasha.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-ultron-natasha"
+      ],
+      "follows": [
+        "wi1e09-widow-relocation"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-carter-return",
+      "type": "arrival",
+      "name": "Carter resumes the Lemurian Star mission",
+      "description": "Carter returns to her encounter with Batroc and reunites with the Romanoff of her own reality.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-lemurian-star",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-batroc"
+      ],
+      "follows": [
+        "wi1e09-carter-choice"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    },
+    {
+      "id": "wi1e09-stomper",
+      "type": "discovery",
+      "name": "Romanoff shows Carter the HYDRA Stomper",
+      "description": "Romanoff leads Carter to the pirates’ target, a HYDRA Stomper suit, and tells her someone is inside. The occupant's identity is not yet asserted.",
+      "time": "unknown",
+      "universe": "captain-carter-universe",
+      "location": "wi-carter-lemurian-star",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-carter-natasha",
+        "wi-carter-stomper"
+      ],
+      "follows": [
+        "wi1e09-carter-return"
+      ],
+      "depictedIn": [
+        "what-if-s01e09"
+      ]
+    }
+  ]
+}

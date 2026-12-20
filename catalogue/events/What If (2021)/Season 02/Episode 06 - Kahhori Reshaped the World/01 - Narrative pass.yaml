@@ -18,7 +18,12 @@
       "description": "Young Kanien’kehá:ka (Mohawk) woman who gains extraordinary abilities through exposure to Sky World and uses them to protect her community and pursue peace. Her story is set in the late fifteenth century in this fictional history.",
       "universe": "wi-kahhori-universe",
       "depictedIn": [
-        "what-if-s02e06"
+        "what-if-s02e06",
+        "what-if-s02e09"
+      ],
+      "source": [
+        "what-if-s02e06",
+        "what-if-s02e09"
       ]
     },
     {
@@ -38,7 +43,12 @@
       "description": "Mohawk resident of Sky World who helps Kahhori understand its powers and later accompanies her back to Earth.",
       "universe": "wi-kahhori-universe",
       "depictedIn": [
-        "what-if-s02e06"
+        "what-if-s02e06",
+        "what-if-s02e09"
+      ],
+      "source": [
+        "what-if-s02e06",
+        "what-if-s02e09"
       ]
     },
     {
@@ -1432,17 +1442,10 @@
       "notes": "Reported outcome from the Watcher; extent and duration not specified."
     },
     {
-      "0": "u",
-      "1": "n",
-      "2": "k",
-      "3": "n",
-      "4": "o",
-      "5": "w",
-      "6": "n",
       "id": "wi2e06-strange-encounter",
       "type": "encounter",
       "name": "A sorcerer named Stephen Strange approaches Kahhori",
-      "description": "A portal opens in the court and the visiting sorcerer identifies himself as Stephen Strange, saying he has sought Kahhori for a long time. His exact identity link is deferred under the existing Strange Supreme lineage exception.",
+      "description": "A portal opens in the court and the visiting sorcerer identifies himself as Stephen Strange, saying he has sought Kahhori for a long time. His exact identity link is deferred under the existing Strange Supreme lineage exception. The subsequent finale establishes Kahhori's capture and escape but does not depict their intervening sequence.",
       "time": "unknown",
       "universe": "wi-kahhori-universe",
       "location": "wi-kahhori-court",
@@ -1462,7 +1465,11 @@
         "editorialNotes": [
           "The episode identifies the visitor as Strange Supreme in secondary sources. Post-split lineage is still deferred; do not map the visitor to wi-heart-strange or create a duplicate sorcerer entity at this point."
         ]
-      }
+      },
+      "source": [
+        "what-if-s02e06",
+        "what-if-s02e09"
+      ]
     }
   ]
 }

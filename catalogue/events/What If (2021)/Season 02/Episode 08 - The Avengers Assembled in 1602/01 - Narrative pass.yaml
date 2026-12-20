@@ -1528,7 +1528,7 @@
       "id": "wi2e08-visitor",
       "type": "arrival",
       "name": "A sorcerer approaches Carter after the correction",
-      "description": "A portal opens and Carter recognises the visitor as Strange, who offers companionship and a story. His post-split identity remains deferred under the season-one exception.",
+      "description": "A portal opens and Carter recognises the visitor as Strange, who offers companionship and a story. His post-split identity remains deferred under the season-one exception. The next episode continues their conversation and reveals Strange's request.",
       "time": "unknown",
       "universe": "unknown",
       "location": "unknown",
@@ -1540,7 +1540,12 @@
         "wi2e08-correction"
       ],
       "depictedIn": [
-        "what-if-s02e08"
+        "what-if-s02e08",
+        "what-if-s02e09"
+      ],
+      "source": [
+        "what-if-s02e08",
+        "what-if-s02e09"
       ]
     }
   ]

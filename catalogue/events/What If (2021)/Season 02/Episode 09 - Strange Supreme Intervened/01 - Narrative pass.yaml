@@ -1,0 +1,1394 @@
+{
+  "entities": [
+    {
+      "id": "wi-hydra-victory-universe",
+      "type": "universe",
+      "name": "HYDRA victory universe",
+      "description": "Reality in which Rogers and Carter die at Project Rebirth and HYDRA subsequently wins the war; Earth is devastated.",
+      "universe": "unknown",
+      "nexusEvent": "wi2e09-rebirth-blast",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-hydra-victory-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "World devastated as a consequence of HYDRA's use of the Tesseract.",
+      "universe": "wi-hydra-victory-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-hydra-victory-badlands",
+      "type": "location",
+      "name": "South Dakota Badlands",
+      "description": "Devastated terrain where Carter encounters Kahhori.",
+      "universe": "wi-hydra-victory-universe",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-hydra-victory-monument",
+      "type": "artefact",
+      "name": "Red Skull monument",
+      "description": "Monument depicting Red Skull in the devastated world, seen by the visiting Carter.",
+      "universe": "wi-hydra-victory-universe",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-hydra-victory-rebirth",
+      "type": "location",
+      "name": "Project Rebirth facility",
+      "description": "Facility where the fatal explosion is reported to have occurred.",
+      "universe": "wi-hydra-victory-universe"
+    },
+    {
+      "id": "wi-hydra-victory-peggy",
+      "type": "character",
+      "name": "Peggy Carter",
+      "description": "Counterpart reported killed by the Project Rebirth explosion.",
+      "universe": "wi-hydra-victory-universe",
+      "variantOf": "peggy-carter",
+      "death": "wi2e09-rebirth-blast"
+    },
+    {
+      "id": "wi-hydra-victory-steve",
+      "type": "character",
+      "name": "Steve Rogers",
+      "description": "Counterpart reported killed by the Project Rebirth explosion.",
+      "universe": "wi-hydra-victory-universe",
+      "variantOf": "steve-rogers",
+      "death": "wi2e09-rebirth-blast"
+    },
+    {
+      "id": "wi-hydra-victory-hydra",
+      "type": "organisation",
+      "name": "HYDRA",
+      "description": "Organisation reported to have won the war and devastated Earth with the Tesseract.",
+      "universe": "wi-hydra-victory-universe",
+      "variantOf": "hydra"
+    },
+    {
+      "id": "wi-hydra-victory-tesseract",
+      "type": "artefact",
+      "name": "Tesseract",
+      "description": "Cube whose power is reported to have been unleashed by HYDRA.",
+      "universe": "wi-hydra-victory-universe",
+      "variantOf": "tesseract"
+    },
+    {
+      "id": "wi-forge-sanctum",
+      "type": "location",
+      "name": "Sanctum Infinitum",
+      "description": "Strange's dwelling and prison complex. Its surrounding cosmological context is not established.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-gallery",
+      "type": "location",
+      "name": "Sanctum prison gallery",
+      "description": "Place in which multiversal captives are held in magical enclosures.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-hall",
+      "type": "location",
+      "name": "Sanctum corridors",
+      "description": "Passageways through which Carter and Kahhori attempt to reach the Forge.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-chamber",
+      "type": "location",
+      "name": "Forge chamber",
+      "description": "Site of the Forge and the final struggle to prevent the captives from being consumed.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge",
+      "type": "artefact",
+      "name": "The Forge",
+      "description": "Engine constructed by Strange in an attempt to reconstruct his lost universe using captured beings.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "creation": "wi2e09-forge-built",
+      "destruction": "wi2e09-forge-collapse"
+    },
+    {
+      "id": "wi-forge-prisoners",
+      "type": "group",
+      "name": "Sanctum prisoners",
+      "description": "Collection of captives from different universes, including purported universe destroyers and heroes. Group is descriptive, not an affiliation.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-zombies",
+      "type": "group",
+      "name": "Undead prisoners",
+      "description": "Undead beings involved in a confrontation in the Sanctum; exact origins and identities not established.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-enclosures",
+      "type": "artefact",
+      "name": "Prison enclosures",
+      "description": "Magical restraints confining the captives in the Sanctum.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-hela-crown",
+      "type": "artefact",
+      "name": "Hela's crown (Sanctum prisoner)",
+      "description": "Crown lent to Carter by a Hela counterpart. Identity relative to other catalogued crowns is unresolved.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-mjolnir",
+      "type": "artefact",
+      "name": "Mjolnir (Sanctum prisoner)",
+      "description": "Hammer passed to the heroes during the battle. Its origin and exact counterpart identity are unknown.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-ten-rings",
+      "type": "artefact",
+      "name": "Ten Rings (Sanctum prisoner)",
+      "description": "Set of rings supplied to the heroes during the battle; origin unknown.",
+      "universe": "unknown",
+      "variantOf": "sc-rings",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi-forge-restored-street",
+      "type": "location",
+      "name": "Street in Strange's recreated world",
+      "description": "Street in a recreated reality where Carter sees Christine Palmer; original versus replacement-universe identity unresolved.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e09-rebirth-blast",
+      "type": "explosion",
+      "name": "Project Rebirth explosion kills Rogers and Carter",
+      "description": "Uatu recounts a more severe explosion at the super-soldier facility; neither of the two prospective heroes survives.",
+      "time": "unknown",
+      "universe": "wi-hydra-victory-universe",
+      "location": "wi-hydra-victory-rebirth",
+      "evidence": "reported",
+      "participants": [
+        "wi-hydra-victory-peggy",
+        "wi-hydra-victory-steve"
+      ]
+    },
+    {
+      "id": "wi2e09-hydra-victory",
+      "type": "victory",
+      "name": "HYDRA wins the war",
+      "description": "With neither super-soldier available to oppose HYDRA, the organisation wins the war according to Uatu.",
+      "time": "unknown",
+      "universe": "wi-hydra-victory-universe",
+      "location": "wi-hydra-victory-earth",
+      "evidence": "reported",
+      "participants": [
+        "wi-hydra-victory-hydra"
+      ],
+      "follows": [
+        "wi2e09-rebirth-blast"
+      ]
+    },
+    {
+      "id": "wi2e09-earth-devastation",
+      "type": "devastation",
+      "name": "HYDRA devastates Earth with the Tesseract",
+      "description": "Uatu attributes the ruined world to HYDRA's use of the Tesseract. The extent of damage and survival of inhabitants are not fully established.",
+      "time": "unknown",
+      "universe": "wi-hydra-victory-universe",
+      "location": "wi-hydra-victory-earth",
+      "evidence": "reported",
+      "participants": [
+        "wi-hydra-victory-hydra",
+        "wi-hydra-victory-tesseract",
+        "wi-hydra-victory-earth"
+      ],
+      "follows": [
+        "wi2e09-hydra-victory"
+      ]
+    },
+    {
+      "id": "wi2e09-forge-built",
+      "type": "creation",
+      "name": "Strange constructs the Forge",
+      "description": "Strange builds an engine intended to restore his lost universe using energy taken from captured beings. Exact time and construction process are unknown.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "reported",
+      "participants": [
+        "wi-forge"
+      ]
+    },
+    {
+      "id": "wi2e09-capture-campaign",
+      "type": "campaign",
+      "name": "Strange gathers captives from across the multiverse",
+      "description": "Strange captures beings from numerous realities, including individuals he considers threats and others Kahhori identifies as heroes. Individual capture histories mostly remain unknown.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-sanctum",
+      "evidence": "reported",
+      "participants": [
+        "wi-forge-prisoners",
+        "wi-forge-enclosures"
+      ],
+      "notes": "The term universe killer is a classification used by Strange and does not establish a collective affiliation or guilt."
+    },
+    {
+      "id": "wi2e09-kahhori-capture",
+      "type": "capture",
+      "name": "Kahhori is taken into Strange's custody",
+      "description": "Kahhori has been captured by Strange after their earlier encounter; the circumstances of confinement are not depicted. She subsequently escapes.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-gallery",
+      "evidence": "reported",
+      "participants": [
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e06-strange-encounter"
+      ]
+    },
+    {
+      "id": "wi2e09-kahhori-escape",
+      "type": "escape",
+      "name": "Kahhori escapes to the ruined HYDRA reality",
+      "description": "Strange reports losing track of an escaped captive in the Badlands; Carter's encounter establishes that this is Kahhori.",
+      "time": "unknown",
+      "universe": "wi-hydra-victory-universe",
+      "location": "wi-hydra-victory-badlands",
+      "evidence": "reported",
+      "participants": [
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-kahhori-capture"
+      ]
+    },
+    {
+      "id": "wi2e09-home-request",
+      "type": "discussion",
+      "name": "Carter asks Strange to return her home",
+      "description": "Following the encounter at the end of episode eight, Carter asks for transport back to her reality. Strange instead invites her to his dwelling.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e08-visitor"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "references": [
+        "captain-carter-universe",
+        "wi-guardians-multiverse"
+      ]
+    },
+    {
+      "id": "wi2e09-sanctum-arrival",
+      "type": "arrival",
+      "name": "Carter arrives at the Sanctum Infinitum",
+      "description": "Strange takes Carter through a portal to his dwelling and shows her the captive beings.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e09-home-request"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-prison-tour",
+      "type": "discovery",
+      "name": "Carter sees Strange's multiversal prisoners",
+      "description": "Strange identifies imprisoned counterparts of Infinity Ultron, Thanos and Loki and presents his collection as a way to protect realities. Exact individual origins are not established.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-gallery",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-forge-prisoners",
+        "wi-forge-enclosures"
+      ],
+      "follows": [
+        "wi2e09-sanctum-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "notes": "The named prisoners are described but not assigned to an existing identity solely from name and appearance; in particular the presence of an apparent Infinity Ultron is not evidence of an escape or resurrection of the prior Ultron intelligence."
+    },
+    {
+      "id": "wi2e09-request",
+      "type": "discussion",
+      "name": "Strange requests help with an escaped prisoner",
+      "description": "Strange says the fugitive will recognise him and asks Carter to find her. Carter agrees after he promises to take her home afterward.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-sanctum",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e09-prison-tour"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-badlands-arrival",
+      "type": "arrival",
+      "name": "Carter arrives in the devastated Badlands",
+      "description": "Carter reaches the ruined HYDRA world and observes a monument bearing Red Skull's face.",
+      "time": "unknown",
+      "universe": "wi-hydra-victory-universe",
+      "location": "wi-hydra-victory-badlands",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-hydra-victory-monument"
+      ],
+      "follows": [
+        "wi2e09-request"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-watcher-history",
+      "type": "discussion",
+      "name": "Uatu explains HYDRA's victory",
+      "description": "Uatu describes the deaths at Project Rebirth and HYDRA's destruction of the world. He questions Carter's intervention; she defends her decision to help.",
+      "time": "unknown",
+      "universe": "wi-hydra-victory-universe",
+      "location": "wi-hydra-victory-badlands",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "uatu"
+      ],
+      "follows": [
+        "wi2e09-badlands-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "references": [
+        "wi-hydra-victory-peggy",
+        "wi-hydra-victory-steve",
+        "wi-hydra-victory-hydra",
+        "wi-hydra-victory-tesseract"
+      ]
+    },
+    {
+      "id": "wi2e09-kahhori-attack",
+      "type": "combat",
+      "name": "Kahhori and Carter fight in the Badlands",
+      "description": "Kahhori uses her speed and portals against Carter before the women stop fighting and speak.",
+      "time": "unknown",
+      "universe": "wi-hydra-victory-universe",
+      "location": "wi-hydra-victory-badlands",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-badlands-arrival",
+        "wi2e09-kahhori-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-kahhori-warning",
+      "type": "discussion",
+      "name": "Kahhori warns Carter about Strange",
+      "description": "Kahhori identifies herself and tells Carter that the sorcerer, rather than she, is the threat.",
+      "time": "unknown",
+      "universe": "wi-hydra-victory-universe",
+      "location": "wi-hydra-victory-badlands",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-kahhori-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-recapture",
+      "type": "journey",
+      "name": "Strange brings Carter and Kahhori back to the Sanctum",
+      "description": "A portal opens beneath the women, transporting them from the ruined world to the prison complex.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-gallery",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-kahhori-warning"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-restraint",
+      "type": "restraint",
+      "name": "Strange restrains Kahhori",
+      "description": "Strange tries to confine the escaped prisoner while Carter demands an explanation.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-gallery",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge-enclosures"
+      ],
+      "follows": [
+        "wi2e09-recapture"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-truth",
+      "type": "disclosure",
+      "name": "Kahhori reveals the purpose of the Forge",
+      "description": "Kahhori explains that the prisoners are intended as sacrifices to bring back Strange's world. Strange confirms his aim is to recover Christine.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-gallery",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-restraint"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "references": [
+        "wi-forge"
+      ]
+    },
+    {
+      "id": "wi2e09-refusal",
+      "type": "decision",
+      "name": "Carter rejects sacrificing others to recover Rogers",
+      "description": "Strange compares his loss with Carter's, but she refuses to accept his proposed cost and tries to save Kahhori.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-gallery",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-truth"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "references": [
+        "steve-rogers-carter-branch"
+      ]
+    },
+    {
+      "id": "wi2e09-free-prisoners",
+      "type": "rescue",
+      "name": "Carter releases the captives",
+      "description": "Carter uses her shield to break their magical enclosures, disrupting Strange's control and allowing Kahhori to escape restraint.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-gallery",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-carter-shield",
+        "wi-forge-prisoners",
+        "wi-forge-enclosures"
+      ],
+      "follows": [
+        "wi2e09-refusal"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-riot",
+      "type": "combat",
+      "name": "The liberated prisoners fight in the Sanctum",
+      "description": "The released beings engage one another and Strange attempts to contain the chaos.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-gallery",
+      "evidence": "observed",
+      "participants": [
+        "wi-forge-prisoners"
+      ],
+      "follows": [
+        "wi2e09-free-prisoners"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-escape-plan",
+      "type": "decision",
+      "name": "Carter and Kahhori set out to stop the Forge",
+      "description": "The women take advantage of the fighting to seek the engine before it can consume the captives.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-hall",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-free-prisoners"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-zombie-fight",
+      "type": "combat",
+      "name": "The pair encounter undead prisoners",
+      "description": "An apparent infected Wanda counterpart raises undead attackers; the women fight to get through. The individual Wanda's identity is unresolved.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-hall",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge-zombies"
+      ],
+      "follows": [
+        "wi2e09-escape-plan"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-hela-intervention",
+      "type": "combat",
+      "name": "Hela interrupts the undead confrontation",
+      "description": "A Hela counterpart commands the undead and confronts the women; a Surtur counterpart appears and engages her. Their home realities are unestablished.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-hall",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge-zombies"
+      ],
+      "follows": [
+        "wi2e09-zombie-fight"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-thanos-encounter",
+      "type": "combat",
+      "name": "A Thanos counterpart confronts the women",
+      "description": "A Thanos variant attacks before a snap from the approaching armoured Killmonger disintegrates him. The Thanos variant's subsequent fate and origin are unestablished.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-hall",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-kill-erik",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-hela-intervention",
+        "wi1e09-confinement"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "notes": "Continuity of the armour and Killmonger with the season-one confinement is supported by Carter's recognition, Strange's reference to the earlier armour and secondary accounts. The precise transition out of the pocket dimension and fate of Zola are not shown."
+    },
+    {
+      "id": "wi2e09-armor-needed",
+      "type": "decision",
+      "name": "Carter identifies Killmonger's Infinity Armour",
+      "description": "Carter recognises the armour and suggests using it to stand a chance against Strange.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-hall",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-kill-erik",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-thanos-encounter"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-armor-separation",
+      "type": "journey",
+      "name": "Kahhori transports Killmonger out of his armour",
+      "description": "Kahhori removes Killmonger from the armour and sends him elsewhere in the Sanctum. Physical separation is depicted; no versioned combination interval is inferred.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-hall",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kill-erik",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-armor-needed"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-armor-donned",
+      "type": "equipment",
+      "name": "Carter dons the Infinity Armour",
+      "description": "Carter puts on the armour containing the Infinity Stones and gains access to their power.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-hall",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-armor-separation"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-forge-start",
+      "type": "activation",
+      "name": "The Forge starts operating",
+      "description": "The engine begins to run, prompting the women to hurry before the prisoners can be fed into it.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "wi-forge"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-forge-arrival",
+      "type": "arrival",
+      "name": "Carter and Kahhori reach the Forge",
+      "description": "The women enter the chamber in an attempt to disable the device; Strange confronts them.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-armor-donned",
+        "wi2e09-forge-start"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-forge-battle",
+      "type": "combat",
+      "name": "The women battle Strange at the Forge",
+      "description": "Strange unleashes his absorbed creatures and Carter retaliates using the armour's powers while Kahhori attempts to stop the device.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time",
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-forge-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-forge-damage",
+      "type": "damage",
+      "name": "The Forge becomes unstable",
+      "description": "Damage during the fight destabilises the engine, as Strange warns his opponents.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-forge-battle"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-multiplication",
+      "type": "magic",
+      "name": "Strange and Carter conjure multiple apparent copies",
+      "description": "The opponents use magical or stone-assisted replication effects during combat. No independently persistent identities are inferred.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-forge-battle"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-illusion",
+      "type": "illusion",
+      "name": "Strange presents Carter with an apparent return to Project Rebirth",
+      "description": "Strange shows Carter an apparent reality in which she could remain with Rogers before his transformation. The scene is a magical deception, not a new physical presence of Rogers or Erskine.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e09-multiplication"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "references": [
+        "steve-rogers-carter-branch"
+      ]
+    },
+    {
+      "id": "wi2e09-illusion-rejection",
+      "type": "decision",
+      "name": "Carter rejects the apparent Rogers",
+      "description": "Carter recognises that the person presented to her is not her Steve and rejects the opportunity Strange offers.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e09-illusion"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "references": [
+        "steve-rogers-carter-branch"
+      ]
+    },
+    {
+      "id": "wi2e09-prisoners-drop",
+      "type": "attack",
+      "name": "Strange begins dropping prisoners toward the Forge",
+      "description": "Strange opens portals through which captives fall toward the engine.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "wi-forge-prisoners",
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-illusion-rejection"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-catch-prisoners",
+      "type": "rescue",
+      "name": "Kahhori suspends the falling prisoners",
+      "description": "Kahhori recognises Atahraks among the captives and attempts to send them home as the Forge's protective magic weakens.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-forge-prisoners",
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-prisoners-drop"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-rescue-disrupted",
+      "type": "combat",
+      "name": "Strange interrupts Kahhori's rescue",
+      "description": "Strange counters Kahhori's power and the prisoners remain endangered.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-forge-prisoners",
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-catch-prisoners"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-carter-rescue",
+      "type": "rescue",
+      "name": "Carter intervenes to save the falling captives",
+      "description": "Carter acts to stop the sacrifice as Strange continues to attack the rescuers.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge-prisoners",
+        "wi-forge",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-rescue-disrupted"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-weapons-lent",
+      "type": "transfer",
+      "name": "Prisoners lend their weapons to the rescuers",
+      "description": "Captives supply powerful equipment including Hela's crown, a Mjolnir and the Ten Rings so the two women can fight Strange. The owners' exact origins are unresolved.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge-prisoners",
+        "wi-forge-hela-crown",
+        "wi-forge-mjolnir",
+        "wi-forge-ten-rings"
+      ],
+      "follows": [
+        "wi2e09-carter-rescue"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "notes": "Origin universes and physical relationships to previously catalogued counterparts are unresolved. The three identifiable props are provisionally recorded with unknown origin; reconcile if footage or explicit evidence identifies earlier instances."
+    },
+    {
+      "id": "wi2e09-prisoners-return",
+      "type": "journey",
+      "name": "Kahhori opens portals for the prisoners",
+      "description": "Kahhori sends the endangered captives away through portals; Carter acknowledges the rescue. Individual destinations and the fate of anyone previously consumed are not established.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "peggy-carter-carter-branch",
+        "wi-forge-prisoners"
+      ],
+      "follows": [
+        "wi2e09-weapons-lent"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "notes": "The rescue is depicted collectively. The destination of each individual is not separately recorded; no unobserved fatalities or universal release of every captive is inferred."
+    },
+    {
+      "id": "wi2e09-combined-assault",
+      "type": "combat",
+      "name": "The women use the borrowed equipment against Strange",
+      "description": "Carter and Kahhori confront the sorcerer with the weapons lent by the liberated prisoners; Strange continues to resist.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge-hela-crown",
+        "wi-forge-mjolnir",
+        "wi-forge-ten-rings",
+        "wi-ultron-armor",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-weapons-lent"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-demonic-attack",
+      "type": "transformation",
+      "name": "Strange's monstrous aspect overwhelms him",
+      "description": "The sorcerer's monstrous form takes over the confrontation. The episode later shows a physical separation, but no independent identity or lineage is asserted here.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-combined-assault",
+        "wi2e09-prisoners-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-stones-loose",
+      "type": "recovery",
+      "name": "Kahhori recovers the loose Infinity Stones",
+      "description": "After the weapons and armour are overcome, Kahhori locates the stones and sends them to Carter.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-demonic-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-monster-separation",
+      "type": "combat",
+      "name": "Carter strikes Strange with the Infinity Stones",
+      "description": "Carter's stone-powered strike separates the monstrous aspect from Strange's human appearance. No type-specific decoupling or identity merger is asserted.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-ultron-mind",
+        "wi-ultron-space",
+        "wi-ultron-power",
+        "wi-ultron-reality",
+        "wi-ultron-soul",
+        "wi-ultron-time"
+      ],
+      "follows": [
+        "wi2e09-stones-loose"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-appeal",
+      "type": "discussion",
+      "name": "Carter appeals to Strange as the Forge destabilises",
+      "description": "Carter asks him to stop the engine, but Strange says his grief is beyond his control; she reminds him of Christine's wishes.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-kahhori-kahhori",
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-monster-separation"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-final-struggle",
+      "type": "combat",
+      "name": "The monstrous aspect returns and endangers Carter",
+      "description": "The monstrous aspect resumes the attack, pulling Carter into danger at the destabilising Forge.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-sacrifice",
+      "type": "sacrifice",
+      "name": "Strange saves Carter and falls into the Forge",
+      "description": "Strange intervenes to stop Carter falling and sacrifices himself in the collapsing engine. The Watcher subsequently confirms the cost was Strange's life. Identity and lifecycle references remain deferred under the existing editorial exception.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-final-struggle"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-forge-collapse",
+      "type": "destruction",
+      "name": "The Forge erupts",
+      "description": "The engine collapses in a burst of energy after Strange's sacrifice. The fate of the borrowed artefacts is not fully established.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-chamber",
+      "evidence": "observed",
+      "participants": [
+        "wi-forge"
+      ],
+      "follows": [
+        "wi2e09-sacrifice"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-watcher-rescue",
+      "type": "rescue",
+      "name": "Uatu saves Carter and Kahhori",
+      "description": "Carter awakens in the Watcher's domain, and Uatu confirms Kahhori survived and that he sent her home.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-ultron-watcher-plane",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "uatu"
+      ],
+      "follows": [
+        "wi2e09-forge-collapse"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-kahhori-home",
+      "type": "journey",
+      "name": "Uatu returns Kahhori to her home universe",
+      "description": "Uatu reports transporting Kahhori back to her home reality. Exact arrival location and local date are unknown.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e09-forge-collapse"
+      ],
+      "references": [
+        "uatu"
+      ],
+      "notes": "Reported by Uatu, destination universe known; event context denotes destination only."
+    },
+    {
+      "id": "wi2e09-restoration",
+      "type": "restoration",
+      "name": "Strange's lost world is recreated",
+      "description": "The Watcher confirms Strange's plan succeeded at the cost of his life, but he was never born into the recreated world. The relationship of the recreated universe and its inhabitants to the destroyed original remains an editorial question.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "follows": [
+        "wi2e09-sacrifice"
+      ],
+      "notes": "Do not create an independent replacement universe or reuse the destroyed universe identity pending editorial review. The Watcher's statement that Stephen was never born in this world is not an asserted global retroactive deletion of his life."
+    },
+    {
+      "id": "wi2e09-christine-observed",
+      "type": "observation",
+      "name": "Carter sees Christine in the recreated world",
+      "description": "Uatu shows Carter the recreated reality, in which she recognises Christine Palmer alive. Christine's precise identity relative to the original is deferred.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-forge-restored-street",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "uatu"
+      ],
+      "follows": [
+        "wi2e09-watcher-rescue",
+        "wi2e09-restoration"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ],
+      "notes": "The encounter is observational; no conversation with Christine is established."
+    },
+    {
+      "id": "wi2e09-scenic",
+      "type": "decision",
+      "name": "Carter asks to see the multiverse on the way home",
+      "description": "Carter accepts Uatu's offer to return home but requests a scenic route.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-ultron-watcher-plane",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "uatu"
+      ],
+      "follows": [
+        "wi2e09-christine-observed"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    },
+    {
+      "id": "wi2e09-tree-view",
+      "type": "observation",
+      "name": "Uatu shows Carter the tree-like multiverse",
+      "description": "Carter sees the multiverse arranged in a luminous tree-like structure, visually recalling the conclusion of Loki season two. No new universal entity or causal occurrence is inferred.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "wi-ultron-watcher-plane",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "uatu"
+      ],
+      "follows": [
+        "wi2e09-scenic"
+      ],
+      "depictedIn": [
+        "what-if-s02e09"
+      ]
+    }
+  ]
+}

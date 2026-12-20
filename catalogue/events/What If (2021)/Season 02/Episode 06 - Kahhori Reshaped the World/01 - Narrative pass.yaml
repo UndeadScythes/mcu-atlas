@@ -1,0 +1,1468 @@
+{
+  "entities": [
+    {
+      "id": "wi-kahhori-universe",
+      "type": "universe",
+      "name": "Kahhori universe",
+      "description": "Reality in which Asgard falls before Odin can hide the Tesseract on Earth, leading to the Forbidden Lake and Kahhori's intervention against colonisation.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "nexusEvent": "wi2e06-ragnarok"
+    },
+    {
+      "id": "wi-kahhori-kahhori",
+      "type": "character",
+      "name": "Kahhori",
+      "description": "Young Kanien’kehá:ka (Mohawk) woman who gains extraordinary abilities through exposure to Sky World and uses them to protect her community and pursue peace. Her story is set in the late fifteenth century in this fictional history.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-wahta",
+      "type": "character",
+      "name": "Wáhta",
+      "description": "Kahhori's younger brother, taken captive by Gonzolo's expedition and reunited with her after the rescue.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-atahraks",
+      "type": "character",
+      "name": "Atahraks",
+      "description": "Mohawk resident of Sky World who helps Kahhori understand its powers and later accompanies her back to Earth.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-cousin",
+      "type": "character",
+      "name": "Atahraks's cousin",
+      "description": "One of those lost to the lake earlier in Atahraks's life; he is later shown to Kahhori in Sky World.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-elder",
+      "type": "character",
+      "name": "Sky World elder",
+      "description": "Woman who commends Kahhori's accomplishments and discusses the significance of names.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-gonzolo",
+      "type": "character",
+      "name": "Rodrigo Alphonso Gonzolo",
+      "description": "Spanish conquistador leading an expedition in search of the Fountain of Youth, who takes members of Kahhori's community captive.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-luis",
+      "type": "character",
+      "name": "Luis",
+      "description": "Member of Gonzolo's expedition named during the incident at the Forbidden Lake; further identity and fate unestablished.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-isabella",
+      "type": "character",
+      "name": "Queen Isabella of Spain",
+      "description": "Monarch whose court receives Kahhori's delegation after successive expeditions fail to return.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-court-adviser",
+      "type": "character",
+      "name": "Spanish royal adviser",
+      "description": "Court official who tells Isabella that expeditions have failed to return.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-jacobo",
+      "type": "character",
+      "name": "Jacobo",
+      "description": "Named in the court's report of unsuccessful expeditions; precise identity and fate unestablished.",
+      "universe": "wi-kahhori-universe"
+    },
+    {
+      "id": "wi-kahhori-mendoza-brothers",
+      "type": "group",
+      "name": "Mendoza brothers",
+      "description": "Brothers named among the failed expeditions in the court's report; individual names and outcomes unestablished.",
+      "universe": "wi-kahhori-universe"
+    },
+    {
+      "id": "wi-kahhori-odin",
+      "type": "character",
+      "name": "Odin",
+      "description": "Asgardian ruler who has not yet entrusted the Tesseract to Earth's inhabitants when Ragnarok comes.",
+      "universe": "wi-kahhori-universe",
+      "variantOf": "odin",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-surtur",
+      "type": "character",
+      "name": "Surtur",
+      "description": "Fire giant responsible for Asgard's early fall in this reality.",
+      "universe": "wi-kahhori-universe",
+      "variantOf": "surtur",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-tesseract",
+      "type": "artefact",
+      "name": "Tesseract",
+      "description": "Cube carried away from the destruction of Asgard and broken on impact with Earth, releasing Space Stone energy.",
+      "universe": "wi-kahhori-universe",
+      "variantOf": "tesseract",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-space-stone",
+      "type": "artefact",
+      "name": "Space Stone",
+      "description": "Infinity Stone formerly housed in the Tesseract; its released energy infuses the Forbidden Lake and Sky World after the cube breaks. Its later physical state and location are not established.",
+      "universe": "wi-kahhori-universe",
+      "variantOf": "space-stone"
+    },
+    {
+      "id": "wi-kahhori-asgard",
+      "type": "location",
+      "name": "Asgard",
+      "description": "Asgard destroyed by Surtur before Odin's intended act of concealment.",
+      "universe": "wi-kahhori-universe",
+      "variantOf": "asgard",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "Planet on which the Tesseract lands and Kahhori's community and Spain are situated.",
+      "universe": "wi-kahhori-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-north-america",
+      "type": "location",
+      "name": "North America",
+      "description": "Continent containing Kahhori's homeland in the Haudenosaunee Confederacy.",
+      "universe": "wi-kahhori-universe",
+      "variantOf": "north-america",
+      "within": "wi-kahhori-earth"
+    },
+    {
+      "id": "wi-kahhori-homeland",
+      "type": "location",
+      "name": "Haudenosaunee homeland",
+      "description": "Region of Kahhori's community, informed by the Akwesasne region; precise geographical boundaries are not asserted.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-north-america"
+    },
+    {
+      "id": "wi-kahhori-village",
+      "type": "location",
+      "name": "Kahhori's village",
+      "description": "Mohawk settlement attacked by Gonzolo's expedition.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-homeland"
+    },
+    {
+      "id": "wi-kahhori-battlefield",
+      "type": "location",
+      "name": "Old battlefield",
+      "description": "Site of earlier conflict over access to the lake, avoided by the community.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-homeland"
+    },
+    {
+      "id": "wi-kahhori-decoy-lake",
+      "type": "location",
+      "name": "Small pond",
+      "description": "Water encountered by the siblings before discovering the real Forbidden Lake; they describe it as a decoy.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-homeland"
+    },
+    {
+      "id": "wi-kahhori-cave",
+      "type": "location",
+      "name": "Forbidden Lake cavern",
+      "description": "Cavern containing the glowing Forbidden Lake.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-homeland"
+    },
+    {
+      "id": "wi-kahhori-lake",
+      "type": "location",
+      "name": "Forbidden Lake",
+      "description": "Lake empowered by the Tesseract's impact, whose portal transports entrants to Sky World.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-cave"
+    },
+    {
+      "id": "wi-kahhori-sky-world",
+      "type": "location",
+      "name": "Sky World",
+      "description": "Realm accessible through the Forbidden Lake; its inhabitants gain abilities from exposure to infused surroundings. Modelled as a dimension/location within Kahhori's reality rather than an independent universe.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-sky-village",
+      "type": "location",
+      "name": "Sky World village",
+      "description": "Settlement of people transported from Earth through the lake.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-sky-world"
+    },
+    {
+      "id": "wi-kahhori-hunt-ground",
+      "type": "location",
+      "name": "Sky World hunting ground",
+      "description": "Terrain where inhabitants collect fruit from large roaming creatures.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-sky-world"
+    },
+    {
+      "id": "wi-kahhori-shore",
+      "type": "location",
+      "name": "Expedition embarkation shore",
+      "description": "Shore where Gonzolo's expedition attempts to take captives aboard its ships.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-homeland"
+    },
+    {
+      "id": "wi-kahhori-spain",
+      "type": "location",
+      "name": "Spain",
+      "description": "European monarchy that commissions Gonzolo's expedition.",
+      "universe": "wi-kahhori-universe",
+      "within": "wi-kahhori-earth"
+    },
+    {
+      "id": "wi-kahhori-court",
+      "type": "location",
+      "name": "Queen Isabella's court",
+      "description": "Throne room where Kahhori arrives to seek peace with Isabella.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "within": "wi-kahhori-spain"
+    },
+    {
+      "id": "wi-kahhori-mohawk",
+      "type": "group",
+      "name": "Kahhori's Mohawk community",
+      "description": "Kanien’kehá:ka community in this fictional branch, attacked by Gonzolo's expedition.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-sky-people",
+      "type": "group",
+      "name": "Sky World inhabitants",
+      "description": "People who travelled from Earth through the lake and established a community in Sky World.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-expedition",
+      "type": "group",
+      "name": "Gonzolo's expedition",
+      "description": "Spanish colonial expedition seeking the reputed Fountain of Youth.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-sky-soldiers",
+      "type": "group",
+      "name": "Conquistadors transported to Sky World",
+      "description": "Members of Gonzolo's expedition drawn through the lake and encountered by its inhabitants.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-ships",
+      "type": "collection",
+      "name": "Gonzolo's expedition ships",
+      "description": "Vessels used to transport the expedition and its captives; several are overwhelmed during the rescue.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-gakowaneh",
+      "type": "species",
+      "name": "Gakowaneh",
+      "description": "Large tusked, bison-like creatures in Sky World on whose backs prized fruit grows.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-fruit",
+      "type": "group",
+      "name": "Sky World fruit",
+      "description": "Energy-infused fruit gathered during the inhabitants' communal hunt.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-portal",
+      "type": "phenomenon",
+      "name": "Forbidden Lake–Sky World portal",
+      "description": "Spatial passage linking the Forbidden Lake with a high point in Sky World, subsequently drawn toward the ground by Kahhori.",
+      "universe": "wi-kahhori-universe",
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi-kahhori-coin",
+      "type": "artefact",
+      "name": "Coin bearing Isabella's likeness",
+      "description": "Coin Kahhori says showed her the queen's appearance; physical depiction not confirmed.",
+      "universe": "wi-kahhori-universe"
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e06-ragnarok",
+      "type": "destruction",
+      "name": "Surtur destroys Asgard before Odin hides the Tesseract",
+      "description": "The Watcher contrasts this early Ragnarok with the Sacred Timeline, where Odin previously concealed the cube on Earth. The destruction is a depicted divergence, not necessarily its first cause.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-asgard",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-odin",
+        "wi-kahhori-surtur",
+        "wi-kahhori-asgard",
+        "wi-kahhori-tesseract"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Do not infer Odin's or Surtur's individual death or that Ragnarok occurred at the date of Sacred Timeline Ragnarok."
+        ]
+      }
+    },
+    {
+      "id": "wi2e06-cube-arrival",
+      "type": "arrival",
+      "name": "The Tesseract reaches Earth",
+      "description": "The cube survives Asgard's destruction and falls into Kahhori's ancestral homeland.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-homeland",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-tesseract"
+      ],
+      "follows": [
+        "wi2e06-ragnarok"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-cube-break",
+      "type": "damage",
+      "name": "The Tesseract casing breaks",
+      "description": "The Watcher explains that impact breaks the cube and releases the energy of the Space Stone. The Stone's physical condition is not established.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "reported",
+      "participants": [
+        "wi-kahhori-tesseract",
+        "wi-kahhori-space-stone"
+      ],
+      "follows": [
+        "wi2e06-cube-arrival"
+      ],
+      "notes": "The cube's casing is broken, not necessarily wholly destroyed. No claim that the Space Stone is destroyed or physically separated from all casing remnants."
+    },
+    {
+      "id": "wi2e06-lake-energy",
+      "type": "transformation",
+      "name": "Space Stone energy infuses the lake",
+      "description": "The energy released by the broken cube changes the lake and permits passage to Sky World.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "reported",
+      "participants": [
+        "wi-kahhori-lake",
+        "wi-kahhori-portal"
+      ],
+      "follows": [
+        "wi2e06-cube-break"
+      ]
+    },
+    {
+      "id": "wi2e06-ancestors-travel",
+      "type": "journey",
+      "name": "Early visitors disappear through the lake",
+      "description": "People entering the empowered waters disappear from their communities; some later establish the Sky World settlement. Exact individual crossings are unknown.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "reported",
+      "participants": [
+        "wi-kahhori-portal"
+      ],
+      "follows": [
+        "wi2e06-lake-energy"
+      ]
+    },
+    {
+      "id": "wi2e06-lake-conflict",
+      "type": "battle",
+      "name": "Surrounding nations fight over the lake",
+      "description": "According to the Watcher, grief and desire for the lake's power lead to conflict among surrounding nations.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-battlefield",
+      "evidence": "reported",
+      "participants": [],
+      "follows": [
+        "wi2e06-ancestors-travel"
+      ]
+    },
+    {
+      "id": "wi2e06-lake-peace",
+      "type": "agreement",
+      "name": "The nations end their conflict",
+      "description": "After the fighting, the nations make peace and the lake's shores become taboo.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-homeland",
+      "evidence": "reported",
+      "participants": [],
+      "follows": [
+        "wi2e06-lake-conflict"
+      ]
+    },
+    {
+      "id": "wi2e06-cousin-disappears",
+      "type": "journey",
+      "name": "Atahraks's cousin disappears into the lake",
+      "description": "Atahraks recalls his cousin going missing when he was young and later identifies him alive in Sky World.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "reported",
+      "participants": [
+        "wi-kahhori-cousin",
+        "wi-kahhori-portal"
+      ],
+      "follows": [
+        "wi2e06-lake-energy"
+      ]
+    },
+    {
+      "id": "wi2e06-exploration",
+      "type": "journey",
+      "name": "Kahhori and Wáhta explore the old battlefield",
+      "description": "The siblings venture beyond the areas their elders have warned them against and discuss the lake's reputation.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-wahta"
+      ],
+      "follows": [
+        "wi2e06-lake-peace"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-pond",
+      "type": "discovery",
+      "name": "The siblings find a small pond",
+      "description": "The water they initially believe is the Forbidden Lake appears ordinary, with ducks on it.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-decoy-lake",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-wahta"
+      ],
+      "follows": [
+        "wi2e06-exploration"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-raid",
+      "type": "attack",
+      "name": "Gonzolo's expedition attacks the village",
+      "description": "The expedition raids Kahhori's community seeking the reputed Fountain of Youth.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-expedition",
+        "wi-kahhori-mohawk"
+      ],
+      "follows": [
+        "wi2e06-lake-peace"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-return-village",
+      "type": "discovery",
+      "name": "The siblings discover their home under attack",
+      "description": "They hear disturbances and discover the expedition's assault, then flee from its soldiers.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-wahta",
+        "wi-kahhori-expedition"
+      ],
+      "follows": [
+        "wi2e06-pond",
+        "wi2e06-raid"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-cavern",
+      "type": "discovery",
+      "name": "The siblings find the actual Forbidden Lake",
+      "description": "While fleeing, Kahhori and Wáhta reach a cavern containing glowing water, realising their earlier discovery was not the legendary lake.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-cave",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-wahta",
+        "wi-kahhori-lake"
+      ],
+      "follows": [
+        "wi2e06-return-village"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-wahta-capture",
+      "type": "capture",
+      "name": "The expedition captures Wáhta",
+      "description": "Soldiers reach the siblings in the cavern and take Wáhta captive.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-cave",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-wahta",
+        "wi-kahhori-expedition",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e06-cavern"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-kahhori-wound",
+      "type": "injury",
+      "name": "Kahhori is wounded and falls into the lake",
+      "description": "Kahhori attempts to protect her brother but is wounded and falls into the empowered water.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-expedition"
+      ],
+      "follows": [
+        "wi2e06-cavern"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-portal-crossing",
+      "type": "journey",
+      "name": "The lake transports Kahhori to Sky World",
+      "description": "The lake's portal draws Kahhori through to the unfamiliar realm.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-portal"
+      ],
+      "follows": [
+        "wi2e06-kahhori-wound"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-sky-arrival",
+      "type": "arrival",
+      "name": "Atahraks encounters Kahhori in Sky World",
+      "description": "Kahhori reaches the realm injured and is greeted by Atahraks before losing consciousness.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks"
+      ],
+      "follows": [
+        "wi2e06-portal-crossing"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-healing",
+      "type": "recovery",
+      "name": "Kahhori awakens healed",
+      "description": "She wakes at the settlement and discovers her wound has healed, despite the serious injury suffered on Earth.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e06-sky-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-powers-explanation",
+      "type": "disclosure",
+      "name": "Atahraks explains Sky World's energy",
+      "description": "Atahraks explains that the energy infuses the environment and food, granting abilities to those exposed to it; he claims residents do not age or die.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-atahraks",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e06-healing"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-cousin-reunion",
+      "type": "encounter",
+      "name": "Atahraks identifies his missing cousin",
+      "description": "Atahraks points out his cousin in the settlement, illustrating where people who disappeared into the lake have gone.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-atahraks",
+        "wi-kahhori-cousin",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e06-powers-explanation"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-return-need",
+      "type": "decision",
+      "name": "Kahhori insists on returning to her community",
+      "description": "Rather than accepting permanent residence, Kahhori seeks to reach her brother and neighbours.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks"
+      ],
+      "follows": [
+        "wi2e06-cousin-reunion"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-gonzolo-demands",
+      "type": "coercion",
+      "name": "Gonzolo demands the location of the lake",
+      "description": "Gonzolo tells the captured community that he seeks the legendary Fountain on Isabella's behalf.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-gonzolo",
+        "wi-kahhori-mohawk",
+        "wi-kahhori-expedition"
+      ],
+      "follows": [
+        "wi2e06-raid"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-discovery-report",
+      "type": "report",
+      "name": "Soldiers report finding the lake to Gonzolo",
+      "description": "A member of the expedition reports the discovery of the cavern and the soldiers return with Wáhta.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-gonzolo",
+        "wi-kahhori-expedition",
+        "wi-kahhori-wahta"
+      ],
+      "follows": [
+        "wi2e06-gonzolo-demands",
+        "wi2e06-wahta-capture"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-portal-attempt",
+      "type": "attempt",
+      "name": "Kahhori tries to reach the portal",
+      "description": "Kahhori discovers the crossing is far above the ground and attempts to reach it; Atahraks teaches her to use her new abilities.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-kahhori-portal"
+      ],
+      "follows": [
+        "wi2e06-return-need"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-failed-return",
+      "type": "attempt",
+      "name": "Kahhori's first return attempt fails",
+      "description": "Despite her enhanced movement she cannot yet reach the gateway; Atahraks recounts others' unsuccessful attempts to leave.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-kahhori-portal"
+      ],
+      "follows": [
+        "wi2e06-portal-attempt"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-hunt-start",
+      "type": "training",
+      "name": "Atahraks introduces Kahhori to the fruit hunt",
+      "description": "Sky World residents demonstrate their abilities while collecting fruit from roaming creatures.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-hunt-ground",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-gakowaneh",
+        "wi-kahhori-fruit"
+      ],
+      "follows": [
+        "wi2e06-failed-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-hunt-success",
+      "type": "achievement",
+      "name": "Kahhori excels at the fruit hunt",
+      "description": "Kahhori learns to control her speed and manipulate objects, collecting a remarkable quantity of fruit that impresses the settlement.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-hunt-ground",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-fruit"
+      ],
+      "follows": [
+        "wi2e06-hunt-start"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-recognition",
+      "type": "celebration",
+      "name": "The Sky World community celebrates Kahhori",
+      "description": "An elder honours Kahhori's accomplishment and the residents welcome her participation.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-elder",
+        "wi-kahhori-sky-people"
+      ],
+      "follows": [
+        "wi2e06-hunt-success"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-conquistador-lake",
+      "type": "exploration",
+      "name": "Gonzolo sends soldiers into the Forbidden Lake",
+      "description": "Gonzolo expects the waters to grant youth, but some soldiers are pulled into the passage rather than rejuvenated at the shore.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-gonzolo",
+        "wi-kahhori-expedition",
+        "wi-kahhori-sky-soldiers",
+        "wi-kahhori-portal",
+        "wi-kahhori-luis"
+      ],
+      "follows": [
+        "wi2e06-discovery-report"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-conquistador-crossing",
+      "type": "arrival",
+      "name": "The transported soldiers reach Sky World",
+      "description": "The soldiers emerge in the other realm, encounter signs of habitation and approach the settlement.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-sky-soldiers",
+        "wi-kahhori-portal"
+      ],
+      "follows": [
+        "wi2e06-conquistador-lake"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-departure-order",
+      "type": "order",
+      "name": "Gonzolo orders the prisoners taken to Spain",
+      "description": "After losing soldiers in the lake, Gonzolo directs his remaining expedition to take the captives away.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-gonzolo",
+        "wi-kahhori-expedition"
+      ],
+      "follows": [
+        "wi2e06-conquistador-lake"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-sky-ambush",
+      "type": "attack",
+      "name": "The transported soldiers threaten the Sky World residents",
+      "description": "The soldiers attempt to attack a gathering of the inhabitants, interrupting their celebration.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-sky-soldiers",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks"
+      ],
+      "follows": [
+        "wi2e06-recognition",
+        "wi2e06-conquistador-crossing"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-sky-defence",
+      "type": "combat",
+      "name": "Kahhori repels the soldiers",
+      "description": "Kahhori stops the intruders with her powers and recognises their connection to the attack on her village.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-sky-soldiers",
+        "wi-kahhori-sky-people"
+      ],
+      "follows": [
+        "wi2e06-sky-ambush"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-anger",
+      "type": "discussion",
+      "name": "Kahhori challenges the Sky World residents",
+      "description": "She asks the soldiers about her community and criticises the inhabitants' unwillingness to aid those left behind; Atahraks encourages her to use the land's help.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-kahhori-sky-soldiers",
+        "wi-kahhori-sky-people"
+      ],
+      "follows": [
+        "wi2e06-sky-defence"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-lower-portal",
+      "type": "manipulation",
+      "name": "Kahhori brings the portal within reach",
+      "description": "Kahhori uses her abilities to draw the existing gateway down toward the ground, creating an accessible return route.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-portal",
+        "wi-kahhori-sky-people"
+      ],
+      "follows": [
+        "wi2e06-anger"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-appeal",
+      "type": "discussion",
+      "name": "Kahhori calls for volunteers to return",
+      "description": "Kahhori asks the inhabitants to help her defend their people; Atahraks initially resists a return to conflict.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-sky-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-kahhori-sky-people"
+      ],
+      "follows": [
+        "wi2e06-lower-portal"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-return-crossing",
+      "type": "journey",
+      "name": "Kahhori returns through the portal alone",
+      "description": "Kahhori crosses the gateway and emerges in her homeland to help the captives.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-lake",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-portal"
+      ],
+      "follows": [
+        "wi2e06-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-village-damage",
+      "type": "discovery",
+      "name": "Kahhori finds her village devastated",
+      "description": "She returns to the settlement, finds signs of the raid and follows evidence of the expedition toward the shore.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e06-return-crossing"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-embarkation",
+      "type": "capture",
+      "name": "The expedition prepares to take captives away",
+      "description": "The expedition brings captured community members to the waiting vessels for transport to Spain.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-shore",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-expedition",
+        "wi-kahhori-mohawk",
+        "wi-kahhori-wahta",
+        "wi-kahhori-ships"
+      ],
+      "follows": [
+        "wi2e06-departure-order"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-shore-battle",
+      "type": "combat",
+      "name": "Kahhori confronts Gonzolo's expedition",
+      "description": "Kahhori uses her powers to resist the expedition and stop the removal of her community.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-shore",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-gonzolo",
+        "wi-kahhori-expedition"
+      ],
+      "follows": [
+        "wi2e06-village-damage",
+        "wi2e06-embarkation"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-defence-overwhelmed",
+      "type": "combat",
+      "name": "Kahhori is temporarily overcome",
+      "description": "The expedition's attack overwhelms Kahhori's defence and Gonzolo confronts her while she is down.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-shore",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-gonzolo",
+        "wi-kahhori-expedition"
+      ],
+      "follows": [
+        "wi2e06-shore-battle"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-sky-people-arrival",
+      "type": "arrival",
+      "name": "Atahraks and the Sky World residents return to Earth",
+      "description": "The residents reconsider Kahhori's appeal and join her at the shore to defend the captives.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-shore",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-atahraks",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-kahhori"
+      ],
+      "follows": [
+        "wi2e06-defence-overwhelmed",
+        "wi2e06-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-fleet-defeat",
+      "type": "battle",
+      "name": "The Sky World residents defeat the expedition",
+      "description": "The returning allies fight alongside Kahhori, overpower the expedition and cause ships to sink.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-shore",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-gonzolo",
+        "wi-kahhori-expedition",
+        "wi-kahhori-ships"
+      ],
+      "follows": [
+        "wi2e06-sky-people-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Gonzolo's fate is described as fatal by some secondary summaries, but the available transcript and recap do not independently establish that outcome. Verify footage before marking death."
+        ]
+      }
+    },
+    {
+      "id": "wi2e06-rescue",
+      "type": "rescue",
+      "name": "Kahhori's community is freed",
+      "description": "The allies release the people taken captive by Gonzolo's expedition.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-shore",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-atahraks",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-mohawk",
+        "wi-kahhori-wahta"
+      ],
+      "follows": [
+        "wi2e06-fleet-defeat"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-reunion",
+      "type": "encounter",
+      "name": "Kahhori reunites with Wáhta",
+      "description": "The siblings find each other after the rescue and Kahhori introduces the people who came to assist them.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-shore",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-wahta",
+        "wi-kahhori-sky-people"
+      ],
+      "follows": [
+        "wi2e06-rescue"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-court-report",
+      "type": "report",
+      "name": "Isabella receives news of failed expeditions",
+      "description": "An adviser tells Isabella that Gonzolo and subsequent expeditions have failed to return. Individual fates and intervening encounters are not established.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-court",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-isabella",
+        "wi-kahhori-court-adviser"
+      ],
+      "follows": [
+        "wi2e06-fleet-defeat"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-court-arrival",
+      "type": "arrival",
+      "name": "Kahhori's delegation arrives in Isabella's court",
+      "description": "Kahhori and Sky World allies travel through a portal into the Spanish court to seek a peaceful settlement.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-court",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-isabella",
+        "wi-kahhori-court-adviser"
+      ],
+      "follows": [
+        "wi2e06-court-report",
+        "wi2e06-reunion"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-court-resistance",
+      "type": "combat",
+      "name": "Kahhori repels the royal guards",
+      "description": "Kahhori stops the court's resistance without seeking Isabella's throne and insists that the world's resources do not belong to a single ruler.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-court",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-isabella"
+      ],
+      "follows": [
+        "wi2e06-court-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-peace-demand",
+      "type": "negotiation",
+      "name": "Kahhori demands peace with Isabella",
+      "description": "Kahhori demonstrates her power to pressure Isabella to negotiate rather than continue conquest, and presents gifts as part of the exchange.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-court",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-isabella"
+      ],
+      "follows": [
+        "wi2e06-court-resistance"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ]
+    },
+    {
+      "id": "wi2e06-peace",
+      "type": "agreement",
+      "name": "Kahhori's people establish peace with neighbouring peoples",
+      "description": "The Watcher describes the resulting peace-making through Sky World's powers, without enumerating treaties or asserting an eternal end to warfare.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-sky-people"
+      ],
+      "follows": [
+        "wi2e06-peace-demand"
+      ],
+      "notes": "Reported outcome from the Watcher; extent and duration not specified."
+    },
+    {
+      "0": "u",
+      "1": "n",
+      "2": "k",
+      "3": "n",
+      "4": "o",
+      "5": "w",
+      "6": "n",
+      "id": "wi2e06-strange-encounter",
+      "type": "encounter",
+      "name": "A sorcerer named Stephen Strange approaches Kahhori",
+      "description": "A portal opens in the court and the visiting sorcerer identifies himself as Stephen Strange, saying he has sought Kahhori for a long time. His exact identity link is deferred under the existing Strange Supreme lineage exception.",
+      "time": "unknown",
+      "universe": "wi-kahhori-universe",
+      "location": "wi-kahhori-court",
+      "evidence": "observed",
+      "participants": [
+        "wi-kahhori-kahhori",
+        "wi-kahhori-sky-people",
+        "wi-kahhori-isabella"
+      ],
+      "follows": [
+        "wi2e06-peace-demand"
+      ],
+      "depictedIn": [
+        "what-if-s02e06"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "The episode identifies the visitor as Strange Supreme in secondary sources. Post-split lineage is still deferred; do not map the visitor to wi-heart-strange or create a duplicate sorcerer entity at this point."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1476 @@
+{
+  "entities": [
+    {
+      "id": "wi-hela-mercy-universe",
+      "type": "universe",
+      "name": "Hela mercy universe",
+      "description": "Reality in which Odin exiles Hela to Midgard instead of imprisoning her in Hel; her encounter with Wenwu and education in Ta Lo change her approach to power.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "nexusEvent": "wi2e07-exile"
+    },
+    {
+      "id": "wi-hela-mercy-hela",
+      "type": "character",
+      "name": "Hela",
+      "description": "Odin's firstborn daughter and former executioner, stripped of her powers and exiled to Earth. She learns mercy and eventually succeeds Odin as Asgard's ruler.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "hela",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "aliases": [
+        "Goddess of Death"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-odin",
+      "type": "character",
+      "name": "Odin",
+      "description": "King of Asgard who banishes Hela and later attempts to secure the Ten Rings; yields his throne to his daughter.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "odin",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-wenwu",
+      "type": "character",
+      "name": "Xu Wenwu",
+      "description": "Bearer of the Ten Rings and leader of the organisation named after them; becomes Hela's ally in opposing Odin's conquest.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "sc-wenwu",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-heimdall",
+      "type": "character",
+      "name": "Heimdall",
+      "description": "Asgardian observer who loses sight of Hela in Ta Lo and warns Odin of Wenwu's power.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "heimdall",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-frigga",
+      "type": "character",
+      "name": "Frigga",
+      "description": "Woman Hela describes as Odin's new romantic partner; not independently depicted in this episode.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "frigga"
+    },
+    {
+      "id": "wi-hela-mercy-jiayi",
+      "type": "character",
+      "name": "Jiayi",
+      "description": "Representative of Ta Lo's Elder Council who teaches Hela its practices and later intervenes in her conflict with Odin.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-shunyuan",
+      "type": "character",
+      "name": "Shunyuan",
+      "description": "Elder of Ta Lo who questions Jiayi's decision to train Hela.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-morris",
+      "type": "creature",
+      "name": "Morris",
+      "description": "Winged dijiang encountered by Hela while escaping Wenwu; guides her to Ta Lo.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "sc-morris",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-fenris",
+      "type": "creature",
+      "name": "Fenris",
+      "description": "Wolf shown as a young animal in Hela's childhood vision, restrained by Odin.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "rag-fenris",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-protector",
+      "type": "creature",
+      "name": "Great Protector",
+      "description": "Dragon of Ta Lo, whose presence underscores the guardians' ability to defend the realm.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "sc-protector",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-thanos",
+      "type": "character",
+      "name": "Thanos",
+      "description": "Warlord whose forces are confronted by Hela and Wenwu during their later campaign.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "thanos",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-gamora",
+      "type": "character",
+      "name": "Gamora",
+      "description": "Young inhabitant of the world where Hela and Wenwu confront Thanos.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "gamora",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-crown",
+      "type": "artefact",
+      "name": "Hela's crown",
+      "description": "Asgardian crown enchanted by Odin to grant Hela's power to a bearer who understands mercy. It returns to Hela when she shows mercy. Its change of appearance accompanies Hela's restored powers; a corresponding Sacred Timeline artefact identity is not separately catalogued here.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-rings",
+      "type": "artefact",
+      "name": "The Ten Rings (artefacts)",
+      "description": "Set of ten powerful rings already in Wenwu's possession before Hela arrives; exact origin unknown.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "sc-rings",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-gungnir",
+      "type": "artefact",
+      "name": "Gungnir",
+      "description": "Odin's spear used in his confrontation with Hela and Wenwu.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "gungnir",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-dress",
+      "type": "artefact",
+      "name": "Wenwu's red dress for Hela",
+      "description": "Garment offered to Hela for the dinner at his fortress.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-armour",
+      "type": "artefact",
+      "name": "Hela's dragon-scale armour",
+      "description": "Armour from Ta Lo worn by Hela during her confrontation with Odin.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-horse",
+      "type": "creature",
+      "name": "Hela's escape horse",
+      "description": "Horse used by Hela during her escape with Morris.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-ten-rings",
+      "type": "organisation",
+      "name": "Ten Rings",
+      "description": "Wenwu's forces, named after the physical ring artefacts; later allied with Asgard.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "ten-rings",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-asgard-army",
+      "type": "organisation",
+      "name": "Asgardian army",
+      "description": "Asgard's military forces under Odin and eventually allied with the Ten Rings.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "asgardian-army",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-council",
+      "type": "organisation",
+      "name": "Ta Lo Elder Council",
+      "description": "Council represented by Jiayi, which permits Hela to train in the realm.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-guardians",
+      "type": "group",
+      "name": "Ta Lo guardians",
+      "description": "Defenders of Ta Lo who practise the realm's martial disciplines.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "sc-ta-lo-guardians",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-liberators",
+      "type": "organisation",
+      "name": "Hela and Wenwu's alliance",
+      "description": "Alliance of the Ten Rings and Asgardian forces pursuing liberation across the cosmos rather than conquest.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "formation": "wi2e07-alliance"
+    },
+    {
+      "id": "wi-hela-mercy-thanos-force",
+      "type": "group",
+      "name": "Thanos's invasion force",
+      "description": "Force accompanying Thanos at the later confrontation.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-asgard",
+      "type": "location",
+      "name": "Asgard",
+      "description": "Home realm of Odin and Hela, whose throne Hela eventually accepts.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "asgard",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-palace",
+      "type": "location",
+      "name": "Asgardian royal palace",
+      "description": "Site of Odin's confrontation and Heimdall's later report.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "asgard-royal-palace",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "within": "wi-hela-mercy-asgard"
+    },
+    {
+      "id": "wi-hela-mercy-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "Midgard, where Hela is exiled and encounters Wenwu and Ta Lo.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-china",
+      "type": "location",
+      "name": "China",
+      "description": "Region of Earth containing Wenwu's fortress and the depicted conflict.",
+      "universe": "wi-hela-mercy-universe",
+      "within": "wi-hela-mercy-earth"
+    },
+    {
+      "id": "wi-hela-mercy-crown-site",
+      "type": "location",
+      "name": "Crown landing site",
+      "description": "Site where the enchanted crown lands on Earth and Wenwu takes Hela to try to reclaim it.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "within": "wi-hela-mercy-china"
+    },
+    {
+      "id": "wi-hela-mercy-hela-site",
+      "type": "location",
+      "name": "Hela's landing site",
+      "description": "Site where Hela wakes on Earth and encounters Wenwu's soldiers.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "within": "wi-hela-mercy-china"
+    },
+    {
+      "id": "wi-hela-mercy-fortress",
+      "type": "location",
+      "name": "Wenwu's fortress",
+      "description": "Wenwu's stronghold where he hosts Hela and later confronts the invading Asgardians.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "within": "wi-hela-mercy-china"
+    },
+    {
+      "id": "wi-hela-mercy-maze",
+      "type": "location",
+      "name": "Enchanted bamboo forest",
+      "description": "Moving forest through which Morris guides Hela to Ta Lo.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "sc-bamboo-maze",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "within": "wi-hela-mercy-china"
+    },
+    {
+      "id": "wi-hela-mercy-ta-lo",
+      "type": "location",
+      "name": "Ta Lo",
+      "description": "Hidden realm associated with Earth whose inhabitants protect it against supernatural threats.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "sc-ta-lo",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi-hela-mercy-ta-lo-village",
+      "type": "location",
+      "name": "Ta Lo settlement",
+      "description": "Settlement in which Jiayi trains Hela.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "sc-ta-lo-village",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "within": "wi-hela-mercy-ta-lo"
+    },
+    {
+      "id": "wi-hela-mercy-training-site",
+      "type": "location",
+      "name": "Ta Lo training grounds",
+      "description": "Locations in Ta Lo used for Hela's breathing, focus and martial practice.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "within": "wi-hela-mercy-ta-lo"
+    },
+    {
+      "id": "wi-hela-mercy-battlefield",
+      "type": "location",
+      "name": "Battlefield outside Wenwu's fortress",
+      "description": "Area where Hela and Wenwu oppose Odin and his army.",
+      "universe": "wi-hela-mercy-universe",
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "within": "wi-hela-mercy-china"
+    },
+    {
+      "id": "wi-hela-mercy-gamora-world",
+      "type": "location",
+      "name": "Gamora's homeworld",
+      "description": "World visited by Thanos's forces and later Hela and Wenwu's alliance.",
+      "universe": "wi-hela-mercy-universe",
+      "variantOf": "iw-gamora-homeworld",
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e07-fenris-memory",
+      "type": "restraint",
+      "name": "Odin chains the young Fenris",
+      "description": "Hela's later vision suggests a childhood occurrence in which Odin restrained the young wolf despite her objections. The scene illustrates his philosophy of controlling potential threats.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-asgard",
+      "evidence": "inferred",
+      "participants": [
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-fenris"
+      ],
+      "notes": "Reconstructed from Hela's training vision; exact historic context and date are unverified."
+    },
+    {
+      "id": "wi2e07-conquests",
+      "type": "campaign",
+      "name": "Odin and Hela conquer the Nine Realms",
+      "description": "The Watcher describes Odin's conquest and Hela's role as his executioner, before their disagreement about further expansion.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-asgard-army"
+      ],
+      "notes": "The Watcher describes Hela's participation; no individual campaigns or dates are assumed."
+    },
+    {
+      "id": "wi2e07-disagreement",
+      "type": "discussion",
+      "name": "Hela challenges Odin's decision to stop conquering",
+      "description": "Hela wants to expand beyond the Nine Realms, while Odin insists she must lay down her weapons.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin"
+      ],
+      "follows": [
+        "wi2e07-conquests"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-power-loss",
+      "type": "suppression",
+      "name": "Odin removes Hela's powers",
+      "description": "Odin rejects Hela's attitude toward life and strips her of the power she formerly exercised.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-crown"
+      ],
+      "follows": [
+        "wi2e07-disagreement"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-exile",
+      "type": "exile",
+      "name": "Odin banishes Hela to Midgard",
+      "description": "Rather than imprisoning her in Hel, Odin casts his daughter out of Asgard, beginning the alternative history depicted in this episode.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin"
+      ],
+      "follows": [
+        "wi2e07-power-loss"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-enchantment",
+      "type": "enchantment",
+      "name": "Odin imposes a mercy condition on the crown",
+      "description": "Odin declares that only a bearer who knows mercy may possess Hela's power and sends the enchanted crown away.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-crown"
+      ],
+      "follows": [
+        "wi2e07-exile"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-crown-fall",
+      "type": "arrival",
+      "name": "Hela's crown lands on Earth",
+      "description": "The enchanted crown arrives on Midgard and becomes embedded in the ground.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-crown-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-crown"
+      ],
+      "follows": [
+        "wi2e07-enchantment"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-crown-found",
+      "type": "discovery",
+      "name": "Wenwu discovers the fallen crown",
+      "description": "Wenwu and his forces find the crown; the Watcher notes his familiarity with otherworldly sources of power.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-crown-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-ten-rings",
+        "wi-hela-mercy-rings",
+        "wi-hela-mercy-crown"
+      ],
+      "follows": [
+        "wi2e07-crown-fall"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-hela-arrival",
+      "type": "arrival",
+      "name": "Hela arrives on Midgard",
+      "description": "Exiled Hela finds herself on Earth without the powers she previously possessed.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-hela-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela"
+      ],
+      "follows": [
+        "wi2e07-exile"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-wenwu-confrontation",
+      "type": "encounter",
+      "name": "Wenwu confronts Hela",
+      "description": "Wenwu's troops surround the newcomer, who identifies herself as the Goddess of Death and discovers she cannot summon her former powers.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-hela-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-ten-rings"
+      ],
+      "follows": [
+        "wi2e07-hela-arrival",
+        "wi2e07-crown-found"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-blood",
+      "type": "injury",
+      "name": "Hela discovers her vulnerability",
+      "description": "Wenwu's attack causes Hela to bleed, making her aware of the consequences of Odin's punishment.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-hela-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-rings"
+      ],
+      "follows": [
+        "wi2e07-wenwu-confrontation"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-capture",
+      "type": "capture",
+      "name": "Wenwu restrains Hela with the Rings",
+      "description": "Despite resisting Wenwu's troops, Hela is restrained through the use of the Ten Rings.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-hela-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-rings",
+        "wi-hela-mercy-ten-rings"
+      ],
+      "follows": [
+        "wi2e07-blood"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-crown-test",
+      "type": "attempt",
+      "name": "Hela attempts to reclaim her crown",
+      "description": "Wenwu takes Hela to the crown so she can demonstrate her abilities, but repeated attempts to lift it fail because of Odin's condition.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-crown-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-crown",
+        "wi-hela-mercy-ten-rings"
+      ],
+      "follows": [
+        "wi2e07-capture"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-fortress",
+      "type": "arrival",
+      "name": "Wenwu brings Hela to his fortress",
+      "description": "Wenwu invites Hela to dine and provides clothing for the meeting rather than ending her life.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-fortress",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-dress"
+      ],
+      "follows": [
+        "wi2e07-crown-test"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-proposal",
+      "type": "discussion",
+      "name": "Wenwu proposes an alliance with Hela",
+      "description": "Wenwu offers cooperation against threats to Earth; Hela doubts his motives because of her history with Odin.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-fortress",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu"
+      ],
+      "follows": [
+        "wi2e07-fortress"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-escape",
+      "type": "escape",
+      "name": "Hela incapacitates Wenwu and escapes",
+      "description": "Rather than joining Wenwu, Hela knocks him unconscious and flees; Wenwu orders his followers to recover her alive.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-fortress",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-ten-rings"
+      ],
+      "follows": [
+        "wi2e07-proposal"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-morris",
+      "type": "encounter",
+      "name": "Hela encounters Morris during her escape",
+      "description": "The unusual creature indicates that it can guide her away from Wenwu's forces.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-fortress",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-morris"
+      ],
+      "follows": [
+        "wi2e07-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-horse-escape",
+      "type": "journey",
+      "name": "Hela leaves with Morris",
+      "description": "Using a horse, Hela travels with Morris, who offers a route to a place she hopes will provide allies.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-morris",
+        "wi-hela-mercy-horse"
+      ],
+      "follows": [
+        "wi2e07-morris"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-maze",
+      "type": "journey",
+      "name": "Morris guides Hela through the enchanted forest",
+      "description": "Hela discovers the moving forest and follows Morris's guidance through its dangerous paths.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-maze",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-morris"
+      ],
+      "follows": [
+        "wi2e07-horse-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-ta-lo-entry",
+      "type": "arrival",
+      "name": "Hela reaches Ta Lo",
+      "description": "Hela emerges from the forest into the hidden realm, sensing its unusual energy.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-ta-lo",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-morris"
+      ],
+      "follows": [
+        "wi2e07-maze"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-jiayi-capture",
+      "type": "encounter",
+      "name": "Jiayi incapacitates Hela at Ta Lo",
+      "description": "Hela encounters Jiayi and is knocked unconscious before being brought to the settlement.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-ta-lo",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi",
+        "wi-hela-mercy-morris"
+      ],
+      "follows": [
+        "wi2e07-ta-lo-entry"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-heimdall-blind",
+      "type": "discovery",
+      "name": "Heimdall loses sight of Hela",
+      "description": "Heimdall observes that he can no longer see Hela after she enters Ta Lo; the precise limits of his perception are not established.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-asgard",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-heimdall"
+      ],
+      "follows": [
+        "wi2e07-ta-lo-entry"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-council",
+      "type": "discussion",
+      "name": "Jiayi introduces Hela to the Elder Council",
+      "description": "Hela wakes among the guardians, learns Ta Lo's protective purpose and requests assistance in opposing Wenwu and Odin.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi",
+        "wi-hela-mercy-shunyuan",
+        "wi-hela-mercy-council",
+        "wi-hela-mercy-morris"
+      ],
+      "follows": [
+        "wi2e07-jiayi-capture"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-training-agreement",
+      "type": "agreement",
+      "name": "Jiayi agrees to teach Hela",
+      "description": "Hela offers to aid Ta Lo's protective mission in return for training. Jiayi accepts despite Shunyuan's objections and indicates the realm can defend against betrayal.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-ta-lo-village",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi",
+        "wi-hela-mercy-shunyuan",
+        "wi-hela-mercy-protector"
+      ],
+      "follows": [
+        "wi2e07-council"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-odin-report",
+      "type": "report",
+      "name": "Heimdall warns Odin of Wenwu's power",
+      "description": "Heimdall reports Hela's disappearance and Wenwu's possession of the powerful Rings; Odin interprets this as a threat to the peace he established.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-heimdall",
+        "wi-hela-mercy-odin"
+      ],
+      "follows": [
+        "wi2e07-heimdall-blind"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-breath",
+      "type": "training",
+      "name": "Jiayi teaches Hela breathing and inner focus",
+      "description": "Jiayi redirects Hela's interest in destructive powers toward cultivation of mind and spirit through breath.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-training-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-training-agreement"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-paper",
+      "type": "training",
+      "name": "Hela practises paper folding",
+      "description": "Jiayi introduces Zhe Zhi and uses the exercise to teach patience and the possibilities of a disciplined mind.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-training-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-breath"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-question",
+      "type": "training",
+      "name": "Jiayi questions Hela's desire for conquest",
+      "description": "Jiayi repeatedly asks what Hela hopes to gain from defeating Wenwu and Odin, pressing her beyond the immediate goal of vengeance.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-training-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-paper"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-vision",
+      "type": "vision",
+      "name": "Hela sees a vision of her childhood",
+      "description": "The exercise brings Hela to an image of her younger self with Fenris and Odin, revealing the relationship between her upbringing and her desire for autonomy.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-training-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-question"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "metadata": {
+        "editorialNotes": [
+          "Fenris and Odin appear in the vision, not physically in the training ground."
+        ]
+      },
+      "notes": "The earlier restraint is represented as an apparent childhood memory rather than a second physical encounter; no extra Hela or Fenris identities."
+    },
+    {
+      "id": "wi2e07-freedom",
+      "type": "realisation",
+      "name": "Hela recognises that she wants freedom",
+      "description": "Hela identifies self-determination rather than further conquest as the objective she truly seeks; Jiayi judges her ready to begin learning the martial practice.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-training-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-vision"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-martial-training",
+      "type": "training",
+      "name": "Jiayi teaches Hela Ta Lo's martial discipline",
+      "description": "Hela learns techniques based on unity of movement and spirit, combining them with her existing combat experience.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-training-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-freedom"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-odin-arrival",
+      "type": "arrival",
+      "name": "Odin brings Asgardian forces to Earth",
+      "description": "Odin travels to Earth with military forces following Heimdall's report, seeking the Ten Rings.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-asgard-army",
+        "wi-hela-mercy-gungnir"
+      ],
+      "follows": [
+        "wi2e07-odin-report"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-hela-notices",
+      "type": "discovery",
+      "name": "Hela recognises Odin's arrival",
+      "description": "During training Hela witnesses the sign of Odin's arrival and decides his actions must be stopped.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-training-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-martial-training",
+        "wi2e07-odin-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-departure",
+      "type": "departure",
+      "name": "Hela leaves Ta Lo to confront Odin",
+      "description": "Jiayi warns that Hela's training is incomplete and the guardians will not accompany her on a campaign. Hela nevertheless leaves to face her father.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-ta-lo",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-hela-notices"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-wenwu-defence",
+      "type": "combat",
+      "name": "Wenwu defends his fortress against Asgard",
+      "description": "Wenwu and the Ten Rings oppose Odin's army, retreating toward the fortress as the battle develops.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-rings",
+        "wi-hela-mercy-ten-rings",
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-asgard-army"
+      ],
+      "follows": [
+        "wi2e07-odin-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-armoured-return",
+      "type": "arrival",
+      "name": "Hela returns to Wenwu in dragon-scale armour",
+      "description": "Hela joins Wenwu's defence of the fortress, exercising the techniques learned in Ta Lo.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-armour",
+        "wi-hela-mercy-rings"
+      ],
+      "follows": [
+        "wi2e07-departure",
+        "wi2e07-wenwu-defence"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-odin-offer",
+      "type": "discussion",
+      "name": "Odin offers Hela a return to his side",
+      "description": "Odin expresses relief at seeing Hela alive but insists on taking the Ten Rings and bringing Earth under Asgardian protection.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-rings",
+        "wi-hela-mercy-gungnir"
+      ],
+      "follows": [
+        "wi2e07-armoured-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-refusal",
+      "type": "decision",
+      "name": "Hela refuses to resume Odin's conquest",
+      "description": "Hela rejects Odin's authority and demands that he leave, declaring she will no longer act as his weapon.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-wenwu"
+      ],
+      "follows": [
+        "wi2e07-odin-offer"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-battle-odin",
+      "type": "combat",
+      "name": "Hela and Wenwu fight Odin together",
+      "description": "Hela proposes separating Odin from Gungnir while she and Wenwu contend with his powers.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-rings",
+        "wi-hela-mercy-gungnir"
+      ],
+      "follows": [
+        "wi2e07-refusal"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-jiayi-arrival",
+      "type": "arrival",
+      "name": "Jiayi joins the defence",
+      "description": "Jiayi comes to assist Hela and Wenwu in resisting Odin, despite the guardians' initial reluctance to take sides.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-jiayi",
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-odin"
+      ],
+      "follows": [
+        "wi2e07-battle-odin"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-disarm",
+      "type": "combat",
+      "name": "Hela overcomes Odin using Ta Lo's teachings",
+      "description": "With her allies' assistance Hela counters Odin's attacks and separates him from his spear, gaining an opportunity to end the conflict.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-gungnir",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-jiayi"
+      ],
+      "follows": [
+        "wi2e07-jiayi-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-mercy",
+      "type": "decision",
+      "name": "Hela chooses mercy rather than killing Odin",
+      "description": "Hela declines to end her father's life and appeals for an end to their violence.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin"
+      ],
+      "follows": [
+        "wi2e07-disarm"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-renewed-attack",
+      "type": "combat",
+      "name": "Odin attacks Hela despite her mercy",
+      "description": "Odin refuses her offer and attacks again; Hela affirms the importance of valuing life even when confronted with violence.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin"
+      ],
+      "follows": [
+        "wi2e07-mercy"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-crown-return",
+      "type": "restoration",
+      "name": "Hela's crown returns and her powers are restored",
+      "description": "Having demonstrated mercy, Hela receives her enchanted crown again and displays renewed power and a changed white appearance.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-crown"
+      ],
+      "follows": [
+        "wi2e07-renewed-attack"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "notes": "The crown's restoration and her white appearance are observed; the precise mechanism of Odin's enchantment and implications for biological mortality are not established."
+    },
+    {
+      "id": "wi2e07-odin-defeat",
+      "type": "defeat",
+      "name": "Hela overpowers Odin",
+      "description": "Hela's restored abilities allow her to prevail against her father without ending his life.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-crown"
+      ],
+      "follows": [
+        "wi2e07-crown-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-throne-offer",
+      "type": "offer",
+      "name": "Odin offers Hela the Asgardian throne",
+      "description": "Odin recognises that Hela has surpassed his expectations and offers her the right to rule.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-odin",
+        "wi-hela-mercy-hela"
+      ],
+      "follows": [
+        "wi2e07-odin-defeat"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-throne-accept",
+      "type": "accession",
+      "name": "Hela accepts the throne to dismantle the empire's oppression",
+      "description": "Hela accepts the role so that she can liberate the Nine Realms and eventually the wider cosmos rather than extend her father's conquest.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-odin"
+      ],
+      "follows": [
+        "wi2e07-throne-offer"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ],
+      "notes": "Hela accepts the throne, but freedom of all Nine Realms is her intended future outcome, not an accomplished result at this moment."
+    },
+    {
+      "id": "wi2e07-alliance",
+      "type": "formation",
+      "name": "Hela and Wenwu forge an alliance",
+      "description": "The Watcher explains that the Ten Rings and the armies of Asgard unite under Hela and Wenwu to pursue liberation across the cosmos.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-battlefield",
+      "evidence": "reported",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-asgard-army",
+        "wi-hela-mercy-ten-rings",
+        "wi-hela-mercy-liberators"
+      ],
+      "follows": [
+        "wi2e07-throne-accept"
+      ]
+    },
+    {
+      "id": "wi2e07-campaign",
+      "type": "campaign",
+      "name": "Hela and Wenwu extend their alliance across the cosmos",
+      "description": "The Watcher describes their later campaign against oppressive forces; exact campaigns, dates and territorial extent remain unestablished.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-liberators"
+      ],
+      "follows": [
+        "wi2e07-alliance"
+      ],
+      "notes": "The conclusion shows one encounter as an example, not a complete history of the campaign."
+    },
+    {
+      "id": "wi2e07-thanos-invasion",
+      "type": "battle",
+      "name": "Thanos's forces attack Gamora's world",
+      "description": "The concluding scene shows Thanos and his forces on the world where the young Gamora lives, before the liberators arrive.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-gamora-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-thanos",
+        "wi-hela-mercy-thanos-force",
+        "wi-hela-mercy-gamora"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    },
+    {
+      "id": "wi2e07-liberators-arrive",
+      "type": "arrival",
+      "name": "Hela and Wenwu arrive to oppose Thanos",
+      "description": "Hela, Wenwu and their forces arrive during Thanos's incursion, demonstrating the alliance's wider mission. The ensuing outcome is not shown.",
+      "time": "unknown",
+      "universe": "wi-hela-mercy-universe",
+      "location": "wi-hela-mercy-gamora-world",
+      "evidence": "observed",
+      "participants": [
+        "wi-hela-mercy-hela",
+        "wi-hela-mercy-wenwu",
+        "wi-hela-mercy-liberators",
+        "wi-hela-mercy-thanos",
+        "wi-hela-mercy-thanos-force",
+        "wi-hela-mercy-gamora"
+      ],
+      "follows": [
+        "wi2e07-thanos-invasion",
+        "wi2e07-alliance"
+      ],
+      "depictedIn": [
+        "what-if-s02e07"
+      ]
+    }
+  ]
+}

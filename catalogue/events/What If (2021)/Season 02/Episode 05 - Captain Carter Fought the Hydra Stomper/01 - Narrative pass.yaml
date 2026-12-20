@@ -363,22 +363,39 @@
       "id": "wi2e05-other-fury",
       "type": "character",
       "name": "Nick Fury",
-      "description": "An apparent counterpart of Fury who encounters Carter after her unexpected removal from her home reality; his origin and role await further evidence.",
-      "universe": "unknown",
+      "description": "Royal adviser in the 1602 reality, who helps summon Carter and later secures Thor's scepter for Stark.",
+      "universe": "wi-1602-universe",
       "variantOf": "nick-fury",
       "depictedIn": [
-        "what-if-s02e05"
+        "what-if-s02e05",
+        "what-if-s02e08"
+      ],
+      "aliases": [
+        "Sir Fury"
+      ],
+      "source": [
+        "what-if-s02e05",
+        "what-if-s02e08"
       ]
     },
     {
       "id": "wi2e05-other-wanda",
       "type": "character",
       "name": "Wanda Maximoff",
-      "description": "An apparent counterpart of Wanda who believes Carter can save their world; precise origin and means of summoning Carter not yet established.",
-      "universe": "unknown",
+      "description": "Sorceress in the 1602 reality who summons Carter from a neighboring universe and identifies the Forerunner hypothesis.",
+      "universe": "wi-1602-universe",
       "variantOf": "wanda-maximoff",
       "depictedIn": [
-        "what-if-s02e05"
+        "what-if-s02e05",
+        "what-if-s02e08"
+      ],
+      "aliases": [
+        "Scarlet Witch",
+        "Wanda Merlin"
+      ],
+      "source": [
+        "what-if-s02e05",
+        "what-if-s02e08"
       ]
     }
   ],
@@ -1573,7 +1590,7 @@
       "id": "wi2e05-rift",
       "type": "journey",
       "name": "An unexpected rift takes Carter away",
-      "description": "A portal opens beneath Carter and takes her away from Romanoff; Uatu expresses surprise and cannot immediately locate her.",
+      "description": "A portal takes Carter away from Romanoff; Uatu expresses surprise and cannot immediately locate her. Episode eight establishes Wanda Merlin's summoning as the explanation.",
       "time": "2014",
       "universe": "captain-carter-universe",
       "location": "unknown",
@@ -1586,16 +1603,26 @@
         "wi2e05-search-plan"
       ],
       "depictedIn": [
-        "what-if-s02e05"
-      ]
+        "what-if-s02e05",
+        "what-if-s02e08"
+      ],
+      "source": [
+        "what-if-s02e05",
+        "what-if-s02e08"
+      ],
+      "notes": "Carter's departure is in her home universe; the summoning is a separate event in the 1602 reality.",
+      "causedBy": [
+        "wi2e08-summoning"
+      ],
+      "relationshipEvidence": "reported"
     },
     {
       "id": "wi2e05-other-world",
       "type": "arrival",
       "name": "Carter encounters unfamiliar counterparts",
-      "description": "Carter arrives in an unestablished world where apparent counterparts of Fury and Wanda greet her as someone who may save them. Carter calls for the Watcher; the origin of the rift is not yet established.",
-      "time": "unknown",
-      "universe": "unknown",
+      "description": "Carter arrives in what is subsequently established as the 1602 reality, where Sir Fury and Wanda Merlin greet her as a potential saviour. Carter calls for the Watcher.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
       "location": "unknown",
       "evidence": "observed",
       "participants": [
@@ -1608,7 +1635,12 @@
       ],
       "depictedIn": [
         "what-if-s02e05"
-      ]
+      ],
+      "source": [
+        "what-if-s02e05",
+        "what-if-s02e08"
+      ],
+      "notes": "Local year established by episode eight; no precise synchronization with departure in 2014."
     }
   ]
 }

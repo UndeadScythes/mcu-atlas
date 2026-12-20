@@ -1,0 +1,1547 @@
+{
+  "entities": [
+    {
+      "id": "wi-1602-universe",
+      "type": "universe",
+      "name": "1602 universe",
+      "description": "A reality experiencing collisions between the year 1602 and the early twenty-first century. Its precise origin, branching ancestry and eventual cosmological state remain unresolved.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-hela",
+      "type": "character",
+      "name": "Queen Hela",
+      "description": "Ruler whose disappearance into a rift prompts Thor's accession.",
+      "universe": "wi-1602-universe",
+      "variantOf": "hela",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-thor",
+      "type": "character",
+      "name": "King Thor",
+      "description": "Hela's brother, who becomes monarch and blames Carter for failing to save his sister.",
+      "universe": "wi-1602-universe",
+      "variantOf": "thor-odinson",
+      "aliases": [
+        "Thor Odinson"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-loki",
+      "type": "character",
+      "name": "Prince Loki",
+      "description": "Thor's brother and theatrical performer with an interest in Shakespeare's plays.",
+      "universe": "wi-1602-universe",
+      "variantOf": "loki",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-happy",
+      "type": "character",
+      "name": "Sir Happy Hogan",
+      "description": "Royal commander with an affliction that brings about a powerful transformed state when provoked.",
+      "universe": "wi-1602-universe",
+      "variantOf": "happy-hogan",
+      "aliases": [
+        "Sir Hogan",
+        "The Freak"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-tony",
+      "type": "character",
+      "name": "Tony Stark",
+      "description": "Inventor who devises a means of detecting and returning the Forerunner.",
+      "universe": "wi-1602-universe",
+      "variantOf": "tony-stark",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-steve",
+      "type": "character",
+      "name": "Steve Rogers",
+      "description": "Outlaw known as Rogers Hood, revealed as the traveler displaced during a confrontation with Thanos. His original reality is not established.",
+      "universe": "unknown",
+      "variantOf": "steve-rogers",
+      "aliases": [
+        "Rogers Hood",
+        "Forerunner"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-bucky",
+      "type": "character",
+      "name": "Bucky Barnes",
+      "description": "Member of Rogers Hood's band of outlaws.",
+      "universe": "wi-1602-universe",
+      "aliases": [
+        "Barnes"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-scott",
+      "type": "character",
+      "name": "Scott Lang",
+      "description": "Size-changing outlaw and companion of Rogers and Barnes.",
+      "universe": "wi-1602-universe",
+      "variantOf": "scott-lang",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-banner",
+      "type": "character",
+      "name": "Bruce Banner",
+      "description": "Prisoner who transforms into Hulk when provoked; joins Carter's effort to save the world.",
+      "universe": "wi-1602-universe",
+      "variantOf": "bruce-banner",
+      "aliases": [
+        "Monster in the Iron Mask",
+        "Hulk"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-margaret",
+      "type": "character",
+      "name": "Maid Margaret",
+      "description": "Rogers describes a deceased beloved counterpart of Peggy Carter; whether her reported history survives the correction of the temporal collision is unverified.",
+      "universe": "wi-1602-universe",
+      "variantOf": "peggy-carter"
+    },
+    {
+      "id": "wi-1602-will",
+      "type": "character",
+      "name": "William Shakespeare",
+      "description": "Playwright mentioned by Loki; no physical appearance established here.",
+      "universe": "wi-1602-universe",
+      "aliases": [
+        "Will"
+      ]
+    },
+    {
+      "id": "wi-1602-wakanda-king",
+      "type": "character",
+      "name": "King of Wakanda",
+      "description": "Unnamed monarch reported to have given Thor a vibranium sword; identity not established.",
+      "universe": "wi-1602-universe"
+    },
+    {
+      "id": "wi-1602-thanos",
+      "type": "character",
+      "name": "Thanos",
+      "description": "Opponent in Rogers's remembered future battle; origin universe not established.",
+      "universe": "unknown",
+      "variantOf": "thanos",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-outlaws",
+      "type": "group",
+      "name": "Rogers Hood's outlaws",
+      "description": "Band including Rogers, Barnes and Lang who rob the wealthy and join Carter's plan.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-guards",
+      "type": "group",
+      "name": "Royal guards",
+      "description": "Forces loyal to the monarch, including guards who pursue Carter.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-yellowjackets",
+      "type": "group",
+      "name": "Royal Yellowjackets",
+      "description": "Miniaturising royal combatants deployed against the outlaws.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "World affected by rifts across numerous locations.",
+      "universe": "wi-1602-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-london",
+      "type": "location",
+      "name": "London",
+      "description": "Setting of the royal court and much of the episode's action.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-theatre",
+      "type": "location",
+      "name": "Royal theatre",
+      "description": "Venue for Loki's performance interrupted by a rift.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-palace",
+      "type": "location",
+      "name": "Royal palace",
+      "description": "Seat of Thor's government and site of the final confrontation.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-workshop",
+      "type": "location",
+      "name": "Stark's workshop",
+      "description": "Place where Stark examines unusual energy and constructs his device.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-road",
+      "type": "location",
+      "name": "Carriage road",
+      "description": "Road where the outlaws intercept Loki's carriage.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-hideout",
+      "type": "location",
+      "name": "Outlaw treehouse",
+      "description": "Band's hideout where Carter proposes the theft and the royal forces attack.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-prison",
+      "type": "location",
+      "name": "Royal prison",
+      "description": "Place where Carter and Banner are held before their escape.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-wakanda",
+      "type": "location",
+      "name": "Wakanda",
+      "description": "Kingdom whose king reportedly presents Thor with a sword and whose lands suffer rifts.",
+      "universe": "wi-1602-universe",
+      "variantOf": "wakanda"
+    },
+    {
+      "id": "wi-1602-observatory",
+      "type": "location",
+      "name": "Nebula's Observatory",
+      "description": "Location reported affected by the spreading rifts.",
+      "universe": "wi-1602-universe"
+    },
+    {
+      "id": "wi-1602-ego",
+      "type": "location",
+      "name": "Isle of Ego",
+      "description": "Location reported affected by the spreading rifts.",
+      "universe": "wi-1602-universe"
+    },
+    {
+      "id": "wi-1602-groves",
+      "type": "location",
+      "name": "Groot Groves",
+      "description": "Winery reported lost to the expanding rifts.",
+      "universe": "wi-1602-universe"
+    },
+    {
+      "id": "wi-1602-skull",
+      "type": "artefact",
+      "name": "Yorick's skull prop",
+      "description": "Theatrical prop Carter borrows from Loki and Stark examines for rift-associated energy.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-scepter",
+      "type": "artefact",
+      "name": "Royal scepter",
+      "description": "Thor's royal scepter containing a powerful stone used to energise Stark's device.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-stone",
+      "type": "artefact",
+      "name": "Time Stone (royal scepter)",
+      "description": "Stone taken from the royal scepter to power the Forerunner device. Physical identity with the stone struck in Rogers's former battle is not established.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "variantOf": "time-stone"
+    },
+    {
+      "id": "wi-1602-device",
+      "type": "artefact",
+      "name": "Forerunner device",
+      "description": "Stark's invention that detects the displaced traveler and is used to remove him.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "creation": "wi2e08-device-built"
+    },
+    {
+      "id": "wi-1602-all-father",
+      "type": "artefact",
+      "name": "All-Father",
+      "description": "Vibranium sword reported to be a coronation gift from Wakanda's king; wielded by Thor.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-carriage",
+      "type": "artefact",
+      "name": "Loki's carriage",
+      "description": "Royal carriage intercepted by Rogers's outlaws.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-iron-mask",
+      "type": "artefact",
+      "name": "Banner's iron mask",
+      "description": "Mask associated with Banner's confinement.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-ant",
+      "type": "creature",
+      "name": "Lang's ant mount",
+      "description": "Ant ridden by the miniaturised Lang during combat.",
+      "universe": "wi-1602-universe",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-future-shield",
+      "type": "artefact",
+      "name": "Rogers's future shield",
+      "description": "Shield Rogers recalls using during his battle with Thanos; its later whereabouts are unknown.",
+      "universe": "unknown",
+      "variantOf": "captain-america-vibranium-shield",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi-1602-gauntlet",
+      "type": "artefact",
+      "name": "Thanos's golden gauntlet",
+      "description": "Gauntlet in Rogers's remembered battle; the relationship of its stones to those in the 1602 setting is unestablished.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi2e08-future-battle",
+      "type": "combat",
+      "name": "Rogers strikes a stone in Thanos's gauntlet",
+      "description": "In a remembered future battle against Thanos, Rogers's shield makes contact with one of the stones; the event precedes his displacement subjectively. No precise year or universe is established.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-steve",
+        "wi-1602-thanos",
+        "wi-1602-future-shield",
+        "wi-1602-gauntlet"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "notes": "The remembered battle is depicted in the episode, but the origin universe, precise date, and physical identity of the contacted stone are unresolved."
+    },
+    {
+      "id": "wi2e08-displacement",
+      "type": "journey",
+      "name": "Rogers is displaced from his future",
+      "description": "The contact sends Rogers away from his original era. The exact origin and whether the 1602 world is a new branch or a changed existing reality remain open.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-1602-steve"
+      ],
+      "notes": "Departure is distinct from destination arrival; the memory and dialogue establish subjective precedence only."
+    },
+    {
+      "id": "wi2e08-rifts",
+      "type": "phenomenon",
+      "name": "Rifts threaten the 1602 world",
+      "description": "Temporal disturbances appear across the reality; later evidence associates the disturbance with the Forerunner's displacement. The duration and first manifestation are unestablished.",
+      "time": "unknown",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-earth",
+      "evidence": "reported"
+    },
+    {
+      "id": "wi2e08-heroes-gather",
+      "type": "meeting",
+      "name": "Heroes gather to avert collapse",
+      "description": "The Watcher recounts that the inhabitants attempt to save their collapsing reality before summoning help.",
+      "time": "unknown",
+      "universe": "wi-1602-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "follows": [
+        "wi2e08-rifts"
+      ]
+    },
+    {
+      "id": "wi2e08-summoning",
+      "type": "magic",
+      "name": "Wanda reaches outside her reality for help",
+      "description": "Wanda uses her powers to summon a warrior from a neighboring universe; the resulting departure and arrival of Carter are already recorded in episode five.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi2e05-other-wanda"
+      ],
+      "follows": [
+        "wi2e08-heroes-gather"
+      ]
+    },
+    {
+      "id": "wi2e08-attempts",
+      "type": "campaign",
+      "name": "Carter works with the heroes of 1602",
+      "description": "For weeks Carter participates in unsuccessful attempts to halt the disturbances.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-earth",
+      "evidence": "reported",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e05-other-world"
+      ]
+    },
+    {
+      "id": "wi2e08-hamlet",
+      "type": "performance",
+      "name": "Loki performs Hamlet",
+      "description": "Prince Loki performs at the royal theatre while Thor mocks the performance.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-theatre",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-loki",
+        "wi-1602-thor",
+        "wi-1602-hela",
+        "wi2e05-other-fury"
+      ],
+      "follows": [
+        "wi2e08-attempts"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "wi-1602-will"
+      ]
+    },
+    {
+      "id": "wi2e08-theatre-rift",
+      "type": "phenomenon",
+      "name": "A rift interrupts Loki's performance",
+      "description": "A tear opens during the performance; the audience flees and Loki is endangered.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-theatre",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-loki",
+        "wi-1602-thor",
+        "wi-1602-hela",
+        "peggy-carter-carter-branch",
+        "wi2e05-other-fury"
+      ],
+      "follows": [
+        "wi2e08-hamlet"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-loki-rescue",
+      "type": "rescue",
+      "name": "Carter pulls Loki out of danger",
+      "description": "Carter saves Loki during the disturbance.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-theatre",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-loki"
+      ],
+      "follows": [
+        "wi2e08-theatre-rift"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-hela-loss",
+      "type": "disappearance",
+      "name": "Hela is lost into a rift",
+      "description": "Carter attempts to hold onto Hela but the queen is taken by the disturbance. Her ultimate fate is not known.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-theatre",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-hela",
+        "wi-1602-thor"
+      ],
+      "follows": [
+        "wi2e08-loki-rescue"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-accession",
+      "type": "accession",
+      "name": "Thor is acclaimed king",
+      "description": "Following his sister's disappearance the court acclaims Thor as king.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-theatre",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-thor",
+        "wi2e05-other-fury"
+      ],
+      "follows": [
+        "wi2e08-hela-loss"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-order",
+      "type": "order",
+      "name": "Thor orders Carter seized",
+      "description": "Thor blames Carter for failing to stop the disturbances and orders his guards to take her alive.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-theatre",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-thor",
+        "peggy-carter-carter-branch",
+        "wi-1602-guards"
+      ],
+      "follows": [
+        "wi2e08-accession"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-theatre-escape",
+      "type": "escape",
+      "name": "Carter escapes with Yorick's prop",
+      "description": "Carter borrows the theatrical skull and evades the guards rather than surrendering.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-theatre",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-loki",
+        "wi-1602-skull",
+        "wi-1602-guards"
+      ],
+      "follows": [
+        "wi2e08-order"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-watcher-offer",
+      "type": "discussion",
+      "name": "The Watcher offers to return Carter home",
+      "description": "Carter explains her hypothesis that two eras have been forced together. Uatu offers to take her back, but she refuses to abandon the inhabitants.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "uatu"
+      ],
+      "follows": [
+        "wi2e08-theatre-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "captain-carter-universe"
+      ]
+    },
+    {
+      "id": "wi2e08-court-report",
+      "type": "report",
+      "name": "Fury reports the global spread of the rifts",
+      "description": "Fury tells Thor of worsening cracks, citing Nebula's Observatory, the Isle of Ego and Groot Groves. Thor resolves to continue his search for Carter.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi2e05-other-fury",
+        "wi-1602-thor",
+        "wi-1602-happy",
+        "wi2e05-other-wanda"
+      ],
+      "follows": [
+        "wi2e08-accession"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "wi-1602-observatory",
+        "wi-1602-ego",
+        "wi-1602-groves"
+      ]
+    },
+    {
+      "id": "wi2e08-forerunner-theory",
+      "type": "discussion",
+      "name": "Wanda identifies the Forerunner hypothesis",
+      "description": "Wanda tells the court that a traveler from the future, not Carter, is causing the collapse; she cannot identify the individual.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi2e05-other-wanda",
+        "wi2e05-other-fury",
+        "wi-1602-thor",
+        "wi-1602-happy"
+      ],
+      "follows": [
+        "wi2e08-court-report"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve"
+      ]
+    },
+    {
+      "id": "wi2e08-fury-tip",
+      "type": "communication",
+      "name": "Fury relays the Forerunner information to Carter",
+      "description": "Fury discreetly communicates the new objective to Carter while she remains a fugitive.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi2e05-other-fury",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e08-forerunner-theory"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-skull-test",
+      "type": "investigation",
+      "name": "Stark examines the energy on Yorick's skull",
+      "description": "Carter brings the prop to Stark, who confirms that it emits energy associated with the rifts.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-workshop",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-tony",
+        "wi-1602-skull"
+      ],
+      "follows": [
+        "wi2e08-fury-tip"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-rift-during-study",
+      "type": "phenomenon",
+      "name": "Another disturbance interrupts the investigation",
+      "description": "A further rift is heard as Carter and Stark discuss their investigation.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "follows": [
+        "wi2e08-skull-test"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-device-plan",
+      "type": "planning",
+      "name": "Carter and Stark plan to trace the Forerunner",
+      "description": "They reason that the traveler may share the rifts' energy signature. Stark needs a powerful energy source and proposes acquiring the royal scepter.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-workshop",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-tony"
+      ],
+      "follows": [
+        "wi2e08-skull-test"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "wi-1602-scepter"
+      ]
+    },
+    {
+      "id": "wi2e08-carriage-raid",
+      "type": "robbery",
+      "name": "Rogers Hood's band intercepts Loki's carriage",
+      "description": "Rogers, Barnes and Lang stop the royal carriage and seize goods.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-road",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-steve",
+        "wi-1602-bucky",
+        "wi-1602-scott",
+        "wi-1602-outlaws",
+        "wi-1602-loki",
+        "wi-1602-carriage"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-carter-meets",
+      "type": "meeting",
+      "name": "Carter meets Rogers Hood",
+      "description": "Carter encounters the outlaw, who is startled by her resemblance to his reported lost beloved Margaret.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-road",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-bucky",
+        "wi-1602-scott",
+        "wi-1602-loki"
+      ],
+      "follows": [
+        "wi2e08-carriage-raid"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "wi-1602-margaret"
+      ]
+    },
+    {
+      "id": "wi2e08-request",
+      "type": "discussion",
+      "name": "Carter asks Rogers for help taking the scepter",
+      "description": "At the hideout she explains her goal, and Rogers agrees, reasoning that Margaret would have wanted to save the world.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-hideout",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-outlaws",
+        "wi-1602-bucky",
+        "wi-1602-scott"
+      ],
+      "follows": [
+        "wi2e08-carter-meets"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "wi-1602-margaret",
+        "wi-1602-scepter",
+        "steve-rogers-carter-branch"
+      ]
+    },
+    {
+      "id": "wi2e08-ambush",
+      "type": "combat",
+      "name": "Hogan and the Royal Yellowjackets attack the hideout",
+      "description": "The royal forces engage the outlaws under Thor's order to capture Carter.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-hideout",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-happy",
+        "wi-1602-yellowjackets",
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-bucky",
+        "wi-1602-scott",
+        "wi-1602-outlaws"
+      ],
+      "follows": [
+        "wi2e08-request"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-retreat",
+      "type": "decision",
+      "name": "Carter orders the outlaws to retreat",
+      "description": "She prioritises acquiring the scepter and instructs Rogers to seek Stark; Lang helps cover the withdrawal.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-hideout",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-bucky",
+        "wi-1602-scott",
+        "wi-1602-outlaws"
+      ],
+      "follows": [
+        "wi2e08-ambush"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-lang-ant",
+      "type": "combat",
+      "name": "Lang distracts the royal contingent",
+      "description": "Lang uses his shrinking abilities and rides an ant while the group retreats.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-hideout",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-scott",
+        "wi-1602-ant",
+        "wi-1602-happy",
+        "wi-1602-yellowjackets"
+      ],
+      "follows": [
+        "wi2e08-retreat"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-capture",
+      "type": "capture",
+      "name": "Carter surrenders to the royal forces",
+      "description": "Carter is surrounded after negotiating with Hogan and is imprisoned, buying time for her allies.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-hideout",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-happy",
+        "wi-1602-guards",
+        "wi-1602-yellowjackets"
+      ],
+      "follows": [
+        "wi2e08-retreat",
+        "wi2e08-lang-ant"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-watcher-warning",
+      "type": "discussion",
+      "name": "Uatu warns Carter of the consequences of intervention",
+      "description": "In prison Uatu says he cannot see the coming events clearly near a universe's extinction. Carter refuses his second offer of escape and insists on trying to save the world.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-prison",
+      "evidence": "observed",
+      "participants": [
+        "uatu",
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e08-capture"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-prison-break",
+      "type": "escape",
+      "name": "Carter escapes her cell and seeks Banner",
+      "description": "Carter evades the guards and finds the imprisoned man known as the Monster in the Iron Mask.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-prison",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-banner",
+        "wi-1602-guards",
+        "wi-1602-iron-mask"
+      ],
+      "follows": [
+        "wi2e08-watcher-warning"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-banner-refusal",
+      "type": "discussion",
+      "name": "Banner refuses Carter's request for help",
+      "description": "Banner prefers the peace of his cell and wants no further aggravation.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-prison",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-banner"
+      ],
+      "follows": [
+        "wi2e08-prison-break"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-hulk-escape",
+      "type": "transformation",
+      "name": "Carter provokes Banner into transforming",
+      "description": "Carter draws the guards' attention; their clamour provokes Banner's transformation into Hulk and enables their escape.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-prison",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-banner",
+        "wi-1602-guards"
+      ],
+      "follows": [
+        "wi2e08-banner-refusal"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-return-workshop",
+      "type": "arrival",
+      "name": "Carter and Banner join Stark",
+      "description": "They arrive at Stark's workshop, where Banner is again in his human form.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-workshop",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-banner",
+        "wi-1602-tony"
+      ],
+      "follows": [
+        "wi2e08-hulk-escape"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-device-built",
+      "type": "creation",
+      "name": "Stark completes the Forerunner device",
+      "description": "Stark reports having completed the invention overnight; he demonstrates that the intended function is to identify and return the traveler once the stone is fitted.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-workshop",
+      "evidence": "reported",
+      "participants": [
+        "wi-1602-tony",
+        "wi-1602-device"
+      ]
+    },
+    {
+      "id": "wi2e08-device-explain",
+      "type": "demonstration",
+      "name": "Stark explains the completed device",
+      "description": "Stark shows Carter and Banner the invention and explains its remaining power requirement.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-tony",
+        "peggy-carter-carter-branch",
+        "wi-1602-banner",
+        "wi-1602-device"
+      ],
+      "follows": [
+        "wi2e08-return-workshop",
+        "wi2e08-device-built"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-shield-back",
+      "type": "recovery",
+      "name": "Rogers returns Carter's shield",
+      "description": "Rogers and his allies arrive; he returns the shield recovered from royal guards.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-workshop",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-steve",
+        "peggy-carter-carter-branch",
+        "wi-carter-shield",
+        "wi-1602-bucky",
+        "wi-1602-scott"
+      ],
+      "follows": [
+        "wi2e08-device-explain"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-court-plan",
+      "type": "planning",
+      "name": "The group plans to infiltrate the court",
+      "description": "They agree to enter disguised during a court session, seize the scepter and use Stark's device to find the Forerunner.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-workshop",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-tony",
+        "wi-1602-banner",
+        "wi-1602-bucky",
+        "wi-1602-scott"
+      ],
+      "follows": [
+        "wi2e08-shield-back"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-court-entry",
+      "type": "arrival",
+      "name": "The conspirators enter the court session",
+      "description": "The group infiltrates the royal gathering while Thor and the court assemble.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-tony",
+        "wi-1602-banner",
+        "wi-1602-bucky",
+        "wi-1602-scott",
+        "wi-1602-thor",
+        "wi-1602-loki",
+        "wi2e05-other-wanda",
+        "wi2e05-other-fury"
+      ],
+      "follows": [
+        "wi2e08-court-plan"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-court-rift",
+      "type": "phenomenon",
+      "name": "A major rift opens during the court session",
+      "description": "A new tear threatens the assembled court and accelerates the plan.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-thor",
+        "wi-1602-loki",
+        "peggy-carter-carter-branch",
+        "wi2e05-other-wanda",
+        "wi2e05-other-fury"
+      ],
+      "follows": [
+        "wi2e08-court-entry"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-hulk-signal",
+      "type": "combat",
+      "name": "Hulk initiates the disruption at court",
+      "description": "Banner transforms and his intervention signals the group to act; royal guards engage the conspirators.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-banner",
+        "peggy-carter-carter-branch",
+        "wi-1602-tony",
+        "wi-1602-steve",
+        "wi-1602-bucky",
+        "wi-1602-scott",
+        "wi-1602-guards"
+      ],
+      "follows": [
+        "wi2e08-court-rift"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-thor-refusal",
+      "type": "discussion",
+      "name": "Thor refuses Carter's demand for the scepter",
+      "description": "Thor refuses to trust Carter and draws the All-Father sword, described as a coronation gift from Wakanda's king.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-thor",
+        "peggy-carter-carter-branch",
+        "wi-1602-all-father"
+      ],
+      "follows": [
+        "wi2e08-hulk-signal"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "wi-1602-wakanda-king",
+        "wi-1602-wakanda"
+      ]
+    },
+    {
+      "id": "wi2e08-thor-duel",
+      "type": "combat",
+      "name": "Carter duels Thor",
+      "description": "The vibranium sword clashes with Carter's shield amid the struggle over the scepter.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-thor",
+        "peggy-carter-carter-branch",
+        "wi-carter-shield",
+        "wi-1602-all-father"
+      ],
+      "follows": [
+        "wi2e08-thor-refusal"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-hogan-change",
+      "type": "transformation",
+      "name": "Hogan transforms during his fight with Rogers",
+      "description": "Rogers provokes Hogan, who changes into his powerful altered form.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-steve",
+        "wi-1602-happy"
+      ],
+      "follows": [
+        "wi2e08-hulk-signal"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-hulk-freak",
+      "type": "combat",
+      "name": "Banner intervenes against Hogan",
+      "description": "Hulk confronts the transformed Hogan and the two fight while the others pursue the scepter.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-banner",
+        "wi-1602-happy",
+        "wi-1602-steve"
+      ],
+      "follows": [
+        "wi2e08-hogan-change"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-wanda-holds",
+      "type": "magic",
+      "name": "Wanda restrains the expanding rift",
+      "description": "Wanda uses her powers to resist the expanding tear but warns that she cannot hold it indefinitely.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi2e05-other-wanda"
+      ],
+      "follows": [
+        "wi2e08-court-rift"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-lang-barnes",
+      "type": "combat",
+      "name": "Lang and Barnes occupy the royal forces",
+      "description": "The outlaws help fight the guards and help Rogers move toward the scepter.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-scott",
+        "wi-1602-bucky",
+        "wi-1602-steve",
+        "wi-1602-guards"
+      ],
+      "follows": [
+        "wi2e08-hulk-signal"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-seize-scepter",
+      "type": "recovery",
+      "name": "Wanda and Fury secure the royal scepter",
+      "description": "Wanda intervenes against Thor and Fury seizes the scepter so Stark can use its stone.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi2e05-other-wanda",
+        "wi2e05-other-fury",
+        "wi-1602-thor",
+        "wi-1602-scepter",
+        "wi-1602-stone"
+      ],
+      "follows": [
+        "wi2e08-thor-duel",
+        "wi2e08-wanda-holds"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-power-device",
+      "type": "activation",
+      "name": "Stark fits the Time Stone into his device",
+      "description": "Stark installs the royal stone, struggles with an initial malfunction, and gets the device operational.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-tony",
+        "wi-1602-device",
+        "wi-1602-stone",
+        "wi-1602-scepter"
+      ],
+      "follows": [
+        "wi2e08-seize-scepter"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-identify",
+      "type": "discovery",
+      "name": "Carter identifies Rogers as the Forerunner",
+      "description": "Carter activates the device; its energy reveals Rogers as the displaced person.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-tony",
+        "wi-1602-device",
+        "wi-1602-stone",
+        "wi-1602-thor"
+      ],
+      "follows": [
+        "wi2e08-power-device"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-memory",
+      "type": "recollection",
+      "name": "Rogers recalls the battle that displaced him",
+      "description": "Rogers remembers fighting a skyborne enemy with a golden glove and striking a stone with his shield. The remembered fight is independently recorded rather than dated from the flashback.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "wi-1602-steve",
+        "peggy-carter-carter-branch",
+        "wi-1602-thor"
+      ],
+      "follows": [
+        "wi2e08-identify"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "references": [
+        "wi-1602-thanos",
+        "wi-1602-future-shield",
+        "wi-1602-gauntlet"
+      ]
+    },
+    {
+      "id": "wi2e08-parting",
+      "type": "decision",
+      "name": "Rogers accepts that Carter must send him away",
+      "description": "Carter struggles with losing another Rogers; he accepts the separation for the sake of the world.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-device"
+      ],
+      "follows": [
+        "wi2e08-memory"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-return",
+      "type": "journey",
+      "name": "Carter activates the device to remove Rogers",
+      "description": "Carter uses Stark's device to send the Forerunner away. A return to his original time is its intended effect; no destination arrival is independently established.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch",
+        "wi-1602-steve",
+        "wi-1602-device",
+        "wi-1602-stone"
+      ],
+      "follows": [
+        "wi2e08-parting"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    },
+    {
+      "id": "wi2e08-correction",
+      "type": "phenomenon",
+      "name": "The temporal disturbance subsides",
+      "description": "The inhabitants around Carter vanish as the correction takes effect, leaving her alone. Their eventual fates, exact locations and the continuity of the corrected reality are unresolved.",
+      "time": "1602",
+      "universe": "wi-1602-universe",
+      "location": "wi-1602-palace",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e08-return"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ],
+      "notes": "Do not treat this as a destruction event, proven local deaths, or a new universe creation; the ending leaves the mechanism and destination unclear."
+    },
+    {
+      "id": "wi2e08-visitor",
+      "type": "arrival",
+      "name": "A sorcerer approaches Carter after the correction",
+      "description": "A portal opens and Carter recognises the visitor as Strange, who offers companionship and a story. His post-split identity remains deferred under the season-one exception.",
+      "time": "unknown",
+      "universe": "unknown",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "peggy-carter-carter-branch"
+      ],
+      "follows": [
+        "wi2e08-correction"
+      ],
+      "depictedIn": [
+        "what-if-s02e08"
+      ]
+    }
+  ]
+}

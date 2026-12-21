@@ -1,0 +1,1769 @@
+{
+  "entities": [
+    {
+      "id": "wi-mech-universe",
+      "type": "universe",
+      "name": "Gamma War universe",
+      "description": "Reality in which Wilson befriends Banner and a failed attempt to remove Hulk leads to wars against gamma creatures.",
+      "universe": "unknown",
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "nexusEvent": "wi3e01-first-meeting"
+    },
+    {
+      "id": "wi-mech-bruce",
+      "type": "character",
+      "name": "Bruce Banner",
+      "description": "Scientist whose attempted removal of Hulk creates an independently acting gamma creature. Later transforms into Mega-Hulk and leads the surviving beasts away.",
+      "universe": "wi-mech-universe",
+      "variantOf": "bruce-banner",
+      "aliases": [
+        "Hulk",
+        "Mega-Hulk"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-sam",
+      "type": "character",
+      "name": "Sam Wilson",
+      "description": "Counsellor and friend of Banner; later leads the Mech Avengers as Captain America.",
+      "universe": "wi-mech-universe",
+      "variantOf": "sam-wilson",
+      "aliases": [
+        "Captain America"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-sarah",
+      "type": "character",
+      "name": "Sarah Wilson",
+      "description": "Sam's sister, present during the boat incident.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-monica",
+      "type": "character",
+      "name": "Monica Rambeau",
+      "description": "Captain and member of the Mech Avengers who urges Wilson to seek Banner's help.",
+      "universe": "wi-mech-universe",
+      "variantOf": "monica-rambeau",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-bucky",
+      "type": "character",
+      "name": "Bucky Barnes",
+      "description": "Member of the Mech Avengers who locates Banner.",
+      "universe": "wi-mech-universe",
+      "variantOf": "wi-carter-bucky",
+      "aliases": [
+        "Winter Soldier"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-alexei",
+      "type": "character",
+      "name": "Alexei Shostakov",
+      "description": "Red Guardian and member of the Mech Avengers.",
+      "universe": "wi-mech-universe",
+      "variantOf": "alexei-shostakov",
+      "aliases": [
+        "Red Guardian"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-melina",
+      "type": "character",
+      "name": "Melina Vostokoff",
+      "description": "Member of the new Avengers, working with Shostakov.",
+      "universe": "wi-mech-universe",
+      "variantOf": "melina-vostokoff",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-shang",
+      "type": "character",
+      "name": "Xu Shang-Chi",
+      "description": "Member of the Mech Avengers.",
+      "universe": "wi-mech-universe",
+      "aliases": [
+        "Shang-Chi"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-nakia",
+      "type": "character",
+      "name": "Nakia",
+      "description": "Wakandan member of the Mech Avengers.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-marc",
+      "type": "character",
+      "name": "Marc Spector",
+      "description": "Moon Knight and member of the Mech Avengers; reports Khonshu's advice.",
+      "universe": "wi-mech-universe",
+      "aliases": [
+        "Moon Knight"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-khonshu",
+      "type": "character",
+      "name": "Khonshu",
+      "description": "Deity whose advice Spector reports during the final confrontation; not established physically present.",
+      "universe": "wi-mech-universe"
+    },
+    {
+      "id": "wi-mech-dreykov",
+      "type": "character",
+      "name": "Dreykov",
+      "description": "Colonel mentioned by Alexei during the combined mech's deployment.",
+      "universe": "wi-mech-universe",
+      "variantOf": "dreykov"
+    },
+    {
+      "id": "wi-mech-tony",
+      "type": "character",
+      "name": "Tony Stark",
+      "description": "Original Avenger credited with introducing giant fighting machines during the Gamma War.",
+      "universe": "wi-mech-universe",
+      "variantOf": "tony-stark",
+      "aliases": [
+        "Iron Man"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-steve",
+      "type": "character",
+      "name": "Steve Rogers",
+      "description": "Original Avenger in the first Gamma War montage.",
+      "universe": "wi-mech-universe",
+      "variantOf": "steve-rogers",
+      "aliases": [
+        "Captain America"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-thor",
+      "type": "character",
+      "name": "Thor Odinson",
+      "description": "Original Avenger shown in the early Gamma War.",
+      "universe": "wi-mech-universe",
+      "variantOf": "thor-odinson",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-natasha",
+      "type": "character",
+      "name": "Natasha Romanoff",
+      "description": "Original Avenger shown in the early Gamma War.",
+      "universe": "wi-mech-universe",
+      "variantOf": "natasha-romanoff",
+      "aliases": [
+        "Black Widow"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-clint",
+      "type": "character",
+      "name": "Clint Barton",
+      "description": "Original Avenger shown in the early Gamma War.",
+      "universe": "wi-mech-universe",
+      "variantOf": "clint-barton",
+      "aliases": [
+        "Hawkeye"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-apex",
+      "type": "creature",
+      "name": "Apex (renewed Gamma War)",
+      "description": "Leader of the gamma creatures discovered in the Arctic and defeated by Banner's Mega-Hulk form. Identity relative to the original Apex is unresolved.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "death": "wi3e01-apex-defeat"
+    },
+    {
+      "id": "wi-mech-beasts",
+      "type": "group",
+      "name": "Gamma Beasts",
+      "description": "Gamma creatures originating from the initial Apex's proliferation and later following an Apex leader. Individual identities and continuity of the population are not established.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-original-avengers",
+      "type": "group",
+      "name": "Avengers (original team)",
+      "description": "Earlier roster of the Avengers who fight the first Gamma War. Organisational continuity through the roster change is not settled.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-avengers",
+      "type": "organisation",
+      "name": "Mech Avengers",
+      "description": "Avengers roster commanded by Wilson in the renewed Gamma War, operating specialised fighting machines. No separate dissolution or legal reformation is asserted.",
+      "universe": "wi-mech-universe",
+      "variantOf": "avengers",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-earth",
+      "type": "location",
+      "name": "Earth",
+      "description": "World threatened by the Gamma Wars.",
+      "universe": "wi-mech-universe",
+      "variantOf": "earth",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-washington",
+      "type": "location",
+      "name": "Washington, D.C.",
+      "description": "City where Wilson and Banner first meet during exercise.",
+      "universe": "wi-mech-universe",
+      "variantOf": "washington-dc",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-park",
+      "type": "location",
+      "name": "Washington jogging route",
+      "description": "Place where Banner first encounters Wilson.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-counselling",
+      "type": "location",
+      "name": "Counselling meeting room",
+      "description": "Setting for Wilson's counselling session with Banner.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-boat",
+      "type": "artefact",
+      "name": "Wilson family boat",
+      "description": "Boat aboard which Banner spends time with Sam and Sarah before a storm-induced transformation.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-lab",
+      "type": "location",
+      "name": "Banner's gamma laboratory",
+      "description": "Laboratory where Banner attempts to eliminate Hulk.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-arctic",
+      "type": "location",
+      "name": "Arctic",
+      "description": "Region where the new Avengers investigate a gamma signature and discover a gathered army.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-arctic-site",
+      "type": "location",
+      "name": "Arctic gamma site",
+      "description": "Site of the confrontation and discovery of the Apex's army.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-astra",
+      "type": "location",
+      "name": "Astra Islands",
+      "description": "Island area containing the abandoned facility where Banner hides.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-black-site",
+      "type": "location",
+      "name": "Abandoned government black site",
+      "description": "Site where Barnes locates Banner's refuge.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-bomber",
+      "type": "artefact",
+      "name": "Abandoned bomber",
+      "description": "Former military aircraft converted into Banner's home and laboratory.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-chicago",
+      "type": "location",
+      "name": "Chicago",
+      "description": "City named in Wilson's report of renewed attacks.",
+      "universe": "wi-mech-universe"
+    },
+    {
+      "id": "wi-mech-new-york",
+      "type": "location",
+      "name": "New York City",
+      "description": "City threatened in the concluding battle.",
+      "universe": "wi-mech-universe",
+      "variantOf": "new-york-city",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-harbor",
+      "type": "location",
+      "name": "New York Harbor",
+      "description": "Area where the Mech Avengers attempt to halt the incoming creatures.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-girl",
+      "type": "character",
+      "name": "Girl watching Go-Avenger",
+      "description": "Young viewer whose programme is interrupted by a gamma-beast attack.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-mother",
+      "type": "character",
+      "name": "Girl's mother",
+      "description": "Parent who responds to her daughter's interrupted programme.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-cartoon",
+      "type": "production",
+      "name": "Go-Avenger! Heroes of the Gamma War",
+      "description": "In-universe animated programme dramatising the earlier Gamma War, distinct from the framing episode.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-old-mechs",
+      "type": "group",
+      "name": "Original Avengers' Hulkbuster mechs",
+      "description": "Giant machines used by the original team in the first Gamma War.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-sam-mech",
+      "type": "artefact",
+      "name": "Captain America's mech",
+      "description": "Giant fighting machine operated by Wilson during the renewed war.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-monica-mech",
+      "type": "artefact",
+      "name": "Rambeau's mech",
+      "description": "Giant fighting machine piloted by Rambeau, joining Wilson in the Arctic and the final assembly.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-other-mechs",
+      "type": "group",
+      "name": "Other Mech Avengers units",
+      "description": "Additional fighting machines integrated into the Mighty Avenger. Exact individual unit and pilot allocation remains to be verified.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-mighty-avenger",
+      "type": "artefact",
+      "name": "Mighty Avenger",
+      "description": "Large combined combat machine formed by integrating the team's individual mechs.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "creation": "wi3e01-assembly"
+    },
+    {
+      "id": "wi-mech-protocol",
+      "type": "information",
+      "name": "Mighty Avenger Protocol",
+      "description": "Software designed by Banner to integrate the mechs' control systems into a combined machine.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "creation": "wi3e01-protocol-created"
+    },
+    {
+      "id": "wi-mech-gamma-device",
+      "type": "artefact",
+      "name": "Banner's initial gamma apparatus",
+      "description": "Laboratory apparatus used in his attempt to remove Hulk.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi-mech-gamma-bomb",
+      "type": "artefact",
+      "name": "Banner's upgraded gamma device",
+      "description": "Inactive device seen in the refuge, later modified and used by Banner to transform into Mega-Hulk.",
+      "universe": "wi-mech-universe",
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "wi3e01-first-meeting",
+      "type": "meeting",
+      "name": "Wilson meets Banner while jogging",
+      "description": "Wilson strikes up a conversation with Banner during a run and suggests he talk about his difficulties.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-park",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "notes": "Identifiable narrative divergence, not a claim of the earliest divergence or exact date."
+    },
+    {
+      "id": "wi3e01-therapy",
+      "type": "counselling",
+      "name": "Banner attends Wilson's counselling sessions",
+      "description": "Banner describes the fear and isolation he experiences in connection with Hulk; Wilson offers support.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-counselling",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce"
+      ],
+      "follows": [
+        "wi3e01-first-meeting"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-friendship",
+      "type": "relationship",
+      "name": "Wilson becomes Banner's friend",
+      "description": "Wilson extends his relationship with Banner beyond counselling, recognising a person in need of companionship.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce"
+      ],
+      "follows": [
+        "wi3e01-therapy"
+      ]
+    },
+    {
+      "id": "wi3e01-boat-trip",
+      "type": "journey",
+      "name": "Banner spends time with the Wilsons aboard their boat",
+      "description": "Banner joins Sam and Sarah on the family boat as their friendship develops.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-boat",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce",
+        "wi-mech-sarah",
+        "wi-mech-boat"
+      ],
+      "follows": [
+        "wi3e01-friendship"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-storm",
+      "type": "phenomenon",
+      "name": "A storm endangers the boat",
+      "description": "Conditions deteriorate and Sarah and Sam try to secure the boat; Banner is put under stress.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-boat",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce",
+        "wi-mech-sarah",
+        "wi-mech-boat"
+      ],
+      "follows": [
+        "wi3e01-boat-trip"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-boat-hulk",
+      "type": "transformation",
+      "name": "Banner becomes Hulk on the boat",
+      "description": "Banner transforms in front of the Wilsons, frightening them despite Sam's attempt to calm him.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-boat",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce",
+        "wi-mech-sarah",
+        "wi-mech-boat"
+      ],
+      "follows": [
+        "wi3e01-storm"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-banner-withdrawal",
+      "type": "departure",
+      "name": "Banner leaves after the encounter",
+      "description": "The incident pushes Banner away from his friend and toward a self-directed attempt to remove Hulk.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-boat",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-sam"
+      ],
+      "follows": [
+        "wi3e01-boat-hulk"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-gamma-experiment",
+      "type": "experiment",
+      "name": "Banner attempts to remove Hulk using gamma energy",
+      "description": "Banner attempts to eliminate his Hulk condition through another exposure; the outcome is not the one he sought.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-lab",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-gamma-device"
+      ],
+      "follows": [
+        "wi3e01-banner-withdrawal"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-original-apex",
+      "type": "creation",
+      "name": "The experiment produces an independent gamma creature",
+      "description": "The experiment creates the original Apex, a dangerous entity that acts apart from Banner. Its identity relative to the later Apex is unresolved.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-lab",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-gamma-device"
+      ],
+      "follows": [
+        "wi3e01-gamma-experiment"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "notes": "Do not assign the later Apex ID to the first creature (or mint a duplicate) until their continuity is settled. Banner remains independently present."
+    },
+    {
+      "id": "wi3e01-original-rampage",
+      "type": "campaign",
+      "name": "The original Apex and its creatures ravage Earth",
+      "description": "The Watcher describes the proliferation of giant gamma creatures and their attacks across the world.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-earth",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-original-apex"
+      ],
+      "notes": "Older Apex's personal association is deferred; group reference does not establish that every creature persisted until the second war."
+    },
+    {
+      "id": "wi3e01-old-mechs",
+      "type": "creation",
+      "name": "The Avengers develop giant Hulkbuster mechs",
+      "description": "The original team responds to the creatures with greatly enlarged fighting machines, attributed to Stark's initiative.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-tony",
+        "wi-mech-original-avengers",
+        "wi-mech-old-mechs"
+      ],
+      "follows": [
+        "wi3e01-original-rampage"
+      ]
+    },
+    {
+      "id": "wi3e01-first-war",
+      "type": "battle",
+      "name": "The original Avengers fight the gamma creatures",
+      "description": "The first team uses its giant machines against the gamma creatures and suffers defeat and reported losses.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-earth",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-original-avengers",
+        "wi-mech-old-mechs",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-old-mechs"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "notes": "The original team's defeat and deaths are reported collectively; do not infer individual deaths or exact roster/lifecycle boundaries from the montage."
+    },
+    {
+      "id": "wi3e01-survivors-rally",
+      "type": "rally",
+      "name": "Surviving heroes rally to continue the war",
+      "description": "The survivors carry on the fight inspired by the fallen Avengers. The timing of the successor team's formal organisation is not specified.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-earth",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-avengers",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-first-war"
+      ]
+    },
+    {
+      "id": "wi3e01-first-war-end",
+      "type": "victory",
+      "name": "The surviving heroes drive the gamma creatures back",
+      "description": "The surviving heroes pursue the remaining creatures and believe them to have been eliminated; later events disprove that belief.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-earth",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-avengers",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-survivors-rally"
+      ]
+    },
+    {
+      "id": "wi3e01-cartoon-view",
+      "type": "viewing",
+      "name": "A girl watches an old Avengers cartoon",
+      "description": "A girl watches the animated dramatisation of the earlier war; streaming is interrupted before the programme finishes.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-girl",
+        "wi-mech-cartoon"
+      ],
+      "follows": [
+        "wi3e01-first-war-end"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "notes": "The depicted historical dramatisation is not used as independent evidence that a particular cartoon scene happened."
+    },
+    {
+      "id": "wi3e01-girl-attack",
+      "type": "attack",
+      "name": "A gamma creature appears near the girl's home",
+      "description": "The girl and her mother experience a disturbance associated with a renewed attack, interrupting the cartoon. Their fates are not established.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-girl",
+        "wi-mech-mother"
+      ],
+      "follows": [
+        "wi3e01-cartoon-view"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-global-attacks",
+      "type": "attack",
+      "name": "Gamma creatures attack cities again",
+      "description": "A new series of attacks affects Chicago and other cities, with more creatures continuing to emerge.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-earth",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-first-war-end"
+      ],
+      "references": [
+        "wi-mech-chicago"
+      ],
+      "notes": "Renewed war follows approximately ten years of respite per secondary chronology; no calendar year or exact dates inferred from Sacred Timeline counterparts."
+    },
+    {
+      "id": "wi3e01-russia-defence",
+      "type": "combat",
+      "name": "Shostakov and Vostokoff encounter gamma creatures",
+      "description": "During the team briefing the Russian pair describe their earlier encounter, disagreeing over Shostakov's portrayal of his actions.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-global-attacks"
+      ]
+    },
+    {
+      "id": "wi3e01-briefing",
+      "type": "meeting",
+      "name": "Wilson briefs the new Avengers about the renewed crisis",
+      "description": "Wilson and Rambeau discuss the scale of attacks and the re-emergence of a signature resembling the original Apex's.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc"
+      ],
+      "follows": [
+        "wi3e01-global-attacks",
+        "wi3e01-russia-defence"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "references": [
+        "wi-mech-bruce"
+      ]
+    },
+    {
+      "id": "wi3e01-arctic-plan",
+      "type": "decision",
+      "name": "Wilson and Rambeau plan an Arctic investigation",
+      "description": "They decide to investigate the source of the gamma signal while other team members protect their assigned territories.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc"
+      ],
+      "follows": [
+        "wi3e01-briefing"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-search-banner",
+      "type": "order",
+      "name": "Rambeau asks Barnes to find Banner",
+      "description": "Despite Wilson's reluctance, Rambeau privately asks Barnes to determine Banner's whereabouts.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-monica",
+        "wi-mech-bucky"
+      ],
+      "follows": [
+        "wi3e01-arctic-plan"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-arctic-arrival",
+      "type": "arrival",
+      "name": "Wilson and Rambeau reach the Arctic site",
+      "description": "The two Avengers arrive in their specialised mechs and investigate the detected energy.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-arctic-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-sam-mech",
+        "wi-mech-monica-mech"
+      ],
+      "follows": [
+        "wi3e01-arctic-plan"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-arctic-attack",
+      "type": "combat",
+      "name": "A gamma creature attacks the investigating Avengers",
+      "description": "A creature engages both machines; the two heroes retaliate but discover a greater threat nearby.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-arctic-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-sam-mech",
+        "wi-mech-monica-mech",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-arctic-arrival"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-herd-found",
+      "type": "discovery",
+      "name": "The Avengers discover an assembled gamma army",
+      "description": "The pair discover thousands of creatures assembled in the region.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-arctic-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-sam-mech",
+        "wi-mech-monica-mech",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-arctic-attack"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-apex-discovery",
+      "type": "discovery",
+      "name": "Wilson identifies an Apex commanding the army",
+      "description": "An Apex appears to direct the assembled beasts, leading the team to conclude the attacks are coordinated. Whether this is the original creature is not settled.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-arctic-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-apex",
+        "wi-mech-beasts",
+        "wi-mech-sam-mech",
+        "wi-mech-monica-mech"
+      ],
+      "follows": [
+        "wi3e01-herd-found"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-arctic-escape",
+      "type": "escape",
+      "name": "The two Avengers withdraw from the gamma army",
+      "description": "The heroes escape the confrontation, recognising the danger of the coordinated force.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-arctic-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-sam-mech",
+        "wi-mech-monica-mech",
+        "wi-mech-beasts",
+        "wi-mech-apex"
+      ],
+      "follows": [
+        "wi3e01-apex-discovery"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-banner-found",
+      "type": "discovery",
+      "name": "Barnes locates Banner at an abandoned black site",
+      "description": "Barnes identifies a formerly secret government site as Banner's refuge.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bucky"
+      ],
+      "follows": [
+        "wi3e01-search-banner"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "references": [
+        "wi-mech-bruce",
+        "wi-mech-black-site"
+      ]
+    },
+    {
+      "id": "wi3e01-monica-persuades",
+      "type": "discussion",
+      "name": "Rambeau persuades Wilson to approach Banner",
+      "description": "Rambeau challenges Wilson's reluctance to speak to his old friend and gives him the coordinates Barnes obtained.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica"
+      ],
+      "follows": [
+        "wi3e01-arctic-escape",
+        "wi3e01-banner-found"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "references": [
+        "wi-mech-bruce",
+        "wi-mech-black-site"
+      ]
+    },
+    {
+      "id": "wi3e01-banner-refuge",
+      "type": "arrival",
+      "name": "Wilson arrives at Banner's island refuge",
+      "description": "Wilson travels to the abandoned facility and reunites with Banner.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-black-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce",
+        "wi-mech-sam-mech"
+      ],
+      "follows": [
+        "wi3e01-monica-persuades"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-bomber-tour",
+      "type": "discussion",
+      "name": "Banner shows Wilson his home and laboratory",
+      "description": "Banner explains that he repurposed an abandoned aircraft and its equipment; Wilson notices an inactive device.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-bomber",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce",
+        "wi-mech-bomber",
+        "wi-mech-gamma-bomb"
+      ],
+      "follows": [
+        "wi3e01-banner-refuge"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-refuses",
+      "type": "decision",
+      "name": "Banner initially refuses to join the fight",
+      "description": "Wilson asks Banner to help against the new Apex, but Banner fears losing control again and declines.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-bomber",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce"
+      ],
+      "follows": [
+        "wi3e01-bomber-tour"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-protocol-created",
+      "type": "creation",
+      "name": "Banner writes the Mighty Avenger Protocol",
+      "description": "Banner develops software to counter a threat like Hulk by coordinating the Avengers' machines. Exact date unknown.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-protocol"
+      ]
+    },
+    {
+      "id": "wi3e01-protocol-transfer",
+      "type": "transfer",
+      "name": "Banner gives Wilson the Mighty Avenger Protocol",
+      "description": "Banner offers Wilson the software instead of joining the fight, explaining that it was designed to protect others from an uncontrollable creature.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-bomber",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce",
+        "wi-mech-protocol"
+      ],
+      "follows": [
+        "wi3e01-refuses",
+        "wi3e01-protocol-created"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-friend-appeal",
+      "type": "discussion",
+      "name": "Wilson reminds Banner that he sees him as a friend",
+      "description": "The two discuss fear and responsibility; Wilson says he hoped Banner could recognise the person rather than the monster in himself.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-bomber",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce"
+      ],
+      "follows": [
+        "wi3e01-protocol-transfer"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-departure",
+      "type": "journey",
+      "name": "Wilson leaves the refuge without Banner",
+      "description": "Wilson departs and reports that Banner will not accompany him, but that he has supplied an alternative.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-black-site",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-sam-mech"
+      ],
+      "follows": [
+        "wi3e01-friend-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-herd-tracked",
+      "type": "report",
+      "name": "Rambeau tracks the herd toward New York",
+      "description": "Rambeau reports the impending arrival of the Apex and its creatures in New York.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-monica"
+      ],
+      "follows": [
+        "wi3e01-arctic-escape"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "references": [
+        "wi-mech-apex",
+        "wi-mech-beasts",
+        "wi-mech-new-york"
+      ]
+    },
+    {
+      "id": "wi3e01-protocol-review",
+      "type": "discussion",
+      "name": "The Avengers agree to use Banner's untested protocol",
+      "description": "Wilson shares the plan. The team weighs the risk of committing its available machines and decides to proceed.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc",
+        "wi-mech-protocol"
+      ],
+      "follows": [
+        "wi3e01-departure",
+        "wi3e01-herd-tracked"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "references": [
+        "wi-mech-bruce"
+      ]
+    },
+    {
+      "id": "wi3e01-invasion",
+      "type": "attack",
+      "name": "The gamma creatures reach New York",
+      "description": "The Apex's army reaches the city, causing civilians to flee.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-new-york",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-apex",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-herd-tracked"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-harbor-defense",
+      "type": "combat",
+      "name": "The Mech Avengers attempt to hold the harbor",
+      "description": "Rambeau and the other Avengers fight the advancing creatures and request Wilson's support.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc",
+        "wi-mech-monica-mech",
+        "wi-mech-other-mechs",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-invasion",
+        "wi3e01-protocol-review"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-sam-arrives",
+      "type": "arrival",
+      "name": "Wilson joins the harbor defenders",
+      "description": "Wilson reaches the battle with the protocol and directs the team to combine its equipment.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-sam-mech"
+      ],
+      "follows": [
+        "wi3e01-harbor-defense"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-assembly",
+      "type": "assembly",
+      "name": "The mechs assemble into the Mighty Avenger",
+      "description": "The team activates Banner's software and integrates its machines into one larger machine. The individual operating systems work together.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc",
+        "wi-mech-sam-mech",
+        "wi-mech-monica-mech",
+        "wi-mech-other-mechs",
+        "wi-mech-mighty-avenger",
+        "wi-mech-protocol"
+      ],
+      "follows": [
+        "wi3e01-sam-arrives"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "references": [
+        "wi-mech-dreykov"
+      ],
+      "notes": "Two explicitly identifiable units have v1 spatial-dependency boundaries. Other units are described collectively pending exact vehicle/pilot mapping; no invented decoupling events."
+    },
+    {
+      "id": "wi3e01-first-wave",
+      "type": "combat",
+      "name": "The Mighty Avenger defeats waves of gamma creatures",
+      "description": "The integrated machine allows the team to fight multiple attacking beasts more effectively.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc",
+        "wi-mech-mighty-avenger",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-assembly"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-apex-battle",
+      "type": "combat",
+      "name": "The Apex overpowers the Mighty Avenger",
+      "description": "The team turns its combined attacks on the Apex, but the creature defeats the machine and its systems fail.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc",
+        "wi-mech-mighty-avenger",
+        "wi-mech-apex"
+      ],
+      "follows": [
+        "wi3e01-first-wave"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-device-modification",
+      "type": "modification",
+      "name": "Banner modifies the device at his refuge",
+      "description": "Banner reports having upgraded the previously inactive device for his attempt to confront the Apex. No detailed construction mechanism is asserted.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "reported",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-gamma-bomb"
+      ],
+      "follows": [
+        "wi3e01-friend-appeal"
+      ]
+    },
+    {
+      "id": "wi3e01-banner-arrives",
+      "type": "arrival",
+      "name": "Banner arrives to help the defeated Avengers",
+      "description": "Banner approaches the battlefield and tells Wilson he has come to help.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-gamma-bomb",
+        "wi-mech-sam",
+        "wi-mech-apex"
+      ],
+      "follows": [
+        "wi3e01-apex-battle",
+        "wi3e01-device-modification"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-mega-transform",
+      "type": "transformation",
+      "name": "Banner becomes Mega-Hulk",
+      "description": "Banner absorbs gamma energy and takes on a gigantic Hulk form. His eventual reversion remains unknown.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-gamma-bomb"
+      ],
+      "follows": [
+        "wi3e01-banner-arrives"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "notes": "Identity-preserving transformation, not creation of a separate character. No permanent inability to revert is asserted."
+    },
+    {
+      "id": "wi3e01-mega-fight",
+      "type": "combat",
+      "name": "Mega-Hulk fights the Apex",
+      "description": "The giant transformed Banner confronts the leader of the gamma army, whose followers watch the contest.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-apex",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-mega-transform"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-sam-assists",
+      "type": "assistance",
+      "name": "Wilson assists Mega-Hulk against the Apex",
+      "description": "Wilson uses the surviving machinery to aid his friend during the fight.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce",
+        "wi-mech-apex",
+        "wi-mech-mighty-avenger"
+      ],
+      "follows": [
+        "wi3e01-mega-fight"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-apex-defeat",
+      "type": "death",
+      "name": "Mega-Hulk defeats and kills the Apex",
+      "description": "With Wilson's assistance, Banner defeats the creature leading the renewed invasion. The death is described in secondary recaps.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-apex"
+      ],
+      "follows": [
+        "wi3e01-sam-assists"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "notes": "Death described by multiple secondary recaps; verify exact visual outcome."
+    },
+    {
+      "id": "wi3e01-new-leader",
+      "type": "leadership",
+      "name": "The gamma creatures recognise Mega-Hulk as the new Apex",
+      "description": "After Banner defeats their leader the creatures acknowledge him as their new leader.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-beasts"
+      ],
+      "follows": [
+        "wi3e01-apex-defeat"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-stand-down",
+      "type": "order",
+      "name": "Wilson orders the Avengers not to attack Mega-Hulk",
+      "description": "Spector reports Khonshu's urging to attack, and other members fear Banner's approach. Wilson insists they stand down.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce",
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc"
+      ],
+      "follows": [
+        "wi3e01-new-leader"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ],
+      "references": [
+        "wi-mech-khonshu"
+      ]
+    },
+    {
+      "id": "wi3e01-final-appeal",
+      "type": "discussion",
+      "name": "Wilson approaches Mega-Hulk as a friend",
+      "description": "Wilson appeals to Banner directly, trusting that their friendship survives his transformation.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-bruce"
+      ],
+      "follows": [
+        "wi3e01-stand-down"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-retreat",
+      "type": "departure",
+      "name": "Mega-Hulk leads the gamma creatures away",
+      "description": "Banner leaves the city with the creatures rather than attacking the Avengers. His human form is not restored in the episode.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-bruce",
+        "wi-mech-beasts",
+        "wi-mech-sam"
+      ],
+      "follows": [
+        "wi3e01-final-appeal"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-friendship-reaffirmed",
+      "type": "discussion",
+      "name": "Wilson reaffirms his friendship with Banner",
+      "description": "After the crisis, the Avengers acknowledge Wilson's loss, but he maintains that Banner is still his friend.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "participants": [
+        "wi-mech-sam",
+        "wi-mech-monica",
+        "wi-mech-bucky",
+        "wi-mech-alexei",
+        "wi-mech-melina",
+        "wi-mech-shang",
+        "wi-mech-nakia",
+        "wi-mech-marc"
+      ],
+      "follows": [
+        "wi3e01-retreat"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-visit",
+      "type": "journey",
+      "name": "Wilson returns toward the gamma creatures' refuge",
+      "description": "The final imagery suggests Wilson seeks contact with his friend again; exact destination and whether they meet are not established.",
+      "time": "unknown",
+      "universe": "wi-mech-universe",
+      "location": "unknown",
+      "evidence": "inferred",
+      "participants": [
+        "wi-mech-sam"
+      ],
+      "follows": [
+        "wi3e01-friendship-reaffirmed"
+      ],
+      "notes": "Interpretation of final imagery; destination and reunion are not independently established."
+    },
+    {
+      "id": "wi3e01-combine-sam-mech",
+      "type": "combination",
+      "version": 1,
+      "name": "Wilson's mech joins the Mighty Avenger",
+      "description": "Wilson's mech becomes a physical component of the integrated machine during assembly. Its individual identity is preserved.",
+      "universe": "wi-mech-universe",
+      "time": "unknown",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "parent": "wi-mech-mighty-avenger",
+      "child": "wi-mech-sam-mech",
+      "participants": [
+        "wi-mech-mighty-avenger",
+        "wi-mech-sam-mech"
+      ],
+      "partOf": [
+        "wi3e01-assembly"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    },
+    {
+      "id": "wi3e01-combine-monica-mech",
+      "type": "combination",
+      "version": 1,
+      "name": "Rambeau's mech joins the Mighty Avenger",
+      "description": "Rambeau's mech becomes a physical component of the integrated machine during assembly. Its individual identity is preserved.",
+      "universe": "wi-mech-universe",
+      "time": "unknown",
+      "location": "wi-mech-harbor",
+      "evidence": "observed",
+      "parent": "wi-mech-mighty-avenger",
+      "child": "wi-mech-monica-mech",
+      "participants": [
+        "wi-mech-mighty-avenger",
+        "wi-mech-monica-mech"
+      ],
+      "partOf": [
+        "wi3e01-assembly"
+      ],
+      "depictedIn": [
+        "what-if-s03e01"
+      ]
+    }
+  ]
+}
